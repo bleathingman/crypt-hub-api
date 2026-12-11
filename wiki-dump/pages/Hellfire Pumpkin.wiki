@@ -1,0 +1,46 @@
+{{NoItem}}
+{{Unobtainable}}{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Hellfire Pumpkin.png | Icon
+Hellfire Pumpkin-IG.PNG | In-game
+Hellfire PumpkinGif.gif | In-game GIF
+</gallery>|type=Companion|rarity=Tribute|level=
+|abilities=
+*+20% Walkspeed
+*Lifesteal (Healing for 40% of the equipped weapon)
+|cost=None
+|obtain=[[Crystal Forge]]
+|description=}}
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 0 ''[[Companions|Companion]]'', crafted in the [[Crystal Forge]] in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. It grants the user an +20% Walkspeed and Lifesteal, as well as an individual [[Cosmetic Tags|Cosmetic Tag]], but if you gather the 4 tributes from the [[The Forge|Spooky Hollow forge]], you will get another [[Cosmetic Tags|Cosmetic Tag]].
+
+To craft, it requires: 
+
+*X1,500 [[Spooky Craft Items|Cursed Energy]] [[File:Cursed Energy.png|20x20px]]
+*X3 [[Spooky Craft Items|Upper Wings of Primordial Terror]] [[File:Upper Wings of Primordial Terror.png|20x20px]]
+*X3 [[Spooky Craft Items|Lower Wings of Primordial Terror]] [[File:Lower Wings of Primordial Terror.png|20x20px]]
+*X2,000 [[Spooky Craft Items|Cursed Bone]] [[File:Cursed Bone.png|20x20px]]
+*X6,666 [[Candies|Crawling Spider Candy]] [[File:Crawling Spider Candy.png|20x20px]]
+*X6,666 [[Candies|Dreaded Skull Candy]] [[File:Dreaded Skull Candy.png|20x20px]]
+*X6,666 [[Candies|Ghastly Ghost Candy]] [[File:Ghastly Ghost Candy.png|20x20px]]
+*X6,666 [[Candies|Spooky Eye Candy]] [[File:Spooky Eye Candy.png|20x20px]]
+
+===Operation of Life Steal:===
+Life Steal works by taking '''40%''' of the damage dealt by your equipped weapon, applied '''4 times''' within a '''single interval'''. This means you'll heal for '''10%''' each time <small>(the healing will be shown on screen)</small>. The healing has a '''3-second cooldown''', and to trigger it again, you must '''hit an enemy'''.
+
+An example: If you have a weapon equipped that deals '''3,000''' damage, you'll steal '''300''' HP each time '''(x4)''', for a total of '''1,200''' HP. After that, you'll need to wait '''3''' seconds to repeat it.
+==Trivia==
+*Due to a bug in the [[Crystal Forge|Forge]], the [[Dreaded Skull Candy]] material will appear twice in the '''Hellfire Pumpkin''' recipe
+** This has already been fixed on new servers (Check the recipe to confirm).
+
+[[Category:Tribute]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Crystal Forge]]
+[[Category:Item]]
+[[Category:Spooky Hollow]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Level 0]]
+[[Category:Untradable]]
+[[Category:Companions]]

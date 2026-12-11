@@ -1,0 +1,25 @@
+{{Mob infobox
+|image =[[File:RobloxScreenShot20171209_104954333.png|thumb]]
+|found = [[Entoloma Gloomlands]]
+|hp = 19,000
+|dmg = 515
+|respawn time = 30s
+|exp = 158
+|drops = 
+*[[Blazeguard]] [[File:Blazeguard.png|20x20px]]
+|vel = 30 - 150
+|description = A lizard like creature, similar in appearance to the [[Frogazoid]]. it has a sandy coloured fin on top of its back, it has a sail like structure, purple in hue on the back of its tail and on the sides of its head. With its body and eyes red and the underbelly a darkened colour of its fin.|type=Mob}}
+
+==Overview==
+The '''Horned Sailfin Iguana''' is a mob located and in the [[Entoloma Gloomlands]]. It has a 2% chance to drop [[Blazeguard]].
+
+==Trivia==
+
+*The '''Horned Sailfin Iguana''' has a disproportionately large attack range relative to its size, being able to hit players that are noticeably higher up than them.
+
+[[Category:F7]]
+[[Category:Mobs]]
+[[Category:Entoloma Gloomlands]]
+[[Category:Dungeon]]
+[[Category:Reptile]]
+[[Category:Mob]]

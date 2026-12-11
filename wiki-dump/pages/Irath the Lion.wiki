@@ -1,0 +1,45 @@
+{{Mob infobox
+|name = Irath The Lion
+|image = lionboi.png
+|type = Boss
+|found = *[[Hidden Wilds]]
+*[[Catacombs]]
+*[[Lion's Throne Room]]
+|respawn time = 1m 30s
+|hp = 65,000
+|dmg = 525
+|exp = 850
+|vel = 525 - 750
+|drops =
+* [[Dawning Light]] [[File:Dawning Light.png|20x20px]]
+* [[Emerald Strike]] [[File:Emerald Strike.png|20x20px]]
+* [[Mitsurin Edge]] [[File:Mitsurin Edge.png|20x20px]]
+* [[Travelling Salesman]] [[File:Travelling Salesman.png|20x20px]]
+|description = An anthropomorphic lion wearing yellow gladiator attire, including spiked pauldrons with black accents. His most notable feature is his battle axe, which has a similar color scheme to his gladiator attire. Irath's eyes glow with a fierce cream tone.
+}}
+==Overview==
+'''Irath the Lion''' is the main boss of the [[Hidden Wilds]]. 
+
+He has a chance of dropping [[Emerald Strike]], [[Dawning Light]], [[Mitsurin Edge]] and  [[Traveling Salesman]]. Additionally, defeating them grants access to the [[Desolate Dunes]].
+
+[https://www.youtube.com/watch?v=uV4UlcPPM44&t=1758s Irath The Lion Location]
+
+==Strategy==
+As the stairs are patched since '''Version 91''', a new way has been found. This requires to bring '''Irath''' to the stairs near the entrance. Due to the model of the mobs, '''Irath''' and the [[Lion Protector]]s will be stuck on the stair's steps. You will have to take turns damaging him, and would go up the stairs to regenerate. By continuing this process, you eventually defeat him.
+
+==Trivia==
+*As of '''Version 154''', damage to <nowiki/>this boss is limited to a maximum of 4,550 damage per hit.
+**As of '''Version 175''', damage to <nowiki/>this boss has been updated to a maximum of 1,300 damage per hit.
+**This was changed again on '''Ver'''<nowiki/>'''sion 179''', it has been changed to a maximum of 1,950 per hit.
+*On November 10th, 2017, '''Irath'''<nowiki/>'s HP was buffed alongside with their speed.
+*On November 11th, 2017, '''Ira'''<nowiki/>'''th''''s respawn time was reduced from 8 to 5 minutes and then it changed again on November 14th, 2017, where its respawn time became 3 minutes. Currently, its respawn time is 2 minutes.
+*[[Sa'jun the Centurian Chieftain]], [[Grim the Overseer]] and '''Irath''' have the same speed.
+*'''Irath''''s movement speed surpasses the player movements, making it hard to evade.
+
+[[Category:F4]]
+[[Category:Boss]]
+[[Category:Mobs]]
+[[Category:Hidden Wilds]]
+[[Category:Dungeon]]
+[[Category:Catacombs]]
+[[Category:Lion's Throne Room]]

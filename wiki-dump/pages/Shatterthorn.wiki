@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Shatterthorn.png | Icon
+Shatterthorn-IG.png | In-game
+</gallery>
+|obtain = [[Ent]]
+|level = 80
+|rarity = Rare
+|dmg = Clean: 938
+Max: 1,500
+|crit = 11%
+|type = Rapier
+|description = Its yellow blade edge is shaped like a bolt of lightning, not much metal lies on its pommel or grip.
+|cost=None}}
+
+== Overview ==
+'''Shatterthorn '''is a <span style="color:#117CAE">Rare</span> level 80 Rapier that is dropped by [[Ent|Ents]] in [[Va' Rok]]. It has an 11% critical chance and does 938 base damage. When [[Upgrading|upgraded]] to +15, it does 1,500 damage. 
+
+This is used in crafting [[Redemption]]. [[File:Redemption.png|25x25px]]
+
+The drop rate for this item is 1%.
+
+== Trivia ==
+* The sword's hilt shares a similar pommel and grip to [[Requiem]], another '''Floor 9''' Rapier.
+*This weapon's blade is similar to [[Z Striker]].
+*This weapon is used in the crafting of [[Redemption]] and shows up as the jagged yellow nature of the crafted weapons blade.
+
+[[Category:Rare]]
+[[Category:Rapier]]
+[[Category:Drop Item]]
+[[Category:F9]]
+[[Category:Level 80]]
+[[Category:Va' Rok]]
+[[Category:Weapons]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]

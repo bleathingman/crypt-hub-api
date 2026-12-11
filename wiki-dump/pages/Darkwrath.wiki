@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Darkwrath.png | Icon
+DarkwrathING.png | In-game
+</gallery>
+|type= DIAA Limited 1H (Longsword)
+|rarity=Legendary
+|level=200
+|dmg=Clean: 3,450
+Max: 6,900
+|crit=15%
+|abilities=*+18% Health Regeneration
+*+18% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 15,000,000
+|obtain=[[Helmfirth Exclusive Shop]]|description=TBA}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 200 longsword, purchasable for 15,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]]. It has a 15% critical chance and deals 3,450 damage. When [[Upgrading|upgraded]] to +20, it deals 6,900 damage. In addition, it grants the user a +15% health regeneration buff and a +15% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''May 22nd, 2025'''.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 200]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

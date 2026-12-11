@@ -1,0 +1,52 @@
+{{Unavailable|type=item}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Hero's Guardian Icon.png | Icon
+heroguardiansingamebroken.png | In-Game
+Hero's Guardian Render.JPEG | Render
+</gallery>
+|type = Accessory
+|rarity = Tribute
+|level = 1
+|def = 1,000
+|obtain = Win BGM's Hero's Guardian event
+|abilities = *+1% Stamina Regeneration
+*+1% Health Regeneration
+|description=
+|cost=None
+}}
+
+==Overview==
+'''{{PAGENAME}}''' was a <span style="color:#AB8C42">Tribute</span> level 1 Shield, obtained by winning BGM's Hero's Guardian event. It had 1,000 defense and granted a +1% stamina and health regeneration buff.
+
+This item has been replaced by [[Hero's Guardian (Weapon)]] and is not obtained through normal means.
+
+==Trivia ==
+*This shield's model was flipped the wrong direction when equipped.
+*This shield had the same style and creators as [[Hero's Triumph]], being modeled by [https://www.roblox.com/users/126585274/profile Emerald] based on [https://www.roblox.com/users/1001345842/profile Littin]'s concept art.
+*If you had equipped this shield as a vanity item prior to it being changed into a [[Hero's Guardian (Weapon)|sword]], it will be permanently bound as a vanity to the item it was equipped too, although the model cannot be seen.
+
+==Owners==
+Total Known Supply: '''?'''
+{| class="sortable mw-collapsible mw-collapsed fandom-table"
+|+Hero's Guardian Owners
+|???
+|?
+|}
+
+[[Category:Tributes]]
+[[Category:Tribute]]
+[[Category:F-1]]
+[[Category:Event Item]]
+[[Category:Unobtainable]]
+[[Category:Level 1]]
+[[Category:Accessory]]
+[[Category:Shields]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Shield]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Unavailable]]

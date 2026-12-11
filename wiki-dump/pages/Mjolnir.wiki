@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Unobtainable|desc=This item item is no longer obtainable, it's only available through trading of this item or the [[Gift of Remaster]].}}
+{{Item infobox
+|name = Mjölnir
+|image = <gallery>
+Mjolnir.png | Icon
+Mjolnir In-game.png | In-game
+</gallery>
+|type = Limited Hammer <small>(Longsword)</small>
+|obtain = [[Gift System|Gift of Remaster]]
+|level = 50
+|rarity = Legendary
+|crit = 12%
+|dmg = 840
+|description = 
+|cost=None
+|abilities=+2% Health Regeneration}}
+
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 50 Hammer that is obtained from the [[Gift System|Gift of Remaster]] during the 2023 Winter Event. It has a 12% critical chance and deals 840 damage. This item is not upgradable. In addition it provides the user a +2% health regeneration buff.
+
+The drop rate for this item is 0.05% overall (20% chance when getting a [[Flame Hammer]] drop to also get a [[Gift System|Gift of Remaster]] from [[Sa'jun the Centurian Chieftain]]).
+==Trivia==
+
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Hammer]]
+[[Category:Event]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Level 50]]
+[[Category:Weapons]]
+[[Category:Legendary]]
+[[Category:Items]]
+[[Category:Event Item]]

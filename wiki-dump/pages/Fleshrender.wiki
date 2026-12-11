@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Fleshrender.png | Icon
+In-gameFleshrender.PNG | In-game
+</gallery>
+| type = Rapier
+| level = 92
+| rarity = Uncommon
+| crit = 11%
+| dmg = Clean: 1,036
+Max: 1,450
+| obtain = [[Winged Minion]]
+}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is an <span style="color:#2BAA44">Uncommon</span> level 92 rapier, dropped by [[Winged Minion|Winged Minions]] in [[Transylvania]]. It has an 11% critical chance and deals 1,036 damage. When [[Upgrading|upgraded]] to +10, it does 1,450 damage.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+* Unlike other rapiers, the blade of '''{{PAGENAME}}''' has an upper curve than a straight-forward blade.
+**The only other rapier to have this upwards bend is [[Nova Star]], which is technically classed as a sabre.
+*With the blade being black in color and its edge gray, it shares similar features with [[Mercurius]], [[Almace]], and [[Bone Reaper]]. All <span style="color:#2BAA44">Uncommon</span> weapons from the same floor.
+** This group of weapons represent all 4 sword types.
+*As of '''Version 179''', the <span style="color:#2BAA44">Uncommon</span> weapons of F10 had their levels and damage swapped with the <span style="color:#AEAEAE">Common</span> weapons for balancing.
+[[Category:Weapons]]
+[[Category:Uncommon]]
+[[Category:Rapier]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Drop Item]]
+[[Category:Level 92]]
+[[Category:Items]]

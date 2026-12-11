@@ -1,0 +1,39 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.5|type=item}}
+{{Item infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Cereal Killer.png | Icon
+Cereal Killer in game.png | In-game
+</gallery>
+|type=Greatsword
+|rarity=Rare
+|level=350
+|dmg=Clean: 11,915
+Maxed: 19,064
+|crit=18%
+|abilities=*+16% Health Regeneration
+*+16% Stamina Regeneration
+|obtain=[[Cheese-Dip Slime]]}}
+==Overview==
+'''Cereal Killer''' was a <span style="color:#117CAE">Rare</span> level 350 Greatsword dropped by [[Cheese-Dip Slime]]. It has an 18% Crit chance and deals a base damage of 11,915. When upgraded to +15 it deals 19,064. It grants the user a +16% stamina regeneration buff and a +16% health regeneration buff.
+
+The drop rate for this item is 1%.
+
+==Trivia ==
+*This is the second spoon type weapon added to the game, the first being [[Spoon Powa]].
+* The name is a pun on the word "serial killer", as both "cereal" and "serial" have very similiar pronunciations in English.
+
+[[Category:Rare]]
+[[Category:Greatsword]]
+[[Category:Level 350]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:F12.5]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:Glutton's Lair]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]

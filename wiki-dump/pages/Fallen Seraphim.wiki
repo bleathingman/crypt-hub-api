@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Fallen Seraphim.png | Icon
+Fallen Seraphim Front.png | In-game <small>(Back)</small>
+Fallen Seraphim Back.png | In-game <small>(Front)</small>
+Fallen Seraphim Effect.gif | Effect
+</gallery>
+|type =Accessory (Shield)
+|rarity = Legendary
+|level = 350
+|def = 118,000
+|obtain = [[Helmfirth Exclusive Shop]]
+|description =
+|name={{PAGENAME}}
+|abilities=*+22% Health regeneration
+*+40% Stamina regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 175,000,000
+}}
+
+==Overview==
+'''{{PAGENAME}}''' is a level 350 {{Legendary}} accessory, purchasable for 175,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]]. It gives 118,000 defense, and grants a +22% health regeneration buff and a +40% stamina regeneration buff.
+
+==Trivia==
+
+[[Category:Legendary]]
+[[Category:Accessory]]
+[[Category:Level 350]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]

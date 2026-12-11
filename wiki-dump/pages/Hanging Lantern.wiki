@@ -1,0 +1,23 @@
+{{ItemID}}
+{{Item_infobox|name=Hanging Lantern|type=Accessory (Lantern)|rarity=Common|level=88|abilities=*+12% Health Regeneration
+*+6% Stamina Regeneration||cost=[[File:ShopVelIcon.png|20px]] 62,500|obtain=[[Transylvania Shop]]|description=Lantern hanging on a heavy pole. The faint light it gives relaxes the body, increasing health and stamina regeneration, although the latter is lessened by the weight of the item.|image=<gallery>
+Hanging Lantern Icon.png | Icon
+Hanginglantern.png.png | In-game
+</gallery>}}
+
+== Overview ==
+The '''Hanging Lantern''' is a <span style="color:#AEAEAE">Common</span> level 88 accessory that can be purchased at the [[Transylvania Shop]] for 62,500 [[Vel]]. When equipped, it gives a 12% Health regeneration buff and a 6% Stamina regeneration buff.
+
+== Trivia ==
+
+* The stats are the inverse of [[Hip Lantern]], which is also available for the same price in the '''Transylvania Shop'''.
+**The actual lantern box also shares the same design.
+[[Category:Common]]
+[[Category:Level 92]]
+[[Category:Shop Item]]
+[[Category:Transylvania Shop]]
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Transylvania]]

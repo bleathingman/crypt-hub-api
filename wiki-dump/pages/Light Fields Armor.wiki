@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Light Fields Armor.png | Icon
+Fieldlightfrontnew.png | In-game Front
+Fieldlightbacknew.png | In-game Back
+SBO FieldsLightArmor.png | SBO
+</gallery>
+|type = Armor
+|obtain = [[Frenzy Boar]]
+|level = 3
+|rarity = Common
+|def = Clean: 25
+Max: 35
+|cost = 
+|description = A simple outfit with basic armor, perfect for novice adventurers. 
+}}
+
+== Overview ==
+'''Light Fields Armor''' is a <span style="color:#AEAEAE">Common</span> Level 3 armor, dropped by [[Frenzy Boar|Frenzy Boars]] in the [[Virhst Woodlands]]. At base, it has 25 defense, when [[Upgrading|upgraded]] to +10, it provides the player 35 defense.
+
+== Trivia ==
+*'''Light Fields Armor''' is a returning item from ''Swordburst Online''.
+*Prior to its retexture, this piece of armor was based on the one donned by ''Kirito'' from the anime series ''Sword Art Online''.
+** Additionally, its texture appeared to be part of [[Coat of Twilight]]'s original texture.
+*At some unkown date, this armor was removed from the [[Novice Shop]]. It used to cost 300 vel
+[[Category:Armor]]
+[[Category:Common]]
+[[Category:Level 3]]
+[[Category:Shop Item]]
+[[Category:Novice Shop]]
+[[Category:Drop Item]]
+[[Category:Virhst Woodlands]]
+[[Category:Arcadia]]

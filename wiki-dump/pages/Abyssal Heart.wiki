@@ -1,0 +1,35 @@
+{{Contributor item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+SeresCustomIcon.png | Icon
+SerenitysCustom.png | In-game
+</gallery>
+|cost=Untradable
+|type=Blade of Darkness <small>(Greatsword)</small>
+|rarity=Tribute
+|level=1
+|dmg=70,000
+|crit=18%
+|abilities=+25% Health Regeneration
+}}
+==Overview==
+<b>{{PAGENAME}}</b> is a level 1 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Greatsword. This weapon can not be dropped as it is a [[Contributors Weapons|Contributor Weapon]] made for [https://www.roblox.com/users/1317642220/profile lImmortaIl]. It has a 18% critical chance and does 70,000 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +25% health regeneration buff.
+
+This weapon was created for lImmortaIl's contributions to the Swordburst 2 game.
+
+== Trivia ==
+*This weapon currently doesn’t have a proper icon, instead it currently uses a blacked out [[Hellreaver]] as its icon.
+
+[[Category:Greatsword]]
+[[Category:Contibutor]]
+[[Category:Tributes]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:2HSword]]
+[[Category:Unobtainable]]
+[[Category:Contributor Weapon]]
+[[Category:Items]]

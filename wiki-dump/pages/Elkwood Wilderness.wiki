@@ -1,0 +1,132 @@
+{{Location infobox
+|image = ElkwoodW.png
+|floor = [[Spooky Hollow (SB2 Event)|Spooky Hollow]]
+|level = 160-225
+|type = Inhabited 
+|theme = HalloweenEvents
+|inhabitants = *[[Black Widow]]
+*[[Hostile Omen]]
+*[[Harbinger]]
+*[[Bloodshard Spider]]
+*[[Stone Gargoyle]]
+*[[Spiritual Hound]]
+*[[Elkwood Giant]]
+*[[Mud Brute]]
+*[[Werewolf]]
+*[[File:MinibossIcon.png|20px]] [[Bulswick, the Elkwood Behemoth]]
+*[[File:MinibossIcon.png|20px]] [[Alpha Werewolf]]}}
+==Overview==
+'''Elkwood Wilderness''' is all of the area outside the "town" area of [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. It consists of the hill that contains [[Saint Inn]] and the surrounding parameter of said hill. 
+
+== Trivia ==
+* This area has 2 [[Respawn Anchor]] crystals.
+** A green one is present near the area [[Bulswick, the Elkwood Behemoth]] spawns.
+** An orange one is located at the top of the main hill, right at the entrance to [[Saint Inn]].
+*The werewolf den was added later.
+*This is the largest area in [[Spooky Hollow (SB2 Event)|Spooky Hollow]].
+**Because of this, its mob count is the largest in volume and diversity.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c32903" | Enemy
+! style="text-align:center; background-color: #c32903" | Respawn Time
+! style="text-align:center; background-color: #c32903" | Health
+! style="text-align:center; background-color: #c32903" | Exp
+! style="text-align:center; background-color: #c32903" | Damage
+! class="unsortable" style="text-align:center; background-color: #c32903" | Vel
+! class="unsortable" style="text-align:center; background-color: #c32903" | Drops
+|-
+|[[Black Widow]]
+|30s
+|15 Hits
+|30
+|3%
+|5 - 50
+| {{ItemIcon|Fangtooth}}
+|-
+|[[Bloodshard Spider]]
+|30s
+|30 Hits
+|40
+|4%
+|25 - 50
+| {{ItemIcon|Nightcleave}}
+|-
+|[[Spiritual Hound]]
+|30s
+|30 Hits
+|40
+|4%
+|25 - 50
+| {{ItemIcon|Phantom Shard}}
+|-
+|[[Hostile Omen]]
+|30s
+|35 Hits
+|40
+|4%
+|50 - 75
+| {{ItemIcon|Hallow Merchant}}
+|-
+|[[Harbinger]]
+|30s
+|35 Hits
+|40
+|4%
+|50 - 75
+| {{ItemIcon|Moonlight Catalyst}}
+|-
+|[[Mud Brute]]
+|30s
+|40 Hits
+|75
+|5%
+|50 - 100
+| {{ItemIcon|Nightfall}} {{ItemIcon|Noir Cloak}}
+|-
+|[[Stone Gargoyle]]
+|30s
+|40 Hits
+|75
+|5%
+|50 - 100
+| {{ItemIcon|Dismay}}
+|-
+|[[Elkwood Giant]]
+|30s
+|50 Hits
+|100
+|5%
+|50 - 150
+| {{ItemIcon|Sawtooth Blade}}
+|-
+|[[Werewolf]]
+|45s
+|25 Hits
+|200
+|7%
+|100 - 300
+| {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[File:MinibossIcon.png|20px]] [[Alpha Werewolf]]
+|50s
+|100 Hits
+|200
+|15%
+|100 - 300
+| {{ItemIcon|Bloodtome}}
+|-
+|[[File:MinibossIcon.png|20px]] [[Bulswick, the Elkwood Behemoth]]
+|45s
+|250 Hits
+|200
+|7%
+|100 - 300
+| {{ItemIcon|Elkwood Behemoth}} {{ItemIcon|Night’s Blossom}}
+|}
+
+[[Category:Locations]]
+[[Category:Event]]
+[[Category:Spooky Hollow]]
+[[Category:Respawn Anchor]]
+[[Category:Elkwood Wilderness]]

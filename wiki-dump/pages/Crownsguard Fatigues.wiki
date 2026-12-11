@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Crownsguard_Fatigues.png | Icon
+Crownsguard fatigues front ingame.png | In-game (Front)
+Crownsguard fatigues back ingame.png | In-game (Back)
+</gallery>
+|type = Armor
+|rarity = Legendary
+|level = 275
+|def = Clean: 151,894
+Max: 212,651
+|obtain = [[Limor the Devourer]]
+|abilities=
+* +6% Health Regeneration
+* +12% Stamina Regeneration
+|desc=|cost=None}}
+== Overview ==
+'''{{PAGENAME}}''' is <span style="color:#970DAA">Legendary</span> level 275 armor, dropped by [[Limor the Devourer]] in [[Sector - 235]].  At base, it provides the player with 151,894 defenses, and when [[Upgrading|upgraded]] to +20, it provides the player with 212.651 defense. In addition, it grants the user +6% health and +12% stamina regeneration.
+
+The drop rate for this item is 0.1%.
+
+== Trivia ==
+
+* '''Crownsguard Fatigues''' is a returning armor from ''Swordburst Online.'' It was known as "[https://saob.fandom.com/wiki/Druids_Cloak Druids Cloak]".
+* This armor's texture was originally created by [https://www.roblox.com/users/920213/profile Xerdai].
+
+[[Category:Level 275]]
+[[Category:Mini-Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Armor]]
+[[Category:Legendary]]
+[[Category:F12]]
+[[Category:Sector-235]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]

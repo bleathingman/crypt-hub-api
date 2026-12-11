@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Festive Pike.png | Icon
+FestivePikeIngame.png | In-game
+</gallery>
+|type=Spear
+|rarity=Rare
+|level=100
+|obtain=[[Gift System 2026|Gift of Giving]]
+|abilities=* +8% Health Regeneration
+* +8% Stamina Regeneration
+|desc=
+|description=
+|cost=None
+|dmg=2,015
+|crit=20%}}
+== Overview ==
+<b>{{PAGENAME}}</b> is a {{Rare}} level 100 Spear, obtained from opening the [[Gift System 2026|Gift of Giving]] during the [[Gift System 2026|2026 Gift Hunt]]. It has an 20% critical chance and does 2,015 damage. This weapon cannot be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a +8% health regeneration and +8% stamina regeneration buff.
+
+The drop rate for this item is '''100%''' when opening the '''Gift'''.
+
+== Trivia ==
+[[Category:Rare]]
+[[Category:Level 100]]
+[[Category:Spear]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]
+[[Category:Items]]
+[[Category:2HSword]]

@@ -1,0 +1,52 @@
+<span style="font-weight:800;font-size:130%;font-style:italic;background:linear-gradient(180deg,#112dbe,#050734);-webkit-background-clip:text;color:transparent;text-shadow:0 10 0px rgba(5, 7, 52),0 2px 5px rgb(17, 45, 190), 0 0 2px rgba(0,2,4,5);">Terror of the Depths</span>
+{{Mob_infobox
+|name=Leviathan
+|image=Leviathan2.png
+|type=Mini boss
+|found=[[Atlantis]]
+|respawn time=45 s
+|hp=75,000,000
+|exp=85,000
+|dmg=165,000
+|vel=60,000-80,000
+|drops=
+* [[Ocean Royal]] [[File:Ocean Royal.png|20x20px]]
+* [[Artic Reptide]] [[File:Artic Reptide.png|20x20px]]
+* [[Kings Current]] [[File:Kings Current.png|20x20px]]
+* [[Crimson Current]] [[File:Crimson Current.png|20x20px]]
+* [[Aqualis Guardian]] [[File:Aqualis Guardian.png|20x20px]]
+* [[Water Blast]] [[File:Water Blast.png|20x20px]]}}
+== Overview ==
+'''{{PAGENAME}}''' is a mini Boss found in the mini-floor [[Atlantis]]. When defeated, it grants the player with 85,000 [[Experience]] and 60,000-80,000 [[Vel]]. They have a 0.125% chance to drop [[Crimson Current]], [[Ocean Royal]], [[Artic Reptide]] and [[Aqualis Guardian]], a 0.1% chance to drop [[Water Blast]], a 0.004% chance to drop [[Kings Current]] and a 0.0025% chance to drop [[Curse Atlantis]].
+
+== Trivia ==
+*This boss was added to the game on '''October 20th, 2025'''.
+*This boss has a 5% chance to be summoned by [[Aeganatos, The Sunken Sovereign|Aeganatos, The Sunken Sovereign]] when it uses its skill, '''Ocean Geyser''', at 25% of its original health.
+
+== Skills ==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Skills
+! style="text-align:center;" |Description
+|-
+|<span style="color:#ffca28">Leviathan's Wrath</span>
+[[File:Leviathan's Wrath.gif|200x200px]]
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> 25s
+*<span style="color:#ffca28">Damage:</span> 3%
+*<span style="color:#ffca28">Description:</span> The Leviathan will let out a powerful roar that pushes everyone within its radius while dealing damage at an alarming rate.
+|-
+|<span style="color:#ffca28">Waveburst Tsunami</span>
+[[File:Waveburst Tsunami.gif|200x200px]]
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> 12s
+*<span style="color:#ffca28">Damage:</span> 20%
+*<span style="color:#ffca28">Description:</span> The Leviathan slams the ground with its body, creating five waves of water that spread out in all directions, dealing damage to everyone in their path.
+|
+|}
+
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:Atlantis]]
+[[Category:Mini-Boss]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Kite Blade.png | Icon
+SB2_KiteBlade_cropped.jpg | In-game
+</gallery>
+|obtain = [[Intermediate Shop]]
+|level= 15
+|rarity = Common
+|type = Longsword
+|crit = 12%
+|dmg = Clean: 38
+Max: 53
+|cost=[[File:ShopVelIcon.png|20px]] 1,250
+|description=A longsword made out of firm, reinforced steel.}}
+== Overview ==
+'''Kite Blade''' is a <span style="color:#AEAEAE">Common</span> level 15 longsword, purchasable for 1,250 Vel at the [[Intermediate Shop]]. It has a 12% critical chance and does 38 damage. When [[Upgrading|upgraded]] to +10, it does 53 damage.
+<br style="clear:both;" />
+
+== Trivia ==
+*'''Kite Blade''''s model is based on a weapon from '''Swordburst Online'''.
+*This sword's hilt used to clip through its blade. This was fixed some time ago.
+
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:Intermediate Shop]]
+[[Category:Level 15]]
+[[Category:Longsword]]
+[[Category:Shop Item]]
+[[Category:Weapons]]
+[[Category:1HSword]]
+[[Category:Items]]

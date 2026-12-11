@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Item infobox
+|name=Infernal Flame Armor
+|type=Armor
+|rarity=Legendary
+|level=400
+|def=Clean: 416,821
+Max: 583,549
+|image=<gallery>
+Infernal Flame Armor.webp | Icon
+Infernal Flame Armor Front.png | In-game (Front)
+Infernal Flame Armor Back.png | In-game (Back)
+</gallery>
+|cost=None
+|obtain=[[Corrupted Atheon]]
+|abilities=*+22% Health Regeneration
+*+38% Stamina Regeneration}}
+
+== Overview ==
+'''{{PAGENAME}}''' is {{Legendary}} level 400 armor, dropped by [[Corrupted Atheon]] in [[Atheon's Realm]].  At base, it provides the player with 416,821 defense, and when [[Upgrading|upgraded]] to +20, it provides the player with 583,549 defense. In addition, it grants the user +22% health regeneration buff and a +38% stamina regeneration buff.
+
+The drop rate for this item itself is '''0.5% (1/200).'''
+*Since it depends on 2 probabilities (the drop chance itself and the chance of the Corrupted Boss appearing) and taking into account the pity, the drop rate for this item is '''0.201% (1/497)'''.
+
+== Trivia ==
+
+[[Category:Legendary]]
+[[Category:Armor]]
+[[Category:Drop item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Boss Drop]]
+[[Category:Level 400]]
+[[Category:F12]]
+[[Category:Atheon's Realm]]
+[[Category:Items]]

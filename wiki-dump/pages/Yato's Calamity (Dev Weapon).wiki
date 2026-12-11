@@ -1,0 +1,38 @@
+{{Contributor item}}{{NoItem}}
+<div style="background-color: #8C3A3A; border: 1px solid #393756; padding: 10px; margin: 10px 0;">
+<i>Do not confuse with [[Yato's Calamity (Helmfirth)|Yato's Calamity]], which can be obtained in [[Undershroud]]. Since they share the same name, there may be confusion</i>
+</div>
+{{Item infobox
+|name = Yato's Calamity
+| image = <gallery>
+Yato's Calamity.png | Icon
+Yato's Calamity In Game New.png | In-game
+Yato's Calamity in game old.png | In-game (Old)
+</gallery>
+| type = Contributor Greatsword
+| level = 1
+| rarity = Tribute
+| crit = N/A
+| dmg = N/A
+| obtain = Ayanakojj
+| abilities =
+N/A
+| description =N/A}}
+==Overview==
+<b>Yato's Calamity</b> is a level 1 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Greatsword. This weapon can not be dropped as it is a [[Contributors Weapons|Contributor Weapon]] made for [https://www.roblox.com/es/users/309775741/profile Ayana]. It has a N/A critical chance and does N/A damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a N/A health and N/A stamina regeneration buff.
+
+==Trivia==
+This weapon is the same as [[Yato's Calamity (Helmfirth)|Yato's Calamity]], but bigger and better in stats.{{OriginalExternalCredits|creator=[https://x.com/shi_b_a/highlights @shi_b_a (芝)]|source=[https://x.com/shi_b_a/status/1120482090708078592 Original Design]|desc=The original design was published on April 22, 2019, on the social media platform 'X'.|img=[[File:Original design 1.png|140px|right]]}}
+
+[[Category:Contibutor]]
+[[Category:Tributes]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Greatsword]]
+[[Category:Unobtainable]]
+[[Category:Contributor Weapon]]
+[[Category:2HSword]]
+[[Category:Items]]

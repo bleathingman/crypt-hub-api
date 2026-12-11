@@ -1,0 +1,56 @@
+{{Mob infobox
+|name = Sa'jun the Centurian Chieftain
+|image = <gallery>
+f5boss.png | In-game
+Oldcenturian.png | SBO
+</gallery>
+|type = Boss
+|found = *[[Desolate Dunes]]
+*[[Sajun's Palace]]
+|respawn time = 1m 30s
+|hp = 125,000
+|dmg = 750
+|exp = 1088
+|vel = 900 - 1125
+|drops = * [[Sand Aerosol]] [[File:Sand Aerosol.png|20x20px]]
+* [[Voltbrand]] [[File:Voltbrand.png|20x20px]]
+* [[Lightning Hammer]] [[File:Lightning Hammer.png|20x20px]]
+* [[Flame Hammer]] [[File:Flame Hammer.png|20x20px]]
+* [[Solar Flare]] [[File:Solar Flare.png|20x20px]]
+* [[Necromancer's Plate]] [[File:Necromancer's Plate.png|20x20px]]
+* [[Sunscorched]] [[File:Sunscorched.png|20x20px]]
+* [[Sa'jun's Helmet]] [[File:Sa'jun's Helmet.png|20x20px]]
+* [[Wooden Bulwark Shield]] [[File:Wooden Bulwark Shield.png|20x20px]]
+|description = A centaur. Prominently taller than the rest of the centaurs. He wields two hammers. Unlike the Defenders, his eyes are glowing red.
+}}
+
+==Overview==
+'''Sa'jun the Centurian Chieftain '''is the main boss of the [[Desolate Dunes]]. He has 4 health bars with a total of 125,000 health. 
+
+He has a chance to drop [[Wooden Bulwark Shield]], [[Voltbrand]], [[Necromancer's Plate]], [[Solar Flare]], [[Sand Aerosol]], [[Sa'jun's Helmet]], [[Lightning Hammer]], [[Flame Hammer]], [[Sunscorched]]. Additionally, defeating him grants access to [[Helmfirth]] and the [[Entoloma Gloomlands]].
+
+
+==Trivia==  
+*As of '''Version 154''', damage to this boss is limited to a maximum of 4,550 damage per hit.
+**In an unknown time, this was changed to be limited to a maximum of 8,750 damage per hit.
+**As of '''Version 179,''' it has been lowered to be limited to a maximum of 5,000 damage per hit
+*'''Sa'jun the Centurian Chieftain''' is a recreation of the Floor 5 boss from ''Swordburst Online'', the ''Centurian King''. In the change, they had their weapon changed from an axe to dual hammers.
+*It is the first boss mob to have 4 health bars.
+*He is one of the fastest mobs in the game, along with [[Irath the Lion]], [[Grim the Overseer]], and [[Ra, the Enlightener]].
+*This boss is based on a mythological creature called the Centaur, hence the Centurian Chieftain title in its name.
+**For some reason, their title is ''Centurian'' and not ''Cent'''a'''urian'', potentially being a typo.
+*'''Sa'jun the Centurian Chieftain''' currently has the most drops out of any singular enemy in the game. This was surpassed by the [[Egg Mimic]], however, it no longer exists in the game.
+*'''Sa'jun''' is one of several enemies to drop its own weapon, the others being the [[Gargoyle Reaper]], [[Rahjin the Thief King]], the [[Ruined Kobold Lord]], [[Shady Villager|Shady Villagers]], [[Da, the Demeanor]], [[Za, the Eldest]] and [[Egnor, the Undead King]].
+*This boss has the longest name of any boss in the game, counting at 26 characters. The second is [[Saurus, the All-Seeing]], counting at 22 characters.
+**While this record is technically beaten by [[Sa'jun (Catacombs)|Sa'Jeff the Centurian Chieftain]], the name is only mentioned on the [https://www.roblox.com/badges/2124449998/Defetead-Sajeff badge] and not in-game.
+** Counting all mobs, however, the longest name is [[Bulswick, the Elkwood Behemoth]], with exactly 30 characters.
+
+*In SBO, this boss let out horse noises upon being hit with a weapon. 
+** Also, the boss had far less health (3,600 less, with the [[Fire Scorpion]] having 5,600, and the '''Chieftan''' having 2000.) than the '''Fire Scorpion'''. This was compensated for with enough minions to count for his lowered hp.
+***The amount of minions was lower than it is in SB2, however, the room was smaller and their health was immense at the time, meaning a lone player would stand no chance.
+
+[[Category:F5]]
+[[Category:Boss]]
+[[Category:Dungeon]]
+[[Category:Mobs]]
+[[Category:Desolate Dunes]]

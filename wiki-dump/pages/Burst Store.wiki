@@ -1,0 +1,183 @@
+== Overview ==
+The [[Burst Store]] is a shop that is accessible by entering your inventory and finding a tab near the top section of your inventory space on the 5th tab. When you click on the tab, you'll be led to another page revealing items, auras, and other options such as [[Animation Packs|animation packs]] being sold for Robux.
+
+For [[Auras]], once you bought the amount of ROBUX for the chest, there will a '''Stop rolling''' option that skips to whatever aura it lands on, and you will receive that aura. But if you choose to leave the tab, you instantly receive a random aura. Closing the menu with the X at the top right before an aura is granted will result in it not being given, however.
+
+== Trivia ==
+* There was an event on Christmas for the [[Burst Store]] where they sold [[Festive Gifts]] for Robux until the end of Christmas 2017 at 11:59 PM EST. This included the [[Festive Cape]] and the [[Festive Scarf]].
+* All items bought in the [[Burst Store]] can be traded, with the exception of the Early Access chest's auras and the animation packs.
+* Out of all accessories, [[Crimson Wings]] and [[Lapis Wings]] are the largest in terms of size.
+'''''The following content lists the things being sold at the store:'''''
+
+<h3 style="padding:6px; text-align:center; -moz-border-radius:8px; background-color: rgba(40, 53, 137, 1.5); "><center>'''Store'''</center></h3>
+<tabber>
+|-| Currently In-Store=
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;" border="0"
+{{Store|name=[[Bundles|Twin Tail Star Bundle]]|icon=Bred.png|cost=3,500|color=#0277bd}}
+{{Store|name=[[Bundles|The Maow Bundle]]|icon=Mini Maxwell.png|cost=2,000|color=#0277bd}}
+{{Store|name=[[Bundles|Blessing Booster]]|icon=Catalyst Runes.png|cost=600|color=#0277bd}}
+{{Store|name=[[Bundles|Wave Defense Booster]]|icon=Elite Waves Key.png|cost=500|color=#0277bd}}
+|-
+{{Store|name=[[Celestial Armament Aura Chest]]|icon=Celestial Armament Aura Chest.png|cost=400|color=#0277bd}}
+{{Store|name=[[Astral Convergence Body Aura Chest]]|icon=Astral Convergence Body Aura Chest.png|cost=400|color=#0277bd}}
+{{Store|name=[[Shadow Flare Body Aura]]|icon=Shadow Flare Body Aura.png|cost=400|color=#0277bd}}
+{{Store|name=[[Imploding Void Body Aura]]|icon=Imploding Void Body Aura.png|cost=400|color=#0277bd}}
+{{Store|name=[[Fruit Salads Aura Chest]]|icon=Fruit Salads Aura Chest.png|cost=350|color=#0277bd}}
+{{Store|name=[[Chrono Abyss Aura Chest]]|icon=Chrono abyss aura chest.webp|cost=300|color=#0277bd}}
+|-
+{{Store|name=[[Molten Body Aura Chest]]|icon=Molten body aura chest.webp|cost=400|color=#0277bd}}
+{{Store|name=[[Celestial Body Aura]]|icon=Celestial Body Aura Chest.webp|cost=400|color=#0277bd}}
+{{Store|name=[[Easter Blessing's Aura Chest]]|icon=Easter Blessing's Aura Chest.webp|cost=350|color=#0277bd}}
+{{Store|name=[[Bunny Pals]]|icon=Bunny Pals Icon.png|cost=600|color=#0277bd}}
+{{Store|name=[[Prismatic Fate Aura Chest]]|icon=Prismatic Fate Chest.webp|cost=400|color=#0277bd}}
+{{Store|name=[[SweetHeart Aura Chest]]|icon=SweetHeart Aura Chest.png|cost=450|color=#0277bd}}
+|-
+{{Store|name=[[Charming Shot Body Auras]]|icon=Charming Shot Body Auras.webp|cost=350|color=#0277bd}}
+{{Store|name=[[Winter's Symphony Aura Chest]]|icon=Winter's Symphony Aura Chest.png|cost=400|color=#0277bd}}
+{{Store|name=[[Kitsune Pals]]|icon=Kitsune Pals.png|cost=600|color=#0277bd}}
+{{Store|name=[[Winter Event v1 Body Aura Chest]]|icon=Winter Event v1 Body Aura Chest.png|cost=400|color=#0277bd}}
+{{Store|name=[[Frosted Wonders Aura Chest]]|icon=Frosted Wonders Aura Chest.png|cost=400|color=#0277bd}}
+{{Store|name=[[Animation Packs|Reaper Animation Pack]]|icon=Reaper Animation Pack.Ingame.png|cost=700|color=#0277bd}}
+|-
+{{Store|name=[[Heaven Sent Body Aura Chest]]|icon=Heaven Sent BodyAura.png|cost=350|color=#0277bd}}
+{{Store|name=[[Hellbound Body Aura Chest]]|icon=Hellbound Body Aura.png|cost=450|color=#0277bd}}
+{{Store|name=[[Fish Pals]]|icon=Fish Pals.png|cost=600|color=#0277bd}}
+{{Store|name=[[Deep Dive Aura Chest]]|icon=Deep Dive Aura Chest.png|cost=350|color=#0277bd}}
+{{Store|name=[[Submerged Secrets Body Aura Chest]]|icon=Submerged Secrets Body Aura Chest.png|cost=450|color=#0277bd}}
+{{Store|name=[[Contributor Plushies]]|icon=Contributor Plushies ICON.png|cost=600|color=#0277bd}}
+|-
+{{Store|name=[[Mythic Essense Body Aura Chest]]|icon=Mythic Essense BA Chest.png|cost=450|color=#0277bd}}
+{{Store|name=[[Eternal Tranquility Chest]]|icon=Eternal Tranquility Chest.png|cost=600|color=#0277bd}}
+{{Store|name=[[Colliding Polarities Aura Chest]]|icon=Colliding Polarities Chest.png|cost=350|color=#0277bd}}
+{{Store|name=[[Radiant Resonance Body Chest]]|icon=RadiantResonanceChest.webp|cost=300|color=#0277bd}}
+{{Store|name=[[Ethereal Fantasy Chest]]|icon=Ethereal Fantasy Chest.png|cost=350|color=#0277bd}}
+{{Store|name=[[Scenic Harmony Body Aura Chest]]|icon=Scenic Harmony Body Aura Chest.png|cost=600|color=#0277bd}}
+|-
+{{Store|name=[[Animation Packs|Swiftstrike Animation Pack]]|icon=Swiftstrike Animation Pack.png|cost=300|color=#0277bd}}
+{{Store|name=[[Animation Packs|Swiss Sabre Animation Pack]]|icon=Swiss Sabre Animation Pack Icon 150.png|cost=300|color=#0277bd}}
+{{Store|name=[[Shiny Yellow Cape]]|icon=Shiny Yellow Cape.png|cost=400|color=#0277bd}}
+{{Store|name=[[Phantom Cape]]|icon=Phantom Cape.png|cost=250|color=#0277bd}}
+{{Store|name=[[Crimson Field Cape]]|icon=Crimson Field Cape.png|cost=400|color=#0277bd}}
+{{Store|name=[[Animation Packs|Ninja Animation Packs]]|icon=Ninja.png|cost=300|color=#0277bd}}
+|-
+{{Store|name=[[Animation Packs|Vigilante Animation Packs]]|icon=Vigilante.png|cost=330|color=#0277bd}}
+{{Store|name=[[Resurrection Crystal]]|icon=Resurrection Crystal.png|cost=10|color=#0277bd}}
+{{Store|name=[[Resurrection Crystal|3 Resurrection Crystals]]|icon=Resurrection Crystal.png|cost=30|color=#0277bd}}
+{{Store|name=[[Sleepy]]|icon=Sleepy.png|cost=50|color=#0277bd}}
+{{Store|name=[[Headband]]|icon=Headband.png|cost=100|color=#0277bd}}
+{{Store|name=[[Halo]]|icon=Halo.png|cost=400|color=#0277bd}}
+|-
+{{Store|name=[[Sheathed Dagger]]|icon=Sheathed Dagger.png|cost=125|color=#0277bd}}
+{{Store|name=[[Bunny Mask]]|icon=Bunny Mask.png|cost=125|color=#0277bd}}
+{{Store|name=[[Animation Packs|Noble Animation Packs]]|icon=Noble.png|cost=150|color=#0277bd}}
+{{Store|name=[[Blue Cat Ears]]|icon=Blue Cat Ears.png|cost=199|color=#0277bd}}
+{{Store|name=[[Orange Foxtail]]|icon=Orange Foxtail.png|cost=200|color=#0277bd}}
+{{Store|name=[[Black Scarf]]|icon=Black Scarf.png|cost=200|color=#0277bd}}
+|-
+{{Store|name=[[Rainy Day]]|icon=Rainy Day.png|cost=200|color=#0277bd}}
+{{Store|name=[[Purple Scarf]]|icon=Purple Scarf.png|cost=200|color=#0277bd}}
+{{Store|name=[[Priest Cloak]]|icon=Priest Cloak.png|cost=250|color=#0277bd}}
+{{Store|name=[[Sheathed Shortsword]]|icon=Sheathed Shortsword.png|cost=250|color=#0277bd}}
+{{Store|name=[[Ember]]|icon=Ember.png|cost=250|color=#0277bd}}
+{{Store|name=[[Animation Packs|Berserker Animation Packs]]|icon=Berserker.png|cost=300|color=#0277bd}}
+|-
+{{Store|name=[[Red Fiery Scarf]]|icon=Red Fiery Scarf.png|cost=300|color=#0277bd}}
+{{Store|name=[[Velvet Cloak]]|icon=Velvet Cloak.png|cost=350|color=#0277bd}}
+{{Store|name=[[Legendary Foxtail]]|icon=Legendary Foxtail.png|cost=399|color=#0277bd}}
+{{Store|name=[[Cloak of Night]]|icon=Cloak of Night.png|cost=399|color=#0277bd}}
+{{Store|name=[[Blue Burst Aura]]|icon=Blue Burst Aura.png|cost=400|color=#0277bd}}
+{{Store|name=[[Orange Burst Aura]]|icon=Orange Burst Aura.png|cost=400|color=#0277bd}}
+|}
+
+|-| Off-Sales=
+<mark>This is currently no longer for sale</mark>
+<h3 style="padding:6px; text-align:center; -moz-border-radius:8px; background-color: rgba(183, 28, 28, 1.5); "><center>'''Old Store'''</center></h3>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;" border="0"
+{{Store|name=[[April Fools Aura Chest|April Fools Chest]]|icon=April Fools Chest.webp|cost=250|color=#d32f2f}}
+{{Store|name=[[Gracious Domain Chest]]|icon=Gracious Domain Chest.png|cost=400|color=#d32f2f}}
+{{Store|name=[[Elemental Aura Chest]]|icon=ElementalAuraChest.png|cost=400|color=#d32f2f}}
+{{Store|name=[[Echoes of Elegy Aura Chest]]|icon=Echoes of Elegy Aura Chest.png|cost=600|color=#d32f2f}}
+{{Store|name=[[Twilight Meadows Aura Chest]]|icon=Twilight Meadows Aura Chest.png|cost=150|color=#d32f2f}}
+|-
+{{Store|name=[[Astral Spectra Aura Chest]]|icon=Astral Spectra Aura Chest.png|cost=150|color=#d32f2f}}
+{{Store|name=[[Daring Emotions Aura Chest]]|icon=DaringEmotionsChest.webp|cost=350|color=#d32f2f}}
+{{Store|name=[[Holly Nightshade Chest]]|icon=HollyNightshade.png|cost=400|color=#d32f2f}}
+{{Store|name=[[Spring Paws Body Aura Chest]]|icon=Spring Paws Body Aura Chest.png|cost=400|color=#d32f2f}}
+{{Store|name=[[Bunny Bloom Body Aura Chest]]|icon=Bunny Bloom Body Aura Chest.png|cost=300|color=#d32f2f}}
+{{Store|name=[[Idol Star Bundle]]|icon=Idol Star Bundle.webp|cost=2999|color=#d32f2f}}
+|-
+{{Store|name=[[Game Passes|Extra Dungeon Drop]]|icon=ExtraDungeonDrop.png|cost=Varies|color=#d32f2f}}
+{{Store|name=[[Crimson Bundle]]|icon=Crimson's Judgement.png|cost=2,500|color=#d32f2f}}
+{{Store|name=[[Dragon Pals]]|icon=Dragon Pals Icon.png|cost=500|color=#d32f2f}}
+{{Store|name=[[Community Chest C]]|icon=Community Aura Chest C.png|cost=300|color=#d32f2f}}
+{{Store|name=[[Elysian Authorities Chest]]|icon=ElysianAuthoritiesChest.png|cost=300|color=#d32f2f}}
+{{Store|name=[[Frosty Bundle]]|icon=Frosty Bundle.png|cost=1,200|color=#d32f2f}}
+|-
+{{Store|name=[[Witch's Taboo Chest]]|icon=Witch'sTabooChest.png|cost=300|color=#d32f2f}}
+{{Store|name=[[Polarized Chest]]|icon=Polarized Chest.png|cost=325|color=#d32f2f}}
+{{Store|name=[[Chaotic Convergence Chest]]|icon=ChaoticConvergenceChest.png|cost=200|color=#d32f2f}}
+{{Store|name=[[Tropic Chest]]|icon=Tropic Chest.png|cost=400|color=#d32f2f}}
+{{Store|name=[[Starry Waves Chest]]|icon=Starry Waves Chest.png|cost=400|color=#d32f2f}}
+{{Store|name=[[Void Chest]]|icon=Void Chest Icon.png|cost=300|color=#d32f2f}}
+|-
+{{Store|name=[[Celestial Body Aura Chest]]|icon=CelestiaBodyAuraChest.png|cost=300|color=#d32f2f}}
+{{Store|name=[[Geo Chest]]|icon="No Icon".png|cost=300|color=#d32f2f}}
+{{Store|name=[[Hostile World Aura Chest]]|icon=HostileWorldChest.png|cost=180|color=#d32f2f}}
+{{Store|name=[[Astral Fury Aura Chest]]|icon="No Icon".png|cost=450|color=#d32f2f}}
+{{Store|name=[[Sprite Chest]]|icon=SpriteChest.png|cost=400|color=#d32f2f}}
+{{Store|name=[[Bamboozle Chest]]|icon=BamboozleChestIcon.png|cost=250|color=#d32f2f}}
+|-
+{{Store|name=[[Lapis Wings]]|icon=Lapis Wings.png|cost=300|color=#d32f2f}}
+{{Store|name=[[Sky Garden Aura Chest]]|icon=SkyGardenChest.png|cost=230|color=#d32f2f}}
+{{Store|name=[[Body Aura Chest]]|icon=BodyAuraChest.png|cost=350|color=#d32f2f}}
+{{Store|name=[[Community Chest B]]|icon=Community Chest B Icon.png|cost=365|color=#d32f2f}}
+{{Store|name=[[Community Chest A]]|icon=Community Chest A Icon.png|cost=365|color=#d32f2f}}
+{{Store|name=[[Bamboozle II Chest]]|icon=BamboozleIIChestIcon.png|cost=450|color=#d32f2f}}
+|-
+{{Store|name=[[Crimson Wings]]|icon=Crimson Wings.png|cost=499|color=#d32f2f}}
+{{Store|name=[[Sakura Blossoms Chest]]|icon=Sakura Blossoms Chest.png|cost=400|color=#d32f2f}}
+{{Store|name=[[Frozen Wonders Chest]]|icon=Frozen Wonders Chest.png|cost=250|color=#d32f2f}}
+{{Store|name=[[Eternal Love Chest]]|icon=Eternal Love Chest.png|cost=250|color=#d32f2f}}
+{{Store|name=[[Love Rush Body Aura]]|icon=Love Rush Body Aura..png|cost=300|color=#d32f2f}}
+{{Store|name=[[Virtual Love Body Aura]]|icon=Virtual Love Body Aura.png|cost=300|color=#d32f2f}}
+|-
+{{Store|name=[[Vibrant Affection Body Aura]]|icon=Vibrant Affection Body Aura.png|cost=300|color=#d32f2f}}
+{{Store|name=[[Holiday Treasures Aura Chest]]|icon=Holiday Treasures Aura Chest.png|cost=300|color=#d32f2f}}
+{{Store|name=[[Hellscape Body Aura]]|icon=Hellscape Body Aura.png|cost=400|color=#d32f2f}}
+{{Store|name=[[Scarlet Death Body Aura]]|icon=Scarlet Death Body Aura.png|cost=400|color=#d32f2f}}
+{{Store|name=[[Crow's Madness Body Aura]]|icon=Crow's Madness Body Aura.png|cost=350|color=#d32f2f}}
+{{Store|name=[[Phantasmatic Violet Body Aura]]|icon=Phantasmatic Violet Body Aura..png|cost=350|color=#d32f2f}}
+|-
+{{Store|name=[[Cursed Specters Aura Chest]]|icon=CursedSpectersAuraChest.png|cost=250|color=#d32f2f}}
+{{Store|name=[[Sinister Aura Chest]]|icon=SinisterAuraChest.png|cost=400|color=#d32f2f}}
+{{Store|name=[[Summer Y2 Chest]]|icon=Summer Y2 Chest.png|cost=325|color=#d32f2f}}
+{{Store|name=[[Dark Energy Body Aura]]|icon=Dark Energy Body Aura.png|cost=400|color=#d32f2f}}
+{{Store|name=[[Sweetened Body Aura]]|icon=Sweetened Body Aura.png|cost=400|color=#d32f2f}}
+{{Store|name=[[Hallowing Body Aura]]|icon=Hallowing Body Aura.png|cost=400|color=#d32f2f}}
+|-
+{{Store|name=[[Ghostly Body Aura]]|icon=Ghostly Body Aura.png|cost=400|color=#d32f2f}}
+{{Store|name=[[Lost Arts Body Aura Chest]]|icon=Lost Arts Body Aura Chest.png|cost=325|color=#d32f2f}}
+{{Store|name=[[Spring Season Chest]]|icon=Spring Season Chest.png|cost=325|color=#d32f2f}}
+{{Store|name=[[Slumber Chest]]|icon=Chest Zzz.png|cost=324|color=#d32f2f}}
+{{Store|name=[[Rosemary Chest]]|icon=RosemaryChest.webp|cost=275|color=#d32f2f}}
+{{Store|name=[[Frost Chest]]|icon=FrostChest.png|cost=250|color=#d32f2f}}
+|-
+{{Store|name=[[Spooky Chest]]|icon=Spooky Chest.png|cost=325|color=#d32f2f}}
+{{Store|name=[[Summer Chest]]|icon=Summer Chest.png|cost=300|color=#d32f2f}}
+{{Store|name=[[Heart Chest]]|icon=♥️ Chest Icon.png|cost=320|color=#d32f2f}}
+{{Store|name=[[Winter Season Aura Chest]]|icon=WinterSeasonChest.png|cost=220|color=#d32f2f}}
+{{Store|name=[[Fall Season Chest]]|icon=FallSeasonChest.png|cost=220|color=#d32f2f}}
+{{Store|name=[[Release Celebration Aura Chest]]|icon=ReleaseCelebrationChest.png|cost=250|color=#d32f2f}}
+|-
+{{Store|name=[[Early Access Aura Chest]]|icon=EarlyAccessChest.png|cost=220|color=#d32f2f}}
+{{Store|name=[[Halo Body Aura Chest]]|icon=Halobodyaurachest.png|cost=250|color=#d32f2f}}
+{{Store|name=[[Sparkle Body Aura Chest]]|icon=Sparklebodyaurachest.png|cost=300|color=#d32f2f}}
+{{Store|name=[[Upgrade Protection Scroll]]|icon=Upgrade Protection Scroll.png|cost=50|color=#d32f2f}}
+{{Store|name=[[Festive Gifts|Big Festive Gift]]|icon=Big Festive Gift.png|cost=750|color=#d32f2f}}
+{{Store|name=[[Festive Gifts|Small Festive Gift]]|icon=Small Festive Gift.png|cost=500|color=#d32f2f}}
+|}
+</tabber>
+
+[[Category:Burst Store]]
+[[Category:Information]]
+[[Category:Robux]]

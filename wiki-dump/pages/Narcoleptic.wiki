@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Narcoleptic.png | Icon
+NarcolepticIngameIcon.png | In-game
+</gallery>
+| type = Katana
+| level = 210
+| rarity = Uncommon
+| crit = 15%
+| dmg = Clean: 3,989
+Max: 5,584
+| obtain = [[Scav]]
+| description =???
+|cost=None|abilities=* +4% Health Regeneration
+* +3% Stamina Regeneration}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#2BAA44">Uncommon</span> level 210 katana, dropped by [[Scav]] in [[Sector-235]]. It has a 15% critical chance and does 3,989 damage. When [[Upgrading|upgraded]] to +10, it does 5,584 damage.  In addition, it grants the user a +4% health regeneration and +3% stamina buff.
+
+The drop rate for this item is 2%.
+
+[[Category:Uncommon]]
+[[Category:Katana]]
+[[Category:Level 210]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Weapons]]

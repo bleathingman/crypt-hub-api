@@ -1,0 +1,44 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Astral Annihilator.png | Icon
+Astral Annihilator in game.jpeg | In-Game
+</gallery>
+| type = Limited Merchant <small>(Longsword)</small>
+| level = 150
+| rarity = Legendary
+| crit = 12%
+| dmg = Clean: 2,250
+Max: 4,500
+| obtain =*<s>[[Arcadia Exclusive Shop]]</s>
+*[[Helmfirth Exclusive Shop]]
+| description = TBA
+|cost=[[File:ShopVelIcon.png|20px]] 1,150,000|abilities=* +5% Health Regeneration
+* +5% Stamina Regeneration}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 150 Longsword, purchasable for 1,150,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 12% critical chance and does 2,250 damage. When [[Upgrading|upgraded]] to +20, it does 4,500 damage. In addition, it grants the user a +5% health regeneration buff and +5% stamina regeneration buff.
+
+==Trivia==
+
+* This weapon was removed from the [[Arcadia Exclusive Shop|Arcadia Exlusive Shop]] on '''July 14th, 2024'''.
+** '''Astral ANnihilator''' returned on '''June 13th, 2025''', in the '''Helmfirth Exlcusive Shop''' with a price increase from 1,000,000 '''vel''' to 1,150,000 '''vel'''.
+*** Every other item from the first iteration of the '''Arcadia Exclusive Shop''' came back on the same day, all with a price increase of 15% from when it first released.
+
+{{OriginalExternalCredits|creator=[https://www.deviantart.com/albinosdoll AlbinosDoll]|source=[https://www.deviantart.com/albinosdoll/art/15-Paypal-Auction-closed-903791680 Original Design]|desc=The creator of this weapon is AlbinosDoll, and it was acquired by Alphaleader.|img=[[File:Original design 11.png|200x140px|right]]}}
+
+[[Category:Legendary]]
+[[Category:1HSword]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Longsword]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Level 150]]
+[[Category:Helmfirth]]
+[[Category:Arcadia]]
+[[Category:Limited Merchant]]
+[[Category:Items]]

@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Primordial Nightmare (Sealed).png | Icon
+PMNR.png | In-game
+</gallery>|type=Greatsword|rarity=Legendary|level=150|dmg=Damage based on level.
++60 per level|crit=10%|abilities=
+*+15% Stamina Regeneration
+*+15% Health Regeneration|cost=None|obtain=[[Crystal Forge]]|description=}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 150 '''Greatsword''', crafted in the [[Crystal Forge]] in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. It has a 10% critical chance and does damage based on the player's level. In addition, it grants the user a +15% health and stamina regeneration buff.
+
+To craft, it requires:
+
+*X175 [[Spooky Craft Items|Cursed Energy]] [[File:Cursed Energy.png|20x20px]]
+*X8 [[Spooky Craft Items|Nightmare Fuel]] [[File:Nightmare Fuel.png|20x20px]]
+*X200 [[Spooky Craft Items|Cursed Bone]] [[File:Cursed Bone.png|20x20px]]
+*X350 [[Candies|Crawling Spider Candy]] [[File:Crawling Spider Candy.png|20x20px]]
+*X350 [[Candies|Dreaded Skull Candy]] [[File:Dreaded Skull Candy.png|20x20px]]
+*X350 [[Candies|Ghastly Ghost Candy]] [[File:Ghastly Ghost Candy.png|20x20px]]
+*X350[[Candies|Spooky Eye Candy]] [[File:Spooky Eye Candy.png|20x20px]]
+
+==Trivia==
+
+* This item is used in the crafting of [[Primordial Nightmare]]
+
+[[Category:Rapier]]
+[[Category:Legendary]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Crystal Forge]]
+[[Category:Item]]
+[[Category:Spooky Hollow]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Level 400]]
+[[Category:Untradable]]
+[[Category:Damage Scaling]]

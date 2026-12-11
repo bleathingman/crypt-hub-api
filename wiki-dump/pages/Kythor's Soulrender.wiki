@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Kythor's Soulrender.png | Icon
+Image-52.png| In-game
+</gallery>
+|type= SBO (Limited Greatsword)
+|rarity=Uncommon
+|level=120
+|dmg=Clean: 1,616
+Max: 2,262
+|crit=4%
+|abilities=*+6% Health Regeneration
+*+6% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 4,000,000
+|obtain=[[Helmfirth Exclusive Shop]]|description=TBA}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#2BAA44">Uncommon</span> level 120 Greatsword, purchasable for 4,000,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a 4% critical chance and does 1,616 damage. When [[Upgrading|upgraded]] to +10, it does  2,262 damage. In addition, it grants the user a +6% health regeneration buff and +6% stamina regeneration buff.
+<br style="clear:both;" />
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''August 17th, 2024'''.
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Level 150]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

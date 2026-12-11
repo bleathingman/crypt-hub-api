@@ -1,0 +1,45 @@
+{{ItemID}}
+
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Obsidian Titan.png | Icon
+Obsidian Titan Front.png | In-game (Front)
+Obsidian Titan Back.png | In-game (Back)
+Obsidian Titan Side.png | In-game (Side)
+</gallery>
+|type = Rekindled Exclusive (Armor)
+|rarity = Tribute
+|level = 425
+|def = Clean: 669,645
+Max: 937,503
+|obtain = [[Rekindled Unborn]]
+|abilities=
+* +45% Health Regeneration
+* +45% Stamina Regeneration
+|desc=|cost=None}}
+
+==Overview==
+
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 425 armor, dropped by [[Rekindled Unborn]] in [[Undershroud]].  At base, it provides the player with 669,645 defense, and when [[Upgrading|upgraded]] to +20, it provides the player with 937,503 defense. In addition, it grants the user +45% health and +45% stamina regeneration.
+
+The drop rate of this item is '''0.003%''' (1/33,333).
+==Trivia==
+* This item was added to [[Rekindled Unborn]]'s drop pool on '''February 25th, 2025.'''
+* '''Obsidian Titan''' is a menacing, undeniably strong-for-its-level armor, out-performing any armor similar to it's level. It's the '''second strongest''' armor in the game (As of '''October 20th, 2025'''), only being outclassed by the only armor that exceeds 1 million defense, [[Bloodsail Marauder]].
+* '''Obsidian Titan''' is a '''reskin''' of [[Abyss Sentinel]].
+** Note that only the chestplate and legging portions of the armor is the same between the two, the only difference being the design of the front and back of the arms (most likely to make '''Obsidian''' look more distinct other than just a simple recolor). The sides of the arms do however remain identical to [[Abyss Sentinel|Abyss]]' design.
+*** The icon used to be inaccurate due to these distinct changes, showing the same pattern/design of [[Abyss Sentinel|Abyss]] instead of how it looks in-game, but now displays the correct design as of '''June 15th, 2025'''.
+*If you were to combine this armor with 2 [[Chaos Bringer|Chaos Bringers]], you would have a combined mind-blowing '''1,337,503 defense.'''
+**Without accounting for any means of regeneration, you would be able to tank '''five''' of [[Azeis, Spirit of the Blossom]]'s attacks before being struck down the sixth.
+*This armor was changed to level 425 on the 10th of October, 2025.
+
+[[Category:Level 400]]
+[[Category:Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Armor]]
+[[Category:Tribute]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]

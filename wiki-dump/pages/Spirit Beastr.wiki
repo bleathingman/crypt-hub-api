@@ -1,0 +1,33 @@
+{{unavailable|type=Mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = SpiritBeastr.2.png 
+|found = 
+*[[Eternal Domain Dungeon]]
+|hp = 22 Hits (base)
+|exp = 4%
+|vel = 500-750
+|type=Event Mob
+|dmg=0% (Normal Hit)|description=}}
+==Overview==
+'''{{PAGENAME}}''' is one of mini-bosses of [[Eternal Domain Dungeon]]. When defeated, it grants the player with 4% Experience and 500-750 Vel.
+
+==Trivia==
+*
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Skills
+! style="text-align:center;" |Description
+|-
+|<span style="color:#ffca28">???</span>
+[[File:SpiritBeastrAttack.gif|200px]]
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> 8-9s
+*<span style="color:#ffca28">Damage:</span> 9%
+*<span style="color:#ffca28">Description:</span> The Spirit Beastr will spawn in big squares with protruding corners that end in smaller squares dealing damage to players.
+|}
+
+
+[[Category:Event Mob]]
+[[Category:Event]]
+[[Category:Mobs]]

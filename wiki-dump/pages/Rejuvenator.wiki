@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Rejuvenator.png | Icon
+Rejuscytheyesphaseroom.png | In-game (Current Animation)
+Rejuvenator ingame.png | In-game (Old)
+</gallery>
+| type = Scythe
+| level = 230
+| rarity = Rare
+| crit = 18%
+| dmg = Clean: 4,763
+Max: 7,620
+| obtain =[[Bat]]
+| description =
+|cost=None
+|abilities=*+4% Stamina Regeneration 
+*+8% Health Regeneration}}
+== Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 230 scythe, dropped by [[Bat|Bats]] in [[Sector-235]]. It has an 18% critical chance and does 4,763 damage. When [[Upgrading|upgraded]] to +15, it does 7,620 damage.
+
+This is used in crafting [[Dark Null]]. [[File:Dark Null.png|25x25px]]
+
+The drop rate for this item is 1%.
+
+==Trivia==
+* For a period of time this item was dropped by the [[Suspended Unborn]]. It had a drop chance of 0.1% like a <span style="color:#970DAA">legendary</span> item, despite its <span style="color:#117CAE">rare</span> rarity.
+** It had the same drop rate as the old [[Trinity]] before it was changed during 2022.
+* This scythe was likely the basis for [[Violet Shadowreap]]'s model. The two scythes are very similar in appearance, with the key differences being their color schemes and the shapes of their blades.
+
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Rare]]
+[[Category:Level 230]]
+[[Category:Scythe]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Regeneration]]
+[[Category:2HSword]]
+[[Category:Items]]
+[[Category:Weapons]]

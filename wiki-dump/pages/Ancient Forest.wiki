@@ -1,0 +1,55 @@
+{{Location infobox
+|image = 
+<gallery>
+Ancient Forest.png
+</gallery>
+|theme = F2
+|floor = [[Redveil Grove|2]]
+|level = 18 - 24
+|type = Inhabited
+|inhabitants = *[[Leaf Beetle]]
+*[[Leaf Ogre]]
+*[[Leafray]]}}
+==Overview==
+The '''Ancient Forest''' are an area in [[Redveil Grove]],inhabited by [[Leaf Beetle|Leaf Beetles]], [[Leaf Ogre|Leaf Ogres]] and [[Leafray]]s.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #671b0e" | Enemy
+! style="text-align:center; background-color: #671b0e" | Respawn Time
+! style="text-align:center; background-color: #671b0e" | Health
+! style="text-align:center; background-color: #671b0e" | Exp
+! style="text-align:center; background-color: #671b0e" | Damage
+! class="unsortable" style="text-align:center; background-color: #671b0e" | Vel
+! class="unsortable" style="text-align:center; background-color: #671b0e" | Drops
+|-
+|[[Leaf Beetle]]
+|30s
+|600
+|34
+|75 
+|10 - 25
+|{{ItemIcon|Noir Sunset}}
+|-
+|[[Leaf Ogre]]
+|30s
+|625
+|34
+|90 
+|10 - 25
+|{{ItemIcon|Gem Blade}}
+|-
+|[[Leafray]]
+|30s
+|750
+|50
+|115 
+|20 - 25
+|{{ItemIcon|Estranged Blade}} 
+|}
+
+[[Category:F2]]
+[[Category:Redveil Grove]]
+[[Category:Locations]]
+[[Category:Level 18]]
+[[Category:Level 24]]

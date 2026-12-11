@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name=Rising North
+|image=<gallery>
+Rising North.png | Icon
+RisingNorthIngame.PNG | In-game
+</gallery>
+|type=Limited Katana
+|rarity=Rare
+|level=32
+|dmg=Clean: 294
+Max: 470
+|crit=15%
+|abilities=+1% Health Regeneration
++1% Stamina Regeneration
+|cost=No price found.
+|obtain=<s>[[Jolrock the Snow Protecter]]</s>
+|description=A katana with a red blade, a dragon head-like structure for the guard, and a smaller version of that structure for the pommel. While it may seem that the blade is made out of candy cane, the white edge of the blade is transparent and possibly made out of hydrothermic energy.}}
+== Overview ==
+'''Rising North''' is a <span style="color:#117CAE">Rare</span> level 32 katana that was dropped by [[Jolrock the Snow Protecter]] during the [[Winter Event 2022 (SB2 Event)|2022 Winter Event]]. It has a 15% crit chance and deals 294 damage. When [[Upgrading|upgraded]] to +15, it deals 470 damage; in addition, it grants the user a +1% regeneration buff in both health and stamina.
+
+The drop rate for this item was 1%.
+
+== Trivia ==
+*This sword grants the least regeneration of any item from the '''2022 Winter Event'''. This was likely to compensate for its long range.
+*Like the other Lvl 32 '''2022 Winter Event''' weapons, '''Rising North''' is weaker than [[Icebreaker]] despite having the same level.
+*This weapon appears to have a draconic style, similar to the [[Frost Dragon Scythe]].
+
+[[Category:Katana]]
+[[Category:Rare]]
+[[Category:Event Item]]
+[[Category:Items]]
+[[Category:Event]]
+[[Category:Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Level 32]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Boss Drop]]

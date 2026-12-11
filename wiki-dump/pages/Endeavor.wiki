@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item_infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Endeavor.png | Icon
+File:EndeavorIngame.jpg | In-game
+</gallery>
+| type = Spear
+| rarity = Uncommon
+| level = 32
+| dmg = Clean: 181
+Max: 253
+| crit = 21%
+| cost = No price found.
+| obtain = [[Ice Elemental]]
+| description=}}
+
+==Overview==
+Endeavor is an <span style="color:#2BAA44">Uncommon</span> level 32 spear, dropped by [[Ice Elemental]] in [[Avalanche Expanse]]. It has a 21% critical chance and deals 181 damage. When [[Upgrading|upgraded]] to +10, it deals 253 damage.
+
+The drop rate of this item is 2%.
+==Trivia==
+*This weapon may resemble the [https://en.wikipedia.org/wiki/Woldo Woldo].
+
+[[Category:Uncommon]]
+[[Category:Spear]]
+[[Category:Level 32]]
+[[Category:F3]]
+[[Category:Avalanche Expanse]]
+[[Category:Drop Item]]
+[[Category:Items]]
+[[Category:Weapons]]

@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Elkwood Behemoth.png | Icon
+Elkwood1.png | In-game
+</gallery>
+| type = Greatsword
+| level = 180
+| rarity = Rare
+| crit = 18%
+| dmg = Clean: 3,038
+Max: 4,860
+| obtain = <s>[[Bulswick, the Elkwood Behemoth]]</s>
+| abilities =
+* 3% Health Regeneration
+* 4% Stamina Regeneration
+| description =}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 180 greatsword, dropped by [[Bulswick, the Elkwood Behemoth]] in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. It has an 18% critical chance and does 3,038 damage. When [[Upgrading|upgraded]] to +10, it does 4,860 damage. In addition, it grants the user a +3% health regeneration buff and +4% stamina regeneration buff.
+
+The drop rate for this item is 1.5%.
+
+== Trivia ==
+
+* This is the first sword to be named after its drop source.
+**It is not however the first '''item''' to be named after its drop source, that honor going to [[Rahjin’s Shield]].
+**It also matches the color scheme of its drop source
+
+[[Category:Mini-Boss Drop]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Rare]]
+[[Category:Greatsword]]
+[[Category:Spooky Hollow]]
+[[Category:Stamina]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Health]]
+[[Category:Level 180]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Items]]

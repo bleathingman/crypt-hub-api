@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|type = Longsword
+|obtain = [[Angry Cactus]]
+|level = 46
+|image = <gallery>
+Golden Blade.png | Icon
+GoldenBlade.png | In-game
+</gallery>
+|rarity = Uncommon
+|crit = 12%
+|dmg = Clean: 362
+Max: 506
+|description = It has a bright yellow handle, with rings around it, and a long golden blade. The blade has red markings on it.|cost =}}
+
+== Overview ==
+'''Golden Blade''' is an <span style="color:#2BAA44">Uncommon</span> level 46 longsword, dropped from the [[Angry Cactus|Angry Cacti]] in [[Desolate Dunes]]. It has a 12% critical chance and deals 362 damage. When [[Upgrading|upgraded]] to +10, it does 506 damage.
+
+The drop rate for this item is 1%.
+
+==Trivia==
+*'''Golden Blade''' is one of the many returning swords from the game ''Swordburst Online,'' sharing the same name and model.
+* Despite being able to be used at a lower level, '''Golden Blade''' deals as much damage as [[Sandstone Rapier]].
+* Despite being an <span style="color:#2BAA44">Uncommon</span> item, it has the drop rate of a <span style="color:#117CAE">Rare</span> item.
+*Though the name implies that the blade itself is golden, it appears that only parts of the handle are actually made of gold.
+[[Category:Desolate Dunes]]
+[[Category:Drop Item]]
+[[Category:F5]]
+[[Category:Level 43]]
+[[Category:Longsword]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:1HSword]]

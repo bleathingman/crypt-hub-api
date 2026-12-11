@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Holy Excaliber.png | Icon
+Holy Excaliber Zerphs.png | In-game
+Holy Excaliber Helmfirth Zerphs.png | F6, F9, F10, & F11
+Static-assets-upload1210571430839622578.webp | SAO
+</gallery>
+|type= SAO (Limited Longsword)
+|rarity=Legendary
+|level=150
+|dmg=Clean: 2,250
+Max: 4,500 |crit=10%|abilities=*+8% Health Regeneration
+*+8% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 6,000,000
+|obtain=[[Helmfirth Exclusive Shop]]|description=TBA}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 150 longsword, purchasable for 1,000,000 Vel (days later 6,000,000 Vel) from the [[Helmfirth Exclusive Shop]]. It has a 10% critical chance and does 2,250 damage. When [[Upgrading|upgraded]] to +20, it does 4,500 damage. In addition, it grants the user a +8% health regeneration buff and +8% stamina regeneration buff.
+==Trivia==
+*A week after its release, the price of this item was raised from '''1,000,000''' to '''6,000,000'''.
+**The price swapped with [[Aquaburst]] due to pricing confusion.
+*This item was added to the [[Helmfirth Exclusive Shop]] on the '''August 17th, 2024'''.
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 150]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

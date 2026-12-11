@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name={{PAGENAME}}|type=Limited Merchant <small>(Rapier)</small>|rarity=Rare|level=180|dmg=Clean: 3,051
+Max: 4,881|crit=8%|abilities=* +5% Health Regeneration
+* +5% Stamina Regeneration|cost=[[File:ShopVelIcon.png|20px]] 26,000,000|obtain=[[Helmfirth Exclusive Shop]]|description=TBA|image=<gallery>
+Winter's Sting.png | Icon
+Winter's Sting in game.png | In-Game
+</gallery>}}
+
+==Overview==
+'''{{PAGENAME}}''' is a <span>Rare</span> level 180 Rapier, purchasable for 26,000,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 8% critical chance and does 3,051 damage. When [[Upgrading|upgraded]] to +15, it does 4,881 damage. In addition, it grants the user a +5% health regeneration buff and +5% stamina regeneration buff.
+<br style="clear:both;" />
+
+==Trivia==
+*This rapier is originally from Sword Art Online being Asuna's rapier Lambient Light
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''August 10th, 2024'''.
+
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/Reki_Kawahara Reki Kawahara]|source=[https://en.wikipedia.org/wiki/Sword_Art_Online Original Design]|desc=The sword is based on '''Asuna's''' weapon. Pierrot is responsible for the visual adaptation in the anime, while the concept and design of the sword come from the original work.|img=[[File:18 Weapon based on.png|260x380px|right]]}}
+
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Rare]]
+[[Category:Rapier]]
+[[Category:Level 180]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

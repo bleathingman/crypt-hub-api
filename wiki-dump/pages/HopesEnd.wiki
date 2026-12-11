@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+HopesEnd.png | Icon
+HopesEndING.png | In-game
+HopesENDTemp.png | Temp Obtain Icon
+HopesEnd Old.png | Icon (Old)
+HopesEnd Old in game.png | In-game (Old)
+</gallery>
+|type= Limited Greatsword
+|rarity=Legendary
+|level=300
+|dmg=Clean: 12,500
+Max: 25,000
+|crit=18%
+|abilities=*+22% Health Regeneration
+*+22% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 10,000,000
+|obtain=[[Frosty Fields]]
+|description=TBA}}
+
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 300 Greatsword, purchasable for 10,000,000 [[Vel]] from the [[Frosty Fields Exclusive Shop]]. It has an 18% critical chance and does 12,500 damage. When [[Upgrading|upgraded]] to +20, it does 25,000 damage. In addition, it grants the user a +22% health regeneration buff and +22% stamina regeneration buff.
+
+==Trivia==
+*The previous design of '''HopesEnd''' was very similar to [https://genshin-impact.fandom.com/wiki/Wolf%27s_Gravestone Wolf's Gravestone] from the game '''[https://en.wikipedia.org/wiki/Genshin_Impact Genshin Impact]''', which is why in order to avoid copyright issues, it was decided that it would be removed and replaced with a "temporary" model while a more fitting design for the sword is found.
+**As of the 2nd of April, 2025, it has not yet been remodeled.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Greatsword]]
+[[Category:Level 300]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Frosty Fields]]

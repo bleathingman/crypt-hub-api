@@ -1,0 +1,51 @@
+{{Location infobox
+|image = 
+<gallery>
+The Forge.png | Arcadia
+Helm Forge.png | Helmfirth
+Screenshot 2025-12-18 133647.png.png | Permafrost Purgatory
+The Forge Frosty Fields 2024.png | Frosty Fields 2024
+The Forge Spooky Hollow 2023.png | Spooky Hollow 2022
+</gallery>
+|theme = F1A
+|floor =
+*[[Arcadia]]
+*[[Helmfirth]]
+*[[Spooky Hollow (SB2 Event)|Spooky Hollow 2022]]
+*[[Frosty Fields 2024]]
+*[[Permafrost Purgatory]]
+|level = All
+|type=Forge}}
+
+== Overview ==
+'''The''' '''Forge''' is an area where you can upgrade equipment, including Weapons and Armor. These Forges are currently located in [[Arcadia]], [[Helmfirth]], [[Spooky Hollow (SB2 Event)|Spooky Hollow]], [[Frosty Fields]] and [[Permafrost Purgatory]].
+
+==Dismantle==
+(Main Article: [[Dismantling]])
+
+You can dismantle your gear at the left side of the forge. When you dismantle gear, an upgrade crystal of the same rarity is rewarded. These crystals can then be used to upgrade your gear. An effective way to obtain Common Upgrade Crystals is by dismantling Iron Longswords. A great way to farm for Rare Upgrade Crystals is to farm the [[Rotling]], which spawns in [[Hidden Wilds]]. And finally, an effective method of farming Legendary Upgrade Crystals is to forge 5 [[Upgrade Crystal|Rare Crystals]] to [[Upgrade Crystal|1 Legendary Crystal]] using the [[Crystal Forge]] in [[Helmfirth]]. [[Dismantling]] legendary drops are not recommended as their price worth much more than a Legendary Upgrade Crystal.
+==Upgrading==
+(Main Article: [[Upgrading]]) 
+
+With Upgrade Crystals, you can upgrade your gear. Upgraded gear will buff the damage stat of a weapon, increasing overall DPS. However, there's a small catch; a weapon can only be upgraded by a crystal of the same rarity. This makes upgrading weapons a little more challenging. The more times a weapon is upgraded, the probability of the next upgrade succeeding will ''decrease. ''When you fail to upgrade a weapon, it will downgrade by one. Especially for legendary'' ''upgrades, [[Upgrade Protection Scroll]]s are often used while upgrading for such rarity.  
+
+== Upgrade Protection Scrolls  ==
+(Main Article: [[Upgrade Protection Scroll]])
+
+The upgrade protection scroll assures that the upgrade won't result in a downgrade*. Its a one time use and it can be dropped by some bosses, minibosses, and now mobs with the [[Snowflake Gorge (SB2 Event)]].
+
+<nowiki>*</nowiki>However, downgrades are still possible even with a Protection Scroll; the possibilities of downgrades are just lowered.
+==Rarity==
+(Main Article: [[Rarity]])
+
+Depending on the rarity of a weapon, the crystal required will change. A rare weapon such as a [[Frost Bite]], or an armor such as the [[Sorrow's Silk Tunic]] will require specific crystals made from dismantling other rare items.
+==​Crystal Types==
+(Main Article: [[Upgrade Crystal]])
+
+To obtain different upgrade crystals you need to use a weapon or armor of the same rarity. For example, using something that is within the '''rare''' rarity such as the [[Frost Bite]] will give you a rare crystal which you can then use to upgrade an item of the rare variety. 
+[[Category:F1]]
+[[Category:Arcadia]]
+[[Category:Upgrade]]
+[[Category:F1]]
+[[Category:The Forge]]
+[[Category:Helmfirth]]

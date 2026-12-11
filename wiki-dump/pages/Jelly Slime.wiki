@@ -1,0 +1,34 @@
+{{RotatingFloors|floor=12.5|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = <gallery> 
+Jelly Slime.png 
+</gallery>
+|found = [[Glutton's Lair]]
+|respawn time = 30s
+|hp = 1,000,000
+|exp = 6,000
+|vel = 5,000-7,000
+|dmg = 37,000
+|drops = 
+*[[Silent Service]] [[File:Silent Service.png|20x20px]]
+*[[The Cutter]] [[File:The Cutter.png|20x20px]]
+*[[The Pastry Punisher]] [[File:The Pastry Punisher.png|20x20px]]
+*[[Upgrade Crystal]] [[File:Rare Upgrade Crystal.png|20x20px]]
+|type=Mob
+|description=
+}}
+
+==Overview==
+'''{{PAGENAME}}''' is a mob found in the mini-floor [[Glutton's Lair]]. When defeated, it grants the player with 6,000 [[Experience]] and 5,000-7,000 [[Vel]]. They have a 4% chance to drop [[Silent Service]] or [[The Cutter]], a 1% chance to drop [[The Pastry Punisher]] and a 4% chance to drop [[Upgrade Crystal|Rare Upgrade Crystal]].
+
+
+==Trivia==
+*
+
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:Glutton's Lair]]
+[[Category:F12.5]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]

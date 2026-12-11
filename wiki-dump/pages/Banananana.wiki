@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox|name=Banananana|type=Longsword|rarity=Tribute|level=320|dmg=Level Based
++100 per level|crit=40%|abilities=+28% Health Regeneration
++30% Stamina Regeneration|obtain=[[Gorilla Berserker]]|image=<gallery>
+Banananana.png | Icon
+Banananana In-game.png| In-game
+Banananana Effect.gif | Effect
+</gallery>}}
+
+== Overview ==
+'''Banananana''' is a {{Tribute}} level 320 Longsword, dropped by [[Gorilla Berserker]] in [[Virhst Woodlands]]. It has a 40% critical chance and deals +100 damage for every level of the equipped user. This weapon can not be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a +28% health regeneration buff and a +30% stamina regeneration buff.
+
+The drop rate for this item is '''0.2% (1/500)'''.
+
+== Trivia ==
+
+* This item was added to the game on '''June 9th, 2026'''.
+
+[[Category:Event]]
+[[Category:Tribute]]
+[[Category:Items]]
+[[Category:Longsword]]
+[[Category:Weaponsd]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Virhst Woodlands]]
+[[Category:Level 320]]
+[[Category:Damage Scaling]]
+[[Category:Weapons]]

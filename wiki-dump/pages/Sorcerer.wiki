@@ -1,0 +1,29 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image =Sorcerer(SB2).png
+|found = *[[Spooky Hollow (SB2 Event)|Spooky Hollow]]
+*[[Sleepy Hollow]]
+|respawn time = 30s
+|hp = 50 Hits
+|exp = 100
+|drops = [[Enchanted Whisp]] [[File:Enchanted Whisp.png|20x20px]]
+|vel = 50 - 150
+|type=Event Mob
+|dmg=5% HP}}
+
+==Overview==
+The '''{{PAGENAME}}''' was a mob found in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. It had 50 hits of HP and spawned every 30 seconds.
+
+When defeated, the player would obtain 100 [[experience]] and 50 - 150 [[Vel]]. It had a 3% chance to drop [[Enchanted Whisp]].
+
+==Trivia== 
+
+*This mob was a recolored and resized version of the [[Transylvania|Floor 10]] boss, [[Grim the Overseer]], though without a scythe.
+*Unfortunately, this mob stacked very easily, making it near impossible to farm multiple at a time.
+
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Spooky Hollow]]
+[[Category:Skeleton]]
+[[Category:Sleepy Hollow]]

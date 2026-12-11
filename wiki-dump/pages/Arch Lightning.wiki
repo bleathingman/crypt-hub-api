@@ -1,0 +1,26 @@
+{{Ability infobox
+|name=Arch Lightning
+|image=<gallery>
+Arch Lightning.png | icon
+Arch Lightning gif.gif | In-game effect
+</gallery>
+|type=Offensive
+|obtain=[[The Between#Reward Chest|Reward Chest]] in [[The Between]]
+|cost=15%
+|cooldown=12s
+|description=Fire a cone of lightning in front of you, damaging enemies in its path.}}
+
+== Overview ==
+'''Arch Lightning''' is a skill from the [[The Between#Reward Chest|Reward Chest]] after defeating [[Rubricatus, The Sentinel of Order]] on Elite difficulty in [[The Between]].
+
+The drop rate for this item is '''1%''' on Elite.
+
+When used, it consumes '''15%''' of the stamina bar and has a '''12 second''' cooldown.
+
+'''As it is a skill, it cannot be traded.'''
+
+[[Category:Drop Item]]
+[[Category:Skills]]
+[[Category:Drop]]
+[[Category:The Between]]
+[[Category:Wave Defense]]

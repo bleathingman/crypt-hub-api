@@ -1,0 +1,72 @@
+[[File:Fish Pals.png|center|thumb]]
+==Fish List==
+{| class="fandom-table" style="text-align:center;">
+!Fishes
+!Idle
+!Walking
+|-
+{{Pets Gallery
+| title = Gray Fish
+| icon = Gray Fish.png
+| image1 = Gray Fish Idle.gif
+| image2 = Gray Fish Walking.gif
+| stats = +5% Speed Boost, +4% Jump Boost 
+}}
+|-
+{{Pets Gallery
+| title = Blue Fish
+| icon = Blue Fish.png
+| image1 = Blue Fish Idle.gif
+| image2 = Blue Fish Walking.gif
+| stats = +10% Speed Boost, +10% Jump Boost 
+}}
+|-
+{{Pets Gallery
+| title = Yellow Fish
+| icon = Yellow Fish.png
+| image1 = Yellow Fish Idle.gif
+| image2 = Yellow Fish Walking.gif
+| stats = +8% Speed Boost, +5% Jump Boost 
+}}
+|-
+{{Pets Gallery
+| title = Lovely Fish
+| icon = Lovely Fish.png
+| image1 = Lovely Fish Idle.gif
+| image2 = Lovely Fish Walking.gif
+| stats = +10% Speed Boost, +6% Jump Boost 
+}}
+|-
+{{Pets Gallery
+| title = Deep Sea Fish
+| icon = Deep Sea Fish.png
+| image1 = Deep Sea Fish Idle.gif
+| image2 = Deep Sea Fish Walking.gif
+| stats = +13% Speed Boost, +8% Jump Boost 
+}}
+|-
+{{Pets Gallery
+| title = Crimson Fish
+| icon = Crimson Fish.png
+| image1 = Crimson Fish Idle.gif
+| image2 = Crimson Fish Walking.gif
+| stats = +17% Speed Boost, +8% Jump Boost 
+}}
+|-
+{{Pets Gallery
+| title = Rainbow Fish
+| icon = Rainbow Fish.png
+| image1 = Rainbow Fish Idle.gif
+| image2 = Rainbow Fish Walking.gif
+| stats = +21% Speed Boost, +10% Jump Boost 
+}}
+|}
+
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]

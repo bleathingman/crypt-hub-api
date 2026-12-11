@@ -1,0 +1,47 @@
+{{ItemID}}
+{{Item infobox
+|name = Virulence
+| image = <gallery>
+Virulence.png | Icon
+Virulence2.png | In-game
+</gallery>
+| type = Longsword
+| level = 200
+| rarity = Legendary
+| crit = 12%
+| dmg = Clean: 3,662
+Max: 7,324
+| obtain = [[Za, the Eldest]]
+| abilities =
+* 6% Health Regeneration
+* 1% Stamina Regeneration
+| description =
+|cost=}}
+
+== Overview ==
+
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 200 longsword, dropped by [[Za, the Eldest]] in [[Hypersiddia]]. It has a 12% critical chance and does 3,662 damage. When [[Upgrading|upgraded]] to +20, it does 7,324 damage. In addition, it grants the user +6% Health Regeneration and +1% Stamina Regeneration.
+
+This is used in crafting [[Galactic Demolisher]]. [[File:Galactic Demolisher.png|25x25px]]
+
+The drop rate for this item is 0.125%.
+
+== Trivia ==
+* [https://www.roblox.com/users/182345000/profile SnoLoFi] is the modeller for this weapon.
+* '''Za, the Eldest''' wields a larger, recolored version of this sword.
+
+[[Category:Hypersiddia]]
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:F11]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:1HSword]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Level 200]]
+[[Category:Items]]

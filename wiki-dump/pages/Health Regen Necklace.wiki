@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Health Regen Necklace.png | Icon
+In-gameHealth.png | In-game
+</gallery>
+|type = Accessory (Necklace)
+|abilities =
++15% Health Regeneration
+|obtain = [[Lion Protector]]
+|description = A skillfully carved shard of garnet, infused with a sliver of life.
+|rarity = Uncommon
+|level=38}}
+
+==Overview==
+<b>Health Regen Necklace</b> is an <span style="color:#2BAA44">Uncommon</span> level 38 accessory. It grants a  +15% health regeneration buff. It is dropped by [[Lion Protector]] in [[Hidden Wilds]].
+
+The drop rate of this item is 2%.
+
+== Trivia ==
+* This accessory shares its model with [[Stamina Regen Necklace]].
+**A similarity between the two consists of their drop origins, both dropping from a boss.
+*This accessory was changed to drop from '''Lion Protector''' instead of [[Irath the Lion]]
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Uncommon]]
+[[Category:Hidden Wilds]]
+[[Category:F4]]
+[[Category:Drop Item]]
+[[Category:Health]]
+[[Category:Level 38]]
+[[Category:Items]]

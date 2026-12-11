@@ -1,0 +1,60 @@
+{{Location_infobox
+|image = <gallery>
+Tower.PNG
+</gallery>
+|floor = [[Va' Rok|F9]]
+|level = 78 - 80
+|theme = F9
+|type = Inhabited
+|inhabitants = 
+* [[Fishrock Spider]]
+* [[Ent]]
+* [[Reptasaurus]]
+}}
+== Overview ==
+The <b>Roaring Summit</b> is a sub-area in [[Va' Rok]], leading to the [[Burning Abyss]].
+
+==Location==
+To reach the '''Roaring Summit''', walk up the lane to the right of the spawn area. Pass the castle that spawns [[Polyserpant]] and continue until you reach a hill.<br>
+Follow the path past the castle ruins and you will reach this sub-area.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #d3461f" | Enemy
+! style="text-align:center; background-color: #d3461f" | Respawn Time
+! style="text-align:center; background-color: #d3461f" | Health
+! style="text-align:center; background-color: #d3461f" | Exp
+! style="text-align:center; background-color: #d3461f" | Damage
+! class="unsortable" style="text-align:center; background-color: #d3461f" | Vel
+! class="unsortable" style="text-align:center; background-color: #d3461f" | Drops
+|-
+|[[Fishrock Spider]]
+|30s
+|55,000 
+|221
+|850
+|50 - 200
+|{{ItemIcon|Limbo}}{{ItemIcon|Hellscape}}
+|-
+|[[Reptasaurus]]
+|30s
+|90,000
+|264
+|1,100
+|50 - 250
+|{{ItemIcon|Shadowfang}}{{ItemIcon|Molten Piercer}}
+|-
+|[[Ent]]
+|30s
+|135,000
+|281
+|1,650
+|100 - 300
+|{{ItemIcon|Oculus}} {{ItemIcon|Shatterthorn}} {{ItemIcon|Slayer's Plate}}
+|}
+
+[[Category:Va' Rok]]
+[[Category:F9]]
+[[Category:Locations]]
+[[category:Level 78]]
+[[category:Level 80]]

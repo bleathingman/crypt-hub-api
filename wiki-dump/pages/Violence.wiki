@@ -1,0 +1,38 @@
+{{Contributor item}}
+{{Item_infobox
+|name={{PAGENAME}}
+|level=N/A
+|dmg=N/A
+|crit=N/A
+|type = Scythe <small>(Greatsword)</small>
+|rarity = Tribute
+|obtain=Axioql
+|description=???
+| image = <gallery>
+Violence.png | Icon
+Violence ingame.png | In-game
+</gallery>
+|abilities=*N/A Health regeneration
+*N/A Stamina regeneration}}
+==Overview==
+<b>{{PAGENAME}}</b> is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 1 Scythe. This weapon can not be dropped as it is a [[Contributors Weapons|Contributor Weapon]] made for [https://www.roblox.com/users/161577703/profile axioql]. It has a N/A critical chance and does N/A damage. This weapon can not be upgraded to do more damage. In addition, it grants the user N/A health regeneration and N/A stamina regeneration buff.
+
+This weapon was created for axioql's contributions to the Swordburst 2 game.
+
+==Trivia==
+*This scythe is almost certainly based on the [https://tokyoghoul.fandom.com/wiki/13%27s_(Juuzou%27s)_Jason#Base quinque that Juuzou Suzuya uses] in [https://tokyoghoul.fandom.com/wiki/Tokyo_Ghoul_Wiki Tokyo Ghoul].
+
+[[Category:Greatsword]]
+[[Category:Contibutor]]
+[[Category:Tribute]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Scythe]]
+[[Category:Contributor Weapon]]
+[[Category:Unobtainable]]
+[[Category:2HSword]]
+[[Category:Tributes]]
+[[Category:Items]]

@@ -1,0 +1,58 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name= Prismatic Apex
+|type= Limited Longsword
+|rarity=Legendary
+|level=250
+|dmg=Clean: 5,556
+Max: 11,112
+|image=<gallery>
+Prismatic Apex.png | Icon
+Prismatic.png | In-game
+oldPrism.png | Old Model
+Old model Prismatic apex.png | Old Model (In-Game)
+</gallery>
+|crit=12%
+|obtain=<s>[[Egg Mimic]]</s>
+|description= A powerful sword forged from the same crystal that the Gemulites are composed of. Said to refract light to such a precise point it melts anything it falls upon.
+|abilities=*+6% Health Regeneration
+*+6% Stamina Regeneration}}
+
+== Overview ==
+'''Prismatic Apex'''  is a <span style="color:#970DAA">Legendary</span> level 250 longsword that was dropped from the [[Egg Mimic]] in the [[Egg Realm (SB2 Event)|Egg Realm]]. It has a 12% critical chance and deals 5,556 damage. When [[Upgrading|upgraded]] to +20, it deals 11,112 damage. In addition, it grants the user a +6% health and stamina regeneration buff.
+
+The drop rate of this item was 0.04%.
+
+==Trivia== 
+*This weapon was originally named "'''Prism Wrath'''"
+*This sword is often referred to as "Prism" or "Prismatic" as a shorthand for its full name.
+*On April 16th, 2021, '''Prismatic Apex''' was remodeled to counteract the criticism of its previous design.
+**The model is roughly as wide as [[Hellreaver]], but because it is a longsword, it takes the record for the broadest longsword in the game.
+*This is the first and only sword to resemble a rainbow, linking to its namesake, being prisms.
+*Unlike the other swords to be released in the [[Egg Realm (SB2 Event)|event]], this sword was released on April 8th, 2021 (4 days after the beginning of the Easter event).
+[[File:Prism Warth.png|280x230px|thumb|Text from obtaining the old "Prism Wrath" and the old Icon]]
+*This is the first <span style="color:#970DAA">Legendary</span> to surpass the [[Hypersiddia|Floor 11]] miniboss <span style="color:#970DAA">Legendary</span> weapons in damage, as it had the highest level requirement in the game until its nerf in January 2022. 
+**From its introduction until July 28th 2022, '''Prismatic Apex''' was the strongest sword in the game.
+*One of the official Discord moderators of the community, known as [https://www.roblox.com/users/35311411 Direnias], created the stats and the development name of this weapon.
+*As this weapon is a longsword it is possible to dual wield two of them and receive a 6% regeneration buff to both health and stamina, which makes it an incredibly balanced weapon stat-wise due to the fact it is equally weighted towards both regenerative stats.
+*This weapon shares some design similarities with [[God Module]]; both swords have a curved hilt, a small incision at the base of the blade, two prongs at the tip and great width.
+*This weapon had a drop chance 0.01%, which is lower than that of the [[Summon Pistol]] skill, formerly making it the rarest drop in the game.
+*As of January 3rd 2022, '''Prismatic Apex''' has been nerfed to do 3,242 damage at max and 1,621 at base rather than 2,000 damage at base, 4,000 when maxed. Its level requirement was also lowered from Lvl 140 to Lvl 120.  
+**This was likely in order to make room for the then-upcoming legendaries to be introduced in the '''Floor 11''' dungeon update.
+**This weapon received a damage and regeneration buff on March 3rd 2023. Its level requirement was also increased to Lvl 160, making it stronger than the Lvl 140 '''Floor 11''' dungeon weapons.
+***Later, on July 30th 2023, its level requirement was further increased to Lvl 250 and its base damage was increased to 5,556.
+
+[[Category:Legendary]]
+[[Category:1HSword]]
+[[Category:Event Item]]
+[[Category:Drop Item]]
+[[Category:Event]]
+[[Category:Longsword]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Egg Realm]]
+[[Category:Health]]
+[[Category:Egg Realm 2021]]
+[[Category:Items]]

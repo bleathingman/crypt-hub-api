@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Item_infobox
+|name=Conqueror's Wish
+|type=Armor
+|rarity=Burst
+|level=350
+|def=Clean: 394,496
+Maxed: 552,294
+|obtain=[[Crystal Forge]]
+|image=<gallery>
+Conquerer's_wish.png | Icon
+ConquerorsWish.png | In-game (Front)
+Conquererswishback.png | In-game (Back)
+</gallery>
+|abilities=*+25% Stamina Regeneration
+*+25% Health Regeneration
+|cost=Untradable}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a level 350 <span style="color:#340001">Burst</span> armor, crafted at the [[Crystal Forge]] in [[Helmfirth]]. At base, it has a defense of 394,496. When [[Upgrading|upgraded]] to +25, it provides the player with 552,294 defense. In addition, it grants the user a +25% Health Regeneration buff and a +25% Stamina Regeneration buff.
+
+To craft, it requires 14,000,000 [[Vel]] as well as the following non-upgraded items: 
+*Three [[Upgrade Crystal|Burst Upgrade Crystals]]. {{ItemIcon|Burst Upgrade Crystal}}
+*One [[Undying Flame Essence]]. {{ItemIcon|Undying Flame Essence}}
+*One [[Infernum Loricam]]. {{ItemIcon|Infernum Loricam}}
+*One [[Vanquished Tunic]]. {{ItemIcon|Vanquished Tunic}}
+*One [[Exiled Deathplate]]. {{ItemIcon|Exiled Deathplate}}
+
+==Trivia==
+*Using '''{{PAGENAME}}''' with dual [[Chaos Bringer]] gives the player the total HP of 974,339.
+*This armor's texture is from the clothing group [https://www.roblox.com/groups/8313969/Kekkon#!/about Kekkon]. It uses the textures from "[https://www.roblox.com/catalog/6964135687/Valhalla-Armor-W-Cloak <nowiki>Valhalla Armor W. Cloak [ + ]</nowiki>]" and "[https://www.roblox.com/catalog/6964134956/Valhalla-Armor <nowiki>Valhalla Armor [ - ]</nowiki>]"
+*By complete coincidence, this armor's name is similar to [[Conqueror]]. The two are completely unrelated.
+*When it was first added, '''Conqueror's Wish''' could withstand [[Atheon]]'s "nuke" attack. Shortly after, the attack was buffed, making it impossible to survive it without moving out of the way.
+*This armor's regeneration buffs were increased from +10% Stamina Regeneration and +20% Health Regeneration to 25% Stamina Regeneration and +25% Health Regeneration on '''April 30th, 2025'''.
+[[Category:Armor]]
+[[Category:Burst]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Crystal Forge]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Level 350]]
+[[Category:Untradable]]

@@ -1,0 +1,46 @@
+{{ItemID}}
+''"Not to be confused with the Level 325 Longsword from Sector-235, '''[[Rapture]]'''."''
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Rupture.png | Icon
+RuptureIng.png | In-game
+</gallery>
+| type = Longsword
+| level = 100
+| rarity = Legendary
+| crit = 12%
+| abilities = +5% Health Regeneration
+| description = 
+|cost=None|dmg=Clean: 1,301
+Max: 2,602|obtain=[[Undead Servant]]}}
+
+== Overview ==
+
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 100 longsword, dropped from [[Undead Servant|Undead Servants]] in [[Transylvania]]. It has a 12% critical chance and does 1,301 damage. When [[Upgrading|upgraded]] to +20, it does 2,602 damage. In addition, it grants the user a +5% health regeneration buff.
+
+The drop rate for this item is 0.083%.
+
+==Trivia==
+
+* This is the first <span style="color:#970DAA">Legendary</span> weapon not to drop from a boss or mini-boss, the second being [[Autumn Fright]].
+* Despite dropping from a regular enemy, '''Rupture''' still has a drop chance higher than most legendary weapons. 
+**Its drop chance of 0.125% is exactly four times rarer than the other '''Floor 10''' legendaries, though this is compensated for by the four '''Undead Servants''' found in the [[Lair of Torment]].
+**The drop rate was later changed to 0.067%.
+*'''Rupture''', along with [[Liberator's Vengeance]], are the first ever <span style="color:#970DAA">Legendary</span> items to be added to a previously completed floor.
+**Much like '''Liberator's Vengeance''', this sword lacked an ingame icon when initially introduced.
+*This sword could be compared to [[Sand Aerosol]] due to the similar colors.
+*Despite being primarily red and gold, this sword's swing trail is black.
+** This was later fixed in '''Version 173'''.
+*Due to similar names, this weapon's name can be confused with [[Rapture]].
+
+[[Category:F10]]
+[[Category:Drop Item]]
+[[Category:Legendary]]
+[[Category:Level 100]]
+[[Category:Longsword]]
+[[Category:Regeneration]]
+[[Category:Transylvania]]
+[[Category:Weapons]]
+[[Category:1HSword]]
+[[Category:Health]]

@@ -1,0 +1,54 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Tropic Chest.png|centre|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Grey Raincloud
+| icon = Grey Raincloud Aura.png
+| image1 = Grey Raincloud.png
+| image2 = Greyraincloud In-game.gif.gif
+}}
+|-
+{{Aura Gallery
+| title = Luminescence
+| icon = Luminescence Aura.png
+| image1 = Luminescence1.png
+| image2 = Luminescence In-game.gif.gif
+}}
+|-
+{{Aura Gallery
+| title = Mirage Flame
+| icon = Mirage Flame Aura.png
+| image1 = Mirage Flame2.png
+| image2 = Mirageflame In-game.gif.gif
+}}
+|-
+{{Aura Gallery
+| title = Ethereal Shine
+| icon = Ethereal Shine Aura.png
+| image1 = Ethereal Shine1.png
+| image2 = Etherealshine In-game.gif.gif
+}}
+|-
+{{Aura Gallery
+| title = Crystal Nebula
+| icon = Crystal Nebula Aura.png
+| image1 = Crystal Nebula1.png
+| image2 = Crystalnebula In-game.gif.gif
+}}
+|-
+{{Aura Gallery
+| title = Sparkler
+| icon = Sparkler Aura.png
+| image1 = Sparkler1.png
+| image2 = Sparkler In-game.gif.gif
+}}
+|}
+
+== Trivia ==
+
+* Released  in '''September 2024'''.

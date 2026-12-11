@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Ethereal Edge.png | Icon
+Ethereal Edge In Game.png | ln-game
+</gallery> 
+|type = Longsword
+|obtain = [[Snowgre]]
+|level = 25
+|rarity = Common
+|crit = 12%
+|dmg = Clean: 102
+Max: 141
+|description = A sword with a white hilt and pastel-lilac bands. The blade is a slightly deeper lilac with a vertical line of the same lilac color.
+}}
+
+== Overview ==
+'''Ethereal Edge''' is a <span style="color:#AEAEAE">Common</span> level 25 longsword, dropped by [[Snowgre|Snowgres]] in [[Avalanche Expanse]]. It has a 12% critical chance and deals 102 damage. When [[Upgrading|upgraded]] to +10, it does 141 damage.
+
+The drop rate for this item is 4%.
+
+== Trivia ==
+
+* This sword shares a similar color palate with [[Rosemary]].
+
+[[Category:Avalanche Expanse]]
+[[Category:Common]]
+[[Category:Drop Item]]
+[[Category:F3]]
+[[Category:Level 25]]
+[[Category:Longsword]]
+[[Category:Weapons]]
+[[Category:1HSword]]

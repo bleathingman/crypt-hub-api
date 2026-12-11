@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Unobtainable|desc=This item item is no longer obtainable, it's only available through trading of this item or the [[Gift of Life]].}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Ars Seraph Shield.png | Icon
+Ars Seraph Shield In-game.gif | In-game GIF
+Ars Seraph Shield Old.png | Discarded Model
+</gallery>
+|type = Accessory (Shield)
+|rarity = Legendary
+|level = 200
+|def = 12,750
+|obtain = [[Gift System|Gift of Life]]
+|abilities= *+4% Stamina Regeneration
+*+4% Health Regeneration
+|desc=}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 200 accessory that is obtained from the [[Gift System|Gift of Life]] during the 2023 Winter Event. It has 12,750 defense and grants a +4% Stamina and Health Regeneration buff.
+
+== Trivia ==
+
+* This shield was originally going to be gold and holy in the previous model, but they had to change it to match with [[Duality Reaper]] drops.
+
+[[Category:Shields]]
+[[Category:Shield]]
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Level 200]]
+[[Category:Legendary]]
+[[Category:Event]]
+[[Category:Event Item]]

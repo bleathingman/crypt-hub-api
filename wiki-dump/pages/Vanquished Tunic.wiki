@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+F12_Armor9.png | Icon
+VanquishedFront.png | In-game (Front)
+VanquishedBack.png | In-game (Back)
+</gallery>
+|type = Armor
+|rarity = Legendary
+|level = 285
+|def = Clean: 171,894
+Max: 240,651
+|obtain = [[C-618 Uriotol, The Forgotten Hunter]]
+|abilities=
+* +9% Health Regeneration
+* +9% Stamina Regeneration
+|cost=None}}
+==Overview==
+'''{{PAGENAME}}''' is <span style="color:#970DAA">Legendary</span> level 285 armor, dropped by [[C-618 Uriotol, The Forgotten Hunter]] in [[Sector-235]].  At base, it provides the player with 171,894 defense,  and when [[Upgrading|upgraded]] to +20, it provides the player with 240,651 defense. In addition, it grants the user +9% health and  +9% stamina regeneration.
+
+This is used in crafting [[Conqueror's Wish]]. [[File:Conqueror's Wish.png|25x25px]]
+
+The drop rate for this item is 0.1%.
+==Trivia==
+* This armor looks familiar to Guts’ armor from the anime / manga series “Berserk”.
+* A clean '''Vanquished Tunic''' along with 2 other <span style="color:#970DAA">Legendary</span> armors are used in the crafting of [[Conqueror's Wish]].
+[[Category:Legendary]]
+[[Category:Level 285]]
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Debuff]]
+[[Category:Stamina]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]

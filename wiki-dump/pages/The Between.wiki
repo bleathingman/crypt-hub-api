@@ -1,0 +1,1190 @@
+<div id="wave-defense-prototype"><tabber>
+General information =
+{{Template:TheBetweenInfobox}}
+
+{{TheBetweenInfo
+|title=General information
+|info=
+Most of the content in The Between can also be found in [[Helmfirth]]. The following pages cover each topic in detail, so be sure to check them out:
+<div class="wd-icon-gallery">
+<div class="wd-icon-item">
+<div class="wd-icon-background">[[File:Wave Defense Forge.png|300px|link=Wave Defense Forge]]</div>
+<div class="wd-icon-overlay"></div>
+<div class="wd-icon-title">[[Wave Defense Forge|Forge]]</div>
+</div>
+<div class="wd-icon-item">
+<div class="wd-icon-background">[[File:Ancient Shrine.png|300px|link=Blessings]]</div>
+<div class="wd-icon-overlay"></div>
+<div class="wd-icon-title">[[Blessings|Blessings]]</div>
+</div>
+<div class="wd-icon-item">
+<div class="wd-icon-background">[[File:Remnants Merchant.png|300px|link=Remnants Merchant]]</div>
+<div class="wd-icon-overlay"></div>
+<div class="wd-icon-title">[[Remnants Merchant|Remnants Merchant]]</div>
+</div>
+<div class="wd-icon-item">
+<div class="wd-icon-background">[[File:Снимок экрана 2026-10-14 231619.png|300px|link=Leaderboards]]</div>
+<div class="wd-icon-overlay"></div>
+<div class="wd-icon-title">[[Leaderboards|Leaderboards]]</div>
+</div>
+</div>
+In addition to the content mentioned above, new currencies and items have been added to complement The Between. If you can't find a particular item, it's most likely listed in another section of this page or on one of the pages mentioned earlier. The following pages are also included to make them easier to find.
+<div class="wd-item-gallery">
+<div class="wd-item-card">
+<div class="wd-item-background">[[File:Elite Waves Key.png|300px|link=Elite Waves Key]]</div>
+<div class="wd-item-overlay"></div>
+<div class="wd-item-title">[[Elite Waves Key|Elite Waves Key]]</div>
+</div>
+<div class="wd-item-card">
+<div class="wd-item-background">[[File:Floor Remnants.png|300px|link=Floor Remnants]]</div>
+<div class="wd-item-overlay"></div>
+<div class="wd-item-title">[[Floor Remnants|Floor Remnants]]</div>
+</div>
+<div class="wd-item-card">
+<div class="wd-item-background">[[File:Catalyst Runes.png|300px|link=Catalyst Runes]]</div>
+<div class="wd-item-overlay"></div>
+<div class="wd-item-title">[[Catalyst Runes|Catalyst Runes]]</div>
+</div>
+<div class="wd-item-card">
+<div class="wd-item-background">[[File:1h Boost Token.png|300px|link=Boost Tokens]]</div>
+<div class="wd-item-overlay"></div>
+<div class="wd-item-title">[[Boost Tokens|Tokens]]</div>
+</div>
+<div class="wd-item-card">
+<div class="wd-item-background">[[File:Refined Remnant.png|300px|link=Refined Remnant]]</div>
+<div class="wd-item-overlay"></div>
+<div class="wd-item-title">[[Refined Remnant|Refined Remnant]]</div>
+</div>
+<div class="wd-item-card">
+<div class="wd-item-background">[[File:Vel Crystal.png|300px|link=Vel Crystal]]</div>
+<div class="wd-item-overlay"></div>
+<div class="wd-item-title">[[Vel Crystal|Vel Crystal]]</div>
+</div>
+</div>
+}}
+
+{{TheBetweenInfo
+|title=Waves information
+|info=Each expedition is '''100 waves'''. Difficulty sets the party's shared lives, how many enemies can be active at once, and how many '''[[Floor Remnants]]''' ordinary waves pay before bosses and special waves. Enemy stats and [https://swordburst2.fandom.com/wiki/The_Between#Mob_Variants_ mob modifiers] scale across the run, with later waves closer to the maximum. Spawn delay is the same on every difficulty. Variant chances climb on a '''1.35''' curve.
+}}
+
+{{Template:TheBetweenDiff}}
+
+|-|Wave Tables=
+{{TheBetweenInfo
+|title=Normal Mode Information
+|info=Normal sends the party through Floors 1–5, then 7–12. Floor 6 is skipped. A named mob is guaranteed. Easy, medium, and hard counts are extra mobs from that floor. A special wave rolls one of the eight special types, then those floor mobs.
+}}
+
+<div class="mw-collapsible mw-collapsed old-shop"><div class="mw-collapsible-toggle">
+<div class="old-shop-backg">[[File:Wind Blast.png]]</div>
+<div class="old-shop-ov"></div><h2><span class="old-shop-title">Normal Waves <span class="old-shop-status">(Click)</span></span></h2></div><div class="mw-collapsible-content">
+{| class="wikitable wave-table wave-normal"
+! Wave !! Area !! Spawns
+|-
+| 1 || Floor 1 || 4 easy, 1 medium, and 1 hard mobs from this floor.
+|-
+| 2 || Floor 1 || 3 easy, 3 medium, and 1 hard mobs from this floor.
+|-
+| 3 || Floor 1 || 2 easy, 4 medium, and 1 hard mobs from this floor.
+|-
+| 4 || Floor 1 || 1 easy, 4 medium, and 2 hard mobs from this floor.
+|-
+| 5 || Floor 1 || 1 easy, 3 medium, and 3 hard mobs from this floor.
+|-
+| 6 || Floor 1 || Dire Wolf, plus 1 easy, 2 medium, and 3 hard mobs from this floor.
+|-
+| 7 || Floor 1 || Rahjin the Thief King.
+|-
+| 8 || Floor 1 || Special wave, plus 1 easy, 2 medium, and 4 hard mobs from this floor.
+|-
+| 9 || Floor 2 || 5 easy, 1 medium, and 1 hard mobs from this floor.
+|-
+| 10 || Floor 2 || 3 easy, 4 medium, and 1 hard mobs from this floor.
+|-
+| 11 || Floor 2 || 2 easy, 5 medium, and 1 hard mobs from this floor.
+|-
+| 12 || Floor 2 || 1 easy, 5 medium, and 2 hard mobs from this floor.
+|-
+| 13 || Floor 2 || 1 easy, 3 medium, and 4 hard mobs from this floor.
+|-
+| 14 || Floor 2 || Pearl Guardian, plus 1 easy, 2 medium, and 4 hard mobs from this floor.
+|-
+| 15 || Floor 2 || Borik the BeeKeeper.
+|-
+| 16 || Floor 2 || Special wave, plus 1 easy, 2 medium, and 5 hard mobs from this floor.
+|-
+| 17 || Floor 3 || 5 easy, 2 medium, and 1 hard mobs from this floor.
+|-
+| 18 || Floor 3 || 4 easy, 4 medium, and 1 hard mobs from this floor.
+|-
+| 19 || Floor 3 || 1 easy, 5 medium, and 1 hard mobs from this floor.
+|-
+| 20 || Floor 3 || 1 easy, 5 medium, and 3 hard mobs from this floor.
+|-
+| 21 || Floor 3 || 1 easy, 4 medium, and 4 hard mobs from this floor.
+|-
+| 22 || Floor 3 || Alpha Icewhal, plus 1 easy, 2 medium, and 5 hard mobs from this floor.
+|-
+| 23 || Floor 3 || Ra'thae the Ice King.
+|-
+| 24 || Floor 3 || Special wave, plus 1 easy, 2 medium, and 6 hard mobs from this floor.
+|-
+| 25 || Vaelith || Vaelith, the Riftborn.
+|-
+| 26 || Floor 4 || 6 easy, 1 medium, and 1 hard mobs from this floor.
+|-
+| 27 || Floor 4 || 4 easy, 4 medium, and 1 hard mobs from this floor.
+|-
+| 28 || Floor 4 || 1 easy, 5 medium, and 1 hard mobs from this floor.
+|-
+| 29 || Floor 4 || 1 easy, 4 medium, and 3 hard mobs from this floor.
+|-
+| 30 || Floor 4 || 1 easy, 3 medium, and 5 hard mobs from this floor.
+|-
+| 31 || Floor 4 || Rotling, plus 1 easy, 2 medium, and 5 hard mobs from this floor.
+|-
+| 32 || Floor 4 || Irath the Lion.
+|-
+| 33 || Floor 4 || Special wave, plus 1 easy, 2 medium, and 6 hard mobs from this floor.
+|-
+| 34 || Floor 5 || 7 easy, 1 medium, and 1 hard mobs from this floor.
+|-
+| 35 || Floor 5 || 4 easy, 5 medium, and 1 hard mobs from this floor.
+|-
+| 36 || Floor 5 || 1 easy, 6 medium, and 1 hard mobs from this floor.
+|-
+| 37 || Floor 5 || 1 easy, 5 medium, and 4 hard mobs from this floor.
+|-
+| 38 || Floor 5 || 1 easy, 3 medium, and 6 hard mobs from this floor.
+|-
+| 39 || Floor 5 || Fire Scorpion, plus 1 easy, 2 medium, and 6 hard mobs from this floor.
+|-
+| 40 || Floor 5 || Sa'jun the Centurian Chieftain.
+|-
+| 41 || Floor 5 || Special wave, plus 1 easy, 2 medium, and 7 hard mobs from this floor.
+|-
+| 42 || Floor 7 || 8 easy, 1 medium, and 1 hard mobs from this floor.
+|-
+| 43 || Floor 7 || 5 easy, 5 medium, and 1 hard mobs from this floor.
+|-
+| 44 || Floor 7 || 1 easy, 7 medium, and 1 hard mobs from this floor.
+|-
+| 45 || Floor 7 || 1 easy, 5 medium, and 4 hard mobs from this floor.
+|-
+| 46 || Floor 7 || 1 easy, 3 medium, and 7 hard mobs from this floor.
+|-
+| 47 || Floor 7 || Frogazoid, plus 1 easy, 2 medium, and 7 hard mobs from this floor.
+|-
+| 48 || Floor 7 || Smashroom the Mushroom Behemoth.
+|-
+| 49 || Floor 7 || Special wave, plus 1 easy, 2 medium, and 8 hard mobs from this floor.
+|-
+| 50 || Aegor || Aegor, Warden of the Deep — 80,000,000 health.
+|-
+| 51 || Floor 8 || 8 easy, 1 medium, and 1 hard mobs from this floor.
+|-
+| 52 || Floor 8 || 5 easy, 5 medium, and 1 hard mobs from this floor.
+|-
+| 53 || Floor 8 || 1 easy, 7 medium, and 1 hard mobs from this floor.
+|-
+| 54 || Floor 8 || 1 easy, 5 medium, and 4 hard mobs from this floor.
+|-
+| 55 || Floor 8 || 1 easy, 3 medium, and 7 hard mobs from this floor.
+|-
+| 56 || Floor 8 || Hippogriff, plus 1 easy, 2 medium, and 7 hard mobs from this floor.
+|-
+| 57 || Floor 8 || Formaug the Jungle Giant.
+|-
+| 58 || Floor 8 || Special wave, plus 1 easy, 2 medium, and 8 hard mobs from this floor.
+|-
+| 59 || Floor 9 || 9 easy, 1 medium, and 1 hard mobs from this floor.
+|-
+| 60 || Floor 9 || 5 easy, 6 medium, and 1 hard mobs from this floor.
+|-
+| 61 || Floor 9 || 1 easy, 8 medium, and 1 hard mobs from this floor.
+|-
+| 62 || Floor 9 || 1 easy, 6 medium, and 4 hard mobs from this floor.
+|-
+| 63 || Floor 9 || 1 easy, 3 medium, and 8 hard mobs from this floor.
+|-
+| 64 || Floor 9 || Gargoyle Reaper, plus 1 easy, 2 medium, and 8 hard mobs from this floor.
+|-
+| 65 || Floor 9 || Mortis the Flaming Sear.
+|-
+| 66 || Floor 9 || Special wave, plus 1 easy, 2 medium, and 9 hard mobs from this floor.
+|-
+| 67 || Floor 10 || 10 easy, 1 medium, and 1 hard mobs from this floor.
+|-
+| 68 || Floor 10 || 6 easy, 6 medium, and 1 hard mobs from this floor.
+|-
+| 69 || Floor 10 || 1 easy, 9 medium, and 1 hard mobs from this floor.
+|-
+| 70 || Floor 10 || 1 easy, 6 medium, and 5 hard mobs from this floor.
+|-
+| 71 || Floor 10 || 1 easy, 4 medium, and 9 hard mobs from this floor.
+|-
+| 72 || Floor 10 || Baal, The Tormentor, plus 1 easy, 2 medium, and 9 hard mobs from this floor.
+|-
+| 73 || Floor 10 || Grim, The Overseer.
+|-
+| 74 || Floor 10 || Special wave, plus 1 easy, 2 medium, and 10 hard mobs from this floor.
+|-
+| 75 || Nythrane || Nythrane, the Hollow Flame.
+|-
+| 76 || Floor 11 || 10 easy, 1 medium, and 1 hard mobs from this floor.
+|-
+| 77 || Floor 11 || 6 easy, 6 medium, and 1 hard mobs from this floor.
+|-
+| 78 || Floor 11 || 1 easy, 9 medium, and 1 hard mobs from this floor.
+|-
+| 79 || Floor 11 || 1 easy, 6 medium, and 5 hard mobs from this floor.
+|-
+| 80 || Floor 11 || Ra, the Enlightener, Ka, the Mischief, Da, the Demeanor, plus 1 easy, 2 medium, and 9 hard mobs from this floor.
+|-
+| 81 || Floor 11 || Saurus, the All-Seeing.
+|-
+| 82 || Floor 11 || Special wave, plus 1 easy, 2 medium, and 10 hard mobs from this floor.
+|-
+| 83 || Floor 12 || 11 easy, 2 medium, and 1 hard mobs from this floor.
+|-
+| 84 || Floor 12 || 1 easy, 10 medium, and 1 hard mobs from this floor.
+|-
+| 85 || Floor 12 || Radioactive Experiment, plus 1 easy, 7 medium, and 6 hard mobs from this floor.
+|-
+| 86 || Floor 12 || Warlord, plus 1 easy, 2 medium, and 10 hard mobs from this floor.
+|-
+| 87 || Floor 12 || C-618 Uriotol, The Forgotten Hunter, plus 1 easy, 2 medium, and 11 hard mobs from this floor.
+|-
+| 88 || Floor 12 || Suspended Unborn.
+|-
+| 89 || Floor 12 || Special wave, plus 1 easy, 2 medium, and 12 hard mobs from this floor.
+|-
+| 90 || Several floors || 5 easy, 6 medium, and 7 hard mobs from this floor.
+|-
+| 91 || Several floors || 6 easy, 7 medium, and 7 hard mobs from this floor.
+|-
+| 92 || Several floors || 6 easy, 8 medium, and 8 hard mobs from this floor.
+|-
+| 93 || Several floors || 7 easy, 8 medium, and 9 hard mobs from this floor.
+|-
+| 94 || Several floors || 7 easy, 9 medium, and 10 hard mobs from this floor.
+|-
+| 95 || Several floors || 8 easy, 10 medium, and 10 hard mobs from this floor.
+|-
+| 96 || Several floors || 8 easy, 10 medium, and 12 hard mobs from this floor.
+|-
+| 97 || Several floors || 9 easy, 11 medium, and 12 hard mobs from this floor.
+|-
+| 98 || Several floors || 9 easy, 12 medium, and 13 hard mobs from this floor.
+|-
+| 99 || Several floors || Special wave, plus 10 easy, 12 medium, and 14 hard mobs from this floor.
+|-
+| 100 || Rubricatus || Rubricatus, The Sentinel of Order — 190,000,000 health.
+|}
+{{Merchant Edition End}}
+
+{{TheBetweenInfo
+|title=Hard Mode Information
+|info=
+Hard uses the same floors as Normal. Some waves add a named spawn that Normal does not. A named mob is guaranteed. Easy, medium, and hard counts are extra mobs from that floor. A special wave rolls one of the eight special types, then those floor mobs.
+}}
+<div class="mw-collapsible mw-collapsed old-shop"><div class="mw-collapsible-toggle">
+<div class="old-shop-backg">[[File:Summon Void.png]]</div>
+<div class="old-shop-ov"></div><h2><span class="old-shop-title">Hard Waves <span class="old-shop-status">(Click)</span></span></h2></div><div class="mw-collapsible-content">
+{| class="wikitable wave-table wave-hard"
+! Wave !! Area !! Spawns
+|-
+| 1 || Floor 1 || 4 easy, 1 medium, and 1 hard mobs from this floor.
+|-
+| 2 || Floor 1 || 3 easy, 3 medium, and 1 hard mobs from this floor.
+|-
+| 3 || Floor 1 || 2 easy, 4 medium, and 1 hard mobs from this floor.
+|-
+| 4 || Floor 1 || 1 easy, 4 medium, and 2 hard mobs from this floor.
+|-
+| 5 || Floor 1 || Dire Wolf, plus 1 easy, 3 medium, and 3 hard mobs from this floor.
+|-
+| 6 || Floor 1 || Ruined Kobold Lord, plus 1 easy, 2 medium, and 3 hard mobs from this floor.
+|-
+| 7 || Floor 1 || Rahjin the Thief King.
+|-
+| 8 || Floor 1 || Special wave, plus 1 easy, 2 medium, and 4 hard mobs from this floor.
+|-
+| 9 || Floor 2 || 5 easy, 1 medium, and 1 hard mobs from this floor.
+|-
+| 10 || Floor 2 || 3 easy, 4 medium, and 1 hard mobs from this floor.
+|-
+| 11 || Floor 2 || 2 easy, 5 medium, and 1 hard mobs from this floor.
+|-
+| 12 || Floor 2 || 1 easy, 5 medium, and 2 hard mobs from this floor.
+|-
+| 13 || Floor 2 || Pearl Guardian, plus 1 easy, 3 medium, and 4 hard mobs from this floor.
+|-
+| 14 || Floor 2 || Gorrock the Grove Protector, plus 1 easy, 2 medium, and 4 hard mobs from this floor.
+|-
+| 15 || Floor 2 || Borik the BeeKeeper.
+|-
+| 16 || Floor 2 || Special wave, plus 1 easy, 2 medium, and 5 hard mobs from this floor.
+|-
+| 17 || Floor 3 || 5 easy, 2 medium, and 1 hard mobs from this floor.
+|-
+| 18 || Floor 3 || 4 easy, 4 medium, and 1 hard mobs from this floor.
+|-
+| 19 || Floor 3 || 1 easy, 5 medium, and 1 hard mobs from this floor.
+|-
+| 20 || Floor 3 || 1 easy, 5 medium, and 3 hard mobs from this floor.
+|-
+| 21 || Floor 3 || Alpha Icewhal, plus 1 easy, 4 medium, and 4 hard mobs from this floor.
+|-
+| 22 || Floor 3 || Qerach the Forgotten Golem, plus 1 easy, 2 medium, and 5 hard mobs from this floor.
+|-
+| 23 || Floor 3 || Ra'thae the Ice King.
+|-
+| 24 || Floor 3 || Special wave, plus 1 easy, 2 medium, and 6 hard mobs from this floor.
+|-
+| 25 || Vaelith || Vaelith, the Riftborn.
+|-
+| 26 || Floor 4 || 6 easy, 1 medium, and 1 hard mobs from this floor.
+|-
+| 27 || Floor 4 || 4 easy, 4 medium, and 1 hard mobs from this floor.
+|-
+| 28 || Floor 4 || 1 easy, 5 medium, and 1 hard mobs from this floor.
+|-
+| 29 || Floor 4 || 1 easy, 4 medium, and 3 hard mobs from this floor.
+|-
+| 30 || Floor 4 || 1 easy, 3 medium, and 5 hard mobs from this floor.
+|-
+| 31 || Floor 4 || Rotling, plus 1 easy, 2 medium, and 5 hard mobs from this floor.
+|-
+| 32 || Floor 4 || Irath the Lion.
+|-
+| 33 || Floor 4 || Special wave, plus 1 easy, 2 medium, and 6 hard mobs from this floor.
+|-
+| 34 || Floor 5 || 7 easy, 1 medium, and 1 hard mobs from this floor.
+|-
+| 35 || Floor 5 || 4 easy, 5 medium, and 1 hard mobs from this floor.
+|-
+| 36 || Floor 5 || 1 easy, 6 medium, and 1 hard mobs from this floor.
+|-
+| 37 || Floor 5 || 1 easy, 5 medium, and 4 hard mobs from this floor.
+|-
+| 38 || Floor 5 || 1 easy, 3 medium, and 6 hard mobs from this floor.
+|-
+| 39 || Floor 5 || Fire Scorpion, plus 1 easy, 2 medium, and 6 hard mobs from this floor.
+|-
+| 40 || Floor 5 || Sa'jun the Centurian Chieftain.
+|-
+| 41 || Floor 5 || Special wave, plus 1 easy, 2 medium, and 7 hard mobs from this floor.
+|-
+| 42 || Floor 7 || 8 easy, 1 medium, and 1 hard mobs from this floor.
+|-
+| 43 || Floor 7 || 5 easy, 5 medium, and 1 hard mobs from this floor.
+|-
+| 44 || Floor 7 || 1 easy, 7 medium, and 1 hard mobs from this floor.
+|-
+| 45 || Floor 7 || 1 easy, 5 medium, and 4 hard mobs from this floor.
+|-
+| 46 || Floor 7 || 1 easy, 3 medium, and 7 hard mobs from this floor.
+|-
+| 47 || Floor 7 || Frogazoid, plus 1 easy, 2 medium, and 7 hard mobs from this floor.
+|-
+| 48 || Floor 7 || Smashroom the Mushroom Behemoth.
+|-
+| 49 || Floor 7 || Special wave, plus 1 easy, 2 medium, and 8 hard mobs from this floor.
+|-
+| 50 || Aegor || Aegor, Warden of the Deep — 88,000,000 health.
+|-
+| 51 || Floor 8 || 8 easy, 1 medium, and 1 hard mobs from this floor.
+|-
+| 52 || Floor 8 || 5 easy, 5 medium, and 1 hard mobs from this floor.
+|-
+| 53 || Floor 8 || 1 easy, 7 medium, and 1 hard mobs from this floor.
+|-
+| 54 || Floor 8 || 1 easy, 5 medium, and 4 hard mobs from this floor.
+|-
+| 55 || Floor 8 || 1 easy, 3 medium, and 7 hard mobs from this floor.
+|-
+| 56 || Floor 8 || Hippogriff, plus 1 easy, 2 medium, and 7 hard mobs from this floor.
+|-
+| 57 || Floor 8 || Formaug the Jungle Giant.
+|-
+| 58 || Floor 8 || Special wave, plus 1 easy, 2 medium, and 8 hard mobs from this floor.
+|-
+| 59 || Floor 9 || 9 easy, 1 medium, and 1 hard mobs from this floor.
+|-
+| 60 || Floor 9 || 5 easy, 6 medium, and 1 hard mobs from this floor.
+|-
+| 61 || Floor 9 || 1 easy, 8 medium, and 1 hard mobs from this floor.
+|-
+| 62 || Floor 9 || 1 easy, 6 medium, and 4 hard mobs from this floor.
+|-
+| 63 || Floor 9 || 1 easy, 3 medium, and 8 hard mobs from this floor.
+|-
+| 64 || Floor 9 || Gargoyle Reaper, plus 1 easy, 2 medium, and 8 hard mobs from this floor.
+|-
+| 65 || Floor 9 || Mortis the Flaming Sear.
+|-
+| 66 || Floor 9 || Special wave, plus 1 easy, 2 medium, and 9 hard mobs from this floor.
+|-
+| 67 || Floor 10 || 10 easy, 1 medium, and 1 hard mobs from this floor.
+|-
+| 68 || Floor 10 || 6 easy, 6 medium, and 1 hard mobs from this floor.
+|-
+| 69 || Floor 10 || 1 easy, 9 medium, and 1 hard mobs from this floor.
+|-
+| 70 || Floor 10 || 1 easy, 6 medium, and 5 hard mobs from this floor.
+|-
+| 71 || Floor 10 || 1 easy, 4 medium, and 9 hard mobs from this floor.
+|-
+| 72 || Floor 10 || Baal, The Tormentor, plus 1 easy, 2 medium, and 9 hard mobs from this floor.
+|-
+| 73 || Floor 10 || Grim, The Overseer.
+|-
+| 74 || Floor 10 || Special wave, plus 1 easy, 2 medium, and 10 hard mobs from this floor.
+|-
+| 75 || Nythrane || Nythrane, the Hollow Flame.
+|-
+| 76 || Floor 11 || 10 easy, 1 medium, and 1 hard mobs from this floor.
+|-
+| 77 || Floor 11 || 6 easy, 6 medium, and 1 hard mobs from this floor.
+|-
+| 78 || Floor 11 || 1 easy, 9 medium, and 1 hard mobs from this floor.
+|-
+| 79 || Floor 11 || 1 easy, 6 medium, and 5 hard mobs from this floor.
+|-
+| 80 || Floor 11 || Ra, the Enlightener, Ka, the Mischief, Da, the Demeanor, plus 1 easy, 2 medium, and 9 hard mobs from this floor.
+|-
+| 81 || Floor 11 || Saurus, the All-Seeing.
+|-
+| 82 || Floor 11 || Special wave, plus 1 easy, 2 medium, and 10 hard mobs from this floor.
+|-
+| 83 || Floor 12 || 11 easy, 2 medium, and 1 hard mobs from this floor.
+|-
+| 84 || Floor 12 || 1 easy, 10 medium, and 1 hard mobs from this floor.
+|-
+| 85 || Floor 12 || Radioactive Experiment, plus 1 easy, 7 medium, and 6 hard mobs from this floor.
+|-
+| 86 || Floor 12 || Warlord, plus 1 easy, 2 medium, and 10 hard mobs from this floor.
+|-
+| 87 || Floor 12 || C-618 Uriotol, The Forgotten Hunter, plus 1 easy, 2 medium, and 11 hard mobs from this floor.
+|-
+| 88 || Floor 12 || Suspended Unborn.
+|-
+| 89 || Floor 12 || Special wave, plus 1 easy, 2 medium, and 12 hard mobs from this floor.
+|-
+| 90 || Several floors || Dire Wolf, Pearl Guardian, plus 3 easy, 5 medium, and 6 hard mobs from this floor.
+|-
+| 91 || Several floors || Alpha Icewhal, Rotling, plus 3 easy, 6 medium, and 7 hard mobs from this floor.
+|-
+| 92 || Several floors || Fire Scorpion, Frogazoid, plus 4 easy, 6 medium, and 8 hard mobs from this floor.
+|-
+| 93 || Several floors || Hippogriff, Gargoyle Reaper, plus 4 easy, 6 medium, and 8 hard mobs from this floor.
+|-
+| 94 || Several floors || Baal, The Tormentor, Grim, The Overseer, plus 4 easy, 7 medium, and 9 hard mobs from this floor.
+|-
+| 95 || Several floors || Ra, the Enlightener, Ka, the Mischief, Da, the Demeanor, Za, the Eldest, plus 4 easy, 7 medium, and 9 hard mobs from this floor.
+|-
+| 96 || Several floors || Radioactive Experiment, Warlord, plus 5 easy, 7 medium, and 10 hard mobs from this floor.
+|-
+| 97 || Several floors || C-618 Uriotol, The Forgotten Hunter, Suspended Unborn, plus 5 easy, 7 medium, and 10 hard mobs from this floor.
+|-
+| 98 || — || Atheon.
+|-
+| 99 || Several floors || Special wave, plus 5 easy, 8 medium, and 11 hard mobs from this floor.
+|-
+| 100 || Rubricatus || Rubricatus, The Sentinel of Order — 218,000,000 health.
+|}
+{{Merchant Edition End}}
+
+{{TheBetweenInfo
+|title=Elite Mode Information
+|info=
+Elite starts on Floor 10 and moves through later areas. Its named spawns are not the Normal or Hard spawns. A named mob is guaranteed. Easy, medium, and hard counts are extra mobs from that floor. A special wave rolls one of the eight special types, then those floor mobs.
+}}
+<div class="mw-collapsible mw-collapsed old-shop"><div class="mw-collapsible-toggle">
+<div class="old-shop-backg">[[File:Arch Lightning.png]]</div>
+<div class="old-shop-ov"></div><h2><span class="old-shop-title">Elite Waves <span class="old-shop-status">(Click)</span></span></h2></div><div class="mw-collapsible-content">
+{| class="wikitable wave-table wave-elite"
+! Wave !! Area !! Spawns
+|-
+| 1 || Floor 10 || 2 easy, 2 medium, and 3 hard mobs from this floor.
+|-
+| 2 || Floor 10 || 2 easy, 3 medium, and 3 hard mobs from this floor.
+|-
+| 3 || Floor 10 || 2 easy, 3 medium, and 3 hard mobs from this floor.
+|-
+| 4 || Floor 10 || 2 easy, 3 medium, and 4 hard mobs from this floor.
+|-
+| 5 || Floor 10 || 2 easy, 3 medium, and 4 hard mobs from this floor.
+|-
+| 6 || Floor 10 || Baal, The Tormentor, plus 2 easy, 2 medium, and 3 hard mobs from this floor.
+|-
+| 7 || Floor 10 || 2 easy, 3 medium, and 4 hard mobs from this floor.
+|-
+| 8 || Floor 10 || 2 easy, 3 medium, and 5 hard mobs from this floor.
+|-
+| 9 || Floor 10 || 2 easy, 3 medium, and 3 hard mobs from this floor.
+|-
+| 10 || Floor 10 || 3 easy, 3 medium, and 5 hard mobs from this floor.
+|-
+| 11 || Floor 10 || Grim, The Overseer.
+|-
+| 12 || Floor 10 || Special wave, plus 2 easy, 3 medium, and 5 hard mobs from this floor.
+|-
+| 13 || Floor 11 || 2 easy, 3 medium, and 4 hard mobs from this floor.
+|-
+| 14 || Floor 11 || 2 easy, 3 medium, and 4 hard mobs from this floor.
+|-
+| 15 || Floor 11 || 2 easy, 3 medium, and 5 hard mobs from this floor.
+|-
+| 16 || Floor 11 || 2 easy, 3 medium, and 5 hard mobs from this floor.
+|-
+| 17 || Floor 11 || 2 easy, 3 medium, and 5 hard mobs from this floor.
+|-
+| 18 || Floor 11 || Ra, the Enlightener, Ka, the Mischief, Da, the Demeanor, plus 2 easy, 3 medium, and 3 hard mobs from this floor.
+|-
+| 19 || Floor 11 || 3 easy, 3 medium, and 5 hard mobs from this floor.
+|-
+| 20 || Floor 11 || Duality Reaper, plus 3 easy, 4 medium, and 5 hard mobs from this floor.
+|-
+| 21 || Floor 11 || Za, the Eldest, plus 2 easy, 3 medium, and 4 hard mobs from this floor.
+|-
+| 22 || Floor 11 || 3 easy, 4 medium, and 6 hard mobs from this floor.
+|-
+| 23 || Floor 11 || Saurus, the All-Seeing.
+|-
+| 24 || Floor 11 || Special wave, plus 3 easy, 4 medium, and 5 hard mobs from this floor.
+|-
+| 25 || Vaelith || Vaelith, the Riftborn.
+|-
+| 26 || Floor 12 || 2 easy, 3 medium, and 5 hard mobs from this floor.
+|-
+| 27 || Floor 12 || 3 easy, 3 medium, and 5 hard mobs from this floor.
+|-
+| 28 || Floor 12 || 3 easy, 3 medium, and 5 hard mobs from this floor.
+|-
+| 29 || Floor 12 || Radioactive Experiment, plus 2 easy, 3 medium, and 3 hard mobs from this floor.
+|-
+| 30 || Floor 12 || 3 easy, 4 medium, and 5 hard mobs from this floor.
+|-
+| 31 || Floor 12 || Warlord, plus 2 easy, 3 medium, and 4 hard mobs from this floor.
+|-
+| 32 || Floor 12 || 3 easy, 4 medium, and 6 hard mobs from this floor.
+|-
+| 33 || Floor 12 || 3 easy, 5 medium, and 6 hard mobs from this floor.
+|-
+| 34 || Floor 12 || C-618 Uriotol, The Forgotten Hunter, plus 2 easy, 3 medium, and 5 hard mobs from this floor.
+|-
+| 35 || Floor 12 || 4 easy, 5 medium, and 6 hard mobs from this floor.
+|-
+| 36 || Floor 12 || Suspended Unborn.
+|-
+| 37 || Floor 12 || Special wave, plus 3 easy, 4 medium, and 6 hard mobs from this floor.
+|-
+| 38 || Unique Boss || Atheon.
+|-
+| 39 || Eternal Garden || 5 medium and 6 hard mobs from this floor.
+|-
+| 40 || Eternal Garden || 5 medium and 6 hard mobs from this floor.
+|-
+| 41 || Eternal Garden || 5 medium and 6 hard mobs from this floor.
+|-
+| 42 || Eternal Garden || Tworz, The Ancient — 60,000,000 health, plus 3 medium and 5 hard mobs from this floor.
+|-
+| 43 || Eternal Garden || 5 medium and 7 hard mobs from this floor.
+|-
+| 44 || Eternal Garden || 5 medium and 8 hard mobs from this floor.
+|-
+| 45 || Eternal Garden || 4 medium and 5 hard mobs from this floor.
+|-
+| 46 || Eternal Garden || 6 medium and 8 hard mobs from this floor.
+|-
+| 47 || Eternal Garden || 6 medium and 9 hard mobs from this floor.
+|-
+| 48 || Eternal Garden || Azeis, Spirit of the Eternal Blossom — 97,500,000 health.
+|-
+| 49 || Eternal Garden || Special wave, plus 6 medium and 8 hard mobs from this floor.
+|-
+| 50 || Aegor || Aegor, Warden of the Deep — 96,000,000 health.
+|-
+| 51 || Glutton's Lair || 3 easy, 3 medium, and 5 hard mobs from this floor.
+|-
+| 52 || Glutton's Lair || 3 easy, 3 medium, and 5 hard mobs from this floor.
+|-
+| 53 || Glutton's Lair || 3 easy, 4 medium, and 5 hard mobs from this floor.
+|-
+| 54 || Glutton's Lair || The Waiter — 62,000,000 health, plus 2 easy, 3 medium, and 3 hard mobs from this floor.
+|-
+| 55 || Glutton's Lair || 3 easy, 4 medium, and 6 hard mobs from this floor.
+|-
+| 56 || Glutton's Lair || 3 easy, 5 medium, and 6 hard mobs from this floor.
+|-
+| 57 || Glutton's Lair || Meatball Abomination — 64,000,000 health, plus 2 easy, 3 medium, and 4 hard mobs from this floor.
+|-
+| 58 || Glutton's Lair || 4 easy, 5 medium, and 6 hard mobs from this floor.
+|-
+| 59 || Glutton's Lair || 4 easy, 5 medium, and 7 hard mobs from this floor.
+|-
+| 60 || Glutton's Lair || 4 easy, 6 medium, and 7 hard mobs from this floor.
+|-
+| 61 || Glutton's Lair || Ramseis, Chef of Souls — 102,000,000 health.
+|-
+| 62 || Glutton's Lair || Special wave, plus 4 easy, 5 medium, and 6 hard mobs from this floor.
+|-
+| 63 || Atlantis || 3 easy, 4 medium, and 5 hard mobs from this floor.
+|-
+| 64 || Atlantis || 3 easy, 4 medium, and 5 hard mobs from this floor.
+|-
+| 65 || Atlantis || 3 easy, 4 medium, and 6 hard mobs from this floor.
+|-
+| 66 || Atlantis || Kraken — 77,000,000 health, plus 2 easy, 3 medium, and 4 hard mobs from this floor.
+|-
+| 67 || Atlantis || 3 easy, 5 medium, and 6 hard mobs from this floor.
+|-
+| 68 || Atlantis || 4 easy, 5 medium, and 6 hard mobs from this floor.
+|-
+| 69 || Atlantis || Leviathan — 86,000,000 health, plus 2 easy, 3 medium, and 5 hard mobs from this floor.
+|-
+| 70 || Atlantis || 4 easy, 5 medium, and 7 hard mobs from this floor.
+|-
+| 71 || Atlantis || 4 easy, 6 medium, and 7 hard mobs from this floor.
+|-
+| 72 || Atlantis || 4 easy, 6 medium, and 8 hard mobs from this floor.
+|-
+| 73 || — || Aeganatos, The Sunken Sovereign — 156,000,000 health.
+|-
+| 74 || Atlantis || Special wave, plus 4 easy, 5 medium, and 7 hard mobs from this floor.
+|-
+| 75 || Nythrane || Nythrane, the Hollow Flame.
+|-
+| 76 || Spooky Hollow || 3 easy, 4 medium, and 5 hard mobs from this floor.
+|-
+| 77 || Spooky Hollow || 3 easy, 4 medium, and 5 hard mobs from this floor.
+|-
+| 78 || Spooky Hollow || 3 easy, 4 medium, and 6 hard mobs from this floor.
+|-
+| 79 || Spooky Hollow || Magnor, the Necromancer — 124,000,000 health, plus 2 easy, 3 medium, and 4 hard mobs from this floor.
+|-
+| 80 || Spooky Hollow || 3 easy, 5 medium, and 6 hard mobs from this floor.
+|-
+| 81 || Spooky Hollow || 4 easy, 5 medium, and 6 hard mobs from this floor.
+|-
+| 82 || Spooky Hollow || Bulswick, the Elkwood Behemoth — 131,040,000 health, plus 2 easy, 3 medium, and 5 hard mobs from this floor.
+|-
+| 83 || Spooky Hollow || Egnor, the Undead King — 137,592,000 health, plus 3 easy, 4 medium, and 5 hard mobs from this floor.
+|-
+| 84 || Spooky Hollow || The Cucurbita — 147,223,440 health, plus 3 easy, 4 medium, and 6 hard mobs from this floor.
+|-
+| 85 || Spooky Hollow || Headless Horseman — 153,112,378 health.
+|-
+| 86 || Spooky Hollow || Enraged Wendigo — 156,174,625 health, plus 3 easy, 5 medium, and 6 hard mobs from this floor.
+|-
+| 87 || Spooky Hollow || Count Dracula, Vlad Tepes — 159,298,117 health, plus 2 easy, 3 medium, and 3 hard mobs from this floor.
+|-
+| 88 || Spooky Hollow || Special wave, plus 4 easy, 5 medium, and 7 hard mobs from this floor.
+|-
+| 89 || Final Waves || Baal, The Tormentor — 140,557,162 health, Magnor, the Necromancer — 163,983,356 health.
+|-
+| 90 || Final Waves || Grim, The Overseer — 147,585,020 health, Sorcerer ×10, The Cucurbita — 172,182,524 health.
+|-
+| 91 || Floor 11 || Da, the Demeanor — 84,000,000 health, Ka, the Mischief — 83,000,000 health, Ra, the Enlightener — 78,900,000 health, Za, the Eldest — 85,000,000 health, Egnor, the Undead King — 180,791,650 health, plus 5 easy, 5 medium, and 5 hard mobs from this floor.
+|-
+| 92 || Floor 11, Spooky Hollow || Saurus, the All-Seeing — 167,361,412 health, Headless Horseman — 195,254,982 health, plus 5 easy, 5 medium, and 5 hard mobs from this floor.
+|-
+| 93 || Floor 12, Spooky Hollow || Warlord — 185,492,232 health, Radioactive Experiment — 179,634,583 health, Rotten Brute ×5, Mud Brute ×5, Enraged Wendigo — 203,065,181 health, plus 3 easy, 3 medium, and 3 hard mobs from this floor.
+|-
+| 94 || Floor 11, Floor 12 || C-618 Uriotol, The Forgotten Hunter — 201,112,631 health, Duality Reaper — 191,349,882 health, plus 5 easy, 5 medium, and 5 hard mobs from this floor.
+|-
+| 95 || Floor 12, Spooky Hollow || Suspended Unborn ×2, Count Dracula, Vlad Tepes — 207,146,009 health, plus 5 easy, 5 medium, and 5 hard mobs from this floor.
+|-
+| 96 || Final Waves || Atheon ×3 — 86,310,837 health each.
+|-
+| 97 || Final Waves || Corrupted Atheon — 238,217,910 health.
+|-
+| 98 || Spooky Hollow || Count Dracula, Vlad Tepes — 245,364,447 health, Headless Horseman — 240,600,089 health, plus 6 easy, 5 medium, and 6 hard mobs from this floor.
+|-
+| 99 || Several floors || Special wave, plus 5 easy, 7 medium, and 8 hard mobs from this floor.
+|-
+| 100 || Rubricatus || Rubricatus, The Sentinel of Order — 250,000,000 health.
+|}
+{{Merchant Edition End}}
+|-| Special Waves =
+{{TheBetweenInfo
+|title=Special Waves Information
+|info=
+When a marked wave in the expedition becomes a '''special wave''', one of the eight types below is chosen. A banner then shows the type name and a short instruction, like '''TEMPEST''' / ''Avoid the lightning.'' The chances add up to '''100%'''. Clearing it awards extra [[Floor Remnants]]: '''338''' on Normal, '''750''' on Hard, and '''1,688''' on Elite.<br>
+<div style="margin-top:10px;font-size:13px;opacity:0.9;">Weapon drops are the same on every difficulty. Exclusive auras drop on Elite only, at '''1%''' each.</div>
+}}
+
+{{Template:TheBetweenSWaves}}
+
+|-| Mob Variants =
+{{TheBetweenInfo
+|title=Mob Variants Information
+|info=
+Special rolls on a spawn. Each one shows a '''name tag''' over the mob, a '''tag icon''', a size '''scale''', and its own stat multipliers. Chances climb across the run (curve '''1.35'''). Cloner, Huge, and Infected never apply to bosses.
+}}
+{{Template:TheBetweenSVariants}}
+
+|-| Bosses Information=
+{{TheBetweenInfo
+|title=Bosses
+|info=The four expedition bosses. Floor bosses that show up between them are not listed here. Each one is fought on '''wave 25''', '''50''', '''75''', and '''100''' on Normal, Hard, and Elite, and none of them can roll a variant. Attack damage listed as a percent is a percent of your max health.
+}}
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px;">
+
+<div style="border-radius:12px;overflow:hidden;border:1px solid #4a89ff;background:linear-gradient(180deg,rgba(74,137,255,0.2),rgba(0,0,0,0.14));">
+<div style="padding:12px 14px;background:linear-gradient(90deg,#4a89ff,#a976c8);color:#fff;">
+<div style="font-size:20px;font-weight:800;">[[Vaelith, the Riftborn]] <span style="float:right;font-size:14px;">Wave 25</span></div>
+</div>
+<div style="padding:12px 14px;">
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:stretch;margin-bottom:12px;">
+<div style="min-width:0;min-height:180px;display:flex;align-items:center;justify-content:center;text-align:center;border-radius:10px;background:radial-gradient(ellipse at center,rgba(74,137,255,0.2),rgba(0,0,0,0.35));border:1px dashed rgba(74,137,255,0.5);padding:6px;box-sizing:border-box;">[[File:Vaelith, the Riftborn image.png|center|260px]]</div>
+<div style="min-width:0;display:flex;flex-direction:column;justify-content:center;gap:6px;">
+<div style="font-size:12px;letter-spacing:0.12em;opacity:0.75;text-align:center;">REWARDS</div>
+<div style="text-align:center;padding:10px 2px;border-radius:8px;background:rgba(0,0,0,0.45);border:1px solid rgba(74,137,255,0.45);"><div style="font-size:10px;letter-spacing:0.12em;opacity:0.7;">NORMAL</div><div style="font-size:10px;opacity:0.6;margin-top:3px;">REMNANTS</div><div style="font-size:15px;font-weight:800;margin-top:2px;">2,300</div></div>
+<div style="text-align:center;padding:10px 2px;border-radius:8px;background:rgba(0,0,0,0.45);border:1px solid rgba(74,137,255,0.45);"><div style="font-size:10px;letter-spacing:0.12em;opacity:0.7;">HARD</div><div style="font-size:10px;opacity:0.6;margin-top:3px;">REMNANTS</div><div style="font-size:15px;font-weight:800;margin-top:2px;">5,250</div></div>
+<div style="text-align:center;padding:10px 2px;border-radius:8px;background:rgba(0,0,0,0.45);border:1px solid rgba(74,137,255,0.45);"><div style="font-size:10px;letter-spacing:0.12em;opacity:0.7;">ELITE</div><div style="font-size:10px;opacity:0.6;margin-top:3px;">REMNANTS</div><div style="font-size:15px;font-weight:800;margin-top:2px;">11,500</div></div>
+</div>
+</div>
+<div style="font-size:13px;margin:0 0 10px;padding:8px 10px;border-radius:8px;background:rgba(0,0,0,0.35);border:1px solid rgba(74,137,255,0.3);">Health is not set separately on each difficulty.</div>
+
+<div style="font-size:13px;margin:0 0 10px;padding:8px 10px;border-radius:8px;background:rgba(0,0,0,0.35);border:1px solid rgba(74,137,255,0.3);">
+<div class="wd-drops">
+{| class="article-table sortable"
+! Weapon !! Type !! Rarity !! Level !! Normal !! Hard !! Elite
+|-
+| [[Fracture Fang]] {{ItemIcon|image=Fracture Fang.png}} || Longsword || {{Rare}} || 100 || 20% || 24% || 30%
+|-
+| [[Riftcleaver]] {{ItemIcon|image=Riftcleaver.png}} || Greatsword || {{Rare}} || 125 || 10% || 12% || 15%
+|-
+| [[Riftborn Scepter]] {{ItemIcon|image=Riftborn Scepter.png}} || Spear || {{Legendary}} || 135 || 5% || 6% || 7.5%
+|-
+| [[Vaelith’s Needle]] {{ItemIcon|image=Vaelith’s Needle.png}} || Rapier || {{Legendary}} || 150 || 2.5% || 3% || 3.75%
+|}
+Normal difficulty only.
+{| class="article-table"
+! Item !! Rarity !! Level !! Chance
+|-
+| [[Riftborn Robes]] {{ItemIcon|image=Riftborn Robes.png}} || {{Legendary}} || 100 || 4%
+|-
+| [[Riftborn Armor]] {{ItemIcon|image=Riftborn Armor.png}} || {{Legendary}} || 150 || 2.5%
+|}
+</div>
+</div>
+
+<div style="font-size:12px;letter-spacing:0.12em;opacity:0.75;margin:8px 0 6px;">ATTACKS</div>
+<div style="padding:10px;border-radius:8px;background:rgba(8,16,32,0.65);border:1px solid rgba(74,137,255,0.35);">
+<div style="font-weight:800;letter-spacing:0.06em;">Rift Detonation</div>
+<div style="margin-top:4px;line-height:1.45;">Locks for '''0.5s''', rises for '''2s''' up to '''45''' studs, and sends orbs that last '''1.5s''' before the rift detonates. The orbs home in.</div>
+</div>
+</div>
+</div>
+
+<div style="border-radius:12px;overflow:hidden;border:1px solid #6984ff;background:linear-gradient(180deg,rgba(0,0,127,0.28),rgba(0,0,0,0.14));">
+<div style="padding:12px 14px;background:linear-gradient(90deg,#00007f,#6984ff);color:#fff;">
+<div style="font-size:20px;font-weight:800;">[[Aegor, Warden of the Deep]] <span style="float:right;font-size:14px;">Wave 50</span></div>
+</div>
+<div style="padding:12px 14px;">
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:stretch;margin-bottom:12px;">
+<div style="min-width:0;min-height:180px;display:flex;align-items:center;justify-content:center;text-align:center;border-radius:10px;background:radial-gradient(ellipse at center,rgba(105,132,255,0.2),rgba(0,0,0,0.35));border:1px dashed rgba(105,132,255,0.5);padding:6px;box-sizing:border-box;">[[File:Aegor, Warden of the Deep image.png|center|260px]]</div>
+<div style="min-width:0;display:flex;flex-direction:column;justify-content:center;gap:6px;">
+<div style="font-size:12px;letter-spacing:0.12em;opacity:0.75;text-align:center;">STATS &amp; REWARDS</div>
+<div style="text-align:center;padding:8px 2px;border-radius:8px;background:rgba(0,0,0,0.45);border:1px solid rgba(105,132,255,0.45);"><div style="font-size:10px;opacity:0.7;">NORMAL</div><div style="font-size:10px;opacity:0.6;margin-top:3px;">HEALTH</div><div style="font-size:13px;font-weight:800;">80,000,000</div><div style="font-size:10px;opacity:0.6;margin-top:6px;">REMNANTS</div><div style="font-size:14px;font-weight:800;">2,300</div></div>
+<div style="text-align:center;padding:8px 2px;border-radius:8px;background:rgba(0,0,0,0.45);border:1px solid rgba(105,132,255,0.45);"><div style="font-size:10px;opacity:0.7;">HARD</div><div style="font-size:10px;opacity:0.6;margin-top:3px;">HEALTH</div><div style="font-size:13px;font-weight:800;">88,000,000</div><div style="font-size:10px;opacity:0.6;margin-top:6px;">REMNANTS</div><div style="font-size:14px;font-weight:800;">5,250</div></div>
+<div style="text-align:center;padding:8px 2px;border-radius:8px;background:rgba(0,0,0,0.45);border:1px solid rgba(105,132,255,0.45);"><div style="font-size:10px;opacity:0.7;">ELITE</div><div style="font-size:10px;opacity:0.6;margin-top:3px;">HEALTH</div><div style="font-size:13px;font-weight:800;">96,000,000</div><div style="font-size:10px;opacity:0.6;margin-top:6px;">REMNANTS</div><div style="font-size:14px;font-weight:800;">11,500</div></div>
+</div>
+</div>
+
+<div style="font-size:13px;margin:0 0 10px;padding:8px 10px;border-radius:8px;background:rgba(0,0,0,0.35);border:1px solid rgba(74,137,255,0.3);">
+<div class="wd-drops">
+{| class="article-table sortable"
+! Weapon !! Type !! Rarity !! Level !! Normal !! Hard !! Elite
+|-
+| [[Abyssal Talon]] {{ItemIcon|image=Abyssal Talon.png}} || Rapier || {{Rare}} || 210 || 5% || 6% || 7.5%
+|-
+| [[Depthpiercer]] {{ItemIcon|image=Depthpiercer.png}} || Rapier || {{Rare}} || 240 || 2.5% || 3% || 3.75%
+|-
+| [[Deepwarden’s Hook]] {{ItemIcon|image=Deepwarden’s Hook.png}} || Longsword || {{Legendary}} || 265 || 1% || 1.2% || 1.5%
+|-
+| [[Warden’s Spine]] {{ItemIcon|image=Warden’s Spine.png}} || Rapier || {{Legendary}} || 300 || 0.5% || 0.6% || 0.75%
+|}
+Normal difficulty only.
+{| class="article-table"
+! Item !! Rarity !! Level !! Chance
+|-
+| [[Warden Platemail]] {{ItemIcon|image=Warden Platemail.png}} || {{Legendary}} || 250 || 2%
+|-
+| [[Warden Vanguard]] {{ItemIcon|image=Warden Vanguard.png}} || {{Legendary}} || 285 || 0.66%
+|}
+</div>
+</div>
+
+<div style="font-size:12px;letter-spacing:0.12em;opacity:0.75;margin:8px 0 6px;">ATTACKS</div>
+<div style="padding:10px;border-radius:8px;background:rgba(6,8,24,0.7);border:1px solid rgba(105,132,255,0.35);margin-bottom:6px;"><div style="font-weight:800;">Slam</div><div style="margin-top:4px;line-height:1.45;">Rises '''25''' studs, then slams the ground.</div></div>
+<div style="padding:10px;border-radius:8px;background:rgba(6,8,24,0.7);border:1px solid rgba(105,132,255,0.35);"><div style="font-weight:800;">Spikes</div><div style="margin-top:4px;line-height:1.45;">Spikes burst out of the floor. Rise time '''0.25s'''.</div></div>
+</div>
+</div>
+
+<div style="border-radius:12px;overflow:hidden;border:1px solid #91c9d4;background:linear-gradient(180deg,rgba(145,201,212,0.18),rgba(0,0,0,0.14));">
+<div style="padding:12px 14px;background:linear-gradient(90deg,#6984ff,#91c9d4);color:#071018;">
+<div style="font-size:20px;font-weight:800;">[[Nythrane, the Hollow Flame]] <span style="float:right;font-size:14px;">Wave 75</span></div>
+</div>
+<div style="padding:12px 14px;">
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:stretch;margin-bottom:12px;">
+<div style="min-width:0;min-height:180px;display:flex;align-items:center;justify-content:center;text-align:center;border-radius:10px;background:radial-gradient(ellipse at center,rgba(145,201,212,0.2),rgba(0,0,0,0.35));border:1px dashed rgba(145,201,212,0.5);padding:6px;box-sizing:border-box;">[[File:Nythrane, the Hollow Flame Image.png|center|260px]]</div>
+<div style="min-width:0;display:flex;flex-direction:column;justify-content:center;gap:6px;">
+<div style="font-size:12px;letter-spacing:0.12em;opacity:0.75;text-align:center;">REWARDS</div>
+<div style="text-align:center;padding:10px 2px;border-radius:8px;background:rgba(0,0,0,0.45);border:1px solid rgba(145,201,212,0.45);"><div style="font-size:10px;opacity:0.7;">NORMAL</div><div style="font-size:10px;opacity:0.6;margin-top:3px;">REMNANTS</div><div style="font-size:15px;font-weight:800;">2,300</div></div>
+<div style="text-align:center;padding:10px 2px;border-radius:8px;background:rgba(0,0,0,0.45);border:1px solid rgba(145,201,212,0.45);"><div style="font-size:10px;opacity:0.7;">HARD</div><div style="font-size:10px;opacity:0.6;margin-top:3px;">REMNANTS</div><div style="font-size:15px;font-weight:800;">5,250</div></div>
+<div style="text-align:center;padding:10px 2px;border-radius:8px;background:rgba(0,0,0,0.45);border:1px solid rgba(145,201,212,0.45);"><div style="font-size:10px;opacity:0.7;">ELITE</div><div style="font-size:10px;opacity:0.6;margin-top:3px;">REMNANTS</div><div style="font-size:15px;font-weight:800;">11,500</div></div>
+</div>
+</div>
+<div style="font-size:13px;margin:0 0 10px;padding:8px 10px;border-radius:8px;background:rgba(0,0,0,0.35);border:1px solid rgba(145,201,212,0.3);">Health is not set separately on each difficulty.</div>
+
+<div style="font-size:13px;margin:0 0 10px;padding:8px 10px;border-radius:8px;background:rgba(0,0,0,0.35);border:1px solid rgba(74,137,255,0.3);">
+<div class="wd-drops">
+{| class="article-table sortable"
+! Weapon !! Type !! Rarity !! Level !! Normal !! Hard !! Elite
+|-
+| [[Cinder Fang]] {{ItemIcon|image=Cinder Fang.png}} || Longsword || {{Legendary}} || 400 || 0.4% || 0.48% || 0.6%
+|-
+| [[Hollow Pyre]] {{ItemIcon|image=Hollow Pyre.png}} || Greatsword || {{Legendary}} || 425 || 0.26% || 0.3% || 0.39%
+|-
+| [[Ashwail]] {{ItemIcon|image=Ashwail.png}} || Longsword || {{Legendary}} || 435 || 0.23% || 0.27% || 0.345%
+|-
+| [[Whiteflame Lance]] {{ItemIcon|image=Whiteflame Lance.png}} || Rapier || {{Legendary}} || 455 || 0.2% || 0.24% || 0.3%
+|-
+| [[Funeral Crescent]] {{ItemIcon|image=Funeral Crescent.png}} || Scythe || {{Tribute}} || 460 || 0.13% || 0.15% || 0.195%
+|-
+| [[Palebrand]] {{ItemIcon|image=Palebrand.png}} || Rapier || {{Tribute}} || 465 || 0.05% || 0.06% || 0.075%
+|}
+Normal difficulty only.
+{| class="article-table"
+! Item !! Rarity !! Level !! Chance}
+|-
+| [[Nythrane Robes]] {{ItemIcon|image=Nythrane Robes.png}} || {{Legendary}} || 300 || 0.33%
+|-
+| [[Nythrane Chainmail]] {{ItemIcon|image=Nythrane Chainmail.png}} || {{Tribute}} || 450 || 0.013%
+|}
+</div>
+</div>
+
+<div style="font-size:13px;margin:0 0 10px;padding:8px 10px;border-radius:8px;background:rgba(0,0,0,0.35);border:1px solid rgba(145,201,212,0.3);">Health is not set separately on each difficulty.</div>
+<div style="font-size:12px;letter-spacing:0.12em;opacity:0.75;margin:8px 0 6px;">ATTACKS</div>
+<div style="padding:10px;border-radius:8px;background:rgba(8,18,24,0.7);border:1px solid rgba(145,201,212,0.4);"><div style="font-weight:800;">Purple Fire Orb</div><div style="margin-top:4px;line-height:1.45;">Launched up to '''50''' studs away. It lasts '''2s''', then explodes for '''1s'''.</div></div>
+</div>
+</div>
+
+<div style="border-radius:12px;overflow:hidden;border:1px solid #aa0000;background:linear-gradient(180deg,rgba(170,0,0,0.22),rgba(0,0,0,0.16));">
+<div style="padding:12px 14px;background:linear-gradient(90deg,#aa0000,#ff4040);color:#fff;">
+<div style="font-size:20px;font-weight:800;">[[Rubricatus, The Sentinel of Order]] <span style="float:right;font-size:14px;">Wave 100</span></div>
+</div>
+<div style="padding:12px 14px;">
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:stretch;margin-bottom:12px;">
+<div style="min-width:0;min-height:180px;display:flex;align-items:center;justify-content:center;text-align:center;border-radius:10px;background:radial-gradient(ellipse at center,rgba(255,64,64,0.2),rgba(0,0,0,0.35));border:1px dashed rgba(255,64,64,0.5);padding:6px;box-sizing:border-box;">[[File:Rubricatus Temp Icon.png|center|260px]]</div>
+<div style="min-width:0;display:flex;flex-direction:column;justify-content:center;gap:6px;">
+<div style="font-size:12px;letter-spacing:0.12em;opacity:0.75;text-align:center;">STATS &amp; REWARDS</div>
+<div style="text-align:center;padding:8px 2px;border-radius:8px;background:rgba(0,0,0,0.45);border:1px solid rgba(255,64,64,0.45);"><div style="font-size:10px;opacity:0.7;">NORMAL</div><div style="font-size:10px;opacity:0.6;margin-top:3px;">HEALTH</div><div style="font-size:12px;font-weight:800;">190,000,000</div><div style="font-size:10px;opacity:0.6;margin-top:6px;">REMNANTS</div><div style="font-size:14px;font-weight:800;">2,300</div></div>
+<div style="text-align:center;padding:8px 2px;border-radius:8px;background:rgba(0,0,0,0.45);border:1px solid rgba(255,64,64,0.45);"><div style="font-size:10px;opacity:0.7;">HARD</div><div style="font-size:10px;opacity:0.6;margin-top:3px;">HEALTH</div><div style="font-size:12px;font-weight:800;">218,000,000</div><div style="font-size:10px;opacity:0.6;margin-top:6px;">REMNANTS</div><div style="font-size:14px;font-weight:800;">5,250</div></div>
+<div style="text-align:center;padding:8px 2px;border-radius:8px;background:rgba(0,0,0,0.45);border:1px solid rgba(255,64,64,0.45);"><div style="font-size:10px;opacity:0.7;">ELITE</div><div style="font-size:10px;opacity:0.6;margin-top:3px;">HEALTH</div><div style="font-size:12px;font-weight:800;">250,000,000</div><div style="font-size:10px;opacity:0.6;margin-top:6px;">REMNANTS</div><div style="font-size:14px;font-weight:800;">11,500</div></div>
+</div>
+</div>
+
+<div style="font-size:13px;margin:0 0 10px;padding:8px 10px;border-radius:8px;background:rgba(0,0,0,0.35);border:1px solid rgba(74,137,255,0.3);">
+<div class="wd-drops">
+{| class="article-table sortable"
+! Weapon !! Type !! Rarity !! Level !! Normal !! Hard !! Elite
+|-
+| [[Judicator’s Flame]] {{ItemIcon|image=Judicator’s Flame.png}} || Longsword || {{Legendary}} || 450 || 0.4% || 0.48% || 0.6%
+|-
+| [[Edict of Ruin]] {{ItemIcon|image=Edict of Ruin.png}} || Longsword || {{Legendary}} || 460 || 0.25% || 0.3% || 0.375%
+|-
+| [[Censure]] {{ItemIcon|image=Censure.png}} || Katana || {{Legendary}} || 470 || 0.15% || 0.18% || 0.225%
+|-
+| [[Verdict Brand]] {{ItemIcon|image=Verdict Brand.png}} || Rapier || {{Tribute}} || 480 || 0.1% || 0.12% || 0.15%
+|-
+| [[Sentinel's Bane]] {{ItemIcon|image=Sentinel's Bane.png}} || Greatsword || {{Tribute}} || 485 || 0.02% || 0.024% || 0.03%
+|}
+
+{| class="article-table"
+! Skill !! Difficulty !! Chance
+|-
+| [[Wind Blast]] {{ItemIcon|image=Wind Blast.png}} || Normal || 0.25%
+|-
+| [[Summon Void]] {{ItemIcon|image=Summon Void.png}} || Hard || 0.4%
+|-
+| [[Arch Lightning]] {{ItemIcon|image=Arch Lightning.png}} || Elite || 1%
+|}
+
+{| class="article-table"
+! Item !! Rarity !! Difficulty !! Rubricatus !! Nythrane !! Pity
+|-
+| [[Normal Shard]] {{ItemIcon|image=Normal Shard.png}} || {{Rare}} || Normal || 100% || 33% || None
+|-
+| [[Rare Shard]] {{ItemIcon|image=Rare Shard.png}} || {{Legendary}} || Hard || 100% || 33% || None
+|-
+| [[Elite Shard]] {{ItemIcon|image=Elite Shard.png}} || {{Burst}} || Elite || 2% || 1% || 3 Rubricatus chests
+|}
+
+</div>
+</div>
+
+<div style="font-size:12px;letter-spacing:0.12em;opacity:0.75;margin:8px 0 6px;">ATTACKS</div>
+<div style="padding:9px 10px;border-radius:8px;background:rgba(24,6,6,0.72);border:1px solid rgba(170,0,0,0.4);margin-bottom:6px;"><div style="font-weight:800;">Sentinel Combo</div><div style="margin-top:4px;line-height:1.45;">Three swings about a second apart. The last one slams and reaches '''100''' studs forward, so step sideways.</div></div>
+<div style="padding:9px 10px;border-radius:8px;background:rgba(24,6,6,0.72);border:1px solid rgba(170,0,0,0.4);margin-bottom:6px;"><div style="font-weight:800;">Slam</div><div style="margin-top:4px;line-height:1.45;">One overhead slam on a '''50×100''' stud rectangle. Lands about '''0.3s''' after the swing.</div></div>
+<div style="padding:9px 10px;border-radius:8px;background:rgba(24,6,6,0.72);border:1px solid rgba(170,0,0,0.4);margin-bottom:6px;"><div style="font-weight:800;">Nuke</div><div style="margin-top:4px;line-height:1.45;">Seven pillars rise around the arena, then a blast covers the floor. Stand behind a pillar, between you and Rubricatus. He opens with this.</div></div>
+<div style="padding:9px 10px;border-radius:8px;background:rgba(24,6,6,0.72);border:1px solid rgba(170,0,0,0.4);margin-bottom:6px;"><div style="font-weight:800;">Lasers</div><div style="margin-top:4px;line-height:1.45;">'''15%''' health. Beams rise out of the floor up to '''25''' studs.</div></div>
+<div style="padding:9px 10px;border-radius:8px;background:rgba(24,6,6,0.72);border:1px solid rgba(170,0,0,0.4);margin-bottom:6px;"><div style="font-weight:800;">Red Lightning Laser</div><div style="margin-top:4px;line-height:1.45;">'''0.5%''' health per tick. Charges '''1s''', then fires '''300''' studs for '''1s'''.</div></div>
+<div style="padding:9px 10px;border-radius:8px;background:rgba(24,6,6,0.72);border:1px solid rgba(170,0,0,0.4);margin-bottom:6px;"><div style="font-weight:800;">Red Lightning Wave</div><div style="margin-top:4px;line-height:1.45;">'''4%''' health. A '''120°''' cone, '''100''' studs long, after a '''0.35s''' charge.</div></div>
+<div style="padding:9px 10px;border-radius:8px;background:rgba(24,6,6,0.72);border:1px solid rgba(170,0,0,0.4);margin-bottom:6px;"><div style="font-weight:800;">Red Lightning Discs</div><div style="margin-top:4px;line-height:1.45;">'''25%''' health each. Thrown from '''55''' studs up, one every '''0.1s''', at '''150''' studs/s.</div></div>
+<div style="padding:9px 10px;border-radius:8px;background:rgba(24,6,6,0.72);border:1px solid rgba(170,0,0,0.4);margin-bottom:6px;"><div style="font-weight:800;">Red Ground Spikes</div><div style="margin-top:4px;line-height:1.45;">'''25%''' health. '''20''' spikes in a line, up to '''100''' studs, '''0.1s''' warning each. Sidestep the line.</div></div>
+<div style="padding:9px 10px;border-radius:8px;background:rgba(24,6,6,0.72);border:1px solid rgba(170,0,0,0.4);"><div style="font-weight:800;">Falling Stones</div><div style="margin-top:4px;line-height:1.45;">'''35%''' health each. '''4''' stones, '''30''' stud radius, '''1s''' warning circle.</div></div>
+</div>
+</div>
+
+</div>
+
+
+|-|Reward Chest=
+{{TheBetweenInfo
+|title=Reward Chest Information
+|info=
+The '''Reward Chest''' appears in [[The Between]] after a boss is defeated, or after a special wave is cleared. Each item has its own chance to drop. Boss drops change with the difficulty. Special-wave weapon drops use the same chance on Normal, Hard, and Elite.
+}}
+<div class="wd-drops">
+== Boss drops ==
+=== Vaelith ===
+{| class="article-table sortable"
+! Weapon !! Type !! Rarity !! Level !! Normal !! Hard !! Elite
+|-
+| [[Fracture Fang]] {{ItemIcon|image=Fracture Fang.png}} || Longsword || {{Rare}} || 100 || 20% || 24% || 30%
+|-
+| [[Riftcleaver]] {{ItemIcon|image=Riftcleaver.png}} || Greatsword || {{Rare}} || 125 || 10% || 12% || 15%
+|-
+| [[Riftborn Scepter]] {{ItemIcon|image=Riftborn Scepter.png}} || Spear || {{Legendary}} || 135 || 5% || 6% || 7.5%
+|-
+| [[Vaelith’s Needle]] {{ItemIcon|image=Vaelith’s Needle.png}} || Rapier || {{Legendary}} || 150 || 2.5% || 3% || 3.75%
+|}
+
+{| class="article-table sortable"
+! Item !! Type  !! Normal !! Hard !! Elite
+|-
+| [[Catalyst Runes]] {{ItemIcon|image=Catalyst Runes.png}} || Currency || - || - || x1 
+|}
+
+=== Aegor ===
+{| class="article-table sortable"
+! Weapon !! Type !! Rarity !! Level !! Normal !! Hard !! Elite
+|-
+| [[Abyssal Talon]] {{ItemIcon|image=Abyssal Talon.png}} || Rapier || {{Rare}} || 210 || 5% || 6% || 7.5%
+|-
+| [[Depthpiercer]] {{ItemIcon|image=Depthpiercer.png}} || Rapier || {{Rare}} || 240 || 2.5% || 3% || 3.75%
+|-
+| [[Deepwarden’s Hook]] {{ItemIcon|image=Deepwarden’s Hook.png}} || Longsword || {{Legendary}} || 265 || 1% || 1.2% || 1.5%
+|-
+| [[Warden’s Spine]] {{ItemIcon|image=Warden’s Spine.png}} || Rapier || {{Legendary}} || 300 || 0.5% || 0.6% || 0.75%
+|}
+
+{| class="article-table sortable"
+! Item !! Type  !! Normal !! Hard !! Elite
+|-
+| [[Catalyst Runes]] {{ItemIcon|image=Catalyst Runes.png}} || Currency || - || - || x1 
+|}
+
+=== Nythrane ===
+{| class="article-table sortable"
+! Weapon !! Type !! Rarity !! Level !! Normal !! Hard !! Elite
+|-
+| [[Cinder Fang]] {{ItemIcon|image=Cinder Fang.png}} || Longsword || {{Legendary}} || 400 || 0.4% || 0.48% || 0.6%
+|-
+| [[Hollow Pyre]] {{ItemIcon|image=Hollow Pyre.png}} || Greatsword || {{Legendary}} || 425 || 0.26% || 0.3% || 0.39%
+|-
+| [[Ashwail]] {{ItemIcon|image=Ashwail.png}} || Longsword || {{Legendary}} || 435 || 0.23% || 0.27% || 0.345%
+|-
+| [[Whiteflame Lance]] {{ItemIcon|image=Whiteflame Lance.png}} || Rapier || {{Legendary}} || 455 || 0.2% || 0.24% || 0.3%
+|-
+| [[Funeral Crescent]] {{ItemIcon|image=Funeral Crescent.png}} || Scythe || {{Tribute}} || 460 || 0.13% || 0.15% || 0.195%
+|-
+| [[Palebrand]] {{ItemIcon|image=Palebrand.png}} || Rapier || {{Tribute}} || 465 || 0.05% || 0.06% || 0.075%
+|}
+
+{| class="article-table sortable"
+! Item !! Type  !! Normal !! Hard !! Elite
+|-
+| [[Catalyst Runes]] {{ItemIcon|image=Catalyst Runes.png}} || Currency || - || - || x2-3 
+|}
+
+=== Rubricatus ===
+{| class="article-table sortable"
+! Weapon !! Type !! Rarity !! Level !! Normal !! Hard !! Elite
+|-
+| [[Judicator’s Flame]] {{ItemIcon|image=Judicator’s Flame.png}} || Longsword || {{Legendary}} || 450 || 0.4% || 0.48% || 0.6%
+|-
+| [[Edict of Ruin]] {{ItemIcon|image=Edict of Ruin.png}} || Longsword || {{Legendary}} || 460 || 0.25% || 0.3% || 0.375%
+|-
+| [[Censure]] {{ItemIcon|image=Censure.png}} || Katana || {{Legendary}} || 470 || 0.15% || 0.18% || 0.225%
+|-
+| [[Verdict Brand]] {{ItemIcon|image=Verdict Brand.png}} || Rapier || {{Tribute}} || 480 || 0.1% || 0.12% || 0.15%
+|-
+| [[Sentinel's Bane]] {{ItemIcon|image=Sentinel's Bane.png}} || Greatsword || {{Tribute}} || 485 || 0.02% || 0.024% || 0.03%
+|}
+
+{| class="article-table sortable"
+! Item !! Type  !! Normal !! Hard !! Elite
+|-
+| [[Catalyst Runes]] {{ItemIcon|image=Catalyst Runes.png}} || Currency || x1-2 || x2-3 || x2-3 
+|}
+
+== Special wave drops ==
+These weapon chances are the same on Normal, Hard, and Elite.
+
+=== Horde ===
+{| class="article-table"
+! Weapon !! Type !! Rarity !! Level !! Chance
+|-
+| [[Breachknife]] {{ItemIcon|image=Breachknife.png}} || Longsword || {{Legendary}} || 125 || 10%
+|-
+| [[Onslaught Pike]] {{ItemIcon|image=Onslaught Pike.png}} || Rapier || {{Legendary}} || 150 || 2.85%
+|}
+
+=== Lava ===
+{| class="article-table"
+! Weapon !! Type !! Rarity !! Level !! Chance
+|-
+| [[Infernal Glaive]] {{ItemIcon|image=Infernal Glaive.png}} || Spear || {{Legendary}} || 75 || 10%
+|-
+| [[Cinderbrand]] {{ItemIcon|image=Cinderbrand.png}} || Rapier || {{Legendary}} || 100 || 2.85%
+|}
+
+=== Blackout ===
+{| class="article-table"
+! Weapon !! Type !! Rarity !! Level !! Chance
+|-
+| [[Dead Signal]] {{ItemIcon|image=Dead Signal.png}} || Spear || {{Legendary}} || 175 || 4%
+|-
+| [[Nightwatch Reaper]] {{ItemIcon|image=Nightwatch Reaper.png}} || Scythe || {{Tribute}} || 200 || 1.33%
+|}
+
+=== Meme ===
+{| class="article-table"
+! Weapon !! Type !! Rarity !! Level !! Chance
+|-
+| [[Lagspike]] {{ItemIcon|image=Lagspike.png}} || Greatsword || {{Legendary}} || 225 || 5%
+|-
+| [[Wi-Fi Cutter]] {{ItemIcon|image=Wi-Fi Cutter.png}} || Rapier || {{Legendary}} || 250 || 2%
+|}
+
+=== Wisp ===
+{| class="article-table"
+! Weapon !! Type !! Rarity !! Level !! Chance
+|-
+| [[Soulharvest]] {{ItemIcon|image=Soulharvest.png}} || Scythe || {{Legendary}} || 275 || 4%
+|-
+| [[Wispfang]] {{ItemIcon|image=Wispfang.png}} || Katana || {{Tribute}} || 300 || 1.33%
+|}
+
+=== Tempest ===
+{| class="article-table"
+! Weapon !! Type !! Rarity !! Level !! Chance
+|-
+| [[Tempest Crescent]] {{ItemIcon|image=Tempest Crescent.png}} || Scythe || {{Legendary}} || 325 || 4%
+|-
+| [[Stormpiercer]] {{ItemIcon|image=Stormpiercer.png}} || Rapier || {{Tribute}} || 350 || 1.33%
+|}
+
+=== Rift ===
+{| class="article-table"
+! Weapon !! Type !! Rarity !! Level !! Chance
+|-
+| [[Riftshard]] {{ItemIcon|image=Riftshard.png}} || Longsword || {{Legendary}} || 375 || 4%
+|-
+| [[Astral Breach]] {{ItemIcon|image=Astral Breach.png}} || Rapier || {{Tribute}} || 400 || 1.33%
+|}
+
+=== Bob ===
+{| class="article-table"
+! Weapon !! Type !! Rarity !! Level !! Chance
+|-
+| [[Bob’s Wrath]] {{ItemIcon|image=Bob’s Wrath.png}} || Greatsword || {{Legendary}} || 425 || 4%
+|-
+| [[Bob’s Edge]] {{ItemIcon|image=Bob’s Edge.png}} || Longsword || {{Tribute}} || 450 || 1.33%
+|}
+
+== Other drops ==
+These are not weapons. They come from the same chests.
+
+=== Shards ===
+Dropped by the [[Rubricatus, The Sentinel of Order]] and Nythrane chests. Each difficulty drops its own shard.
+{| class="article-table"
+! Item !! Rarity !! Difficulty !! Rubricatus !! Nythrane !! Pity
+|-
+| [[Normal Shard]] {{ItemIcon|image=Normal Shard.png}} || {{Rare}} || Normal || 100% || 33% || None
+|-
+| [[Rare Shard]] {{ItemIcon|image=Rare Shard.png}} || {{Legendary}} || Hard || 100% || 33% || None
+|-
+| [[Elite Shard]] {{ItemIcon|image=Elite Shard.png}} || {{Burst}} || Elite || 2% || 1% || 3 Rubricatus chests
+|}
+
+=== Armor ===
+Normal difficulty only.
+{| class="article-table"
+! Item !! Rarity !! Level !! Boss !! Chance
+|-
+| [[Riftborn Robes]] {{ItemIcon|image=Riftborn Robes.png}} || {{Legendary}} || 100 || Vaelith || 4%
+|-
+| [[Riftborn Armor]] {{ItemIcon|image=Riftborn Armor.png}} || {{Legendary}} || 150 || Vaelith || 2.5%
+|-
+| [[Warden Platemail]] {{ItemIcon|image=Warden Platemail.png}} || {{Legendary}} || 250 || Aegor || 2%
+|-
+| [[Warden Vanguard]] {{ItemIcon|image=Warden Vanguard.png}} || {{Legendary}} || 285 || Aegor || 0.66%
+|-
+| [[Nythrane Robes]] {{ItemIcon|image=Nythrane Robes.png}} || {{Legendary}} || 300 || Nythrane || 0.33%
+|-
+| [[Nythrane Chainmail]] {{ItemIcon|image=Nythrane Chainmail.png}} || {{Tribute}} || 450 || Nythrane || 0.013%
+|}
+
+=== Skills ===
+Dropped by the Rubricatus chest.
+{| class="article-table"
+! Skill !! Difficulty !! Chance
+|-
+| [[Wind Blast]] {{ItemIcon|image=Wind Blast.png}} || Normal || 0.25%
+|-
+| [[Summon Void]] {{ItemIcon|image=Summon Void.png}} || Hard || 0.4%
+|-
+| [[Arch Lightning]] {{ItemIcon|image=Arch Lightning.png}} || Elite || 1%
+|}
+
+Catalyst Runes are guaranteed from boss chests. Normal Vaelith and Aegor do not drop them. Elite Vaelith and Aegor drop 1. Normal Rubricatus drops 1–2. Hard Rubricatus, and Elite Nythrane and Rubricatus, drop 2–3.
+
+=== Auras ===
+Elite special waves only, at 1% each.
+{| class="article-table"
+! Aura !! Wave
+|-
+| [[Obtainable Auras (Mobs / Quests)#Wave_Defense_|Relentless Surge Aura]] {{ItemIcon|image=Relentless Surge Aura.png}} || Horde
+|-
+| [[Obtainable Auras (Mobs / Quests)#Wave_Defense_|Molten Heart Aura]] {{ItemIcon|image=Molten Heart Aura.png}} || Lava
+|-
+| [[Obtainable Auras (Mobs / Quests)#Wave_Defense_|Null Shroud Aura]] {{ItemIcon|image=Null Shroud Aura.png}} || Blackout
+|-
+| [[Obtainable Auras (Mobs / Quests)#Wave_Defense_|Chromatic Anomaly Aura]] {{ItemIcon|image=Chromatic Anomaly Aura.png}} || Meme
+|-
+| [[Obtainable Auras (Mobs / Quests)#Wave_Defense_|Wandering Radiance Aura]] {{ItemIcon|image=Wandering Radiance Aura.png}} || Wisp
+|-
+| [[Obtainable Auras (Mobs / Quests)#Wave_Defense_|Stormheart Aura]] {{ItemIcon|image=Stormheart Aura.png}} || Tempest
+|-
+| [[Obtainable Auras (Mobs / Quests)#Wave_Defense_|Fractured Veil Aura]] {{ItemIcon|image=Fractured Veil Aura.png}} || Rift
+|-
+| [[Obtainable Auras (Mobs / Quests)#Wave_Defense_|Redacted Presence Aura]] {{ItemIcon|image=Redacted Presence Aura.png}} || Bob
+|}
+</div>
+</tabber></div>
+__NOTOC__

@@ -1,0 +1,48 @@
+{{Unavailable|type=item}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Broken Wish Icon.png | Icon
+Broken Wish In-Game Old.png | In-Game
+</gallery>
+|type = Accessory
+|rarity = Tribute
+|level = 1
+|def = 1,000
+|obtain = Win BGM's Broken Wish event
+|abilities = *+1% Stamina Regeneration
+*+1% Health Regeneration
+|description=
+|cost=None
+}}
+
+==Overview==
+'''{{PAGENAME}}''' was a <span style="color:#AB8C42">Tribute</span> level 1 Shield, obtained by winning BGM's Broken Wish event. It had 1,000 defense and granted a +1% stamina and health regeneration buff.
+
+This item has been replaced by [[Cosmos Annihilation]] and is not obtained through normal means.
+
+==Trivia ==
+*This shield's model was flipped the wrong direction when equipped.
+*This shield had the same style as [[Broken Promise]].
+
+==Owners==
+Total Known Supply: '''1'''
+{| class="sortable mw-collapsible mw-collapsed fandom-table"
+|+Broken Wish Owners
+|Jsarko123
+|1
+|}
+
+[[Category:Tributes]]
+[[Category:Tribute]]
+[[Category:F-1]]
+[[Category:Event Item]]
+[[Category:Unobtainable]]
+[[Category:Level 1]]
+[[Category:Accessory]]
+[[Category:Shields]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Shield]]
+[[Category:Items]]

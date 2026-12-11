@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Council.png | Icon
+CouncilIG.png | In-game
+SBO_Council.JPG | SBO
+</gallery>
+|type = Longsword
+|obtain = [[Dungeon Crusader]]
+|level = 75
+|rarity = Rare
+|crit = 12%
+|dmg = Clean: 824
+Max: 1,318
+|description=This weapon's name stems from how it was wielded by the Plateau's ex-council members.}}
+== Overview ==
+'''Council''' is a <span style="color:#117CAE">Rare</span> level 75 longsword, dropped by [[Dungeon Crusader]]s in [[Blooming Plateau]]. It has a 12% critical chance and deals 824 damage. When [[Upgrading|upgraded]] to +15, it does 1,318 damage.
+
+The drop rate for this item is 1%.
+
+== Trivia ==
+* For a long period of time, '''Council'''<nowiki/>'s y<nowiki/>ellow portion occupied the same space as the silver portion of the blade on one side, resulting in clipping issues. This was later fixed.
+*'''Council''' is a returning sword from ''Swordburst Online''.
+** In the first game, '''Council''' had a special stat, called "+9001 Justice".
+
+* '''Council'''<nowiki/>'s value in SBO was absurdly high as the sword looked nice, had high damage, the +9001 Justice stat (which was cosmetic), and a +1 Speed Stat. 
+
+* '''Council''' in SBO dropped from both the [https://saob.fandom.com/wiki/Earth_Guardian Earth Guardian] and the [https://saob.fandom.com/wiki/Garish_Gerberea Garish Gerberea,] which both had fairly equal strength, meaning value was somewhat consistent.
+
+* When using a skill '''Council''' will temporarily glow neon colors.
+
+[[Category:Blooming Plateau]]
+[[Category:Drop Item]]
+[[Category:F8]]
+[[Category:Level 75]]
+[[Category:Longsword]]
+[[Category:Rare]]
+[[Category:Weapons]]
+[[Category:1HSword]]

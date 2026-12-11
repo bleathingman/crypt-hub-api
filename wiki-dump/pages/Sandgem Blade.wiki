@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|type = Katana
+|obtain = [[Green Patrolman]]
+|level = 48
+|image = <gallery>
+Sandgem Blade.png | Icon
+SandgemKatana.png | In-game
+</gallery>
+|rarity = Uncommon
+|crit = 15%
+|dmg = Clean: 389
+Max: 544
+|description=A brown katana with a serrated edge and a large, neon yellow portion in the flat of the blade near the tip. It seems to be made out of stone like many other weapons from Floor 5.}}
+
+== Overview ==
+'''Sandgem Blade''' is an <span style="color:#2BAA44">Uncommon</span> level 48 katana, dropped by [[Green Patrolman|Green Patrolmen]] in [[Desolate Dunes]]. It has a 15% critical chance and does 389 damage. When [[Upgrading|upgraded]] to +10, it does 544 damage.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+*<nowiki/>'''Sandgem Blade'''<nowiki/>'s e<nowiki/>dge is one of several serrated katanas, with others being [[BushBack Blade|Bushback Blade]], [[Estranged Blade]], [[Aspiration]], [[Valikaze]] and [[Ashrune Blade]]
+*This item is very good for [[Upgrade Crystal|uncommon crystal]] farming as '''Green Patrolmen''' spawn in very large numbers.
+
+[[Category:Desolate Dunes]]
+[[Category:Drop Item]]
+[[Category:F5]]
+[[Category:Katana]]
+[[Category:Level 48]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:Items]]

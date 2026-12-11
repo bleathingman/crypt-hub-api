@@ -1,0 +1,34 @@
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item infobox
+|name =Shard of Judgement
+|image = <gallery>
+Shard of Judgement.png
+</gallery>
+|type = Material
+|rarity = Tribute
+|def = 
+|obtain = [[Eternal Domain Dungeon]] 
+|desc=
+|description=Gives Realm Judgement or 150,000 Vel if player already has skill
+|cost=Untradeable}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Material, dropped by dropped by completing the [[Eternal Domain Dungeon]] during the 2025 Swordburst 2 x Fabled Legacy collaboration.
+
+The drop rate for this item is '''0.5% (1/200)'''.
+
+*When used, it will give you the [[Realm Judgement]] skill.
+**If you already have the skill, using the shard again will give you 150,000 [[Vel]] instead.
+
+==Trivia==
+
+* This item was added to the game on '''September 4th, 2025'''.
+
+*
+
+[[Category:Items]]
+[[Category:Tribute]]
+[[Category:Material]]
+[[Category:Level 0]]
+[[Category:Event Item]]
+[[Category:Event]]

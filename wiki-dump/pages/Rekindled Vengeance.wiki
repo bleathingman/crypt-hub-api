@@ -1,0 +1,23 @@
+{{ItemID}}
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Rekindled Vengeance.png | Icon
+Rekindled Vengeance in game front.png | In-game (Front)
+Rekindled Vengeance.png in game back.png | In-game (Back)
+</gallery>|type=Armor|rarity=Legendary|level=325|def=Clean: 312,000
+Max: 436,800|obtain=[[Rekindled Unborn]]|abilities=* +20% Health Regeneration
+* +20% Stamina Regeneration|cost=None}}
+
+== Overview ==
+'''{{PAGENAME}}''' is <span style="color:#970DAA">Legendary</span> level 325 armor, dropped by [[Rekindled Unborn]] in [[Undershroud]].  At base, it provides the player with 312,000 defense. When [[Upgrading|upgraded]] to +20, it provides the player with 436,800 defense. In addition, it grants the user +20% health regeneration buff and a +20% stamina regeneration buff.
+
+The drop rate for this item is '''0.4% (1/250)'''.
+
+== Trivia ==
+
+* This armor was added to '''Rekindled Unborn's''' drop pool on '''June 13th, 2025'''.
+* '''Rekindled Vengeance''' is a colorful play on '''Rekindled Unborn'''<nowiki/>'s name, giving you the idea that what it gives you, you can use what it gave you against itself.
+* This armor is comparable to that of [[Infernum Loricam]], having very similar stats to it.
+** '''Rekindled Venegance''' only has 5,035 less defense than '''Infernum''', though has 14% more stamina regeneration in comparison, but has 1% less health regeneration. It also has the same drop rate (1/250).
+*** '''Rekindled Venegance''' was probably intended to be a more "regeneration friendly" variant of '''Infernum'''.
+**** This armor may become the next common "necessary" armor in order to properly AFK in higher level areas of the game.
+[[Category:Armor]]

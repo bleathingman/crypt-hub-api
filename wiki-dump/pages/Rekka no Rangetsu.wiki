@@ -1,0 +1,37 @@
+{{Contributor item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Rekka.png | Icon
+Rekka_In_Game.png | In-game
+</gallery>
+|type=Exclusive Longsword <small>(Longsword)</small>
+|rarity=Tribute
+|level=1
+|dmg=61,250
+|crit=24%
+|abilities=+11% Health Regeneration
+}}
+==Overview==
+<b>{{PAGENAME}}</b> is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 1 Longsword. This weapon can not be dropped as it is a [[Contributors Weapons|Contributor Weapon]] made for [https://www.roblox.com/users/114148190/profile Voltexshot]. It has a 24% critical chance and does 61,250 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +11% health regeneration buff.
+
+This weapon was created for Voltexshot's contributions to the Swordburst 2 game.
+
+==Trivia==
+*kobold code: in the name of Regunku guild I rjgunhacker will help and defend the kobold army and protect the innocent and the guilty will prevail there own accord and will punish and banish the poeple who wronged of the power and might of the kobold code!!!!!!!!!
+*poeple often called voltex "rjgun" or "hacker" due to his suspicion username "rjgunhacker" but within the discord realm they call him "volt" or "voltex"
+*you can only see voltex with the wood mask on with the set of coffin on his back and necromancer armor on
+*the name within the sword named "Rekka no Rangetsu" means "Flaming red blade" or "blood moon blade"
+*the weapon was reforged in order to use it against to the people of arcadia it was once wield by a named ryutama a once fabled sword-man within the land of helmfirth he fought bravely and able to out-match the grim-overseer but grim overseer rip-out a portal and throw ryutama to the other realm
+*after the aftermath ryutama saw the world in a different ways its digital hypersiddia then the three gods of the digital world stand before them and question "are you the chosen god?" he replied "maybe but we will see about that" he fought out the three digital gods Ra , Ka and Da ryutama was was out-match with the powers of the digital gods and wanted a power to fight-back once more a digital fragment appear within his hands and covered with blood of his own within that moment on a digital blood moon appeared before him and suddenly changed his appearance his broken swords covered with blood and digital fragments turning his sword "Raikiri" into two swords named "rekka no rangetsu"
+*his eyes turned into a glowing blood red covered within the wooden red mask and carrying the coffin giving him the power and the strength began to burst giving his swords the power to protect and save someone from the dangers on this sword.
+
+[[Category:Longsword]]
+[[Category:Contibutor]]
+[[Category:Tributes]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Contributor Weapon]]
+[[Category:Unobtainable]]

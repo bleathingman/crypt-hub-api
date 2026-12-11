@@ -1,0 +1,42 @@
+{{Location_infobox|name = Chamber 001|image = Chamber 001.png|floor = [[Transylvania|F10]]|type = Transylvania|inhabitants = *[[Undead Servant]]
+*[[Winged Minion]]|level=92 - 100|theme = F10}}
+== Overview ==
+'''Chamber 001''' is a room inside of the [[Eve Citadel]].<br>
+It consists of a round arena within four [https://swordburst2.fandom.com/wiki/Winged_Minion Winged Minions] at the cardinal spots and one [https://swordburst2.fandom.com/wiki/Undead_Servant Undead Servant] in the middle of them. The doors lead back to different areas of the [[Main Hall]].
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #868f9c" | Enemy
+! style="text-align:center; background-color: #868f9c" | Respawn Time
+! style="text-align:center; background-color: #868f9c" | Health
+! style="text-align:center; background-color: #868f9c" | Exp
+! style="text-align:center; background-color: #868f9c" | Damage
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Vel
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Drops
+|-
+|[[Winged Minion]]
+|30s
+|60,000
+|218
+|825
+|0 - 25 
+|{{ItemIcon|Almace}} {{ItemIcon|Scarlet Veil Blade}} {{ItemIcon|Fleshrender}} 
+|-
+|[[Undead Servant]]
+|30s
+|175,000
+|507
+|1,250
+|10 - 90
+|{{ItemIcon|Rupture}}{{ItemIcon|Nightplate Shield}} 
+|}
+
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Dungeon]]
+[[Category:Locations]]
+[[Category:Eve Citadel]]
+[[Category:Level 92]]
+[[Category:Level 96]]
+[[Category:Level 98]]
+[[Category:Level 100]]

@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Unobtainable|desc=This item is not obtainable in game via farming and cannot be traded under any circumstances.}}
+
+{{Item infobox
+|type = Dagger <small>(Longsword)</small>
+|obtain = Early Access
+|level = 1
+|rarity = Rare
+|crit = 12%
+|dmg = Clean: 10
+Max: 260
+|image = <gallery>
+Ruby Edge.png | Icon
+Ruby_edge.jpg | In-game
+InfoRubyEdge.pngSee | In-game
+</gallery>
+|cost = None|description = A dagger given to Early Access players on release of the game}}
+
+== '''Overview''' ==
+'''Ruby Edge''' is a <span style="color:#117CAE">Rare</span> level 1 dagger. It has a 12% critical chance and deals 10 damage. When upgraded to +15, it does 260 damage.
+
+This was given to all [[Early Access]] players in the 11/8/17 update.
+
+== Trivia==
+*'''Ruby Edge''' was the first dagger added to the game.
+**It was also the first non-sword weapon, with the second being [[Cataclysm]].
+* Since '''Ruby Edge''' is for users that purchased [[Early Access]], this weapon '''cannot be traded or [[Dismantling|dismantled]].'''
+* This weapon is considered a vanity item due to its exclusivity and lack of damage output.
+* '''Ruby Edge''' is registered as a longsword such that it can be dual-wielded with any longsword and use longsword-specific skills.
+*'''Ruby Edge '''previously had the smallest hitbox of any weapon.
+**This has been dethroned by the [[Fist]].
+*When maxed out, the damage bonus in proportion to the raw damage is the most out of any item in the game, with a +15 '''Ruby Edge''' dealing 26x its original damage.
+**Normally, <span style="color:#117CAE">Rare</span> weapons will only receive a 60% increase which is 1.6x the original. 
+
+[[Category:Weapons]]
+[[Category:Dagger]]
+[[Category:Early Access]]
+[[Category:Rare]]
+[[Category:Level 1]]
+[[Category:Longsword]]
+[[Category:Unobtainable]]
+[[Category:Untradable]]

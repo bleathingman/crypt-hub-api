@@ -1,0 +1,48 @@
+{{ItemID}}
+{{Item_infobox
+|name=Odyssey
+|type=Spear
+|rarity=Burst
+|level=350
+|dmg=Clean: 20,245
+Max: 50,612
+|crit=42%
+|abilities=*+18% Health Regeneration
+*+18% Stamina Regeneration
+|obtain=[[Crystal Forge]]
+|image=
+<gallery>
+Odyssey.png | Icon
+Odyssey ingame.png | In-game
+</gallery>
+| cost = Untradable
+}}
+
+== Details ==
+'''Odyssey''' is a level 350 <span style="color:#340001">Burst</span> spear, crafted in the [[Crystal Forge]]. It has a 42% critical chance and does 20,245 damage. When [[Upgrading|upgraded]] to +25, it does 50,612 damage. In addition, it grants the user a 18% health regeneration buff and a 18% stamina regeneration buff.
+
+To craft, it requires 12 Million [[Vel]] as well as the following non-upgraded items: 
+*Three [[Upgrade Crystal|Burst Upgrade Crystals]]. {{ItemIcon|Burst Upgrade Crystal}}
+*One [[Undying Flame Essence]]. {{ItemIcon|Undying Flame Essence}}
+*One [[Gungnir]]. {{ItemIcon|Gungnir}}
+*One [[Igalima]]. {{ItemIcon|Igalima}}
+*One [[Augustus]]. {{ItemIcon|Augustus}}
+
+== Trivia ==
+
+* This was the largest spear in the game before being dethroned by [[Guardian's Divine Harbinger]]. But still the longest in terms of overall length.
+* Interestingly, [[Omen]], [[Opposer]], [[Onslaught]], [[Ordinance]] and '''Odyssey''' all share a similar symbol on their design.
+
+
+[[Category:Spear]]
+[[Category:Burst]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Crystal Forge]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Level 350]]
+[[Category:Untradable]]

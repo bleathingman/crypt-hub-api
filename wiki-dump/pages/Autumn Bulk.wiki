@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Autumn Bulk.png | Icon
+Autumn Bulk in-game.png | In-game
+</gallery>
+|type = Katana
+|obtain = [[Redthorn Tortoise]]
+|level = 24
+|rarity = Rare
+|crit = 15%
+|dmg = Clean: 145
+Max: 232
+|description = 
+|cost = }}
+
+==Overview==
+'''Autumn Bulk''' is a <span style="color:#117CAE">Rare</span> level 24 katana, dropped by the [[Redthorn Tortoise]] in [[Redveil Grove]]. It has a 15% critical chance and does 145 damage. When [[Upgrading|upgraded]] to +15, it does 232 damage.
+
+The drop rate for this item is 1%.
+
+== Trivia ==
+
+* Much like [[Lumiere]], it has the drop rate of a regular mob instead of a mini-boss.
+
+[[Category:Drop Item]]
+[[Category:F2]]
+[[Category:Katana]]
+[[Category:Level 24]]
+[[Category:Redveil Grove]]
+[[Category:Rare]]
+[[Category:Weapons]]

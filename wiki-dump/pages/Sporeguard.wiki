@@ -1,0 +1,26 @@
+{{ItemID}}
+{{Item infobox|name=Sporeguard|image=<gallery>
+Sporeguard.png | Icon
+Sporeguard in game front.png | In-game (Front)
+Sporeguard in game back.png | In-game (Back)
+</gallery>|type=Armor|rarity=Rare|level=60|def=Clean: 3,970
+Max: 5,558|abilities=* +3% Health Regeneration
+* +2% Stamina Regeneration|obtain=[[Gloom Shroom]]|description=TBA}}
+==Overview==
+'''Sporeguard''' is a level 60 <span style="color:#117CAE">Rare</span> armor, dropped by [[Gloom Shroom]] in [[Entoloma Gloomlands]]. At base, it has a defense of 3,970. When [[Upgrading|upgraded]] to +15, it provides the player 5,558 defense. In addition, it grants the user a 3% health regeneration buff and a 2% stamina regeneration.
+
+
+The drop rate for this item is 2%.
+
+==Trivia==
+Despite being a Rare, This item has a very low defense for its level. Compared to [[Demonic Pelt Armor]] at Full Upgrade, it is barely its superior by having 93 defense over it. This makes this armor obsolete, as it is barely stronger than a common 5 levels lower than its own.
+[[Category:Rare]]
+[[Category:Armor]]
+[[Category:Level 60]]
+[[Category:Entoloma Gloomlands]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]

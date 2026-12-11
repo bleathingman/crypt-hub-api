@@ -1,0 +1,39 @@
+{{Contributor item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Anti-Conflict.png | Icon
+Anti-Conflict_In_Game.png | In-game
+</gallery>
+|type=Contributor Hammer (Scythe)
+|rarity=Tribute
+|level=1
+|dmg=1,500,000
+|crit=54%
+|abilities=+5% Health and Stamina Regeneration}}
+==Overview ==
+<b>{{PAGENAME}}</b> is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 1 Hammer. This weapon can not be dropped as it is a [[Contributors Weapons|Contributor Weapon]] made for [https://www.roblox.com/users/101291900/profile sulierbean3].  It has a 54% critical chance and does 1,500,000 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +5% health and stamina regeneration buff.
+
+This weapon was created for sulierbean3's contributions to the Swordburst 2 game.
+
+==Trivia ==
+*The [[Tributes|<span style="color:#AB8C42">Tribute</span>]] weapon [[Demon's Shadow]] is based off the design for this weapon.
+*Anti-Conflict is the weapon (Hammer/Axe Hybrid) of the Anti-Demon part of the Demon Face species.
+*It is called Anti-Conflict due to it being the opposite of Demon's Conflict having the opposite color scheme.
+*Anti-Demon and Conflict Demon are both from the same origin of once being only light or dark, once both touched their opposite force they turned into what they are now, they are both known to fight each other but it is unknown what their goals are.
+*[[Demon's Shadow]] is a prelude to Anti-Conflict before it touched the light.
+*As of now Anti-Demon and Nightmare Demon are the only Demons to not have a nightmare form.
+
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Contibutor]]
+[[Category:Tributes]]
+[[Category:Tribute]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Hammer]]
+[[Category:Unobtainable]]
+[[Category:Contributor Weapon]]

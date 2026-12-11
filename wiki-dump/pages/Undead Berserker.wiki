@@ -1,0 +1,33 @@
+{{Mob infobox
+|found = *[[Va' Rok]]
+*[[Lair of Doom]]
+*[[Burning Abyss]]
+*[[Twilight Cathedral]]
+|respawn time = 30s
+|exp = 281
+|vel = 100 - 201
+|drops = 
+* [[Divine Inferno]] [[File:Divine Inferno.png|20x20px]]
+* [[Recidivist]] [[File:Recidivist.png|20x20px]]
+* [[Ashrune Shield]] [[File:Ashrune Shield.png|20x20px]]
+|image = berserkerr.png
+|hp = 135,000
+|dmg = 1,500|type=Mob|description=The skeletal remains of a ferocious and fearsome warrior, whose rage sets its skull ablaze, resurrected to fight once more. It wields 2 mighty battle axes, and wears body armor to protect its surprisingly sturdy body of bone.}}
+
+== Overview==
+The '''Undead Berserker''' is a mob found in the dungeons of [[Va' Rok]]. When defeated, it grants the player with 281 [[experience]] and 100-201 [[Vel]]. It has a 1% chance to drop [[Divine Inferno]], [[Recidivist]], or [[Ashrune Shield]].
+
+== Trivia==
+*The '''Undead Berserker''' deals the same damage as [[Mortis the Flaming Sear]].
+*This mob is a stronger variant of the [[Undead Warrior]].
+*The model of this mob was re-used for the [[Undead Servant]], and then later with [[Egnor, the Undead King]].
+**These two mobs are both the only regular enemies to drop shields.
+**This version of the mob has a white skull.
+[[Category:Mobs]]
+[[Category:F9]]
+[[Category:Va' Rok]]
+[[Category:Dungeon]]
+[[Category:Lair of Doom]]
+[[Category:Twilight Cathedral]]
+[[Category:Burning Abyss]]
+[[Category:Skeleton]]

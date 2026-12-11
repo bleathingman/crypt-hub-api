@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|type=Accessory (Shield)
+|image=<gallery>
+Bunny Blessing.webp | Icon
+Bunny Blessing Shield ING.png | In-game
+</gallery>
+|def=115,000
+|level=415
+|abilities=* 35% Health Regeneration
+* 35% Stamina Regeneration
+|rarity=Legendary
+|obtain=[[Alpha Killer Bunny]]
+|description=
+|name=Bunny Blessing}}
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:Magenta">Legendary</span> level 415 accessory, dropped by [[Alpha Killer Bunny]] in [[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]] It has 115,000 defense and grants a +35% health and stamina regeneration buff.
+
+The drop rate for this item is 1/800.
+<br style="clear:both;" />
+
+==Trivia==
+*Its stats is identical to [[Svalinn]], but its level requirement is higher.
+
+[[Category:Level 415]]
+[[Category:Mini-Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Accessory]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]

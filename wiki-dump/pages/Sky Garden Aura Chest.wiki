@@ -1,0 +1,58 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:SkyGardenChest.png|centre|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Aroma Halo
+| icon = Aroma Halo.png
+| image1 = Haloo.png
+| image2 = Aroma_Halo2.gif
+}}
+|-
+{{Aura Gallery
+| title = Gilded Leaf
+| icon = Gilded Leaf.png
+| image1 = Moreleaf.png
+| image2 = Gilded_Leaf2.gif
+}}
+|-
+{{Aura Gallery
+| title = Floral Gust
+| icon = Floral Gust.png
+| image1 = Flowergust.png
+| image2 = Floral Gust GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Cleansing Star
+| icon = Cleansing Star.png
+| image1 = Galinha.png
+| image2 = Cleansing_Star2.gif
+}}
+|-
+{{Aura Gallery
+| title = Cloud
+| icon = Cloud.png
+| image1 = Clouds.png
+| image2 = Cloud2.gif
+}}
+|-
+{{Aura Gallery
+| title = Featherweight 
+| icon = Featherweight.png
+| image1 = Moregalinha.png
+| image2 = Featherweight2.gif
+}}
+|}
+[[Category:Aura]]
+[[Category:Chest]]
+[[Category:Rare]]
+[[Category:Burst Store]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]

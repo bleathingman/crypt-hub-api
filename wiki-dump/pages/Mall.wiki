@@ -1,0 +1,19 @@
+{{Location_infobox|name = Mall|image = <gallery>
+Mall.png | Main Area
+MallLobby.png | Lobby
+</gallery>|theme = F11|floor = [[Hypersiddia|F11]]|type = Spawn Area|inhabitants = }}
+== Overview ==
+The '''Mall''' is an area in [[Hypersiddia]]. It contains the spawn pad and the entrance to the [[Disco Ballroom]].
+
+Throughout the area, there are holographic screens saying "WELCOME TO HYPERSIDDIA!!!!" with large buildings surrounding area. The main portion of the '''Mall''' is down the slope from the spawn pad.
+
+To the far left, there is a purple-accented building that leads into the '''Disco Ballroom'''. In the tower just to the left of the downwards ramp there is an elevator with a glowing yellow button that leads to a sort of lobby containing several sets of tables and chairs, a huge window overlooking '''Hypersiddia''', various images on the walls and a miniature model of the city.
+
+== Trivia ==
+
+* The miniature city in the lobby has a tiny teleport pad which actually functions just like the actual spawn pad, although players cannot spawn on it.
+*Prior to the addition of '''Hypersiddia'''<nowiki/>'s dungeon, this was just a plain, flat area.
+
+[[Category:Locations]]
+[[Category:Hypersiddia]]
+[[Category:F11]]

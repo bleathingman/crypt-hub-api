@@ -1,0 +1,30 @@
+{{ItemID}}
+{{Item_infobox|name=Hellscape|type=Spear|rarity=Uncommon|level=78|dmg = Clean: 864
+Max: 1,209|crit=21%|cost=|obtain=*[[Fishrock Spider]]
+*[[Enraged Lingerer]] |description=|image=<gallery>
+Hellscape.png | Icon
+Hellscape ingame new.png | In-game
+ScapeSpear.png | In-game (Old)
+</gallery>}}
+
+==Overview==
+
+The '''Hellscape''' is an <span style="color:#2BAA44">Uncommon</span> lvl 78 spear, dropped by [[Fishrock Spider]] and [[Enraged Lingerer]] in [[Va' Rok|Va'Rok]]. It has a 21% critical chance and does 864 damage. When upgraded to +10 it does 1,209 damage.
+
+The drop rate for this item is 2%.
+
+==Trivia==
+
+* The '''Hellscape''' is the first spear to be in the drop pool of 2 different mobs.
+* This weapon closely resembles the [https://en.wikipedia.org/wiki/Naginata Naginata polearm].
+*This spear could be easily confused with the [[Hellscape Body Aura]].
+*
+
+*
+[[Category:Uncommon]]
+[[Category:Spear]]
+[[Category:Va' Rok]]
+[[Category:Level 78]]
+[[Category:F9]]
+[[Category:Drop Item]]
+[[Category:Weapons]]

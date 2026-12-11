@@ -1,0 +1,37 @@
+{{Ability_infobox
+|image=<gallery>
+MSIcon.png | Icon
+Meteor.gif | In-Game
+</gallery>
+|type=Offensive
+|obtain=[[Atheon]]
+|damage=
+<div style="text-align:left;">
+935% 
+*310%  <small>(Impact Hit) (55,000 base)</small>
+*125% x5  <small>(Fire DoT)</small>
+</div>
+|cost=35%
+|description=Meteors!
+|cooldown=15s}}
+
+==Overview==
+'''{{PAGENAME}}''' is a universal [[Skills|skill]] dropped by [[Atheon]].
+
+The drop rate for this item is '''0.4% (1/250)''', however, it is guaranteed to drop after '''500''' kills due to a unique pity system.
+*Since it depends on 2 probabilities (the drop chance itself and the chance that the Corrupted Boss does not appear) and taking into account the pity, the drop rate for this item is '''0.239% (1/418)'''.
+
+'''As it is a skill, this cannot be traded.'''
+
+==Trivia==
+*From release of Version 183, {{PAGENAME}} was added, released on '''July 24th, 2023'''.
+*On the release of [[Spooky Hollow 2023 (SB2 Event)]], the fire DoT damage was buffed from 50% to 120%.
+**Then, the impact damage was increased from 300% to '''310%''', and the Fire DoT was raised from 120% to '''125%'''.
+*The burn damage does not stack when other people use the skill at the same time.
+**This means it can potentially deal less damage than [[Summon Pistol]], which gives it a large damage loss, this was done to balance out the skill.
+*This skill used to have a drop rate of '''0.25% (1/400)'''. This was buffed to the current 0.4% on '''April 12th, 2024'''.
+[[Category:Drop Item]]
+[[Category:Skills]]
+[[Category:Boss Drop]]
+[[Category:F12]]
+[[Category:Pity]]

@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Winged Slicer.png | Icon
+WingedSlicerScythe.png | In-game (Current Animation)
+Winged Slicer In-game.jpeg  | In-game (Old)
+</gallery>
+|type=Limited Merchant (Limited Scythe)
+|rarity=Legendary
+|level=55
+|dmg=Clean: 580
+Max: 1,160|crit=30%|abilities=*+5% Health Regeneration
+*+8% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 3,500,000
+|obtain=*[[Arcadia Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 55 Scythe, purchasable for 3,500,000 Vel from the [[Arcadia Exclusive Shop]] in [[Arcadia]]. It has a 30% critical chance and does 580 damage. When [[Upgrading|upgraded]] to +20, it does 1,160 damage. In addition, it grants the user a +5% health regeneration buff and +8% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Arcadia Exclusive Shop]] on '''July 21st, 2024'''.
+
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Scythe]]
+[[Category:2HSword]]
+[[Category:Level 55]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

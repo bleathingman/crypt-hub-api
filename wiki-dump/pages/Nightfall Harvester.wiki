@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Nightfall Havester.png | Icon
+Nightfallscythephaseroom.png | In-game (Current Animation)
+Harvest.gif | In-game GIF
+64de6ec4-66eb-4fc2-8180-3d0c7f91d321.png | In-game (Old)
+Nightfall Harvester In-game GIF.gif | In-game GIF(old)
+</gallery>
+|type=Limited Merchant (Limited Scythe)
+|rarity=Tribute
+|level=250
+|dmg=Clean: 7,200
+Max: 14,400
+|crit=25%
+|abilities=*25% Health Regeneration
+*25% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 18,000,000
+|obtain=*[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''Nightfall Harvester''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 250 Scythe, purchasable for 18,000,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 25% critical chance and does 7,200 damage. When [[Upgrading|upgraded]] to +20, it does 14,400 damage. In addition, it grants the user a +25% health regeneration buff and +25% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''July 14th, 2024'''.
+
+[[Category:Items]]
+[[Category:Scythe]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:2HSword]]
+[[Category:Level 250]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

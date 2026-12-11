@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Unobtainable|desc=This item item is no longer obtainable, it's only available through trading of this item or the [[Gift of Helmfirth]].}}
+{{Item infobox
+|image = <gallery>
+Glacier's Gift.png | Icon
+Glacier's Gift In-game.png | In-game
+</gallery>
+|type = Limited Spear
+|obtain = [[Gift System|Gift of Helmfirth]]
+|level = 150
+|rarity = Rare
+|crit = 21%
+|dmg = 3,350
+|description = 
+|cost=None
+|abilities=*+2% Stamina Regeneration
+*+2% Health Regeneration}}
+
+==Overview==
+'''Glacier's Gift''' is a <span style="color:#117CAE">Rare</span> level 150 Spear that is obtained from the [[Gift System|Gift of Helmfirth]] during the 2023 Winter Event. It has a 21% critical chance and deals 3,350 damage. This item is not upgradable. In addition it provides the user a +2% health and stamina regeneration buff.
+
+==Trivia ==
+
+[[Category:Rare]]
+[[Category:Spear]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Level 150]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]

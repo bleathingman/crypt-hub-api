@@ -1,0 +1,31 @@
+{{Unavailable|desc=The festive gifts are no longer on sale.}}
+
+{{Item infobox
+|image = <gallery>
+Big Festive Gift.png | Big
+Small Festive Gift.png | Small
+</gallery>
+| type = Material
+| rarity = Rare
+| cost =
+* <s>Small: <span style="color:#AB8C42;">500 [[File:RobuxIcon.png|15px]]
+* Big: <span style="color:#AB8C42;">750 [[File:RobuxIcon.png|15px]]}}
+
+
+== Overview ==
+The '''Festive Gifts''' were two items that were available in the Burst Store during Christmas 2017 and locked until 11:59 PM EST. 
+* The '''Small Gift''' for 500R$ contained the [[Festive Cape]].
+* The '''Big Gift''' for 750R$ contained the [[Festive Scarf]].
+
+In rare instances, these gifts may bug out and will grant players both accessories.
+
+== Controversy ==
+There were many controversies regarding these items, such as:
+* Calling them gifts when people had to pay for them.
+* The price of the items without knowing what was inside them.
+* Initially not receiving the items after they were released.
+* There were no event bosses, unlike the Thanksgiving event which featured [[Gorrock the Grove Protector]].
+[[Category:Rare]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Robux]]

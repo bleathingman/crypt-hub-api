@@ -1,0 +1,280 @@
+==List of Robux Auras==
+
+<tabber>
+Permanents =
+{| class="fandom-table" style="text-align:center; width: 100%"
+! Aura
+! Image
+! In-game Effect
+|- <span id="1"></div>
+{{Store Aura Gallery
+| title = Blue Burst Aura
+| icon = Blue Burst Aura.png
+| image1 = In-gameBlueBurst.png
+| image2 = Blue Burst BA In-game GIF.gif
+| cost = 400
+| body = yes
+}}
+|- <span id="2"></div>
+{{Store Aura Gallery
+| title = Orange Burst Aura
+| icon = Orange Burst Aura.png
+| image1 = In-gameOrangeBurst.png
+| image2 = Orange Burst BA In-game GIF.gif
+| cost = 400
+| body = yes
+}}
+|- <span id="3"></div>
+{{Store Aura Gallery
+| title = Ember
+| icon = Ember.png
+| image1 = In-gameEmber.png
+| image2 = Ember BA In-game GIF.gif
+| cost = 250
+| body = yes
+}}
+|}
+
+|-| Bundles = 
+{| class="fandom-table" style="text-align:center; width: 100%"
+! Aura
+! Image
+! In-game Effect
+|-
+{{Store Aura Gallery
+| title = Frostbound Body Aura
+| icon = Frostbound Body Aura.png
+| image1 = Frostbound Body Aura in game.png
+| image2 = Frostbound Body Aura in game.gif
+| cost = 1,200
+| body = yes 
+| unobtainable = yes
+| bundle = yes
+}}
+|-
+{{Store Aura Gallery
+| title = Maow Body Aura
+| icon = Maow Body Aura.png
+| image1 = Maow Body Aura In-Game.gif
+| image2 = Maow Body Aura In-Game.gif
+| cost = 2,000
+| stats = +20% Health Regeneration, +20% Stamina Regeneration, +5% Speed Boost, +5% Jump Boost.
+| body = yes
+| bundle = yes
+}}
+|-
+{{Store Aura Gallery
+| title = Maow Aura
+| icon = Maow Aura.png
+| image1 = Maow Aura In-Game.gif
+| image2 = Maow Aura In-Game.gif
+| cost = 2,000
+| bundle = yes
+}}
+|-
+{{Store Aura Gallery
+| title = Crimson Flame Body Aura
+| icon = Crimson Flame Body Aura.png
+| image1 = crimson flame back.png
+| image2 = Crimson Flame BA Effect.gif
+| cost = 2,500
+| body = yes 
+| unobtainable = yes
+| bundle = yes
+}}
+|-
+{{Store Aura Gallery
+| title = Idol Star Body Aura
+| icon = Idol Star Body Aura.png
+| image1 = IdolStarING.png 
+| image2 = Idol Star Body Aura GIF.gif
+| cost = 2,999
+| stats = +25% Health Regeneration, +25% Stamina Regeneration, +5% Jumpboost, +8% Speedboost
+| body = yes 
+| unobtainable = yes
+| bundle = yes
+}}
+|-
+{{Store Aura Gallery
+| title = Arising Star Aura
+| icon = Arising Star.png
+| image1 = ArisingStarING.png 
+| image2 = Arising Star Aura GIF.gif
+| cost = 2,999
+| unobtainable = yes
+| bundle = yes
+}}
+|-
+{{Store Aura Gallery
+| title = Twin Tail Star Body Aura
+| icon = Twin Tail Star Body Aura.png
+| image1 = Twintail Star Body Aura ING.png
+| image2 = Twintail Star Body Aura GIF.gif
+| cost = 3,500
+| stats = +25% Health Regeneration, +25% Stamina Regeneration, +5% Jumpboost, +7% Speedboost
+| body = yes 
+| bundle = yes
+}}
+|-
+{{Store Aura Gallery
+| title = Twin Tail Star Aura
+| icon = Twin Tail Star Aura.png
+| image1 = Twintail Star Aura ING.png
+| image2 = Twintail Star Aura GIF.gif
+| cost = 3,500
+| bundle = yes
+}}
+|}
+
+|-| Valentine's Day = 
+{| class="fandom-table" style="text-align:center; width: 100%"
+! Aura
+! Image
+! In-game Effect
+|-
+{{Store Aura Gallery
+| title = Love Rush Body Aura
+| icon = Love Rush Body Aura..png
+| image1 = Love Rush BA.png
+| image2 = RushLove.gif
+| cost = 300
+| body = yes 
+| unobtainable = yes
+}}
+|-
+{{Store Aura Gallery
+| title = Vibrant Affection Body Aura
+| icon = Vibrant Affection Body Aura.png
+| image1 = Vibrant Affection BA.png
+| image2 = Vibrant Affection GIF.gif
+| cost = 300
+| body = yes 
+| unobtainable = yes
+}}
+|-
+{{Store Aura Gallery
+| title = Virtual Love Body Aura
+| icon = Virtual Love Body Aura.png
+| image1 = VirtualLoveBA.png
+| image2 = Virtual Love BA GIF.gif
+| cost = 300
+| body = yes 
+| unobtainable = yes
+}}
+|}
+
+|-| Halloween = 
+{| class="fandom-table" style="text-align:center; width: 100%"
+! Aura
+! Image
+! In-game Effect
+|-
+{{Store Aura Gallery
+| title = Ghostly Body Aura
+| icon = Ghostly Body Aura.png
+| image1 = Ghostly BA.png
+| image2 = Ghostly BA In-game GIF.gif 
+| cost = 400
+| body = yes 
+| unobtainable = yes
+}}
+|-
+{{Store Aura Gallery
+| title = Dark Energy Body Aura
+| icon = Dark Energy Body Aura.png
+| image1 = Dark energy.png
+| image2 = Dark Energy BA In-game GIF.gif 
+| cost = 400
+| body = yes 
+| unobtainable = yes
+}}
+|-
+{{Store Aura Gallery
+| title = Hallowing Body Aura
+| icon = Hallowing Body Aura.png
+| image1 = Hallowing Body Aura In-game.png 
+| image2 = Hallowing BA In-game Gif.gif
+| cost = 400
+| body = yes 
+| unobtainable = yes
+}}
+|-
+{{Store Aura Gallery
+| title = Sweetened Body Aura
+| icon = Sweetened Body Aura.png
+| image1 = Sweetened Body Aura In-game.png 
+| image2 = Sweetened BA In-game Gif.gif
+| cost = 400
+| body = yes 
+| unobtainable = yes
+}}
+|-
+{{Store Aura Gallery
+| title = Crow's Madness Body Aura
+| icon = Crow's Madness Body Aura.png
+| image1 = Crow's Madness In-game.png
+| image2 = Crow's Madness BA In-game Gif.gif
+| cost = 350
+| body = yes 
+| unobtainable = yes
+}}
+|-
+{{Store Aura Gallery
+| title = Phantasmatic Violet Body Aura
+| icon = Phantasmatic Violet Body Aura..png
+| image1 = Phantasmatic Violet Body Aura.png
+| image2 = Phantasmatic Violet In-game Gif.gif
+| cost = 350
+| body = yes 
+| unobtainable = yes
+}}
+|-
+{{Store Aura Gallery
+| title = Hellscape Body Aura
+| icon = Hellscape Body Aura.png
+| image1 = Hellscape Body Aura In-game.png 
+| image2 = Hellscape BA In-game Gif.gif
+| cost = 400
+| body = yes 
+| unobtainable = yes
+}}
+|-
+{{Store Aura Gallery
+| title = Scarlet Death Body Aura
+| icon = Scarlet Death Body Aura.png
+| image1 = Scarlet Death Body Aura1.png
+| image2 = Scarlet Death BA In-game GIF.gif
+| cost = 400
+| body = yes 
+| unobtainable = yes
+}}
+|}
+
+|-| Umbra Theme = 
+{| class="fandom-table" style="text-align:center; width: 100%"
+! Aura
+! Image
+! In-game Effect
+|-
+{{Store Aura Gallery
+| title = Imploding Void Body Aura
+| icon = Imploding Void Body Aura.png
+| image1 = ???.png
+| image2 = Imploding Void Body Aura Effect.gif
+| cost = 400
+| body = yes 
+| unobtainable = yes
+}}
+|-
+{{Store Aura Gallery
+| title = Shadow Flare Body Aura
+| icon = Shadow Flare Body Aura.png
+| image1 = ???.png
+| image2 = Shadow Flare Equipped.gif
+| cost = 400
+| body = yes 
+| unobtainable = yes
+}}
+|}
+
+</tabber>

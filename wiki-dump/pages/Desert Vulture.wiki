@@ -1,0 +1,27 @@
+{{Mob infobox
+|found = *[[Desolate Dunes]]
+*[[Oasis Valley]]
+|respawn time = 30s
+|hp = 9,250
+|dmg = 400
+|exp = 155
+|drops = 
+*[[Aurum Claw]] [[File:Aurum Claw.png|20x20px]]
+*[[Paladin Armor]] [[File:Paladin Armor.png|20x20px]]
+|vel = 100 - 150
+|description = A big brown vulture with huge silver wings.
+|image = DVulturee.png 
+|type=Mob}}
+== Overview ==
+The '''Desert Vulture''' is a mob found in the [[Desolate Dunes]]. Upon defeat, it grants 155 [[experience]] and 100 - 150 [[Vel]]. It has a 2% chance to drop [[Paladin Armor]] or [[Aurum Claw]].
+
+== Strategy ==
+Because of its large wings, the '''Desert Vulture''' can be lured over to a physical obstacle, like one of the large ribs. This can be difficult, however.
+
+Alternatively, they can be looped by walking around them in a triangular or circular pattern.
+
+== Trivia ==
+* This is the first bird in the game.
+[[Category:F5]]
+[[Category:Mobs]]
+[[Category:Desolate Dunes]]

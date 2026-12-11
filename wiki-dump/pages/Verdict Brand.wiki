@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Item_infobox
+|name=Verdict Brand
+|image=<gallery>
+Verdict Brand.png | Icon
+B80277c3-4e92-40de-919a-deec1987d319.png | In-game
+YouCut 20261014 210812520-ezgif.com-video-to-gif-converter.gif | Effect
+</gallery>
+|type=Rapier
+|rarity=Tribute
+|level=480
+|dmg=Clean: 69,000
+Max: 138,000
+|crit=35%
+|abilities=+40% Stamina Regeneration
++50% Health Regeneration
+|obtain=[[The Between#Reward Chest|Reward Chest]]}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Tribute}} level 480 Rapier, dropped by [[The Between#Reward Chest|Reward Chest]] in [[The Between]]. It has a 35% critical chance and deals 69,000 damage. When [[Upgrading|upgraded]] to +20, it deals 138,000 damage. In addition, it grants the user a +50% health regeneration buff and a +40% stamina regeneration buff.
+
+The drop rate for this item is '''0.1%''' on Normal, '''0.12%''' on Hard, and '''0.15%''' on Elite.
+
+== Trivia ==
+
+* This weapon was added to the game on '''October 13th, 2026'''.
+* This weapon has a built-in aura. <small>(See effect for details)</small>
+* This weapon is the second strongest upgradeable weapon <small>(beaten by [[Sentinel's Bane]])</small> as of '''October 14th, 2026'''.
+** This beat the previous strongest upgradeable weapon - [[Sea Splitter]] by 14,000 damage.
+
+[[Category:Tribute]]
+[[Category:Rapier]]
+[[Category:Level 400]]
+[[Category:Drop Item]]
+[[Category:Drop]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Items]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

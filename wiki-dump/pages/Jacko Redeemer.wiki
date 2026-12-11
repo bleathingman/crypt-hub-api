@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Jacko Redeemer.png | Icon
+JackIng.png | In-game
+</gallery>
+| type = Longsword
+| level = 160
+| rarity = Uncommon
+| crit = 12%
+| dmg = Clean: 2,440
+Max: 3,416
+| obtain = <s>[[Mutated Pumpkin]]</s>
+| abilities =
++2% Health Regeneration
+| description =}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is an <span style="color:#2BAA44">Uncommon</span> level 160 longsword, dropped by [[Mutated Pumpkin|Mutated Pumpkins]] in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. It has a 12% critical chance and does 2,440 damage. When [[Upgrading|upgraded]] to +10, it does 3,416 damage. In addition, it grants the user a +2% health regeneration buff.
+
+The drop rate for this item is 3%.
+
+== Trivia ==
+
+* This is the longest longsword in the game, slightly surpassing [[King's Legacy]].
+
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Uncommon]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Spooky Hollow]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Level 160]]
+[[Category:Items]]

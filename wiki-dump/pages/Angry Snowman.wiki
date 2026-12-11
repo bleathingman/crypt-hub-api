@@ -1,0 +1,37 @@
+{{Mob infobox
+|found = *[[Avalanche Expanse]]
+*[[Freezing Lake]]
+*[[Snowman's Peak]]
+*[[Alpha's Circle]]
+|type = Mob
+|respawn time = 30s
+|exp = 100
+|vel = 15 - 30
+|drops =
+*[[HypoThermic Blade]] [[File:HypoThermic Blade.png|20x20px]]
+*[[Silverlight]] [[File:Silverlight.png|20x20px]]
+*[[White Priest Robe]] [[File:White Priest Robe.png|20x20px]]
+*[[Festive Top Hat]] [[File:Festive Top Hat.png|20x20px]]
+|hp = 1,950
+|dmg = 185
+|image = <gallery>
+Angry.png | Original
+BdayAngrySnowman.png | Loneageedon
+Snowman2.png | SBO
+</gallery>
+|description = The Angry Snowman looks as it sounds. It wears the signature top hat like most other snowmen. It is a very crooked shaped snowman with menacing eyes. The Snowman looks quite mad, hence the name.
+}}
+== Overview ==
+The '''Angry Snowman''' is a mob found in the [[Avalanche Expanse]]. It has 1,950 HP and spawns every 30 seconds.
+
+When defeated, the player will obtain 100 [[Experience]] and 15 - 30 [[Vel]]. It has a 4% chance to drop [[HypoThermic Blade]], [[Silverlight]], [[White Priest Robe]], [[Festive Top Hat]]. 
+
+== Trivia ==
+* The '''Angry Snowman''' is a returning enemy from ''Swordburst Online''. Since then, the carrot has been lost and the hat has been changed.
+* [[Festive Top Hat]], a variant of the [[Top Hat]], has been added to the drop table as part of the 2022 Winter Event.
+[[Category:Mobs]]
+[[Category:F3]]
+[[Category:Avalanche Expanse]]
+[[Category:Freezing Lake]]
+[[Category:Snowman's Peak]]
+[[Category:Alpha's Circle]]

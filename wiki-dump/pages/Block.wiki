@@ -1,0 +1,23 @@
+{{Ability_infobox
+|image=<gallery>
+BlockIcon.png | Icon
+1 Block Animation lemon.gif | In use
+</gallery>
+|type=Defensive
+|obtain=Level 1
+|effect=Reduce incoming damage by 75%.
+|cost= 5% per second
+|description=Block
+|cooldown=1s}}
+
+== Overview==
+'''Block''' is a skill usable for every weapon type and is obtained at the start of the game.
+
+When used, stamina will start passively draining and damage taken will be reduced by 75%. The stamina drain is accelerated if more damage is taken. When the stamina bar is empty or the skill is used again, the '''block''' is cancelled.
+
+==Trivia ==
+
+*This skill used to function differently in the earlier days of SB2. Using the skill held you in place and forced you to crouch while you held the button down, making it significantly less viable.
+*Because of its necessity in mob fighting, '''block''' makes damage-dealing skills far less useful as they waste stamina that could be used to significantly reduce damage for an amount of damage that could easily be done in two or three hits.
+
+[[Category:Skills]]

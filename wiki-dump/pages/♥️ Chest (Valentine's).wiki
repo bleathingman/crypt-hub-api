@@ -1,0 +1,42 @@
+{{Unavailable|type=Aura Chest|desc=The Heart Chest is now unavailable and its contents can only be obtained through trading.}}
+[[File:♥️ Chest Icon.png|centre|220x220px]]
+== Rose ==
+[[File:Rose.png|centre|112x112px]]
+[[File:Rosess.png|center|thumb|473x473px|alt=]]
+[[File:RoseAuraGif.gif|center|thumb|500x500px]]
+
+== Heartwarmth ==
+[[File:Heartwarmth.png|centre|112x112px]]
+[[File:Redheart.png|center|thumb|473x473px]]
+[[File:HeartwarmthAuraGif.gif|center|thumb|500x500px]]
+
+== Wandering Love ==
+[[File:Wandering Love.png|centre|112x112px]]
+[[File:Pinkheart.png|center|thumb|473x473px]]
+[[File:WanderingLoveAuraGif.gif|center|thumb|500x500px]]
+
+==Chocolate==
+[[File:Chocolate.png|centre|112x112px]]
+[[File:Chocolates.png|center|thumb|473x473px]]
+[[File:ChocolateAuraGif.gif|center|thumb|500x500px]]
+
+==Spiral Love==
+[[File:Spiral Love.png|centre|112x112px]]
+[[File:Tinyheart.png|center|thumb|473x473px]]
+[[File:SpiralLoveAuraGif.gif|center|thumb|500x500px]]
+
+==Soul==
+[[File:Soul.png|centre|112x112px]]
+[[File:Soulsss.png|center|thumb|473x473px]]
+[[File:Soul Aura In-game Gif.gif|center|thumb|500x500px]]
+
+==Trivia==
+*The ♥️ Chest was originally called Valentine's Aura Chest.
+*The '''Soul''' aura is a reference to the game ''Undertale'', specifically its seven human souls. '''Heartwarmth''' and '''Rose''' arereferences to '''Heart''' and '''Petals''' from the [[Release Celebration Aura Chest]].
+*Some of the drop chances shown in-game were inaccurate. Most of these rates were higher, such rates were:[[File:ValentineOriginalStats.png|center|thumb|323x323px]]
+<br />
+[[Category:Robux]]
+[[Category:Aura]]
+[[Category:Common]]
+[[Category:Uncommon]]
+[[Category:Rare]]

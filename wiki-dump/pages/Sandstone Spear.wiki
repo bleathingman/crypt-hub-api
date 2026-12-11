@@ -1,0 +1,28 @@
+{{ItemID}}
+{{Item_infobox|name=Sandstone Spear|type=Spear|rarity=Uncommon|level=48|dmg = Clean: 389
+Max: 544|crit=21%|cost=|obtain=[[Centaurian Defender]] |description=|image=<gallery>
+Sandstone Spear.png | Icon
+Sandstone_spear_ingame_image_spear_class.png | In-game
+SandSpear.png | In-game (Original)
+</gallery>}}
+
+==Overview==
+
+The '''Sandstone Spear''' is an <span style="color:#2BAA44">uncommon</span> lvl 48 spear, dropped by [[Centaurian Defender|Centaurian Defenders]] in the [[Desolate Dunes]] It has a 21% critical chance and does 389 damage. When upgraded to +10 it does 544 damage.
+
+The drop rate for this item is 2%.
+
+==Trivia==
+
+* This spear is wielded by its source mob.
+* Along with the [[Kobold Spear]], the '''Sandstone Spear''' incorrectly remained a type of rapier even after the release of spears as a proper weapon category alongside the release of [[Sector-235|Floor 12]]. This was corrected after a few days.
+* This weapon closely resembles the [https://en.wikipedia.org/wiki/Naginata Naginata polearm].
+
+*
+[[Category:Spear]]
+[[Category:Uncommon]]
+[[Category:Desolate Dunes]]
+[[Category:F5]]
+[[Category:Drop Item]]
+[[Category:Level 48]]
+[[Category:Weapons]]

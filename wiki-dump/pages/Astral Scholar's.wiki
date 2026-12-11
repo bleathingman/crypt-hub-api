@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Astral Scholar's.png | Icon
+Astral Scholar's front.png | In-game (Front)
+Astral Scholar's back.png | In-game (Back)
+</gallery>
+|type = Armor
+|rarity = Legendary
+|level = 130
+|def = Clean: 13,920
+Max: 19,488
+|obtain = [[Za, the Eldest]]
+|abilities=
+* +5% Health Regeneration
+* +5% Stamina Regeneration
+|cost=None}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 130 armor, dropped by [[Za, the Eldest]] in [[Hypersiddia]].  At base, it provides the player with 13,920 defense, and when [[Upgrading|upgraded]] to +20, it provides the player with 19,488 defense. In addition, it grants the user a +5% health regeneration buff and a +5% stamina regeneration buff.
+
+The drop rate for this item is '''0.25% (1/400)'''.
+==Trivia==
+
+* This armor was added to '''Za, the Eldest's''' drop pool on '''June 13th, 2025'''.
+* This armor's defense was incorrect upon release. It had a defense of 10,920 at clean <small>(15,288 at max)</small>. This was fixed the day after on '''June 14th, 2025'''.
+* This armor was added to give more armor options for the advanced floors.
+* Despite this armor dropping from a mini-boss, it has the same drop-rate as a main boss.
+** The [[Voided Embrace Shield]], [[Midnight's Embrace]], [[Cobalt Titan]] and [[Nightshade]] shares this same oddity.
+
+[[Category:Legendary]]
+[[Category:Level 170]]
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Debuff]]
+[[Category:Stamina]]
+[[Category:Hypersiddia]]
+[[Category:F11]]

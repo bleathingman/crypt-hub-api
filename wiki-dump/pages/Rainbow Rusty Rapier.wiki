@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Rainbow Rusty Rapier.png | Icon
+Rainbow rusty rapier.png | In-game
+RRR GIF.gif | Effect
+Bugged RRR In-game.png | In-game (Bugged)
+</gallery>
+|type = Dedication... <small>(Rapier)</small>
+|rarity = Tribute
+|level = 10
+|dmg = Clean: 42
+Max: 84
+|crit = 33%
+|obtain = [[Dummy#Iris Dominus Dummy|Iris Dominus Dummy]]
+|description = A multi-coloured flamberge rapier, shrouded in various bright, colorful particles.
+|name=Rainbow Rusty Rapier}}
+
+==Overview==
+'''Rainbow Rusty Rapier''' is a level 10 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] rapier, dropped by the [[Dummy#Iris Dominus Dummy|Iris Dominus Dummy]] in [[Arcadia]]. It has an 11% critical chance and deals 42 damage. When [[Upgrading|upgraded]] to +20, it deals 84 damage.
+
+The drop rate of this item is '''100% (1/1)'''.
+
+==Trivia== 
+
+*This was the first weapon to include its own [[Auras|aura]]-like particle effects. <small>(See effect for details)</small>
+*This weapon is based on the long-standing joke of [[Rusty Rapier]], a notoriously useless weapon, being treated as though it is stupendously powerful.
+*This is the only guaranteed item drop in the game, compensating for the [[Dummy#Iris Dominus Dummy|Iris Dominus Dummy]]'s incredibly high HP.
+*This is the weakest tribute weapon in the entire game. However, it is quite strong for its level.
+*If you were to use a normal [[Rusty Rapier]] it would take you nearly '''50 YEARS''' to kill the [[Dummy#Iris Dominus Dummy|Iris Dominus Dummy]]. 
+
+[[Category:F1]]
+[[Category:Drop Item]]
+[[Category:Tributes]]
+[[Category:Rapier]]
+[[Category:Arcadia]]
+[[Category:Weapons]]
+[[Category:Level 10]]
+[[Category:Tribute]]

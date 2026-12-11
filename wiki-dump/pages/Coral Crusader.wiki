@@ -1,0 +1,27 @@
+{{ItemID}}
+{{Item_infobox
+|name=Coral Crusader
+|image=<gallery>
+Coral Crusader.png | Icon
+CoralFront.png | Front
+CoralBack.png | Back
+</gallery>
+|type=Armor
+|rarity=Uncommon
+|level=380
+|def=Clean: 318,651
+Max: 446,111
+|abilities=+22% Health Regeneration
++22% Stamina Regeneration
+|obtain=[[Wither Fish]]}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Uncommon}} level 380 Armor, dropped by [[Wither Fish]] in [[Atlantis]]. At base, it provides the player with 318,651 defense, and when upgraded to +10, it provides the player with 446,111 defense. In addition, it grants the user +22% health and stamina regeneration buffs
+
+[[Category:Uncommon]]
+[[Category:Level 380]]
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Atlantida]]

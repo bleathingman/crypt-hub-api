@@ -1,0 +1,50 @@
+{{ItemID}}
+{{Item infobox
+|name = Cultist Robes Of Light
+|image = <gallery>
+Cultist Robes of Light.png | Icon
+cultlightfront.png | In-game (Front)
+cultlightback.png | In-game (Back)
+Cultist Light Front.png | Original
+</gallery>
+|type = Armor
+|rarity = Legendary
+|level = 150
+|def = Clean: 17,336
+Max: 24,270
+|obtain = [[Ka, the Mischief]]
+|abilities=
+* +11% Stamina Regeneration
+|cost=None|description=}}
+== Overview ==
+'''Cultist Robes of Light''' are a <span style="color:#970DAA">Legendary</span> level 150 armor, dropped by [[Ka, the Mischief]] in [[Hypersiddia]]. At base, it has a defense of 17,336. When [[Upgrading|upgraded]] to +20, it provides the player 24,720 defense. In addition, it grants the user a +11% stamina regeneration buff.
+
+This is used in crafting [[Negative Suit]]. [[File:Negative Suit.png|25x25px]]
+
+The drop rate for this item is 0.25%.
+
+== Trivia ==
+*This armor is the light counterpart of [[Cultist Robes of Evil]].
+*This armor was the strongest armor as of '''Hypersiddia'''<nowiki/>'s release, surpassing [[Divine Platemail]] +20 by 1,410 defense.
+**It was later surpassed by [[Retrograde Platemail]].
+* This armor's original design had a slight resemblance to the old [[Sorrow's Silk Tunic]] and the current [[Decaying Shroud]].
+*This armor was redesigned due to copyright issues.
+* Due to duping, the <span style="color:#970DAA">Legendary</span> drops from [[Da, the Demeanor|Da]], [[Ra, the Enlightener|Ra]], and '''Ka''' are cheap to get and usually given away.
+*Since the addition of '''Hypersiddia'''<nowiki/>'s Dungeon, this armor is significantly less useful as [[Software Defender]] has the same level, is much easier to obtain, upgrade, and only has slightly less defense and regeneration.
+*When used in combination with two<nowiki/> [[Skull Mask|Skull Masks]] and [[Permafrost]], it is possible to achieve a total of +78% Stamina regeneration. With 2 [[Festive Cape|Festive Capes]] instead, +86% is possible.
+**Replacing the armor with [[Negative Suit|Negative]]<nowiki/> [[Negative Suit|Suit]], would lead to an even higher +93%.
+***Due to the random nerf of '''Negativ'''<nowiki/>'''e Suit''', this armor now gives the highest regeneration, leading to an updated max of +86%.
+****This is no longer the case becaus<nowiki/>e [[Purple Crafter’s Outfit]] now gives +20%.
+**This item is used in the crafting<nowiki/> of [[Negative Suit]].
+[[Category:Armor]]
+[[Category:Legendary]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Drop Item]]
+[[Category:Level 150]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Items]]

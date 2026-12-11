@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item infobox
+|name=Stormpiercer
+|image=<gallery>
+Stormpiercer.png | Icon
+Stormpiercer in-game.png | In-game
+Stormpiercer GIF.gif | Effect
+</gallery>
+|type=Rapier
+|rarity=Tribute
+|level=350
+|dmg=Clean: 23,600
+Max: 47,200
+|crit=36%
+|obtain=[[The Between#Reward Chest|Reward Chest]]
+|abilities=+40% Health Regeneration
++38% Stamina Regeneration
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Tribute}} level 350 Rapier, dropped by [[The Between#Reward Chest|Reward Chest]] in [[The Between]]. It has a 36% critical chance and deals 23,600 damage. When [[Upgrading|upgraded]] to +20, it deals 47,200 damage. In addition, it grants the user a +40% health regeneration buff and +38% stamina regeneration buff.
+
+The drop rate for this item is '''1.33% (1/75)''' on Normal, Hard, and Elite.
+
+== Trivia ==
+* This weapon was added to the game on '''October 13th, 2026'''.
+* This weapon has a built-in aura. <small>(See effect for details)</small>
+
+[[Category:Tribute]]
+[[Category:Rapier]]
+[[Category:Level 350]]
+[[Category:Drop Item]]
+[[Category:Drop]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Items]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

@@ -1,0 +1,41 @@
+== Overview ==
+'''Early Access''' was launched on Feb 18th, 2017. '''Early Access''' ended in November 2017.
+
+Early Access to games on ROBLOX is usually purchased with Robux. In return, players can support and experience the game, help discover bugs and suggest ideas so that the full release is better than it would be otherwise. 
+
+In the case of '''Swordburst 2''', '''Early Access''' players were given access to an exclusive aura chest. Any Robux the player spent on buying Boosts were added to the player's amount after '''Early Access'''.
+
+== Included in Early Access ==
+*Exclusive Auras - Prior to release, the [[Early Access Aura Chest]] was added to the game. It contains six untradeable auras, meaning that its contents are exclusive to '''Early Access''' players. It can still be purchased by players who were present during '''Early Access'''.
+*Floor 1
+** [[Arcadia]] - The first location, which is similar to '''Floor 1''' from ''Swordburst Online'', where swords and armor could be purchased. The [[Novice Shop]] had gear for levels 1 - 12 and the [[Intermediate Shop]] had gear for levels 15 - 21. At the time, the [[Advanced Shop]] did not exist, being added later.
+** [[Virhst Woodlands]] - The first typical floor, containing mobs, such as [[Frenzy Boar|Frenzy Boars]]. The boss is [[Rahjin the Thief King]], based on the '''Floor 1''' boss in ''Swordburst Online''.
+** [http://swordburst2.wikia.com/wiki/Battle_Arena Battle Arena] - A PvP floor based on a colosseum.
+
+*Floor 2
+** [[Redveil Grove]] - The second floor. This floor is best suited for levels 16+, though level 24+ is ideal for the boss, [[Borik the BeeKeeper]]
+
+* Floor 3
+** [[Avalanche Expanse]] - The third (and final, before release) floor. It is best suited for level 20+, though level 28+ is ideal for the boss, [[Ra'thae the Ice King]]
+* Maximum [[Experience|Level]] - 35, the same level as the strongest weapons and armor at the time.
+
+* Gear - There were a total of 62 items. Some of them were returning from ''Swordburst Online'', such as [[Advocate]], [[Blade of Grass]], [[Wrapped Chainmail]], [[Coal Miner Clothes]] and [[Frost Bite]].
+
+== Trivia ==
+* There was a bug that allowed the '''Early Access''' auras to be traded as long as they were equipped to a weapon. This bug has been patched as of November 12th, 2017.
+*Another reward for '''Early Access''' players was [[Ruby Edge]], an exclusive dagger that cannot be traded. It was added to the game after '''Early Access''' had ended and the game had fully released.
+*Players who bought '''Early Access''' have also now received a special tag in-game next to their username.
+
+[[Category:Information]]
+[[Category:Early Access]]
+[[Category:Unavailable]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Arcadia]]
+[[Category:Battle Arena]]
+[[Category:F2]]
+[[Category:Redveil Grove]]
+[[Category:F3]]
+[[Category:Avalanche Expanse]]
+[[Category:Shop]]
+[[Category:Shop Item]]

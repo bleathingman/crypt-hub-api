@@ -1,0 +1,38 @@
+{{Location infobox
+|image =ParadiseCove.png 
+|theme = F4
+|floor = [[Hidden Wilds|F4]]
+|level = 38
+|type = Inhabited
+|inhabitants = [[Wattlechin Crocodile]]
+}}
+== Overview ==
+'''Paradise Cove''' is an area located near the teleport pad in the [[Hidden Wilds]]. It is inhabited by [[Wattlechin Crocodile]]s.
+
+==Trivia==
+*This is one of the few beaches in the game.
+**The only other floors to have beaches are [[Virhst Woodlands|Floor 1]], [[Transylvania|Floor 10]] and, technically, [[Va' Rok|Floor 9]].
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #459329" | Enemy
+! style="text-align:center; background-color: #459329" | Respawn Time
+! style="text-align:center; background-color: #459329" | Health
+! style="text-align:center; background-color: #459329" | Exp
+! style="text-align:center; background-color: #459329" | Damage
+! class="unsortable" style="text-align:center; background-color: #459329" | Vel
+! class="unsortable" style="text-align:center; background-color: #459329" | Drops
+|-
+|[[Wattlechin Crocodile]]
+|30s
+|2,650
+|180
+|235
+|50 - 90
+|{{ItemIcon|Anduril}} {{ItemIcon|Pirate's Coat}}
+|}
+
+[[Category:Locations]]
+[[Category:F4]]
+[[Category:Hidden Wilds]]
+[[Category:Level 38]]

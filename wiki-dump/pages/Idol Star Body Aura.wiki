@@ -1,0 +1,32 @@
+{{NoItem}}
+{{Unobtainable}}
+{{Item infobox|name=Idol Star Body Aura|image=<gallery>
+Idol Star Body Aura.png | Icon
+IdolStarING.png | In-game
+Idol Star Body Aura GIF.gif|Effect
+</gallery>
+|type = Accessory
+|rarity = Legendary
+|level = 1
+|abilities = 
+* +25% Health Regeneration
+* +25% Stamina Regeneration
+* +5% Jumpboost
+* +8% Speedboost
+|obtain = [[Idol Star Bundle]]
+}}
+== Overview ==
+'''Idol Star Body Aura''' is a level 1 <span style="color:#970DAA">Legendary</span> Body Aura that is obtained from the [[Idol Star Bundle]]. It gives the player a 5% Jump boost, 8% Speed boost, 25% Health Regeneration and 25% Stamina Regeneration
+
+
+
+
+[[Category:Burst Store]]
+[[Category:Accessory]]
+[[Category:Legendary]]
+[[Category:Robux]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Regeneration]]
+[[Category:Level 1]]
+[[Category:Items]]

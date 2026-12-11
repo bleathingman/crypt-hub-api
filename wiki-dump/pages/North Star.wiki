@@ -1,0 +1,46 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+NorthStar.png| Icon
+NorthStarIngame.PNG |In-game
+NorthAndSouthStar.webp |North And South Star
+</gallery>
+|type = Limited Longsword
+|obtain = <s>[[Holiday Android]]</s>
+|level = 32
+|rarity = Rare
+|crit = 12%
+|dmg = Clean: 294
+Max: 371
+|description = A very colorful blade, topped with a Golden Star. This weapon is reminiscent of a Christmas Tree.
+|cost=None
+|abilities=*2% Stamina Regeneration
+*2% Health Regeneration}}
+
+== Overview ==
+'''North Star''' is a <span style="color:#117CAE">Rare</span> Level 32 Longsword dropped by [[Holiday Android]] in [[Avalanche Expanse]] at a 0.5% chance during the 2022 Winter Event. It has a 12% critical chance and deals 232 Damage. At +15, it deals 371 damage. In addition it provides 2% Health and Stamina Regeneration. 
+
+== Trivia ==
+*The color palate and design of the main part of the blade appears to roughly be a combination of [[Royal Blade]] and [[Golden Blade]].
+*Parts of the blade glow blue.
+*Like the other Level 32 weapons obtained from the same event, the damage they deal is in general, less than [[Icebreaker]].
+*This weapon's name could refer to the Northern Star in space, but it most likely refers to the North Pole instead.
+*The star on the top looks like a ninja throwing star. Perhaps it was supposed to be for the ''Ancient/Mythical Asia'' map.
+*This sword was supposed to have a matching sword added with it named South Star. Although the drop for South Star never got added, the model still exists for it.
+*In the North And South Star image you may see how South Star looked next to North Star
+
+[[Category:Rare]]
+[[Category:Longsword]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Level 32]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Boss Drop]]
+[[Category:1HSword]]
+[[Category:Winter Event 2022]]

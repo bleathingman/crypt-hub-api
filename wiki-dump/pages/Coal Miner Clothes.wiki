@@ -1,0 +1,28 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Coal Miner Clothes.png | Icon
+CoalMine Front.png | In-game (Front)
+CoalMine_Back.png | In-game (Back)
+SBO MilitantsArmor.png | SBO
+</gallery>
+|type = Armor
+|obtain = [[Novice Shop]]
+|level = 5
+|rarity = Common
+|def = Clean: 36
+Max: 50
+|description = Dark grey shirt with a leather belt and sash, including a pair of matching leather gloves and boots.
+|cost=[[File:ShopVelIcon.png|20px]] 325}}
+
+== Overview ==
+'''Coal Miner Clothes''' are a <span style="color:#AEAEAE">Common</span> level 5 armor purchasable for 325 [[Vel]] from the [[Novice Shop]] in [[Arcadia]].
+At base, it has 36 defense. When [[Upgrading|upgraded]] to +10, it provides the player 50 defense.
+
+== Trivia ==
+*'''Coal Miner Clothes''' are one of the returning armors from the first game. In ''Swordburst Online'' it was called [[w:c:SAOB:Militant's Armor|Militant's Armor]] and used the same texture.
+[[Category:Armor]]
+[[Category:Common]]
+[[Category:Shop Item]]
+[[Category:Level 5]]
+[[Category:Novice Shop]]

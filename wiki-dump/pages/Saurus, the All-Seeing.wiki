@@ -1,0 +1,66 @@
+{{Mob_infobox
+|name = {{PAGENAME}}
+|image = 
+<gallery>
+saurus.png | Original
+Saurus, the All-Seeing Floor 12.png | Floor 12
+Old Saurus Render.png | Scrapped Model
+</gallery>
+| type = Boss
+|found = 
+* [[Hypersiddia]]
+* [[Lair of Deceit]]
+|respawn time = 1m 30s
+|hp = 4,500,000
+|exp = 32,000
+|vel = 1,125 - 2,626
+|drops = 
+*[[Solstice Saber]] [[File:Solstice.png|20x20px]]
+*[[Spectral Lineage]] [[File:Spectral Lineage.png|20x20px]]
+*[[Kurenai]] [[File:Kurenai.png|20x20px]]
+*[[Harvester]] [[File:Harvester.png|20x20px]]
+*[[Techanicality]] [[File:Techanicality.png|20x20px]]
+*[[Retrograde Platemail]] [[File:Retrograde Platemail.png|20x20px]]
+*[[Boomshock Shield]] [[File:Boomshock Shield.png|20x20px]]
+*[[Angelic Rebellion]] [[File:Angelic Rebellion.png|20x20px]]
+*[[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=A gigantic mechanical skull with two eerie, black, metal eyes and neon red pupils. They have a pair of huge hands, the right having neon blue details and the left having neon magenta details.|dmg=4,250}}
+
+==Overview ==
+'''{{PAGENAME}}''' is the boss in [[Hypersiddia]]. When defeated, it grants the player with 32,000 [[Experience]] and drops [[Solstice]], [[Spectral Lineage]], [[Kurenai]], [[Harvester]], [[Techanicality]], [[Retrograde Platemail]], [[Boomshock Shield]], [[Angelic Rebellion]] or an [[Legendary Upgrade Crystal]]. Additionally, defeating them grants access to [[Sector-235]].
+
+==Strategy==
+<u>'''Option 1:'''</u>
+
+In order to defeat this boss, it is recommended to have a team of at least six to eight players above Level 135.
+
+For this to work, one player must at least have [[Summon Tree]], so you can block for long periods of time while everyone is hitting the boss.
+
+<u>'''Option 2:'''</u>
+
+An easy way to defeat '''Saurus, the All-Seeing''' alone is to lure it to the entrance of its room at the teleporter and attack it from a safe distance with either a long range weapon or by using [[Skills]].
+<br style="clear:both;" />
+
+==Trivia==
+*Despite not touching the ground, '''Saurus'''’s hitbox extends below the central skull, allowing players to hit them without needing to jump.
+**Because of this, though, it is extremely common to become trapped under it, flinging and/or tripping players.
+*'''{{PAGENAME}}''' was modelled by [https://www.roblox.com/users/33906351/profile Meien] and [https://www.roblox.com/users/1844224574/profile BlankkDes].
+** '''{{PAGENAME}}''' also heavily resembles the bosses '[https://terraria.fandom.com/wiki/Skeletron Skeletron]' and '[https://terraria.fandom.com/wiki/Skeletron_Prime Skeletron Prime]' from ''Terraria'', with '''Saurus''' consisting of a disembodied skull and pair of fists much like ''Skeletron'' and being a mechanical skeleton like ''Skeletron Prime''.
+*'''Saurus, the All-Seeing'''<nowiki/>'s health has been altered thrice so far. First, it was raised from 2.75m to 3.25m. Then, later, it was nerfed down to 3m and buffed once again to it's current 4.5m.
+*Due to their large siz<nowiki/>e, '''Saurus, the All-Seeing''' is the only boss that you cannot loop without taking damage.
+*If a level 1 player ma<nowiki/>naged to kill this boss, they would level up nearly 16 times to level 17.
+*'''Saurus''' currently has t<nowiki/>he most legendary drops '''(7)''' from a boss, tied with [[Suspended Unborn]] and [[Atheon]].
+**'''Grim the Overseer''', no<nowiki/>w takes the record of most legendary drops '''(10)'''.
+*During '''November 25th, 2023''', this<nowiki/> boss has received an xp buff from 10,000 to 32,000.
+**It also drops more xp<nowiki/> than the [[Sector-235]] boss '''Suspended Unborn'''.
+***As of  '''May 5th, 2024,'''<nowiki/> '''Suspended Unborn''' gives more XP, as his XP was buffed from 20,000 from 40,000.
+*The original model for '''{{PAGENAME}}''' was scrapped and instead was used for the [[Rogue Android]]'s head.
+*Angelic Rebellion was added to this boss's drop pool on August 8th, 2026.
+
+[[Category:Boss]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Mobs]]
+[[Category:Dungeon]]
+[[Category:Lair of Deceit]]
+[[Category:Skeleton]]

@@ -1,0 +1,118 @@
+{{unavailable|type=location|desc=The [[w:c:Roblox:Roblox Heroes (2018)|Roblox Heroes event]] is over.}}
+
+{{Location infobox
+|image = Goblin Hideout.png
+|floor = Was accessible in [[Floor 1]]
+|theme = FE2
+|type = Event
+|inhabitants =
+*[[Cave Kobold]]
+*[[Cave Spiderworm]]
+*[[Goblin Thief]]
+*[[Goblin Bandit]]
+*[[File:MinibossIcon.png|20px]] [[Kobold Lord]]
+*[[File:MinibossIcon.png|20px]] [[Berserk Spiderworm]]
+*[[File:MinibossIcon.png|20px]] [[Orc Chief]]
+*[[File:BossIcon.png|20px]] [[Orc King]]
+|level=1+}}
+
+== Overview ==
+The <b>{{PAGENAME}}</b> is a cave-like location that was part of the Roblox Heroes event. It has a cave-like structure with goblins inhabiting the various rooms. Defeating the boss, the [[Orc King]], will give you a badge and the [https://www.roblox.com/catalog/1886253490/Incredibles-2-Backpack Incredibles 2 Backpack].
+
+== Trivia ==
+* Like with [[Destroyed Arcadia]], damage dealt with mobs is based on the number of hits they take rather than weapon damage.
+* No mob drops exclusive weapons for the game.
+
+==Drops==
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #46331e" | Enemy
+! style="text-align:center; background-color: #46331e" | Respawn Time
+! style="text-align:center; background-color: #46331e" | Health
+! style="text-align:center; background-color: #46331e" | Exp
+! style="text-align:center; background-color: #46331e" | Damage
+! class="unsortable" style="text-align:center; background-color: #46331e" | Vel
+! class="unsortable" style="text-align:center; background-color: #46331e" | Drops
+|-
+|[[Cave Kobold]]
+|30s
+|10 Hits
+|1
+|4%
+|0
+| -
+|-
+|[[Cave Spiderworm]]
+|30s
+|15 Hits
+|1
+|6%
+|0
+| -
+|-
+|[[Goblin Bandit]]
+|30s
+|12 Hits
+|7
+|6%
+|5-21
+| -
+|-
+|[[Goblin Thief]]
+|30s
+|20 Hits
+|10
+|7%
+|15-35
+| -
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #46331e" | Enemy
+! style="text-align:center; background-color: #46331e" | Respawn Time
+! style="text-align:center; background-color: #46331e" | Health
+! style="text-align:center; background-color: #46331e" | Exp
+! style="text-align:center; background-color: #46331e" | Damage
+! class="unsortable" style="text-align:center; background-color: #46331e" | Vel
+! class="unsortable" style="text-align:center; background-color: #46331e" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] [[Kobold Lord|'''Kobold Lord''']]
+|180s
+|100 Hits
+|1
+|4%
+|0
+| -
+|-
+|[[File:MinibossIcon.png|20px]] [[Berserk Spiderworm|'''Berserk Spiderworm''']]
+|180s
+|60 Hits
+|1
+|4%
+|0
+| -
+|-
+|[[File:MinibossIcon.png|20px]] [[Orc Chief|'''Orc Chief''']]
+|180s
+|140 Hits
+|55
+|4%
+|50-150
+| -
+|-
+|[[File:BossIcon.png|20px]] [[Orc King|'''Orc King''']]
+|180s
+|200 Hits
+|75
+|4%
+|250-700
+| [[File:Incredibles 2 Backpack.png|20x20px|link=https://www.roblox.com/catalog/1886253490]]
+|}
+
+[[Category:Event]]
+[[Category:Locations]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Goblin Hideout]]
+[[Category:NPC]]

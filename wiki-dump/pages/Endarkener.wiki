@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Endarkener.png | Icon
+Endark.png | In-game
+EndarkenderSBO.JPG | SBO
+</gallery>
+|type = Longsword
+|obtain = [[Petal Knight]]
+|level = 70
+|rarity = Uncommon
+|dmg = Clean: 715
+Max: 1,001
+|crit = 12%
+|description=A dark longsword of unknown origin, though it likely does not originate from F8 judging by its appearance and materials.}}
+
+== Overview ==
+'''Endarkener''' is an <span style="color:#2BAA44">Uncommon</span> level 70 longsword, dropped by [[Petal Knight]]s in [[Blooming Plateau]]. It has a 12% critical chance and deals 715 damage. When [[Upgrading|upgraded]] to +10, it does 1,001 damage.
+
+The drop rate for this item is 2%.
+
+==Trivia==
+*'''Endarkener''' is one of many weapons that were recreated from ''Swordburst Online''. The original looked different and was one of the most sought-after weapons in the game.
+** The '''Endarkener''' in SBO dropped from a miniboss called the '[https://saob.fandom.com/wiki/Cruel_Lion Cruel Lion.]' Due to its fast respawn time of 2 minutes, it was heavily farmed.
+*'''Endarkener''' strongly resembles [[Sand Aerosol]], as it shares a similar model design but with a different color scheme and minor differences in the sword’s guard.
+*The symbol on the blade of '''Endarkener''' resembles the glowing symbol of the blade of [[Shade]].
+*This is often used with [[Ethereum]] and [[Coat of Twilight]] or [[ShadowNinja Robe]] to mimic ''Kirito'' from the ''SAO'' anime.
+** Since its design was changed due to copyright, '''Coat of Twilight''' is no longer used in this set.
+
+[[Category:Weapons]]
+[[Category:Longsword]]
+[[Category:Uncommon]]
+[[Category:F8]]
+[[Category:Drop Item]]
+[[Category:Level 70]]
+[[Category:Blooming Plateau]]
+[[Category:1HSword]]

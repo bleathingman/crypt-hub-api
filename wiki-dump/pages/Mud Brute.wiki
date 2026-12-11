@@ -1,0 +1,25 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image =Mud brute.png
+|found = *<s>[[Spooky Hollow (SB2 Event)|Spooky Hollow]]</s>
+*<s>[[Elkwood Wilderness]]</s>
+|respawn time = 30s
+|hp = 40 Hits
+|exp = 75
+|drops = *[[Nightfall]] [[File:Nightfall.png|20x20px]]
+*[[Noir Cloak]] [[File:Noir Cloak.png|20x20px]]
+|vel = 50 - 100
+|type=Event Mob
+|dmg=5% HP}}
+
+==Overview==
+'''Mud Brute''' was a mob found in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. When defeated, it granted 75 [[experience]] and had a 3% chance to drop [[Nightfall]] or [[Noir Cloak]].
+
+== Trivia== 
+
+*This mob's model was an edited version of the [[Clay Giant]]'s and, by extension, the [[Orc King]]'s.
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Spooky Hollow]]
+[[Category:Elkwood Wilderness]]

@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|type = Accessory (Shield)
+|image = <gallery>
+Trident_Shield.png | Icon
+Trident.png | In-game
+</gallery>
+|def = 1,100
+|level = 75
+|abilities =
+* +4% Health Regeneration
+* -2% Stamina Regeneration
+|rarity = Rare
+|obtain = [[Dungeon Crusader]]
+}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 75 rare accessory, dropped by [[Dungeon Crusader]]. It has 1,100 defense and grants a +4% health regeneration buff but inflicts a -2% stamina regeneration debuff.
+
+The drop rate for this item is 1%.
+
+==Trivia==
+*For a long period of time, '''Trident Shield''' had less defense than [[Holy Knight Shield]]
+**This was ironic as '''Trident Shield''' has a higher rarity and drops from a stronger mob, though this was fixed in the '''v158''' rebalancing update.
+*'''Trident Shield''' is often paired with [[Ashrune Shield]] as it covers the latter's gaps.
+**Despite this, the two shields both have a stamina regeneration debuff, therefore amplifying the negative effect.
+*This shield was transferred to '''Dungeon Crusador''' in '''v177''' update, prior to this It dropped from [[Formaug the Jungle Giant]].
+[[Category:Regeneration]]
+[[Category:Accessory]]
+[[Category:Rare]]
+[[Category:Drop Item]]
+[[Category:Shields]]
+[[Category:F8]]
+[[Category:Blooming Plateau]]
+[[Category:Boss Drop]]
+[[Category:Level 75]]
+[[Category:Health]]
+[[Category:Debuff]]

@@ -1,101 +1,122 @@
 // scripts/wiki-sync.js
-// Usage: node scripts/wiki-sync.js
-// Fetches SB2 wiki items and writes wiki-dump.sql (import via phpMyAdmin)
+// Usage (from the repo root):
+//   node scripts/wiki-dump.mjs   → copies every wiki article into wiki-dump/
+//   node scripts/wiki-sync.js    → reads wiki-dump/pages.json, writes scripts/wiki-dump.sql
+//
+// Item pages are found by their infobox (Item, Ability or Currency), not by
+// category: the wiki's categories miss many items. Auras that have no page of
+// their own (Wave Defense, Leaderboard…) come from the "Obtainable Auras
+// (Mobs / Quests)" page; those listed on the "Tributes" page get rarity Tribute.
+// Only the image URLs still come from the wiki API (the dump has text only),
+// 50 pages per request.
 
-import { createWriteStream } from 'fs'
+import { readFileSync, writeFileSync, existsSync } from 'fs'
 import { resolve } from 'path'
 
-const WIKI_API  = 'https://swordburst2.fandom.com/api.php'
-const DELAY_MS  = 300  // be polite with the wiki API
-const OUT_FILE  = resolve('scripts/wiki-dump.sql')
+const WIKI_API = 'https://swordburst2.fandom.com/api.php'
+const UA       = 'CrypTHub/1.0 wiki-sync (MediaWiki API reader; one request at a time)'
+const DELAY_MS = 1000  // be polite with the wiki API
+const DUMP     = resolve('wiki-dump/pages.json')
+const OUT_FILE = resolve('scripts/wiki-dump.sql')
 
-const CATEGORIES = [
-  // Weapons
-  '1HSword', '2HSword', 'Katana', 'Rapier', 'Lance',
-  'Spear', 'Scythe', 'Reaper', 'Sabre', 'Phaseblade',
-  'Dagger', 'Stave', 'Hammer', 'Shield',
-  // Equipment
-  'Armor', 'Accessory', 'Accessories', 'Companions', 'Aura',
-  // Items
-  'Material', 'Crystal', 'Skills',
-  // Events & special
-  'Burst', 'Tributes', 'Event Item',
-  'Egg Realm 2021', 'Egg Realm 2023', 'Egg Realm 2025', 'Egg Realm 2026',
-]
+// Items, skills (Ability infobox) and currencies — not mobs or locations
+const INFOBOX_RE   = /(?:Item|Ability|Currency)[_ ]infobox/
+const AURAS_PAGE   = 'Obtainable Auras (Mobs / Quests)'
+const TRIBUTES_PAGE = 'Tributes'
 
-function sleep(ms) { return new Promise(r => setTimeout(r, ms)) }
+const sleep = ms => new Promise(r => setTimeout(r, ms))
+let requests = 0
 
 async function wikiGet(params) {
-  const url = WIKI_API + '?' + new URLSearchParams({ ...params, format: 'json' }).toString()
-  const res  = await fetch(url, { headers: { 'User-Agent': 'CrypTHub/1.0 wiki-sync' } })
-  if (!res.ok) {
-    const body = await res.text().catch(() => '')
-    throw new Error(`HTTP ${res.status} ${res.statusText} — ${body.slice(0, 200)}`)
-  }
-  return res.json()
+  if (requests++) await sleep(DELAY_MS)
+  const url = WIKI_API + '?' + new URLSearchParams({ format: 'json', formatversion: '2', maxlag: '5', ...params })
+  const res = await fetch(url, { headers: { 'User-Agent': UA } })
+  if (!res.ok) throw new Error(`Wiki answered HTTP ${res.status} — stopping, try again later`)
+  const body = await res.json()
+  if (body.error) throw new Error(`Wiki error ${body.error.code}: ${body.error.info}`)
+  return body
 }
 
-// ── Get all page titles in a category ────────────────────────
-async function getCategoryMembers(cat) {
-  const members = []
-  let cmcontinue = null
-  do {
-    const params = {
-      action: 'query', list: 'categorymembers',
-      cmtitle: `Category:${cat}`, cmlimit: '500', cmtype: 'page'
-    }
-    if (cmcontinue) params.cmcontinue = cmcontinue
-    const data = await wikiGet(params)
-    ;(data.query?.categorymembers || []).forEach(m => members.push(m.title))
-    cmcontinue = data.continue?.cmcontinue || null
-  } while (cmcontinue)
-  return members
+// ── Infobox ───────────────────────────────────────────────────
+function infoboxBlock(wikitext) {
+  return findTemplates(wikitext, INFOBOX_RE)[0] || null
 }
 
-// ── Parse wikitext infobox ────────────────────────────────────
-function parseInfobox(wikitext) {
-  if (!wikitext) return {}
-  const start = wikitext.search(/\{\{\s*Item[_ ]infobox/i)
-  if (start === -1) return {}
-
-  let depth = 0, end = start
-  for (let i = start; i < wikitext.length; i++) {
-    if (wikitext[i] === '{' && wikitext[i+1] === '{') { depth++; i++ }
-    else if (wikitext[i] === '}' && wikitext[i+1] === '}') {
-      if (--depth === 0) { end = i + 2; break }
-      i++
+// Every "{{Name ...}}" block whose name matches nameRe, braces balanced
+function findTemplates(wikitext, nameRe) {
+  const blocks = []
+  const re = new RegExp(String.raw`\{\{\s*(?:${nameRe.source})\s*[|}\n]`, 'gi')
+  let m
+  while ((m = re.exec(wikitext))) {
+    let depth = 0, end = wikitext.length
+    for (let i = m.index; i < wikitext.length; i++) {
+      if (wikitext[i] === '{' && wikitext[i+1] === '{') { depth++; i++ }
+      else if (wikitext[i] === '}' && wikitext[i+1] === '}') {
+        if (--depth === 0) { end = i + 2; break }
+        i++
+      }
     }
+    blocks.push(wikitext.slice(m.index, end))
+    re.lastIndex = end
   }
-  const block = wikitext.slice(start, end)
+  return blocks
+}
+
+// Splits a template on its top-level "|" like MediaWiki does, so both
+// "|rarity=Tribute\n|level=310" and "rarity=Tribute|\nlevel=310" work,
+// and a "|" inside [[link|text]] or {{template|arg}} never splits a field.
+// Returns { key: raw value }, keys lowercased.
+function templateFields(block) {
+  const body = block
+    .replace(/<gallery[^>]*>[\s\S]*?<\/gallery>/gi, '')
+    .replace(/^\{\{[^|}]*/, '')   // "{{Item_infobox"
+    .replace(/\}\}$/, '')
+
+  const parts = []
+  let depth = 0, cur = ''
+  for (let i = 0; i < body.length; i++) {
+    const two = body.slice(i, i + 2)
+    if (two === '{{' || two === '[[') { depth++; cur += two; i++; continue }
+    if ((two === '}}' || two === ']]') && depth > 0) { depth--; cur += two; i++; continue }
+    if (body[i] === '|' && depth === 0) { parts.push(cur); cur = ''; continue }
+    cur += body[i]
+  }
+  parts.push(cur)
+
   const fields = {}
-  const lines  = block.replace(/<gallery>[\s\S]*?<\/gallery>/gi, '').split('\n')
-  let key = null, val = []
-
-  const save = () => {
-    if (!key) return
-    const k = key.toLowerCase().trim()
-    if (k && k !== 'image' && k !== 'name') {
-      const v = val.join('\n')
-        .replace(/\{\{[^|}][^}]*\}\}/g, '')
-        .replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, a, b) => b || a)
-        .replace(/<[^>]+>/g, '').replace(/^\*\s*/gm, '').replace(/\}\}/g, '').trim()
-      if (v) fields[k] = v
-    }
-    key = null; val = []
+  for (const part of parts) {
+    const m = part.match(/^\s*([^=]+?)\s*=([\s\S]*)$/)
+    if (m) fields[m[1].toLowerCase().trim()] = m[2].trim()
   }
-
-  for (const rawLine of lines) {
-    // A single line can have multiple fields: "| cost = None| abilities = ..."
-    // Split on | only when followed by word chars and =
-    const parts = rawLine.split(/(?=\|(?!\|)\s*[a-z_][a-z_ ]*\s*=)/i)
-    for (const line of parts) {
-      const m = line.match(/^\|\s*([^|={}\n]+?)\s*=\s*(.*)$/)
-      if (m) { save(); key = m[1]; val = [m[2]] }
-      else if (key && line.trim() && !line.startsWith('{{') && !line.startsWith('}}')) val.push(line)
-    }
-  }
-  save()
   return fields
+}
+
+// Wikitext → plain text: drops icons and templates, keeps link labels
+function cleanValue(raw) {
+  return String(raw || '')
+    .replace(/\[\[(?:File|Image):[^\]]*\]\]/gi, '')   // inline icons, e.g. the Vel icon in cost
+    .replace(/\{\{[^|}][^}]*\}\}/g, '')
+    .replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, a, b) => b || a)
+    .replace(/<[^>]+>/g, '').replace(/^\s*\*\s*/gm, '').replace(/\}\}/g, '').trim()
+}
+
+function parseInfobox(block) {
+  const fields = {}
+  for (const [k, raw] of Object.entries(templateFields(block))) {
+    if (k === 'image' || k === 'name') continue
+    const v = cleanValue(raw)
+    if (v) fields[k] = v
+  }
+  return fields
+}
+
+// First image file named in the infobox: "<gallery>\nFoo.png | Icon",
+// "|image=Foo.png" or "|image=[[File:Foo.png|...]]"
+function infoboxImageFile(block) {
+  const gallery = block.match(/\|\s*image\s*=\s*<gallery[^>]*>\s*\n?\s*(?:File:)?([^|\n<]+?\.(?:png|jpe?g|gif|webp))/i)
+  if (gallery) return gallery[1].trim()
+  const plain = block.match(/\|\s*image\s*=\s*(?:\[\[)?(?:File:)?([^|\]\n<]+?\.(?:png|jpe?g|gif|webp))/i)
+  return plain ? plain[1].trim() : null
 }
 
 function extractNum(raw) {
@@ -116,76 +137,115 @@ function find(fields, ...keys) {
   return null
 }
 
-// ── Fetch + parse a single item page ─────────────────────────
-async function fetchItem(title) {
-  const pageName = title.replace(/ /g, '_')
-
-  const parseData = await wikiGet({ action: 'parse', page: pageName, prop: 'wikitext|images', redirects: '1' })
-  if (parseData.error) return null
-  const parse    = parseData.parse || {}
-  const wikitext = parse.wikitext?.['*'] || ''
-  const fields   = parseInfobox(wikitext)
-
-  let imageUrl = null
-  try {
-    const imgData = await wikiGet({ action: 'query', titles: pageName, prop: 'pageimages', pithumbsize: '200', redirects: '1' })
-    const pages   = Object.values(imgData.query?.pages || {})
-    imageUrl = pages[0]?.thumbnail?.source || null
-  } catch (_) {}
-
-  if (!imageUrl && parse.images?.length) {
-    const first = pageName.toLowerCase().split('_')[0]
-    const candidates = parse.images.filter(f => {
-      const fn = f.toLowerCase()
-      return !fn.includes('icon_') && !fn.includes('ui_') && !fn.includes('button') &&
-             (fn.endsWith('.png') || fn.endsWith('.jpg') || fn.endsWith('.gif'))
-    })
-    const best = candidates.find(f => f.toLowerCase().includes(first)) || candidates[0]
-    if (best) {
-      try {
-        const infoData = await wikiGet({ action: 'query', titles: `File:${best}`, prop: 'imageinfo', iiprop: 'url', iiurlwidth: '200' })
-        const p = Object.values(infoData.query?.pages || {})[0]
-        imageUrl = p?.imageinfo?.[0]?.thumburl || p?.imageinfo?.[0]?.url || null
-      } catch (_) {}
-    }
-  }
-
+function toItem(title, fields) {
   const dmgRaw  = find(fields, 'dmg', 'damage', 'base damage')
   const defRaw  = find(fields, 'def', 'defense', 'defence')
-  const typeRaw = find(fields, 'type', 'weapon type', 'item type') || ''
   const critRaw = find(fields, 'critical', 'crit', 'crit chance')
-
   return {
-    name:          parse.title || title,
-    image_url:     imageUrl,
-    type:          typeRaw || null,
+    name:          title,
+    image_url:     null,
+    type:          find(fields, 'type', 'weapon type', 'item type'),
     level:         extractNum(find(fields, 'level', 'lvl', 'required level')),
-    rarity:        find(fields, 'rarity') || null,
+    rarity:        find(fields, 'rarity'),
     damage_clean:  extractNum(dmgRaw),
     damage_max:    extractMax(dmgRaw),
     defense_clean: extractNum(defRaw),
     defense_max:   extractMax(defRaw),
     critical:      critRaw ? (String(critRaw).includes('%') ? critRaw : critRaw + '%') : null,
-    source:        find(fields, 'obtain', 'source', 'drop') || null,
-    cost:          find(fields, 'cost') || null,
-    abilities:     find(fields, 'abilities', 'ability', 'passive') || null,
+    source:        find(fields, 'obtain', 'source', 'drop'),
+    cost:          find(fields, 'cost'),
+    abilities:     find(fields, 'abilities', 'ability', 'passive'),
   }
 }
 
-// ── Escape a value for SQL ────────────────────────────────────
+// ── Auras without a page of their own ────────────────────────
+// Each aura on the "Obtainable Auras" page is a {{Drop Aura Gallery}} card:
+// title, page, icon, drop, chance, body=yes. Cards whose aura already has an
+// item page are skipped: the item page has the full stats.
+function galleryAuras(pagesByTitle, knownNames) {
+  const text = (pagesByTitle.get(AURAS_PAGE) || '').replace(/<!--[\s\S]*?-->/g, '')
+  const auras = []
+  for (const block of findTemplates(text, /Drop Aura Gallery/)) {
+    const f     = templateFields(block)
+    const title = cleanValue(f.title)
+    const name  = cleanValue(f.page) || title
+    if (!name || [name, title, title + ' Aura'].some(n => knownNames.has(n))) continue
+    const drop   = cleanValue(f.drop)
+    const chance = cleanValue(f.chance)
+    auras.push({
+      item: {
+        ...toItem(name, {}),
+        type:   /^yes$/i.test(cleanValue(f.body)) ? 'Body Aura' : 'Aura',
+        source: drop && chance ? `${drop} (${chance})` : drop || null,
+      },
+      icon: cleanValue(f.icon).replace(/^(?:File|Image):/i, '') || null,
+    })
+    knownNames.add(name)
+  }
+  return auras
+}
+
+// Names listed on the "Tributes" page: link targets, link labels, {{ItemIcon|X}}
+function tributeNames(pagesByTitle) {
+  const text  = pagesByTitle.get(TRIBUTES_PAGE) || ''
+  const names = new Set()
+  for (const m of text.matchAll(/\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\|([^\]]+))?\]\]/g)) {
+    names.add(m[1].trim())
+    if (m[2]) names.add(m[2].trim())
+  }
+  for (const m of text.matchAll(/\{\{\s*ItemIcon\s*\|\s*([^|}]+)/gi)) names.add(m[1].trim())
+  return names
+}
+
+// ── Images (the only part that still needs the API) ──────────
+// 1. The page's own image (pageimages), 50 pages per request
+// 2. Otherwise the infobox's first file, 50 files per request
+async function resolveImages(items, imageFiles) {
+  const byTitle = new Map(items.map(i => [i.name, i]))
+  const titles  = [...byTitle.keys()]
+
+  for (let i = 0; i < titles.length; i += 50) {
+    const d = await wikiGet({ action: 'query', prop: 'pageimages', pithumbsize: '200', pilimit: 'max', titles: titles.slice(i, i + 50).join('|') })
+    for (const p of d.query?.pages || []) {
+      const item = byTitle.get(p.title)
+      if (item && p.thumbnail?.source) item.image_url = p.thumbnail.source
+    }
+    process.stdout.write(`\r  🖼  page images: ${Math.min(i + 50, titles.length)}/${titles.length}`)
+  }
+  console.log('')
+
+  const missing = items.filter(i => !i.image_url && imageFiles.get(i.name))
+  const files   = [...new Set(missing.map(i => imageFiles.get(i.name)))]
+  const urls    = new Map()
+  for (let i = 0; i < files.length; i += 50) {
+    const d = await wikiGet({ action: 'query', prop: 'imageinfo', iiprop: 'url', iiurlwidth: '200', titles: files.slice(i, i + 50).map(f => 'File:' + f).join('|') })
+    const norm = new Map((d.query?.normalized || []).map(n => [n.to, n.from]))
+    for (const p of d.query?.pages || []) {
+      const url = p.imageinfo?.[0]?.thumburl || p.imageinfo?.[0]?.url
+      if (!url) continue
+      urls.set(p.title, url)
+      if (norm.has(p.title)) urls.set(norm.get(p.title), url)
+    }
+  }
+  for (const item of missing) {
+    const f = imageFiles.get(item.name)
+    item.image_url = urls.get('File:' + f) || urls.get('File:' + f.replace(/_/g, ' ')) || null
+  }
+  console.log(`  🖼  infobox images: ${missing.filter(i => i.image_url).length}/${missing.length} found`)
+}
+
+// ── SQL ───────────────────────────────────────────────────────
+const COLS = ['name', 'image_url', 'type', 'level', 'rarity',
+              'damage_clean', 'damage_max', 'defense_clean', 'defense_max',
+              'critical', 'source', 'cost', 'abilities']
+
 function sqlVal(v) {
   if (v === null || v === undefined) return 'NULL'
   return `'${String(v).replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'`
 }
 
 function toSqlRow(item) {
-  const cols = [
-    'name', 'image_url', 'type', 'level', 'rarity',
-    'damage_clean', 'damage_max', 'defense_clean', 'defense_max',
-    'critical', 'source', 'cost', 'abilities',
-  ]
-  const vals = cols.map(c => sqlVal(item[c])).join(', ')
-  return `INSERT INTO wiki_items (${cols.join(', ')}) VALUES (${vals})
+  return `INSERT INTO wiki_items (${COLS.join(', ')}) VALUES (${COLS.map(c => sqlVal(item[c])).join(', ')})
   ON DUPLICATE KEY UPDATE
     image_url=VALUES(image_url), type=VALUES(type), level=VALUES(level),
     rarity=VALUES(rarity), damage_clean=VALUES(damage_clean), damage_max=VALUES(damage_max),
@@ -196,47 +256,48 @@ function toSqlRow(item) {
 
 // ── Main ──────────────────────────────────────────────────────
 async function main() {
-  console.log('🔄 Starting wiki sync...')
-  const allTitles = new Set()
-
-  for (const cat of CATEGORIES) {
-    console.log(`📂 Category: ${cat}`)
-    const titles = await getCategoryMembers(cat)
-    titles.forEach(t => allTitles.add(t))
-    await sleep(DELAY_MS)
+  if (!existsSync(DUMP)) {
+    console.error(`❌ ${DUMP} not found — run first: node scripts/wiki-dump.mjs`)
+    process.exit(1)
   }
+  const dump = JSON.parse(readFileSync(DUMP, 'utf8'))
+  const ageH = Math.round((Date.now() - new Date(dump.dumped)) / 3600000)
+  console.log(`📂 Wiki dump: ${dump.pages.length} pages, made ${dump.dumped} (${ageH} h ago)`)
+  if (ageH > 24) console.log('   ⚠ older than a day — rerun node scripts/wiki-dump.mjs for the latest items')
 
-  console.log(`📦 ${allTitles.size} unique items found — fetching pages...`)
-
-  const stream = createWriteStream(OUT_FILE, { encoding: 'utf8' })
-  stream.write('SET NAMES utf8mb4;\n')
-  stream.write('SET foreign_key_checks = 0;\n\n')
-
-  let done = 0, skipped = 0, errors = 0
-  for (const title of allTitles) {
-    try {
-      const item = await fetchItem(title)
-      if (item) {
-        stream.write(toSqlRow(item) + '\n')
-        done++
-        if (done % 50 === 0) console.log(`  ✅ ${done}/${allTitles.size}`)
-      } else {
-        skipped++
-      }
-    } catch (e) {
-      errors++
-      console.error(`  ❌ ${title}: ${e?.message || e?.code || JSON.stringify(e)}`)
-    }
-    await sleep(DELAY_MS)
+  const items = [], imageFiles = new Map()
+  for (const page of dump.pages) {
+    const block = infoboxBlock(page.wikitext || '')
+    if (!block) continue
+    const item = toItem(page.title, parseInfobox(block))
+    items.push(item)
+    const file = infoboxImageFile(block)
+    if (file) imageFiles.set(item.name, file)
   }
+  console.log(`📦 ${items.length} item pages (Item / Ability / Currency infobox)`)
 
-  stream.write('\nSET foreign_key_checks = 1;\n')
-  await new Promise(r => stream.end(r))
+  const pagesByTitle = new Map(dump.pages.map(p => [p.title, p.wikitext || '']))
+  const auras = galleryAuras(pagesByTitle, new Set(items.map(i => i.name)))
+  const tributes = tributeNames(pagesByTitle)
+  for (const { item, icon } of auras) {
+    if (tributes.has(item.name)) item.rarity = 'Tribute'
+    items.push(item)
+    if (icon) imageFiles.set(item.name, icon)
+  }
+  console.log(`✨ ${auras.length} auras from "${AURAS_PAGE}" without a page of their own: ` +
+              auras.map(a => a.item.name + (a.item.rarity ? ` [${a.item.rarity}]` : '')).join(', '))
 
-  console.log(`\n✅ Done — ${done} items written, ${skipped} skipped (no infobox), ${errors} errors`)
+  await resolveImages(items, imageFiles)
+
+  const sql = ['SET NAMES utf8mb4;', 'SET foreign_key_checks = 0;', '',
+               ...items.map(toSqlRow), '', 'SET foreign_key_checks = 1;', '']
+  writeFileSync(OUT_FILE, sql.join('\n'), 'utf8')
+
+  const noImage = items.filter(i => !i.image_url)
+  console.log(`\n✅ Done — ${items.length} items written, ${noImage.length} without image (${requests} API requests)`)
+  if (noImage.length) console.log('   No image: ' + noImage.map(i => i.name).join(', '))
   console.log(`📄 File: ${OUT_FILE}`)
-  console.log('   → Import via phpMyAdmin or: mysql -u user -p db < scripts/wiki-dump.sql')
-  process.exit(0)
+  console.log('   → Then: node scripts/wiki-fix.js, and import via phpMyAdmin')
 }
 
-main().catch(e => { console.error(e); process.exit(1) })
+main().catch(e => { console.error('❌ ' + (e?.message || e)); process.exit(1) })

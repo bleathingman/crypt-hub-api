@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Item_infobox
+|name=Aqualis Guardian
+|image=<gallery>
+Aqualis Guardian.png | Icon
+AqualisFront.png | In-Game (Front)
+AqualisBack.png | In-Game (Back)
+</gallery>
+|type=Armor
+|rarity=Legendary
+|level=435
+|def=Clean: 482,000
+Max: 674,800
+|abilities=+35% Health Regeneration
++35% Stamina Regeneration
+|obtain=[[Leviathan]]}}
+== Overview ==
+'''Aqualis Guardian''' is a {{Legendary}} level 435 armor, dropped by [[Leviathan]] in [[Atlantis]].  At base, it provides the player with 482,000 defenses, and when [[Upgrading|upgraded]] to +20, it provides the player with 674,800 defense. In addition, it grants the user +35% health and stamina regeneration buff.
+
+The drop rate for this item is '''0.125% (1/800).'''
+
+== Trivia ==
+* This armour was added to the game on '''October 20th, 2025.'''
+
+[[Category:Level 435]]
+[[Category:Drop Item]]
+[[Category:Armor]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]
+[[Category:Mini-Boss Drop]]
+[[Category:Mini-Floor]]

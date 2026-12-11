@@ -1,0 +1,269 @@
+
+<tabber>
+2024={{Unavailable|type=NPC}}{{Location infobox
+|image = Spooky Hollow Shop 2024.png| Outside
+|floor =[[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow 2024]] 
+|type = Town/Marketplace
+|theme = HalloweenEvents
+|inhabitants = *Spooky Hollow Shopkeeper (???)
+}}
+
+==Overview==
+The '''Spooky Hollow Shop''' is located in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]].
+<br style="clear:both;" />
+
+==Shop==
+===Longsword===
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+! style="background-color: #BE6500| Name
+! style="background-color: #BE6500|Level
+! style="background-color: #BE6500|Crit
+! style="background-color: #BE6500|Damage
+! style="background-color: #BE6500|Cost
+|-
+|[[File:Phantom Gripper.png|25px]] [[Phantom Gripper]]
+|280
+|10%
+|8,900
+|[[File:ShopVelIcon.png|20px]] 100,000,000
+|-
+|[[File:Shackled Devour.png|25px]] [[Shackled Devour]]
+|150
+|14%
+|2,300
+|[[File:ShopVelIcon.png|20px]] 20,000,000
+|}
+
+===Greatsword===
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+! style="background-color: #BE6500| Name
+! style="background-color: #BE6500|Level
+! style="background-color: #BE6500|Crit
+! style="background-color: #BE6500|Damage
+! style="background-color: #BE6500|Cost
+|-
+|[[File:Heavy Death-Metal.png|25px]] [[Heavy Death-Metal]]
+|400
+|35%
+|30,000
+|[[File:ShopVelIcon.png|20px]] 200,000,000
+|}
+
+===Rapier===
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+! style="background-color: #BE6500| Name
+! style="background-color: #BE6500|Level
+! style="background-color: #BE6500|Crit
+! style="background-color: #BE6500|Damage
+! style="background-color: #BE6500|Cost
+|-
+|[[File:Dreamweaver.png|25px]] [[Dreamweaver]]
+|100
+|15%
+|1,300
+|[[File:ShopVelIcon.png|20px]] 7,500,000
+|-
+|[[File:Shattered Hatred.png|25px]] [[Shattered Hatred]]
+|120
+|12%
+|1,500
+|[[File:ShopVelIcon.png|20px]] 10,000,000
+|}
+
+===Armor===
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+! style="background-color: #BE6500| Name
+! style="background-color: #BE6500|Level
+! style="background-color: #BE6500|Defense
+! style="background-color: #BE6500|Cost
+|-
+|[[File:Primordial Platemail.png|25px]] [[Primordial Platemail]]
+|275
+|160,000
+|[[File:ShopVelIcon.png|20px]] 60,000,000
+|}
+
+===Accessories===
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+! style="background-color: #BE6500|Name
+! style="background-color: #BE6500|Level
+! style="background-color: #BE6500|Defense
+! style="background-color: #BE6500|Cost
+|-
+|[[File:Hanging Jack O'Lantern.png|25px]] [[Hanging Jack O'lantern]]
+|1
+|0
+|[[File:ShopVelIcon.png|20px]] 500
+|-
+|[[File:Hip Jack O'Lantern.png|25px]] [[Hip Jack O'lantern]]
+|1
+|0
+|[[File:ShopVelIcon.png|20px]] 500
+|-
+|[[File:Crucified Feather.png|25px]] [[Crucified Feather]]
+|250
+|24,000
+|[[File:ShopVelIcon.png|20px]] 70,000,000
+|}
+
+===Skin===
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+! style="background-color: #BE6500|Name
+! style="background-color: #BE6500|Level
+! style="background-color: #BE6500|Cost
+|-
+|[[File:Magic Flare Aura.png|25px]] [[Magic Flare Aura]]
+|0
+|[[File:ShopVelIcon.png|20px]] 25,000,000
+
+|}
+
+==Trivia==
+
+|-|2023={{Unavailable|type=NPC}}{{Location infobox
+|image = Spooky Hollow Shop 2023.png| Outside
+|floor =[[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow 2023]] 
+|type = Town/Marketplace
+|theme = HalloweenEvents
+|inhabitants = *Spooky Hollow Shopkeeper (???)
+}}
+
+==Overview==
+The '''Spooky Hollow Shop''' is located in [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow]]. In front of this building, an NPC that will sell the player Jack'O Lanterns for [[Vel]].
+<br style="clear:both;" />
+
+==Shop==
+===Accessories===
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+! style="background-color: #BE6500|Name
+! style="background-color: #BE6500|Level
+! style="background-color: #BE6500|Defense
+! style="background-color: #BE6500|Cost
+|-
+|[[File:Hanging Jack O'Lantern.png|25px]] [[Hanging Jack O'lantern]]
+|1
+|0
+|[[File:ShopVelIcon.png|20px]] 500
+|-
+|[[File:Hip Jack O'Lantern.png|25px]] [[Hip Jack O'lantern]]
+|1
+|0
+|[[File:ShopVelIcon.png|20px]] 500
+|}
+
+==Trivia==
+*On release, the shop was broken and would not open the menu to buy items.
+**This has since been fixed on 11/8/2023.
+*The building seems to be a ruined version of that of the 2022 version.
+
+
+|-|2022={{Unavailable|type=NPC}}{{Location infobox
+|image = <gallery>
+Out store.png | Outside
+In store.png | Inside
+</gallery>
+|floor =[[Spooky Hollow (SB2 Event)|Spooky Hollow]] 
+|type = Town/Marketplace
+|theme = HalloweenEvents
+|inhabitants = *Spooky Hollow Shopkeeper
+}}
+
+==Overview==
+The '''Spooky Hollow Shop''' is located in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. In this building, an NPC that will sell the player weaponry for [[Vel]].
+<br style="clear:both;" />
+
+==Shop==
+===Longsword===
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+! style="background-color: #BE6500| Name
+! style="background-color: #BE6500|Level
+! style="background-color: #BE6500|Crit
+! style="background-color: #BE6500|Damage
+! style="background-color: #BE6500|Cost
+|-
+|[[File:Knight Claymore.png|25px]] [[Knight Claymore]] 
+|21
+|12%
+|152
+|[[File:ShopVelIcon.png|20px]] 3,750
+|}
+
+===Scythe===
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+! style="background-color: #BE6500| Name
+! style="background-color: #BE6500|Level
+! style="background-color: #BE6500|Crit
+! style="background-color: #BE6500|Damage
+! style="background-color: #BE6500|Cost
+|-
+|[[File:Dark Harvest.png|25px]] [[Dark Harvest]] 
+|21
+|18%
+|152 
+|[[File:ShopVelIcon.png|20px]] 3,750
+|}
+
+===Katana===
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+! style="background-color: #BE6500| Name
+! style="background-color: #BE6500|Level
+! style="background-color: #BE6500|Crit
+! style="background-color: #BE6500|Damage
+! style="background-color: #BE6500|Cost
+|-
+|[[File:Rugged Sabre.png|25px]] [[Rugged Sabre]]
+|21
+|15%
+|152
+|[[File:ShopVelIcon.png|20px]] 3,750
+|}
+
+===Rapier===
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+! style="background-color: #BE6500| Name
+! style="background-color: #BE6500|Level
+! style="background-color: #BE6500|Crit
+! style="background-color: #BE6500|Damage
+! style="background-color: #BE6500|Cost
+|-
+|[[File:Sawhook Blade.png|25px]] [[Sawhook Blade]]
+|21
+|11%
+|152
+|[[File:ShopVelIcon.png|20px]] 3,750
+|}
+
+==Trivia==
+*The shopkeeper seems to be the same type of creature as the shopkeeper in the [[Transylvania Shop]].
+**Despite this, the '''Spooky Hollow''' shopkeeper can talk, whereas the '''Transylvania''' shopkeeper does not.
+*All weapons from this shop were nerfed along with every [[Spooky Hollow (SB2 Event)|Spooky Hollow]] item.
+**These weapons did not get reverted, unlike every other [[Spooky Hollow (SB2 Event)|Spooky Hollow]] item.
+
+</tabber>
+
+[[Category:Shop]]
+[[Category:Spooky Hollow Shop]]
+[[Category:Spooky Hollow]]
+[[Category:Spooky Hollow 2023]]
+[[Category:Spooky Hollow 2024]]
+[[Category:Event]]
+[[Category:Scythe]]
+[[Category:NPC]]
+[[Category:Locations]]
+[[Category:Common]]
+[[Category:Market Place]]
+[[Category:Weapons]]
+[[Category:Accessories]]
+[[Category:Level 1]]
+[[Category:Level 21]]

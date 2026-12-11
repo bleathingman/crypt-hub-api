@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Frostfire Twinblades.png | Icon
+Frostfire Twinblades in-game.webp | In-game
+</gallery>
+|type = Limited Spear
+|obtain = [[Vyroth, The Frostflame]]
+|level = 290
+|rarity = Legendary
+|crit = 21%
+|dmg = 22,750
+|description =
+|cost=None
+|abilities=*10% Health Regeneration
+*10% Stamina Regeneration
+}}
+
+== Overview ==
+'''Frostfire Twinblades''' is a <span style="color:#970DAA">Legendary</span> level 290 Spear dropped by [[Vyroth, The Frostflame]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has a 21% critical chance and deals 22,750 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a 10% stamina and 10% health regeneration buff.
+
+The drop rate for this item was 0.2%.
+
+== Trivia ==
+
+
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Boss Drop]]
+[[Category:Level 290]]
+[[Category:Event Boss Drop]]

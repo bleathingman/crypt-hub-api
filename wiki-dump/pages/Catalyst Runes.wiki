@@ -1,0 +1,21 @@
+{{Currency infobox
+|name=Catalyst Rune
+|image=Catalyst Runes.png
+|type=Currency
+|obtain=[[The Between]]
+|description=used at the alter to give weapons blessings (cant be applied to armor or accessories).
+|ColorCurrency=Rune
+}}
+
+== Overview ==
+'''Catalyst Runes''' are a consumable that can be obtained in [[The Between]] every 25 waves. They are used to give your weapons Blessings/Curses located in the [[Upgrade Sanctuary]]. Blessings/Curses will give you buffs or de-buffs for damage, crits, speed, health/stamina regen, life steal, etc. Each blessing consumes 1 Catalyst Rune and you can just to spin off or keep the blessing you get.
+*'''Normal:''' Obtained on wave #100 (x1–2).
+*'''Hard:''' Obtained on wave #100 (x2–3).
+*'''Elite:''' Obtained on wave #25 (x1), wave #50 (x1), wave #75 (x2–3), and wave #100 (x2–3).
+
+Blessing Mechanics Information [[Blessings|Here]]
+
+[[Category:Currency]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Information]]

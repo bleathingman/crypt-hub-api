@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Midnight's Embrace.png | Icon
+Midnight's Embrace in game front.png | In-game (Front)
+Midnight's Embrace in game back.png | In-game (Back)
+</gallery>
+|type = Armor
+|rarity = Legendary
+|level = 170
+|def = Clean: 24,016
+Max: 33,622
+|obtain = [[Duality Reaper]]
+|abilities=
+* +6% Health Regeneration
+* +6% Stamina Regeneration
+|cost=None}}
+==Overview==
+'''{{PAGENAME}}''' is <span style="color:#970DAA">Legendary</span> level 170 armor, dropped by [[Duality Reaper]] in [[Hypersiddia]].  At base, it provides the player with 24,016 defense,  and when [[Upgrading|upgraded]] to +20, it provides the player with 33,622 defense. In addition, it grants the user +6% health and  +6% stamina regeneration.
+
+The drop rate for this item is 0.25% (1/400).
+==Trivia==
+
+* This armor was added to '''Duality Reaper's''' drop pool on '''June 13th, 2025'''.
+* This armor was added to give more armor options for the advanced floors.
+* Despite this armor dropping from a mini-boss, it has the same drop-rate as a main boss.
+** The [[Voided Embrace Shield]], [[Cobalt Titan]], [[Astral Scholar's]] and [[Nightshade]] shares this same oddity.
+
+[[Category:Legendary]]
+[[Category:Level 170]]
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Debuff]]
+[[Category:Stamina]]
+[[Category:Hypersiddia]]
+[[Category:F11]]

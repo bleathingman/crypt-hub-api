@@ -1,0 +1,61 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:ElysianAuthoritiesChest.png|center|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Immortality
+| icon = Immortality.png
+| image1 = Screenshot 2023-08-15 204442.png
+| image2 = Immortality In-game Gif.gif
+}}
+|-
+{{Aura Gallery
+| title = Eternal Void
+| icon = EternalVoid.png
+| image1 = Screenshot 2023-08-15 204515.png
+| image2 = Eternal Void In-game GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Arcane Rose
+| icon = Arcanerose.png
+| image1 = Screenshot 2023-08-15 204544.png
+| image2 = Arcane Rose GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Tempest Wrath
+| icon = Tempestwrath.png
+| image1 = Screenshot 2023-08-15 204647.png
+| image2 = Tempest Wrath GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Cosmorium
+| icon = Cosmorium.png
+| image1 = Screenshot 2023-08-15 204722.png
+| image2 = Cosmorium GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Vengeful Darkness
+| icon = Vengefuldarkness.png
+| image1 = Screenshot 2023-08-15 204749.png
+| image2 = Vengeful Darkness GIF.gif
+}}
+|}
+
+== Trivia ==
+
+* The auras in this chest are all legendary.
+[[Category:Items]]
+[[Category:Accessory]]
+[[Category:Accessories]]
+[[Category:Robux]]
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Aura]]

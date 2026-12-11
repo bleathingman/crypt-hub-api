@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Azure Strike In-game Icon.png | Icon
+Azure Strike In-game.png | In-game
+</gallery>
+|type=Spear
+|rarity=Legendary
+|level=150
+|dmg=Clean: 2,168
+Max: 4,336
+|crit=21%
+|abilities=*+5% Health Regeneration
+*+4% Stamina Regeneration
+|cost=No price found
+|obtain=[[Ra, the Enlightener]]|description=TBA}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 150 Spear, dropped from [[Ra, the Enlightener]] in [[Hypersiddia]]. It has a 21% critical chance and does 2,168 damage. When [[Upgrading|upgraded]] to +20, it does 4,336 damage. In addition, it grants the user a +5% health regeneration buff and +4% stamina regeneration buff.
+
+The drop rate for this item is 0.125% (1/800).
+
+== Trivia ==
+
+* This item was added to [[Ra, the Enlightener|Ra, the Enlightener's]] drop pool on '''March 26th, 2025'''.
+
+[[Category:Legendary]]
+[[Category:Level 150]]
+[[Category:Hypersiddia]]
+[[Category:F11]]
+[[Category:Spear]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Items]]

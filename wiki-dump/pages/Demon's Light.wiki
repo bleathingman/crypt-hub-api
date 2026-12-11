@@ -1,0 +1,52 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Demons Light.png | Icon
+1722200347800.jpg | In-game
+Demon's Light In-game (Bugged).png | In-game (Bugged)
+</gallery>
+| type = Sulier's [[Tributes|Tribute]]
+<small>(Hammer/Greatsword)</small>
+| level = 280
+| rarity = Tribute
+| crit = 40%
+| dmg = Clean: 10,750
+Max: 21,500
+| obtain = [[Sector-235]]
+| abilities =
+*+20% Health Regeneration
+*+20% Stamina Regeneration
+| description =}}
+==Overview==
+<b>{{PAGENAME}}</b> is a level 280 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] hammer, dropped from all mobs/chests in [[Sector-235]]. It has a 40% critical chance and does 10,750 damage. When [[Upgrading|upgraded]] to +20, it does 21,500 damage. In addition, it grants the user a +20% health and stamina regeneration buff.
+
+The drop rate for this item is:
+*0.002% (1/50,000) from [[Sector-235|normal mobs]]. [[File:Elite Scav..png|20x20px]]
+*0.003% (1/33,333) from [[Sector-235|4 mini-bosses]]. [[File:MinibossIcon.png|20x20px]][[File:MinibossIcon.png|20x20px]][[File:MinibossIcon.png|20x20px]][[File:MinibossIcon.png|20x20px]]
+*0.006% (1/16,666) from [[Chests|Ancient Chests]]. [[File:AncientC.png|20x20px]]
+*0.008% (1/12,500) from [[Chests|Ancient Wood Chest]]. [[File:AncientWoodenChest.png|20x20px]]
+*0.006% (1/16,666) from [[Suspended Unborn]]. [[File:BossIcon.png|20x20px]]
+*0.006% (1/16,666) from [[Atheon]]. [[File:BossIcon.png|20x20px]]
+
+==Trivia==
+*The model is a white version of [[Demon's Darkness]].
+*This is the second [[:Category:Hammer|Hammer]] type weapon that is also a [[Tributes|Tribute]].
+*This is the highest level and most powerful hammer.
+*The model was bugged during the first release, causing it to be invisible.
+**This has since been fixed on '''July 29th, 2024'''.
+
+[[Category:Greatsword]]
+[[Category:Level 280]]
+[[Category:F12]]
+[[Category:Sector-235]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Tributes]]
+[[Category:Hammer]]
+[[Category:Weapons]]
+[[Category:Tribute]]
+[[Category:2HSword]]

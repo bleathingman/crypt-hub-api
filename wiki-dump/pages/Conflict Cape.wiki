@@ -1,0 +1,30 @@
+{{Contributor item}}
+{{Item infobox
+|image = <gallery>
+Conflict Cape.png | Icon
+Conflict Cape in-game.png | In-game
+</gallery>
+|type = Accessory
+|level= 1
+|rarity = Tribute
+|abilities = 
+* 5% Health Regeneration
+* 5% Stamina Regeneration
+|obtain = sulierbean3
+|description =}}
+==Overview==
+<b>{{PAGENAME}}</b> is a level 1 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Accessory. This Cape can not be dropped as it is a [[Contributors Weapons|Contributor Cape]] made for '''sulierbean3'''. It grants a 5% health and 5% stamina regeneration buff.
+
+This weapon was created for '''sulierbean3''' 's contributions to the Swordburst 2 game.
+==Trivia==
+*'''Conflict Cape''' is the first <span style="color:#AB8C42">Tribute</span> that has a <span style="color:#970DAA">Legendary</span> counterpart instead of the same rarity.
+
+
+
+[[Category:Accessory]]
+[[Category:Contributor]]
+[[Category:Regeneration]]
+[[Category:Tributes]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Level 1]]

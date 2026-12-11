@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Galaxia.png | Icon
+Galaxiaingame.PNG | In-game
+</gallery>
+| type = Century's [[Tributes|Tribute]] <small>(Longsword)</small>
+| level = 250
+| rarity = Tribute
+| crit = 36%
+| dmg = Clean: 6,125
+Max: 12,250
+| obtain = [[Hypersiddia]]
+| abilities =
+3% Health Regeneration
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a level 250 longsword [[Tributes|<span style="color:#AB8C42">Tribute</span>]], dropped by all mobs or chests in [[Hypersiddia]]. It has a 36% critical chance and deals 6,125 damage. When [[Upgrading|upgraded]] to +20, it deals 12,250 damage. In addition, it grants the user a +3% health regeneration buff.
+
+The drop rate for this item is:
+*0.0025% (1/40,000) from [[Hypersiddia|normal mobs]]. [[File:Sentry.png|20x20px]]
+*0.003% (1/33,333) from [[Wa, the Curious]]. [[File:Wawa.png|20x20px]]
+*0.006% (1/16,666) from [[Chests|Diamond Chests]]. [[File:Diamondchest.png|20x20px]]
+*0.008% (1/12,500) from [[Chests|Neon Chest]]. [[File:Neon Chest.png|20x20px]]
+*0.004% (1/25,000) from [[Hypersiddia|5 mini-bosses]]. [[File:MinibossIcon.png|20x20px]][[File:MinibossIcon.png|20x20px]][[File:MinibossIcon.png|20x20px]][[File:MinibossIcon.png|20x20px]][[File:MinibossIcon.png|20x20px]]
+
+==Trivia==
+
+*This sword is named and modelled after the sword of [https://kirby.fandom.com/wiki/Meta_Knight Meta Knight] from the [https://en.wikipedia.org/wiki/Kirby_(series) Kirby series].
+
+[[Category:1HSword]]
+[[Category:Longsword]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Mini-Boss Drop]]
+[[Category:Health]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Boss Drop]]
+[[Category:Tributes]]
+[[Category:Level 250]]
+[[Category:Tribute]]

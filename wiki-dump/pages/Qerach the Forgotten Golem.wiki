@@ -1,0 +1,41 @@
+{{Mob infobox
+|name = Qerach the Forgotten Golem
+|type = Mini-boss
+|found = * [[Avalanche Expanse]]
+* [[Frozen Tundra]]
+|respawn time = 45s
+|exp = 300
+|vel = 225 - 375
+|drops = *[[Frost Bite]] [[File:Frost Bite.png|20x20px]]
+*[[Celeste]] [[File:Celeste.png|20x20px]]
+*[[Sunshine Shield]] [[File:Sunshine Shield.png|20x20px]]
+|hp = 20,000
+|dmg = 250
+|description = A grand golem of purest ice. They have gleaming, yellow eyes.
+|image = 
+<gallery>
+f3mini.png | Original
+BdayMiniBoss.png | Loneageedon
+</gallery>
+}}
+== Overview ==
+'''Qerach the Forgotten Golem''' is one of two mini-bosses found in the [[Avalanche Expanse]]. It has 20,000 HP and spawns every 45 seconds.
+
+When defeated, the player will obtain 300 [[Experience]] and 225 - 375 [[Vel]]. It has a 1.5% chance to drop [[Frost Bite]], [[Celeste]] and a 3% chance to drop [[Sunshine Shield]].
+
+[https://www.youtube.com/watch?v=uV4UlcPPM44&t=1532s Qerach the Forgotten Golem Location]
+
+Many players confuse them with the boss, however, [[Ra'thae the Ice King]], is upstairs through several smaller rooms.
+
+== Trivia ==
+* Quite fittingly, its name, "Qerach", is the Hebrew word for "ice".
+* Along with the [[Alpha Icewhal]], this is the only miniboss that does not have any animations.
+**Although the [[Ruined Kobold Lord]] just T-poses, they do bounce around, technically being animated.
+* Though it has the same model as the [[Lion Protector]], it never suffered from the glitch that caused its head to disappear into its torso.
+*This miniboss received a damage cap limited to 800 damage per hit during '''Version 179'''.
+[[Category:Mobs]]
+[[Category:Mini-Boss]]
+[[Category:Avalanche Expanse]]
+[[Category:Frozen Tundra]]
+[[Category:F3]]
+[[Category:Dungeon]]

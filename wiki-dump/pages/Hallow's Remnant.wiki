@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Hallow’s Remnant.png | Icon
+HalRemIng.png | In-game
+</gallery>
+| type = Limited Battle Axe <small>(Greatsword)</small>
+| level = 180
+| rarity = Rare
+| crit = 18%
+| dmg = Clean: 3,038
+Max: 4,861
+| obtain = <s>[[Egnor, the Undead King]]</s>
+| abilities =
+* 6% Health Regeneration
+* 3% Stamina Regeneration
+| description =}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 180 battle axe, dropped by [[Egnor, the Undead King]]. It has an 18% critical chance and does 3,038 damage. When [[Upgrading|upgraded]] to +15, it does 4,861 damage. In addition, it grants the user a +6% health regeneration buff and +3% stamina regeneration buff.
+
+The drop rate for this item is 1.5%.
+
+== Trivia ==
+
+* Aside from its coloration, this weapon heavily resembles a mixture of the original and current models of [[Ragnarok]], possessing the same shape as the original model but has a skull pattern like the current one.
+** Both the old model of '''Ragnarok''' and '''Hallow's Remnant''', were made from [[Dawning Light]] which technically came out first since It was always a model from [[Irath the Lion]], but was only used as a legendary recently.
+[[Category:Event Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Rare]]
+[[Category:Greatsword]]
+[[Category:Axe]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Spooky Hollow]]
+[[Category:Health]]
+[[Category:Level 180]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Items]]

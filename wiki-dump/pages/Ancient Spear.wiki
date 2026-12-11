@@ -1,0 +1,25 @@
+{{ItemID}}
+{{Item infobox|name=Ancient Spear
+|image=<gallery>
+Ancient Spear In-game Icon.png | Icon
+AncientSpearING.png | In-game
+</gallery>
+|type=Spear|rarity=Common|level=20|dmg=Clean: 70
+Max: 98|crit=21%|cost=[[File:ShopVelIcon.png|20px]] 2,000|obtain=[[Intermediate Shop]]}}
+
+== Overview ==
+Ancient Spear is a <span style="color:#AEAEAE">Common</span> level 20 Spear, purchasable for 2,000 Vel at the [[Intermediate Shop]] in [[Arcadia]]. It has a 21% critical chance and does 70 damage. When [[Upgrading|upgraded]] to +10, it does 98 damage.
+
+==Trivia==
+*'''Ancient Spear''' was added to the [[Intermediate Shop]] on '''March 26th, 2025'''.
+
+* On release, this spear was an <span style="color:#2BAA44">Uncommon</span> before being lowered to a <span style="color:#AEAEAE">Common</span> weapon. 
+
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:Intermediate Shop]]
+[[Category:Level 20]]
+[[Category:Spear]]
+[[Category:Shop Item]]
+[[Category:Weapons]]
+[[Category:Items]]

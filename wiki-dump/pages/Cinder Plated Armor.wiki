@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Item infobox
+|name=Cinder Plated Armor
+|type=Armor
+|rarity=Rare
+|level=350
+|def=Clean: 291,560
+Max: 408,184
+|image=<gallery>
+Cinder Plated Armor.webp | Icon
+Cinder Plated Armor Front.png | In-game (Front)
+Cinder Plated Armor Back.png | In-game (Back)
+</gallery>
+|cost=None
+|obtain=[[Corrupted Atheon]]
+|abilities=*+35% Health Regeneration
+*+20% Stamina Regeneration}}
+
+== Overview ==
+'''{{PAGENAME}}''' is {{Rare}} level 350 armor, dropped by [[Corrupted Atheon]] in [[Atheon's Realm]].  At base, it provides the player with 291,560 defense, and when [[Upgrading|upgraded]] to +15, it provides the player with 408,184 defense. In addition, it grants the user +35% health regeneration buff and a +20% stamina regeneration buff.
+
+The drop rate for this item itself is '''2% (1/50)'''.
+*Since it depends on 2 probabilities (the drop chance itself and the chance of the Corrupted Boss appearing) and taking into account the pity, the drop rate for this item is '''0.806% (1/124)'''.
+== Trivia ==
+
+[[Category:Rare]]
+[[Category:Armor]]
+[[Category:Drop item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Boss Drop]]
+[[Category:Level 350]]
+[[Category:F12]]
+[[Category:Atheon's Realm]]
+[[Category:Items]]

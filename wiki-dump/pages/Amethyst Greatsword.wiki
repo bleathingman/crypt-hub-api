@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox|image = <gallery>
+Amethyst Greatsword.png | Icon
+Amethyst.png | In-game
+</gallery>
+|type = Greatsword
+|obtain = [[Shroom Back Clam]]
+|level = 59
+|rarity = Uncommon
+|stats = 
+|crit = 18%
+|dmg = Clean: 584
+Max: 817
+|description = A large, blue-and-purple greatsword, partly stone, partly metal and partly gem.}}
+== Overview ==
+'''Amethyst Greatsword''' is an <span style="color:#2BAA44">Uncommon</span> level 59 greatsword, dropped by [[Shroom Back Clam]]s in [[Entoloma Gloomlands]]. It has an 18% critical chance and deals 584 damage. When [[Upgrading|upgraded]] to +10, it does 817 damage.
+
+The drop rate for this item is 2%.
+
+==Trivia==
+* '''Amethyst Greatsword'''<nowiki/>'s g<nowiki/>uard s<nowiki/>eems<nowiki/> to use part of [[Sand Aerosol]]'s guard.
+**Additionally, its shape<nowiki/> is sl<nowiki/>ight<nowiki/>ly similar to [[Hellreaver]]'s guard.
+*The shape of this sword<nowiki/>'s blade w<nowiki/>as re-used for [[Dark Star]].
+*This sword's blade has <nowiki/>a similar <nowiki/>color scheme to [[GloomShroom Blade]], but inverted 
+
+[[Category:Drop Item]]
+[[Category:Entoloma Gloomlands]]
+[[Category:F7]]
+[[Category:Greatsword]]
+[[Category:Level 59]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:2HSword]]

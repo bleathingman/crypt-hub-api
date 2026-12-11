@@ -1,0 +1,22 @@
+{{Ability_infobox
+|name=Solstice Echoes
+|image=<gallery>
+Solstice Echoes.png | Icon
+YouCut 20261015 142156398-ezgif.com-video-to-gif-converter.gif |  Animation
+YouCut 20261015 142318048-ezgif.com-optimize.gif | In-use
+</gallery>
+|type=Offensive
+|obtain= [[Swordburst Online#1|Swordburst Online Game Pack]]
+|cost=15%
+|cooldown=1s
+|damage=20% (of your weapon’s damage)
+}}
+== Overview ==
+'''Solstice Echoes''' is a skill awarded to players who have the [https://www.roblox.com/es/catalog/1178169863/Swordburst-Solstice Solstice sword] in their Roblox inventory, obtained by redeeming the code from the [[Swordburst Online#1|Swordburst Online Game Pack]] (a set of toys that included a code). When used, it call upon '''Aeron''' and '''Sakura''', companions from Swordburst's past. Their attacks deal 20% of your weapon damage, it consumes '''15%''' of the stamina bar and has a '''1 second''' cooldown.
+
+'''As it is a skill, it cannot be traded.'''
+[[Category:Skills]]
+[[Category:Boss Drop]]
+[[Category:Drop]]
+[[Category:The Between]]
+[[Category:Wave Defense]]

@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name = Chroma Carver
+|type = [[:Category: Greatsword | Limited Greatsword]]
+|rarity = Legendary
+|level = 275
+|dmg = Clean: 9,500
+Max: 19,000
+|crit = 18%
+|obtain = [[Killer Bunny]]
+|image = <gallery>
+Chroma Craver.png | Icon
+ChromaCraver-Front.png | In-game (Front)
+Chroma-Craver-Behind.png | In-game (Behind)
+Chroma-Craver-GIF.gif | Aura Effect
+</gallery>
+|abilities = +16% Health Regeneration
++16% Stamina Regeneration
+|cost = No price found}}
+==Overview==
+'''Chroma Carver''' is a <span style="color:#970DAA">Legendary</span> level 275 greatsword that is dropped from the [[Killer Bunny]] in the [[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]. It has an 18% critical chance and deals 9,500 damage. When [[Upgrading|upgraded]] to +20, it deals 19,000 damage. In addition, it grants the user a +16% health regeneration and +16% stamina regeneration buff.
+
+The drop rate for this item is '''0.1% (1/1000)'''.
+==Trivia==
+[[Category:Greatsword]]
+[[Category:Weapons]]
+[[Category:Level 300]]
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:Egg Realm]]
+[[Category:Event]]
+[[Category:2HSword]]
+[[Category:Boss Drop]]
+[[Category:Items]]

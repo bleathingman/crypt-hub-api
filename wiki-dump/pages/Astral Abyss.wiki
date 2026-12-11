@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Item infobox|
+|name = {{PAGENAME}}
+| image = <gallery>
+Astral Abyss.png  | Icon
+Astral Abyss Highlight version.png | In-game (Newest)
+AstralAbyssScytheAnimation.png | In-game (New)
+AstralAbbyssScytheBehind.png | In-game (Behind)
+Astral Abyss in game.png | In-game (Old)
+Astral Abyss in game Behind.png | In-game Behind (Old)
+</gallery>
+|type=Scythe
+|rarity=Tribute
+|level = 1
+| crit = 10%
+| dmg = Clean: 5,000
+Max: 5,000
+| obtain = Tester Exclusive Only
+| abilities =
+*  10% Health Regeneration
+*  10% Stamina Regeneration
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a level 1 {{Tribute}} Scythe, obtained by becoming a tester. It has a 10% critical chance and does 5,000 damage. In addition, it grants the user a +10% health and stamina regeneration buff.
+
+This item is obtainable through being a Tester for Swordburst 2.
+==Trivia==
+
+* If you get demoted/kicked from being a tester, you'll still get to keep this item.
+
+[[Category:Tributes]]
+[[Category:Untradable]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 1]]
+[[Category:Unobtainable]]
+[[Category:2HSword]]
+[[Category:Scythe]]
+[[Category:Tribute]]
+[[Category:Items]]

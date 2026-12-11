@@ -1,0 +1,25 @@
+{{Mob_infobox
+|name=Wither Fish
+|theme = F6
+|image = <gallery>
+AHHHOMGFISHAHHH.png | In-game
+PhaseRoomahhhlookingfish.png | Render
+</gallery>
+|type=Mob
+|found=[[Atlantis]]
+|hp=1,500,000
+|exp=11,000
+|dmg=80,000
+|drops=
+*[[Monarch's Tide]] [[File:Monarch's Tide.png|20x20px]]
+*[[Ocean Fang]] [[File:Ocean Fang.png|20x20px]]
+*[[Coral Crusader]] [[File:Coral Crusader.png|20x20px]]
+|vel=9,000-10,500}}
+== Overview ==
+'''{{PAGENAME}}''' is a mob found in the mini-floor [[Atlantis]]. When defeated, it grants the player with 11,000 [[Experience]] and 9,000-10,500 [[Vel]]. They have a 4% chance to drop [[Monarch's Tide]], 2% chance to drop [[Coral Crusader]] and [[Ocean Fang]], and a 0.0025% chance to drop [[Curse Atlantis]].
+
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:Atlantis]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

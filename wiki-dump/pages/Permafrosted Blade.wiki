@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name=Permafrosted Blade
+|image=<gallery>
+Permafrosted Blade.webp | Icon
+Permafrosted Blade in-game.png | In-game
+Permafrosted Blade effect.gif | Effect
+</gallery>
+|type=Limited Frozen Wonders Collection (Katana)
+|rarity=Legendary
+|level=150
+|dmg=Clean: 2,200
+Max: 4,400
+|crit=16%
+|cost=[[File:ShopVelIcon.png|20px]] 35,000,000
+|obtain=[[Helmfirth Exclusive Shop]]
+|abilities=+15% Health Regeneration
++15% Stamina Regeneration}}
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 150 Katana, purchasable for 35,500,000 [[Vel]] from the [[Helmfirth Exclusive Shop]]. It has a 16% critical chance and does 2,200 damage. When [[Upgrading|upgraded]] to +20, it does 4,400 damage. In addition, it grants the user a +15% health regeneration buff and +15% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''March 3rd, 2026'''.
+*This game has a built-in aura. <small>(See effect for details)</small>
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Katana]]
+[[Category:Level 150]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

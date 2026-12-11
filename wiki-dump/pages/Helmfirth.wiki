@@ -1,0 +1,214 @@
+{{Location infobox
+| name = Helmfirth
+| floor = 6
+| theme = F6
+| type = Town/Marketplace
+| inhabitants = 
+* [[NPCs#M7|Rose]] — Weapon Merchant
+* [[NPCs#M8|Gary]] — Armor Merchant
+* [[NPCs#M9|Mysterious man]] — Expert Merchant
+* [[NPCs#M10|Barry]] — Shady Merchant
+* [[NPCs#M11|Kenji]] — Remnants Merchant
+* [[NPCs#C2|Desmond]] — Crystal Forge Specialist
+* [[NPCs#C4|Haruka]] — Retired Veteran
+* [[NPCs#C3|Shion]] — Retired Adventurer
+* [[NPCs#Q2|Itsuki]] — Wave Defence Challenger
+* [[NPCs#Q3|Saburo]] — Knowledge Broker
+* [[NPCs#Q1|Ace, The Champion]] — Leaderboards Master
+* [[NPCs#C1|Orochi]] — ???
+* [[NPCs#C9|Remi, Garfield, Ricky]] — town cats
+* [[NPCs#C8|Nami]] — Dev Kitty
+* [[NPCs#C5|Lone]] — dev of silly
+| level = 52+
+| image = <gallery>
+F6 Thumb.png|Preview
+Helmfrith arena.jpeg | Arena PvP
+Frosty Fields.png|Frosty Fields
+Helmfirth Map.png|Map (Old)
+Myujen.webp | Anime
+</gallery>
+| description = A vibrant town covered in a sheet of thick snow. In this peaceful town, players talk among each other and offer goods, embracing the forever celebration of the winter season.
+}}
+== Overview ==
+'''Helmfirth''' is the game's 6th floor. Covered in snow, it is an urban area with a '''market''', a [[Crystal Forge]], a [[Upgrade Sanctuary]], a [[Remnants Merchant]] used for [[The Between|Wave Defense]], and occasionally an [[Helmfirth Exclusive Shop|exclusive merchant]].
+
+Like [[Virhst Woodlands]], [[Arcadia]], and [[Battle Arena]], which share the same floor number, '''Helmfirth''' also shares its floor with [[Undershroud]]. The two areas are connected by a portal in front of the central statue in the PvP Arena.
+
+There are shops and areas where you can buy and upgrade equipment using '''crafting materials''', [[Vel]], [[Catalyst Runes]], [[Upgrade Crystal|Crystals]], and [[Floor Remnants]]:
+*[[Helmfirth Weapon Shop]]
+*[[Helmfirth Armor Shop]]
+*[[Helmfirth Exclusive Shop]]
+*[[Upgrade Sanctuary]]
+*[[Remnants Merchant]]
+*[[Crystal Forge]]/[[Wave Defense Forge]]
+*[[The Forge]]
+
+To unlock this floor, you must defeat [[Sa'jun the Centurian Chieftain]] in [[Desolate Dunes]].
+<br style="clear:both;" />
+==Interactive Map==
+<interactive-map name="Helmfirth (F6)" />
+<br style="clear:both;" />
+{| style="margin:0 12px 18px 0;"
+|
+<div style="padding:16px 18px;border-radius:12px;background:linear-gradient(135deg,rgba(90,140,180,0.38),rgba(18,28,42,0.62));border:1px solid rgba(180,220,255,0.35);">
+<div style="font-size:24px;font-weight:800;letter-spacing:0.03em;color:#eaf6ff;">Details</div>
+<div style="margin-top:4px;opacity:0.9;">· A place of eternal winter ·</div>
+<div style="margin-top:10px;line-height:1.6;">
+In '''Helmfirth''', there are 5 merchants, each offering different items to buy or sell. Around the area, you'll also find NPCs who share information about the game's mechanics or have their own stories.
+</div>
+<div style="margin-top:10px;line-height:1.6;">
+Two of them offer quests: one daily quest and another that can only be completed once. If you look closely, you might also spot some easter eggs scattered throughout the floor.
+</div>
+<div style="margin-top:10px;font-size:13px;opacity:0.92;">Merchants only accept [[Vel]] or [[Floor Remnants]] as payment. However, if you look around, you'll find someone willing to buy [[Upgrade Crystal|Common Crystals]] for '''75 Vel''' each.
+</div>
+</div>
+|}
+
+<div id="wave-defense-prototype">
+<div style="border-radius:12px;overflow:hidden;border:1px solid #7ec8e3;background:linear-gradient(180deg,rgba(30,140,180,0.22),rgba(0,0,0,0.12));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#164a5a,#3aa0c0);color:#e8fbff;font-size:18px;font-weight:800;">PLACES</div>
+<div class="wd-icon-gallery">
+<div class="wd-icon-item">
+<div class="wd-icon-background">[[File:Helmfirth_Shop_Weapon.png|300px|link=Helmfirth Weapon Shop]]</div>
+<div class="wd-icon-overlay"></div>
+<div class="wd-icon-title">[[Helmfirth Weapon Shop|Rose]]</div>
+</div>
+<div class="wd-icon-item">
+<div class="wd-icon-background">[[File:Helmfirth_Shop_Armor.png|300px|link=Helmfirth Armor Shop]]</div>
+<div class="wd-icon-overlay"></div>
+<div class="wd-icon-title">[[Helmfirth Armor Shop|Gary]]</div>
+</div>
+<div class="wd-icon-item">
+<div class="wd-icon-background">[[File:HelmfirthMerchantInGame.gif|300px|link=Helmfirth Exclusive Shop]]</div>
+<div class="wd-icon-overlay"></div>
+<div class="wd-icon-title">[[Helmfirth Exclusive Shop|Mysterious man]]</div>
+</div>
+<div class="wd-icon-item">
+<div class="wd-icon-background">[[File:Barry NPC.png|300px|link=NPCs#10]]</div>
+<div class="wd-icon-overlay"></div>
+<div class="wd-icon-title">[[NPCs#10|Barry]]</div>
+</div>
+<div class="wd-icon-item">
+<div class="wd-icon-background">[[File:Helm_Forge.png|300px|link=The Forge]]</div>
+<div class="wd-icon-overlay"></div>
+<div class="wd-icon-title">[[The Forge|The Forge]]</div>
+</div>
+<div class="wd-icon-item">
+<div class="wd-icon-background">[[File:Forge.png|300px|link=Crystal Forge]]</div>
+<div class="wd-icon-overlay"></div>
+<div class="wd-icon-title">[[Crystal Forge|Crystal Forge]]</div>
+</div>
+
+<div class="wd-icon-item">
+<div class="wd-icon-background">[[File:Ancient_Shrine.png|300px|link=Upgrade Sanctuary]]</div>
+<div class="wd-icon-overlay"></div>
+<div class="wd-icon-title">[[Upgrade Sanctuary|Upgrade Sanctuary]]</div>
+</div>
+<div class="wd-icon-item">
+<div class="wd-icon-background">[[File:Remnants Merchant.png|300px|link=Remnants Merchant]]</div>
+<div class="wd-icon-overlay"></div>
+<div class="wd-icon-title">[[Remnants Merchant|Remnants Merchant]]</div>
+</div>
+</div>
+*[[Helmfirth Weapon Shop]]. Rose · Level 52–67.
+*[[Helmfirth Armor Shop]]. Gary · Level 53–67.
+*[[Helmfirth Exclusive Shop]]. Mysterious man · Level 170–450.
+*Barry. Buys [[Upgrade Crystal#Common|Common Upgrade Crystals]] for 75 Vel.
+*[[The Forge]] — upgrade equipment. Dismantle station is next to the upgrade area.
+*[[Crystal Forge]] — Burst weapons and crystal combining. Desmond stands nearby.
+*[[Upgrade Sanctuary]] — stone hall toward the left of spawn. Ancient Shrine inside opens [[Blessings]] (in-game: '''Bless Equipment'''). Hold up a {{Legendary}} or higher right-hand weapon and spend 1 [[Catalyst Runes]] from [[The Between]] Elite chests every 25 waves. ''Legendary forgery'' means {{Legendary}} rarity or higher.
+*'''Kenji''' sells Wave Defense goods for [[Floor Remnants]]. [[Wave Defense Forge]] anvil is on the left of the entrance. Sits next to the older town shops. '''Shion''' complains about the hammering. Inside are '''Kenji''' and the [[Wave Defense Forge]]. Kenji only takes Remnants recovered from the Gauntlet ([[The Between]]). He describes them as ore formed from upgrade crystals of every rarity, refined into a single material. Everything traded to him is broken down and forged into the weapons, minerals, and rare items in his inventory. Full stock is on [[Remnants Merchant]]. Combined craft costs are on [[Wave Defense Forge]]. 
+*[[Wave Defense Forge]] — Anvil on the left of the shop entrance. Each recipe uses [[Refined Remnant]], shards, ores, and (for the corrupted set) the original Burst item plus a [[Corrupted Flame]].
+</div>
+<br>
+<div style="border-radius:12px;overflow:hidden;border:1px solid #c9a24a;background:linear-gradient(180deg,rgba(180,140,40,0.2),rgba(0,0,0,0.12));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#6a4a12,#c9a24a);color:#fff8d0;font-size:18px;font-weight:800;">Quests</div>
+<div class="wd-item-gallery">
+<div class="wd-item-card">
+<div class="wd-item-background">[[File:Itsuki NPC.png|300px|link=Quests]]</div>
+<div class="wd-item-overlay"></div>
+<div class="wd-item-title">[[Quests|Itsuki's Daily Trial · Daily]]</div>
+</div>
+<div class="wd-item-card">
+<div class="wd-item-background">[[File:Saburo NPC.png|300px|link=Quests]]</div>
+<div class="wd-item-overlay"></div>
+<div class="wd-item-title">[[Quests|Saburo's Investigation · One-time]]</div>
+</div>
+</div>
+<center>Itsuki — Wave Defence Challenger</center>
+*Objective: Clear '''200 Hard''' waves in Wave Defense
+*Reward: '''45,800 [[Floor Remnants]]''' & '''50%''' chance of '''1 Elite Wave Key'''
+*He still ''says'' to clear the '''Normal''' Gauntlet three times. The trial he actually gives is '''200 Hard''' waves.
+<center>Saburo — Knowledge Broker</center>
+*Objective: Collect '''1 [[Floor Remnants|Floor Remnant]]'''
+*Reward: '''1 Elite Wave Key'''
+</div>
+</div>
+
+==Secrets==
+<div style="margin:0 0 16px;padding:16px 18px;border-radius:12px;background:linear-gradient(135deg,rgba(20,16,40,0.7),rgba(8,10,18,0.8));border:1px solid rgba(110,220,255,0.35);">
+<div style="font-size:22px;font-weight:800;color:#c8f6ff;">Keypad door</div>
+<div style="margin-top:8px;line-height:1.55;">A coded door with a numeric pad at the park with only one bench. Nami hints: ''input the secret code at the park with only one bench''.</div>
+<div style="margin:14px auto 6px;max-width:280px;text-align:center;letter-spacing:0.45em;font-size:32px;font-weight:800;padding:12px 10px;border-radius:12px;background:#07080f;border:1px solid #6cf;color:#9ff;">4278</div>
+<div style="text-align:center;font-size:12px;opacity:0.8;">Secret door code</div>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;">
+
+<div style="border-radius:12px;overflow:hidden;border:1px solid rgba(110,220,255,0.3);background:linear-gradient(180deg,rgba(20,40,60,0.35),rgba(0,0,0,0.18));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#163044,#3a6a88);color:#e8fbff;font-weight:800;">Mysterious levers</div>
+<div style="padding:12px 14px;line-height:1.55;">Two prompts to ''Pull Mysterious Lever''. They open a '''secret passage''' into a '''basement'''. A plaque inside reads ''revamp by ~ nam1chu <3''.</div>
+</div>
+
+<div style="border-radius:12px;overflow:hidden;border:1px solid rgba(180,140,255,0.4);background:linear-gradient(180deg,rgba(40,20,70,0.35),rgba(0,0,0,0.18));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#2a1450,#6a3aa0);color:#f0e6ff;font-weight:800;">Maxwell's room</div>
+<div style="padding:12px 14px;line-height:1.55;">Behind the keypad door. '''Maxwell''' sits in the center, with '''BGM''', '''Lone''', '''Axio''', '''Reizo''', '''Veny''', and '''Yato''' around him.</div>
+</div>
+
+<div style="border-radius:12px;overflow:hidden;border:1px solid rgba(180,80,80,0.4);background:linear-gradient(180deg,rgba(80,20,20,0.28),rgba(0,0,0,0.18));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#401414,#8a3030);color:#ffe8e8;font-weight:800;">Cursed Photo</div>
+<div style="padding:12px 14px;line-height:1.55;">Hidden around town.</div>
+</div>
+
+<div style="border-radius:12px;overflow:hidden;border:1px solid rgba(200,180,80,0.35);background:linear-gradient(180deg,rgba(70,60,20,0.28),rgba(0,0,0,0.18));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#3a3410,#8a7a30);color:#fff8d0;font-weight:800;">Kurt Cobain Signature Mustang</div>
+<div style="padding:12px 14px;line-height:1.55;">A tiny guitar model tucked in town.</div>
+</div>
+
+</div>
+
+== Trivia ==
+* Like [[Arcadia]], '''Helmfirth''' does not comprise of mobs.
+** This is no longer true as [[Dummy]] were added into '''Arcadia'''.
+* This floor is a recreation of [[w:c:SAOB:Erinyle|Erinyle]] from ''Swordburst Online''.
+** Additional features might have been derived from ''Myujen'', a Christmas-themed floor in the ''Sword Art Online'' anime series.
+* When players first enter, there is a possibility that the player will fall out of the floor. However, after resetting/respawning, users will recover in the spawn area.
+* The [[Crystal Forge]] was added on ''April 3rd, 2018''.
+** This floor was possibly supposed to be a Christmas gift to all users, despite its release date.
+* In Version 82, if you defeat [[Sa'jun the Centurian Chieftain]], you unlock both Floor 6 and Floor 7.
+* There used to be a giant stone door opposite to the forge. However, this was removed to allow the development of the [[Crystal Forge]].
+* You actually can parkour on the rooves of the houses by rolling on a table located on the right side of the Helmfirth shop, or alternatively, you can climb on the tree.
+* The statues seem to be wielding [[Steel Katana|Steel Katanas]] (the ones by the two shops), a [[Jade Blade]] (by the bridge) and either a [[Fire Loom Blade]] or a [[Chilling Edge]] (also by the bridge). Also, they are all wearing either the [https://roblox.fandom.com/wiki/Catalog:Hood_of_the_International_Order_of_Buildmasters Hood of the International Order of Buildmasters] or the [https://roblox.fandom.com/wiki/Catalog:Viridian_Hood Viridian Hood].
+* The '''Gift of Helmfirth''' was introduced in this floor with the release of the [[Gift System]] during Part 2 update of [[Frosty Fields]].
+** It was an event where you have to find 14 gifts spread around the map to obtain '''Gift of Helmfirth''', with a 10 minutes limit to find them all.
+* It is highly speculated that the [[Gift System|Gift of Puzzles]] will be found under this floor's map, accessible via the pond under the bridge to the crystal forge.
+* The [[Gift System|Gift of Puzzles]] was scrapped later on.
+* The Remnants Shop, [[Wave Defense Forge]], [[Upgrade Sanctuary]], and Ancient Shrine were added with [[The Between]] / Wave Defense content.
+* Itsuki’s spoken challenge still talks about clearing the '''Normal''' Gauntlet three times; the trial he actually gives is '''200 Hard''' waves.
+
+[[Category:F6]]
+[[Category:Town]]
+[[Category:Market Place]]
+[[Category:Helmfirth]]
+[[Category:Locations]]
+[[Category:Shop]]
+[[Category:The Forge]]
+[[Category:Floors]]
+[[Category:Level 52]]
+[[Category:Level 53]]
+[[Category:Level 55]]
+[[Category:Level 59]]
+[[Category:Level 67]]
+[[Category:Crystal Forge]]
+[[Category:Mini-Floor]]
+[[Category:Wave Defense]]

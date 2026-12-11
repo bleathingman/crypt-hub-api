@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Flamvoiya.png | Icon
+Flamvoiya1.png | In-game
+Flamvoiya(leaks).jpg | Render
+</gallery>
+|type= Limited HSR Katana
+|rarity=Legendary
+|level=340
+|dmg=Clean: 16,780
+Max: 33,560
+|crit=30%
+|abilities=*+20% Health Regeneration
+*+20% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 145,000,000
+|obtain=[[Helmfirth Exclusive Shop]]|description=TBA}}
+
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 340 Katana, purchasable for 145,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]]. It has a 30% critical chance and does 16,780 damage. When [[Upgrading|upgraded]] to +20, it does 33,560 damage. In addition, it grants the user a +20% health regeneration buff and +20% stamina regeneration buff.
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''March 26th, 2025'''.
+*Upon release, this katana dealt 60,780 damage clean, and 121,560 when upgraded to +20. This was rectified immediately after the mistake was noticed.
+
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/MiHoYo HoYoverse]|source=[https://hero.fandom.com/wiki/Acheron Original Design]|desc=The Acheron's Katana was created by HoYoverse for its original version in Honkai: Star Rail, with HoYoverse also responsible for both the creation and visual adaptation for the game.|img=[[File:Original design 34.jpg|200x200px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Greatsword]]
+[[Category:Katana]]
+[[Category:Level 340]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

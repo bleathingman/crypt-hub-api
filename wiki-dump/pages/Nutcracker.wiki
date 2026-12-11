@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Nutcracker.png | Icon
+Nutcracker In-game.png | In-game
+</gallery>
+|type = Limited Accessory (Shield)
+|obtain = [[Kloff, Marauder of the Frost]]
+|level = 200
+|rarity = Legendary
+|def = 13,500
+|description =
+|cost=None
+|abilities=*+10% Health Regeneration
+*+10% Stamina Regeneration
+}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 200 Shield dropped by [[Kloff, Marauder of the Frost]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It provides the player with 13,500 defense. In addition, it grants the user a +10% stamina and health regeneration buff.
+
+The drop rate for this item was 0.2%.
+
+== Trivia ==
+
+* The shield is based on a doll often associated with Christmas and used for decorations, it is commonly created as a toy soldier.
+
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Drop Item]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 200]]
+[[Category:Accessory]]
+[[Category:Shields]]
+[[Category:Mini-Boss Drop]]
+[[Category:Shield]]
+[[Category:Event Mini-Boss Drop]]

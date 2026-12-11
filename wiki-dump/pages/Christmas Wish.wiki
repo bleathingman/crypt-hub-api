@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name=Christmas Wish
+|type=Limited Longsword
+|rarity=Rare
+|level=92
+|dmg=1,550
+|abilities =
+* +5% Health Regeneration
+* +5% Stamina Regeneration
+|crit=12%
+|cost=
+|obtain=[[Dark Frost Goblin]]
+|description=
+|image=<gallery>
+Christmas Wish.png | Icon
+Christmas Wish In-game.png | In-game
+</gallery>
+}}
+
+==Overview==
+The '''Christmas Wish''' is a <span style="color:#117CAE">Rare</span> lvl 92 longsword, dropped by [[Dark Frost Goblin|Dark Frost Goblins]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has a 12% critical chance and does 1,550 damage. This weapon can not be upgraded to do more damage.
+
+The drop rate for this item was 2%.
+
+==Trivia==
+*
+
+
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Rare]]
+[[Category:Drop Item]]
+[[Category:Level 92]]
+[[Category:Frosty Fields]]
+[[Category:Weapons]]

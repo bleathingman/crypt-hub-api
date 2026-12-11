@@ -1,0 +1,227 @@
+==Overview==
+'''Companions''' are a new mechanic in the game '''Swordburst 2''', introduced as a stress test. They can be purchased in the [[Burst Store]]. Depending on how well this mechanic is received, more companions will likely be added, possibly as '''drops''' from '''bosses'''.
+
+'''Companions''' also have the vanity system, just like shields, so you'll be able to have a different '''companion''' without losing the benefits of the main one
+
+The '''Pals/Companions''' that can currently be obtained are:
+
+<div style="border: 1px solid #aaaaaa; padding: 10px; background: linear-gradient(to right, rgba(32, 32, 32, 0.5), rgba(99, 99, 99, 0.5), rgba(32, 32, 32, 0.5)); margin-bottom: 15px; color: white;">
+
+<h2 style="padding: 6px; text-align: center; border-radius: 8px; background: linear-gradient(to right, #208589, #149AA0, #208589); color: black;"><strong>[[Kitsune Pals]]</strong></h2>
+
+'''Chest Price: 600 R$'''
+
+'''Creators:'''  ReizoTheDev & Vienyx
+
+{| style="width: 100%; text-align: center; color: #D5D4D4; font-size; 12px;"
+| rowspan="6" |[[File:Kitsune Pals.png|link=|90px]]
+|[[File:Nature Kitsune.png|link=|90px]]
+|[[File:Lightning Kitsune.png|link=|90px]]
+|[[File:Sakura Kitsune.png|link=|90px]]
+|[[File:Light Kitsune.png|link=|90px]]
+|[[File:Snow Kitsune.png|link=|90px]]
+|[[File:Crimson Kitsune.png|link=|90px]]
+|[[File:THING.png|link=|90px]]
+|- style="font-weight: bold;"
+|Nature Kitsune
+|Lightning Kitsune
+|Sakura Kitsune
+|Light Kitsune
+|Snow Kitsune
+|Crimson Kitsune
+|THING
+|-
+|<div style="font-size:10pt;color:Lime;">Uncommon</div>
+|<div style="font-size:10pt;color:Cyan;">Rare</div>
+|<div style="font-size:10pt;color:Cyan;">Rare</div>
+|<div style="font-size:10pt;color:Cyan;">Rare</div>
+|<div style="font-size:10pt;color:Magenta;">Legendary</div>
+|<div style="font-size:10pt;color:Magenta;">Legendary</div>
+|<div style="font-size:10pt;color:#AB8C42;">Tribute</div>
+|-
+|<div style="font-size:10pt;color:White;">Drop Chance: 28%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 23%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 19%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 14%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 9%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 4%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 0.5%</div>
+|}
+
+<h2 style="padding: 6px; text-align: center; border-radius: 8px; background: linear-gradient(to right, #208589, #149AA0, #208589); color: black;"><strong>[[Fish Pals]]</strong></h2>
+
+'''Chest Price: 600 R$'''
+
+'''Creators:'''  ReizoTheDev & Vienyx
+
+{| style="width: 100%; text-align: center; color: #D5D4D4; font-size; 12px;"
+| rowspan="6" |[[File:Fish Pals.png|link=|90px]]
+|[[File:Gray Fish.png|link=|90px]]
+|[[File:Blue Fish.png|link=|90px]]
+|[[File:Yellow Fish.png|link=|90px]]
+|[[File:Lovely Fish.png|link=|90px]]
+|[[File:Deep Sea Fish.png|link=|90px]]
+|[[File:Crimson Fish.png|link=|90px]]
+|[[File:Rainbow Fish.png|link=|90px]]
+|- style="font-weight: bold;"
+|Gray Fish
+|Blue Fish
+|Yellow Fish
+|Lovely Fish
+|Deep Sea Fish
+|Crimson Fish
+|Rainbow Fish
+|-
+|<div style="font-size:10pt;color:Gray;">Common</div>
+|<div style="font-size:10pt;color:Lime;">Uncommon</div>
+|<div style="font-size:10pt;color:Lime;">Uncommon</div>
+|<div style="font-size:10pt;color:Cyan;">Rare</div>
+|<div style="font-size:10pt;color:Cyan;">Rare</div>
+|<div style="font-size:10pt;color:Magenta;">Legendary</div>
+|<div style="font-size:10pt;color:Magenta;">Legendary</div>
+|-
+|<div style="font-size:10pt;color:White;">Drop Chance: 26%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 22%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 17%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 13%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 8%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 8%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 2%</div>
+|}
+
+<h2 style="padding: 6px; text-align: center; border-radius: 8px; background: linear-gradient(to right, #208589, #149AA0, #208589); color: black;"><strong>[[Contributor Plushies]]</strong></h2>
+
+'''Chest Price: 600 R$'''
+
+'''Creators:'''  ReizoTheDev
+
+{| style="width: 100%; text-align: center; color: #D5D4D4; font-size; 12px;"
+| rowspan="5" |[[File:Contributor Plushies ICON.png|link=|90px]]
+|[[File:Lebond PLUSHIE.png|link=|90px]]
+|[[File:Reizo PLUSHIE.png|link=|90px]]
+|[[File:Lone PLUSHIE.png|link=|90px]]
+|[[File:Vieny PLUSHIE.png|link=|90px]]
+|[[File:Yato PLUSHIE.png|link=|90px]]
+|[[File:BGM PLUSHIE.png|link=|90px]]
+|[[File:Axio PLUSHIE.png|link=|90px]]
+|- style="font-weight: bold;"
+|Lebond Plushie
+|Reizo Plushie
+|Lone Plushie
+|Vieny Plushie
+|Yato Plushie
+|BGM Plushie
+|Axio Plushie
+|-
+|<div style="font-size:10pt;color:Magenta;">Legendary</div>
+|<div style="font-size:10pt;color:Magenta;">Legendary</div>
+|<div style="font-size:10pt;color:Magenta;">Legendary</div>
+|<div style="font-size:10pt;color:Magenta;">Legendary</div>
+|<div style="font-size:10pt;color:Magenta;">Legendary</div>
+|<div style="font-size:10pt;color:Magenta;">Legendary</div>
+|<div style="font-size:10pt;color:Magenta;">Legendary</div>
+|-
+|<div style="font-size:10pt;color:White;">Drop Chance: 14%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 14%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 14%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 14%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 14%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 14%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 14%</div>
+|}
+
+<h2 style="padding: 6px; text-align: center; border-radius: 8px; background: linear-gradient(to right, #208589, #149AA0, #208589); color: black;"><strong>[[Bunny Pals]]</strong></h2>
+
+'''Chest Price: 600 R$'''
+
+'''Creators:'''  ???
+
+{| style="width: 100%; text-align: center; color: #D5D4D4; font-size; 12px;"
+| rowspan="5" |[[File:Bunny Pals Icon.png|link=|90px]]
+|[[File:Chocolate Bunny.png|link=|90px]]
+|[[File:Snowy Bunny.png|link=|90px]]
+|[[File:Volcanic Bunny.png|link=|90px]]
+|[[File:Phantom Bunny.png|link=|90px]]
+|[[File:Lovely Bunny.png|link=|90px]]
+|[[File:Godly Bunny.png|link=|90px]]
+|- style="font-weight: bold;"
+|Chocolate Bunny
+|Snowy Bunny
+|Volcanic Bunny
+|Phantom Bunny
+|Lovely Bunny
+|Godly Bunny
+|-
+|<div style="font-size:10pt;color:Lime;">Uncommon</div>
+|<div style="font-size:10pt;color:Cyan;">Rare</div>
+|<div style="font-size:10pt;color:Cyan;">Rare</div>
+|<div style="font-size:10pt;color:Cyan;">Rare</div>
+|<div style="font-size:10pt;color:Magenta;">Legendary</div>
+|<div style="font-size:10pt;color:Magenta;">Legendary</div>
+|-
+|<div style="font-size:10pt;color:White;">Drop Chance: 28%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 23%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 19%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 14%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 9%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 4%</div>
+|}
+
+<h2 style="padding: 6px; text-align: center; border-radius: 8px; background: linear-gradient(to right, #208589, #149AA0, #208589); color: black;"><strong>[[Dragon Pals]]</strong></h2>
+
+'''Chest Price: 500 R$'''
+
+'''Creators:'''  ???
+
+{| style="width: 100%; text-align: center; color: #D5D4D4; font-size; 12px;"
+| rowspan="5" |[[File:Dragon Pals Icon.png|link=|90px]]
+|[[File:Toxic Dragon.png|link=|90px]]
+|[[File:Frozen Dragon.png|link=|90px]]
+|[[File:Crimson Dragon.png|link=|90px]]
+|[[File:Enchanted Dragon.png|link=|90px]]
+|[[File:Divine Dragon.png|link=|90px]]
+|[[File:Void Dragon.png|link=|90px]]
+|- style="font-weight: bold;"
+|Toxic Dragon
+|Frozen Dragon
+|Crimson Dragon
+|Enchanted Dragon
+|Divine Dragon
+|Void Dragon
+|-
+|<div style="font-size:10pt;color:Lime;">Uncommon</div>
+|<div style="font-size:10pt;color:Cyan;">Rare</div>
+|<div style="font-size:10pt;color:Cyan;">Rare</div>
+|<div style="font-size:10pt;color:Cyan;">Rare</div>
+|<div style="font-size:10pt;color:Magenta;">Legendary</div>
+|<div style="font-size:10pt;color:Magenta;">Legendary</div>
+|-
+|<div style="font-size:10pt;color:White;">Drop Chance: 28%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 23%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 19%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 14%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 9%</div>
+|<div style="font-size:10pt;color:White;">Drop Chance: 4%</div>
+|}
+</div>
+<br>
+<div style="border: 1px solid #aaaaaa; padding: 10px; background: linear-gradient(to right, rgba(32, 32, 32, 0.5), rgba(90, 90, 90, 0.5), rgba(32, 32, 32, 0.5)); margin-bottom: 15px; color: white;">
+<h2 style="padding: 6px; text-align: center; border-radius: 8px; background: linear-gradient(to right, #aaaaaa, #f0f0f0, #aaaaaa); color: black;"><strong>Events / Others</strong></h2>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="5" bordercolor="#aaaaaa" bordersize="1">
+Hellfire Pumpkin.png|<center><b><big>[[Hellfire Pumpkin]]</big></b></center>|link=Hellfire Pumpkin
+Heartstruck Bear.png|<center><b><big>[[Heartstruck Bear]]</big></b></center>|link=Heartstruck Bear
+Mini Atheon.png|<center><b><big>[[Mini Atheon]]</big></b></center>|link=Mini Atheon 
+Glorp.png|<center><b><big>[[Glorp]]</big></b></center>|link=Glorp 
+Pink Kitty.png|<center><b><big>[[Pink Kitty]]</big></b></center>|link=Pink Kitty
+Mini Maxwell.png|<center><b><big>[[Mini Maxwell]]</big></b></center>|link=Mini Maxwell
+</gallery>
+|}
+</div>
+==Trivia==
+*The '''Companions''' were added on '''September 7th, 2024'''.
+
+
+[[Category:Information]]
+[[Category:Companions]]

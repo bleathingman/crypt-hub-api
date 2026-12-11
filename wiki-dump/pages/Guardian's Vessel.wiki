@@ -1,0 +1,91 @@
+<span style="font-weight:800;font-size:130%;font-style:italic;background:linear-gradient(180deg,#34a20c,#34a20c);-webkit-background-clip:text;color:transparent;text-shadow:0 10 0px rgba(5, 7, 52),0 2px 5px rgb(17, 45, 190), 0 0 2px rgba(0,2,4,5);">Dog</span>
+
+{{unavailable|type=Mini-boss}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = Guardian's Vessel.png 
+|found = 
+*[[Eternal Domain]]
+|respawn time = 45s
+|hp = 1,250 Hits
+|exp = 10% (48.120 (lvl 400))
+|vel = 500-750
+|drops =
+* [[Ancestor Blades]] [[File:Ancestor Blades Icon.png|20x20px]]
+* [[Bianyuan]] [[File:Bianyuan Icon.png|20x20px]]
+* [[Floral Haze]] [[File:Floral Haze Icon.png|20x20px]]
+* [[Reality Carver]] [[File:Reality Carver Icon.png|20x20px]]
+* [[Realm Judgement]] [[File:Realm Judgement.png|20x20px]]
+* [[Bunny Bonker]] [[File:Bunny Bonker Icon2.png|20x20px]]
+|type=Event Mini boss
+|dmg=15%|description=dog}}
+==Overview==
+'''{{PAGENAME}}''' is one of the mini-bosses of [[Eternal Domain]]. When defeated, it grants the player with 0.1% Experience and 500-750 Vel. They have a 10% chance to drop [[Ancestor Blades]], a 5% chance to drop [[Bianyuan]], a 2% chance to drop [[Floral Haze]], 0.5% chance to drop [[Reality Carver]], a 0.4% chance to drop [[Realm Judgement]] and a 0.1% chance to drop [[Bunny Bonker]]..
+
+==Trivia==
+*Keep in mind that all mobs with experience given as a percentage use the decimal form, but for some reason they also add the % sign at the end, which is a mistake. In this case, 0.1 = 10%.
+*This boss was added as part of the 2025 Swordburst 2 x Fabled Legacy Collaboration
+*This boss originates from the seventh dungeon in Fabled Legacy called [https://fabled-legacy-roblox.fandom.com/wiki/Eternal_Domain Eternal Domain], where it appears as one of its first mini-boss.
+*This was the first boss to be added with five distinct attacks (four skills and one basic attack), making it the strongest boss as of August 18th, 2025
+**Despite its frequently used skills, [https://www.roblox.com/users/89308058/profile Flametail_Knight (joshuaking700)] managed to defeat this boss solo.
+
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+
+! style="text-align:center;" |Skills
+
+! style="text-align:center;" |Description
+
+|-
+
+|<span style="color:#ffca28">Spirit Squares</span>
+
+
+[[File:Spirit Squares.gif|200x200px]]
+
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> Instantaneous
+*<span style="color:#ffca28">Damage:</span> 9-11% HP
+*<span style="color:#ffca28">Description:</span> The Guardian's Vessel will rapidly spawn in thin square lines that increase in size. This attack repeats and becomes slightly shifted to hit areas that were previously not hit.
+|-
+
+|<span style="color:#ffca28">Spirit Lines</span>
+
+
+[[File:Spirit Lines.gif|200x200px]]
+
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> 3 seconds
+*<span style="color:#ffca28">Damage:</span> 8-11% HP
+*<span style="color:#ffca28">Description:</span> The Guardian's Vessel will rapidly spawn in lines that originate from the center, damaging players that are hit.
+|-
+
+|<span style="color:#ffca28">Spirit Circles</span>
+
+
+[[File:Spirit Circle.gif|200x200px]]
+
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> 3 seconds
+*<span style="color:#ffca28">Damage:</span> 15% HP
+*<span style="color:#ffca28">Description:</span> The circles originate near the center and expand outward before returning back to the middle to repeat the attack over again. The circles deal rapid damage to players that they touch.
+*
+|-
+
+|<span style="color:#ffca28">Jade Rain</span>
+
+
+[[File:Spirit Rain.gif|200x200px]]
+
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> 3 seconds
+*<span style="color:#ffca28">Damage:</span> 14-16% HP
+*<span style="color:#ffca28">Description:</span> The Guardian's Vessel will roar to spawn in a rain of jade stones during the fight, creating medium-sized circles and dealing damage to players.
+|}
+
+
+
+[[Category:Event Mini-boss]]
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Mini-boss]]

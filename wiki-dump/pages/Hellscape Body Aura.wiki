@@ -1,0 +1,27 @@
+{{NoItem}}
+{{Unobtainable}}
+{{Item infobox
+|type = Body Aura
+|obtain = [[Burst Store]]
+||cost = <div style="color:#AB8C42;"><s>400</s> [[File:RobuxIcon.png|15px]]
+|rarity = Legendary
+|level = 1
+|image = <gallery>
+Hellscape Body Aura.png | Icon
+Hellscape Body Aura In-game.png | In-game
+Hellscape BA In-game Gif.gif | GIF
+</gallery>
+|description=A force so wicked it reflects hell itself!}}
+
+==Overview==
+'''Hellscape Body Aura''' is a <span style="color:#970DAA">Legendary</span> level 1 accessory, was purchasable for 400R$ in the [[Burst Store]].
+
+==Trivia==
+* 
+
+[[Category:Accessory]]
+[[Category:Legendary]]
+[[Category:Burst Store]]
+[[Category:Robux]]
+[[Category:Level 1]]
+[[Category:Aura]]

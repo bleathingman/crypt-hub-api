@@ -1,0 +1,27 @@
+{{Ability_infobox
+|image=<gallery>Shadow Step.png | Icon
+Km 20240812 360p 12f 20240812 134909.gif | In-game
+Shadow Step Pity.png| Pity
+</gallery>
+|name={{PAGENAME}}
+|obtain=[[Dementor]]
+|effect=
+Instant Teleportation
+|cost= 
+15% Stamina
+|cooldown=0.25s
+|type=Mobility
+|description=Reintegrate yourself at a distance!}}
+
+==Overview==
+'''{{PAGENAME}}''' is a [[Skills|skill]] dropped by [[Dementor]]. It allows you to move in any direction instantly.
+
+The drop rate for this item is 1%. However, it has a '''pity system''' where it is guaranteed to drop after '''75 kills.'''
+
+'''As it is a skill, this cannot be traded.'''
+
+==Trivia==
+.
+[[Category:Skills]]
+[[Category:Drop Item]]
+[[Category:Pity]]

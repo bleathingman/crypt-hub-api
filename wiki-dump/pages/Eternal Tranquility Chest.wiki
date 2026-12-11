@@ -1,0 +1,61 @@
+[[File:Eternal Tranquility Chest.png|center|thumb]]
+==Aura List==
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Jade Mist
+| icon = Jade Mist.png
+| image1 = JadeMistING.png
+| image2 = Jade Mist GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Tranquil Sparkle
+| icon = Tranquill Sparkle.png
+| image1 = TranquilSparkleING.png
+| image2 = Tranquil Sparkle GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Chaotic Gleam
+| icon = Chaotic Gleam.png
+| image1 = ChaoticGleamING.png
+| image2 = Chaotic Gleam GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Conflagrant Calamity
+| icon = Conflagrant Calamity.png
+| image1 = ConflagrantCalamityING.png
+| image2 = Conflagrant Calamity GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Chaos Collide
+| icon = Chaos Collide .png
+| image1 = ChaosCollideING.png
+| image2 = Chaos Collide GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Dragon's Mirage
+| icon = Dragon's Mirage.png
+| image1 = DragonsMirageING.png
+| image2 = Dragon's Mirage GIF.gif
+}}
+|}
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

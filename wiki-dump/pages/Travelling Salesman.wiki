@@ -1,0 +1,36 @@
+{{ItemID}}
+<!-- Travelling Salesman has two Ls, not one. -->
+{{Item infobox
+|type = Armor
+|obtain = [[Irath the Lion]]
+|level = 40
+|rarity = Uncommon
+|def = Clean: 1,786
+Max: 2,500
+|image = <gallery>
+Travelling Salesman.png | Icon
+Salesman-Front.png | In-game (Front)
+Salesman-Back.png | In-game (Back)
+</gallery>
+|description = A formal outfit converted into makeshift armor. The left arm has a metal armguard with leather straps and the right forearm is bandaged. It features a prominent pair of steel sabatons and greaves.}}
+
+== Overview ==
+'''Travelling Salesman''' is an <span style="color:#2BAA44">Uncommon</span> level 40 [[Armor|armor]], dropped by [[Irath the Lion]]. At base, it has 1,786 defense. When [[Upgrading|upgraded]] to +10, it provides the player with 2,500 defense.
+
+The drop rate for this item is 6%.
+<br style="clear:both;" />
+
+== Trivia ==
+* '''Travelling Salesman''' is one of the returning armors from the first game. In ''Swordburst Online'', it shared the same name and texture ID.
+* Although it is not the strongest armor, it is still sought after because of its appealing and nostalgic design.
+* Originally, '''Travelling Salesman'''<nowiki/>'s rarity was <span style="color:#117CAE">Rare</span>. It was later changed to be <span style="color:#2BAA44">Uncommon</span>.
+* '''Travelling Salesman''' could be an armored variant of [[Crafter's Outfit]].
+[[Category:Armor]]
+[[Category:F4]]
+[[Category:Drop Item]]
+[[Category:Uncommon]]
+[[Category:Level 40]]
+[[Category:Hidden Wilds]]
+[[Category:Boss Drop]]
+[[Category:Items]]
+[[Category:Crafter's]]

@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|type = Axe <small>(Longsword)</small>
+|image = <gallery>
+Endbringer.png | Icon
+Endbringer In-game.png | In-game
+</gallery>
+|dmg = Clean: 948
+Max: 1,327
+|crit = 12%
+|rarity = Common
+|level = 88
+|obtain = [[Transylvania Shop]]
+|cost=[[File:ShopVelIcon.png|20px]] 87,500
+|description=A finely crafted axe with a searing, yellow edge. It is primarily composed of a black material, though has some red bands for cosmetic purposes.}}
+
+== '''Overview''' ==
+'''Endbringer''' is a <span style="color:#AEAEAE">Common</span> level 88 axe, purchasable for 87,500 [[Vel]] from the [[Transylvania Shop]] in [[Transylvania]]. It has a 12% critical chance and does 948 damage. When [[Upgrading|upgraded]] to +10, it does 1,327 damage.
+
+== Trivia ==
+*'''Endbringer''' is the second axe to be released into the game, the first being [[Gear Axe]].
+* This weapon makes both [[Saturn]] and the '''Floor 10''' <span style="color:#2BAA44">Uncommon</span> weapons mostly obsolete due to its decent range, superior damage (to the uncommons), easy acquisition and easy upgradability.
+*As of '''Version 179''', the <span style="color:#2BAA44">Uncommon</span> weapons of F10 had their levels and damage swapped with the <span style="color:#AEAEAE">Common</span> weapons for balancing.
+[[Category:Shop Item]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Weapons]]
+[[Category:Transylvania Shop]]
+[[Category:Axe]]
+[[Category:Common]]
+[[Category:Longsword]]
+[[Category:Items]]
+[[Category:1HSword]]

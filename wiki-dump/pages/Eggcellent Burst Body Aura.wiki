@@ -1,0 +1,33 @@
+{{NoItem}}
+{{Unobtainable}}
+{{Item infobox
+|type = Body Aura
+|obtain = [[Killer Bunny]]
+|cost = None
+|rarity = Legendary
+|level = 1
+|image = <gallery>
+Eggcellent Burst Body Aura.png | Icon
+Eggcellent Burst Body Aura in game.png | In-game
+Eggcellent Burst Body Aura in game GIF.gif | In-game (Gif)
+</gallery>
+|description=
+|abilities=
+*+10% Speed Boost
+*+15% Health Regeneration
+*+15% Stamina Regeneration}}
+
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 0 accessory, dropped by [[Killer Bunny]] in [[Egg Realm 2026 (SB2_Event)|Egg Realm 2026]] during the 2026 Easter Event. In addition, it grants the user a +15% health regeneration buff, a +15% stamina regeneration buff and a +10% speed boost.
+
+The drop rate for this item is 0.5% (1/200).
+==Trivia==
+*First body aura that is dropped directly by a mob in game.
+
+[[Category:Items]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Accessory]]
+[[Category:Legendary]]
+[[Category:Level 0]]
+[[Category:Aura]]

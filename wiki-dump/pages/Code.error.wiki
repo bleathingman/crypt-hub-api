@@ -1,0 +1,39 @@
+{{Contributor item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+code.error.png | Icon
+code.error_in_game.png | In-game
+</gallery>
+| type = Colossal Greatsword <small>(Greatsword)</small>
+| level = 1
+| rarity = Tribute
+| crit = N/A
+| dmg = N/A
+| obtain = caffbtglp
+| abilities =N/A
+| description =}}
+==Overview==
+<b>{{PAGENAME}}</b> is a level 1 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Greatsword. This weapon can not be dropped as it is a [[Contributors Weapons|Contributor Weapon]] made for [https://www.roblox.com/users/115428845/profile caffbtglp]. It has an N/A critical chance and does N/Adamage. This weapon can not be upgraded to do more damage. In addition it has a N/A health regeneration buff and a N/A stamina regeneration debuff.
+
+This weapon was created for caffbtglp's contributions to the Swordburst 2 game.
+
+==Trivia==
+*caffbtglp has a nickname of "Glizzy."
+*Many call this sword God's Nexus, in which how [[Sentient Nexus]] get its name, the tribute that's base on this weapon, but the real name isn't known.
+*caffbtglp modeled [[North Star]], [[Winter's Conquest]], [[Easterian Shield]], [[Easterian Partisan]],  and [[Easterian Blade]].
+**caffbtglp modeled some upcoming Floor 12 weapons.
+*caffbtglp got banned from Swordburst 3 by asking bunny if he can fart on his lips.
+
+[[Category:Greatsword]]
+[[Category:Contibutor]]
+[[Category:Tributes]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:2HSword]]
+[[Category:Unobtainable]]
+[[Category:Contributor Weapon]]
+[[Category:Items]]

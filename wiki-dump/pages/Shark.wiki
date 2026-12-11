@@ -1,0 +1,21 @@
+{{Mob_infobox
+|name=Shark
+|image=dfghdfghdrfggeredrfedrfedfgbdfhbdrfedrff.png
+|type=Mob
+|found=[[Atlantis]]
+|hp=3,000,000
+|exp=35,000
+|dmg=108,000
+|vel=19,000-23,000
+|drops=
+* [[Aurelite Vanguard]] [[File:Aurelite Vanguard.png|20x20px]]
+* [[Midnight Relic]] [[File:Midnight Relic.png|20x20px]]
+* [[Coral Strike]] [[File:Coral Strike.png|20x20px]]}}
+== Overview ==
+'''{{PAGENAME}}''' is a mob found in the mini-floor [[Atlantis]]. When defeated, it grants the player with 35,000 [[Experience]] and 19,000-23,000 [[Vel]]. They have a 1% to drop [[Aurelite Vanguard]], [[Midnight Relic]], and [[Coral Strike]], and a 0.0025% chance to drop [[Curse Atlantis]].
+
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:Atlantis]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

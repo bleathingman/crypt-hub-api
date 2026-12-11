@@ -1,0 +1,57 @@
+{{unavailable|type=Mini-boss}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = <gallery> 
+Kloff, Marauder of the Frost.png | Render
+KloffRender1-ezgif.com-video-to-gif-converter.gif | Render GIF
+Kloff, Marauder of the Frost Old.png | Discarded Model
+</gallery>
+|found = *[[Frosty Fields 2024]]
+*[[Frosty Fields|Frosty Fields 2023]]
+*[[Crystalline Cavern]]
+|respawn time = 45s
+|hp = 400 Hits / 12 Hits to get credit
+|exp = 400
+|vel = 4,000-8,000
+|dmg=8%
+|drops = 
+*[[Winter Merchant]] [[File:Winter Merchant.png|20x20px]]
+*[[Nutcracker]] [[File:Nutcracker.png|20x20px]]
+*[[Abridged Amethyst]] [[File:Abridged Amethyst.png|20x20px|link=Abridged Amethyst]]
+*[[Atomizer]] [[File:Atomizer.png|20x20px]]
+*[[Luminous Blade]] [[File:Luminous Blade.png|20x20px]]
+*[[Guardian's Icy Fang]] [[File:Guardian's Icy Fang.png|20x20px]]
+*[[Gift System|Gift of Everfrost]] [[File:Gift of Everfrost.png|20x20px]]
+|type=Event Mini-boss
+|description=
+}}
+
+==Overview==
+'''{{PAGENAME}}''' is a mini-boss in [[Frosty Fields 2024|Frosty Fields]], found in [[Crystalline Cavern]]. When defeated, it grants the player with 400 [[Experience]] and 4,000-8,000 [[Vel]]. They have a 0.2% chance to drop [[Nutcracker]], [[Abridged Amethyst]], [[Winter Merchant]], [[Guardian's Icy Fang]], [[Luminous Blade]] or [[Atomizer]] and a 0.14% chance to drop [[Gift System|Gift of Everfrost]].
+
+==Trivia==
+
+* This boss was intended to be Santa in an early model, but had to be changed to the model today, because of religious and cultural reasons, similar to [[Spooky Chest (Halloween)|Spooky Chest]] old icon.
+**'''Kloff''', is said to be more of an evil interpretation of Santa.
+*This boss received a one shot skill during '''February 20th, 2023''', similar to [[Enraged Wendigo]], although it covers much more area and includes a safe zone you have to get to dodge it successfully.
+
+==Skill==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Skills
+! style="text-align:center;" |Description
+|-
+|<span style="color:#ffca28">Frost Storm</span>
+[[File:Kloff, Marauder of the Frost Skill.gif|200x200px]]
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> ??? seconds
+*<span style="color:#ffca28">Damage:</span> 100% HP
+*<span style="color:#ffca28">Description:</span> ???
+|}
+
+[[Category:Event Mini-Boss]]
+[[Category:Event]]
+[[Category:Mini-Boss]]
+[[Category:Frosty Fields]]
+[[Category:Mobs]]
+[[Category:Event Mob]]
+[[Category:Mob]]

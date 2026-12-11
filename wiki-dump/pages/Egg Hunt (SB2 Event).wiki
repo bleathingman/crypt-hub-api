@@ -1,0 +1,356 @@
+{{Unobtainable|type=Item|desc='''The Egg Hunt''' event has ended. Items in this event can be obtained through trading. <br>}}
+==Overview==
+'''{{PAGENAME}}''' is a seasonal holiday event first released on '''April 29th, 2025''' Update. Similar to [[Gift System]]. These are made up of '''22''' Eggs (2025). This event later made it return on ''''''April 5th, 2026''', with the removal of 2 eggs from previous year.'''
+[[File:SB2EH.webp|center|220x220px]]
+==Description of Eggs==
+
+<tabber>
+|-| 2026 Egg List=
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left;"
+|-
+|<span style="background: linear-gradient(to bottom, #00aa00, #737373); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Egg of Beginnings</big></span> [[File:Egg of Beginnings.png|32px]]: "A peaceful forest, mobs linger within."
+|-
+|<span style="background: linear-gradient(to bottom, #a0844f, #aa592b); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Egg of the Creeping Maze</big></span> [[File:Egg of the Creeping Maze.png|32px]]: "A autumn world, leaves fall from the trees, while a dungeon with a maze that is cruel is nearby."
+|-
+|<span style="background: linear-gradient(to bottom, #FFFFFF, #aaffff); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Egg of Unbreakable Ice</big></span> [[File:Egg of Unbreakable Ice.png|32px]]: "A snowy world, with a ice kingdom near."
+|-
+|<span style="background: linear-gradient(to bottom, #3a7d15, #3a7d15); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Egg of Twisted Vines</big></span> [[File:Egg of Twisted Vines.png|32px]]: "Vines and trees fill the area. Ancient structures from centuries ago linger."
+|-
+|<span style="background: linear-gradient(to bottom, #efe4a9, #d5733d); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Egg of Dunes</big></span> [[File:Egg of Dunes.png|32px]]: "A hot desert, no water in sight. A castle lingers, with powerful foes to fight."
+|-
+|<span style="background: linear-gradient(to bottom, #FFFFFF, #ffff7f); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Egg of Glistening Light</big></span> [[File:Egg of Glistening Light.png|32px]]: "A cozy yet cold place, filled with jolly lights."
+|-
+|<span style="background: linear-gradient(to bottom, #55007f, #55aaff); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Egg of Luminosity</big></span> [[File:Egg of Luminosity.png|32px]]: "A dark and gloomy world with a fungal essence."
+|-
+|<span style="background: linear-gradient(to bottom, #a2a2a2, #00ff7f); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Egg of Fortified Meadows</big></span> [[File:Egg of Fortified Meadows.png|32px]]: "A area that is beautiful, peaceful lights glimmer, the land fresh with life to litter."
+|-
+|<span style="background: linear-gradient(to bottom, #ff5500, #9d0000); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Egg of the Underworld</big></span> [[File:Egg of the Underworld.png|32px]]: "A world scorched by flame, burning through even chains."
+|-
+|<span style="background: linear-gradient(to bottom, #c10000, #ff557f); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Egg of Eternal Torment</big></span> [[File:Egg of Eternal Torment.png|32px]]: "A medieval village with a sinister presence."
+|-
+|<span style="background: linear-gradient(to bottom, #5555ff, #ff00ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Egg of Everflowing Energy</big></span> [[File:Egg of Everflowing Energy.png|32px]]: "A futuristic city accompanied by neon lights."
+|-
+|<span style="background: linear-gradient(to bottom, #00ff00, #a05f35); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Egg of Project 235</big></span> [[File:Egg of Project 235.png|32px]]: "A wasteland and aftermath of a city once futuristic."
+|-
+|<span style="background: linear-gradient(to bottom, #aa0000, #ff0000); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Egg of Calamity</big></span> [[File:Egg of Calamity.png|32px]]: "The reaper will call for names, bring him what he wants, then you'll get what you claimed."
+|-
+|<span style="background: linear-gradient(to bottom, #ffff7f, #000000); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Egg of Starlight</big></span> [[File:Egg of Starlight.png|32px]]: "Watch the celestial realm over a period of time, as a shimmer of light scales the sky, count 4 as the light paves the night!"
+|-
+|<span style="background: linear-gradient(to bottom, #00ff00, #00c100); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Egg of Plasma</big></span> [[File:Egg of Plasma.png|32px]]: "Find the statue, old and wise, stand on the pedestals and watch it rise. A figure of color, he'll seek the rest, stand in place to start the quest."
+|-
+|<span style="background: linear-gradient(to bottom, #ffffff, #000000); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Egg of Conflict</big></span> [[File:Egg of Conflict.png|32px]]: "Go to the palace with no chalice no hope or balance remains present, once present, share your belonging's to someone else's longing."
+|-
+|<span style="background: linear-gradient(to bottom, #aaffff, #ffc9fe); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Egg of Glacier</big></span> [[File:Egg of Glacier.png|32px]]: "Within the drifts so deep, where footprints leave their trace, a hidden gem sparkles in this frozen space. Let your eyes wander where the snow piles high."
+|-
+|<span style="background: linear-gradient(to bottom, #ffffff, #aa00ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Egg of Despair</big></span> [[File:Egg of Despair.png|32px]]: "Find which is hidden in a city of lights. Don't be fooled, this egg is out of sight."
+|-
+|<span style="background: linear-gradient(to bottom, #f3e0ff, #764f00); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Egg of Pastry</big></span> [[File:Egg of Pastry.png|32px]]: "Sprinkled around like sweet treats. Take a break in the city and find a dozen to eat."
+|-
+|<span style="background: linear-gradient(to bottom, #aa00ff, #3e005f); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Egg of Darkness</big></span> [[File:Egg of Darkness.png|32px]]: "Come to place that's awfully gloomy yet the sounds of rushing water are surprisingly peaceful."
+|}
+
+|-| Eggs Removed (2025)=
+==Old Description of Eggs==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left;"
+|-
+|<span style="background: linear-gradient(to bottom, #aa55ff, #000000); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Egg of Dawn</big></span> [[File:Egg of Dawn.png|32px]]: "Where the light glooms, go back to the start. Then you might find, which is scarce."
+|-
+|<span style="background: linear-gradient(to bottom, #ff007f, #ffff00); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Egg of Brilliance</big></span> [[File:Egg of Brilliance.png|32px]]: "Inquire the souls of the vanquished, at a struck of chance, find that of which shines the brightest in the land."
+|}
+
+==Old Information==
+{| class="article-table" border="1" cellpadding="1" cellspacing="1";text-align:center;"
+! style="text-align:center;" | Egg
+! style="text-align:center;" | Obtaining (Locations)
+! style="text-align:center;" | Floor
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #ff5654, #ffa92b); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Egg of Brilliance</span><br>[[File:Egg of Brilliance.png|60px]]</center>
+|<br><p style="text-align:justify;">✦ To obtain this '''Easter Egg''', the player had to kill any mob/boss in game to have '''0.01% (1/10,000)''' chance of it dropping, or it was guaranteed after accumulating '''1,000''' kills.<br>
+➡︎ Kill count was cumulative, so it was not necessary to kill same mob.</p>
+|[[Locations|All Floor with Mobs]]
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #a657f3, #000004); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Egg of Dawn</span><br>[[File:Egg of Dawn.png|60px]]</center>
+|<br><p style="text-align:justify;">✦ To obtain this '''Easter Egg''', the player had to wait '''15 minutes''' in front of spawn for it to appear.<br>➡︎ It was visible to all players.<br>➡︎ Timer started when server was created or when another player had already obtained it.</p>
+[[File:Egg of Dawn Spawn.png|300px|center|thumb|Exact location of the Egg in Spawn.]]
+|[[Entoloma Gloomlands|F7]]
+|}
+
+==Old Rewards==
+{| class="article-table" border="1" style="background-color:#13342D; color:white; width: 100%"
+|<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="2">
+File:Egg of Brilliance.png|link=Egg of Brilliance (Accessory)
+File:Egg of Dawn.png|link=Egg of Dawn (Accessory)
+</gallery>
+|}
+</tabber>
+
+==Rewards==
+[[File:Egg Hunt NPC 2025.png|400x400px|center|thumb| <big>[[NPCs|NPC]] with whom the player must talk to obtain the rewards along with the [[The Forge|forge]] in [[Arcadia]]</big>|link=Arcadia]]
+
+{| class="article-table" border="1" style="background-color:#13342D; color:white"
+|Upon completing the first hunt, the player will receive a cosmetic tag as a reward and will unlock the possibility of receiving an accessory from each egg in their second hunt (23% base).
+|<gallery widths="60" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1">
+File:Cosmetic Tags.png|link=https://swordburst2.fandom.com/wiki/Cosmetic_Tags#30
+</gallery>
+|-
+|Upon completing the 2nd hunt, the player will receive an exclusive event cape as a reward.
+|<gallery widths="60" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1">
+File:Easterian Cape.png|link=Easterian Cape
+</gallery>
+|-
+|Upon completing the 3rd hunt, the player will receive an event exclusive skill as a reward.
+|<gallery widths="60" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1">
+File:Eggsellent Shield.png|link=Eggsellent Shield
+</gallery>
+|-
+|Upon completing the 4th hunt, the player will receive an exclusive event body aura as a reward.
+|<gallery widths="60" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1">
+File:Easterian Flame Body Aura.png|link=Easterian Flame Body Aura
+</gallery>
+|-
+|Upon completing the 5th hunt, the player will receive dual exclusive daggers as a reward.
+|<gallery widths="60" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1">
+File:Bunny Dagger.png|link=Bunny Dagger
+</gallery>
+|-
+|Upon completing the 6th hunt, the player will receive an exclusive armor as a reward.
+|<gallery widths="60" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1">
+File:Bloodsteel Titan.png|link=Bloodsteel Titan
+</gallery>
+|-
+| colspan="2" |Each hunt completed successfully from the second one onwards will increase the probability of receiving each egg as an accessory by 3%.
+|-
+| colspan="2" |<gallery widths="60" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="10">
+File:Egg of Glacier.png|link=Egg of Glacier (Accessory)
+File:Egg of Pastry.png|link=Egg of Pastry (Accessory)
+File:Egg of Starlight.png|link=Egg of Starlight (Accessory)
+File:Egg of Darkness.png|link=Egg of Darkness (Accessory)
+File:Egg of Plasma.png|link=Egg of Plasma (Accessory)
+File:Egg of Conflict.png|link=Egg of Conflict (Accessory)
+File:Egg of Despair.png|link=Egg of Despair (Accessory)
+File:Egg of Calamity.png|link=Egg of Calamity (Accessory)
+File:Egg of Project 235.png|link=Egg of Project 235 (Accessory)
+File:Egg of Everflowing Energy.png|link=Egg of Everflowing Energy (Accessory)
+File:Egg of Eternal Torment.png|link=Egg of Eternal Torment (Accessory)
+File:Egg of the Underworld.png|link=Egg of the Underworld (Accessory)
+File:Egg of Fortified Meadows.png|link=Egg of Fortified Meadows (Accessory)
+File:Egg of Luminosity.png|link=Egg of Luminosity (Accessory)
+File:Egg of Glistening Light.png|link=Egg of Glistening Light (Accessory)
+File:Egg of Dunes.png|link=Egg of Dunes (Accessory)
+File:Egg of Twisted Vines.png|link=Egg of Twisted Vines (Accessory)
+File:Egg of Unbreakable Ice.png|link=Egg of Unbreakable Ice (Accessory)
+File:Egg of the Creeping Maze.png|link=Egg of the Creeping Maze (Accessory)
+File:Egg of Beginnings.png|link=Egg of Beginnings (Accessory)
+</gallery>
+|}
+
+==<span id="Info">Easter Eggs / Important Information</span>==
+<div style="border: 1px solid #37917E; padding: 10px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 15px; clear: both;">
+* '''All Eggs can only be obtained once per hunt.'''
+<b>The eggs with 3 locations have the following data:
+* All times will start when you join the server (It doesn't matter if the server is new or old).
+* Almost all the eggs are on Client-Side (only you can see it).
+**Egg of Glistening Light[[File:Egg of Glistening Light.png|20px]] breaks the 2 rules above.
+* They appear every 2 minutes.
+* The 3 don't appear in the 3 locations at the same time.</b>
+<b>The contributor's Easter eggs have the following data:
+* All times will start when you join the server (It doesn't matter if the server is new or old).
+* All the eggs/snowflakes/donuts are on Client-Side (only you can see it).
+* Snowflakes spawn every 5 minutes for Egg of Glacier[[File:Egg of Glacier.png|20px]].
+* Donuts spawn every 2 minutes for Egg of Pastry[[File:Egg of Pastry.png|20px]].
+* Egg of Darkness[[File:Egg of Darkness.png|20px]] spawn every 10 minutes.
+* Egg of Despair[[File:Egg of Despair.png|20px]] spawn every 15 minutes.</b>
+</div>
+
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1";text-align:center;"
+! style="text-align:center;" | Egg
+! style="text-align:center;" | Obtaining (Locations)
+! style="text-align:center;" | Floor
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #00aa00, #737373); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Egg of Beginnings</span><br>[[File:Egg of Beginnings.png|60px]]</center>
+|<br><p>Click/tap the image to enlarge.<br>
+Remember important information [[#Info|[Here] ]].</p>
+<gallery widths="160px" orientation="square" columns="3" position="center" spacing="small" captionsize="small" captionalign="center" >
+File:Egg of Beginnings Location Map 3.png|Mountain top hill (climb up a steep pillar to the top right of the map, near a tree and water).
+File:Egg of Beginnings Location Map 1.png|Dungeon Maze.
+File:Egg of Beginnings Location Map 2.png|Behind the door to reach the boss room (Dungeon).
+</gallery>
+|[[Virhst Woodlands|F1]]
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #a0844f, #aa592b); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Egg of the Creeping Maze</span><br>[[File:Egg of the Creeping Maze.png|60px]]</center>
+|<br><p>Click/tap the image to enlarge.<br>
+Remember important information [[#Info|[Here] ]].</p>
+<gallery widths="160px" orientation="square" columns="3" position="center" spacing="small" captionsize="small" captionalign="center" >
+File:Egg of the Creeping Maze Location Map 1.png|The mountain in-front of the Dungeon Gate (It’s not literally at the top).
+File:Egg of the Creeping Maze Location Map 2.png|Dungeon Maze.
+File:Egg of the Creeping Maze Location Map 3.png|Main boss Area (Behind a pillar).
+</gallery>
+|[[Redveil Grove|F2]]
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #FFFFFF, #aaffff); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Egg of Unbreakable Ice</span><br>[[File:Egg of Unbreakable Ice.png|60px]]</center>
+|<br><p style="text-align:justify;">Click/tap the image to enlarge.<br>
+Remember important information [[#Info|[Here] ]].</p>
+<gallery widths="160px" orientation="square" columns="3" position="center" spacing="small" captionsize="small" captionalign="center" >
+File:Egg of Unbreakable Ice Location 1.png|Under the bridge that leading you to dungeon's entrance, use Summon Tree or a mob and climb on it and get the egg.
+File:Egg of Unbreakable Ice Location 2.png|Inside a crystal cluster inside of the dungeon (Not the Item Crystal).
+File:Egg of Unbreakable Ice Location 3.png|Small arena to the right after entering the door with the ice bridge.
+</gallery>
+|[[Avalanche Expanse|F3]]
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #3a7d15, #3a7d15); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Egg of Twisted Vines</span><br>[[File:Egg of Twisted Vines.png|60px]]</center>
+|<br><p style="text-align:justify;">Click/tap the image to enlarge.<br>
+Remember important information [[#Info|[Here] ]].</p>
+<gallery widths="160px" orientation="square" columns="3" position="center" spacing="small" captionsize="small" captionalign="center" >
+File:F4.png|Dungeon Maze (1).
+File:EOUI Location 1.png|Behind a waterfall near the mini stone maze (2).
+File:Rotting Maze Egg.png|Inside of Rotting Maze (mini-boss area) (3).
+</gallery>
+|[[Hidden Wilds|4]]
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #efe4a9, #d5733d); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Egg of Dunes</span><br>[[File:Egg of Dunes.png|60px]]</center>
+|<br><p style="text-align:justify;">Click/tap the image to enlarge.<br>
+Remember important information [[#Info|[Here] ]].</p>
+<gallery widths="160px" orientation="square" columns="3" position="center" spacing="small" captionsize="small" captionalign="center" >
+File:Egg of Dunes L2.2.png|Under the bridge that lead to oasis (1).
+File:Egg of Dunes L1.png|Town / small village outside of the castle, the house near the East Gate Sign (Houses on the left) (2).
+File:Egg of Dunes L3.png|The statue in fron of entrace of dungeon, use Summon Tree and climb to it (3).
+</gallery>
+|[[Desolate Dunes|5]]
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #FFFFFF, #ffff7f); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Egg of Glistening Light</span><br>[[File:Egg of Glistening Light.png|60px]]</center>
+|<br><p style="text-align:justify;">Click/tap the image to enlarge.<br>
+Remember important information [[#Info|[Here] ]].</p>
+<gallery widths="160px" orientation="square" columns="3" position="center" spacing="small" captionsize="small" captionalign="center" >
+Egg of Glistening Light L1.png|Under a statue behind the crystal forge (1).
+Egg of Glistening Light L2.png|On the chimney of one of the houses near the bridge (2).
+Egg of Glistening Light L3.png|Behind the statue in Rekindled Arena (3).
+</gallery>
+|[[Helmfirth|6]]
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #55007f, #55aaff); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Egg of Luminosity</span><br>[[File:Egg of Luminosity.png|60px]]</center>
+|<br><p style="text-align:justify;">Click/tap the image to enlarge.<br>
+Remember important information [[#Info|[Here] ]].</p>
+<gallery widths="160px" orientation="square" columns="3" position="center" spacing="small" captionsize="small" captionalign="center">
+Egg of Luminosity Location 1.png|Left side of the dungeon door (Before entering) (1).
+Egg of Luminosity Location 2.png|In the side near the first checkpoint where [[Frogazoid]] can be found, behind a big mushroom (2).
+Egg of Luminosity Location 3.png|Inside the Dungeon, 4th room (3).
+</gallery>
+|[[Entoloma Gloomlands|7]]
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #a2a2a2, #00ff7f); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Egg of Fortified Meadows</span><br>[[File:Egg of Fortified Meadows.png|60px]]</center>
+|<br><p style="text-align:justify;">Click/tap the image to enlarge.<br>
+Remember important information [[#Info|[Here] ]].</p>
+<gallery widths="120px" orientation="square" columns="4" position="center" spacing="small" captionsize="small" captionalign="center" >
+Egg of Fortified Meadows Location 1.2.png| Under the bridge at spawn (1)
+Egg of Fortified Meadows Location 2.1.png| You have to climb a bit more, and before reaching the portal, on the right, there’s a lone house. Near that house, there’s a staircase you’ll need to climb to reach that egg (2).
+Egg of Fortified Meadows Location 2.png|In the three houses to the right, in the top of the house (2).
+File:Egg of Fortified Meadows Location 3.png|You need to follow the red path to reach some stairs. Once you go up, it’ll take you to the top of the island where you’ll have to quickly get the egg (Even if you can't see it, there's a spawn anchor, so if you fail, you can reset) (3).
+</gallery>
+|[[Blooming Plateau|8]]
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #ff5500, #9d0000); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Egg of the Underworld</span><br>[[File:Egg of the Underworld.png|60px]]</center>
+|<br><p style="text-align:justify;">Click/tap the image to enlarge.<br>
+Remember important information [[#Info|[Here] ]].</p>
+<gallery widths="160px" orientation="square" columns="3" position="center" spacing="small" captionsize="small" captionalign="center" >
+File:Egg of the Underworld L1.1.png|Inside the dungeon (On the fifth rock from the entrance) (1).
+File:Egg of the Underworld L2.png|Lava pit near the portal to [[Gargoyle Reaper]] (2).
+File:Egg of the Underworld L3.png|Main Boss area (3).
+</gallery>
+|[[Va' Rok|9]]
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #c10000, #ff557f); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Egg of Eternal Torment</span><br>[[File:Egg of Eternal Torment.png|60px]]</center>
+|<br><p style="text-align:justify;">Click/tap the image to enlarge.<br>
+Remember important information [[#Info|[Here] ]].</p>
+<gallery widths="120px" orientation="square" columns="4" position="center" spacing="small" captionsize="small" captionalign="center" >
+File:Egg of Eternal Torment Map L1.png|Map For Location 1, BGM's Statue and Beach (The left area) (1).
+File:Egg of Eternal Torment L1.png|The small village in the left side of the very first spawn point (1).
+File:Egg of Eternal Torment L2.png|Behind a house in the very corner below the Dungeon (Outside) (2).
+File:Egg of Eternal Torment L3.2.png|Map from dungeon (Location on green) (3).
+File:Egg of Eternal Torment L3.1.png|Location in game (3).
+</gallery>
+|[[Transylvania|10]]
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #5555ff, #ff00ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Egg of Everflowing Energy</span><br>[[File:Egg of Everflowing Energy.png|60px]]</center>
+|<br><p style="text-align:justify;">Click/tap the image to enlarge.<br>
+Remember important information [[#Info|[Here] ]].</p>
+<gallery widths="160px" orientation="square" columns="3" position="center" spacing="small" captionsize="small" captionalign="center" >
+File:Egg of Everflowing Energy L1.jpg|Inside the Dungeon on the 3rd floor (1).
+File:Egg of Everflowing Energy L2.png|Behind Za's Portal (2).
+File:Egg of Everflowing Energy L3.png|Under the green lake in Duality Reaper Area. (Outside) (3).
+</gallery>
+|[[Hypersiddia|11]]
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #00ff00, #a05f35); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Egg of Project 235</span><br>[[File:Egg of Project 235.png|60px]]</center>
+|<br><p style="text-align:justify;">Click/tap the image to enlarge.<br>
+Remember important information [[#Info|[Here] ]].</p>
+<gallery widths="160px" orientation="square" columns="3" position="center" spacing="small" captionsize="small" captionalign="center" >
+File:Egg of Project 235 L1.png|Junkyard. Behind the giant tower with a face (1).
+File:Egg of Project 235 L2.1.png|First pillar on the left side of limor gate (inside) (2).
+File:Egg of Project 235 L3.png|Before reaching Limor's dungeon, turn left. The egg is behind a car. (3).
+</gallery>
+|[[Sector-235|12]]
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #a60407, #f9160f); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Egg of Calamity</span><br>[[File:Egg of Calamity.png|60px]]</center>
+|Kill players. It has a 1/100 drop chance.
+|[[Locations|Most floors with PVP enabled]]
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #fdfe86, #010103); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Egg of Starlight</span><br>[[File:Egg of Starlight.png|60px]]</center>
+|Look at the sky and wait for 4 flashes, you must not get distracted or interrupted, or the count will reset (Literally stare at the sky for about 4 minutes).
+|[[Helmfirth|F6]] & [[Transylvania|F10]]
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #21fe1f, #22be1c); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Egg of Plasma</span><br>[[File:Egg of Plasma.png|60px]]</center>
+|<br><p style="text-align:justify;">● Head to the statue located in Central Transylvania.<br>● With 5 players, each one will have to stand on one of the 5 plates and make sure they are lit up (a green light will be emitted around the plate).<br>● After all 5 stand on the pressure plate, all players on the server will enter the minigame. Make sure the plate doesn't turn off, whether it's because a mob attacked you, another player also stands there, etc.<br>● Collect an amount of egg 'fragments' depending on the number of people that look identical to the egg scattered across the floor. (They emit faint electrical hissing sounds and move erratically and very fast).<br>● '''It's necessary for at least 1 fragment to be collected.'''<br>Once you do, head back to the statue to claim your egg.<br>● Click/tap the image to enlarge.<p>
+[[File:Egg of Plasma Location 1.png|center|thumb|260px]]
+|[[Transylvania|F10]]
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #fffdff, #000002); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Egg of Conflict</span><br>[[File:Egg of Conflict.png|60px]]</center>
+|Go to Transylvania Maze and trade with someone. The other player doesn't need to be in maze.
+[[File:Eve Citadel.png|center|thumb|260px|]]
+|[[Transylvania|F10]]
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #b5fcfd, #ffcfff); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Egg of Glacier</span><br>[[File:Egg of Glacier.png|60px]]</center>
+|
+*It's recommended to collect snowflakes, especially the last one, without moving.
+*Click/tap on the image to enlarge<br>
+Remember important information [[#Info|[Here] ]].
+[[File:Egg of Glacier Map Locations.png|center|thumb|460px|Places where each GIF was recorded]]
+<gallery widths="120px" orientation="square" columns="4" position="center" spacing="small" captionsize="small" captionalign="center" >
+Egg of Glacier Location 3.gif|Ⓐ: Going up the mountain into the castle.
+Egg of Glacier Location 2.gif|Ⓑ Climb a bit more behind the castle and at the edge you’ll see pieces of land where you’ll go down.
+Egg of Glacier Location 1.gif|Ⓒ: Before going up the bridge that goes through the dungeon, keep going straight and climb a small mountain.
+Egg of Glacier Location 1.5.gif|Ⓓ Use the dual sword glitch or spear skill to get through that wall.
+Egg of Glacier Map Locations 2.png|Trail in case you don’t know how to cross to the other side
+</gallery>
+|[[Avalanche Expanse|F3]]
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #fffffd, #a902fc); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Egg of Despair</span><br>[[File:Egg of Despair.png|60px]]</center>
+|Take the OG route to Trio until you reach a tunnel with 2 blue portals (front and back) (white one before entering the tunnel). Explore the tunnel while looking upward until you see a white egg with white lightning (The instruction to look up isn't a requirement, it's just so you can see the egg).<br>
+On the other side of your location (lowest point), you can bring a Command Falcon or place a tree to climb.<br>
+Remember important information [[#Info|[Here] ]].
+[[File:Egg of Despair Location 1.png|center|thumb|460px|]]
+|[[Hypersiddia|F11]]
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #f0e0f9, #75500a); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Egg of Pastry</span><br>[[File:Egg of Pastry.png|60px]]</center>
+|
+*Go to hidden rooms and collect 12 donuts.
+*It's recommended to collect donuts, especially the last one, without moving.<br>
+Remember important information [[#Info|[Here] ]].
+[[File:Donuts Location 1.png|center|thumb|460px|]]
+|[[Hypersiddia|F11]]
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #a808f5, #3a045c); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Egg of Darkness</span><br>[[File:Egg of Darkness.png|60px]]</center>
+|
+*Go to the beach area.<br>
+Remember important information [[#Info|[Here] ]].
+[[File:Egg of Darkness Location .png|center|thumb|280px|]]
+|[[Transylvania|F10]]
+|}
+
+==Trivia==
+* In the early hours of the event, '''Pyrix''' took charge of gathering most of the event information with the help of the SB2 community. With the community's information already collected, '''Mustache''' was responsible for creating an audiovisual guide.
+* Before the May 2nd, 2025 patch, <span style="background: linear-gradient(to bottom, #ff007f, #ffff00); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Egg of Brilliance</span> could be obtained with a 0.01% chance (1/10,000) (no pity).
+**Description of <span style="background: linear-gradient(to bottom, #00ff00, #00c100); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Egg of Plasma</span> was slightly adjusted to match the small change in how it is obtained.
+
+
+[[Category:Information]]

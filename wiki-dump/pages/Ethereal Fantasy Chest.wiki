@@ -1,0 +1,60 @@
+[[File:Ethereal Fantasy Chest.png|centre|220x220px]]
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Duality Symphony
+| icon = Duality Symphony.png
+| image1 = DualitySymphony.webp
+| image2 = Duality Symphony GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Euphoric Eclipse
+| icon = Euphoric Eclipse.png
+| image1 = EuphoricEclipse.webp
+| image2 = Euphoric Eclipse GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Frosted Ephmeral
+| icon = Frosted Ephmeral.png
+| image1 = FrostedEphmeral.webp
+| image2 = Frosted Ephmeral GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Lovelight Haze
+| icon = Lovelight Haze.png
+| image1 = LovelightHaze.webp
+| image2 = Lovelight Haze GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Celestial Mirage
+| icon = Celestial Mirage.png
+| image1 = CelestialMirage.webp
+| image2 = Celestial Mirage GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Emerald Emanation
+| icon = Emerald Emanation.png
+| image1 = EmeraldEmanation.webp
+| image2 = Emerald Emanation GIF.gif
+}}
+|}
+
+==Trivia== 
+
+
+[[Category:Burst Store]] 
+[[Category:Legendary]] 
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]] 
+[[Category:Chest]]

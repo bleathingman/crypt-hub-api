@@ -1,0 +1,29 @@
+{{Unavailable|type=mob}}
+{{Mob_infobox
+|name = Cybold
+|image = Cybold.png
+|type = Event Mob
+|found = *[[Hypersiddia]]
+|hp = 25 Hits
+|dmg= 6%
+|drops = [[Gift System|Gift of OG]] [[File:Gift of OG.png|20x20px]]
+|vel = 50-250
+|exp = 0.5% <small>'''(Exp of Player's lvl).'''</small>
+}}
+
+==Overview==
+'''Cybold''' wa a mob found in [[Hypersiddia]], during the 2023 Winter Event. When defeated, the player will obtain 50 to 250 [[Vel]]. They had a 0.01% chance to drop [[Gift System|Gift of OG]].
+
+==Trivia==
+*'''Cybold''' was first seen in '''2022''' via Discord leaks. 
+**It was originally intended for the [[Hypersiddia]] '''Dungeon Update''', but was cancelled early on during development.
+* Both '''Cybold''', [[OG Za, the Eldest]] and [[OG Duality Reaper]] are the first mobs to drop percentage experience.
+** Despite being listed as 0.005%, the experience dropped is actually 0.5% of the player's level.
+
+
+[[Category:Event]]
+[[Category:Mob]]
+[[Category:Event Mob]]
+[[Category:Mobs]]
+[[Category:F11]]
+[[Category:Hypersiddia]]

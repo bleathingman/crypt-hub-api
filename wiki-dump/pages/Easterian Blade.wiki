@@ -1,0 +1,49 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = Easterian Blade
+|type = Limited Longsword
+|rarity = Legendary
+|dmg = Clean: 3,662
+Max: 7,324
+|abilities = 
+* 6% Health Regeneration
+* 2% Stamina Regeneration
+|obtain = *[[Alpha Killer Bunny]]
+|level = 200
+|image= <gallery>
+EasterLongsword.png | Icon
+Easterian Blade In-game.png | In-Game
+</gallery>
+|crit=11%
+|description=}}
+==Overview==
+'''Easterian Blade''' is a Limited <span style="color:#970DAA">Legendary</span> level 200 [[Item Database|Longsword]], dropped by [[Ultra Killer Bunny|Alpha Killer Bunny]] in [[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]].
+
+It has a 12% Critical Chance and deals 3,662 damage. When upgraded +20 it deals 7,324 damage. In addition, it grants the user a +6% Health regeneration and a +2% Stamina regeneration buff.
+
+The drop rate for this item was 0.2%.
+
+==Trivia==
+*The Easterian Blade is designed by Endless_Eternal (Kakurikun).
+*Most of the 2023 Easter Event's weapons do share the same color scheme (White, Gold, Pink). It appears there's a rabbit emblem on them upon closer inspection.
+*This sword has been buffed in Version 182.
+*The regeneration was nerfed during the F12 update.
+*Despite being a Longsword, it has the critical rate of a Rapier.
+
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Regeneration]]
+[[Category:Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Egg Realm 2023]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 150]]
+[[Category:Items]]
+[[Category:Event Boss Drop]]
+[[Category:Egg Realm]]

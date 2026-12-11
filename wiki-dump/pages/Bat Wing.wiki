@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+| name = {{PAGENAME}}
+| image = <gallery>
+Bat Wing.png | Icon
+Bat Wing in-game.png | In-game
+</gallery>
+| type = Rapier
+| level = 200
+| rarity = Legendary
+| crit = 11%
+| dmg = 7,324
+| obtain = *<s>[[Count Dracula, Vlad Tepes]]</s><small>(formerly)</small>
+*[[Terror Incarnate]]
+| abilities =
+* 8% Health Regeneration
+* 5% Stamina Regeneration
+| description =}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 200 Rapier, dropped by [[Terror Incarnate]] in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. It has a 11% critical chance and does 7,324 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user an 8% health and 5% stamina regeneration buff.
+
+The drop rate for this item was 0.25%.
+
+== Trivia ==
+*This weapon is very powerful compared to the other level 200 [https://swordburst2.fandom.com/wiki/Item_Database#Rapiers_ rapiers], which deal only 3,662 base damage. This is no longer true as of '''December 24th, 2023''', when the Halloween weapons were nerfed and could no longer be upgraded.
+*This is the third longest rapier in the game after [[Ordinance]].
+
+[[Category:Legendary]]
+[[Category:Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Rapier]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Spooky Hollow]]
+[[Category:Health]]
+[[Category:Level 200]]
+[[Category:Event Boss Drop]]
+[[Category:Items]]

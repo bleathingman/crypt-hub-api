@@ -1,0 +1,50 @@
+{{unavailable|type=Mini-boss}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = Krampus.png
+|found = *[[Frosty Fields 2024]]
+*[[Frosty Fields|Frosty Fields 2023]]
+*[[Krampus's Manor]]
+|respawn time = 45s
+|hp = 450 Hits
+|exp = 350
+|vel = 10,000-15,000
+|drops = 
+*[[Subzero]] [[File:Subzero.png|20x20px]]
+*[[Empyrean Scythe]] [[File:Empyrean Scythe.png|20x20px]]
+*[[Krampus's Catastrophe]] [[File:Krampus's Catastrophe.png|20x20px]]
+*[[Tree]] [[File:Tree.png|20x20px]]
+*[[Candy Cane Slasher]] [[File:Candy_Cane Slasher.png|20x20px]]
+*[[Aetherius]] [[File:Aetherius.png|20x20px]]
+*[[Lucent]] [[File:Lucent.png|20x20px]]
+*[[Mystic's Saber]] [[File:Mystic's Saber.png|20x20px]]
+|type=Event Mini-boss
+|dmg=10%
+|description=
+}}
+
+==Overview==
+'''{{PAGENAME}}''' is a mini-boss in [[Frosty Fields 2024|Frosty Fields]], found in [[Krampus's Manor]]. When defeated, it grants the player with 350 [[Experience]] and 10,000-15,000 [[Vel]]. They have a 0.4% chance to drop [[Subzero]], [[Empyrean Scythe]], [[Candy Cane Slasher]], [[Aetherius]] or [[Lucent]], a 0.1% chance to drop [[Tree]], a 0.125% chance to drop [[Mystic's Saber]] and a 0.004% chance to drop [[Krampus's Catastrophe]].
+
+== Trivia ==
+
+* This mini-boss is often compared to [[Enraged Wendigo]] due to having similar AoE skills and having no collision.
+
+==Skill==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Skills
+! style="text-align:center;" |Description
+|-
+|<span style="color:#ffca28">Heavy Slam</span>
+[[File:Kram Skill.gif|200x200px]]
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> 20, 25 seconds
+*<span style="color:#ffca28">Damage:</span> 85% HP
+*<span style="color:#ffca28">Description:</span> Krampus slams with great force into the ground in front of him. When he respawns, the skill is used instantly.
+|}
+
+[[Category:Event Mini-Boss]]
+[[Category:Event]]
+[[Category:Mini-Boss]]
+[[Category:Frosty Fields]]
+[[Category:Mobs]]

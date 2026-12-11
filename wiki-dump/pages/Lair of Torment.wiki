@@ -1,0 +1,52 @@
+{{Location_infobox|image = Lair of Torment.png|theme = F10|floor = [[Transylvania|F10]]|type = Boss Room|inhabitants = 
+* [[Undead Servant]]
+* [[File:BossIcon.png|20px]] [[Grim the Overseer]]
+|level=96 - 110}}
+==Overview==
+The '''Lair of Torment''' is an area in [[Transylvania]], inhabiting [[Grim the Overseer]] and four [[Undead Servant]]s.
+<br style="clear:both;" />
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #868f9c" | Enemy
+! style="text-align:center; background-color: #868f9c" | Respawn Time
+! style="text-align:center; background-color: #868f9c" | Health
+! style="text-align:center; background-color: #868f9c" | Exp
+! style="text-align:center; background-color: #868f9c" | Damage
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Vel
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Drops
+|-
+|[[Undead Servant]]
+|30s
+|175,000
+|507
+|1,250
+|10 - 90
+|{{ItemIcon|Rupture}}{{ItemIcon|Nightplate Shield}} 
+|-
+|[[File:BossIcon.png|20px]] <b>[[Grim the Overseer]]</b>
+|1m 30s
+|1,175,000
+|10,320
+|1,750
+|300 - 1,500
+|{{ItemIcon|Retribution}}{{ItemIcon|Seraphic Gaze}} {{ItemIcon|Faithkeeper}}{{ItemIcon|Obsidian Shadowblade}} {{ItemIcon|Soulrender}}{{ItemIcon|Destiny's Song}} {{ItemIcon|Dreadnought}}  {{ItemIcon|Divine Platemail}} {{ItemIcon|Liberator's Vengeance}} {{ItemIcon|Cursed Enhancement}} {{ItemIcon|Legendary Upgrade Crystal}}
+|}
+
+==Trivia==
+*The boss room has the longest path length for players to reach the boss and to the exit portal.
+*Despite having the word "torment" in its name, this boss room is not for [[Baal, The Tormentor|Baal, the Tormentor]].
+*The paths to and from the boss room were often used to hook '''Grim the Overseer''' on the corners of the invisible walls, causing them to become stuck in place. At an unknown point in time, this strategy was more-or-less patched.
+
+
+
+[[Category:Transylvania]]
+[[Category:Dungeon]]
+[[Category:F10]]
+[[Category:Locations]]
+[[Category:Boss Room]]
+[[Category:Eve Citadel]]
+[[Category:Level 96]]
+[[Category:Level 98]]
+[[Category:Level 100]]
+[[Category:Level 110]]

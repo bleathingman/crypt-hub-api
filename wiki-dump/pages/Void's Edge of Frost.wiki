@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Void's Edge of Frost.png| Icon
+Void's Edge of Frost in game.png |In-game
+</gallery>
+|type = Limited Katana
+|obtain = [[Frostgre]]
+|level = 45
+|rarity = Uncommon
+|crit = 15%
+|dmg =  500
+|description =
+|cost=None
+|abilities=*2% Health Regeneration
+*2% Stamina Regeneration
+}}
+
+== Overview ==
+'''Void's Edge of Frost''' is an <span style="color:#2BAA44">Uncommon</span> level 45 Katana dropped by [[Frostgre]] in [[Frosty Fields]] during the 2024 Winter Event. It has a 15% critical chance and deals 500 Damage. This weapon can not be upgraded to do more damage. In addition it provides the user a +2% health and stamina regeneration buff.
+
+The drop rate for this item was 3%.
+
+== Trivia ==
+.
+[[Category:Uncommon]]
+[[Category:Katana]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Level 45]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:1HSword]]

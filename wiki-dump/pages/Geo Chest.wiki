@@ -1,0 +1,65 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:GeoChest.webp|centre|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Kite Conflict
+| icon = Kite Conflict.png
+| image1 = Kiteconflictingame.png
+| image2 = Kite Conflict GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Ashened Crescent
+| icon = Ash Crescents.png
+| image1 = Image 2023-08-28 182605945.png
+| image2 = Ashened Crescent GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Digitize
+| icon = Digitize.png
+| image1 = Image 2023-08-28 182513355.png
+| image2 = Digitize GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Wishscape
+| icon = Wishscape.png
+| image1 = Image 2023-08-28 182417712.png
+| image2 = Wishcape GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Solar Halo
+| icon = Solar Halo.png
+| image1 = Image 2023-08-28 182702254.png
+| image2 = Solar Halo GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Void Codec
+| icon = Void Codec.png
+| image1 = Voidcodecingame.png
+| image2 = Void Codec GIF.gif
+}}
+|}
+
+==Trivia==
+
+*This chest has never had an icon in the store.
+
+[[Category:Aura]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Accessory]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Legendary]]
+[[Category:Burst Store]]
+[[Category:Robux]]
+[[Category:Chest]]

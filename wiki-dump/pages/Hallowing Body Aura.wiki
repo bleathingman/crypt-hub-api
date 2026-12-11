@@ -1,0 +1,28 @@
+{{NoItem}}
+{{Unobtainable}}
+{{Item infobox
+|type = Body Aura
+|obtain = [[Burst Store]]
+|rarity = Rare
+|level = 1
+|image = <gallery>
+Hallowing Body Aura.png | Icon
+Hallowing Body Aura In-game.png | In-game
+Hallowing BA In-game Gif.gif | GIF
+</gallery>
+|cost=<s><div style="color:#AB8C42;">400 [[File:RobuxIcon.png|15px]]
+|description = Emanate hallowing energy!}}
+
+==Overview==
+'''Hallowing Body Aura''' is a <span style="color:#117CAE">Rare</span> level 1 accessory that was purchasable for 400R$ in the [[Burst Store]].
+
+==Trivia==
+* 
+
+[[Category:Accessory]]
+[[Category:Rare]]
+[[Category:Burst Store]]
+[[Category:Robux]]
+[[Category:Level 1]]
+[[Category:Aura]]
+[[Category:Items]]

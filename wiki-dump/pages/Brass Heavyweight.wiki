@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Brass Heavyweight.png | Icon
+Brass Heavyweight in-game.png |In-game
+</gallery>
+|type = [[:Category:Greatsword|Greatsword]]
+|obtain = [[Bear]]
+|level = 3
+|rarity = Common
+|crit = 18%
+|dmg = Clean: 15
+Max: 21
+|description = 
+|cost=None}}
+==Overview==
+'''Brass Heavyweight''' is a <span style="color:#AEAEAE">Common</span> level 3 greatsword. It is dropped by [[Bear]]s in the [[Virhst Woodlands]]. It has an 18% critical chance and deals 15 damage. When [[Upgrading|upgraded]] to +10, it does 21 damage.
+
+The drop rate for this item is 4%.
+==Trivia==
+
+*'''Brass Heavyweight''' likely resembles the [https://en.wikipedia.org/wiki/Ida_(sword) African Ida sword]
+
+[[Category:2HSword]]
+[[Category:F1]]
+[[Category:Greatsword]]
+[[Category:Common]]
+[[Category:Level 3]]
+[[Category:Virhst Woodlands]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Items]]

@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox|name={{PAGENAME}}
+|image=<gallery>
+Godslayer's Fury ico.webp | Icon
+Godslayer's Fury in game.png | In-game
+Godslayer's Fury Design.png | Design
+</gallery>
+|type=Angelic Theme (Spear)
+|rarity=Tribute
+|level=445
+|dmg=Clean: 41,250 
+Max: 82,500
+|crit=45%
+|abilities=+52% Stamina Regeneration 
++46% Health Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 800,000,000
+|obtain=[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a {{Tribute}} level 445 Spear, purchasable for 800,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 45% critical chance and deals 41,250 damage. When [[Upgrading|upgraded]] to +20, it does 82,500 damage. In addition, it grants the user a +46% health regeneration buff and a +52% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''May 6th, 2026'''.
+*'''Godslayer's Fury''' was modeled by [https://www.roblox.com/users/45171578/profile shani776] based on a design created by [https://swordburst2.fandom.com/wiki/User:Mustache.17 Mustache] and [https://swordburst2.fandom.com/wiki/User:PhaseRoom PhaseRoom].
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Spear]]
+[[Category:Level 445]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

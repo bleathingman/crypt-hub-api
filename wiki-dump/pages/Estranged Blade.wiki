@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Estranged Blade.png| Icon
+Estranged_Ingame.png | In-game
+</gallery>
+|obtain = [[Intermediate Shop]] <small>(formerly)</small>
+[[Leafray]]
+|level= 18
+|rarity = Common
+|type= [[:Category:Katana|Katana]]
+|crit = 15%
+|dmg = Clean: 57
+Max: 79
+|cost = N/A
+|description = A sturdy katana, produced to have a serrated edge to grip onto the flesh of unsuspecting foes.
+}}
+
+== Overview ==
+'''Estranged Blade''' is a <span style="color:#AEAEAE">Common</span> level 18 katana, dropped from [[Leafray]] in [[Redveil Grove]]. It has a 15% critical chance and deals 57 damage. When [[Upgrading|upgraded]] to +10, it does 79 damage.
+
+The drop rate for this item is 4%.
+
+== Trivia ==
+* Its edge is similar to [[BushBack Blade]] and [[Sandgem Blade]].
+*'''Estranged Blade''' has similar colors to [[Kite Blade]].
+*This sword used to be bought in '''Intermediate Shop''' for 2,000 vel in [[Arcadia]].
+
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:Intermediate Shop]]
+[[Category:Katana]]
+[[Category:Level 18]]
+[[Category:Shop Item]]
+[[Category:Weapons]]
+[[Category:Items]]

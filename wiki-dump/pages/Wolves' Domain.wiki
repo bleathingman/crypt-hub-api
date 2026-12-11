@@ -1,0 +1,54 @@
+{{Location_infobox
+|image = <gallery>
+WolvesDomainReRevamp.png | Preview
+Wolves' Domain Revamp.png | Preview (Old)
+wolf domain.png | Preview (Oldest)
+</gallery>
+|theme = F1
+|floor = [[Virhst Woodlands|F1]]
+|level = 3-12
+|type = Mini-Boss area
+|inhabitants = *[[Wolf]]  
+*[[File:MinibossIcon.png|20px]] [[Dire Wolf]]
+|description = A small island with a large rock in the middle, upon which the Dire Wolf resides.
+}}
+== Overview ==
+The '''Wolf's Domain''' is the area of the [[Virhst Woodlands|Floor 1]] mini-boss, the [[Dire Wolf]]. It is located by travelling across the islands in the water from the beach near spawn.
+
+== Trivia ==
+* The first revamp of '''Floor 1''' on '''January 18th, 2020''', relocated the '''Dire Wolf''' and '''Wolves' Domain''' to the left side of the map from spawn. This was undone in the second revamp and they were put back on an island found off of the coast of the beach.
+*Occasionally, the '''Dire Wolf''' may wander off of their island and fall out of the map, making them respawn.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #193819" | Enemy
+! style="text-align:center; background-color: #193819" | Respawn Time
+! style="text-align:center; background-color: #193819" | Health
+! style="text-align:center; background-color: #193819" | Exp
+! style="text-align:center; background-color: #193819" | Damage
+! class="unsortable" style="text-align:center; background-color: #193819" | Vel
+! class="unsortable" style="text-align:center; background-color: #193819" | Drops
+|-
+|[[Wolf]]
+|30s
+|120
+|10
+|20
+|3 - 5
+| {{ItemIcon|Blade of Grass}} {{ItemIcon|Wolf Leather Armor}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Dire Wolf]]</b>
+|45s
+|1,500
+|70
+|25
+|40 - 60
+| {{ItemIcon|Skyprince}} {{ItemIcon|Novice Shield}}
+|}
+
+[[Category:Locations]]
+[[Category:Virhst Woodlands]]
+[[Category:F1]]
+[[Category:Level 3]]
+[[Category:Level 9]]
+[[Category:Level 12]]

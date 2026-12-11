@@ -1,0 +1,61 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Spring Season Chest.png|centre|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Clover
+| icon = Spring Season Aura 1.png
+| image1 = Clover In-game.png
+| image2 = Clover GIF1.gif
+}}
+|-
+{{Aura Gallery
+| title = Swirl
+| icon = Spring Season Aura 2.png
+| image1 = Swirl Aura In Game.png
+| image2 = Swirl GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Bunny Spirit
+| icon = Spring Season Aura 3.png
+| image1 = BunnySpirit.png
+| image2 = Bunny Spirit GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Egg Shine
+| icon = Spring Season Aura 4.png
+| image1 = Egg Shine In-game.png
+| image2 = Egg Shine GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Hallowed Easter
+| icon = Spring Season Aura 5.png
+| image1 = Hallowed.png
+| image2 = Hallowed Easter GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Pastel Halo
+| icon = Spring Season Aura 6.png
+| image1 = PastelHalo.png
+| image2 = Pastel Halo GIF.gif
+}}
+|}
+
+[[Category:Chest]]
+[[Category:Aura]]
+[[Category:Burst Store]]
+[[Category:Common]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]

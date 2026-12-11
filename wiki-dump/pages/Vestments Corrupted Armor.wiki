@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Item infobox
+|name=Vestments Corrupted Armor
+|type=Armor
+|rarity=Tribute
+|level=400
+|def=Clean: 527,500
+Max: 738,500
+|image=<gallery>
+Vestments Corrupted Armor.webp | Icon
+Vestments Corrupted Armor Back.png | In-game (Front)
+Vestments Corrupted Armor Front.png | In-game (Back)
+</gallery>
+|cost=None
+|obtain=[[Corrupted Atheon]]
+|abilities=*+30% Health Regeneration
+*+45% Stamina Regeneration}}
+
+== Overview ==
+'''{{PAGENAME}}''' is {{Tribute}} level 400 armor, dropped by [[Corrupted Atheon]] in [[Atheon's Realm]].  At base, it provides the player with 527,500 defense, and when [[Upgrading|upgraded]] to +20, it provides the player with 738,500 defense. In addition, it grants the user +30% health regeneration buff and a +45% stamina regeneration buff.
+
+The drop rate for this item itself is '''0.1% (1/1,000)'''
+*Since it depends on 2 probabilities (the drop chance itself and the chance of the Corrupted Boss appearing) and taking into account the pity, the drop rate for this item is '''0.04% (1/2,481)'''.
+== Trivia ==
+
+[[Category:Tribute]]
+[[Category:Armor]]
+[[Category:Drop item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Boss Drop]]
+[[Category:Level 400]]
+[[Category:F12]]
+[[Category:Atheon's Realm]]
+[[Category:Items]]

@@ -1,0 +1,28 @@
+{{NoItem}}
+{{Item infobox
+|name ={{PAGENAME}}
+|image = <gallery>
+Vel Crystal.png
+</gallery>
+|type = Item
+|rarity = Legendary
+|obtain =
+*[[Remnants Merchant]]
+*[[Leaderboards]]
+|description= A crystal containing a large amount of [[Vel]]. If left unused for too long, it will break on its own and grant you the reward.
+|cost=[[File:Floor Remnants.png|20px]] 80,000}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a {{Legendary}} item. When used, it will give you '''1,000,000 [[Vel]]'''. At the [[Remnants Merchant]], you can purchase up to 10 per week. The reset time varies for each player and depends on when their weekly quests reset. For [[Leaderboards]], the amount awarded depends on your final placement and is given out at the end of each week or season.
+
+If this item is kept in your inventory for a certain amount of time, it will be used automatically.
+==Trivia==
+* This item was added to the game on '''October  13th, 2026'''.
+
+[[Category:Items]]
+[[Category:Legendary]]
+[[Category:Material]]
+[[Category:Level 0]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Information]]

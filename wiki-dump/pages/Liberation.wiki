@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Unobtainable}}{{Item infobox
+|image = <gallery>
+LiberationKatanaIcon.png | Icon
+Liberation in game new.png | In-game
+Liberation effect.gif | In-game (Effect)
+Liberation in game.png | In-game (Old)
+Liberationinblenderyes.png | In Blender
+</gallery>
+|type = Happy 2026! (Katana)
+|obtain = [[Mega Present]]
+|level = 1
+|rarity = Tribute
+|crit = 26%
+|dmg =Clean: 2,026
+Max: 4,052
+|description = ???
+|abilities=
+*+30% Health Regeneration
+*+30% Stamina Regeneration
+}}
+==Overview==
+'''{{PAGENAME}}''' is a level 1 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Katana dropped by [[Mega Present]] in [[Arcadia]] during the 2025-2026 Winter Event. It has a 26% critical chance and deals 2,026 damage, when +20 it does 4,052 damage. In addition, it grants the user a +30% health regeneration buff and a +30% stamina regeneration buff.
+
+The drop rate for this item was 4%. 
+
+==Trivia==
+
+[[Category:Event Item]]
+[[Category:Drop Item]]
+[[Category:Tribute]]
+[[Category:Level 1]]
+[[Category:Katana]]
+[[Category:Weapons]]

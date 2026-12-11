@@ -1,0 +1,30 @@
+{{Mob infobox
+|image = <gallery>
+hermit.png | Current Model
+RobloxScreenShot04022017 113158488 (2).png | Old Model
+</gallery>
+|found = [[Virhst Woodlands]]
+|type = Mob
+|respawn time = 30s
+|exp = 6
+|vel = 1 - 5
+|hp = 65
+|dmg = 10
+|description = A faintly colored crustacean, hidden beneath a shell of pressurized sand and shards of glass.
+|drops=* [[Shizen Katana]] [[File:Shizen Katana.png|20x20px]]
+* [[Metallic Rapier]] [[File:Metallic Rapier.png|20x20px]]
+}}
+==Overview==
+'''Hermit Crab''' is a mob found in the [[Virhst Woodlands]]. It has 65 HP and spawns every 30 seconds.
+
+When defeated, the player will obtain 6 [[Experience]] and 1 - 5 [[Vel]]. It has a 2% chance to drop [[Metallic Rapier]] or [[Shizen Katana]].
+<br style="clear:both;" />
+
+==Trivia==
+*'''Hermit Crab''''s model was remade in '''December 20th, 2017''' update, alongside [[Frenzy Boar]].
+*Players tend to farm this mob for [[Upgrade Crystal|Uncommon Crystals]].
+* This mob is best recommended for new players due to it granting double the EXP and having the chance to drop 2 uncommon items unlike the [[Frenzy Boar]], with only a 15 Health difference.
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]

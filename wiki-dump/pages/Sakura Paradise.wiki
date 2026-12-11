@@ -1,0 +1,50 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.25|type=item}}
+{{Item_infobox
+|name=Sakura Paradise
+|type=Dreams <small>(Katana)</small>
+|rarity=Legendary
+|level=400
+|dmg=Clean: 26,000
+Maxed: 52,000
+|crit=15%
+|obtain=[[Azeis, Spirit of the Blossom]]
+|image=<gallery>
+Sakura Paradise.png | Icon
+Sakura Paradise In-game.png | In-game
+Sakura Paradise In-game GIF.gif | Aura Effect
+Blossom Katana Render.jpg | Render
+SakuraParadise.png | Fan art
+</gallery>
+|abilities=
+*+25% health regeneration
+*+25% stamina regeneration
+}}
+
+==Overview==
+'''Sakura Paradise''' is a <span style="color:#970DAA">Legendary</span> level 400 katana dropped by [[Azeis, Spirit of the Blossom]] in [[Eternal Garden]]. It has a 15% critical chance and does 26,000 damage. When upgraded to +20, it does 52,000 damage. In addition, it grants the user a +25% health regeneration and stamina regeneration buff.
+
+The drop rate for this item is '''0.083% (1/1,204)'''.
+
+== Trivia==
+*Sakura Paradise is designed by [https://www.roblox.com/users/1160276426/profile Endless_Eternal (Kakurikun)] and modelled by [https://www.roblox.com/users/309775741/profile YatoFett].
+*This is the third longest sword (as of '''May 15th, 2025)''' in the game that is obtainable by all players, being slightly longer than [[Onslaught]]. Being beaten by [[Guardian's Divine Harbinger]] for second longest.
+**'''Sakura Paradise''' also has better regeneration and slightly better damage than '''Onslaught''' being only compensated by its level.
+*This katana had a question mark symbol, until it was replaced with a proper icon on '''April 22nd, 2024'''.
+*Like the other weapon drops from [[Azeis, Spirit of the Blossom]], '''{{PAGENAME}}''' also has a unique built-in aura made by [https://www.roblox.com/users/161577703/profile axioql].
+
+[[Category:Katana]]
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Eternal Garden]]
+[[Category:Boss Drop]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:F12.25]]
+[[Category:Level 400]]

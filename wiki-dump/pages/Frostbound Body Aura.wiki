@@ -1,0 +1,26 @@
+{{NoItem}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+|type = Skin
+|obtain = [[Frosty Bundle]]
+|rarity = Legendary
+|level = 0
+|image = <gallery>
+Frostbound Body Aura.png | Icon
+Frostbound Body Aura in game.png | In-game
+Frostbound Body Aura in game.gif | In-game GIF (Front)
+Frostbound Body Aura in game 2.gif | In-game GIF (Back)
+</gallery>
+}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 0 aura obtained from [[Frosty Bundle]].
+
+==Trivia==
+
+[[Category:Accessory]]
+[[Category:Aura]]
+[[Category:Event]]
+[[Category:Burst Store]]
+[[Category:Level 0]]
+[[Category:Winter Event 2024]]

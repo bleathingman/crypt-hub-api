@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = Ethereal Root
+|image = <gallery>
+Ethereal Root.webp | Icon
+Ethereal Root in game.png | In-game
+</gallery>
+|type = Katana
+|level = 215
+|rarity = Legendary
+|crit = 22%
+|dmg = Damage based on level.<br>+51 per level
+|obtain = [[Broken Bearus]]
+|abilities =
+* 15% Health Regeneration
+* 15% Stamina Regeneration
+|description =}}
+==Overview==
+'''Ethereal Root''' is a level 215 {{Legendary}} Katana dropped by [[Broken Bearus]] in [[Arcadia]]. It has a 22% critical chance and deals +51 damage every player level. This weapon can not be upgraded to do more damage. In addition, it grants the user a +15% health and 15% stamina regeneration buff.
+
+The drop rate for this item is 0.2%.
+
+[[Category:Event]]
+[[Category:Legendary]]
+[[Category:Items]]
+[[Category:Greatsword]]
+[[Category:Axe]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Arcadia]]
+[[Category:Level 265]]
+[[Category:Damage Scaling]]

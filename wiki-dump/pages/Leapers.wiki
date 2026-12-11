@@ -1,0 +1,34 @@
+{{Location infobox
+|floor = *[[Virhst Woodlands]]
+*<s>[[Arcadia]]</s>
+*<s>[[Avalanche Expanse]]</s>
+|description = Small gray skeletal figures that appear behind a tree near the spawn platform in Arcadia
+|image = <gallery>
+SB2 Leapers.jpg | Icon
+leapersig.png | In-game
+</gallery>
+|type = Hidden Cave
+|theme = F1
+}}
+
+== Overview ==
+The '''Leapers''' are small, gray, skeletal figures that used to reside behind a tree in [[Arcadia]]. When talked to there, they would tell the player that their purpose is to assist them, moving from floor to floor in the process. They had a few different dialogue paths that give slight background information, one of which states that the '''Leapers''' were "players, just like you." Another dialogue path stated that a player in [[Redveil Grove]] told them merchants would sell a new type of weapon, rumored to be daggers. The '''Leapers''' were removed from '''Arcadia''' after the Public Release.
+
+The '''Leapers''' are now only within the [[Virhst Woodlands]]. They can be found by going towards the tower and then jumping down to a small bit of land below the cliff edge opposite the tower entrance.
+
+== Trivia ==
+* They were added to the game in the [[Battle Arena]] update, along with the '''Battle Arena''' and trading.
+* They are similar in appearance to the Messengers of Bloodborne, and may have been inspired by them.
+* The '''Leapers''' were temporarily removed entirely with the first revamp of the '''Virhst Woodlands'''. They were re-added with its second revamp, however.
+*Before they were removed from '''Arcadia''', the '''Leapers''' were the only NPCs to be present in multiple different floors.
+*Added into [[Avalanche Expanse]] for the 2022 Winter Event.
+**In this iteration, they have different dialogue, now being just an easter egg and joking with the player.
+*Added into [[Virhst Woodlands]] for the 2023 Winter Event part 2.
+*They can be found under the map, out of bounds in F1.
+
+[[Category:NPC]]
+[[Category:Arcadia]]
+[[Category:F1]]
+[[Category:F3]]
+[[Category:Virhst Woodlands]]
+[[Category:Avalanche Expanse]]

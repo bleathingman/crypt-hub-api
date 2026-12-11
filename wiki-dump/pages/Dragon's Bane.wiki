@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Dragon's Bane.png | Icon
+Dragon'sBaneInGame.png | In-game
+</gallery>
+|type = Greatsword
+|obtain = 
+*[[Lingerer]]
+*[[Enraged Lingerer]]
+|level = 78
+|rarity = Uncommon
+|crit = 18%
+|dmg = Clean: 864
+Max: 1,209
+|description=A weapon created specifically for slaying dragons. Because all of the dragons have been slain, this weapon is now mainly used as a general weapon.}}
+
+== Overview ==
+'''Dragon's Bane''' is an <span style="color:#2BAA44">Uncommon</span> level 78 greatsword, dropped from [[Lingerer|Lingerers]] and [[Enraged Lingerer|Enraged Lingerers]] in [[Va' Rok]]. It has an 18% critical chance and deals 864 damage. When [[Upgrading|upgraded]] to +10, it does 1,209 damage.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+*'''Dragon's Bane''' is the first greatsword to have a curved blade, which looks very similar to [[Sabaku]].
+** The blade's shape is also very similar to [[Fire Loom Blade]] and [[Chilling Edge]], though '''Dragon's Bane''' is completely opaque rather than translucent.
+[[Category:Drop Item]]
+[[Category:F9]]
+[[Category:Greatsword]]
+[[Category:Level 78]]
+[[Category:Uncommon]]
+[[Category:Va' Rok]]
+[[Category:Weapons]]
+[[Category:2HSword]]

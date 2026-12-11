@@ -1,0 +1,87 @@
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+<tabber>
+Dark Energy=
+
+{{Item infobox
+|name = Dark Energy
+|image = Dark Energy.png
+|type = Material
+|rarity = Uncommon
+|obtain = *[[Skeletal Mage]]
+*[[Terror Incarnātus, The Eldritch Unbound]]
+|desc=
+|description=
+|cost=Untradeable}}
+
+==Overview==
+'''Dark Energy''' is a <span style="color:#2BAA44">Uncommon</span> material dropped in [[Permafrost Purgatory]].
+
+This is used to craft:
+*[[Glacier Key]] [[File:Glacier Key.png|20x20px]]
+*[[Hallow Christmas]] [[File:Hallow Christmas.png|20x20px]]
+*[[Primordial Imprisonment]] [[File:Primordial Imprisonment.png|20x20px]]
+
+|-|Nightmarish Lower Wings=
+
+{{Item infobox
+|name = Nightmarish Lower Wings of Terror
+|image = Nightmarish Lower Wings.png
+|type = Material
+|rarity = Rare
+|obtain =[[Skeletal Mage]]
+|desc=
+|description=
+|cost=}}
+
+==Overview==
+'''Nightmarish Lower Wings of Terror''' is a <span style="color:#117CAE">Rare</span> material dropped by [[Terror Incarnātus, The Eldritch Unbound]].
+
+This is used to craft:
+*[[Glacier Key]] [[File:Glacier Key.png|20x20px]]
+
+==Trivia==
+* To craft all of these forge items, you will need 2 of this item.
+
+|-|Nightmarish Upper Wings=
+
+{{Item infobox
+|name = Nightmarish Upper Wings of Terror
+|image = Nightmarish Upper Wings.png
+|type = Material
+|rarity = Rare
+|obtain =[[Terror Incarnātus, The Eldritch Unbound]]
+|desc=
+|description=
+|cost=}}
+
+==Overview==
+<b>Nightmarish Upper Wings of Terror</b> is a <span style="color:#117CAE">Rare</span> material dropped by [[Terror Incarnātus, The Eldritch Unbound]].
+
+This is used to craft:
+*[[Hallow Christmas]] [[File:Hallow Christmas.png|20x20px]]
+*[[Primordial Imprisonment]] [[File:Primordial Imprisonment.png|20x20px]]
+
+==Trivia==
+*To craft all of these forge items, you will need 12 of this item.
+
+|-|Primordial Nightmare Core=
+
+{{Item infobox
+|name = Primordial Nightmare Core
+|image = Primordial Nightmare Core.png
+|type = Material
+|rarity = Legendary
+|obtain = [[Terror Incarnātus, The Eldritch Unbound]]
+|desc=
+|description=
+|cost=Untradeable}}
+
+==Overview==
+'''Primordial Nightmare Core''' is a <span style="color:#970DAA">Legendary</span> material dropped in [[Permafrost Purgatory]]
+
+This is used in crafting [[Primordial Imprisonment]] [[File:Primordial Imprisonment.png|20x20px]]
+
+==Trivia==
+* You will only need 1 for its unique weapon.
+
+</tabber>

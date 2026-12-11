@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item_infobox
+|image = <gallery>
+Crimson Current.png | Icon
+CrimsonFront.png | Front
+CrimsonBack.png | Back
+</gallery>
+|type = Armor
+|rarity= Legendary
+|level=425
+|def=Clean: 460,000
+Max: 644,000
+|abilities=+30% Health Regeneration
++30% Stamina Regeneration
+|obtain=[[Leviathan]]
+|cost=}}
+== Overview ==
+'''Crimson Current''' is a {{Legendary}} level 425 armor, dropped by [[Leviathan]] in [[Atlantis]].  At base, it provides the player with 460,000 defense, and when [[Upgrading|upgraded]] to +20, it provides the player with 644,000 defense. In addition, it grants the user +30% health and stamina regeneration.
+
+The drop rate for this item is '''0.125% (1/800).'''
+
+== Trivia ==
+* This armour was added to the game on '''October 20th, 2025.'''
+
+[[Category:Level 425]]
+[[Category:Mini-Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Armor]]
+[[Category:Legendary]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Mini-Floor]]

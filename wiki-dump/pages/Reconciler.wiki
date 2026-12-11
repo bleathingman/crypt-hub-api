@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Reconciler.png | Icon
+reconcilerscytheyesphaseroom.png | In-game (Current Animation)
+Reconciler ingame.png | In-game (Old)
+</gallery>
+|type = Scythe
+|rarity = Legendary
+|level = 285
+|def = 
+|obtain = [[Suspended Unborn]]
+|abilities = *+9% Stamina Regeneration
+*+18% Health Regeneration
+|desc=|description=TBA|cost=None|dmg=Clean: 9,763
+Maxed: 19,526|crit=18%}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 285 scythe, dropped by [[Suspended Unborn|Suspended Unborn]] in [[Sector-235]]. It has an 18% critical chance and does 9,763 damage. When [[Upgrading|upgraded]] to +20, it does 19,526 damage. In addition, it grants the user a +18% health regeneration and 9% stamina buff.
+
+This is used in crafting [[Opposer]]. [[File:Opposer.png|25x25px]]
+
+The drop rate for this item is 0.25%.
+<br style="clear:both;" />
+
+==Trivia==
+
+* The Reconciler is designed by Endless_Eternal (Kakurikun), modelled by Yamikoza.
+
+[[Category:Legendary]]
+[[Category:Scythe]]
+[[Category:Level 285]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Weapons]]

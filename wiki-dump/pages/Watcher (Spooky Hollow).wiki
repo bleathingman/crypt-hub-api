@@ -1,0 +1,65 @@
+{{Unavailable|type=mob}}
+{{DISPLAYTITLE:Watcher}}
+{{Mob infobox
+|name = Watcher
+|image = Watcher SH.png
+|found = *[[Permafrost Purgatory]]
+*[[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow 2024]]
+|respawn time = 30
+|hp = 200 Hits
+|exp = 609 (0.001%)
+|drops = 2025
+*[[Tombshroud Exile]] [[File:Tombshroud Exile1.png|20x20px]]
+*[[Yuletide's Malice]] [[File:Yuletide's Malice1.png|20x20px]]
+*[[Jacko Piercer]] [[File:Jacko Piercer1.png|20x20px]]
+*[[Nightmarish Candies]] [[File:Nightmarish Eye Candy1.png|20x20px]][[File:Nightmarish Skull Candy1.png|20x20px]]
+*[[Nightmare Candy Bag]] [[File:Nightmare Candy Bag.png|20x20px]]
+2024
+*[[Candy Bags]] [[File:Small Candy Bag.png|20x20px]][[File:Big Candy Bag.png|20x20px]]
+*[[Spooky Craft Items]] [[File:Cursed Bone.png|20x20px]][[File:Cursed Energy.png|20x20px]]
+|vel = 30,000-80,000
+|type=Event Mob
+|dmg= 10% HP}}
+
+==Overview==
+===2025===
+'''Watcher''' is a mob of [[Permafrost Purgatory]]. They has 200 hits of HP and spawn every 30s.
+
+When defeated, the player receives 609 (0.001%) experience and 30,000-80,000 vel. It has a 2% chance to drop [[Tombshroud Exile]], [[Yuletide's Malice]], [[Jacko Piercer]] or [[Nightmare Candy Bag]] and a 8% chance to drop [[Nightmarish Eye Candy]] or [[Nightmarish Skull Candy]].
+===2024===
+The '''Watcher''' surrounds [[Terror Incarnate]], the boss of [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. It has 50 hits of HP and spawns with [[Terror Incarnate]] every 25~ seconds.
+
+When defeated, the player receives 50 experience and 100-500 vel. It has a 4% chance to drop [[Cursed Bone]], a 1% chance to drop [[Cursed Energy]] or [[Big Candy Bag]], and a 3% chance to drop [[Small Candy Bag]].
+
+==Trivia== 
+*'''Watcher''' is the second mob not to spawn normally, but summoned by other mob, in this case [[Terror Incarnate]].
+*The '''Watcher''' is the only mob that shared the same name as the existed mob, [[Watcher]], from [[Hypersiddia]].
+*'''Watcher''' has unique feature of being, if you don't kill them fast enough, they'll gradually heal '''Terror Incarnate''', effectively making the fight much longer.
+
+==Skill==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="text-align:center; clear: both; width: 100%;"
+
+! style="text-align:center;" |Skills
+
+! style="text-align:center;" |Description
+
+|-
+
+|<span style="color:#ffca28">Energizing Ray</span>
+
+
+[[File:Watcher Skill.gif|200x200px]]
+
+|
+*<span style="color:#ffca28">Cooldown:</span> 5 seconds
+*<span style="color:#ffca28">Damage:</span> ??
+*<span style="color:#ffca28">Description:</span> ???
+|}
+
+[[Category:Event]]
+[[Category:Spooky Hollow]]
+[[Category:Mob]]
+[[Category:Mobs]]
+[[Category:Event Mob]]
+[[Category:Spooky Hollow 2023]]
+[[Category:Spooky Hollow 2024]]

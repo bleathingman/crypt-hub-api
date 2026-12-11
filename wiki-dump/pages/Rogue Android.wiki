@@ -1,0 +1,37 @@
+{{Mob_infobox
+|name = Rogue Android
+|image = <gallery>
+Rogue Android.png | Render
+Old Saurus Render.png | Model Source
+</gallery>
+|type = Mob
+|found = 
+* [[Hypersiddia]]
+* [[HighwayIntersection]]
+* [[Cybernetic Citadel]]
+* [[Miniboss Arena]]
+|respawn time = 30s
+|hp = 329,500
+|exp = 1,125
+|vel = 100 - 600
+|drops = 
+*[[King's Legacy]] [[File:King's Legacy.png|20x20px]]
+*[[Ionized Phaser]] [[File:Ionized Phaser.png|20x20px]]
+*[[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=|dmg=~2650}}
+
+==Overview==
+The '''Rogue Android''' is a mob found in [[Hypersiddia]]. When defeated, it grants the player with 1,125 [[Experience]] and may drop [[King's Legacy]], [[Ionized Phaser]] or [[Upgrade Crystal|Legendary Upgrade Crystal]].
+
+==Trivia==
+*<b>{{PAGENAME}}</b> is the largest mob in terms of size, being larger than the [[???????]].
+**It is very similar in size and shape to the original model of the '''???????'''.
+*The model's head is taken from an old model for [[Saurus, the All-Seeing|Saurus]] that got scrapped.
+*At one point <b>{{PAGENAME}}</b> accidentally dropped [[Rusty Rapier]], however, this was changed soon after.
+
+[[Category:F11]]
+[[Category:Mobs]]
+[[Category:Hypersiddia]]
+[[Category:HighwayIntersection]]
+[[Category:Cybernetic Citadel]]
+[[Category:Miniboss Arena]]

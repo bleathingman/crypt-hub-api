@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item_infobox
+|name=Forgotten Waters
+|image=<gallery>
+Forgotten Waters.png | Icon
+ForgottenFront.png | In-game (Front)
+ForgottenBack.png | In-game (Back)
+</gallery>
+|type=Armor
+|rarity=Common
+|level=375
+|def=Clean: 302,425
+Max: 423,395
+|abilities=+18% Health Regeneration
++18% Stamina Regeneration
+|obtain=[[Xenoglow]]}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Common}} level 375 Armor, dropped by [[Xenoglow]] in the mini-floor [[Atlantis]]. At base, it provides the player with 302,425 defense, and when upgraded to +10, it provides the player with 423,395 defense. In addition, it grants the user +18% health and stamina regeneration buffs.
+
+The drop rate of this item is '''4% (1/25)'''.
+
+== Trivia ==
+* This armour was added to the game on '''October 20th, 2025'''.
+
+
+[[Category:Common]]
+[[Category:Level 375]]
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Atlantida]]

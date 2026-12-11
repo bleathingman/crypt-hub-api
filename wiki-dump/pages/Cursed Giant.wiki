@@ -1,0 +1,32 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = Cursed_Giant..png
+|found = *[[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow 2024]]
+*[[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow 2023]]
+*[[Haunted Hollows]]
+*[[Mistshroud Glade]]
+|respawn time = 30s
+|hp = 45 Hits
+|exp = *100 (2023)
+*1,444 (0.003%) (2024)
+|drops = *[[Azurite Apparation]] [[File:Azurite Apparation.png|20x20px]]
+*[[Jack'O Platemail]] [[File:Jack'O Platemail.png|20x20px]]
+*[[Candy Bags]] [[File:Small Candy Bag.png|20x20px]][[File:Big Candy Bag.png|20x20px]]
+*[[Spooky Craft Items]] [[File:Cursed Bone.png|20x20px]][[File:Cursed Energy.png|20x20px]]
+|vel = 50-150
+|type=Event Mob
+|dmg=4% HP}}
+
+== Overview ==
+The '''{{PAGENAME}}''' is a mob found in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. It has 45 hits of HP and spawns every 30s.
+
+When defeated, it grants the player 1,444 (0.003%) [[Experience]] and 50-150 vel. It has a 1.5% chance to drop [[Azurite Apparation]] or [[Jack'O Platemail]], a 1.5% chance to drop [[Cursed Bone]], a 1% chance to drop [[Cursed Energy]], a 1% chance to drop [[Big Candy Bag]], and a 3% chance to drop [[Small Candy Bag]].
+
+==Trivia==
+*[[Cursed Giant]] is a recolor of [[Ent]].
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Spooky Hollow]]
+[[Category:Spooky Hollow 2023]]
+[[Category:Spooky Hollow 2024]]

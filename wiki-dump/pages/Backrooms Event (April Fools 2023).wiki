@@ -1,0 +1,42 @@
+{{Location_infobox|name = {{PAGENAME}}
+|image = <gallery>
+Backrooms.png | Floor
+Backrooms_Showcase.png | Showcase
+Mini_Mini_Bosses.png | Mini Mini Bosses
+NextBox.png | Nextboxes
+NextBox2.png | Nextbox 2
+BGMMaster_Mob.png | BGMMaster Mob
+Old_Door.png | Old Door and lever
+</gallery>
+|floor = -1
+|type = Inhabited?
+|inhabitants = 
+*sulierbean3/Atomic
+*BGMMaster
+*YatoFett
+*Vienyx
+*ashahepic
+}}
+==Overview==
+The '''{{PAGENAME}}''' is an area that was used for an April Fools Event in 2023. YatoFett, the Head Contributor of Sword Burst 2, and BGMMaster, Contributor of Sword Burst 2, decided to do a hide and seek tag event. This event was originally disguised as a giveaway, however when players joined they were randomly teleported by YatoFett to the Backrooms Map. Players had to be at least level 150 or above for security reasons to participate in this event. 
+
+The event played out with have 4 seekers which were BGMMaster, YatoFett, Vienyx, and ashahepic, Players had a period of time to hide throughout the floor, after which the seekers and NextBots began to seek the players out. The players during this event had the ability to farm the [[Virhst Woodlands]] through [[Hypersiddia]] bosses and all original mini bosses from these floors, as well as the [[Headless Horseman]]. If a player was hit by any of the seekers, the player would be immediately kicked out and could not rejoin the Backrooms floor. The backrooms floor would have some minor changes before a new one is hosted.
+
+==Trivia==
+
+*The Backrooms floor was originally made around the same time as [[Sleepy Hollow]] by BGMMaster and AtomicStriker.
+**The map was created just for fun, but decided to be randomly used for an April Fools Joke.
+*The Backrooms also had a showcasing of every shop NPC, respawn crystals, portal crystals, and crystal modification pads.
+** On a different wall there was also a Showcase of the old door and lever system that players used to use to go into the boss rooms of dungeons.
+*The Mini Bosses were mini versions of their normal counterparts, as well as using old models if available. 
+**The joke being that they are "mini" bosses.
+*The winner for the 1st backrooms event was Chzoss.
+*The winner for the 2nd backrooms event was Shiba_Inuku.
+*The winner for the 3rd backrooms event was shani776.
+*The winner for the 4th backrooms event was Spookyhunter124.
+*The winner for the 5th backrooms event was Aikux
+[[Category:Event]]
+[[Category:F-1]]
+[[Category:Backrooms]]
+[[Category:Locations]]
+[[Category:Unavailable]]

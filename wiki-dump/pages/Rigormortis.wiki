@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Rigormortis.png | Icon
+Rigor.png | In-game
+</gallery>
+|type = Greatsword
+|obtain = [[Polyserpant]]
+|level = 82
+|rarity = Rare
+|dmg = Clean: 999
+Max: 1,598
+|crit = 18%
+|cost=None|description=Dragon's breath somehow solidified and stuck on a hilt and handguard.}}
+
+== Overview ==
+[[Rigormortis]] is a <span style="color:#117CAE">Rare</span> level 82 greatsword, dropped by the [[Polyserpant]]. It has a 18% critical chance and deals 999 damage. When [[Upgrading|upgraded]] to +15, it does 1,598 damage.
+
+The drop rate for this item is 1.5%.
+<br style="clear:both;" />
+
+== Trivia ==
+* "Rigor mortis" is a medical term used to describe the stiffening of the joints and muscles in a corpse a few hours after death.
+**Translated directly from Latin, it means "stiffness of death."
+*[[Rigormortis]] appears to look like a larger version of [[Divine Inferno]].
+* The pattern on this sword is identical to the one on [[Hellreaver]].
+** The main differences are the blade and guard, and it holds an orange tone than red.
+** The blade also has a similar transparency and glow to [[Lycophyte Claymore]].
+
+[[Category:Drop Item]]
+[[Category:F9]]
+[[Category:Greatsword]]
+[[Category:Rare]]
+[[Category:Va' Rok]]
+[[Category:Weapons]]
+[[Category:Mini-Boss Drop]]
+[[Category:2HSword]]
+[[Category:Items]]

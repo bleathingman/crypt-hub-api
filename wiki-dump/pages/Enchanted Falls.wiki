@@ -1,0 +1,47 @@
+{{ItemID}}
+
+{{Item infobox
+|name =Enchanted Falls
+| image = <gallery>
+Enchanted Falls.png | Icon
+Screenshot 2026-01-31 231505.png | In-game
+Screen Recording 2026-01-31 231923.gif | Aura Effect
+New Abyssal Falls In-Game.png | In-game (Old)
+New Abyssal Falls Aura In-game.gif | Aura Effect (Old)
+Abyssal Falls.png | Icon (Oldest)
+Abyssal Falls In-game.png | In-game (Oldest)
+Abyssal Falls Aura GIF.gif | Aura Effect (Oldest)
+</gallery>
+| type = Scythe
+| level = 450
+| rarity = Tribute
+| crit = 35%
+| dmg = 90,000
+| obtain = [[Rekindled Unborn]]
+| abilities =
+*  60% Health Regeneration
+*  60% Stamina Regeneration
+| description =}}
+==Overview==
+<b>Enchanted Falls</b> is a level 450 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Scythe dropped by [[Rekindled Unborn]] in [[Undershroud]]. It has a 35% critical chance and does 90,000 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +60% health and stamina regeneration buff, as well as a [[Cosmetic Tags|Cosmetic Tag]].
+
+The drop rate for this weapon is '''0.002% (1/50,000)'''.
+
+==Trivia==
+*This weapon is a recolored [[Glacier Falls]].
+*This weapon was originally named "'''Abyssal Falls'''" but was later renamed to "'''Enchanted Falls'''" on '''February 26th, 2025'''.
+*This weapon was changed to level 415 on the 10th of October, 2025.
+*This weapon was changed to level 450 on the 25th of October, 2025.
+
+[[Category:Tribute]]
+[[Category:Items]]
+[[Category:Scythe]]
+[[Category:2HSword]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Helmfirth]]
+[[Category:F6]]
+[[Category:Level 415]]

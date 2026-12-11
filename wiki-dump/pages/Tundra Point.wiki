@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name=Tundra Point
+|image=<gallery>
+Tundra Point.webp | Icon
+Tundra Point in-game.png | In-game
+Tundra point effect.gif | Effect
+</gallery>
+|type=Limited Frozen Wonders Collection (Longsword)
+|rarity=Tribute
+|level=440
+|dmg=Clean: 39,000
+Max: 78,000
+|crit=52%
+|cost=[[File:ShopVelIcon.png|20px]] 750,000,000
+|obtain=[[Helmfirth Exclusive Shop]]
+|abilities=+40% Health Regeneration
++40% Stamina Regeneration}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Tribute}} level 440 Longsword, purchasable for 750,000,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 52% critical chance and does 39,000 damage. When [[Upgrading|upgraded]] to +20, it does 78,000 damage. In addition, it grants the user a +40% health regeneration buff and a +40% stamina regeneration buff.
+
+== Trivia ==
+* This weapon was added to the game on '''March 8th, 2026'''.
+* This weapon has a built-in aura. <small>(See effect for details)</small>
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Longsword]]
+[[Category:Level 440]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

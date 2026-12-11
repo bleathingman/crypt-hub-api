@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Positive Shield.png | Icon
+Positiveshieldingame.png | In-Game
+</gallery>
+|type = Accessory (Shield)
+|rarity = Burst
+|level = 250
+|def = 25,537
+|obtain = [[Crystal Forge]]
+|abilities = *+20% Stamina Regeneration
+*+15% Health Regeneration
+|desc=|description=.|cost=None}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a level 250 <span style="color:#340001">Burst</span> Accessory, crafted in the [[Crystal Forge]]. It has 25,537 defense and grants a +20% stamina and 15% health regeneration buff.
+
+To craft, it requires 675 Thousand [[Vel]] as well as the following items: 
+*Three [[Upgrade Crystal|Burst Upgrade Crystals]]. {{ItemIcon|Burst Upgrade Crystal}}
+*One [[Demon Shield]]. {{ItemIcon|Demon Shield}}
+*One [[Ruby Bulwark]]. {{ItemIcon|Ruby Bulwark}}
+*One [[Boomshock Shield]]. {{ItemIcon|Boomshock Shield}}
+*One [[Nightplate Shield]]. {{ItemIcon|Nightplate Shield}}
+
+==Trivia==
+*Interestingly, the name of this shield contradicts [[Negative Suit]].
+**
+*For a very brief moment upon release, this item was tradable.
+**It was made untradable the day after.
+
+
+[[Category:Shield]]
+[[Category:Burst]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Crystal Forge]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Level 250]]
+[[Category:Untradable]]

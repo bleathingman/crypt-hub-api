@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Crecent Silver.png | Icon
+Crecent Silver in-game.png | In-game
+CGIF.gif | Aura Effect
+Crecent Silver trail.gif | Trail
+Broken Crecent.png | Broken
+</gallery>
+| type = Limited Rapier
+| level = 405
+| rarity = Tribute
+| crit = 40%
+| dmg = Clean: 32,000
+Max: 64,000
+| obtain = [[Helmfirth Exclusive Shop]]
+| abilities =
+*+50% Stamina Regeneration
+*+50% Health Regeneration
+| description =|cost=[[File:ShopVelIcon.png|20px]] 500,000,000}}
+
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 405 Rapier, purchasable for 500,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]]. It has a 40% critical chance and deals 32,000 damage. When [[Upgrading|upgraded]] to +20, it deals 64,000 damage. In addition, it grants the user a +50% health regeneration buff and a +50% stamina regeneration buff.
+
+==Trivia ==
+
+* This weapon was added to the [[Helmfirth Exclusive Shop]] on '''May 31st, 2025.'''
+* This weapon has an built-in aura and custom swing trail. <small>(See effect/trail for details)</small>
+* This weapon's visual was bugged upon release. This was rectified less than 20 minutes afterwards. <small>(See broken for details)</small>
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Rapier]]
+[[Category:Level 400]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

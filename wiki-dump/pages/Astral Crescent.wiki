@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Astral Crescent.png | Icon
+AstralCrescentScythe.png | In-game (Current Animation)
+AstralCrescent.png | In-game (Old)
+Astral Crescent Draw.png | Drawing (Original)
+</gallery>
+|type= Limited HSR Scythe
+|rarity=Tribute
+|level=400
+|dmg=Clean: 30,000
+Max: 60,000
+|crit=40%
+|abilities=*+50% Health Regeneration
+*+50% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 215,000,000
+|obtain=[[Helmfirth Exclusive Shop]]|description=TBA}}
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 400 Scythe, purchasable for 215,000,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a 40% critical chance and does 30,000 damage. When [[Upgrading|upgraded]] to +20, it does 60,000 damage. In addition, it grants the user a +50% health regeneration buff and +50% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''March 26th, 2025'''.
+*The textures of this scythe were digitally drawn.
+
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/MiHoYo HoYoverse]|source=[https://honkai-star-rail.fandom.com/wiki/Castorice Original Design]|desc=The Castorice Scythe was created by HoYoverse for its design in Honkai: Star Rail, with HoYoverse also responsible for the visual adaptation for the game.|img=[[File:Original design 39.webp|200x200px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Scythe]]
+[[Category:2HSword]]
+[[Category:Level 400]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

@@ -1,0 +1,62 @@
+{{BodyA}}
+[[File:RadiantResonanceChest.webp|center|thumb]]
+
+{| class="fandom-table" style="text-align:center; width:100%;"
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Luminous Sparkle
+| icon = Luminous Sparkle.png
+| image1 = Screenshot 2025-03-26 190930.png
+| image2 = Ezgif.com-video-to-gif-converter (14).gif
+}}
+|-
+{{Aura Gallery
+| title = Rose Essence Heart
+| icon = Rose Essence Heart.png
+| image1 = Screenshot 2025-03-26 190808.png
+| image2 = Ezgif.com-video-to-gif-converter (15).gif
+}}
+|-
+{{Aura Gallery
+| title = Azure Halo
+| icon = Azure Halo.png
+| image1 = Screenshot 2025-03-26 190919.png
+| image2 = Ezgif.com-video-to-gif-converter (16).gif
+}}
+|-
+{{Aura Gallery
+| title = Crimson Rupture
+| icon = Crimson Rupture.png
+| image1 = Screenshot 2025-03-26 190834.png
+| image2 = Ezgif.com-video-to-gif-converter (17).gif
+}}
+|-
+{{Aura Gallery
+| title = Ethereal Love Bloom
+| icon = Ethereal Love Blossom.png
+| image1 = Screenshot 2025-03-26 190747.png
+| image2 = Ezgif.com-video-to-gif-converter (18).gif
+}}
+|-
+{{Aura Gallery
+| title = Shadowed Reverence
+| icon = Shadowed Reverence.png
+| image1 = Screenshot 2025-03-26 190700.png
+| image2 = Ezgif.com-video-to-gif-converter (19).gif
+}}
+|}
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

@@ -1,0 +1,46 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Night's Nexus.png | Icon
+Night's Nexus In-Game.png | In-Game
+Nnaura.gif | Aura Effect
+</gallery>
+|type=Berserk <small>(Limited Greatsword)</small>
+|rarity=Tribute
+|level=400
+|dmg=Clean: 27,000
+Max: 54,000|crit=37%|abilities=*+48% Health Regeneration
+*+48% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 130,000,000
+|obtain=[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 400 Greatsword, purchasable for 130,000,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 37% critical chance and does 27,000 damage. When [[Upgrading|upgraded]] to +20, it does 54,000 damage. In addition, it grants the user a +48% health regeneration buff and +48% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''August 3rd, 2024'''.
+*This weapon is based on Guts' sword '''Dragon Slayer''', although the model of this sword's lower part is more opened than original. It also has some drawn signs/engravings on it just above the handle.
+*This sword has a '''built-in aura''', though it's rather subtle ('''see GIF above''').
+*The damage of this greatsword is a bit of a letdown in comparison to the other level 400 [[Tributes]] that released from the [[Helmfirth Exclusive Shop]], though it makes up for it with its range, critical hit rate, and regenerative abilities.
+**This weapon only does 2,000 more damage than a fully upgraded [[Sakura Paradise]] when fully upgraded.
+**The range of this greatsword is comparable to that of [[Opposer]], if not slightly shorter.
+**This weapon pairs exceptionally well with the [[Animation Packs|Berserker Animation Pack]], giving it more range.
+
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/Kentaro_Miura Kentaro Miura]|source=[https://en.wikipedia.org/wiki/Berserk_(manga) Original Design]|desc=This weapon is based on Guts's sword Dragon Slayer.|img=[[File:14 Weapon based on.png|240x120px|right]]}}
+
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Level 400]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

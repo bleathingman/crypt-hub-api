@@ -1,0 +1,34 @@
+{{Contributor item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+D0nut.png | Icon
+D0nut in-game.png | In-game
+</gallery>
+|type=Disc <small>(Longsword)</small>
+|rarity=Tribute
+|level=1
+|dmg=69,420
+|crit=69%
+|obtain=[[]]
+|abilities=+69% Health and Stamina Regeneration
+}}
+==Overview==
+<b>{{PAGENAME}}</b> is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 1 Disc. This weapon can not be dropped as it is a [[Contributors Weapons|Contributor Weapon]] made for [https://https://www.roblox.com/users/33903799/profile D0nutCrazy]. It has a 69% critical chance and does 69,420 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +69% health and stamina regeneration buff.
+
+This weapon was created for [https://https://www.roblox.com/users/33903799/profile D0nutCrazy]'s contributions to the Swordburst 2 game.
+==Trivia==
+
+[[Category:Longsword]]
+[[Category:Contibutor]]
+[[Category:Tributes]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Unobtainable]]
+[[Category:1HSword]]
+[[Category:Contributor Weapon]]
+[[Category:Items]]
+[[Category:Tribute]]

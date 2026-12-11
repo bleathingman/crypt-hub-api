@@ -1,0 +1,51 @@
+{{ItemID}}
+{{Unobtainable|desc=This item can no longer be obtained through regular farming methods or trading; it is only available by crafting [[The Final Gift]].}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Final Star.png | Icon
+Final Star In-game.png | In-game
+Final Star Aura Effect.gif | Trail Effect
+The Final Gift Opening GIF.gif | Gift Opening
+Final star render.png | Render
+ProtoExcalibur.webp | Fate
+</gallery>
+| type = Longsword
+| level = 350
+| rarity = Tribute
+| crit = 25%
+| dmg = Damage based on level.<br>+150 per level
+| obtain = [[Gift System|The Final Gift]]
+| abilities =
+*15% Health Regeneration
+*15% Stamina Regeneration
+| cost = Tradeable
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 350 Longsword, obtained from [[Gift System|The Final Gift]], together with the Present Overlord tag and [[Final Spectrum]]. '''Final Star''' has a 25% critical chance. It is not upgradable. In addition, it grants the user a +15% health regeneration and +15% stamina regeneration buff.
+
+==Trivia==
+*'''Final Star''' is designed by [https://www.roblox.com/users/1160276426/profile Endless_Eternal (Kakurikun)], marking it as his last contribution to the game.
+*Originally, '''Final Star''' dealt 50,000 damage, but because the [[Gift System|Gift of Puzzles]] was delayed and removed from the recipe for [[Gift System|The Final Gift]], the damage was nerfed to 46,000.<small> (In level 400)</small>
+**Although this statement is contradicted after they buffed it to be 64,000 and 25% crit from 12% on '''December 3rd, 2024''', which also got the regeneration buffed from only 4% health regeneration to both 15% health/stamina regeneration.
+*For some reason, speed glitch does not work with this weapon.
+**It is speculated to be due to the swords being heavily unoptimized and lag players.
+*There was a bug where this sword dealt 7,360,000 damage upon it's first buff but was fixed immediately after.
+*'''Final Star''' bears a lot of resemblance to [https://typemoon.fandom.com/wiki/Excalibur_Proto Excalibur Proto], a weapon wielded by King Arthur from the [https://typemoon.fandom.com/wiki/Fate_series Fate] series, most notably [https://typemoon.fandom.com/wiki/Fate/Prototype?so=search Fate/Prototype].
+*The outline of the sword changes color at the same time as the 5 crystals light up with their color.
+* This weapon was finally made tradeable on '''January 7th, 2026 '''
+* You will not lose the '''Present Overlord''' tag if you trade away / recieve this weapon.
+**This is because you received the tag for opening the gift, not for owning the weapon.
+*This weapon's level requirement was changed from level 1 to level 350 on '''January 28th, 2026'''
+
+[[Category:1HSword]]
+[[Category:Longsword]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Event]]
+[[Category:Tributes]]
+[[Category:Untradable]]
+[[Category:Damage Scaling]]

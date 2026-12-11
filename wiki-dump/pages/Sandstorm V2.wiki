@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Sandstorm V2.png | Icon
+Sandstorm V2 Zerphs.png | In-game
+</gallery>
+|type=SBO (Limited Spear)
+|rarity=Rare
+|level=100
+|dmg=Clean: 1,200
+Max: 1,920
+|crit=5%
+|abilities=*+4% Health Regeneration
+*+4% Stamina Regeneration
+|cost= [[File:ShopVelIcon.png|20px]] 1,000,000
+|obtain=[[Arcadia Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 100 Spear, purchasable for 1,000,000 Vel from the [[Arcadia Exclusive Shop]] in [[Arcadia]]. It has a 5% critical chance and does 1,200 damage. When [[Upgrading|upgraded]] to +15, it does 1,920 damage. In addition, it grants the user a +4% health regeneration buff and +4% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Arcadia Exclusive Shop]] on '''August 17th, 2024'''.
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Rare]]
+[[Category:Longsword]]
+[[Category:Spear]]
+[[Category:Level 40]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

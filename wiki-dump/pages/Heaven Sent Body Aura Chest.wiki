@@ -1,0 +1,62 @@
+{{BodyA}}
+[[File:Heaven Sent BodyAura.png|center|thumb]]
+==Aura List==
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Sky Angel Body Aura
+| icon = BlueBAyes.png
+| image1 = Coollookingbluewing.png
+| image2 = "???".png
+}}
+|-
+{{Aura Gallery
+| title = Dawn Angel Body Aura
+| icon = DawnBA.png
+| image1 = Idkwhatcolorthisiswing.png
+| image2 = "???".png
+}}
+|-
+{{Aura Gallery
+| title = Fallen Angel Body Aura
+| icon = FallenBA.png
+| image1 = Blackandwhitewing.png
+| image2 = "???".png
+}}
+|-
+{{Aura Gallery
+| title = Earthen Body Aura
+| icon = EarthenBA.png
+| image1 = Yellowwing.png
+| image2 = "???".png
+}}
+|-
+{{Aura Gallery
+| title = Corrupted Angel Body Aura
+| icon = CorruptedAngelBA.png
+| image1 = Redwing.png
+| image2 = "???".png
+}}
+|-
+{{Aura Gallery
+| title = Angel Body Aura
+| icon = AngelBodyAura.png
+| image1 = Bluewing.png
+| image2 = "???".png
+}}
+|}
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

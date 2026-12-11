@@ -1,0 +1,24 @@
+{{Unavailable|type=mob}}
+{{Mob_infobox
+|name = OG Za, the Eldest
+|image = OG Za, the Eldest.png
+|type = Event Mob
+|found = *[[Hypersiddia]]
+|hp = 175 Hits
+|dmg= 15,000
+|drops = [[Gift System|Gift of OG]] [[File:Gift of OG.png|20x20px]]
+|vel = 500-1,250
+|exp = 5% <small>'''(Exp of Player's lvl).'''</small>
+}}
+
+==Overview==
+'''OG Za, the Eldest''' was a mob found in [[Hypersiddia]], during the 2023 Winter Event. When defeated, the player will obtain 500 to 1,250 [[Vel]]. They had a 0.1% chance to drop [[Gift System|Gift of OG]].
+
+==Trivia==
+* For some reason this is the only event mob that does normal damage, instead of percentage damage.
+* Both [[Cybold]], '''OG Za, the Eldest''' and [[OG Duality Reaper]] are the first mobs to drop percentage experience.
+** Despite being listed as 0.05%, the experience dropped is actually 5% of the player's level.
+
+[[Category:Event]]
+[[Category:Mob]]
+[[Category:Event Mob]]

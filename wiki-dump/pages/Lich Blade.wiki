@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item_infobox|name = Lich Blade
+|image =
+<gallery>
+Lich Blade.png | Icon
+Lichblade160.png | In-game
+lichblade160f11.png | In-game (F11)
+</gallery>
+|type = Katana|rarity = Rare|level = 135
+|dmg = Clean: 1,823
+Max: 2,916
+|abilities =
+* +2% Health Regeneration
+* +2% Stamina Regeneration
+|crit = 15%
+|obtain = [[Armageddon Eagle]]
+|description=A long katana with a black edge, savage, neon-purple, sharklike teeth on the inside of the blade, a thin black handguard and a small lilac pommel.}}
+
+==Overview==
+'''Lich Blade''' is a <span style="color:#117CAE">Rare</span> level 135 katana dropped by [[Armageddon Eagle|Armageddon Eagles]] in [[Hypersiddia]]. It has a 15% critical chance and does 1,823 base damage. When [[Upgrading|upgraded]] to +15, it does 2,916 damage. In addition, it grants the user a +2% health and stamina regeneration buff.
+
+The drop rate for this item is 1%.
+
+==Trivia== 
+*'''Lich Blade''' looks somewhat similar to a row of shark's teeth.
+* '''Lich Blade''' was previously fairly long, being only slightly shorter than [[Oblivion]] and [[Kusanagi]]. Its range was nerfed, however, in the '''v160''' update on the 31st January, 2022.
+* '''Lich Blade''' has a mild resemblance [[Orenmir]] in general shape, though larger.
+
+[[Category:Katana]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Rare]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Level 135]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]

@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Hell Curve.png | Icon
+hellcurvescythe.png | In-game (Current Animation)
+HellCurveIngameIcon.png | In-game (Old)
+</gallery>
+| type = Scythe
+| level = 210
+| rarity = Uncommon
+| crit = 18%
+| dmg = Clean: 3,989
+Max: 5,584
+| obtain = [[Crystal Lizard]]
+| description =???
+|cost=None|abilities=* +5% Health Regeneration
+* +4% Stamina Regeneration}}
+== Overview==
+'''{{PAGENAME}}''' is an <span style="color:#2BAA44">Uncommon</span> level 210 scythe, dropped by [[Crystal Lizard|Crystal Lizards]] in [[Sector-235]]. It has a 18% critical chance and does 3,989 damage. When [[Upgrading|upgraded]] to +10, it does 5,584 damage. In addition, it grants the user a +5% health regeneration and +4% stamina buff.
+
+The drop rate for this item is 2%.
+
+==Trivia==
+
+[[Category:Scythe]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Level 210]]
+[[Category:Uncommon]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:2HSword]]
+[[Category:Items]]
+[[Category:Weapons]]

@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Midnight's Venom.png| Icon
+Midnight's Venom IG.png | In-game
+</gallery>
+|type=Limited Longsword
+|rarity=Rare
+|level=190
+|dmg=Clean: 3,250
+Max: 5,200
+|crit=4%
+|abilities=*+4% Health Regeneration
+*+4% Stamina Regenaration
+|cost=[[File:ShopVelIcon.png|20px]] 8,000,000
+|obtain=[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 190 Limited Longsword, purchasable for 8,000,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a 4% critical chance and does 3,250 damage. When [[Upgrading|upgraded]] to +15, it does 5,200 damage. In addition, it grants the user a +4% health regeneration buff and a +4 stamina regeneration buff.
+
+==Trivia==
+
+*Due to a mistake in the names prior to the update, this longsword was called "Blade of Hallowing Night" before being fixed later to be called "Midnight's Venom"  
+**Due to a mistake in the pricing prior to the update, this longsword was 5,000,000 vel, later to be fixed and made 8,000,000
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''October 10th, 2024'''.
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Rare]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 190]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]
+[[Category:Longsword]]
+[[Category:1HSword]]

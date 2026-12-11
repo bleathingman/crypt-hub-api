@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Velvet Cloak.png | Icon
+Unknown (8).png | In-game
+</gallery>
+|type = Accessory (Cape)
+|rarity = Rare
+|level = 1
+|abilities =
+* +12% Health Regeneration
+* +3% Stamina Regeneration
+|description = A light red cloak with an exquisite yellow feather, tucked within the cloak.
+|obtain = [[Burst Store]]
+|cost = 350 [[File:RobuxIcon.png|15px]]
+}}
+
+==Overview==
+<b>Velvet Cloak</b> is a <span style="color:#117CAE">Rare</span> level 1 accessory, purchasable for 350R$ in the [[Burst Store]]. It grants the user +12% health regeneration and +3% stamina regeneration.
+
+== Trivia ==
+* Part of '''Velvet Cloak''' resembles Asuna's cloak from the anime series SAO. However, the hood doesn't wrap around the player's head.
+* This accessory is much like [[Festive Cape]] in both shape and color. Differences consist of stat boosts, which is the reason players consider this accessory a vanity item.
+** When this accessory first released, players did not recognize the difference between '''Velvet Cloak''' and '''Festive Cape''', and '''Velvet Cloak''' had a feather aside of the cape.
+*Since '''v170''', '''Velvet Cloak''' and [[Priest Cloak]] seem to be opposites, having opposing colors and regenerative boosts.
+[[Category:Accessory]]
+[[Category:Rare]]
+[[Category:Burst Store]]
+[[Category:Robux]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Level 1]]
+[[Category:Health]]
+[[Category:Items]]

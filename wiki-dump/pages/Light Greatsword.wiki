@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|type = Greatsword
+|obtain = [[Frenzy Boar]]
+|level = 3
+|rarity = Common
+|crit = 18%
+|dmg = Clean: 8
+Max: 11
+|cost = N/A
+|description = A double-edged, steel greatsword with a bright, white blade and light, cream-colored guard and hilt.
+|image = <gallery>
+Light Greatsword.png | Icon
+Steel Greatsword in-game.png | In-game
+SBO GuardianBlade.jpg | SBO
+</gallery>
+}}
+== Overview ==
+'''Light Greatsword''' is a <span style="color:#AEAEAE">Common</span> level 3 greatsword that can be dropped by [[Frenzy Boar|Frenzy Boars]] in [[Virhst Woodlands]]. It has an 18% critical chance and deals 8 damage. When [[Upgrading|upgraded]] to +10, it does 11 damage.
+
+== Trivia ==
+*'''Light Greatsword''' is one of the many weapons returning from the first game. In ''Swordburst Online,'' it was called ''Guardian Blade'' and could be bought from the Intermediate Shop.
+*This sword was originally called ''''Steel Greatsword'''', meaning it was easily confused for a starter weapon as they are all steel weapons. The [[Steel Greatsword]] was originally called 'Iron Greatsword'.
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:F1]]
+[[Category:Greatsword]]
+[[Category:Novice Shop]]
+[[Category:Shop Item]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:2HSword]]
+[[Category:Level 3]]

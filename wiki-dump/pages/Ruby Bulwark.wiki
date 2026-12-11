@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Ruby Bulwark.png | Icon
+Rubybalwarkingame.png | In-game
+</gallery>
+|type = Accessory (Shield)
+|rarity = Rare
+|level = 135
+|def = 5,665
+|obtain = [[Da, the Demeanor]]
+|abilities=
+* +5% Health Regeneration
+* -3% Stamina Regeneration
+|desc=}}
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 135 accessory, dropped by [[Da, the Demeanor]] in [[Hypersiddia]]. It has 5,665 defense and grants a +5% health regeneration buff, though it inflicts a -3% stamina regeneration debuff.
+
+This is used in crafting [[Positive Shield]] and [[Apotheosis]]. {{ItemIcon|Apotheosis}}
+
+The drop rate for this item is 1.5%.
+
+== Trivia ==
+* It appears to be the shield '''Da, the Demeanor''' uses as a weapon.
+* This is the first shield to not have “shield” in its name, before [[Liberator's Vengeance]].
+**Although this shield drops in a later floor, it was added before '''Liberator's Vengeance'''.
+*This is the second shield to drop from a miniboss, after the [[Holy Knight Shield]].
+[[Category:Shields]]
+[[Category:Rare]]
+[[Category:Drop Item]]
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Hypersiddia]]
+[[Category:F11]]
+[[Category:Mini-Boss Drop]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Level 135]]
+[[Category:Health]]
+[[Category:Debuff]]

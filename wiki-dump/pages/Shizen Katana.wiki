@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Shizen Katana.png | Icon
+Shizen Katana In-game.png | In-game
+</gallery>
+|type = [[:Category: Katana|Katana]]
+|obtain = [[Hermit Crab]]
+|level = 3
+|rarity = Common
+|crit = 15%
+|dmg = Clean: 8
+Max: 11
+|description = A natural katana created from wood and woven grass. 
+|cost=None}}
+
+== Overview ==
+'''Shizen Katana''' is an <span style="color:#AEAEAE">Common</span> level 3 katana, dropped from[[Hermit Crab|&nbsp;Hermit Crabs]] in the [[Virhst Woodlands]]. It has a 15% critical chance and deals 8 damage. When [[Upgrading|upgraded]] to +10, it does 11 damage.
+
+The drop rate for this item is 4%.
+
+== Trivia ==
+* "Shizen"(自然) in Japanese means nature, which explains why the katana has a grassy green color scheme.
+*'''Shizen Katana''' is very similar to [[Blade of Grass]].
+[[Category:Drop Item]]
+[[Category:F1]]
+[[Category:Katana]]
+[[Category:Level 3]]
+[[Category:Common]]
+[[Category:Virhst Woodlands]]
+[[Category:Weapons]]

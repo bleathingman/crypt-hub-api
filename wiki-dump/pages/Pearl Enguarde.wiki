@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Pearl Enguarde.png| Icon
+pealen.png| In-game
+</gallery>
+|obtain = [[Intermediate Shop]] <small>(formerly)</small>
+[[Pearl Keeper]]
+|level= 18
+|rarity = Common
+|type= [[:Category:Rapier|Rapier]]
+|crit = 11%
+|dmg = Clean: 57
+Max: 79
+|cost = N/A
+|description= A Rapier with a very dark yellow toned handle, the blade near the top is yellow and the base of the Rapier has a yellow lightning effect.
+}}
+
+== Overview ==
+'''Pearl Enguarde''' is a <span style="color:#AEAEAE">Common</span> level 18 rapier, dropped from [[Pearl Keeper]] in [[Redveil Grove]]. It has an 11% critical chance and does 57 damage. When [[Upgrading|upgraded]] to +10, it does 79 damage. 
+
+The drop rate for this item is 4%. 
+
+== Trivia ==
+* '''Pearl Enguarde '''is commonly mistaken for the Eclipse.
+* It was originally 700 vel for a few days after Floor 2 was released, however, this turned out to be a bug.
+* The Rapier is also an exact model for [[Crimson Rapier]].
+*This sword used to be bought in '''Intermediate Shop''' for 2,000 vel in [[Arcadia]].
+[[Category:Rapier]]
+[[Category:Common]]
+[[Category:Weapons]]
+[[Category:Level 18]]
+[[Category:Shop Item]]
+[[Category:Arcadia]]
+[[Category:Intermediate Shop]]
+[[Category:F1]]
+[[Category:Items]]

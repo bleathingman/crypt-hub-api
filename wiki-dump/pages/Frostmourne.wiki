@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Frostmourne.png | Icon
+frostmourn.png | In-game
+</gallery>
+|type=Limited Greatsword
+|rarity=Rare
+|level=80
+|dmg=Clean: 1,115
+Max: 1,784
+|crit=8%
+|abilities=*+8% Health Regeneration
+*+8% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 110,000
+|obtain=[[Arcadia Exclusive Shop]]|description=Whomsoever takes up this blade shall wield power eternal. Just as the blade rends flesh, so must power scar the spirit.}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 80 Greatsword, purchasable for 110,000 Vel from the [[Arcadia Exclusive Shop]] in [[Arcadia]]. It has a 8% critical chance and does 1,115 damage. When [[Upgrading|upgraded]] to +15, it does 1,784 damage. In addition, it grants the user a +8% health regeneration buff and +8% stamina regeneration buff.
+<br style="clear:both;" />
+
+==Trivia==
+*This item was added to the [[Arcadia Exclusive Shop]] on '''September 7th, 2024'''.
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Uncommon]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Level 80]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

@@ -1,0 +1,25 @@
+{{ItemID}}
+{{Item infobox|name=Scarlet Mirage|image=<gallery>
+Scarlet Mirage.png| Icon
+ScarletMirage.webp| In-game
+</gallery>|type=Limited Rapier|rarity=Uncommon|level=275|dmg=Clean: 5,800
+Max: 8,120|crit=20%|abilities=*+22% Health Regeneration
+*+22% Stamina Regeneration|obtain=[[Rekindled Unborn]]}}
+== Overview ==
+'''Scarlet Mirage''' is a <span style="color:#2BAA44">Uncommon</span> level 275 Rapier dropped by [[Rekindled Unborn]] in [[Undershroud]] 
+It has a 20% Crit chance and does 5800 base damage, when +10 it does 8,120 damage,
+In addition, it grants the user a 22% health and stamina regeneration buff.
+
+The drop rate for this item is 0.125%.
+== Trivia ==
+
+[[Category:Level 275]]
+[[Category:Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Rapier]]
+[[Category:Uncommon]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]
+[[Category:Weapons]]

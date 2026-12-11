@@ -1,0 +1,52 @@
+{{ItemID}}
+{{Item infobox
+|name = Retribution
+| image = <gallery>
+Retribution.png | Icon
+Retribution In-game.png | In-game
+</gallery>
+| type = Longsword
+| level = 100
+| rarity = Legendary
+| crit = 12%
+| dmg = Clean: 1,301
+Max: 2,602
+| obtain = [[Grim the Overseer]]
+| abilities =
+* +2% Health Regeneration
+* +3% Stamina Regeneration
+| description = A blue and black sword with a small circle patterning on the hilt and grip of the weapon. A miniscule hole can be seen just above the hilt, directly underneath the blade. 
+|cost=}}
+
+== Overview ==
+
+<b>{{PAGENAME}}</b> is a legendary level 100 <span style="color:#970DAA">Legendary</span> longsword, dropped from [[Grim the Overseer]] in [[Transylvania]]. It has a 12% critical chance and does 1,301 damage. When [[Upgrading|upgraded]] to +20, it does 2,602 damage. In addition, it grants the user +2% health regeneration buff and a 3% stamina regeneration buff.
+
+This is used in crafting [[Void Collider]]. [[File:Void Collider.png|25x25px]]
+
+The drop rate for this item is 0.25%.
+
+== Trivia ==
+* Upon release, this sword only dealt 1022 damage, 2044 when maxed and lacked any regenerative buffs. This was fixed shortly after '''Floor 10'''<nowiki/>'s addition.
+*Since of '''July 4th, 2020''' from [[Hypersiddia|Hypersiddia's]] release, '''Retribution's''' health and stamina regeneration have been nerfed to 2% instead of 3%. This also goes for [[Kusanagi]], [[Destiny's Song]], and [[Soulrender]] (prior of Christmas 2021)
+** This is similar to the <span style="color:#970DAA">Legendary</span> weapons of [[Va' Rok]] during '''Floor 10''' and its release.
+* <b>Retribution</b> has an appearance with both light-toned and dark-toned colors, making it suitable to be used with both bright and dark-toned auras.
+* This weapon has a similar color scheme as the [[Azurite Longsword]].
+* This sword is often referred to as just 'Retri'. as a shorthand.
+*The silhouette of the gap in '''Retribution'''<nowiki/>'s blade can be seen in the model of [[Void Collider]].
+*Judging by its appearance, '''Retribution''' seems to be a weaker version of [[Seraphic Gaze]].
+
+[[Category:F10]]
+[[Category:Drop Item]]
+[[Category:Legendary]]
+[[Category:Level 100]]
+[[Category:Longsword]]
+[[Category:Regeneration]]
+[[Category:Transylvania]]
+[[Category:Weapons]]
+[[Category:Boss Drop]]
+[[Category:Stamina]]
+[[Category:1HSword]]
+[[Category:Health]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]

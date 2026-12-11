@@ -1,0 +1,42 @@
+{{Mob infobox
+| image = Polyserp.png
+| found = *[[Va' Rok]]
+*[[Mount Braith]]
+| hp = 400,000
+| dmg = 1,000
+|respawn time = 45s
+| exp = 893
+|drops =
+* [[Rigormortis]] [[File:Rigormortis.png|20x20px]]
+* [[Ravenmourne]] [[File:Ravenmourne.png|20x20px]]
+* [[Magma Infuser]] [[File:Magma Infuser.png|20x20px]]
+* [[Fire Seeker Shield]] [[File:Fire Seeker Shield.png|20x20px]]
+| vel = 150 - 450
+| description = A burgundy two-headed dinosaur with the heads of a serpent. The bottom of its neck and its belly is a slate-gray color.
+|type=Mini-boss}}
+
+==Overview: ==
+The <b>{{PAGENAME}}</b> is one of the two mini-bosses of [[Va' Rok]]. It has a 1.5% chance to drop , [[Rigormortis]], [[Ravenmourne]] and has a 0.125% chance to drop [[Magma Infuser]] or [[Fire Seeker Shield]]. This mini-boss spawns every 45 seconds.
+
+[https://www.youtube.com/watch?v=_hKQPu68NnA Polyserpant location]
+
+==Strategy:==
+Lure the '''Polyserpant''' outside of the arena and it may get stuck on a ledge when it tries to go back in. Then you may attack while taking little or no damage.
+
+Another strategy is to lure it behind the structure where it spawns and jump onto the first small rock there. This is very effective as the '''Polyserpant''' can't hit you while you attack it.
+
+== Trivia:== 
+*Due to the lack of rewards this mob offers, the [[Gargoyle Reaper]] is much more popular to fight.
+*Glitching into the floor is common when fighting this mob as its heads can fling players into the ground.
+*This mob is a mix of dinosaur and snake.
+*Starting from '''February 15th, 2023''', '''Fire Seeker Shield''' is no longer a drop from [[Mortis the Flaming Sear]], it is now dropped by '''Polyserpant'''.
+*As of '''Version 179''', this miniboss received a cap limited to a maximum of 28,000 damage per hit.
+*This is the only mini boss that has a shield for its sole legendary item drop.
+**It was given the shield due to it being an unpopular mini-boss to farm and It only had 2 rare drops.
+**This is no longer the case as of update '''September 19th, 2023''', another legendary item has been added to '''Polyserpant's''' drop table.
+
+[[Category:Mini-Boss]]
+[[Category:Mobs]]
+[[Category:F9]]
+[[Category:Va' Rok]]
+[[Category:Reptile]]

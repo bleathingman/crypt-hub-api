@@ -1,0 +1,63 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}[[File:ChaoticConvergenceChest.png|center|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Gusting Wind
+| icon = Gusting WInd.png
+| image1 = Gusting Wind In Game.png
+| image2 = Gusting Wind GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Chromatic Dust
+| icon = Chromatic Dust.png
+| image1 = Chromatic Dust In Game.png
+| image2 = Chromatic Dust GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Reality Shatter
+| icon = Reality Shatter.png
+| image1 = Reality Shatter In Game.png
+| image2 = Reality Shatter GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Singularity Point
+| icon = Singularity Point.png
+| image1 = Singularity Point In Game.png
+| image2 = Singularity Point GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Equality
+| icon = Equality.png
+| image1 = Equality In Game.png
+| image2 = Equality GIF1.gif
+}}
+|-
+{{Aura Gallery
+| title = Violet Nebula
+| icon = Violet Nebula.png
+| image1 = Violet Nebula In Game.png
+| image2 = Violet Nebula GIF.gif
+}}
+|}
+
+== Trivia ==
+
+*
+[[Category:Aura]]
+[[Category:Chest]]
+[[Category:Robux]]
+[[Category:Burst Store]]
+[[Category:Accessory]]
+[[Category:Accessories]]
+[[Category:Items]]
+[[Category:Common]]
+[[Category:Rare]]
+[[Category:Legendary]]

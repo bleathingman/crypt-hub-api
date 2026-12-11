@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|image =  <gallery>
+Steel Edge.png|Icon
+RobloxScreenShot04022017 123832413 (2).png | In-game
+SBO BalancedSteel.jpg | SBO
+</gallery>
+|type = Longsword
+|obtain = [[Novice Shop]]
+|level = 9
+|rarity = Common
+|crit = 12%
+|dmg = Clean: 19
+Max: 26
+|cost=[[File:ShopVelIcon.png|20px]] 450
+|description=A longsword much like the Steel Longsword, though with a sharper edge among other upgrades.}}
+== Overview ==
+'''Steel Edge''' is a <span style="color:#AEAEAE">Common</span> level 9 longsword, purchasable for 450 Vel at the [[Novice Shop]] in [[Arcadia]]. It has a 12% critical chance and deals 19 damage. When [[Upgrading|upgraded]] to +10, it does 26 damage.
+
+== Trivia ==
+*'''Steel Edge''' is a recreation of [https://saob.fandom.com/wiki/Balanced_Steel Balanced Steel] from ''Swordburst Online. ''
+* The sword looks like an upgraded [[Steel Longsword]].
+* The gold pieces resemble weights that are put on to a sword to balance it.
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:Longsword]]
+[[Category:Novice Shop]]
+[[Category:Shop Item]]
+[[Category:Weapons]]
+[[Category:1HSword]]
+[[Category:Level 9]]

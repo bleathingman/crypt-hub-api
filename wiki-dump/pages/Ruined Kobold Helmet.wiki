@@ -1,0 +1,28 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Ruined Kobold Helmet.png | Icon
+RuinedHelmFront.png | Ingame (Front)
+RuinedHelmBack.png | Ingame (Back)
+</gallery>
+|type = Accessory (Helmet)
+|obtain = [[Ruined Kobold Knight]]
+|rarity = Common
+|abilities =
++4% Health Regeneration
+|description = The helmet of a fallen [[Ruined Kobold Knight]]. A mysterious red glow emits from the visor slits.
+|cost=None|level=7}}
+==Overview==
+'''Ruined Kobold Helmet''' is a <span style="color:#AEAEAE">Common</span> level 7 accessory dropped by [[Ruined Kobold Knight|Ruined Kobold Knights]] in the [[Virhst Woodlands]]. It grants a +4% health regeneration buff.
+
+The drop rate for this item is 4%.
+==Trivia==
+*This is a weaker variant of the [[Kobold Helmet]].
+
+[[Category:Common]]
+[[Category:Accessory]]
+[[Category:Drop Item]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Regeneration]]
+[[Category:Health]]

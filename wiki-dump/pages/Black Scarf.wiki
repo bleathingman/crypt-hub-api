@@ -1,0 +1,30 @@
+{{ItemID}}
+{{Item infobox
+|type = Accessory (Scarf)
+|image = <gallery>
+Black Scarf.png | Icon
+BlackScarf-IG.png | In-game
+</gallery>
+|obtain = [[Burst Store]]
+|cost = 200 [[File:RobuxIcon.png|15px]]
+|rarity = Rare
+|abilities =
++15% Health Regeneration
+|description = A thin scarf with slim layering, allowing the user to waste less energy while doing overwhelming tasks.
+|level=1}}
+
+== Overview ==
+'''Black Scarf''' is a <span style="color:#117CAE">Rare</span> level 1 accessory, purchasable for 200R$ in the [[Burst Store]]. It grants a +15% health regeneration buff.
+
+== Trivia ==
+* '''Black Scarf''' used to have the same amount of health regeneration as [[Festive Scarf]], which now offers 3% more health regeneration.
+
+[[Category:Accessory]]
+[[Category:Rare]]
+[[Category:Burst Store]]
+[[Category:Robux]]
+[[Category:Regeneration]]
+[[Category:Scarf]]
+[[Category:Level 1]]
+[[Category:Health]]
+[[Category:Items]]

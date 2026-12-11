@@ -1,0 +1,37 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.5|type=item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+The Pastry Punisher.png | Icon
+Screenshot 2024-08-04 121657.png | In-game
+</gallery>
+| type = Rapier
+| level = 350
+| rarity = Rare
+| crit = 11%
+| dmg = Clean: 11,915
+Max: 19,064
+| obtain = [[Jelly Slime]]
+| description =
+|cost=None|abilities=*+16% Health Regeneration
+*+16% Stamina Regeneration}}
+==Overview==
+'''{{PAGENAME}}''' was a <span style="color:#117CAE">Rare</span> level 350 Rapier, dropped by [[Jelly Slime]] in [[Glutton's Lair]]. It has an 11% critical chance and does 11,915 damage. When [[Upgrading|upgraded]] to +15, it does 19,064 damage. In addition, it grants the user +16% health regeneration and +16% stamina regeneration buffs.
+
+The drop rate for this item is 1%.
+==Trivia==
+
+[[Category:Rare]]
+[[Category:Rapier]]
+[[Category:Level 350]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:F12.5]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:Glutton's Lair]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]

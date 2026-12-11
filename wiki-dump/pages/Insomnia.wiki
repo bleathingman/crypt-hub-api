@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+| image = <gallery>
+Insomnia.png | Icon
+In-gameInsomnia.png | In-game
+</gallery>
+| type = Katana
+| level = 92
+| rarity = Rare
+| crit = 15%
+| dmg = Clean: 1,112
+Max: 1,779
+| obtain = [[Grunt]]
+|description=A metal katana with red details and a neon orange part next to the blade. The blade is uniquely curved at the base.|cost=None}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 92 katana, dropped by [[Grunt|Grunts]] in [[Transylvania]]. It has a 15% critical chance and deals 1,112 damage. When [[Upgrading|upgraded]] to +15, it does 1,715 damage.
+
+The drop rate for this item is 1%.
+
+== Trivia ==
+* The word "Insomnia", in medical terms, is a sleep disorder that is characterized by difficulty falling and/or staying asleep.
+* The color somewhat resembles [[Eclipse]] from [[Redveil Grove|Floor 2.]]
+* The color palette is the same as [[Lightbringer]] and  [[Vorpal Blade]].
+** It is also similar to [[Solaris]], though less faded. [[Category:Drop Item]]
+[[Category:F10]]
+[[Category:Katana]]
+[[Category:Level 92]]
+[[Category:Rare]]
+[[Category:Transylvania]]
+[[Category:Weapons]]
+[[Category:Items]]

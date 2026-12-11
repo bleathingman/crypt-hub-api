@@ -1,0 +1,27 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image =Skeleton2 (3).png
+|found = *[[Spooky Hollow (SB2 Event)|Spooky Hollow]]
+*[[Royal Burial]]
+|respawn time = 30s
+|hp = 35 Hits
+|exp = 40
+|drops = *[[Undead Ranger]] [[File:Undead Ranger.png|20x20px]]
+*[[Boneplated Shield]] [[File:Boneplated Shield.png|20x20px]]
+|vel = 50 - 75
+|type=Event Mob
+|dmg=4% HP}}
+
+== Overview ==
+'''{{PAGENAME}}''' was a mob found in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. When defeated, it granted 40 [[experience]] and could drop [[Undead Ranger]] or [[Boneplated Shield]].
+
+==Trivia==
+
+* This mob was a retextured [[Undead Warrior]], though with slightly different pauldrons.
+**Because this mob was a retexture, it also appeared to wield Roman Gladius swords.
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Spooky Hollow]]
+[[Category:Royal Burial]]
+[[Category:Skeleton]]

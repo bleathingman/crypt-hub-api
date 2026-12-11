@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Cold Soul Blade.png | Icon
+Cold Soul Blade in-game.png |In-game
+</gallery>
+|type = Limited Longsword
+|obtain = [[Rat]]
+|level = 65
+|rarity = Legendary
+|crit = 12%
+|dmg = 1,364
+|description =
+|cost=None
+|abilities=*+25% Health Regeneration
+*+25% Stamina Regeneration
+}}
+
+== Overview ==
+'''Cold Soul Blade''' is a <span style="color:#970DAA">Legendary</span> level 65 Longsword dropped by [[Rat]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has a 12% critical chance and deals 1,364 damage. This weapon can not be upgraded to do more damage. In addition it provides the user a +25% health and stamina regeneration buff.
+
+The drop rate for this item was 0.4%.
+==Trivia ==
+
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Level 75]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:1HSword]]
+[[Category:Boss Drop]]
+[[Category:Mini-Boss Drop]]
+[[Category:Event Mini-Boss Drop]]

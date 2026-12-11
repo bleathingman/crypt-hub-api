@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Noir Cloak.png | Icon
+NoirClFront.png | In-game (Front)
+NoirClBack.png | In-game (Back)
+</gallery>
+|type = Armor
+|obtain = <s>[[Mud Brute]]</s>
+|level = 160
+|rarity = Uncommon
+|def = Clean: 17,987
+Max: 25,181
+|description =A dusty, old trench coat over a black vest and white shirt, complete with black slacks and brown dress shoes.
+| abilities = +3% Health Regeneration
+}}
+
+== Overview ==
+'''{{PAGENAME}}''' is an <span style="color:#2BAA44">Uncommon</span> level 160 armor, dropped by [[Mud Brute|Mud Brutes]] in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. At base, it has a defense of 17,987. When [[Upgrading|upgraded]] to +10, it provides the player 25,181 defense. In addition, it grants the user a +3% health regeneration buff.
+The drop rate for this item is 3%.
+
+== Trivia ==
+
+* This armor is a combination [[Crafter's Outfit]] and [[Killer's Cloak]].
+** This edit was done by [https://www.roblox.com/users/66126618/profile EndlessTriad], with the original '''Crafter's Outfit''' texture being by [https://www.roblox.com/users/266280/profile Blotnik].
+** This was done to resemble a stereotypical noir detective's outfit.
+*'''Noir Cloak''' is sought after by collectors.
+**So its price can be very expensive, despite being an <span style="color:#2BAA44">Uncommon</span> armor.
+[[Category:Uncommon]]
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Spooky Hollow]]
+[[Category:Level 160]]
+[[Category:Items]]

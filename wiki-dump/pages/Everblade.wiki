@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Item infobox
+|name=Everblade
+|type=Greatsword
+|rarity=Tribute
+|level=375
+|dmg=Clean: 29,450 
+Max: 58,900
+|crit=48%
+|abilities=+36% Health Regeneration
++50% Stamina Regeneration
+|obtain=[[Corrupted Atheon]]
+|image=<gallery>
+???.png | Icon
+Everblade In-game.png| In-game
+</gallery>}}
+== Overview ==
+'''Everblade''' is a {{Tribute}} level 375 Greatsword, dropped by [[Corrupted Atheon]] in [[Atheon's Realm]]. It has an 48% critical chance and does 29,450 damage. When [[Upgrading|upgraded]] to +20, it does 58,900 damage. In addition, it grants the user a +36% health regeneration and a +50% stamina regeneration buff.
+
+The drop rate for this item is 0.1%.
+
+== Trivia ==
+
+[[Category:Legendary]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Level 375]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]

@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Retrograde Cloak.png | Icon
+retrogradeFront.png | In-game (Front)
+retrogradeBack.png | In-game (Back)
+</gallery>
+|type = Armor
+|rarity = Legendary
+|level = 200
+|def = Clean: 53,097
+Max: 74,335
+|obtain = [[Saurus, the All-Seeing]]
+|abilities=
+* +6% Health Regeneration
+* +6% Stamina Regeneration
+|desc=|cost=None}}
+== Overview ==
+'''{{PAGENAME}}''' is <span style="color:#970DAA">Legendary</span> level 200 armor, dropped by [[Saurus, the All-Seeing]] in [[Hypersiddia]].  At base, it provides the player with 53,097 defense,  and when [[Upgrading|upgraded]] to +20, it provides the player with 74,335 defense. In addition, it grants the user +6% health and stamina regeneration.
+
+This is used in crafting [[Negative Suit]]. [[File:Negative Suit.png|25x25px]]
+
+The drop rate for this item is 0.25%.
+
+== Trivia ==
+
+* The texture for this armor was created by [https://www.roblox.com/users/18486567 Kensai666]
+* Prior to release, this armor was called 'Retrograde '''Cloak'''<nowiki/>' as opposed to platemail. This was likely changed as this armor is in no way a cloak.
+* With the addition of this armor, '''Floor 11''' has three <span style="color:#970DAA">Legendary</span> armors alone, equal to the number within all prior floors combined.
+* Like [[Terminus]], despite being a level 200 item, '''Retrograde Platemail''' is used in the crafting of '''Negative Suit''', a Tier 1 <span style="color:#340001">Burst</span> armor.
+[[Category:Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Armor]]
+[[Category:Legendary]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Level 200]]

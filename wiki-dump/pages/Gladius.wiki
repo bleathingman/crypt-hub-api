@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Gladius.png | Icon
+Gladius-IG.png | In-game
+</gallery>
+|type = Longsword
+|obtain = [[Batting Eye]]
+|level = 78
+|rarity = Uncommon
+|dmg = Clean: 864
+Max: 1,209
+|crit = 12%
+|description=A weapon once wielded by Va' Rok highlanders. Its handguard mildly resembles that of a claymore.}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is an <span style="color:#2BAA44">Uncommon</span> level 78 longsword, dropped by [[Batting Eye|Batting Eyes]] in [[Va' Rok]]. It has a 12% critical chance and does 864 damage. When [[Upgrading|upgraded]] to 10+, it does 1,209 damage.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+* '''Gladius'''<nowiki/>' blade is similar in shape to [[Frenzy]]'s and the [[Elfie Rapier]]'s, albeit broader.
+*'''Gladius'''' name is the Latin word for "sword" and for a classification of Roman swords.
+** Despite this, '''Gladius''' resembles a claymore rather than a historical Roman sword.
+* This is a popular item for players just entering '''Va' Rok'''.  It is easy for players to obtain as it is dropped by the weakest mob of the floor.
+[[Category:Drop Item]]
+[[Category:F9]]
+[[Category:Level 78]]
+[[Category:Longsword]]
+[[Category:Uncommon]]
+[[Category:Va' Rok]]
+[[Category:Weapons]]
+[[Category:1HSword]]
+[[Category:Items]]

@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Kaegoicon.png | Icon
+KaegoIn-game.png | In-game
+Kaego In game.gif | In-game (Effect)
+Kaego Design.png | Design
+Kaego AC.gif| Animation Concept
+</gallery>
+|type=Limited Katana Compensation <small>(Katana)</small>
+|rarity=Tribute
+|level=1
+|dmg=Damage based on level.<br>+42 per level
+|crit=25%|abilities=*+30% Health Regeneration
+*+30% Stamina Regeneration
+|cost=Tradeable
+|obtain=[[Codes|Limited Code]]}}
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 1 Limited Katana.  It has a 25% critical chance and scales by 42 Damage per level. It cannot be [[Upgrading|upgraded.]] In addition, it grants the user a +30% health regeneration buff and a +30% stamina regeneration buff.
+
+Players received a Kageo Katana after entering the [[Codes|Code]] "SorryForDaDelay" from '''December 15th''' to '''December 31st, 2025'''.
+<br style="clear:both;" />
+
+==Trivia==
+*The design of this sword was created by [https://swordburst2.fandom.com/wiki/User:PhaseRoom PhaseRoom] on February 5th, 2025.
+**The design of this katana was added to the game thanks to [https://swordburst2.fandom.com/wiki/User:Mustache.17 Mustache].
+***'''{{PAGENAME}}''''s design was inspired by [https://blackclover.fandom.com/wiki/Yami_Sukehiro Captain Yami Sukehiro] of the [https://blackclover.fandom.com/wiki/Black_Bull Black Bull]. ([https://blackclover.fandom.com/wiki/Black_Clover_Wiki Black Clover])
+*This sword is a compensation due to the delay of the update, which was eventually released on '''December 15th, 2025'''.
+*Kaego was made tradeable on '''October 9th, 2026'''.
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Event Item]]
+[[Category:Tribute]]
+[[Category:Level 1]]
+[[Category:Katana]]
+[[Category:Untradable]]
+[[Category:Damage Scaling]]

@@ -1,0 +1,24 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Sleepy.png | Icon
+In-gameSleepy.png | In-game
+</gallery>
+|type = Accessory
+|obtain = [[Burst Store]]
+|cost = 50 [[File:RobuxIcon.png|15px]]
+|rarity = Uncommon
+|level = 1
+|description = Some floating Z particles that come from the wearer's head. When all you need is to take a nap, why not do it in-game?
+}}
+
+== Overview ==
+'''Sleepy''' is an <span style="color:#2BAA44">Uncommon</span> level 1 accessory, purchasable for 50 R$ from the [[Burst Store]].
+
+== Trivia ==
+* This item is quite subtle, being almost impossible to see in some areas due to different lighting.
+[[Category:Accessory]]
+[[Category:Uncommon]]
+[[Category:Burst Store]]
+[[Category:Robux]]
+[[Category:Level 1]]

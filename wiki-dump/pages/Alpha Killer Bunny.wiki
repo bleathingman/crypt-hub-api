@@ -1,0 +1,39 @@
+{{unavailable|type=Boss}}
+{{Mob infobox
+|name = Alpha Killer Bunny
+|image = Ultra Killer Bunny.png
+|type = Event Boss
+|found = *<s>[[Egg Realm 2023 (SB2 Event)|Egg Realm 2023]]</s>
+*<s>[[Egg Realm 2025 (SB2 Event)|Egg Realm 2025]]</s>
+*[[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]
+|respawn time = 1m 30s
+|hp = 250 Hits
+|exp = 275
+|vel = 100-500
+|drops = *[[Easterian Blade]] [[File:Easterian Blade.png|20x20px]]
+*[[Easterian Partisan]] [[File:Easterian Partisan.png|20x20px]]
+*[[Pastel Edge]] [[File:Pastel Edge.png|20x20px]]
+*[[Reaping Spring]] [[File:Reaping Spring.png|20x20px]]
+*[[Bunny Blessing]] [[File:Bunny Blessing.png|20x20px]]
+*[[Carrot Carver]] [[File:Carrot Carver.png|20x20px]]
+*[[Bunny's Bane]] [[File:BunnyBane.webp|20x20px]]
+|description =This is the one you send to kill the Killer Bunny.
+|dmg=7% hp}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is the main boss of the [[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]. It had 250 hits of health and spawned every 90 seconds. When defeated, the player would obtain 275 Experience and 100-500 Vel. 
+
+It has 0.2% chance to drop [[Easterian Blade]], [[Pastel Edge]] or [[Easterian Partisan]], a 0.125% chance to drop [[Carrot Carver]] or [[Bunny Blessing]], a 0.02% chance to drop [[Reaping Spring]] and 0.01% chance to drop [[Bunny's Bane]].
+<br style="clear:both;" />
+
+==Trivia== 
+*This boss's name tag was well hidden inside of its head.
+*The original name of this boss was "Ultra Killer Bunny" but was changed because it sounded ridiculous and excessive.
+*Like the [[Killer Bunny]], this mob was based on the '''Rabbit of Caerbannog''' from '''Monty Python and the Holy Grail'''.
+
+[[Category:Event Boss]]
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Egg Realm 2023]]
+[[Category:Boss]]
+[[Category:Mob]]

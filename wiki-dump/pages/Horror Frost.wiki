@@ -1,0 +1,44 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name= {{PAGENAME}}
+|rarity = Legendary
+|level = 1
+|dmg = Damage based on level.<br>+100 per level
+|abilities =
+*+20% Stamina Regeneration
+*+15% Health Regeneration
+|image=<gallery>
+Horror Frost.png | Icon
+Frozenhororscythe.jpg | In-game
+Horror Frost In-game.png | In-Game(old)
+Horror Frost In game.gif | Built-in Aura
+</gallery>
+|type=Limited Scythe
+|crit=20%
+|cost = 1,200 [[File:RobuxIcon.png|15px]]
+|obtain=<s>[[Burst Store]]</s>
+|description=
+}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 1 Scythe, that is obtained from the [[Burst Store]] limited [[Frosty Bundle]]. It has a 20% critical chance and has a damage output equal to 100x your level. This weapon can not be upgraded to do more damage. In addition, it grants the user a +20% stamina and +15% health regeneration buff.
+
+== Trivia ==
+*This is the only legendary weapon that is level 1, tradable and damage-scaling.
+
+[[Category:Scythe]]
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:Event Item]]
+[[Category:Weapons]]
+[[Category:Event]]
+[[Category:Scythe]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Level 1]]
+[[Category:Items]]
+[[Category:2HSword]]
+[[Category:Winter Event 2024]]
+[[Category:Damage Scaling]]
+[[Category:Burst Store]]

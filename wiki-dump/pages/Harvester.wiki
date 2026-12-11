@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Item infobox
+|name = Harvester
+| image = <gallery>
+Harvester.png | Icon
+Harvester2.png | In-game
+</gallery>
+| type = Lance <small>(Rapier)</small>
+| level = 200
+| rarity = Legendary
+| crit = 11%
+| dmg = Clean: 3,662
+Max: 7,324
+| obtain = [[Saurus, the All-Seeing]]
+| abilities = +9% Health Regeneration
+| description =
+|cost=None}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 200 lance, dropped by [[Saurus, the All-Seeing]] in [[Hypersiddia]]. It has a 11% critical chance and does 3,662 damage. When [[Upgrading|upgraded]] to +20, it does 7,324 damage. In addition, it grants the user a +9% health regeneration buff.
+
+The drop rate for this item is 0.25%.
+
+== Trivia ==
+* '''{{PAGENAME}}''' was modelled by [https://www.roblox.com/users/113343104/profile oNoodlez].
+* This weapon is the first - and only - jousting lance.
+**A little while after its addition, '''Harvester'''<nowiki/>'s title was changed from 'Rapier' to 'Lance'.
+**Somewhat confusingly, there is a spear in '''Hy'''<nowiki/>'''persiddia''' called "[[Scarlet Lance]]," referring to the type of lance that is a spear, not for jousting.
+[[Category:Legendary]]
+[[Category:Boss Drop]]
+[[Category:Hypersiddia]]
+[[Category:Rapier]]
+[[Category:Drop Item]]
+[[Category:F11]]
+[[Category:Regeneration]]
+[[Category:Weapons]]
+[[Category:Lance]]
+[[Category:Health]]
+[[Category:Level 200]]
+[[Category:Items]]

@@ -1,0 +1,40 @@
+{{ItemID}}
+== Overview ==
+{{Item infobox
+|image = <gallery>
+Steel Katana.png | Icon
+Katana.png | In-game
+</gallery>
+|type = [[:Category: Katana| Katana]]
+|obtain = [[Novice Shop]]
+|level = 1
+|rarity = Common
+|crit = 15%
+|dmg = Clean: 5
+Max: 7
+|cost=[[File:ShopVelIcon.png|20px]] 100
+|description = A sturdy katana, forged for novice adventurers.
+}}
+'''Steel Katana''' is a level 1 <span style="color:#AEAEAE">Common</span> katana, purchasable for 100 [[Vel]] at the [[Novice Shop]] in [[Arcadia]]. It has a 15% critical chance and deals 5 damage. When [[Upgrading|upgraded]] to +10, it does 7 damage. 
+
+== Trivia ==
+*'''Steel Katana''' is one of the four starting weapons that players may receive when starting the game. 
+** The other starter weapons are [[Steel Longsword]], [[Steel Rapier|Rapier]], and [[Steel Greatsword|Greatsword]].
+
+== Upgrade Values ==
+
+{| class="article-table" style="width: 59.8%;"
+|-
+! Clean !! +1 !! +2 !! +3 !! +4 !! +5 !! +6 !! +7 !! +8 !! +9 !! +10
+|-
+| 5 || 5.2 || 5.4 || 5.6 || 5.8 || 6 || 6.2 || 6.4 || 6.6 || 6.8 || 7
+|}
+
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:Katana]]
+[[Category:Level 1]]
+[[Category:Novice Shop]]
+[[Category:Shop Item]]
+[[Category:Weapons]]
+[[Category:Items]]

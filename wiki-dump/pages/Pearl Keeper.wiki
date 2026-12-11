@@ -1,0 +1,37 @@
+{{Mob infobox
+|image = <gallery>
+Pearl.png | In-game
+PearlCatacombs.png | Catacombs
+</gallery>
+|found = * [[Redveil Grove]]
+* [[Redveil Tower]] <small>(formerly)</small>
+* [[Redveil Plains]]
+* [[Catacombs (Powers Event)]] <small>(formerly)</small>
+|type = Mob
+|respawn time = 30s
+|exp = 64
+|vel = 30 - 40
+|hp = 1,150
+|dmg = 125
+|description = The Pearl Guardian has an orange pearl with leaves around it on its back, claws attached to branch-like legs, and small orange eyes.
+|drops=[[Pearl Enguarde]] [[File:Pearl Enguarde.png|20x20px]]
+}}
+
+== Overview ==
+The '''Pearl Keeper''' is a mob found in [[Redveil Grove]]. It has 1,150 HP and spawns every 30 seconds.
+
+When defeated, the player will obtain 64 [[Experience]] and 30 - 40 [[Vel]].  It has a 4% chance to drop [[Pearl Enguarde]]
+
+== Trivia ==
+
+* This mob is a smaller variant of the [[Pearl Guardian]].
+*This mob was originally located in [[Redveil Tower]]; however, due to the remaster of '''Floor 2''', they were removed from it along with the large, complex maze. They now only spawn in the main area of the floor.
+
+[[Category:Mobs]]
+[[Category:F2]]
+[[Category:Dungeon]]
+[[Category:Redveil Grove]]
+[[Category:Redveil Tower]]
+[[Category:Event Catacombs]]
+[[Category:Deep Copse]]
+[[Category:Aphid Overpass]]

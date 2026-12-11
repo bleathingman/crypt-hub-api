@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|name=Riftborn Armor
+|image=<gallery>
+Riftborn Armor.png | Icon
+Riftborn Armor In-game Front.png | Front side
+Riftborn Armor In-game Back.png | Back side
+</gallery>
+|type=Armor
+|rarity=Legendary
+|level=150
+|def=Clean: 18,000
+Max: 25,200
+|obtain=[[The Between#Reward Chest|Reward Chest]]
+|abilities=+25% Health Regeneration
++10% Stamina Regeneration
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Legendary}} level 150 armor, dropped by [[The Between#Reward Chest|Reward Chest]] in [[The Between]]. At base, it provides the player with 18,000 defenses, and when [[Upgrading|upgraded]] to +20, it provides the player with 25,200 defense. In addition, it grants the user a +25% health regeneration buff and +10% stamina regeneration buff.
+
+The drop rate for this item is '''2.5%''' on Normal.
+
+[[Category:Legendary]]
+[[Category:Level 150]]
+[[Category:Drop Item]]
+[[Category:Armor]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]
+[[Category:The Between]]
+[[Category:Wave Defense]]

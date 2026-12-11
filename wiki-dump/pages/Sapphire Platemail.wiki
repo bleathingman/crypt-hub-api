@@ -1,0 +1,28 @@
+{{ItemID}}
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Sapphire Platemail.png | Icon
+Sapphireplatemailfront.PNG | In-game (Front)
+Sapphireplatemailback.PNG | In-game (Back)
+</gallery>|type=Armor|rarity=Legendary|level=65|def=Clean: 6,325
+Max: 8,855|obtain=[[Smashroom the Mushroom Behemoth]]|abilities=* +3% Health Regeneration
+* +3% Stamina Regeneration|cost=None|description=TBA}}
+
+== Overview ==
+'''{{PAGENAME}}''' is <span style="color:#970DAA">Legendary</span> level 65 armor, dropped by [[Smashroom the Mushroom Behemoth]] in [[Entoloma Gloomlands]].  At base, it provides the player with 6,325 defense. When [[Upgrading|upgraded]] to +20, it provides the player with 8,855 defense. In addition, it grants the user +3% health regeneration buff and a +3% stamina regeneration buff.
+
+The drop rate for this item is '''0.4% (1/250)'''.
+
+== Trivia ==
+
+* This item was added to '''Smashroom the Mushroom Behemoth's''' drop pool on '''July 7th, 2025'''.
+* This armor was added to give more armor options for the intermediate floors.
+[[Category:Legendary]]
+[[Category:Armor]]
+[[Category:Drop item]]
+[[Category:Boss drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 65]]
+[[Category:F7]]
+[[Category:Entoloma Gloomlands]]

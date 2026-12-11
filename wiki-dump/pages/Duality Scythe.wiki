@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+| name = '''{{PAGENAME}}'''
+| image = <gallery>
+Duality Scythe.png | Icon
+Metalahhlookingscythephaseroom.png | In-game (Current Animation)
+Duality Scythe Zerphs.png | In game (Old)
+</gallery>
+| type = Scythe
+|level=325
+| rarity = Rare
+| dmg=Clean: 9,150
+Max: 14,640
+| crit = 20%
+| lvl = 150
+| abilities =
+* +15% Stamina Regeneration
+* +15% Health Regeneration
+|cost=[[File:ShopVelIcon.png|20px]]  10,400,000
+| obtain =[[Helmfirth Exclusive Shop]]
+}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 325 Scythe (Greatsword), purchasable for 10,400,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a crit chance of 20% and does 9,150 damage. When [[Upgrading|upgraded]] to +15 it does 14,640 damage, in addition it grants the user a +15% Stamina Regeneration buff and +15% Health Regeneration buff.
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''August 24th, 2024'''.
+
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/Monty_Oum Monty Oum]|source=[https://rwby.fandom.com/wiki/Harbinger Original Design]|desc=The creator of this weapon was the RWBY design team, under the direction of Monty Oum.|img=[[File:Original design 16.png|200x140px|right]]}}
+
+[[Category:Items]]
+[[Category:Scythe]]
+[[Category:2HSword]]
+[[Category:Helmfirth]]
+[[Category:Event]]
+[[Category:Level 325]]
+[[Category:Event Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:stamina]]
+[[Category:Limited Merchant]]
+[[Category:Weapons]]

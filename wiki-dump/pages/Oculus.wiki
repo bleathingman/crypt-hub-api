@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Oculus.png | Icon
+Oculus.PNG | In-game
+</gallery>
+|type = Greatsword
+|obtain = [[Ent]]
+|level = 80
+|rarity = Rare
+|dmg = Clean: 938
+Max: 1,500
+|crit = 18%
+|description = A jagged blade, believed to enhance the sight of the bearer. It can pierce the trunks of the strongest trees.
+|cost=None}}
+
+== Overview ==
+'''Oculus''' is a <span style="color:#117CAE">Rare</span> level 80 greatsword, dropped by [[Ent|Ents]] in [[Va' Rok]]. It has an 18% critical chance and deals 938 damage. When [[Upgrading|upgraded]] to +15, it does 1,500 damage.
+
+The drop rate for this item is 1%.
+
+== Trivia==
+*'''Oculus''' is very similar to [[Chaos Blade]].
+**While not having as strong of a resemblance, similarities are present in [[Ashrune Blade]], [[Ravenmourne]], and [[Andalusite Blade]] as well.
+**Despite more-or-less being a larger version of it, '''Oculus''' deals less damage.
+*''Oculus'' defines as "eye" in Latin.
+**This is a reference to how its drop source, the '''Ent''', lacks any eyes.
+*The tip of this greatsword used a portion of [[Ruby Edge|Ruby Edge's]] model. 
+
+[[Category:Drop Item]]
+[[Category:F9]]
+[[Category:Greatsword]]
+[[Category:Rare]]
+[[Category:Level 80]]
+[[Category:Va' Rok]]
+[[Category:Weapons]]
+[[Category:2HSword]]
+[[Category:Items]]

@@ -1,0 +1,37 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.5|type=item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Endless Whisker.png | Icon
+Endless Whisker ingame.png | In-game
+</gallery>
+| type = Greatsword
+| level = 300
+| rarity = Common
+| crit = 18%
+| dmg = Clean: 6,725
+Max: 9,415
+| obtain = [[Rapapouillie]]
+| description =
+|cost=None|abilities=*+10% Health Regeneration
+*+12% Stamina Regeneration}}
+==Overview==
+'''{{PAGENAME}}''' was a <span style="color:#AEAEAE">Common</span> level 300 Greatsword, dropped by [[Rapapouillie]] in [[Glutton's Lair]]. It has an 18% critical chance and does 6,725 damage. When [[Upgrading|upgraded]] to +10, it does 9,415 damage. In addition, it grants the user +10% health regeneration and +12% stamina regeneration buffs.
+
+The drop rate for this item is 4%.
+==Trivia==
+
+[[Category:Common]]
+[[Category:Greatsword]]
+[[Category:Level 300]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:F12.5]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:Glutton's Lair]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]

@@ -1,0 +1,174 @@
+{{Location infobox
+|image = novice_pulllemons.PNG
+|floor = [[Arcadia]]
+|type = Town/Marketplace
+|inhabitants = 2
+|theme = F1A
+}}
+
+== Overview==
+The '''Novice Shop''' is located in [[Arcadia]]. In this building, two NPCs will sell the player certain items for [[Vel]], offering both weaponry and armor. 
+
+== Trivia ==
+
+* The '''Novice Shop''' was the first shop in the game to have two NPCs in the same building, the second being [[Helmfirth]].       
+<br style="clear:both;" />
+
+== Shop ==
+
+===Longswords===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+|-
+|[[Steel Longsword]] [[File:Steel Longsword.png|20px]]
+|12%
+|5
+|1
+|[[File:ShopVelIcon.png|20px]] 100
+|-
+|[[Rogue's Blade]] [[File:Rogue's Blade.png|20px]]
+|12%
+|11
+|5
+|[[File:ShopVelIcon.png|20px]] 255
+|-
+|[[Steel Edge]] [[File:Steel Edge.png|20px]]
+|12%
+|19
+|9
+|[[File:ShopVelIcon.png|20px]] 450
+|}
+
+===Greatswords===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+|-
+|[[Steel Greatsword]] [[File:Steel Greatsword.png|20px]]
+|18%
+|5
+|1
+|[[File:ShopVelIcon.png|20px]] 100
+|-
+|[[Sun Set]] [[File:Sun Set.png|20px]]
+|18%
+|11
+|5
+|[[File:ShopVelIcon.png|20px]] 255
+|-
+|[[Tsunami Blade]] [[File:Tsunami Blade.png|20px]]
+|18%
+|19
+|9
+|[[File:ShopVelIcon.png|20px]] 450
+|}
+
+=== Katanas ===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+|-
+|[[Steel Katana]] [[File:Steel Katana.png|20px]]
+|15%
+|5
+|1
+|[[File:ShopVelIcon.png|20px]] 100
+|-
+|[[Hiber Blade]] [[File:Hiber Blade.png|20px]]
+|15%
+|11
+|5
+|[[File:ShopVelIcon.png|20px]] 255
+|-
+|[[Cyclone Katana]] [[File:Cyclone Katana.png|20px]]
+|15%
+|19
+|9
+|[[File:ShopVelIcon.png|20px]] 450
+|}
+
+=== Rapier ===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+|-
+|[[Steel Rapier]] [[File:Steel Rapier.png|20px]]
+|11%
+|5
+|1
+|[[File:ShopVelIcon.png|20px]] 100
+|-
+|[[Bone Picker]] [[File:Bone Picker.png|20px]]
+|11%
+|11
+|5
+|[[File:ShopVelIcon.png|20px]] 255
+|-
+|[[Rosemary]] [[File:Rosemary.png|20px]]
+|11%
+|19
+|9
+|[[File:ShopVelIcon.png|20px]] 450
+|}
+
+=== Armor ===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Defense
+!Level
+!Cost
+|-
+|[[Novice Armor]] (All variants) [[File:Novice Armor.png|20px]]
+|18
+|1
+|[[File:ShopVelIcon.png|20px]] 125
+|-
+|[[Coal Miner Clothes]] [[File:Coal Miner Clothes.png|20px]]
+|36
+|5
+|[[File:ShopVelIcon.png|20px]] 325
+|-
+|[[Wrapped Chainmail]] [[File:Wrapped Chainmail.png|20px]]
+|73
+|9
+|[[File:ShopVelIcon.png|20px]] 600
+|-
+|[[Sentinel Armor]] [[File:Sentinel Armor.png|20px]]
+|87
+|10
+|[[File:ShopVelIcon.png|20px]] 675
+|-
+|[[Kobold Iron Armor]] [[File:Kobold Iron Armor.png|20px]]
+|124
+|12
+|[[File:ShopVelIcon.png|20px]] 775
+|}
+
+[[Category:Arcadia]]
+[[Category:F1]]
+[[Category:Shop]]
+[[Category:Market Place]]
+[[Category:Level 1]]
+[[Category:Level 3]]
+[[Category:Level 5]]
+[[Category:Level 6]]
+[[Category:Level 7]]
+[[Category:Level 9]]
+[[Category:Level 10]]
+[[Category:Level 12]]
+[[Category:Novice Shop]]
+[[Category:Common]]
+[[Category:NPC]]

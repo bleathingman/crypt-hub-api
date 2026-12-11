@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Breeze.png | Icon
+In-gameBreeze.png | In-game
+Breezeold.png | SBO
+</gallery>
+|type = Fan <small>(Longsword)</small>
+|rarity = Rare
+|level = 72
+|dmg = Clean: 779
+Max: 1,246
+|crit = 12%
+|abilities = +3% Stamina Regeneration
+|obtain = [[Sky Raven]]
+|description = A simple fan made from some sort of metal. While very powerful for 'fan' standards, its power is mediocre for its rarity.
+}}
+
+== Overview ==
+'''Breeze''' is a <span style="color:#117CAE">Rare</span> level 72 fan, dropped by [[Sky Raven]]s in [[Blooming Plateau]]. It has a 12% critical chance and deals 779 damage. When [[Upgrading|upgraded]] to +15, it does 1,246 damage; in addition, it grants a +3% stamina regeneration buff.
+
+The drop rate for this item is 1%.
+
+== Trivia ==
+*'''Breeze''' is a returning item from the game ''Swordburst Online''.
+* This is the first — and only — fan to be in the game.
+** As a result its model is very small, immediately giving it a disadvantage compared to other weapons.
+* This weapon vaguely represents the ''Heaven Fan'' from the Japanese show ''Samurai Sentai Shinkenger''.
+* This weapon also resembles a Kakute ring knife, a weapon worn on the hand.
+* This is the first <span style="color:#117CAE">Rare</span> weapon to give a buff ability to the user.
+*'''Breeze''' is one of the shortest weapons in the game, beaten by [[Saturn]].
+[[Category:Blooming Plateau]]
+[[Category:Drop Item]]
+[[Category:F8]]
+[[Category:Longsword]]
+[[Category:Regeneration]]
+[[Category:Rare]]
+[[Category:Level 72]]
+[[Category:Weapons]]
+[[Category:Fan]]

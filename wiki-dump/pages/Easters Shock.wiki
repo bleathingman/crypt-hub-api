@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|type=Limited Greatsword
+|image=<gallery>
+Easters Shock.webp | Icon
+Easters Shock ING.png | In-game
+</gallery>
+|level=250
+|abilities=* +30% Health Regeneration
+* +30% Stamina Regeneration
+|rarity=Rare
+|obtain=[[Egg Mimic]]
+|description=
+|name=Easters Shock
+|dmg=Clean: 7,814
+Max: 12,502
+|crit=20%}}
+
+== Overview ==
+'''{{PAGENAME}}''' is an <span style="color:Cyan">Rare</span> level 250 Greatsword, dropped by [[Egg Mimic]] in [[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]. It has a 20% critical chance and deals 7,814 damage. When [[Upgrading|upgraded]] to +15, it deals 12,502 damage. In addition, it grants the user a +30% health regeneration buff and a +30% stamina regeneration buff.
+
+The drop rate for this item is 0.66% (1/150).
+
+== Trivia ==
+* This weapon had an incorrect amount of damage output (33,400 base, 53,440 max) prior to the [[Egg Hunt (SB2 Event)|Egg Hunt]] Part 2 Update on April 13th, 2026. This allowed it to be better than many weapons including Tier 2 Bursts.
+
+[[Category:Level 250]]
+[[Category:Drop Item]]
+[[Category:Greatsword]]
+[[Category:Rare]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]
+[[Category:Weapons]]

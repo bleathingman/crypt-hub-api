@@ -1,0 +1,7 @@
+[[File:Photos 13 07 2020 10 41 28 AM (2).png|thumb|614x614px]]
+== Overview ==
+'''Golden Critical Hits''' appear when a large amount of damage is dealt to an enemy. This often occurs when multiple players are attacking simultaneously. The Golden Critical Hits are the total amount of damage dealt by all players, replacing the large number of regular, red damage text to reduce lag.
+
+Depending on the amount of players, this can range from a low 7k to a massively high 100k damage or more.
+[[Category:Information]]
+[[Category:Combo]]

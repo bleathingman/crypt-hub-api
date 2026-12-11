@@ -1,0 +1,37 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.5|type=item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Delicacy Crafter.png | Icon
+Delicacy Crafter In-game.jpeg | In-game
+</gallery>
+| type = Katana
+| level = 325
+| rarity = Rare
+| crit = 15%
+| dmg = Clean: 9,135
+Max: 14,616
+| obtain = [[Rapapouillie]]
+| description =
+|cost=None|abilities=*+15% Health Regeneration
+*+15% Stamina Regeneration}}
+==Overview==
+'''{{PAGENAME}}''' was a <span style="color:#117CAE">Rare</span> level 325 Katana, dropped by [[Rapapouillie]] in [[Glutton's Lair]]. It has an 15% critical chance and does 11,915 damage. When [[Upgrading|upgraded]] to +15, it does 14,616 damage. In addition, it grants the user +15% health regeneration and +15% stamina regeneration buffs.
+
+The drop rate for this item is 1%.
+==Trivia==
+
+[[Category:Rare]]
+[[Category:Katana]]
+[[Category:Level 325]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:F12.5]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:Glutton's Lair]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]

@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|type = Dagger <small>(Longsword)</small>
+|image = <gallery>
+Saturn.png | Icon
+Saturn In-game.png | In-game
+</gallery>
+|dmg = Clean: 948
+Max: 1,327
+|crit = 12%
+|rarity = Common
+|level = 88
+|obtain = [[Transylvania Shop]]
+|cost=[[File:ShopVelIcon.png|20px]] 87,600|description=A finely crafted dagger with a searing edge and cosmetic orb in the blade.}}
+
+== Overview ==
+'''Saturn''' is a <span style="color:#AEAEAE">Common</span> level 88 dagger, purchasable for 87,600 [[Vel]] from the [[Transylvania Shop]] in [[Transylvania]]. It has a 12% critical chance and deals 948 damage. When [[Upgrading|upgraded]] to +10, it does 1,327 damage.
+
+== Trivia ==
+*'''Saturn''' is the third shortest weapon in the game, being slightly longer than [[Ruby Edge]] and [[Breeze]].
+* Saturn is the second dagger added to the game, the first being '''Ruby Edge'''.
+* The design of this dagger resembles a flat, throwaway throwing knife.
+*As of '''Version 179''', the <span style="color:#2BAA44">Uncommon</span> weapons of F10 had their levels and damage swapped with the <span style="color:#AEAEAE">Common</span> weapons for balancing. 
+[[Category:Dagger]]
+[[Category:Transylvania]]
+[[Category:Shop Item]]
+[[Category:Weapons]]
+[[Category:Common]]
+[[Category:Longsword]]
+[[Category:F10]]
+[[Category:Transylvania Shop]]

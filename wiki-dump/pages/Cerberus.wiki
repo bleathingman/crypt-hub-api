@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Item infobox
+|type = [[:Category:Katana|Katana]]
+|obtain = [[Alpha Icewhal]]
+|level = 35
+|rarity = Rare
+|crit = 15%
+|dmg = Clean: 210
+Max: 336
+|image = <gallery>
+Cerberus.png | Icon
+Cerberus_Ingame.png | In-game
+</gallery>
+|description = Cerberus is a lavender colored katana featuring a purple blade ridge with triangle-holed designs. It has a black grip and shares the same intricate web design like the Lazarus on the pommel and guard.
+}}
+
+== Overview ==
+'''Cerberus''' is a <span style="color:#117CAE">Rare</span> level 35 katana, dropped from the [[Alpha Icewhal]] in [[Avalanche Expanse]]. It has a 15% critical chance and does 210 damage. When [[Upgrading|upgraded]] to +15, it does 336 damage. 
+
+The drop rate for this item is 1.5%
+
+== Trivia ==
+*'''Cerberus'''<nowiki/>' de<nowiki/>sign concept was recreated from a base concept that was posted by [https://twitter.com/DodieZero DodieZero] on Twitter.
+*'''Cerberus''' is the second item in the game to be considered fan-based. The first fan-based item being [[Coat of Twilight|Coat Of Twilight]] which is based on the Coat of Midnight in SAO.
+* Cerberus is a three-headed dog also known as "Hound of Hades" according to Greek mythology. Ironically, this weapon is from '''Avalanche Expanse''' rather than [[Va' Rok]].
+* This was the strongest katana in the game during Early Access.
+*Until an update in September 2022, this weapon was an <span style="color:#2BAA44">Uncommon</span>. Its rarity was changed along with [[Celeste]]'s to match [[Lazarus]] and [[Frost Bite]]. 
+[[Category:Avalanche Expanse]]
+[[Category:Drop Item]]
+[[Category:F3]]
+[[Category:Level 35]]
+[[Category:Katana]]
+[[Category:Weapons]]
+[[Category:Mini-Boss Drop]]
+[[Category:Rare]]
+[[Category:Items]]

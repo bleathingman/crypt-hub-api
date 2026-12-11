@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Item infobox
+|image=<gallery>
+Monarch's Tide.png | Icon
+MonarchTide.png | In-Game
+</gallery>
+|type=Spear
+|rarity=Common
+|level=380
+|dmg=Clean: 27,914
+Max: 39,079
+|crit=21%
+|obtain=[[Wither Fish]]
+|description=
+|name={{PAGENAME}}
+|abilities=*12% Health regeneration
+*12% Stamina regeneration
+|cost=}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Common}} level 380 Spear, dropped by [[Wither Fish]] in [[Atlantis]]. It has a 21% critical chance and deals 27,914 damage, and when upgraded to +10, it deals 39,079 damage. In addition, it grants the user +12% health and stamina regeneration buffs.
+
+The drop rate of this item is '''4% (1/25)'''.
+<br style="clear:both;" />
+
+== Trivia ==
+* This weapon was added to the game on '''October 20th, 2025'''.
+
+
+[[Category:Items]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Spear]]
+[[Category:Atlantis]]
+[[Category:Level 380]]
+[[Category:Common]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

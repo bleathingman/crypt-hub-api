@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Gem Blade.png | Icon
+Gem Blade Ingame.png | In-game
+Crimson_Blade_SBO.JPG | SBO
+</gallery>
+|obtain = *[[Intermediate Shop]] <small>(formerly)</small>
+*[[Leaf Ogre]]
+|level = 18
+|rarity = Common
+|type= [[:Category:Longsword|Longsword]]
+|crit = 12%
+|dmg = Clean: 57
+Max: 79
+|cost = N/A
+|description=A pink-and-white longsword created with some common, though strong gems.}}
+== Overview ==
+'''Gem Blade''' is a <span style="color:#AEAEAE">Common</span> level 18 longsword, dropped from [[Leaf Ogre]] in [[Redveil Grove]]. It has a 12% critical chance and does 57 damage. When [[Upgrading|upgraded]] to +10, it does 79 damage.
+
+The drop rate for this item is 4%.
+
+== Trivia ==
+*'''Gem Blade''' is a recreation of ''Crimson Blade'' from ''Swordburst Online''. In the first game, it was only obtainable through crafting.
+*Judging by their names, this sword could be a weaker variant of [[Mystic Gemblade]].
+*This sword's color scheme is similar to [[Rosemary]]'s.
+*This sword used to be bought in '''Intermediate Shop''' for 2,000 vel in [[Arcadia]].
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:F1]]
+[[Category:Intermediate Shop]]
+[[Category:Level 18]]
+[[Category:Longsword]]
+[[Category:Shop Item]]
+[[Category:Weapons]]
+[[Category:1HSword]]

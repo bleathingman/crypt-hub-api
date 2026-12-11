@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Item infobox
+| image = <gallery>
+Soulrender.png | Icon
+Soulrender in-game (v160).png | In-game
+INGAME SOUL.png | Old Model
+</gallery>
+| type = Katana
+| level = 100
+| rarity = Legendary
+| crit = 15%
+| dmg = Clean: 1,301
+Max: 2,602
+| obtain = [[Grim the Overseer]]
+| abilities =
++8% Stamina Regeneration
+|cost=None|description=A monochrome katana with a neon white edge and some swirling neon white lines around the blade.}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 100 katana, dropped by [[Grim the Overseer]] in [[Transylvania]]. It has a 15% critical chance and does 1,301 damage. When [[Upgrading|upgraded]] to +20, it does 2,602 damage; in addition, it also grants a +8% stamina regeneration buff.
+
+The drop rate for this item is 0.25%.
+
+==Trivia==
+*Upon release, this sword only dealt 1022 damage, 2044 when maxed and lacked any regenerative buffs. This was fixed shortly after '''Floor 10'''<nowiki/>'s addition.
+*In the '''v160''' update on the 31st January, 2022 this weapon was revamped, being given a new grip, handguard and a much more slender blade.
+*Since 7/4/20 from [[Hypersiddia|Hypersiddia's]] release, '''Soulrender's''' stamina regeneration has been nerfed to 5% instead of 10%. This also goes for [[Kusanagi]], [[Destiny's Song]], and [[Retribution]] (prior of Christmas 2021).
+**This was later increased to 8% in the '''v158''' balancing update.
+**This is similar to the <span style="color:#970DAA">Legendary</span> weapons of [[Va' Rok]] during '''Floor 10''''s release.
+*The blade of this sword looks similar to the blade of Ichigo's sword "Zangetsu" in its Shikai form from the anime "Bleach".
+*Prior to '''v160''', this sword had a rough resemblance to a cleaver knife due to the shape of the hilt and the lack of a handguard.
+*People often address this weapon as "Soul" as a shortened nickname.
+**However, as the [[♥️ Chest (Valentine's)|Soul Aura]] exists and is a frequently discussed item, the two may be confused.
+* Since '''v160''', the edge of this sword is segmented ever so slightly - much like [[Suspension]] and [[Mystic Gemblade]].
+
+[[Category:Drop Item]]
+[[Category:F10]]
+[[Category:Katana]]
+[[Category:Legendary]]
+[[Category:Level 100]]
+[[Category:Regeneration]]
+[[Category:Transylvania]]
+[[Category:Weapons]]
+[[Category:Boss Drop]]
+[[Category:Stamina]]

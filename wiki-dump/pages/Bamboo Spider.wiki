@@ -1,0 +1,39 @@
+{{Mob infobox
+|found =
+*[[Hidden Wilds]]
+*[[Catacombs]]
+*[[Rotted Guardhouse]]
+*[[Catacombs (Powers Event)]]
+|hp = 7,750
+|dmg = 365
+|respawn time = 30s 
+|exp = 260
+|vel = 100 - 125
+|drops =
+[[Elfie Blade]] [[File:Elfie Blade.png|20x20px]]
+|image = <gallery>
+Bamspider.png | Original
+File:Spiderv2.png | Catacombs
+</gallery>
+|description = Bigger version of [[Bamboo Spiderling]].
+|type=Mob}}
+
+== Overview ==
+The '''Bamboo Spider '''is a mob found in [[Hidden Wilds]].
+
+It has a 2% chance of dropping the [[Elfie Blade]]. 
+
+== Trivia ==
+
+* The '''Bamboo Spider''' is similar to the trapdoor spider in ''Shard Online.''
+* The '''Bamboo Spider''' is a larger variation of the [[Bamboo Spiderling]].
+*[[Black Widow]] is a variant of this mob.
+
+[[Category:F4]]
+[[Category:Mobs]]
+[[Category:Hidden Wilds]]
+[[Category:Event Catacombs]]
+[[Category:Dungeon]]
+[[Category:Catacombs]]
+[[Category:Rotted Guardhouse]]
+[[Category:Spider]]

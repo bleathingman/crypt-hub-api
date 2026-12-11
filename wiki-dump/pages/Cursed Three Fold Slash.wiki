@@ -1,0 +1,38 @@
+{{Unavailable|type=Ability|desc=This Skill is currently <b>not obtainable</b> in game via normal means of farming.}}
+{{Ability_infobox
+|image=<gallery>
+Cursed Three Fold Slash.png | Icon
+Better Three Fold Slash.gif | In-use
+CTFS pity.png | Pity
+</gallery>
+|type=Offensive
+|obtain= [[Terror Incarnātus, The Eldritch Unbound]]
+|damage=
+<div style="text-align:left;">1530%
+<small>
+*510%  (First Slash) 
+*510%  (Second Slash) 
+*510% (Third Slash)
+</small></div>
+|cost=40%
+|description=Release a combo of 3 cursed slashes, promising great return if they hit their mark, however this attack demands a sacrifice of life taking far more if  you don't.
+|cooldown=7s}}
+== Overview ==
+'''{{PAGENAME}}''' is a Katana [[Skills|skill]] dropped by [[Terror Incarnātus, The Eldritch Unbound]]
+The drop rate for this item is '''0.05% (1/2,000)''', however, it is guaranteed to drop after '''315''' kills due to a unique pity system.
+
+'''As it is a skill, this cannot be traded.'''
+
+==Trivia==
+*'''{{PAGENAME}}''' is the first Katana exclusive skill that can be obtained through events.
+* Using this skill along with [[Cursed Enhancement]] and the newly added weapon [[Primordial Imprisonment]], you can deal up to 3,958,875 or 7,917,750 if every slash is a critical hit. Enough to get full 7,000,000 credit requirement from [[Aeganatos, The Sunken Sovereign]] in a single skill usage.
+*On '''March 8th, 2026''', the drop rate of this item changed from '''0.025%''' to '''0.05%'''.
+
+
+[[Category:Skills]]
+[[Category:Event]]
+[[Category:Pity]]
+[[Category:Drop]]
+[[Category:Drop Item]]
+[[Category:Permafrost Purgatory]]
+[[Category:Boss Drop]]

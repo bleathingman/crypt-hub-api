@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Halloween's Vengeance.png | Icon
+halloweens vengeance.png | In-game
+</gallery>
+|type=Limited Greatsword
+|rarity=Legendary
+|level=250
+|dmg=Clean: 5,800
+Max: 11,600
+|crit=15%
+|abilities=*+12% Health Regeneration
+*+12% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 20,000,000
+|obtain=[[Helmfirth Exclusive Shop]]|description=TBA}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 250 Greatsword, purchasable for 20,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]]. It has a 15% critical chance and deals 5,800 damage. When [[Upgrading|upgraded]] to +20, it deals 11,600 damage. In addition, it grants the user a +12% health regeneration buff and a +12% stamina regeneration buff.
+
+==Trivia==
+*This weapon was made for the game [https://www.roblox.com/games/428375933/The-Legend-of-The-Bone-Sword-RPG The Legend of the Bone Sword RPG], later to be added to the shop in '''Helmfirth''' with permission due to one of the contributors having worked on that game prior.
+*This weapon emits an orange color light.
+*This weapon was added to the [[Helmfirth Exclusive Shop]] on the '''October 6th, 2024'''.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Level 250]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

@@ -1,0 +1,245 @@
+{{Location infobox
+|image = 
+F12.png
+|name={{PAGENAME}}
+|floor = 12
+|theme = F12
+|level = 200-400
+|type = Inhabited
+|inhabitants = 
+*[https://swordburst2.fandom.com/wiki/Chests#Ancient Ancient Chest]
+*[https://swordburst2.fandom.com/wiki/Chests#Ancient_Wood Ancient Wood Chest]
+* [[Crystal Lizard]]
+* [[Newborn Abomination]]
+* [[Scav]]
+* [[Bat]]
+* [[Failed Experiment]]
+* [[Orange Failed Experiment]]
+* [[Blue Failed Experiment]]
+* [[Radio Slug]]
+* [[Elite Scav]]
+* [[File:MinibossIcon.png|20px]] [[C-618 Uriotol, The Forgotten Hunter]]
+* [[File:MinibossIcon.png|20px]] [[Radioactive Experiment]]
+* [[File:MinibossIcon.png|20px]] [[Limor the Devourer]]
+* [[File:MinibossIcon.png|20px]] [[Warlord]]
+* [[File:BossIcon.png|20px]] [[Suspended Unborn]]
+|description = An apocalyptic wasteland of what once was part of  [[Hypersiddia]], filled with mutants and monsters. Remnants of [[Rogue Android]]s and [[Watcher]]s can be found around these ruins. Even the remnants of the mighty [[Saurus, the All-Seeing]] can be found within [[Linkton Junkyard]].}}
+
+== Overview ==
+Floor 12 Consists of 2 sub-floors (much like how [[Virhst Woodlands]], [[Arcadia]] and [[Battle Arena]] are all floor 1): '''Sector-235''' and [[Atheon's Realm]]. [[Atheon's Realm]] can be accessed through a gate behind the floor's main boss: [[Suspended Unborn]].
+
+'''Sector-235''' is the 12th floor of <i>Swordburst 2</i>. It is an inhabited floor, consisting of 5 [[Locations|sub-areas]]: 
+
+*[[Linkton Junkyard]]
+*[[Domain of the Undoer]]
+*[[Sector 01 Entrance]]
+*[[Marshlands]]
+*[[Chamber of the Unknown Lifeform]]
+
+Players can get to this floor by defeating the boss [[Saurus, the All-Seeing]] in [[Hypersiddia]].
+
+==Interactive Map==
+<interactive-map name="Sector-235 (F12)" />
+
+==Trivia==
+* This floor was released on the 24th of July, 2023.
+*'''Sector-235''' is the only floor to have numbers in its name.
+*'''Sector-235''' is infamous for being too unfair for the more casual players, as it is rumored to be balanced around usage of the [[:Category:Level 250|Level 250 Burst Weapons]].
+** For those who don't have level 250 Burst Weapons, getting your hands on a decently long [[:Category:Rarities|Legendary]] level 200 weapon and [[upgrading]] it to max is crucial to have a somewhat decent experience on this floor (getting 2 [[Boomshock Shield|Boomshock Shields]] and/or a maxed [[Retrograde Platemail]] is also highly recommended). If you don't have the RNG or will power to get such commodities, good luck out there.
+* '''Sector-235''' currently holds the record of most legendary armors within 1 floor, being 4: [[Crownsguard Fatigues]], [[Exiled Deathplate]], [[Vanquished Tunic]], and [[Darken Scholar]].
+** This used to be tied with [[Hypersiddia]] at 3, until [[Darken Scholar]] was added on the 26th of March, 2025.
+*This floor along with '''[[Hypersiddia]]''' are the only two to drop [[Upgrade Crystal|Legendary Upgrade Crystals]] from all mobs.
+*'''{{PAGENAME}}''' has the most drops ([[Item Database|Items]] + [[Skills]], but not [[Upgrade Crystal|Upgrade Crystals]] or [[Upgrade Protection Scroll]]) of all floors, being 63. Beating [[Hypersiddia]] with only 59.
+*'''{{PAGENAME}}''' has the second largest level range of any floor, being 86 levels. Starting at level 200 and ending at level 285.
+**[[Hypersiddia]] beats this by 10 levels, starting at level 110 and ending at level 200.
+**If you'd count [[Atheon's Realm]] together with '''{{PAGENAME}}''' the level range would beat [[Hypersiddia]], reaching 126 levels.
+***Or if you'd count [[Stick]] too it would raise even further to 151 levels.
+
+==Drops==
+<div style="border: 1px solid #a65e1f; padding: 2px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 5px; clear: both;">
+<b><center>Tributes dropped on this floor.</center></b>
+</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="90" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="7" bordercolor="#a65e1f" bordersize="1" ;="" clear:="" both;"="">
+Black Crafter's Outfit.png|<center><b><big>[[Black Crafter's Outfit]]</big></b></center>|link=Black Crafter's Outfit
+Derezzed Dark Disc.png|<center><b><big>[[Derezzed Dark Disc]]</big></b></center>|link=Derezzed Dark Disc
+Daunted Dark Disc.png|<center><b><big>[[Daunted Dark Disc]]</big></b></center>|link=Daunted Dark Disc
+Divulged Dark Disc.png|<center><b><big>[[Divulged Dark Disc]]</big></b></center>|link=Divulged Dark Disc
+Destined Dark Disc.png|<center><b><big>[[Destined Dark Disc]]</big></b></center>|link=Destined Dark Disc
+Punisher.png|<center><b><big>[[Punisher]]</big></b></center>|link=Punisher
+Demon's Light.png|<center><b><big>[[Demon's Light]]</big></b></center>|link=Demon's Light
+</gallery>
+|}
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #a65e1f" | Enemy
+! style="text-align:center; background-color: #a65e1f" | Respawn Time
+! style="text-align:center; background-color: #a65e1f" | Health
+! style="text-align:center; background-color: #a65e1f" | Exp
+! style="text-align:center; background-color: #a65e1f" | Damage
+! class="unsortable" style="text-align:center; background-color: #a65e1f" | Vel
+! class="unsortable" style="text-align:center; background-color: #a65e1f" | Drops
+|-
+|[[Crystal Lizard]]
+|30s
+|250,000 
+|600
+|4,500
+|500-1,000
+|{{ItemIcon|Severance}}{{ItemIcon|Mechanized Bloodbane}}{{ItemIcon|Hell Curve}}{{ItemIcon|Titanium Sabre}}{{ItemIcon|Sunset}}{{ItemIcon|Falz's Raiment}}{{ItemIcon|The Relic}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Radio Slug]]
+|30s
+|310,000
+|900
+|5,600
+|500-750
+|{{ItemIcon|Bloodrender}}{{ItemIcon|Stinger XE-VII}}{{ItemIcon|Ringblade}}{{ItemIcon|Jaws Of Hell}}{{ItemIcon|Imperial Scouter}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Newborn Abomination]]
+|30s
+|630,000
+|1,200
+|8,566
+|1,000-1,500 
+|{{ItemIcon|Sentinel}}{{ItemIcon|Ringmaster}}{{ItemIcon|Revolutionizer}}{{ItemIcon|DG-59}}{{ItemIcon|Voived Cloak}}{{ItemIcon|Astra Guidant}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Bat]]
+|30s
+|840,000
+|1,800
+|7,500
+|1,500-2,000
+|{{ItemIcon|Rejuvenator}}{{ItemIcon|Sokashi}}{{ItemIcon|Felthorn}}{{ItemIcon|Fusion Spear}}{{ItemIcon|Solem Mantle}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Scav]]
+|30s
+|400,000
+|1,000
+|6,899
+|1,000-1,500
+|{{ItemIcon|Narcoleptic}}{{ItemIcon|Kineto}}{{ItemIcon|Disintegrator}}{{ItemIcon|Dystopian Guardian}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Elite Scav]]
+|30s
+|725,000
+|1,350
+|7,100
+|1,250-1,750
+|{{ItemIcon|Ringmaster}}{{ItemIcon|Throneguard}}{{ItemIcon|Flameborne}}{{ItemIcon|Villainous Tungsten Trident}} {{ItemIcon|Emerald Bulwark}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Failed Experiment]]
+|30s
+|100,000
+|500
+|3,500
+|250-500
+|{{ItemIcon|Photon Spear}}{{ItemIcon|Abyssal Wanderer}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Blue Failed Experiment]]
+|30s
+|100,000
+|600
+|4,000
+|300-600
+|{{ItemIcon|Bluesteel Edge}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Orange Failed Experiment]]
+|30s
+|125,000
+|600
+|3,500
+|250-500
+|{{ItemIcon|Photon Claymore}}{{ItemIcon|Renatus}}{{ItemIcon|Photon Spear}}{{ItemIcon|Legendary Upgrade Crystal}}
+|}
+
+===Chests===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #a65e1f" | Chests
+! style="text-align:center; background-color: #a65e1f" | Respawn Time
+! style="text-align:center; background-color: #a65e1f" | Health
+! style="text-align:center; background-color: #a65e1f" | Exp
+! class="unsortable" style="text-align:center; background-color: #a65e1f" | Vel
+! class="unsortable" style="text-align:center; background-color: #a65e1f" | Drops
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Ancient Ancient Chest]
+|1m 30s
+|1
+| -
+|1,000 - 2,500
+| {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Ancient_Wood Ancient Wood Chest]
+|3m
+|5,000,000
+|5,000
+|10,000 - 15,000
+| {{ItemIcon|Stick}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #a65e1f" | Enemy
+! style="text-align:center; background-color: #a65e1f" | Respawn Time
+! style="text-align:center; background-color: #a65e1f" | Health
+! style="text-align:center; background-color: #a65e1f" | Exp
+! style="text-align:center; background-color: #a65e1f" | Damage
+! class="unsortable" style="text-align:center; background-color: #a65e1f" | Vel
+! class="unsortable" style="text-align:center; background-color: #a65e1f" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Radioactive Experiment]]'''
+|90s
+|7,000,000 
+|25,000
+|21,313
+|5,500-6,750
+|{{ItemIcon|Starcutter}}{{ItemIcon|Xilphas}}{{ItemIcon|Darken Scholar}}{{ItemIcon|Experimental Sovereign}}{{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Experimental Ore}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Warlord]]'''
+|45s
+|7,500,000
+|35,000
+|25,000
+|6,000-7,500
+|{{ItemIcon|Flamemour}}{{ItemIcon|Superior}}{{ItemIcon|Aoi-tachi}}{{ItemIcon|Falchion}}{{ItemIcon|Gae Bolg}}{{ItemIcon|Nuclear Sovereign}}{{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Nuclear Ore}}
+|-
+|[[File:MinibossIcon.png|20px]] [[Limor the Devourer|'''Limor the Devourer''']]
+|45s 
+|8,750,000
+|20,000 
+|40,000
+|7,500-9,000
+|{{ItemIcon|Witherer}}{{ItemIcon|Ravoris}}{{ItemIcon|Igalima}}{{ItemIcon|Crownsguard Fatigues}}{{ItemIcon|Cypher Mage}}{{ItemIcon|Radioactive Sovereign}}{{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Radiated Ore}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[C-618 Uriotol, The Forgotten Hunter]]'''
+|45s
+|4,000,000
+|25,000
+|18,500
+|9,000-12,500
+|{{ItemIcon|Blood's Influence}}{{ItemIcon|Vanquished Tunic}}{{ItemIcon|Chronolyx}}{{ItemIcon|Infernal Sovereign}}{{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Infernal Ore}}
+|-
+|[[File:BossIcon.png|20px]] '''[[Suspended Unborn]]'''
+|90s
+|15,000,000
+|40,000
+|37,500
+|7,000-8,000
+|{{ItemIcon|Reconciler}}{{ItemIcon|Susawono}}{{ItemIcon|Perception}}{{ItemIcon|Augustus}}{{ItemIcon|Exiled Deathplate}}{{ItemIcon|Verdant Shield}}{{ItemIcon|Legendary Upgrade Crystal}}{{ItemIcon|Swordstorm Chain}}
+|}
+
+[[Category:Sector-235]]
+[[Category:Floors]]
+[[Category:Locations]]
+[[Category:F12]]
+[[Category:Level 200]]
+[[Category:Level 210]]
+[[Category:Level 220]]
+[[Category:Level 230]]
+[[Category:Level 250]]
+[[Category:Level 275]]
+[[Category:Level 285]]
+[[Category:Level 290]]
+[[Category:Level 325]]
+[[Category:Tributes]]

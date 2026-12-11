@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Yokai Rephaser.png | Icon
+Yokai Rephaser In-game.png  | In-game
+Km 20240722 240p 12f 20240722 180631.gif | Aura-gif
+</gallery>
+|type=Limited Merchant (Limited Katana)
+|rarity=Tribute
+|level=400
+|dmg=Clean: 25,000
+Max: 50,000|crit=35%|abilities=*+45% Health Regeneration
+*+45% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 300,000,000
+|obtain=[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 400 Katana, purchasable for 300,000,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 35% critical chance and does 25,000 damage. When [[Upgrading|upgraded]] to +20, it does 50,000 damage. In addition, it grants the user a +45% health regeneration buff and +45% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''July 21st, 2024'''.
+
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Katana]]
+[[Category:Level 400]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

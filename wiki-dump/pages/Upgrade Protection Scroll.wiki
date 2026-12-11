@@ -1,0 +1,71 @@
+{{NoItem}}
+{{Item infobox
+|image = <gallery>
+Upgrade Protection Scroll.png |
+</gallery>
+|type = Miscellaneous
+|obtain =
+*[[Chests]]
+*[[Quests]]
+*[[Rekindled Unborn]]
+|rarity = Rare
+|cost =  <s><span style="color:#AB8C42;">50 [[File:RobuxIcon.png|15px]]<br> 1,200 [[File:RobuxIcon.png|15px]] (X30)
+|description = An ancient scroll, inscribed with a chant to temporarily enhance the affected item.
+}}
+
+== Overview==
+The '''Upgrade Protection Scroll''' is a rare item, that was purchasable for 50 R$ from the [[Burst Store]]. It used to be dropped by every main boss and certain mini bosses.
+
+The drop rate for this item is 2% from '''Wood Chest''', 3% from '''Iron Chest''', '''Ancient Chest''', '''Diamond Chest''', 4% from '''Gold Chest''' and '''Neon Chest'''
+
+Go to [[Chests]] for more information.
+
+==Information==
+To use the '''Upgrade Protection Scroll''', it must be selected while in the [[Upgrading|Upgrade Interface]]. To remove this item from use, select its icon.
+
+This will prevent the item from losing a level when failing but will not guarantee to raise the level.
+
+''It is recommended that '''Upgrade Protection Scrolls''''' ''are used on items of at least legendary rarity at higher levels because failed upgrades at the legendary tier or higher are significantly more devastating than that of lower rarity failures. ''
+
+==Trivia==
+*[[Rahjin the Thief King]], [[Formaug the Jungle Giant]], [[Mortis the Flaming Sear]], and [[Grim the Overseer]] did not drop this until an update on August 23rd, 2022.
+**They were removed from these bosses in a later update.
+* It is also commonly referred to as "UPS" by players.
+*A common misconception for the item is that they guarantee the item's level being raised. This is not true, as stated earlier.
+*This item drops from the most mobs in the entire game, with 22 different mobs dropping it.
+** When [[Tributes]] were first released they broke the record of the earlier statement above.
+*As of '''February 7th, 2023''', the rarity was increased from uncommon to rare
+*The scroll was removed from '''Burst Store''' around the time of the F11 dungeon release.
+*As of '''March 12th, 2023''', the '''Upgrade Protection Scroll''' only drops from '''Chests'''.
+**Although it only drops from '''Chests'''. Still, all of the [[Hypersiddia]] mini-bosses drop it.
+***Currently it can only be obtained through [[Chests]] and [[Quests]].
+
+[[Category:Drop Item]]
+[[Category:Uncommon]]
+[[Category:Consumable]]
+[[Category:Burst Store]]
+[[Category:Upgrade]]
+[[Category:Boss Drop]]
+[[Category:Mini-Boss Drop]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:F2]]
+[[Category:Redveil Grove]]
+[[Category:F3]]
+[[Category:Avalanche Expanse]]
+[[Category:F4]]
+[[Category:Hidden Wilds]]
+[[Category:F5]]
+[[Category:Desolate Dunes]]
+[[Category:F7]]
+[[Category:Entoloma Gloomlands]]
+[[Category:F8]]
+[[Category:Blooming Plateau]]
+[[Category:F9]]
+[[Category:Va' Rok]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Snowflake Gorge]]
+[[Category:Winter Event 2022]]

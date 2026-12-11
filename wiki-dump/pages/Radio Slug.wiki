@@ -1,0 +1,30 @@
+{{Mob_infobox
+|name = {{PAGENAME}}
+|image = Radio S.png
+|type = Mob
+|found = 
+* [[Sector-235]]
+* [[Domain of the Undoer]]
+|respawn time = 30s
+|hp = 310,000
+|dmg = 5,600
+|exp = 900
+|vel = 500-750
+|drops = 
+* [[Bloodrender]] [[File:Bloodrender.png|20x20px]]
+* [[Stinger XE-VII]] [[File:Stinger XE-VII.png|20x20px]]
+* [[Ringblade]] [[File:Ringblade.png|20x20px]]
+* [[Jaws Of Hell]] [[File:Jaws Of Hell.png|20x20px]]
+* [[Imperial Scouter]] [[File:Imperial Scouter.png|20x20px]]
+*[[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is an enemy found in [[Sector-235]]. When defeated, it grants the player with 900 [[Experience]] and drops [[Ringblade]], [[Imperial Scouter]], [[Stinger XE-VII]], [[Upgrade Crystal| Legendary Upgrade Crystal]], [[Jaws Of Hell]] or [[Bloodrender]].
+
+
+==Trivia==
+
+[[Category:F12]]
+[[Category:Sector-235]]
+[[Category:Mobs]]

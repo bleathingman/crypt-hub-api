@@ -1,0 +1,24 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image =Stone Gargoyle.png
+|found = [[Spooky Hollow (SB2 Event)|Spooky Hollow]]
+|respawn time = 30s
+|hp = 40 Hits
+|exp = 75
+|drops = [[Dismay]] [[File:Dismay.png|20x20px]]
+|vel = 50 - 100
+|type=Event Mob
+|dmg=5% HP}}
+
+==Overview==
+'''{{PAGENAME}}''' was a mob found in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. When defeated, it granted 75 [[experience]] and had a 1.5% chance to drop [[Dismay]].
+
+==Trivia==
+
+*This was one of the first three mobs to actually emit light. The others were the [[Mutated Pumpkin]] and [[Spiritual Hound]].
+*This mob was a recolored and resized version of a [[Va' Rok|Floor 9]] mini-boss, the [[Gargoyle Reaper]]. 
+**It even still wielded [[Cataclysm]], albeit a gray, stone version of it that emitted light. 
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Spooky Hollow]]

@@ -1,0 +1,36 @@
+*Map
+[[File:F9 main.png|center|thumb|700x600px|]]
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left;"
+! style="text-align:center;" |Location
+! style="text-align:center;" |Photo
+|-
+| By the far north edge of the map behind a wall as you climb the hill to the dungeon tower.
+|[[File:SOW 1.png|thumb|450px]]
+|-
+|On top of a stone overhang, straight from spawn on way to dungeon tower.
+|[[File:SOW 2.png|thumb|450px]]
+|-
+|On the bridge path up to the dungeon tower, behind a wall.
+|[[File:SOW 3.png|thumb|450px]]
+|-
+|At the edge of the map behind the hill with the bone ramp behind the [[Polyserpant]] area.
+|[[File:Shard of Wrath 4.png|thumb|450px]]
+|-
+|Left of spawn in a pool of lava next to some stone walls.
+|[[File:Shard of Wrath 5.png|thumb|450px]]
+|-
+|From spawn go straight and left; there will be parkour to an old portal.
+||[[File:SOW 6.png|thumb|450px]]
+|}
+
+==More Locations== 
+*Across from poly is a wall, it's behind there.
+*From the spawn on the left side, it's behind a wall with vines.
+*From the spawn, go to the castle to the left (the one with parkour).
+*Behind a tree as you keep going up the hill.
+*Next to spawn there are rocks going out of the map; the shard will be behind it.
+
+[[Category:Information]]
+[[Category:Event]]
+[[Category:Va' Rok]]

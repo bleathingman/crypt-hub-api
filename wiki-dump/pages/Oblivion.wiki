@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Oblivion.png | Icon
+Oblivion1.png | In-game
+</gallery>
+|type = Katana
+|level = 85
+|rarity = Legendary
+|dmg = Clean: 1,086
+Max: 2,172
+|crit = 15%
+|obtain = [[Gargoyle Reaper]]
+|description = A very long katana with the blade presumably folded in on itself thousands of times during forging. Despite its plain appearance it is very powerful.|cost=None}}
+==Overview==
+'''Oblivion''' is a <span style="color:#970DAA">Legendary</span> level 85 katana, dropped by the [[Gargoyle Reaper]] in [[Va' Rok]]. It has a 15% critical chance and does 1,086 damage. When [[Upgrading|upgraded]] to +20, it does 2,172 damage.<br>'''{{PAGENAME}}''' is an [[OML]] along with only '''six''' other weapons.
+
+The drop rate for this item is 0.125%.
+
+==Trivia.==
+
+*Unlike the other <span style="color:#970DAA">Legendary</span> weapons of '''Floor 9''', '''Oblivion''' lacks any regenerative boosts because its unique trait is its great length.
+*This weapon shares the same name with the Oblivion from ''Swordburst Online''.
+**Ironically, ''Swordburst Online''<nowiki/>'s '''Oblivion''' is a small dagger rather than an exceedingly long sword.
+*Players commonly use “Obliv" or "Obli” as shortened nicknames for this item.
+*It bears a resemblance in design with the Masamune from [https://finalfantasy.wikia.com/wiki/Final_Fantasy_VII Final Fantasy VII] and "[https://swordartonline.wikia.com/wiki/Karakurenai Karakurenai]" from the SAO Anime series.
+*This weapon design is comparable to [[Kusanagi]] with different color schemes; notable differences include '''Oblivion''''<nowiki/>s cu<nowiki/>rved blade and '''Kusanagi''''<nowiki/>s st<nowiki/>raight, segmented blade.
+*'''Oblivion''' used to be recognized as the longest weapon in the game before being dethroned by [[World Slayer|Worldslayer]] plus the later-added [[Contrivance]], [[Alaric]] and [[Terminus]].
+
+[[Category:Drop Item]]
+[[Category:F9]]
+[[Category:Katana]]
+[[Category:Legendary]]
+[[Category:Level 85]]
+[[Category:Va' Rok]]
+[[Category:Weapons]]
+[[Category:Mini-Boss Drop]]
+[[Category:Items]]

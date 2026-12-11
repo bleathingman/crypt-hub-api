@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Boreal Edge.png | Icon
+Borealingame.jpg | In-game
+</gallery>
+|type = Katana
+|obtain = [[Helmfirth Weapon Shop]]
+|level = 55
+|rarity = Common
+|crit = 15%
+|dmg = Clean: 524
+Max: 733
+|cost=[[File:ShopVelIcon.png|20px]] 30,000
+|description=A firm, metal katana covered in pastel-blue ice. Its hilt has blue rings and navy-blue diamond  patterns on the top and bottom, plus a small circle on the pommel. Its blade is slightly zig-zagged.}}
+
+== Overview ==
+'''Boreal Edge''' is a <span style="color:#AEAEAE">Common</span> level 55 katana, purchasable for 30,000 [[Vel]] from the [[Helmfirth Weapon Shop]] in [[Helmfirth]]. It has a 15% critical chance and deals 524 damage. When [[Upgrading|upgraded]] to +10, it does 733 damage.
+
+== Trivia ==
+
+* This sword's blade is extremely similar in shape to [[Fiery Sabre]] and [[Andalusite Blade|Andulasite Blade]].
+* Because of its icy coloration and design, this sword is easily mistaken for a [[Avalanche Expanse|Floor 3]] sword.
+
+[[Category:Common]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Katana]]
+[[Category:Level 55]]
+[[Category:Shop Item]]
+[[Category:Weapons]]
+[[Category:Items]]

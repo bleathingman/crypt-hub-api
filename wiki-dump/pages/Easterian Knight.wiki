@@ -1,0 +1,29 @@
+{{unavailable|type=Mob}}
+{{Mob infobox
+|name = Easterian Knight
+|image = Easterian Knight.png
+|type = Event Mob
+|found = *<s>[[Egg Realm 2023 (SB2 Event)|Egg Realm 2024]]</s>
+*<s>[[Egg Realm 2025 (SB2 Event)|Egg Realm 2025]]</s>
+*[[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]
+|respawn time = 30s
+|hp = 32 hits
+|exp = 60
+|vel = 20-65
+|drops = [[Divine Kaleido]] [[File:Divine Kaleido.png|20x20px]]
+|description =They don't get holidays off work.
+|dmg=3% hp}}
+
+==Overview==
+<b>{{PAGENAME}}</b> was a mob of the [[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]. It had 32 hits of HP and spawned every 30 seconds. When defeated, the player would obtain 60 Experience and 20 - 65 Vel. 
+
+It had a 0.067% chance to drop [[Divine Kaleido]].
+<br style="clear:both;" />
+
+==Trivia==
+
+* This mob was a recolored [[Petal Knight]].
+*This was the third regular mob to drop a <span style="color:#970DAA">legendary</span> weapon, after [[Pumpkin Reaper|Pumpkin Reapers]] and [[Undead Servant|Undead Servants]].
+[[Category:Mobs]]
+[[Category:Event]]
+[[Category:Egg Realm 2023]]

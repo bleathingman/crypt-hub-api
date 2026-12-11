@@ -1,0 +1,30 @@
+{{ItemID}}
+{{Item_infobox
+|name=Aurelite Vanguard
+|image=<gallery>
+Aurelite Vanguard.png| Icon
+Aurelitefront.png | In-game (Front)
+AureliteBack.png | In-game (Back)
+</gallery>
+|type=Armor
+|rarity=Rare
+|level=415
+|def=Clean: 417,015
+Max: 583,821
+|abilities=+27% Health Regeneration
++27% Stamina Regeneration
+|obtain=[[Shark]]
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Rare}} level 415 Armor, dropped by [[Shark]] in [[Atlantis]]. At base, it provides the player with 417,015 defense, and when upgraded to +15, it provides the player with 583,821 defense. In addition, it grants the user a 27% health and stamina regeneration buff.
+
+==Trivia==
+
+[[Category:Rare]]
+[[Category:Level 415]]
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Atlantis]]

@@ -1,0 +1,42 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.25|type=item}}
+{{Item_infobox
+|name=Hippolyta
+|type=Spear
+|rarity=Legendary
+|level=375
+|dmg=Clean: 22,450
+Maxed: 44,900
+|crit=21%
+|obtain=[[Tworz, The Ancient]]
+|image=<gallery>
+Hippolyta.png | Icon
+Hippolyta 1.png | In-game
+HippolytaLowRes.png | Render
+</gallery>
+|abilities=
+*+20% health regeneration
+*+20% stamina regeneration
+}}
+==Overview==
+''' Hippolyta ''' is a <span style="color:#970DAA">Legendary</span> level 375 spear dropped by [[Tworz, The Ancient Tree|Tworz, The Ancient]] in [[Eternal Garden]]. It has a 21% critical chance and does 22,450 damage. When upgraded to +20, it does 44,900 damage. In addition, it grants the user a +20% health and stamina regeneration buff.
+
+The drop rate for this item is 0.125%.
+
+== Trivia ==
+*The creator of '''{{PAGENAME}}''' is [https://www.roblox.com/users/224623638/profile?friendshipSourceType=PlayerSearch MidnightFlameXX]
+
+[[Category:Spear]]
+[[Category:Level 375]]
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Eternal Garden]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Mini-Boss Drop]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:F12.25]]

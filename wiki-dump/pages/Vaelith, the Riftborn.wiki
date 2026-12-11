@@ -1,0 +1,79 @@
+<span style="font-weight:800;font-size:130%;font-style:italic;background:linear-gradient(180deg, #6859d8, #8e68e9);-webkit-background-clip:text;color:transparent;-webkit-text-stroke:0.8px #41316f;text-shadow:0 0 2px rgba(0,2,4,5),0 2px 5px rgba(255, 102, 0),0 10 10px rgba(0, 34, 154);">"Reflection of Cosmos"</span>
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = Vaelith, the Riftborn image.png
+|found =
+*[[The Between]] (Wave 25)
+|drops =
+* [[Fracture Fang]] [[File:Fracture Fang.png|20x20px]]
+* [[Riftcleaver]] [[File:Riftcleaver.png|20x20px]]
+* [[Riftborn Scepter]] [[File:Riftborn Scepter.png|20x20px]]
+* [[Vaelith’s Needle]] [[File:Vaelith’s Needle.png|20x20px]]
+* [[Riftborn Robes]] [[File:Riftborn Robes.png|20x20px]] (Normal)
+* [[Riftborn Armor]] [[File:Riftborn Armor.png|20x20px]] (Normal)
+* [[Catalyst Runes]] [[File:Catalyst Runes.png|20x20px]] (1 Elite)
+|type = Boss}}
+== Overview ==
+'''{{PAGENAME}}''' is an expedition boss in [[The Between]] and appears on '''Wave 25''' on Normal, Hard, and Elite. Health is not set separately on each difficulty. Vaelith cannot roll a variant. Attack damage listed as a percent is a percent of your max health.
+
+{| class="article-table" style="text-align:center;"
+! Difficulty !! Floor Remnants
+|-
+| Normal || 2,300
+|-
+| Hard || 5,250
+|-
+| Elite || 11,500
+|}
+
+When defeated, Vaelith leaves a '''Reward Chest'''.
+
+== Skills ==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width:100%;"
+! style="text-align:center;width:20%;" | Skill
+! style="text-align:center;" | Description
+|-
+| style="text-align:center;" | <span style="color:#4a89ff">Rift Detonation</span>
+|
+*<span style="color:#4a89ff">Description:</span> Locks for 0.5 seconds, rises for 2 seconds up to 45 studs, and sends orbs that last 1.5 seconds before the rift detonates. The orbs home in.
+|}
+
+== Drops ==
+All drops come from the '''Reward Chest'''.
+
+=== Weapons ===
+{| class="article-table sortable"
+! Weapon !! Type !! Rarity !! Level !! Normal !! Hard !! Elite
+|-
+| [[Fracture Fang]] {{ItemIcon|image=Fracture Fang.png}} || Longsword || {{Rare}} || 100 || 20% || 24% || 30%
+|-
+| [[Riftcleaver]] {{ItemIcon|image=Riftcleaver.png}} || Greatsword || {{Rare}} || 125 || 10% || 12% || 15%
+|-
+| [[Riftborn Scepter]] {{ItemIcon|image=Riftborn Scepter.png}} || Spear || {{Legendary}} || 135 || 5% || 6% || 7.5%
+|-
+| [[Vaelith’s Needle]] {{ItemIcon|image=Vaelith’s Needle.png}} || Rapier || {{Legendary}} || 150 || 2.5% || 3% || 3.75%
+|}
+
+=== Armor ===
+Normal difficulty only.
+{| class="article-table"
+! Item !! Rarity !! Level !! Chance
+|-
+| [[Riftborn Robes]] {{ItemIcon|image=Riftborn Robes.png}} || {{Legendary}} || 100 || 4%
+|-
+| [[Riftborn Armor]] {{ItemIcon|image=Riftborn Armor.png}} || {{Legendary}} || 150 || 2.5%
+|}
+
+=== Catalyst Runes ===
+Normal chests do not drop [[Catalyst Runes]]. Elite chests drop 1.
+
+== See also ==
+* [[The Between]]
+* [[Aegor, Warden of the Deep]]
+* [[Nythrane, the Hollow Flame]]
+* [[Rubricatus, The Sentinel of Order]]
+
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Mobs]]
+[[Category:Boss]]

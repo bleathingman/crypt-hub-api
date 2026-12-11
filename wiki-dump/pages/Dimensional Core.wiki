@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Dimensional Core.png | Icon
+Image-63.png | In-game
+Dimensional Core effect.gif | Effect
+</gallery>
+|type= (Limited Katana)
+|rarity=Tribute
+|level=400
+|dmg=Clean: 30,000
+Max: 60,000
+|crit=35%
+|abilities=*+40% Health Regeneration
+*+40% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 195.000.000
+|obtain=[[Helmfirth Exclusive Shop]]}}
+
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 400 Katana, purchasable for 195,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]]. It has a 35% critical chance and deals 30,000 damage. When [[Upgrading|upgraded]] to +20, it deals 60,000 damage. In addition, it grants the user a +40% health regeneration buff and a +40% stamina regeneration buff.
+
+==Trivia==
+*This weapon was added to the [[Helmfirth Exclusive Shop]] on '''August 24th, 2024'''.
+*This weapon has a built-in aura. <small>(See effect for details)</small>
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Katana]]
+[[Category:Level 400]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

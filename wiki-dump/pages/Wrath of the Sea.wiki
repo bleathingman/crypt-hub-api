@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox 
+|name={{PAGENAME}}
+|image=<gallery>
+Wrath of the Sea.png | Icon
+Wrath of the Sea 2.png | In-game 
+wratheffect.gif | Effect
+</gallery>
+|type=(Limited Longsword)
+|rarity=Legendary
+|level=200
+|dmg=Clean: 3,400
+Max: 6,800
+|crit=15%
+|abilities=*+6% Health Regeneration
+*+6% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 10,000,000
+|obtain=[[Helmfirth Exclusive Shop]]|description=TBA}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 200 Longsword, purchasable for 10,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]]. It has a 10% critical chance and deals 3,400 damage. When [[Upgrading|upgraded]] to +20, it deals 6,800 damage. In addition, it grants the user a +6% health regeneration buff and a +6% stamina regeneration buff.
+==Trivia==
+*This weapon was made for the game [https://www.roblox.com/games/428375933/The-Legend-of-The-Bone-Sword-RPG The Legend of the Bone Sword RPG], later to be added to the shop in '''Helmfirth''' with permission due to one of the contributors having worked on that game prior.
+*This weapon has a built-in aura and emits light. <small>(See effect for details)</small>
+*This weapon was added to the [[Helmfirth Exclusive Shop]] on '''October 6th, 2024'''.
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 200]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

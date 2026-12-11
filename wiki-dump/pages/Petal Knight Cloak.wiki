@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Petal Knight Cloak.png | Icon
+PetalKnight_Front.png | In-game (Front)
+PetalKnight_Back.png | In-game (Back)
+SboPetalKnightCloak.png | SBO
+</gallery>
+|type = Armor
+|obtain = [[Petal Knight]]
+|level = 70
+|rarity = Rare
+|def = Clean: 5,828
+Max: 8,159
+|abilities =
++6% Stamina Regeneration
+|description = A dull magenta shroud and yellow shoulder pads.
+}}
+
+== Overview ==
+'''Petal Knight Cloak''' is a <span style="color:#117CAE">Rare</span> level 70 [[Item Database|armor]], dropped by the [[Petal Knight]]s. At base, it has a 5,828 defense. When [[Upgrading|upgraded]] to +15, it provides the player 8,159 defense. In addition, it grants the user a +6% stamina regeneration buff.
+
+The drop rate for this item is 1%.
+
+== Trivia ==
+*'''Petal Knight Cloak''' originates from the game ''Swordburst Online.''
+*'''Petal Knight Cloak'''<nowiki/>'s f<nowiki/>irst texture was identical to '''Solaire of Astora''''s armor from the series ''Dark Souls''.
+*The shoulder pauldrons on this armor can be mistaken for skin. 
+
+[[Category:Level 70]]
+[[Category:Rare]]
+[[Category:Armor]]
+[[Category:F8]]
+[[Category:Drop Item]]
+[[Category:Blooming Plateau]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Items]]

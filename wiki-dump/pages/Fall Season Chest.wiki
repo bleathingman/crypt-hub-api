@@ -1,0 +1,61 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:FallSeasonChest.png|centre|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Jack O' Lantern
+| icon = Jack O' Lantern.png
+| image1 = Pumpkinn.png
+| image2 = Jack O' Lantern GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Crimson Echoes
+| icon = Crimson Echoes.png
+| image1 = Crimss.png
+| image2 = Crimson Echoes GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Sun Spot
+| icon = Sun Spot.png
+| image1 = Leafs.png
+| image2 = Sun Spot GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Autumn Leaves
+| icon = Autumn Leaves.png
+| image1 = Leaves.png
+| image2 = Autumn Leaves GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Treat
+| icon = Treat.png
+| image1 = Treats.png
+| image2 = Treat GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Deep Dread
+| icon = Deep Dread.png
+| image1 = Skull.png
+| image2 = Deep Dread GIF.gif
+}}
+|}
+
+[[Category:Aura]]
+[[Category:Chest]]
+[[Category:Common]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Burst Store]]
+[[Category:Unobtainable]]
+[[Category:Accessory]]
+[[Category:Items]]
+[[Category:Accessories]]

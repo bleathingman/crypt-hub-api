@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Toxicity.png | Icon
+Toxicityretake.PNG | In-game
+</gallery>
+| type = Greatsword
+| level = 200
+| rarity = Legendary
+| crit = 18%
+| dmg = Clean: 3,662
+Max: 7,324
+| obtain = [[Za, the Eldest]]
+| abilities =
+* +4% Health Regeneration
+* +4% Stamina Regeneration
+| description = }}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 200 greatsword, dropped by [[Za, the Eldest]] in [[Hypersiddia]]. It has an 18% critical chance and does 3,662 damage. When [[Upgrading|upgraded]] to +20, it does 7,324 damage. In addition, it grants the user a +4% health and stamina regeneration buff.
+
+The drop rate for this item is 0.125%.
+
+== Trivia ==
+* '''Za, the Eldest wields''' a larger, recolored version of this sword.
+*The lines on this weapon's blade have a matrix-style binary code texture which was also present on the crossguard of [[Binary Encoder]].
+*The center of this sword's blade is hollow, similar to [[Retribution]].
+*Unlike other greatswords, the edges of '''Toxicity''' appear to be completely blunt.
+*Unlike any other swords, '''Toxicity'''<nowiki/>'s handguard has a twisting shape.
+[[Category:Hypersiddia]]
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:Greatsword]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:2HSword]]
+[[Category:Health]]
+[[Category:Level 200]]
+[[Category:Items]]

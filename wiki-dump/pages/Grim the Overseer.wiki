@@ -1,0 +1,62 @@
+{{Mob infobox
+|name = Grim the Overseer
+|image = <gallery>
+Grim the Overseer.png | In-game
+Game Master SAO.webp | Anime
+</gallery>
+|type = Boss
+|found = *[[Transylvania]]
+*[[Lair of Torment]]
+|respawn time = 1m 30s
+|hp = 1,175,000
+|exp = 10,320
+|vel = 300 - 1,500
+|drops = * [[Retribution]] [[File:Retribution.png|20x20px]]
+* [[Seraphic Gaze]] [[File:Seraphic Gaze.png|20x20px]]
+* [[Faithkeeper]] [[File:Faithkeeper.png|20x20px]]
+* [[Obsidian Shadowblade]] [[File:Obsidian Shadowblade.png|20x20px]]
+* [[Soulrender]] [[File:Soulrender.png|20x20px]]
+* [[Destiny's Song]] [[File:Destiny's Song.png|20x20px]]
+* [[Dreadnought]] [[File:Dreadnought.png|20x20px]]
+* [[Divine Platemail]] [[File:Divine Platemail.png|20x20px]]
+* [[Liberator's Vengeance]] [[File:Liberator's Vengeance.png|20x20px]]
+* [[Cursed Enhancement]] [[File:Cursed Enhancement.png|20x20px]]
+* [[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|dmg=1,750
+|description=A grand, skeletal figure adorned in red and gold robes. They telekinetically wield a bright red and maroon scythe.}}
+
+==Overview==
+'''Grim the Overseer''' is the boss of [[Transylvania]]. They have 1,175,000 HP and spawn every 1 minute and 30 seconds.
+
+When defeated, the player will obtain 10,320 [[Experience]] and 300 - 1,500 [[Vel]]. They may drop [[Retribution]], [[Seraphic Gaze]], [[Faithkeeper]], [[Obsidian Shadowblade]], [[Soulrender]], [[Destiny's Song]], [[Dreadnought]], [[Divine Platemail]], [[Liberator's Vengeance]], [[Cursed Enhancement]] or [[Upgrade Crystal|Legendary Upgrade Crystal]]. Additionally, defeating them grants access to [[Hypersiddia]].
+
+==Strategy==
+'''This strategy may not work anymore''', however, one can lead '''Grim''' towards the entrance or portal-room pathways. If you were to touch the boundaries near the pathways, and swiftly move to the left or right, you'll be able to walk away. Due to their model, '''Grim''' will now be stuck and will block any [[Undead Servant]]s to come further. By using a long-range weapon, such as [[Oblivion]] or [[Kusanagi]], you'll be able to hit '''Grim''' without taking damage.
+
+If other players were to join this session, they can use [[Skills|skills]] to deal additional damage or use '''blocks''' and attack head on. The latter is not recommended as it could lead to '''Grim''' becoming unstuck and recovering their HP.
+<br style="clear:both;" />
+
+==Trivia==
+*'''Grim the Overseer''' doesn't actually hold their scythe but rather telekinetically swings at the player with hand gestures.
+*Portions of '''Grim the Overseer '''heavily resemble the ''Game Master'' (a.k.a. ''[https://swordartonline.fandom.com/wiki/Kayaba_Akihiko Akihiko Kayaba]'') from the ''[https://swordartonline.fandom.com/wiki/Sword_Art_Online_Wiki Sword Art Online]'' anime series.
+**This is likely because they were originally intended to be the final boss of the game, however, this is no longer the case after the introduction of [[Hypersiddia]] and [[Sector-235]].
+*The weapon held by this boss is [[Bone Reaper]], recolored to have a black and red color scheme. 
+**This altered '''Bone Reaper''' is similar to [[Cataclysm]], which is held by the [[Gargoyle Reaper]], though '''Grim the Overseer''' does not drop their scythe. 
+***Out of all floors' main bosses that wield weapons, '''Grim the Overseer''' is the only one that does not drop the weapon they uses.
+*Outrunning this boss is difficult as its speed surpasses a player's walk speed.
+*Many players may prefer to grind [[Baal, The Tormentor|Baal, the Tormentor]] instead as they have less HP and are typically easier to defeat.
+*As of '''Version 179''', this boss received a damage cap limited to 70,500 damage per hit.
+*'''Grim the Overseer''' is the first and only main boss that drops different levels of legendaries (Levels 100 and 110).
+** In addition, this boss drops the most legendary drops out of any boss - 9.
+*'''Grim the Overseer''' is the first boss to drop one of every item category - longswords (3), greatswords (2), a katana, a rapier, a spear, an armor, a misc. item (shield) and a skill.
+**The only other boss that has this variety of drops is [[Atheon]].
+*During '''November 25th, 2023''', this boss has received an xp buff and '''Legendary Upgrade Crystal''' in it's drop table.
+
+[[Category:Mobs]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Boss]]
+[[Category:Dungeon]]
+[[Category:Eve Citadel]]
+[[Category:Lair of Torment]]
+[[Category:Skeleton]]

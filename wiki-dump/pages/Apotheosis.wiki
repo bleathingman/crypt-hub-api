@@ -1,0 +1,52 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Apotheosis.png | Icon
+Apotheosis in-game.png | In-Game
+Burst shield concept.png | Concept Art
+Apotheosis Render.png | Render
+</gallery>
+|type = Accessory (Shield)
+|rarity = Burst
+|level = 300
+|def = 34,670
+|obtain = [[Crystal Forge]]
+|abilities = *+40% Stamina Regeneration
+*+40% Health Regeneration
+|desc=|description=.|cost=None}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a level 300 <span style="color:#340001">Burst</span> Accessory, crafted in the [[Crystal Forge]]. It has 34,670 defense and grants a +40% health and stamina regeneration buffs.
+
+To craft, it requires 3 Million [[Vel]] as well as the following items: 
+*Ten [[Upgrade Crystal|Burst Upgrade Crystals]]. {{ItemIcon|Burst Upgrade Crystal}}
+*One [[Emerald Bulwark]]. {{ItemIcon|Emerald Bulwark}}
+*One [[Ruby Bulwark]]. {{ItemIcon|Ruby Bulwark}}
+*One [[Fire Seeker Shield]]. {{ItemIcon|Fire Seeker Shield}}
+*One [[Ashrune Shield]]. {{ItemIcon|Ashrune Shield}}
+
+== Trivia ==
+*This shield was made by Bondrewd_TheNovel.
+*For a very brief moment upon release, this item was tradable.
+**It was made untradeable the day after.
+*The word '''Apotheosis''' means divinization or deification (from Latin ''deificatio'' 'making divine.') It is the glorification of a subject to divine levels and, commonly, the treatment of a human being, any other living thing, or an abstract idea in the likeness of a deity.
+*Due to its massive regenerative buffs, '''Apotheosis''' is an extremely useful accessory. Unlike the other Lvl 300 <span style="color:#340001">burst</span> items which fall short in terms of raw damage or defence in favour of great regeneration, '''Apotheosis'''<nowiki/>' regenerative boosts are so great that it rivals [[Svalinn]] in terms of utility.
+**This is no longer true as '''Svalinn's''' regeneration buffs were slightly buffed from 30% Stamina/Health Regeneration to 35% Stamina/Health Regeneration on '''April 30th, 2025''' making the better option clear.
+**Combining dual '''Apotheosis''' with [[Black Crafter's Outfit]] and dual [[Galactic Demolisher]] gives the player '''200%''' health and stamina regeneration, the maximum regeneration possible due to the 200% regeneration cap (if <nowiki/>there was no limit, it would give 215% health and stamina regeneration).
+***The regeneration cap has since been raised to 300% some time in 2026.
+
+[[Category:Shield]]
+[[Category:Burst]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Crystal Forge]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Level 300]]
+[[Category:Untradable]]
+[[Category:Items]]
+[[Category:Shields]]

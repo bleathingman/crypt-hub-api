@@ -1,0 +1,23 @@
+{{ItemID}}
+{{Item infobox|name=Rime|image=<gallery>
+Rime.png | Icon
+rimeIngame.png | In-game
+</gallery>|type=Greatsword|rarity=Uncommon|level=32|dmg=Clean: 181
+Max: 253|crit=18%|obtain=[[Ice Walker]]}}
+==Overview==
+'''Rime''' is an <span style="color:#2BAA44">Uncommon</span> level 32 greatsword, dropped from [[Ice Walker|Ice Walkers]] in the [[Avalanche Expanse]]. It has an 18% critical chance and deals 181 damage. When [[Upgrading|upgraded]] to +10, it does 253 damage.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+
+* This sword's blade is very similar to [[Anduril]]'s in shape, just larger.
+*This sword's visual style is the same as [[Frio]]'s.
+[[Category:Uncommon]]
+[[Category:Greatsword]]
+[[Category:Level 32]]
+[[Category:F3]]
+[[Category:Avalanche Expanse]]
+[[Category:Drop Item]]
+[[Category:2HSword]]
+[[Category:Weapons]]

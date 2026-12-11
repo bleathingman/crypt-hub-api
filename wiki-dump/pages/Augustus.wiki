@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Augustus.png | Icon
+AugustusInGame.png | In-game
+</gallery>
+|type = Spear
+|rarity = Legendary
+|level = 285
+|def = 
+|obtain = [[Suspended Unborn]]
+|abilities = *+18% Stamina Regeneration
+*+18% Health Regeneration
+|desc=|description=A mysterious spear that was found buried by recent archeologists. It's appearance looks recently made, though it was stated that it existed 300 years ago.|cost=None|dmg=Clean: 9,763
+Max: 19,526|crit=21%}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 285 spear, dropped by [[Suspended Unborn|Suspended Unborn]] in [[Sector-235]]. It has a 21% critical chance and does 9,763 damage. When [[Upgrading|upgraded]] to +20, it does 19,526 damage. In addition, it grants the user a +18% health and stamina regeneration buff.
+
+This is used in crafting [[Odyssey]]. [[File:Odyssey.png|25x25px]]
+
+The drop rate for this item is 0.25%.
+==Trivia==
+*Augustus is designed and modelled by [https://www.roblox.com/users/114148190/profile rjgunhacker].
+*'''Augustus'''<nowiki/>' color palette is similar to that of [[Plutonic Visage]].
+[[Category:Legendary]]
+[[Category:Spear]]
+[[Category:Level 285]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Items]]
+[[Category:Weapons]]

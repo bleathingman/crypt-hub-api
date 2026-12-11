@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox|name=Hand of Heaven|image=<gallery>
+Hand of Heaven.png | Icon
+Hand of Heaven in game.png | In-game
+</gallery>
+|type=Angelic Theme (Longsword (Axe))
+|rarity=Legendary
+|level=250
+|dmg=Clean: 7,400
+Max: 14,800
+|crit=24%
+|abilities=+22% Health Regeneration
++16% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 105,000,000
+|obtain=[[Helmfirth Exclusive Shop]]}}
+
+==Overview==
+'''Hand of Heaven''' is a {{Legendary}} level 250 longsword, purchasable for 105,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 24% critical chance and deals 7,400 damage. When [[Upgrading|upgraded]] to +20, it does 14,800 damage. In addition, it grants the user a +16% health regeneration buff and a +22% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''May 6th, 2026'''.
+*The model seems to be mirrored by mistake, as the blade is facing towards the player when swinging.
+*'''{{PAGENAME}}''' was designed and modeled by [https://www.roblox.com/users/45171578/profile shani776].
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 250]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

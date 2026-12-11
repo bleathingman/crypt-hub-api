@@ -1,0 +1,25 @@
+{{Unavailable|type=mob|desc=The [[w:c:Roblox:Roblox Heroes (2018)|Roblox Heroes event]] is over.}}
+{{Mob infobox
+|name = Cave Kobold
+|image = Cave Kobold.png
+|exp = 1
+|respawn time = 30s
+|hp = 10 Hits
+|vel = None
+|found = [[Goblin Hideout]]
+|dmg=4% HP
+|type=Event Mob}}
+
+== Overview ==
+The '''Cave Kobold''' is a mob, residing in the [[Goblin Hideout]], part of the ROBLOX Heroes Event.
+
+== Trivia ==
+
+* Despite being a kobold, the '''Cave Kobold''' has little resemblance to [[Ruin Kobold Knight|Ruin Kobold Knights]].
+** This could mean that the '''Cave Kobold''' is a different species.
+
+[[Category:Mobs]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Goblin Hideout]]
+[[Category:Event]]

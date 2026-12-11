@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Sakura's Edge.png | Icon
+Sakuraedgescythephaseroom.png | In-game (Current Animation)
+Sakura’s Edge In-game.jpeg | In-game (Old)
+</gallery>
+|type=Limited Merchant (Limited Scythe)
+|rarity=Legendary
+|level=300
+|dmg=Clean: 11,400
+Max: 22,800|crit=20%|abilities=*+12% Health Regeneration
+*+12% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 60,000,000
+|obtain=[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 300 Scythe, purchasable for 60,000,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 15% critical chance and does 11,400 damage. When [[Upgrading|upgraded]] to +20, it does 22,800 damage. In addition, it grants the user a +12% health regeneration buff and 12% stamina regeneration buff.
+
+==Trivia==
+*'''Sakura's Edge''' is an original weapon from the game '''AdventureQuest Worlds''', known as '''The Scythe of Emptiness''', which has multiple variants within the game.
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''July 21st, 2024'''.
+*Despite its name and appearance, this item is not obtainable from [[Eternal Garden]].
+
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/Artix_Entertainment Artix Entertainment]|source=[https://en.wikipedia.org/wiki/AdventureQuest_Worlds Original Design]|desc=This weapon belongs to the game AdventureQuest Worlds, released on October 14, 2008.|img=[[File:Original design 4.png|200x200px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Scythe]]
+[[Category:2HSword]]
+[[Category:Level 300]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

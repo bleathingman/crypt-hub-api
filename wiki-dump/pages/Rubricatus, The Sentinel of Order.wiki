@@ -1,0 +1,166 @@
+<span style="font-weight:800;font-size:130%;font-style:italic;background:linear-gradient(180deg, #c9000f, #8e0010);-webkit-background-clip:text;color:transparent;-webkit-text-stroke:0.8px #5e0008;text-shadow:0 0 2px rgba(0,2,4,5),0 2px 5px rgba(255, 102, 0),0 10 10px rgba(0, 34, 154);">"The Overseer of All Things"</span>
+{{Mob infobox
+|name = {{PAGENAME}}
+|image=Rubricatus Temp Icon.png
+|found =
+*[[The Between]] (Wave 100)
+|hp =
+*Normal: 190,000,000
+*Hard: 218,000,000
+*Elite: 250,000,000
+|drops =
+* [[Judicator’s Flame]] [[File:Judicator’s Flame.png|20x20px]]
+* [[Edict of Ruin]] [[File:Edict of Ruin.png|20x20px]]
+* [[Censure]] [[File:Censure.png|20x20px]]
+* [[Verdict Brand]] [[File:Verdict Brand.png|20x20px]]
+* [[Sentinel's Bane]] [[File:Sentinel's Bane.png|20x20px]]
+* [[Normal Shard]] [[File:Normal Shard.png|20x20px]] (Normal)
+* [[Rare Shard]] [[File:Rare Shard.png|20x20px]] (Hard)
+* [[Elite Shard]] [[File:Elite Shard.png|20x20px]] (Elite)
+* [[Wind Blast]] [[File:Wind Blast.png|20x20px]] (Normal)
+* [[Summon Void]] [[File:Summon Void.png|20x20px]] (Hard)
+* [[Arch Lightning]] [[File:Arch Lightning.png|20x20px]] (Elite)
+* [[Catalyst Runes]] [[File:Catalyst Runes.png|20x20px]] (1-2 Normal, 2-3 Hard & Elite)
+|type = Boss
+|dmg = 0.5–35% HP}}
+== Overview ==
+'''{{PAGENAME}}''' is the final boss of [[The Between]] and appears on '''Wave 100'''. He is fought on the arena floor and uses a mix of melee strikes, red lightning, ground spikes, falling stones and an arena-wide nuke that can only be survived by hiding behind a pillar.
+
+Rubricatus cannot spawn as a variant.
+
+{| class="article-table" style="text-align:center;"
+! Difficulty !! Health
+|-
+| Normal || 190,000,000
+|-
+| Hard || 218,000,000
+|-
+| Elite || 250,000,000
+|}
+
+When defeated, he leaves a '''Reward Chest'''. See [[#Drops|Drops]] below.
+<br style="clear:both;" />
+
+== Skills ==
+Damage is a percentage of your max health per hit.
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width:100%;"
+! style="text-align:center;width:20%;" | Skill
+! style="text-align:center;" | Description
+|-
+| style="text-align:center;" | <span style="color:#ff4c4c">Sentinel Combo</span>
+|
+*<span style="color:#ff4c4c">Hits:</span> 3 strikes about 1 second apart
+*<span style="color:#ff4c4c">Area:</span> Rectangles on the floor — 100×40, then 60×30, then 30×100 studs
+*<span style="color:#ff4c4c">Description:</span> Rubricatus swings three times in a row, each hitting a large rectangle in front of him. The third swing ends with a slam. The last strike reaches 100 studs, so stepping sideways is safer than backing away.
+|-
+| style="text-align:center;" | <span style="color:#ff4c4c">Slam</span>
+|
+*<span style="color:#ff4c4c">Area:</span> 50×100 stud rectangle
+*<span style="color:#ff4c4c">Description:</span> A single heavy overhead slam that lands about 0.3 seconds after the swing sound. Often used on its own between combos, roughly every 10–15 seconds.
+|-
+| style="text-align:center;" | <span style="color:#ff4c4c">Nuke</span>
+|
+*<span style="color:#ff4c4c">Area:</span> Entire arena
+*<span style="color:#ff4c4c">Description:</span> Seven tall stone pillars rise from the floor around the edge of the arena (about 115 studs from the center). Shortly after, Rubricatus releases a blast across the whole arena. '''Stand right behind a pillar so it is between you and Rubricatus''' — the pillar blocks the blast. The pillars sink back into the floor about a second after the blast, so get back into the fight straight away. He opens the fight with this attack and uses it again later on.
+|-
+| style="text-align:center;" | <span style="color:#ff4c4c">Lasers</span>
+|
+*<span style="color:#ff4c4c">Damage:</span> 15% HP
+*<span style="color:#ff4c4c">Description:</span> Beams rise out of the floor up to 25 studs high.
+|-
+| style="text-align:center;" | <span style="color:#ff4c4c">Red Lightning Laser</span>
+|
+*<span style="color:#ff4c4c">Damage:</span> 0.5% HP per tick
+*<span style="color:#ff4c4c">Range:</span> 300 studs
+*<span style="color:#ff4c4c">Description:</span> Charges for 1 second, then fires a long lightning beam for 1 second. It hits many times while you stand in it, so step out of the line as soon as it starts charging.
+|-
+| style="text-align:center;" | <span style="color:#ff4c4c">Red Lightning Wave</span>
+|
+*<span style="color:#ff4c4c">Damage:</span> 4% HP
+*<span style="color:#ff4c4c">Area:</span> 120° cone, 100 studs long
+*<span style="color:#ff4c4c">Description:</span> A quick wave of branching lightning sprayed in front of him with very little warning (0.35 second charge).
+|-
+| style="text-align:center;" | <span style="color:#ff4c4c">Red Lightning Discs</span>
+|
+*<span style="color:#ff4c4c">Damage:</span> 25% HP per disc
+*<span style="color:#ff4c4c">Description:</span> Throws spinning lightning discs from high above, one every 0.1 seconds. They fly fast (150 studs/s) in curved arcs and damage anything along their path.
+|-
+| style="text-align:center;" | <span style="color:#ff4c4c">Red Ground Spikes</span>
+|
+*<span style="color:#ff4c4c">Damage:</span> 25% HP
+*<span style="color:#ff4c4c">Range:</span> Up to 100 studs
+*<span style="color:#ff4c4c">Description:</span> A line of 20 spikes bursts out of the ground toward you, one after another. Each spike barely warns before rising (0.1 seconds), so sidestep the line instead of running along it.
+|-
+| style="text-align:center;" | <span style="color:#ff4c4c">Falling Stones</span>
+|
+*<span style="color:#ff4c4c">Damage:</span> 35% HP per stone
+*<span style="color:#ff4c4c">Area:</span> 30 stud radius per stone
+*<span style="color:#ff4c4c">Description:</span> Four stones drop from above near you. A warning circle shows where each will land 1 second before it hits. This is his hardest-hitting attack, so always leave the circles.
+|-
+| style="text-align:center;" | <span style="color:#ff4c4c">Shadow Dash</span>
+|
+*<span style="color:#ff4c4c">Description:</span> Rubricatus dashes across the arena in bursts of three, leaving a trail of smoke that damages anyone it passes through. He often chains several bursts in a row.
+|}
+
+== Tips ==
+*Fight him on the floor. The nuke pillars only protect you at ground level.
+*When the pillars rise, pick the one closest to you and put it between yourself and Rubricatus. Hug it tightly — the pillars are narrow.
+*Falling Stones (35% per stone) and Lightning Discs (25% per disc) hit the hardest, and several can land on you at once.
+*Your health is what counts here — curses and gear that lower max health make his percentage-based attacks much more dangerous.
+*It is possible to jump over Rubricatus' Sentinel Combo hitbox.
+
+== Drops ==
+All drops come from the '''Reward Chest''' he leaves behind.
+
+=== Weapons ===
+{| class="article-table sortable"
+! Weapon !! Type !! Rarity !! Level !! Normal !! Hard !! Elite
+|-
+| [[Judicator’s Flame]] {{ItemIcon|image=Judicator’s Flame.png}} || Longsword || {{Legendary}} || 450 || 0.4% || 0.48% || 0.6%
+|-
+| [[Edict of Ruin]] {{ItemIcon|image=Edict of Ruin.png}} || Longsword || {{Legendary}} || 460 || 0.25% || 0.3% || 0.375%
+|-
+| [[Censure]] {{ItemIcon|image=Censure.png}} || Katana || {{Legendary}} || 470 || 0.15% || 0.18% || 0.225%
+|-
+| [[Verdict Brand]] {{ItemIcon|image=Verdict Brand.png}} || Rapier || {{Tribute}} || 480 || 0.1% || 0.12% || 0.15%
+|-
+| [[Sentinel's Bane]] {{ItemIcon|image=Sentinel's Bane.png}} || Greatsword || {{Tribute}} || 485 || 0.02% || 0.024% || 0.03%
+|}
+
+=== Shards ===
+Each difficulty drops its own shard.
+{| class="article-table"
+! Item !! Rarity !! Difficulty !! Chance !! Pity
+|-
+| [[Normal Shard]] {{ItemIcon|image=Normal Shard.png}} || {{Rare}} || Normal || 100% || None
+|-
+| [[Rare Shard]] {{ItemIcon|image=Rare Shard.png}} || {{Legendary}} || Hard || 100% || None
+|-
+| [[Elite Shard]] {{ItemIcon|image=Elite Shard.png}} || {{Burst}} || Elite || 2% || Guaranteed after 3 chests
+|}
+
+=== Skills ===
+{| class="article-table"
+! Skill !! Difficulty !! Chance
+|-
+| [[Wind Blast]] {{ItemIcon|image=Wind Blast.png}} || Normal || 0.25%
+|-
+| [[Summon Void]] {{ItemIcon|image=Summon Void.png}} || Hard || 0.4%
+|-
+| [[Arch Lightning]] {{ItemIcon|image=Arch Lightning.png}} || Elite || 1%
+|}
+
+=== Catalyst Runes ===
+The chest always contains [[Catalyst Runes]]: 1–2 on Normal, 2–3 on Hard and Elite.
+
+
+== See also ==
+* [[The Between]]
+* [[Blessings]]
+* [[Catalyst Runes]]
+
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Mobs]]
+[[Category:Boss]]

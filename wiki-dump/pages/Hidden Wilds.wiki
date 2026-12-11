@@ -1,0 +1,240 @@
+{{Location infobox
+|floor = 4
+|level = 35 - 40+
+|theme = F4
+|type = Inhabited
+|inhabitants =
+*[[Chests|Wood Chest]]
+*[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+*[https://swordburst2.fandom.com/wiki/Chests#Gold Gold Chest]
+*[https://swordburst2.fandom.com/wiki/Chests#Ancient Ancient Chest]
+*[[Wattlechin Crocodile]]
+*[[Birchman]]
+*[[Treehorse]]
+*[[Treeray]]
+*[[Boneling]]
+*[[Bamboo Spiderling]]
+*[[Bamboo Spider]]
+*[[Dungeon Dweller]]
+*[[Lion Protector]]
+*[[File:MinibossIcon.png|20px]] [[Rotling]]
+*[[File:BossIcon.png|20px]] [[Irath the Lion]]
+<center>Removed</center>
+*<s>[[Mimic]]</s>
+|image = <gallery>
+Screenshot 2026-01-13 162041.png | Preview
+F4 Thumb.png | Preview (Old)
+</gallery>
+|description = A rather tropical floor, this floor has a widespread jungle inhabited by adapted monsters. In the depths of the jungle, the Sun doesn't reach the floor.}}
+
+==Overview==
+'''Hidden Wilds''' is the 4th floor of ''Swordburst 2''. It is an inhabited floor, consisting of 7 sub-areas..
+*[[Paradise Cove]]
+*[[Ivory Wilds]]
+*[[The Ever Reaching Tropics]]
+*[[Rotted Ruins]]
+*[[Rotted Guardhouse]]
+*[[Catacombs]]
+*[[Lion's Throne Room]]
+In order to unlock this floor, you must beat [[Ra'thae the Ice King]] in [[Avalanche Expanse]].
+
+==Map==
+To reach the boss room from starting at spawn, begin by walking past the beach and the [[Wattlechin Crocodile]]s. Follow the dirt path through the mobs and foliage. Eventually, you should reach the [[Rotted Ruins]]. Navigating through them will lead to two possible places.
+
+To encounter the floor's mini boss, navigate towards the top left corner of the ruins. This should lead to an open area with a large doorway leading to the [[Rotted Guardhouse]], within which is the [[Rotling]].
+
+To encounter the floor's boss, navigate towards the top right corner of the ruins. In the corner of one of the rooms is the doorway leading out to the remainder of the path. Keep following the dirt path to where you find the tower, which will lead you to the [[Catacombs]]. Inside you must pass through the dungeon passage way, home to many dangerous mobs. Eventually you'll find some ascending stairs at will lead you to the [[Lion's Throne Room]]. Inside the boss room will be 4 [[Lion Protector]]s and [[Irath the Lion]].
+
+==Interactive Map==
+<interactive-map name="Hidden Wilds (F4)" />
+
+==Trivia==
+*This floor's second remaster was done by [https://www.roblox.com/users/1390415574 EpicFishBowl]
+*'''{{PAGENAME}}''' has the smallest level range of any floor, being only 3 levels. starting at level 38 and ending at level 40
+*When Hidden Wilds was first released, it was impossible to gain experience on the floor after level 36, forcing players to grind on Floor 3. This bug was fixed on November 4th, 2017.
+*During the Floor 7 update, this floor received a soundtrack.
+*This is the first floor to have no common drops.
+*Before the Floor Remaster update, there was a sand castle to the left when walking into the sand hidden behind a rock.
+**With the second remaster, the sand castle was re-added, though it is no longer hidden behind a rock.
+*A hidden chest can be found near the spawnpoint that can drop [[Vel]], [[Upgrade Protection Scroll|Upgrade Protection Scrolls]], [[Upgrade Crystal|Upgrade Crystals]] and the [[Cyclone Blade]].
+*At an unknown date, the [[Cyclone Blade]] drop was removed from the Hidden Chest.
+**The drop was moved back to the [[Giant Ruins Hornet]] after the current revamp of [[Redveil Grove]].
+
+==Gallery==
+<gallery>
+File:Hidden Chest entrance 1.png|The entrance to the hidden chest. Can be found near the spawnpoint.
+File:Hidden Chest cave.png|The cave containing the hidden chest.
+</gallery>
+
+==Drops==
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #459329" | Enemy
+! style="text-align:center; background-color: #459329" | Respawn Time
+! style="text-align:center; background-color: #459329" | Health
+! style="text-align:center; background-color: #459329" | Exp
+! style="text-align:center; background-color: #459329" | Damage
+! class="unsortable" style="text-align:center; background-color: #459329" | Vel
+! class="unsortable" style="text-align:center; background-color: #459329" | Drops
+|-
+|[[Wattlechin Crocodile]]
+|30s
+|2,650
+|180
+|235
+|50 - 90
+|{{ItemIcon|Anduril}} {{ItemIcon|Pirate's Coat}}
+|-
+|[[Bamboo Spiderling]]
+|30s
+|3,000
+|150
+|350
+
+|50 - 75 
+| -
+|-
+|[[Treehorse]]
+|30s
+| 3,000
+|190
+|275
+| 50 - 90
+|
+{{ItemIcon|Leaf Blade}} {{ItemIcon|Summon Tree}}
+|-
+|[[Treeray]]
+|30s
+|4,000
+|210
+|330
+|75 - 100
+|{{ItemIcon|Elfie Rapier}}
+|-
+|[[Birchman]]
+| 30s
+|4,500
+| 200
+|275
+|75 - 100 
+|{{ItemIcon|Elfie Greatsword}} {{ItemIcon|Summon Tree}}
+|-
+|[[Boneling]]
+|30s
+|6,000
+|230
+|375
+|75 - 100
+|{{ItemIcon|Storm Breaker}}
+|-
+|[[Bamboo Spider]]
+|30s
+|7,750
+|260
+|365
+|100 - 125
+|
+{{ItemIcon|Elfie Blade}}
+|-
+|[[Dungeon Dweller]]
+|30s
+|9,250
+|280
+|300
+|100 - 125
+|{{ItemIcon|Florance}}
+|-
+|[[Lion Protector]]
+|30s
+| 15,000
+|400
+|300
+|100 - 125
+|{{ItemIcon|Clover Shield}}{{ItemIcon|Health Regen Necklace}}
+|}
+
+===Chests===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #459329" | Chests
+! style="text-align:center; background-color: #459329" | Respawn Time
+! style="text-align:center; background-color: #459329" | Health
+! class="unsortable" style="text-align:center; background-color: #459329" | Vel
+! class="unsortable" style="text-align:center; background-color: #459329" | Drops
+|-
+|[[Chests|Wood Chest]]
+|45s
+|1
+|100 - 150
+| {{ItemIcon|The Log}} {{ItemIcon|Common Upgrade Crystal}}  {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+|1m 30s
+|1
+|150 - 375
+| {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Ancient Ancient Chest]
+|1m 30s
+|1
+|375 - 1,500
+| {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Gold Gold Chest]
+|3m
+|1
+|375 - 1,500
+| {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #459329" | Enemy
+! style="text-align:center; background-color: #459329" | Respawn Time
+! style="text-align:center; background-color: #459329" | Health
+! style="text-align:center; background-color: #459329" | Exp
+! style="text-align:center; background-color: #459329" | Damage
+! class="unsortable" style="text-align:center; background-color: #459329" | Vel
+! class="unsortable" style="text-align:center; background-color: #459329" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Rotling]]'''
+|45s
+|28,000
+|500
+|325
+|300-600
+|{{ItemIcon|Frenzy}}{{ItemIcon|Salvaje}} {{ItemIcon|Eterna}}
+|-
+|[[File:BossIcon.png|20px]] <b>[[Irath the Lion]]</b>
+|1m 30s
+|65,000 
+|850
+|525
+|525 - 750
+|{{ItemIcon|Dawning Light}} {{ItemIcon|Emerald Strike}}{{ItemIcon|Mitsurin Edge}} {{ItemIcon|Travelling Salesman}}
+|}
+
+===Mob Removed===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #459329" | Enemy
+! style="text-align:center; background-color: #459329" | Respawn Time
+! style="text-align:center; background-color: #459329" | Health
+! style="text-align:center; background-color: #459329" | Exp
+! style="text-align:center; background-color: #459329" | Damage
+! class="unsortable" style="text-align:center; background-color: #459329" | Vel
+! class="unsortable" style="text-align:center; background-color: #459329" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <s><b>[[Mimic]]</b></s>
+| 30s
+|225 Hits
+|250
+|6%
+|75 - 350
+|{{ItemIcon|Gift of Mimics}}
+|}
+
+[[Category:F4]]
+[[Category:Hidden Wilds]]
+[[Category:Locations]]
+[[Category:Floors]]
+[[Category:Level 38]]
+[[Category:Level 40]]

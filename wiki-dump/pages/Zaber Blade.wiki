@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Item infobox
+|name = Zaber Blade
+| image = <gallery>
+Zaber Blade.png | Icon
+zaberblade.png | In-game
+</gallery>
+| type = Greatsword
+| level = 155
+| rarity = Uncommon
+| crit = 18%
+| dmg = Clean: 2,300
+Max: 3,220
+| obtain = [[Elite Reaper]]
+| abilities =
++4% Health Regeneration
+| description =
+|cost=}}
+
+== Overview ==
+
+<b>{{PAGENAME}}</b> is an <span style="color:#2BAA44">Uncommon</span> level 155 greatsword, dropped by [[Elite Reaper|Elite Reapers]] in [[Hypersiddia]]. It has an 18% critical chance and does 2,300 damage. When [[Upgrading|upgraded]] to +10, it does 3,220 damage. In addition, it grants the user a +4% health regeneration buff.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+
+* This sword has a slit near the end of its blade that seems to resemble a bottle-cap opener.
+* This sword's shape is similar to the '''Demon Slayer Sword''<nowiki/>' from the anime ''Black Clover''.
+
+[[Category:Hypersiddia]]
+[[Category:Uncommon]]
+[[Category:Level 155]]
+[[Category:Greatsword]]
+[[Category:Drop Item]]
+[[Category:F11]]
+[[Category:Regeneration]]
+[[Category:Weapons]]
+[[Category:2HSword]]
+[[Category:Health]]
+[[Category:Items]]

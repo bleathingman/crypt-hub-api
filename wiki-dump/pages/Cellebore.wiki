@@ -1,0 +1,25 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Cellebore.png | Icon
+In-gameCellebore.png | In-game
+</gallery>
+|type = Rapier
+|obtain = [[Helmfirth Weapon Shop]]
+|level = 67
+|rarity = Common
+|crit = 11%
+|dmg = Clean: 677
+Max: 947
+|cost=[[File:ShopVelIcon.png|20px]] 42,500}}
+
+== Overview ==
+'''Cellebore''' is a <span style="color:#AEAEAE">Common</span> level 67 rapier, purchasable for 42,500 [[Vel]] from the [[Helmfirth Weapon Shop]] in [[Helmfirth]]. It has an 11% critical chance and deals 677 damage. When [[Upgrading|upgraded]] to +10, it does 947 damage.
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Weapons]]
+[[Category:Rapier]]
+[[Category:Level 67]]
+[[Category:Shop Item]]
+[[Category:Common]]
+[[Category:Items]]

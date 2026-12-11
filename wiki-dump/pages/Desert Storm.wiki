@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Desert Storm.png | Icon
+Desert Storm in-game.png | In-game
+</gallery>
+|type = Longsword
+|obtain = [[Fire Scorpion]]
+|level = 50
+|rarity = Legendary
+|crit = 12%
+|dmg = Clean: 419
+Max: 838
+|description = 
+|abilities=*+3% Health Regeneration
+*+2% Stamina Regeneration}}
+
+==Overview==
+<b>Desert Storm</b> is a level 50 <span style="color:#970DAA">Legendary</span> longsword, dropped from [[Fire Scorpion]] in the [[Desolate Dunes]]. It has a 12% critical chance and deals 419 damage. When [[Upgrading|upgraded]] to +20, it does 838 damage.  In addition, it grants the user a +3% health and +2% stamina regeneration buff.
+
+The drop rate for this item is 0.125%.
+
+==Trivia==
+*This sword is named after the Operation Desert Storm and shares the same colors and some minor design elements from the operation's sword lapel pin.
+
+[[Category:Level 50]]
+[[Category:F5]]
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:Desolate Dunes]]
+[[Category:Longsword]]
+[[Category:Weapons]]
+[[Category:1HSword]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]

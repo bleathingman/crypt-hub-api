@@ -1,0 +1,17 @@
+== Looping ==
+'''Looping''' ( or "circling") is a strategy used against mobs to minimise damage taken while still being able to hit them, usually by moving in a circular or triangular pattern, since mobs move to your last position based on a delay. Larger mobs have larger hitboxes, something which may make looping easier or more difficult. This strategy is extremely useful when fighting powerful enemies, such as bosses or mobs in a high floor. '''Looping''' also sees frequent use as a method of regenerating stamina as it allows the looper to avoid being hit and needing to block attacks without having to flee entirely and risk the mob that they are fighting regenerating their HP.
+
+==== Looping Difficulties (Easiest To Hardest) ====
+* Low
+* Semi-Medium
+* Medium
+* Semi-High
+* High 
+* Semi-Impossible 
+* Impossible 
+
+== Tips ==
+*Rapiers are often used in looping due to their high precision.
+**Additionally, long weapons - such as [[Oblivion]] or [[Worldslayer]] - see use in looping as they allow the looper to stay farther from the mob that they are attacking.
+*Most mobs can be looped, though faster mobs are more difficult to loop around. Extremely large mobs such as the [[Reptasaurus]] can be too large to be loop around effectively without taking hits.
+[[Category:Information]]

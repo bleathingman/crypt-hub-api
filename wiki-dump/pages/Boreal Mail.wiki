@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item infobox
+|image=<gallery>
+Boreal Mail.png | Icon
+BorealMailFront.png| In-Game (Front)
+BorealMailBack.png | In-Game (Back)
+</gallery>
+|type=Armor
+|obtain=[[Gift System 2026|Gift of Hidden Gems]]
+|level=100
+|rarity=Common
+|def=10,000
+|cost=None
+|description=
+|name={{PAGENAME}}
+|abilities=* +5% Health Regeneration
+* +5% Stamina Regeneration}}
+== Overview ==
+<b>{{PAGENAME}}</b> is a {{Common}} level 100 Armor, obtained from opening the [[Gift System 2026|Gift of Hidden Gems]] during the [[Gift System 2026|2026 Gift Hunt]]. It has a defense of 10,000. This armor cannot be [[Upgrading|upgraded]] to more defense. In addition, it grants the user a +5% health regeneration and +5% stamina regeneration buff.
+
+The drop rate for this item is '''100%''' when opening the '''Gift'''.
+
+== Trivia ==
+[[Category:Armor]]
+[[Category:Common]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Level 100]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Regeneration]]

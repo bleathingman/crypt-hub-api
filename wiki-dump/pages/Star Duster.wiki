@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Star Duster.png| Icon
+Starduster 2.PNG |In-game
+SBO Stardust.jpg | SBO
+</gallery>
+|type = Longsword
+|obtain = *[[Alpha Icewhal]]
+|level = 29
+|rarity = Common
+|crit = 12%
+|dmg = Clean: 136
+Max: 190
+|description = A concealed blade, hidden within the frozen depths of the Avalanche Expanse. A soft purple glows beneath the '''Star Duster's''' glazed cover. 
+|cost=None}}
+== Overview ==
+'''Star Duster '''is a <span style="color:#AEAEAE">Common</span> level 29 longsword, dropped by [[Alpha Icewhal]] in the [[Avalanche Expanse]]. It has a 12% critical chance and deals 136 damage. When [[Upgrading|upgraded]] to +10, it does 190 damage.
+
+The drop rate for this item is 6%.
+
+== Trivia ==
+*'''Star Duster''' is a returning item from ''Swordburst Online.'' 
+** In ''Swordburst Online'', this sword was called ''[https://saob.fandom.com/wiki/Stardust Stardust]''
+* During the first week of [[Early Access]], this longsword was exclusively sold by a hidden merchant in [[Arcadia]].
+** Later on, it was removed from the game and added on '''August 5th, 2017''' update, alongside three other armors.
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:F3]]
+[[Category:Level 29]]
+[[Category:Longsword]]
+[[Category:Avalanche Expanses]]
+[[Category:Common]]
+[[Category:Mini-Boss Drop]]
+[[Category:1HSword]]

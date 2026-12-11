@@ -1,0 +1,64 @@
+{{BodyA}}{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:CelestiaBodyAuraChest.png|center|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center; width:100%;"
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Toxic Body Aura
+| icon = Toxic Body Aura.png
+| image1 = Toxicingame.png
+| image2 = Toxic BA In-game GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Azure Fire
+| icon = Azure Fire.png
+| image1 = Azure flame.JPG
+| image2 = Azure Fire BA In-game GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Nebula Heart
+| icon = Nebula Heart.png
+| image1 = Nebulaheartingame.png
+| image2 = Nebula Heart BA In-game GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Chaos
+| icon = Chaos.png
+| image1 = Chaos Body Aura.png
+| image2 = Chaos BA In-game GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Sacred Desire
+| icon = Sacred Desire.png
+| image1 = Sacred Desire In-Game.png
+| image2 = Sacred Desire BA In-game GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Holy Light
+| icon = Holy Light.png
+| image1 = Holy LightBody.png
+| image2 = Holy Light In-game Gif.gif
+}}
+|}
+
+== Trivia ==
+
+
+[[Category:Burst Store]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Chest]]
+[[Category:Aura]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Legendary]]

@@ -1,0 +1,27 @@
+{{NoItem}}{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+|type = Skin
+|obtain = * [[Quests]]
+|rarity = Legendary
+|level = 0
+|image = <gallery>
+Hell's Star Aura.png | Icon
+HellstarAuraPicture.png | In-game
+HellstarAuraGif.gif | In-game GIF
+</gallery>
+}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 0 aura obtained from [[Quests]].
+
+The drop rate for this item is 10%.
+== Trivia ==
+
+
+[[Category:Accessory]]
+[[Category:Legendary]]
+[[Category:Level 1]]
+[[Category:Aura]]
+[[Category:Event]]
+[[Category:Sleepy Hollow]]

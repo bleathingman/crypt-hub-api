@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|type=Accessory
+|image=<gallery>
+Carrot Cartridge Belt.webp | Icon
+Carrot Cartridge Belt Front in game.png | In-game (Front)
+Carrot Cartridge Belt Back in game.png | In-game (Back)
+</gallery>
+|def=32,000
+|level=270
+|abilities=*+50% Health Regeneration
+*+50 Stamina Regeneration
+|rarity=Legendary
+|obtain= [[Alpha Killer Bunny]]
+|description=
+|name=Carrot Cartridge Belt}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Legendary}} level 270 accessory, dropped by [[Alpha Killer Bunny]] in [[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]. It has 32,000 defense and grants a +50% health regeneration buff and +50% stamina regeneration buff.
+
+The drop rate for this item is '''0.25% (1/400)'''.
+
+==Trivia==
+
+* This item was added to the game on '''May 5th, 2026'''.
+* This item used to give the highest amount of health regeneration <small>(tied with [[Corrupted Wings]] and [[Dracula's Cape]])</small> and second highest stamina regeneration for an accessory, with [[Ecliptic Void Shield]] beating it in stamina regeneration by +10% when it was added to the game on '''June 1st, 2026'''.
+** This has now been dethroned by [[Corrupted Svalinn]], which was added on '''October 13th, 2026''', and beats it by +20% stamina/health regeneration.
+
+[[Category:Level 270]]
+[[Category:Mini-Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Accessory]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]

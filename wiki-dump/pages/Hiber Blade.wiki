@@ -1,0 +1,28 @@
+{{ItemID}}
+{{Item infobox
+|type = Katana
+|obtain = [[Novice Shop]]
+|rarity = Common
+|cost=[[File:ShopVelIcon.png|20px]] 225
+|crit = 15%
+|dmg = Clean: 9
+Max: 13
+|image = <gallery>
+Hiber Blade.png | Icon
+hiberblade.png |In-game
+</gallery>
+|level = 5
+|description = Designed to withstand bitter colds, the '''Hiber Blade''' is a commodity for normal travelers looking to venture through extreme conditions.}}
+== Overview ==
+'''Hiber Blade''' is a <span style="color:#AEAEAE">Common</span> level 5 [[katana]], purchasable for 225 [[Vel]] from the [[Novice Shop]] in [[Arcadia]]. It has a 15% critical chance and deals 9 damage. When [[Upgrading|upgraded]] to +10, it does 13 damage.
+== Trivia ==
+*'''Hiber Blade''' derives from the word ''hiber'', defined in Latin as winter. This reflects on the sword's color of blue, symbolizing cold.
+* This katana's design can be compared to [[Shizen Katana]]'s design.
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:F1]]
+[[Category:Katana]]
+[[Category:Level 5]]
+[[Category:Novice Shop]]
+[[Category:Shop Item]]
+[[Category:Weapons]]

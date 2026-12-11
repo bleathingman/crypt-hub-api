@@ -1,0 +1,69 @@
+[[File:Bunny Pals Icon.png|centre|220x220px]]
+==List of Bunnies==
+{| class="fandom-table" style="text-align:center;">
+|+
+!Bunny
+!In-game image
+!In-game gif
+|-
+{{Pets Gallery
+| title = Chocolate Bunny
+| icon = Chocolate Bunny.png
+| image1 = Chocolate Bunny in game.png
+| image2 = "???".png
+| stats = +6% Speed Boost, +3% Jump Boost 
+}}
+|-
+{{Pets Gallery
+| title = Snowy Bunny
+| icon = Snowy Bunny.png
+| image1 = Snowy Bunny in game.png
+| image2 = "???".png
+| stats = +8% Speed Boost, +4% Jump Boost 
+}}
+|-
+{{Pets Gallery
+| title = Volcanic Bunny
+| icon = Volcanic Bunny.png
+| image1 = Volcanic Bunny in game.png
+| image2 = "???".png
+| stats = +10% Speed Boost, +6% Jump Boost 
+}}
+|-
+{{Pets Gallery
+| title = Phantom Bunny
+| icon = Phantom Bunny.png
+| image1 = Phantom Bunny in game.png
+| image2 = "???".png
+| stats = +12% Speed Boost, +8% Jump Boost 
+}}
+|-
+{{Pets Gallery
+| title = Lovely Bunny
+| icon = Lovely Bunny.png
+| image1 = Lovely Bunny in game.png
+| image2 = "???".png
+| stats = +15% Speed Boost, +10% Jump Boost 
+}}
+|-
+{{Pets Gallery
+| title = Godly Bunny
+| icon = Godly Bunny.png
+| image1 = Godly Bunny in game.png
+| image2 = "???".png
+| stats = +18% Speed Boost, +13% Jump Boost 
+}}
+|}
+
+
+
+==Trivia==
+
+
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Companions]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Accessory]]

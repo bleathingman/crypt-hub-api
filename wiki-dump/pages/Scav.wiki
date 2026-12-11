@@ -1,0 +1,30 @@
+{{Mob_infobox
+|name = {{PAGENAME}}
+|image = Scav..png
+|type = Mob
+|found = 
+* [[Sector-235]]
+* [[Linkton Junkyard]]
+|respawn time = 30s
+|hp = 400,000
+|dmg = 6,899
+|exp = 1,000
+|vel = 1,000-1,650
+|drops = 
+*[[Narcoleptic]] [[File:Narcoleptic.png|20x20px]]
+*[[Kineto]] [[File:Kineto.png|20x20px]]
+*[[Disintegrator]] [[File:Disintegrator.png|20x20px]]
+*[[Dystopian Guardian]] [[File:Dystopian Guardian.png|20x20px]]
+*[[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is an enemy found in [[Sector-235]]. When defeated, it grants the player with 1,000 [[Experience]] and drops [[Upgrade Crystal|Upgrade Crystals]], [[Narcoleptic]], [[Dystopian Guardian]], [[Kineto]] or [[Disintegrator]].
+
+==Trivia==
+
+*"'''Scav'''" likely hails from the word "scavenger".
+
+[[Category:F12]]
+[[Category:Sector-235]]
+[[Category:Mobs]]

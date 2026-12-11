@@ -1,0 +1,55 @@
+{{Unavailable|type=mob}}
+<span style="font-weight:800;font-size:130%;font-style:italic;background:linear-gradient(360deg,#68262c,#853c36,#68262c);-webkit-background-clip:text;color:transparent;text-shadow:0 0 2px rgba(22, 173, 239),0 0px 4px rgba(85, 171, 187),0 1 2px rgba(0, 162, 255);">Root of evil</span>
+{{Mob infobox
+|name = Primordial Tentacle
+|image = Primordial Tentacle.png
+|found = *[[Permafrost Purgatory]]
+|respawn time = 1m 15s (This counter resets when Terror dies)
+|hp = 1,600 Hits (Attacking 1 will damage all 3 when Terror is 30% HP)
+|exp = 4
+|vel = 1-5
+|type=Event Mob
+|dmg= 10}}
+
+==Overview==
+'''Primordial Tentacle''' are three mobs of [[Permafrost Purgatory]]. They has 1,600 of HP and can only be attacked when HP of [[Terror Incarnātus, The Eldritch Unbound|Terror]] reach down to 30%.
+
+When defeated, the player receives 4 experience and 1-5 vel.
+
+==Trivia== 
+*
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Skills
+! style="text-align:center;" |Description
+|-
+|<span style="color:#ffca28">Primordial Guardians</span>
+[[File:Tentacle Slam.gif|200px]]
+|
+<span style="color:#ffca28">Cooldown Skill:</span> 8s <br>
+<span style="color:#ffca28">Charge up time:</span> 7s <br>
+<span style="color:#ffca28">Damage:</span> 100% <br>
+<span style="color:#ffca28">Description:</span> [[Terror Incarnātus, The Eldritch Unbound|Terror]] have 3 guardians in his arena ([[Primordial Tentacle]]) they are unkillable until [[Terror Incarnātus, The Eldritch Unbound|Terror]] is wounded to 30% health.
+|}
+
+==Second Phase==
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Skills
+! style="text-align:center;" |Description
+|-
+|<span style="color:#ffca28">Primordial Guardians</span>
+[[File:Tentacle Slam.gif|200px]]
+|
+<span style="color:#ffca28">Cooldown Skill:</span> 3s <br>
+<span style="color:#ffca28">Charge up time:</span> 4s <br>
+<span style="color:#ffca28">Damage:</span> 100% <br>
+<span style="color:#ffca28">Description:</span> [[Terror Incarnātus, The Eldritch Unbound|Terror]] will become immortal when he's wounded down to 30% while the {{PAGENAME}}s are vulnerable.
+|}
+
+
+[[Category:Event]]
+[[Category:Permafrost Purgatory]]
+[[Category:Mob]]
+[[Category:Mobs]]
+[[Category:Event Mob]]

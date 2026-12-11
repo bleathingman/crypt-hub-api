@@ -1,0 +1,216 @@
+
+==Overview==
+'''Contributor Weapons''' are {{Tribute}} weapons that can't be dropped by any means. These weapons are created specifically for people who have contributed something to Sword Burst 2. '''Not All Contributor Weapons''' are currently here as they are only being added on request and with consent of the owner of these weapons. 
+
+== List of Contributor Weapon == 
+<tabber>
+Current Contributor =
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Name
+! style="text-align:center;" |Contributor
+! style="text-align:center;" |Rarity
+! style="text-align:center;" |Type
+
+|-
+|[[File:StarburstKatana.png|25px]] [[Starburst]]
+|<span style="color:#FFFF00">Vienyx</span>
+|<span style="color:#A98A41">Tribute</span>
+|Longsword
+
+|-
+|[[File:StarlightKatana.png|25px]] [[Starlight]]
+|<span style="color:#FFFF00">Vienyx</span>
+|<span style="color:#A98A41">Tribute</span>
+|Katana
+|-
+
+|[[File:Yato's Calamity.png|25px]] [[Yato's Calamity]]
+|<span style="color:#D10000">Ayana</span>
+|<span style="color:#A98A41">Tribute</span>
+|Greatsword
+|-
+
+|[[File:Venom's Fang.png|25px]] [[Venom's Fang]]
+|<span style="color:#18d718">BGMDev</span>
+|<span style="color:#A98A41">Tribute</span>
+|Scythe
+|-
+
+|[[File:Glacier Falls.png|25px]] [[Glacier Falls]]
+|<span style="color:#42f5c2">lonewolfclasher</span>
+|<span style="color:#A98A41">Tribute</span>
+|Permacore Scythe
+|-
+
+|[[File:Violence.png|25px]] [[Violence]]
+|<span style="color:#FFFFFF">axioql</span>
+|<span style="color:#A98A41">Tribute</span>
+|Scythe
+|-
+
+|[[File:Anti-Conflict.png|25px]] [[Anti-Conflict]]
+|<span style="color:#000000">sulierbean3</span>
+|<span style="color:#A98A41">Tribute</span>
+|Hammer
+|-
+
+|[[File:Demon's Conflict.png|25px]] [[Demon's Conflict]]
+|<span style="color:#000000">sulierbean3</span>
+|<span style="color:#A98A41">Tribute</span>
+|Hammer
+|-
+
+|[[File:Demons_Nightmare.png|25px]] [[Demon's Nightmare]]
+|<span style="color:#000000">sulierbean3</span>
+|<span style="color:#A98A41">Tribute</span>
+|Hammer
+|-
+
+|[[File:Deific Touch.png|25px]] [[Deific Touch]]
+|<span style="color:#F5DA27">shani776</span>
+|<span style="color:#A98A41">Tribute</span>
+|Greatsword
+|-
+
+|[[File:Dragons Fang.png|25px]] [[Dragons Fang]]
+|<span style="color:#b200ff">theflamingdragon99</span>
+|<span style="color:#A98A41">Tribute</span>
+|Axe
+|-
+
+|[[File:Exitium Regis Temp Icon.png|25px]] [[Exitium Regis]]
+|<span style="color:#C7AF9C">o13ENo</span>
+|<span style="color:#A98A41">Tribute</span>
+|Regis
+
+|-| Previous / Retired Contributor = 
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Name
+! style="text-align:center;" |Contributor
+! style="text-align:center;" |Rarity
+! style="text-align:center;" |Type
+
+|-
+|[[File:Divine Rapier Temporary Icon.png|25px]] [[Divine Rapier]]
+|<span id="10" style="background: linear-gradient(to bottom, #FF69B4 55%, #FFD700 45%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Meta_Maxim</span>
+|<span style="color:#A98A41">Tribute</span>
+|Rapier
+|-
+
+|[[File:Ashened.png|25px]] [[Ashened]]
+|<span style="color:#FF0000">ashahepic</span>
+|<span style="color:#A98A41">Tribute</span>
+|Scythe
+|-
+
+|[[File:D0nut.png|25px]] [[D0nut]]
+|<span style="color:#FF69B4">D0nutCrazy</span>
+|<span style="color:#A98A41">Tribute</span>
+|Disc
+|-
+
+|[[File:Blitzklinge Concept Art.png|25px]] [[Blitzklinge]]
+|<span style="color:#0066FF">Yamikoza</span>
+|<span style="color:#A98A41">Tribute</span>
+|Longsword
+|-
+
+|[[File:Aquareaver.png|25px]] [[Aquareaver]]
+|<span style="color:#000066">EpicFishBowl</span>
+|<span style="color:#A98A41">Tribute</span>
+|Greatsword
+|-
+
+|[[File:A.C.W_Striker.png|25px]] [[A.C.W_Striker]]
+|<span style="color:#FF0033">BlankkDes</span>
+|<span style="color:#A98A41">Tribute</span>
+|Rapier
+|-
+
+|[[File:Infinity Wave.png|25px]] [[Infinity Wave]]
+|<span style="color:#3FBFFF">Tita</span>
+|<span style="color:#A98A41">Tribute</span>
+|Katana
+|-
+
+|[[File:code.error.png|25px]] [[Code.error]]
+|<span style="color:#800000">caffbtglp</span>
+|<span style="color:#A98A41">Tribute</span>
+|Greatsword
+|-
+
+|[[File:SeresCustomIcon.png|25px]] [[Abyssal Heart]]
+|<span style="color:#BF40BF">lImmortaIl</span>
+|<span style="color:#A98A41">Tribute</span>
+|Greatsword
+|-
+
+|[[File:Equinox.png|25px]] [[Equinox fragment]]
+|<span style="color:#FFD700">JoyOrigin</span>
+|<span style="color:#A98A41">Tribute</span>
+|Longsword
+|-
+
+|[[File:Industrializer.png|25px]] [[Industrializer]]
+|<span style="color:#72FF7E">PeriDraws</span>
+|<span style="color:#A98A41">Tribute</span>
+|Katana
+|-
+
+|[[File:Ohm.png|25px]] [[Ohm Messiah]]
+|<span style="color:#672087">Kakurikun</span>
+|<span style="color:#A98A41">Tribute</span>
+|Katana
+|-
+
+|[[File:Rekka.png|25px]] [[Rekka no Rangetsu]]
+|<span style="color:#bb0a1e">voltexshot</span>
+|<span style="color:#A98A41">Tribute</span>
+|Longsword
+|-
+
+|[[File:Abaddon.png|25px]] [[Abaddon's Visage]]
+|<span style="color:#dbc381">Bondrewd_TheNovel</span>
+|<span style="color:#A98A41">Tribute</span>
+|Rapier
+|-
+
+|[[File:AzaP_Icon.png|25px]] [[File:AzaG_Icon.png|25px]] [[Azavee]]
+|<span style="color:#7E04FB">Azaerreia</span> <span style="color:#FFFF00">Vienyx</span>
+|<span style="color:#A98A41">Tribute</span>
+| Scythe
+|-
+
+|[[File:plasmabreaker_icon.png|25px]] <s>[[Emerald's Wrath]]</s>
+|<span style="color:#46ff00">EMERALDboy8000ET</span>
+|<span style="color:#670974">Legendary</span>
+|Contributor Blade
+|-
+
+|[[File:StarshatteringKatana.png|25px]] [[Starshattering Winter]]
+|<span style="color:#7E04FB">Azaerreia</span>
+|<span style="color:#A98A41">Tribute</span>
+|Katana
+|-
+
+|[[File:Ryujin Watatsumi.png|25px]] [[Ryujin Watatsumi]]
+|<span style="color:#E8C870">Jelo</span>
+|<span style="color:#A98A41">Tribute</span>
+|Spear
+|-
+
+|[[Mari's Striking Star of the Cursed Winds]]
+|<span style="color:#E8C870">Blanka</span>
+|<span style="color:#A98A41">Tribute</span>
+|Sanctified Eternal Memories
+|}
+</tabber>
+==Trivia==     
+*'''Contributor Weapons''' have a 2x higher critical chance than what is normal for their weapon type. They also all do 61,250 if a helper or 70,000 if a contributor, no matter what level upgrade they are.     
+**However, some weapons have different damage than the usual one used stated above.
+**The exception to this rule is if it has the title "Exclusive" in the weapon type, as these seem to be older contributor weapons.   
+***They are also mostly all Tribute.
+****it is highly assumable that all existing contributor weapons have been turned into the new tribute rarity as of the [[Sector-235]] update, however this hasn't been proven yet.
+* Many Contributor Weapons have a [[Tributes|Tribute]] Counterpart to them.
+
+[[Category:Information]]

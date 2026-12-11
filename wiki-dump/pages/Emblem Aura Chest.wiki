@@ -1,0 +1,60 @@
+[[File:Emblem Aura Chest.png|center|thumb]]
+
+{| class="fandom-table" style="text-align:center;"
+!Aura
+!Image
+!In-game Effect
+|-
+{{Aura Gallery
+| title = Pulse Aura
+| icon = Pulse Aura.png
+| image1 = Pulse Aura ING.png
+| image2 = Pulse Aura GIF2.gif
+}}
+|-
+{{Aura Gallery
+| title = Recon Aura
+| icon = Recon Aura.png
+| image1 = Recon Aura ING.png
+| image2 = Recon Aura GIF2.gif
+}}
+|-
+{{Aura Gallery
+| title = Confusion Aura
+| icon = Confusion Aura.png
+| image1 = Confusion Aura ING.png
+| image2 = Confusion Aura GIF2.gif
+}}
+|-
+{{Aura Gallery
+| title = Digital Aura
+| icon = Digital Aura.png
+| image1 = Digital Aura ING.png
+| image2 = Digital Aura GIF2.gif
+}}
+|-
+{{Aura Gallery
+| title = Twinkle Aura
+| icon = Twinkle Aura.png
+| image1 = Twinkle Aura ING.png
+| image2 = Twinkle Aura GIF2.gif
+}}
+|-
+{{Aura Gallery
+| title = Scratches Aura
+| icon = Scratches Aura.png
+| image1 = Scratch Aura ING.png
+| image2 = Scratches Aura GIF.gif
+}}
+|}
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

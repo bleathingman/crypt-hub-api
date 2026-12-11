@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Cursed Cleaver.png | Icon
+In-gameCursed Cleaver.png | In-game
+</gallery>
+| type = Katana
+| rarity = Rare
+| level = 96
+| crit = 15%
+| dmg = Clean: 1,188
+Max: 1,900
+|abilities =
++2% Health Regeneration
+| obtain = [[Clay Giant]]
+|description=This katana is primarily purple and metallic. It has a very unique shape, a bit like Insomnia, another katana.}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 96 katana, dropped by [[Clay Giant|Clay Giants]] in [[Transylvania]]. It has a 15% critical chance and does 1,188 damage. When [[Upgrading|upgraded]] to +15, it does 1,900 damage. In additon, it grants the user a +2% health regeneration buff.
+
+The drop rate for this item is 1%.
+
+== Trivia ==
+*'''Cursed Cleaver''' has quite an unusual shape, having zig-zags, a curve and a hooked-back portion at the tip.
+* Its waviness at the base of the blade is slightly similar to [[Fiery Sabre]] and [[Scarlet Katana]].
+* This sword's color palette is similar to that of the [[Dark Star]] and [[Mystic Gemblade]].
+* The handle of this sword is very similar to [[Insomnia]]'s.
+** The two also have some resemblance to one another in their odd blade shapes.
+*Cursed Cleaver has a similar guard to [[Destiny's Song]]. 
+[[Category:Drop Item]]
+[[Category:F10]]
+[[Category:Katana]]
+[[Category:Level 96]]
+[[Category:Rare]]
+[[Category:Transylvania]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Items]]

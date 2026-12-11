@@ -1,0 +1,3633 @@
+{{Location infobox
+|image = <gallery>
+forge.png | Helmfirth (Main)
+Wave Defense Forge.png | Helmfirth (Wave Defense)
+Permafrost Purgatory Forge.png | Permafrost Purgatory
+The Forge Frosty Fields 2024.png| Frosty Fields 2024
+Crystal Forge 2024.png | Spooky Hollow 2024
+Spooky Hollow Forge.png | Spooky Hollow 2022
+</gallery>
+|floor = *[[Helmfirth]] (Main)
+|floor = *[[Helmfirth]] (Wave Defense)
+*[[Spooky Hollow (SB2 Event)|Spooky Hollow 2022]]
+*[[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow 2024]]
+*[[Frosty Fields 2024]]
+*[[Permafrost Purgatory]]
+|type = Forge
+|theme = F6}}
+== Overview ==
+The <b>Crystal Forge</b> is a sub-area in [[Helmfirth]], [[Spooky Hollow (SB2 Event)|Spooky Hollow (2022 & 2024)]], [[Frosty Fields|Frosty Fields (2023 & 2024)]], and [[Permafrost Purgatory]]. It is a forging area, where [[Upgrade Crystal]]s of higher rarities and [[:Category:Burst|Burst]] items may be crafted. It was pivotal during the event that introduced the [[Gift System|Gift system]], as it was essential for '''crafting''' the [[Gift System|Final gift]]. Additionally, in the '''[[Spooky Hollow 2024 (SB2 Event)|Halloween 2024]]''' event, it was exclusively used in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]] to craft the event weapons and a companion.<br style="clear:both;" />
+<div class="crysmenu-forge"><div class="crysmenu-recipe"><div class="crysmenu-card box-rarity-uncommon" tabindex="0"><span class="crysmenu-amnt">×5</span><div class="crysmenu-img">[[File:Uncommon Upgrade Crystal.png|40px]]</div><div class="crysmenu-mini-box">Uncommon Upgrade Crystal</div></div><span class="crysmenu-arrow">→</span><div class="crysmenu-card box-rarity-rare" tabindex="0"><span class="crysmenu-amnt">×1</span><div class="crysmenu-img">[[File:Rare Upgrade Crystal.png|40px]]</div><div class="crysmenu-mini-box">Rare Upgrade Crystal</div></div></div>
+
+<div class="crysmenu-recipe"><div class="crysmenu-card box-rarity-rare" tabindex="0"><span class="crysmenu-amnt">×5</span><div class="crysmenu-img">[[File:Rare Upgrade Crystal.png|40px]]</div><div class="crysmenu-mini-box">Rare Upgrade Crystal</div></div><span class="crysmenu-arrow">→</span><div class="crysmenu-card box-rarity-legendary" tabindex="0"><span class="crysmenu-amnt">×1</span><div class="crysmenu-img">[[File:Legendary Upgrade Crystal.png|40px]]</div><div class="crysmenu-mini-box">Legendary Upgrade Crystal</div></div></div>
+
+<div class="crysmenu-recipe"><div class="crysmenu-card box-rarity-legendary" tabindex="0"><span class="crysmenu-amnt">×2</span><div class="crysmenu-img">[[File:Legendary Upgrade Crystal.png|40px]]</div><div class="crysmenu-mini-box">Legendary Upgrade Crystal</div></div><span class="crysmenu-arrow">→</span><div class="crysmenu-card box-rarity-tribute" tabindex="0"><span class="crysmenu-amnt">×1</span><div class="crysmenu-img">[[File:Tributecrystal.png|40px]]</div><div class="crysmenu-mini-box">Tribute Upgrade Crystal</div></div></div>
+
+<div class="crysmenu-recipe"><div class="crysmenu-card box-rarity-legendary" tabindex="0"><span class="crysmenu-amnt">×5</span><div class="crysmenu-img">[[File:Legendary Upgrade Crystal.png|40px]]</div><div class="crysmenu-mini-box">Legendary Upgrade Crystal</div></div><span class="crysmenu-arrow">→</span><div class="crysmenu-card box-rarity-burst" tabindex="0"><span class="crysmenu-amnt">×1</span><div class="crysmenu-img">[[File:Burst Upgrade Crystal.png|40px]]</div><div class="crysmenu-mini-box">Burst Upgrade Crystal</div></div></div></div>
+
+==Crafting==
+'''''You have the option to use either Upgraded or Non-Upgraded items.'''''
+
+Obtaining all burst items (Except [https://swordburst2.fandom.com/wiki/Red_Crafter's_Outfit '''Red Crafter's Outfit'''], Corrupted (Tier 3) and Wave Defense Armor/Scythe) will grant the user a [[Cosmetic Tags#2|Cosmetic Tag]].
+<tabber>
+Bursts (Tier 1) =
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Upgrade Crystal#Burst|Burst Upgrade Crystal]]
+|image=Burst Upgrade Crystal.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Retribution]]
+|image=Retribution.png
+|amount=1
+|rarity=Legendary
+|floor=[[Transylvania]] (F10)
+|enemy1=[[Grim the Overseer]]
+|chance1=0.25%
+|enemyimage1=Grim the Overseer.png
+}}
+|material3={{ForgeMaterial
+|name=[[Azurite Longsword]]
+|image=Azurite Longsword.png
+|amount=1
+|rarity=Rare
+|floor=[[Entoloma Gloomlands]] (F7)
+|enemy1=[[Smashroom the Mushroom Behemoth]]
+|chance1=3%
+|enemyimage1=Smash.png
+}}
+|material4={{ForgeMaterial
+|name=[[Oathkeeper]]
+|image=Oathkeeper.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Ka, the Mischief]]
+|chance1=0.125%
+|enemyimage1=Kak.png
+}}
+|result=Void Collider
+|resultimage=Void Collider.png
+|resulttype=Longsword
+|resultrarity=Burst
+|cost=1,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Upgrade Crystal#Burst|Burst Upgrade Crystal]]
+|image=Burst Upgrade Crystal.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Cataclysm]]
+|image=Cataclysm.png
+|amount=1
+|rarity=Legendary
+|floor=[[Va' Rok]] (F9)
+|enemy1=[[Gargoyle Reaper]]
+|chance1=0.125%
+|enemyimage1=Gorg.png
+}}
+|material3={{ForgeMaterial
+|name=[[Bone Reaper]]
+|image=Bone Reaper.png
+|amount=1
+|rarity=Uncommon
+|floor=[[Transylvania]] (F10)
+|enemy1=[[Shady Villager]]
+|chance1=2%
+|enemyimage1=Villager.png
+}}
+|material4={{ForgeMaterial
+|name=[[Misery's End]]
+|image=Misery's End.png
+|amount=1
+|rarity=Legendary
+|floor=[[Transylvania]] (F10)
+|enemy1=[[Baal, The Tormentor]]
+|chance1=0.125%
+|enemyimage1=Baal.png
+}}
+|result=Meteor Depths
+|resultimage=Meteor Depths.png
+|resulttype=Scythe
+|resultrarity=Burst
+|cost=1,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Upgrade Crystal#Burst|Burst Upgrade Crystal]]
+|image=Burst Upgrade Crystal.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Andalusite Blade]]
+|image=Andalusite Blade.png
+|amount=1
+|rarity=Uncommon
+|floor=[[Entoloma Gloomlands]] (F7)
+|enemy1=[[Frogazoid]]
+|chance1=3%
+|enemyimage1=Screen Shot 2017-12-10 at 4.00.20 PM.png
+}}
+|material3={{ForgeMaterial
+|name=[[Terminus]]
+|image=Terminus.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Za, the Eldest]]
+|chance1=0.125%
+|enemyimage1=Zaz.png
+}}
+|material4={{ForgeMaterial
+|name=[[Kusanagi]]
+|image=Kusanagi.png
+|amount=1
+|rarity=Legendary
+|floor=[[Transylvania]] (F10)
+|enemy1=[[Baal, The Tormentor]]
+|chance1=0.125%
+|enemyimage1=Baal.png
+}}
+|result=Brimlash
+|resultimage=Brimlash.png
+|resulttype=Katana
+|resultrarity=Burst
+|cost=1,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Upgrade Crystal#Burst|Burst Upgrade Crystal]]
+|image=Burst Upgrade Crystal.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Requiem]]
+|image=Requiem.png
+|amount=1
+|rarity=Legendary
+|floor=[[Va' Rok]] (F9)
+|enemy1=[[Mortis the Flaming Sear]]
+|chance1=0.25%
+|enemyimage1=Mortiss.png
+}}
+|material3={{ForgeMaterial
+|name=[[Shatterthorn]]
+|image=Shatterthorn.png
+|amount=1
+|rarity=Rare
+|floor=[[Va' Rok]] (F9)
+|enemy1=[[Ent]]
+|chance1=1%
+|enemyimage1=Entt.png
+}}
+|material4={{ForgeMaterial
+|name=[[Endless Light]]
+|image=Endless Light.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F10)
+|enemy1=[[Ra, the Enlightener]]
+|chance1=0.125%
+|enemyimage1=Rar.png
+}}
+|result=Redemption
+|resultimage=Redemption.png
+|resulttype=Rapier
+|resultrarity=Burst
+|cost=1,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Upgrade Crystal#Burst|Burst Upgrade Crystal]]
+|image=Burst Upgrade Crystal.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Upgrade Crystal#Legendary|Legendary Upgrade Crystal]]
+|image=Legendary Upgrade Crystal.png
+|amount=5
+|rarity=Legendary
+|floor=[[Undershroud|F6]], [[Va' Rok|F9]], [[Baal, The Tormentor|F10]], [[Hypersiddia|F11]], [[Sector-235|F12]], [[Eternal Garden|F12.25]] and [[Glutton's Lair|F12.5]]
+|enemy1=Floor [[Baal, The Tormentor|10]]-[[Sector-235|12]] Mini-bosses
+|chance1=2.5%
+|enemy2=Floor [[Va' Rok|F9]]-[[Sector-235|12]] Bosses
+|chance2=5%
+|enemy3=Floor [[Hypersiddia|F11]]-[[Sector-235|12]] Mobs
+|chance3=0.8%
+|enemy4=Check all the obtainment methods on the main page.
+}}
+|material3={{ForgeMaterial
+|name=[[Purple Crafter’s Outfit]]
+|image=Purple Crafter’s Outfit.png
+|amount=1
+|rarity=Legendary
+|floor=[[Undershroud]] (F6)
+|enemy1=[[Rekindled Unborn]]
+|chance1=0.2%
+|enemyimage1=Suspended 2.png
+}}
+|material4={{ForgeMaterial
+|name=[[Dragonskull Robe]]
+|image=Dragonskull Robe.png
+|amount=1
+|rarity=Legendary
+|floor=[[Blooming Plateau]] (F8)
+|enemy1=[[Formaug the Jungle Giant]]
+|chance1=0.25%
+|enemyimage1=Giant.png
+}}
+|result=Red Crafter's Outfit
+|resultimage=Red Crafter's Outfit.png
+|resulttype=Armor (Attire)
+|resultrarity=Burst
+|cost=1,250,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Upgrade Crystal#Burst|Burst Upgrade Crystal]]
+|image=Burst Upgrade Crystal.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Cultist Robes of Evil]]
+|image=Cultist Robes of Evil.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Da, the Demeanor]]
+|chance1=0.25%
+|enemyimage1=Dad.png
+}}
+|material3={{ForgeMaterial
+|name=[[Cultist Robes of Light]]
+|image=Cultist Robes of Light.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Ka, the Mischief]]
+|chance1=0.25%
+|enemyimage1=Kak.png
+}}
+|material4={{ForgeMaterial
+|name=[[Retrograde Platemail]]
+|image=Retrograde Platemail.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Saurus, the All-Seeing]]
+|chance1=0.25%
+|enemyimage1=Saurus.png
+}}
+|result=Negative Suit
+|resultimage=Negative Suit.png
+|resulttype=Armor
+|resultrarity=Burst
+|cost=2,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Upgrade Crystal#Burst|Burst Upgrade Crystal]]
+|image=Burst Upgrade Crystal.png
+|amount=3
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Demon Shield]]
+|image=Demon Shield.png
+|amount=1
+|rarity=Legendary
+|floor=[[Va' Rok]] (F9)
+|enemy1=[[Mortis the Flaming Sear]]
+|chance1=0.25%
+|enemyimage1=Mortiss.png
+}}
+|material3={{ForgeMaterial
+|name=[[Ruby Bulwark]]
+|image=Ruby Bulwark.png
+|amount=1
+|rarity=Rare
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Da, the Demeanor]]
+|chance1=1.5%
+|enemyimage1=Dad.png
+}}
+|material4={{ForgeMaterial
+|name=[[Boomshock Shield]]
+|image=Boomshock Shield.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Saurus, the All-Seeing]]
+|chance1=0.25%
+|enemyimage1=Saurus.png
+}}
+|material5={{ForgeMaterial
+|name=[[Nightplate Shield]]
+|image=Nightplate Shield.png
+|amount=1
+|rarity=Rare
+|floor=[[Transylvania]] (F10)
+|enemy1=[[Undead Servant]]
+|chance1=1%
+|enemyimage1=Undeadser.png
+}}
+|result=Positive Shield
+|resultimage=Positive Shield.png
+|resulttype=Accessory (Shield)
+|resultrarity=Burst
+|cost=675,000
+}}
+
+|-| Bursts (Tier 2) =
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Upgrade Crystal#Burst|Burst Upgrade Crystal]]
+|image=Burst Upgrade Crystal.png
+|amount=2
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Stinger XE-VII]]
+|image=Stinger XE-VII.png
+|amount=2
+|rarity=Rare
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radio Slug]]
+|chance1=1%
+|enemyimage1=Radio S.png
+}}
+|material3={{ForgeMaterial
+|name=[[Bloodrender]]
+|image=Bloodrender.png
+|amount=3
+|rarity=Uncommon
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radio Slug]]
+|chance1=2%
+|enemyimage1=Radio S.png
+}}
+|material4={{ForgeMaterial
+|name=[[Solstice Saber]]
+|image=Solstice.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Saurus, the All-Seeing]]
+|chance1=0.25%
+|enemyimage1=Saurus.png
+}}
+|material5={{ForgeMaterial
+|name=[[Virulence]]
+|image=Virulence.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Za, the Eldest]]
+|chance1=0.125%
+|enemyimage1=Zaz.png
+}}
+|result=Galactic Demolisher
+|resultimage=Galactic Demolisher.png
+|resulttype=Longsword
+|resultrarity=Burst
+|cost=6,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Upgrade Crystal#Burst|Burst Upgrade Crystal]]
+|image=Burst Upgrade Crystal.png
+|amount=2
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Digitalizer]]
+|image=Digitalizer.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Duality Reaper]]
+|chance1=0.125%
+|enemyimage1=NewDualityReaper.png
+}}
+|material3={{ForgeMaterial
+|name=[[Photon Claymore]]
+|image=Photon Claymore.png
+|amount=3
+|rarity=Common
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Orange Failed Experiment]]
+|chance1=4%
+|enemyimage1=O Experiment.png
+}}
+|material4={{ForgeMaterial
+|name=[[Spectral Lineage]]
+|image=Spectral Lineage.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Saurus, the All-Seeing]]
+|chance1=0.25%
+|enemyimage1=Saurus.png
+}}
+|material5={{ForgeMaterial
+|name=[[Rejuvenator]]
+|image=Rejuvenator.png
+|amount=2
+|rarity=Rare
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Bat]]
+|chance1=1%
+|enemyimage1=Bat..png
+}}
+|result=Dark Null
+|resultimage=Dark Null.png
+|resulttype=Greatsword
+|resultrarity=Burst
+|cost=6,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Upgrade Crystal#Burst|Burst Upgrade Crystal]]
+|image=Burst Upgrade Crystal.png
+|amount=2
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Kineto]]
+|image=Kineto.png
+|amount=2
+|rarity=Rare
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Scav]]
+|chance1=1%
+|enemyimage1=Scav..png
+}}
+|material3={{ForgeMaterial
+|name=[[Kurenai]]
+|image=Kurenai.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Saurus, the All-Seeing]]
+|chance1=0.25%
+|enemyimage1=Saurus.png
+}}
+|material4={{ForgeMaterial
+|name=[[Worldslayer]]
+|image=Worldslayer.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Da, the Demeanor]]
+|chance1=0.125%
+|enemyimage1=Dad.png
+}}
+|material5={{ForgeMaterial
+|name=[[Ringblade]]
+|image=Ringblade.png
+|amount=3
+|rarity=Uncommon
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radio Slug]]
+|chance1=2%
+|enemyimage1=Radio S.png
+}}
+|result=Ame no Habakiri
+|resultimage=Ame no Habakiri.png
+|resulttype=Katana
+|resultrarity=Burst
+|cost=6,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Upgrade Crystal#Burst|Burst Upgrade Crystal]]
+|image=Burst Upgrade Crystal.png
+|amount=2
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Rosepoint]]
+|image=Rosepoint.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Duality Reaper]]
+|chance1=0.125%
+|enemyimage1=NewDualityReaper.png
+}}
+|material3={{ForgeMaterial
+|name=[[Felthorn]]
+|image=Felthorn.png
+|amount=2
+|rarity=Uncommon
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Bat]]
+|chance1=2%
+|enemyimage1=Bat..png
+}}
+|material4={{ForgeMaterial
+|name=[[Binary Encoder]]
+|image=Binary Encoder.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Za, the Eldest]]
+|chance1=0.125%
+|enemyimage1=Zaz.png
+}}
+|material5={{ForgeMaterial
+|name=[[Jaws Of Hell]]
+|image=Jaws Of Hell.png
+|amount=2
+|rarity=Uncommon
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radio Slug]]
+|chance1=2%
+|enemyimage1=Radio S.png
+}}
+|result=Ancient Storm
+|resultimage=Ancient Storm(updated).png
+|resulttype=Rapier
+|resultrarity=Burst
+|cost=6,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Upgrade Crystal#Burst|Burst Upgrade Crystal]]
+|image=Burst Upgrade Crystal.png
+|amount=2
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Villainous Tungsten Trident]]
+|image=Villainous Tungsten Trident.png
+|amount=2
+|rarity=Rare
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Elite Scav]]
+|chance1=1%
+|enemyimage1=Elite Scav..png
+}}
+|material3={{ForgeMaterial
+|name=[[Dreadnought]]
+|image=Dreadnought.png
+|amount=1
+|rarity=Legendary
+|floor=[[Transylvania]] (F10)
+|enemy1=[[Grim the Overseer]]
+|chance1=0.25%
+|enemyimage1=Grim the Overseer.png
+}}
+|material4={{ForgeMaterial
+|name=[[Techanicality]]
+|image=Techanicality.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Saurus, the All-Seeing]]
+|chance1=0.25%
+|enemyimage1=Saurus.png
+}}
+|material5={{ForgeMaterial
+|name=[[Disintegrator]]
+|image=Disintegrator.png
+|amount=2
+|rarity=Rare
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Scav]]
+|chance1=1%
+|enemyimage1=Scav..png
+}}
+|result=Pneuma
+|resultimage=Pneuma.png
+|resulttype=Spear
+|resultrarity=Burst
+|cost=6,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Upgrade Crystal#Burst|Burst Upgrade Crystal]]
+|image=Burst Upgrade Crystal.png
+|amount=4
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Imperial Scouter]]
+|image=Imperial Scouter.png
+|amount=3
+|rarity=Uncommon
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radio Slug]]
+|chance1=2%
+|enemyimage1=Radio S.png
+}}
+|material3={{ForgeMaterial
+|name=[[Voived Cloak]]
+|image=Voived Cloak.png
+|amount=3
+|rarity=Uncommon
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Newborn Abomination]]
+|chance1=2%
+|enemyimage1=Newborn.png
+}}
+|material4={{ForgeMaterial
+|name=[[Solem Mantle]]
+|image=Solem Mantle.png
+|amount=2
+|rarity=Rare
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Bat]]
+|chance1=1%
+|enemyimage1=Bat..png
+}}
+|material5={{ForgeMaterial
+|name=[[Dystopian Guardian]]
+|image=Dystopian Guardian.png
+|amount=2
+|rarity=Rare
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Scav]]
+|chance1=1%
+|enemyimage1=Scav..png
+}}
+|material6={{ForgeMaterial
+|name=[[Falz's Raiment]]
+|image=Falz's Raiment.png
+|amount=6
+|rarity=Common
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Crystal Lizard]]
+|chance1=4%
+|enemyimage1=Crystal L.png
+}}
+|result=Phasmatic Cybersuit
+|resultimage=Phasmatic Cybersuit.png
+|resulttype=Armor
+|resultrarity=Burst
+|cost=8,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Upgrade Crystal#Burst|Burst Upgrade Crystal]]
+|image=Burst Upgrade Crystal.png
+|amount=10
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Emerald Bulwark]]
+|image=Emerald Bulwark.png
+|amount=1
+|rarity=Rare
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Elite Scav]]
+|chance1=1%
+|enemyimage1=Elite Scav..png
+}}
+|material3={{ForgeMaterial
+|name=[[Ruby Bulwark]]
+|image=Ruby Bulwark.png
+|amount=1
+|rarity=Rare
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Da, the Demeanor]]
+|chance1=1.5%
+|enemyimage1=Dad.png
+}}
+|material4={{ForgeMaterial
+|name=[[Fire Seeker Shield]]
+|image=Fire Seeker Shield.png
+|amount=1
+|rarity=Legendary
+|floor=[[Va' Rok]] (F9)
+|enemy1=[[Polyserpant]]
+|chance1=0.125%
+|enemyimage1=Polyserp.png
+}}
+|material5={{ForgeMaterial
+|name=[[Ashrune Shield]]
+|image=Ashrune Shield.png
+|amount=1
+|rarity=Rare
+|floor=[[Va' Rok]] (F9)
+|enemy1=[[Undead Berserker]]
+|chance1=1%
+|enemyimage1=Berserkerr.png
+}}
+|result=Apotheosis
+|resultimage=Apotheosis.png
+|resulttype=Accessory (Shield)
+|resultrarity=Burst
+|cost=3,000,000
+}}
+
+|-| Bursts (Tier 3) = 
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Upgrade Crystal#Burst|Burst Upgrade Crystal]]
+|image=Burst Upgrade Crystal.png
+|amount=3
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Undying Flame Essence]]
+|image=Undying Flame Essence.png
+|amount=1
+|rarity=Burst
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Atheon]]
+|chance1=0.25%
+|enemyimage1=AtheonBoss.gif
+|enemy2=[[Corrupted Atheon]]
+|chance2=0.5%
+|enemyimage2=Corrupted Atheon Fan Art 2.png
+|enemy3=[[Quests]]
+|chance3=1% or 10%
+}}
+|material3={{ForgeMaterial
+|name=[[Superior]]
+|image=Superior.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Warlord]]
+|chance1=0.1%
+|enemyimage1=Warlord.png
+}}
+|material4={{ForgeMaterial
+|name=[[Blood's Influence]]
+|image=Blood Influence Icon.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[C-618 Uriotol, The Forgotten Hunter]]
+|chance1=0.1%
+|enemyimage1=Uriotol..png
+}}
+|material5={{ForgeMaterial
+|name=[[Rapture]]
+|image=Rapture.png
+|amount=1
+|rarity=Legendary
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Atheon]]
+|chance1=0.4%
+|enemyimage1=AtheonBoss.gif
+}}
+|result=Omen
+|resultimage=Omen.png
+|resulttype=Longsword
+|resultrarity=Burst
+|cost=12,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Upgrade Crystal#Burst|Burst Upgrade Crystal]]
+|image=Burst Upgrade Crystal.png
+|amount=3
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Undying Flame Essence]]
+|image=Undying Flame Essence.png
+|amount=1
+|rarity=Burst
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Atheon]]
+|chance1=0.25%
+|enemyimage1=AtheonBoss.gif
+|enemy2=[[Corrupted Atheon]]
+|chance2=0.5%
+|enemyimage2=Corrupted Atheon Fan Art 2.png
+|enemy3=[[Quests]]
+|chance3=1% or 10%
+}}
+|material3={{ForgeMaterial
+|name=[[Starcutter]]
+|image=Starcutter.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radioactive Experiment]]
+|chance1=0.1%
+|enemyimage1=Radioactive.png
+}}
+|material4={{ForgeMaterial
+|name=[[Reconciler]]
+|image=Reconciler.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Suspended Unborn]]
+|chance1=0.25%
+|enemyimage1=Suspended.png
+}}
+|material5={{ForgeMaterial
+|name=[[Exodus]]
+|image=Exodus.png
+|amount=1
+|rarity=Legendary
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Atheon]]
+|chance1=0.4%
+|enemyimage1=AtheonBoss.gif
+}}
+|result=Opposer
+|resultimage=Opposer.png
+|resulttype=Greatsword
+|resultrarity=Burst
+|cost=12,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Upgrade Crystal#Burst|Burst Upgrade Crystal]]
+|image=Burst Upgrade Crystal.png
+|amount=3
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Undying Flame Essence]]
+|image=Undying Flame Essence.png
+|amount=1
+|rarity=Burst
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Atheon]]
+|chance1=0.25%
+|enemyimage1=AtheonBoss.gif
+|enemy2=[[Corrupted Atheon]]
+|chance2=0.5%
+|enemyimage2=Corrupted Atheon Fan Art 2.png
+|enemy3=[[Quests]]
+|chance3=1% or 10%
+}}
+|material3={{ForgeMaterial
+|name=[[Susawono]]
+|image=Susawono.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Suspended Unborn]]
+|chance1=0.25%
+|enemyimage1=Suspended.png
+}}
+|material4={{ForgeMaterial
+|name=[[Xilphas]]
+|image=Xilphas.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radioactive Experiment]]
+|chance1=0.1%
+|enemyimage1=Radioactive.png
+}}
+|material5={{ForgeMaterial
+|name=[[Judgement]]
+|image=Judgement.png
+|amount=1
+|rarity=Legendary
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Atheon]]
+|chance1=0.4%
+|enemyimage1=AtheonBoss.gif
+}}
+|result=Onslaught
+|resultimage=Onslaught.png
+|resulttype=Katana
+|resultrarity=Burst
+|cost=12,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Upgrade Crystal#Burst|Burst Upgrade Crystal]]
+|image=Burst Upgrade Crystal.png
+|amount=3
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Undying Flame Essence]]
+|image=Undying Flame Essence.png
+|amount=1
+|rarity=Burst
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Atheon]]
+|chance1=0.25%
+|enemyimage1=AtheonBoss.gif
+|enemy2=[[Corrupted Atheon]]
+|chance2=0.5%
+|enemyimage2=Corrupted Atheon Fan Art 2.png
+|enemy3=[[Quests]]
+|chance3=1% or 10%
+}}
+|material3={{ForgeMaterial
+|name=[[Ravoris]]
+|image=Ravoris.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Limor the Devourer]]
+|chance1=0.1%
+|enemyimage1=Limor.png
+}}
+|material4={{ForgeMaterial
+|name=[[Perception]]
+|image=Perception.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Suspended Unborn]]
+|chance1=0.25%
+|enemyimage1=Suspended.png
+}}
+|material5={{ForgeMaterial
+|name=[[Laevateinn]]
+|image=Laevateinn.png
+|amount=1
+|rarity=Legendary
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Atheon]]
+|chance1=0.4%
+|enemyimage1=AtheonBoss.gif
+}}
+|result=Ordinance
+|resultimage=Ordinance.png
+|resulttype=Rapier
+|resultrarity=Burst
+|cost=12,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Upgrade Crystal#Burst|Burst Upgrade Crystal]]
+|image=Burst Upgrade Crystal.png
+|amount=3
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Undying Flame Essence]]
+|image=Undying Flame Essence.png
+|amount=1
+|rarity=Burst
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Atheon]]
+|chance1=0.25%
+|enemyimage1=AtheonBoss.gif
+|enemy2=[[Corrupted Atheon]]
+|chance2=0.5%
+|enemyimage2=Corrupted Atheon Fan Art 2.png
+|enemy3=[[Quests]]
+|chance3=1% or 10%
+}}
+|material3={{ForgeMaterial
+|name=[[Igalima]]
+|image=Igalima.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Limor the Devourer]]
+|chance1=0.1%
+|enemyimage1=Limor.png
+}}
+|material4={{ForgeMaterial
+|name=[[Augustus]]
+|image=Augustus.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Suspended Unborn]]
+|chance1=0.25%
+|enemyimage1=Suspended.png
+}}
+|material5={{ForgeMaterial
+|name=[[Gungnir]]
+|image=Gungnir.png
+|amount=1
+|rarity=Legendary
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Atheon]]
+|chance1=0.4%
+|enemyimage1=AtheonBoss.gif
+}}
+|result=Odyssey
+|resultimage=Odyssey.png
+|resulttype=Spear
+|resultrarity=Burst
+|cost=12,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Upgrade Crystal#Burst|Burst Upgrade Crystal]]
+|image=Burst Upgrade Crystal.png
+|amount=3
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Undying Flame Essence]]
+|image=Undying Flame Essence.png
+|amount=1
+|rarity=Burst
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Atheon]]
+|chance1=0.25%
+|enemyimage1=AtheonBoss.gif
+|enemy2=[[Corrupted Atheon]]
+|chance2=0.5%
+|enemyimage2=Corrupted Atheon Fan Art 2.png
+|enemy3=[[Quests]]
+|chance3=1% or 10%
+}}
+|material3={{ForgeMaterial
+|name=[[Exiled Deathplate]]
+|image=Exiled Deathplate.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Limor the Devourer]]
+|chance1=0.1%
+|enemyimage1=Limor.png
+}}
+|material4={{ForgeMaterial
+|name=[[Vanquished Tunic]]
+|image=Vanquished Tunic.png
+|amount=1
+|rarity=Legendary
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[C-618 Uriotol, The Forgotten Hunter]]
+|chance1=0.1%
+|enemyimage1=Uriotol..png
+}}
+|material5={{ForgeMaterial
+|name=[[Infernum Loricam]]
+|image=Infernum Loricam.png
+|amount=1
+|rarity=Legendary
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Atheon]]
+|chance1=0.4%
+|enemyimage1=AtheonBoss.gif
+}}
+|result=Conqueror's Wish
+|resultimage=Conquerer's Wish.png
+|resulttype=Armor
+|resultrarity=Burst
+|cost=14,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Upgrade Crystal#Burst|Burst Upgrade Crystal]]
+|image=Burst Upgrade Crystal.png
+|amount=30
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Undying Flame Essence]]
+|image=Undying Flame Essence.png
+|amount=1
+|rarity=Burst
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Atheon]]
+|chance1=0.25%
+|enemyimage1=AtheonBoss.gif
+|enemy2=[[Corrupted Atheon]]
+|chance2=0.5%
+|enemyimage2=Corrupted Atheon Fan Art 2.png
+|enemy3=[[Quests]]
+|chance3=1% or 10%
+}}
+|material3={{ForgeMaterial
+|name=[[Chronolyx]]
+|image=Chronolyx.png
+|amount=2
+|rarity=Legendary
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[C-618 Uriotol, The Forgotten Hunter]]
+|chance1=0.1%
+|enemyimage1=Uriotol..png
+}}
+|material4={{ForgeMaterial
+|name=[[Astra Guidant]]
+|image=Astra Guidant.png
+|amount=2
+|rarity=Rare
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Newborn Abomination]]
+|chance1=1%
+|enemyimage1=Newborn.png
+}}
+|material5={{ForgeMaterial
+|name=[[Geryon]]
+|image=Geryon.png
+|amount=2
+|rarity=Legendary
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Atheon]]
+|chance1=0.4%
+|enemyimage1=AtheonBoss.gif
+}}
+|result=Svalinn
+|resultimage=Svalinn.png
+|resulttype=Accessory (Shield)
+|resultrarity=Burst
+|cost=15,000,000
+}}
+
+|-| Corrupted (Bursts T3) =
+Craftable from the [[Wave Defense Forge]].
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Omen]]
+|image=Omen.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Refined Remnant]]
+|image=Refined Remnant.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Remnants Merchant]]
+|chance1=100% [[File:Floor Remnants.png|20px]] 750,000
+|enemyimage1=Remnants Merchant.png
+}}
+|material3={{ForgeMaterial
+|name=[[Elite Shard]]
+|image=Elite Shard.png
+|amount=3
+|rarity=Burst
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Elite Mode
+|chance1=2% (Pity:3)
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Elite mode
+|chance2=1% (No Pity)
+|enemyimage2="???".png
+}}
+|material4={{ForgeMaterial
+|name=[[Corrupted Flame]]
+|image=Corrupted Flame.png
+|amount=1
+|rarity=Burst
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Corrupted Atheon]]
+|chance1=1% (Pity:50)
+|enemyimage1=Corrupted Atheon Fan Art 2.png
+}}
+|material5={{ForgeMaterial
+|name=[[Rare Shard]]
+|image=Rare Shard.png
+|amount=10
+|rarity=Legendary
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Hard Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Hard mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|material6={{ForgeMaterial
+|name=[[Infernal Ore]]
+|image=Infernal Ore.png
+|amount=2
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[C-618 Uriotol, The Forgotten Hunter]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Uriotol..png
+}}
+|material7={{ForgeMaterial
+|name=[[Nuclear Ore]]
+|image=Nuclear Ore.png
+|amount=2
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Warlord]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Warlord.png
+}}
+|material8={{ForgeMaterial
+|name=[[Radiated Ore]]
+|image=Radiated Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Limor the Devourer]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Limor.png
+}}
+|material9={{ForgeMaterial
+|name=[[Experimental Ore]]
+|image=Experimental Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radioactive Experiment]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Radioactive.png
+}}
+|material10={{ForgeMaterial
+|name=[[Ancient Data Chip]]
+|image=Ancient Data Chip.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Ra, the Enlightener]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Rar.png
+|enemy2=[[Ka, the Mischief]]
+|chance2=0.5% (Pity:100)
+|enemyimage2=Kak.png
+|enemy3=[[Da, the Demeanor]]
+|chance3=0.5% (Pity:100)
+|enemyimage3=Dad.png
+}}
+|material11={{ForgeMaterial
+|name=[[Normal Shard]]
+|image=Normal Shard.png
+|amount=20
+|rarity=Rare
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Normal Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Normal Mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|result=Corrupted Omen
+|resultimage=Corrupted Omen.png
+|resulttype=Longsword
+|resultrarity=Burst
+|cost=12,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Opposer]]
+|image=Opposer.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Refined Remnant]]
+|image=Refined Remnant.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Remnants Merchant]]
+|chance1=100% [[File:Floor Remnants.png|20px]] 750,000
+|enemyimage1=Remnants Merchant.png
+}}
+|material3={{ForgeMaterial
+|name=[[Elite Shard]]
+|image=Elite Shard.png
+|amount=3
+|rarity=Burst
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Elite Mode
+|chance1=2% (Pity:3)
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Elite mode
+|chance2=1% (No Pity)
+|enemyimage2="???".png
+}}
+|material4={{ForgeMaterial
+|name=[[Corrupted Flame]]
+|image=Corrupted Flame.png
+|amount=1
+|rarity=Burst
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Corrupted Atheon]]
+|chance1=1% (Pity:50)
+|enemyimage1=Corrupted Atheon Fan Art 2.png
+}}
+|material5={{ForgeMaterial
+|name=[[Rare Shard]]
+|image=Rare Shard.png
+|amount=10
+|rarity=Legendary
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Hard Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Hard mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|material6={{ForgeMaterial
+|name=[[Infernal Ore]]
+|image=Infernal Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[C-618 Uriotol, The Forgotten Hunter]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Uriotol..png
+}}
+|material7={{ForgeMaterial
+|name=[[Nuclear Ore]]
+|image=Nuclear Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Warlord]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Warlord.png
+}}
+|material8={{ForgeMaterial
+|name=[[Radiated Ore]]
+|image=Radiated Ore.png
+|amount=2
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Limor the Devourer]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Limor.png
+}}
+|material9={{ForgeMaterial
+|name=[[Experimental Ore]]
+|image=Experimental Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radioactive Experiment]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Radioactive.png
+}}
+|material10={{ForgeMaterial
+|name=[[Ancient Data Chip]]
+|image=Ancient Data Chip.png
+|amount=2
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Ra, the Enlightener]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Rar.png
+|enemy2=[[Ka, the Mischief]]
+|chance2=0.5% (Pity:100)
+|enemyimage2=Kak.png
+|enemy3=[[Da, the Demeanor]]
+|chance3=0.5% (Pity:100)
+|enemyimage3=Dad.png
+}}
+|material11={{ForgeMaterial
+|name=[[Normal Shard]]
+|image=Normal Shard.png
+|amount=20
+|rarity=Rare
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Normal Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Normal Mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|result=Corrupted Opposer
+|resultimage=Corrupted Opposer.png
+|resulttype=Greatsword
+|resultrarity=Burst
+|cost=12,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Onslaught]]
+|image=Onslaught.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Refined Remnant]]
+|image=Refined Remnant.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Remnants Merchant]]
+|chance1=100% [[File:Floor Remnants.png|20px]] 750,000
+|enemyimage1=Remnants Merchant.png
+}}
+|material3={{ForgeMaterial
+|name=[[Elite Shard]]
+|image=Elite Shard.png
+|amount=3
+|rarity=Burst
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Elite Mode
+|chance1=2% (Pity:3)
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Elite mode
+|chance2=1% (No Pity)
+|enemyimage2="???".png
+}}
+|material4={{ForgeMaterial
+|name=[[Corrupted Flame]]
+|image=Corrupted Flame.png
+|amount=1
+|rarity=Burst
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Corrupted Atheon]]
+|chance1=1% (Pity:50)
+|enemyimage1=Corrupted Atheon Fan Art 2.png
+}}
+|material5={{ForgeMaterial
+|name=[[Rare Shard]]
+|image=Rare Shard.png
+|amount=10
+|rarity=Legendary
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Hard Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Hard mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|material6={{ForgeMaterial
+|name=[[Infernal Ore]]
+|image=Infernal Ore.png
+|amount=2
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[C-618 Uriotol, The Forgotten Hunter]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Uriotol..png
+}}
+|material7={{ForgeMaterial
+|name=[[Nuclear Ore]]
+|image=Nuclear Ore.png
+|amount=2
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Warlord]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Warlord.png
+}}
+|material8={{ForgeMaterial
+|name=[[Radiated Ore]]
+|image=Radiated Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Limor the Devourer]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Limor.png
+}}
+|material9={{ForgeMaterial
+|name=[[Experimental Ore]]
+|image=Experimental Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radioactive Experiment]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Radioactive.png
+}}
+|material10={{ForgeMaterial
+|name=[[Ancient Data Chip]]
+|image=Ancient Data Chip.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Ra, the Enlightener]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Rar.png
+|enemy2=[[Ka, the Mischief]]
+|chance2=0.5% (Pity:100)
+|enemyimage2=Kak.png
+|enemy3=[[Da, the Demeanor]]
+|chance3=0.5% (Pity:100)
+|enemyimage3=Dad.png
+}}
+|material11={{ForgeMaterial
+|name=[[Normal Shard]]
+|image=Normal Shard.png
+|amount=20
+|rarity=Rare
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Normal Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Normal Mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|result=Corrupted Onslaught
+|resultimage=Corrupted Onslaught.png
+|resulttype=Katana
+|resultrarity=Burst
+|cost=12,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Ordinance]]
+|image=Ordinance.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Refined Remnant]]
+|image=Refined Remnant.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Remnants Merchant]]
+|chance1=100% [[File:Floor Remnants.png|20px]] 750,000
+|enemyimage1=Remnants Merchant.png
+}}
+|material3={{ForgeMaterial
+|name=[[Elite Shard]]
+|image=Elite Shard.png
+|amount=3
+|rarity=Burst
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Elite Mode
+|chance1=2% (Pity:3)
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Elite mode
+|chance2=1% (No Pity)
+|enemyimage2="???".png
+}}
+|material4={{ForgeMaterial
+|name=[[Corrupted Flame]]
+|image=Corrupted Flame.png
+|amount=1
+|rarity=Burst
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Corrupted Atheon]]
+|chance1=1% (Pity:50)
+|enemyimage1=Corrupted Atheon Fan Art 2.png
+}}
+|material5={{ForgeMaterial
+|name=[[Rare Shard]]
+|image=Rare Shard.png
+|amount=10
+|rarity=Legendary
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Hard Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Hard mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|material6={{ForgeMaterial
+|name=[[Infernal Ore]]
+|image=Infernal Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[C-618 Uriotol, The Forgotten Hunter]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Uriotol..png
+}}
+|material7={{ForgeMaterial
+|name=[[Nuclear Ore]]
+|image=Nuclear Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Warlord]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Warlord.png
+}}
+|material8={{ForgeMaterial
+|name=[[Radiated Ore]]
+|image=Radiated Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Limor the Devourer]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Limor.png
+}}
+|material9={{ForgeMaterial
+|name=[[Experimental Ore]]
+|image=Experimental Ore.png
+|amount=2
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radioactive Experiment]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Radioactive.png
+}}
+|material10={{ForgeMaterial
+|name=[[Ancient Data Chip]]
+|image=Ancient Data Chip.png
+|amount=2
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Ra, the Enlightener]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Rar.png
+|enemy2=[[Ka, the Mischief]]
+|chance2=0.5% (Pity:100)
+|enemyimage2=Kak.png
+|enemy3=[[Da, the Demeanor]]
+|chance3=0.5% (Pity:100)
+|enemyimage3=Dad.png
+}}
+|material11={{ForgeMaterial
+|name=[[Normal Shard]]
+|image=Normal Shard.png
+|amount=20
+|rarity=Rare
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Normal Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Normal Mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|result=Corrupted Ordinance
+|resultimage=Corrupted Ordinance.png
+|resulttype=Rapier
+|resultrarity=Burst
+|cost=12,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Odyssey]]
+|image=Odyssey.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Refined Remnant]]
+|image=Refined Remnant.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Remnants Merchant]]
+|chance1=100% [[File:Floor Remnants.png|20px]] 750,000
+|enemyimage1=Remnants Merchant.png
+}}
+|material3={{ForgeMaterial
+|name=[[Elite Shard]]
+|image=Elite Shard.png
+|amount=3
+|rarity=Burst
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Elite Mode
+|chance1=2% (Pity:3)
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Elite mode
+|chance2=1% (No Pity)
+|enemyimage2="???".png
+}}
+|material4={{ForgeMaterial
+|name=[[Corrupted Flame]]
+|image=Corrupted Flame.png
+|amount=1
+|rarity=Burst
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Corrupted Atheon]]
+|chance1=1% (Pity:50)
+|enemyimage1=Corrupted Atheon Fan Art 2.png
+}}
+|material5={{ForgeMaterial
+|name=[[Rare Shard]]
+|image=Rare Shard.png
+|amount=10
+|rarity=Legendary
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Hard Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Hard mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|material6={{ForgeMaterial
+|name=[[Infernal Ore]]
+|image=Infernal Ore.png
+|amount=2
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[C-618 Uriotol, The Forgotten Hunter]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Uriotol..png
+}}
+|material7={{ForgeMaterial
+|name=[[Nuclear Ore]]
+|image=Nuclear Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Warlord]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Warlord.png
+}}
+|material8={{ForgeMaterial
+|name=[[Radiated Ore]]
+|image=Radiated Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Limor the Devourer]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Limor.png
+}}
+|material9={{ForgeMaterial
+|name=[[Experimental Ore]]
+|image=Experimental Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radioactive Experiment]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Radioactive.png
+}}
+|material10={{ForgeMaterial
+|name=[[Ancient Data Chip]]
+|image=Ancient Data Chip.png
+|amount=2
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Ra, the Enlightener]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Rar.png
+|enemy2=[[Ka, the Mischief]]
+|chance2=0.5% (Pity:100)
+|enemyimage2=Kak.png
+|enemy3=[[Da, the Demeanor]]
+|chance3=0.5% (Pity:100)
+|enemyimage3=Dad.png
+}}
+|material11={{ForgeMaterial
+|name=[[Normal Shard]]
+|image=Normal Shard.png
+|amount=20
+|rarity=Rare
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Normal Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Normal Mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|result=Corrupted Odyssey
+|resultimage=Corrupted Odyssey.png
+|resulttype=Spear
+|resultrarity=Burst
+|cost=12,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Conqueror's Wish]]
+|image=Conqueror's Wish.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Refined Remnant]]
+|image=Refined Remnant.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Remnants Merchant]]
+|chance1=100% [[File:Floor Remnants.png|20px]] 750,000
+|enemyimage1=Remnants Merchant.png
+}}
+|material3={{ForgeMaterial
+|name=[[Elite Shard]]
+|image=Elite Shard.png
+|amount=3
+|rarity=Burst
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Elite Mode
+|chance1=2% (Pity:3)
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Elite mode
+|chance2=1% (No Pity)
+|enemyimage2="???".png
+}}
+|material4={{ForgeMaterial
+|name=[[Corrupted Flame]]
+|image=Corrupted Flame.png
+|amount=1
+|rarity=Burst
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Corrupted Atheon]]
+|chance1=1% (Pity:50)
+|enemyimage1=Corrupted Atheon Fan Art 2.png
+}}
+|material5={{ForgeMaterial
+|name=[[Rare Shard]]
+|image=Rare Shard.png
+|amount=10
+|rarity=Legendary
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Hard Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Hard mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|material6={{ForgeMaterial
+|name=[[Infernal Ore]]
+|image=Infernal Ore.png
+|amount=2
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[C-618 Uriotol, The Forgotten Hunter]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Uriotol..png
+}}
+|material7={{ForgeMaterial
+|name=[[Nuclear Ore]]
+|image=Nuclear Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Warlord]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Warlord.png
+}}
+|material8={{ForgeMaterial
+|name=[[Radiated Ore]]
+|image=Radiated Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Limor the Devourer]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Limor.png
+}}
+|material9={{ForgeMaterial
+|name=[[Experimental Ore]]
+|image=Experimental Ore.png
+|amount=2
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radioactive Experiment]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Radioactive.png
+}}
+|material10={{ForgeMaterial
+|name=[[Ancient Data Chip]]
+|image=Ancient Data Chip.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Ra, the Enlightener]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Rar.png
+|enemy2=[[Ka, the Mischief]]
+|chance2=0.5% (Pity:100)
+|enemyimage2=Kak.png
+|enemy3=[[Da, the Demeanor]]
+|chance3=0.5% (Pity:100)
+|enemyimage3=Dad.png
+}}
+|material11={{ForgeMaterial
+|name=[[Normal Shard]]
+|image=Normal Shard.png
+|amount=20
+|rarity=Rare
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Normal Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Normal Mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|result=Corrupted Conqueror's Wish
+|resultimage=Corrupted Conqueror's Wish.png
+|resulttype=Armor
+|resultrarity=Burst
+|cost=14,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Svalinn]]
+|image=Svalinn.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Refined Remnant]]
+|image=Refined Remnant.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Remnants Merchant]]
+|chance1=100% [[File:Floor Remnants.png|20px]] 750,000
+|enemyimage1=Remnants Merchant.png
+}}
+|material3={{ForgeMaterial
+|name=[[Elite Shard]]
+|image=Elite Shard.png
+|amount=3
+|rarity=Burst
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Elite Mode
+|chance1=2% (Pity:3)
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Elite mode
+|chance2=1% (No Pity)
+|enemyimage2="???".png
+}}
+|material4={{ForgeMaterial
+|name=[[Corrupted Flame]]
+|image=Corrupted Flame.png
+|amount=1
+|rarity=Burst
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Corrupted Atheon]]
+|chance1=1% (Pity:50)
+|enemyimage1=Corrupted Atheon Fan Art 2.png
+}}
+|material5={{ForgeMaterial
+|name=[[Rare Shard]]
+|image=Rare Shard.png
+|amount=10
+|rarity=Legendary
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Hard Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Hard mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|material6={{ForgeMaterial
+|name=[[Infernal Ore]]
+|image=Infernal Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[C-618 Uriotol, The Forgotten Hunter]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Uriotol..png
+}}
+|material7={{ForgeMaterial
+|name=[[Nuclear Ore]]
+|image=Nuclear Ore.png
+|amount=2
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Warlord]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Warlord.png
+}}
+|material8={{ForgeMaterial
+|name=[[Radiated Ore]]
+|image=Radiated Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Limor the Devourer]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Limor.png
+}}
+|material9={{ForgeMaterial
+|name=[[Experimental Ore]]
+|image=Experimental Ore.png
+|amount=2
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radioactive Experiment]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Radioactive.png
+}}
+|material10={{ForgeMaterial
+|name=[[Ancient Data Chip]]
+|image=Ancient Data Chip.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Ra, the Enlightener]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Rar.png
+|enemy2=[[Ka, the Mischief]]
+|chance2=0.5% (Pity:100)
+|enemyimage2=Kak.png
+|enemy3=[[Da, the Demeanor]]
+|chance3=0.5% (Pity:100)
+|enemyimage3=Dad.png
+}}
+|material11={{ForgeMaterial
+|name=[[Normal Shard]]
+|image=Normal Shard.png
+|amount=20
+|rarity=Rare
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Normal Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Normal Mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|result=Corrupted Svalinn
+|resultimage=Corrupted Svalinn.png
+|resulttype=Accessory (Shield)
+|resultrarity=Burst
+|cost=15,000,000
+}}
+
+|-| Sentinel's Embrace =
+Craftable from the [[Wave Defense Forge]].
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Refined Remnant]]
+|image=Refined Remnant.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Remnants Merchant]]
+|chance1=100% [[File:Floor Remnants.png|20px]] 750,000
+|enemyimage1=Remnants Merchant.png
+}}
+|material2={{ForgeMaterial
+|name=[[Elite Shard]]
+|image=Elite Shard.png
+|amount=10
+|rarity=Burst
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Elite Mode
+|chance1=2% (Pity:3)
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Elite mode
+|chance2=1% (No Pity)
+|enemyimage2="???".png
+}}
+|material3={{ForgeMaterial
+|name=[[Corrupted Flame]]
+|image=Corrupted Flame.png
+|amount=1
+|rarity=Burst
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Corrupted Atheon]]
+|chance1=1% (Pity:50)
+|enemyimage1=Corrupted Atheon Fan Art 2.png
+}}
+|material4={{ForgeMaterial
+|name=[[Rare Shard]]
+|image=Rare Shard.png
+|amount=15
+|rarity=Legendary
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Hard Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Hard mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|material5={{ForgeMaterial
+|name=[[Infernal Ore]]
+|image=Infernal Ore.png
+|amount=3
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[C-618 Uriotol, The Forgotten Hunter]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Uriotol..png
+}}
+|material6={{ForgeMaterial
+|name=[[Nuclear Ore]]
+|image=Nuclear Ore.png
+|amount=3
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Warlord]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Warlord.png
+}}
+|material7={{ForgeMaterial
+|name=[[Radiated Ore]]
+|image=Radiated Ore.png
+|amount=3
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Limor the Devourer]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Limor.png
+}}
+|material8={{ForgeMaterial
+|name=[[Experimental Ore]]
+|image=Experimental Ore.png
+|amount=3
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radioactive Experiment]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Radioactive.png
+}}
+|material9={{ForgeMaterial
+|name=[[Ancient Data Chip]]
+|image=Ancient Data Chip.png
+|amount=2
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Ra, the Enlightener]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Rar.png
+|enemy2=[[Ka, the Mischief]]
+|chance2=0.5% (Pity:100)
+|enemyimage2=Kak.png
+|enemy3=[[Da, the Demeanor]]
+|chance3=0.5% (Pity:100)
+|enemyimage3=Dad.png
+}}
+|material10={{ForgeMaterial
+|name=[[Normal Shard]]
+|image=Normal Shard.png
+|amount=25
+|rarity=Rare
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Normal Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Normal Mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|result=Sentence of Order
+|resultimage=Sentence of Order.png
+|resulttype=Scythe
+|resultrarity=Burst
+|cost=75,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Refined Remnant]]
+|image=Refined Remnant.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Remnants Merchant]]
+|chance1=100% [[File:Floor Remnants.png|20px]] 750,000
+|enemyimage1=Remnants Merchant.png
+}}
+|material2={{ForgeMaterial
+|name=[[Elite Shard]]
+|image=Elite Shard.png
+|amount=6
+|rarity=Burst
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Elite Mode
+|chance1=2% (Pity:3)
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Elite mode
+|chance2=1% (No Pity)
+|enemyimage2="???".png
+}}
+|material3={{ForgeMaterial
+|name=[[Rare Shard]]
+|image=Rare Shard.png
+|amount=25
+|rarity=Legendary
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Hard Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Hard mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|material4={{ForgeMaterial
+|name=[[Infernal Ore]]
+|image=Infernal Ore.png
+|amount=3
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[C-618 Uriotol, The Forgotten Hunter]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Uriotol..png
+}}
+|material5={{ForgeMaterial
+|name=[[Nuclear Ore]]
+|image=Nuclear Ore.png
+|amount=3
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Warlord]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Warlord.png
+}}
+|material6={{ForgeMaterial
+|name=[[Radiated Ore]]
+|image=Radiated Ore.png
+|amount=3
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Limor the Devourer]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Limor.png
+}}
+|material7={{ForgeMaterial
+|name=[[Experimental Ore]]
+|image=Experimental Ore.png
+|amount=3
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radioactive Experiment]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Radioactive.png
+}}
+|material8={{ForgeMaterial
+|name=[[Ancient Data Chip]]
+|image=Ancient Data Chip.png
+|amount=4
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Ra, the Enlightener]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Rar.png
+|enemy2=[[Ka, the Mischief]]
+|chance2=0.5% (Pity:100)
+|enemyimage2=Kak.png
+|enemy3=[[Da, the Demeanor]]
+|chance3=0.5% (Pity:100)
+|enemyimage3=Dad.png
+}}
+|material9={{ForgeMaterial
+|name=[[Normal Shard]]
+|image=Normal Shard.png
+|amount=30
+|rarity=Rare
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Normal Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Normal Mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|result=Rubricatus's Crimson Aegis
+|resultimage=Rubricatus's Crimson Aegis.png
+|resulttype=Armor
+|resultrarity=Burst
+|cost=75,000,000
+}}
+
+|-| Gifts =
+{{Unavailable|type=Item|desc=These items have been removed from the forge, so The Parting Gift and its title can no longer be obtained in any way.}}
+This crafting could only be done in Sector-365.
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Gift System 2026|Unborn Lether]]
+|image=Unborn Lether.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Suspended Unborn]]
+|enemyimage1=Suspended.png
+|chance1=1%
+}}
+|material2={{ForgeMaterial
+|name=[[Gift System 2026|Warlord Mask]]
+|image=Warlord Mask.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Warlord]]
+|enemyimage1=Warlord.png
+|chance1=1%
+}}
+|material3={{ForgeMaterial
+|name=[[Gift System 2026|Limor Sludge]]
+|image=Limor Sludge.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Limor the Devourer]]
+|enemyimage1=Limor.png
+|chance1=1%
+}}
+|material4={{ForgeMaterial
+|name=[[Gift System 2026|Hunter Core]]
+|image=Hunter Core.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[C-618 Uriotol, The Forgotten Hunter]]
+|enemyimage1=Uriotol..png
+|chance1=1%
+}}
+|result=Gift System 2026
+|resultname=Gift of Lost Archives
+|resultimage=Gift of Lost Archives.png
+|resulttype=Material (Gift)
+|resultrarity=Legendary
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Gift System 2026|Fractured Shard]]
+|image=Fractured Shard.png
+|amount=100
+|rarity=Rare
+|floor=[[Locations|Any Floor]]
+|enemy1=[[Mobs/Drops|Any Mob]]
+|chance1=10%
+}}
+|result=Gift System 2026
+|resultname=Gift of Fractures
+|resultimage=Gift of Fractures.png
+|resulttype=Material (Gift)
+|resultrarity=Legendary
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Gift System 2026|Gift of Community]]
+|image=Gift of Community.png
+|amount=1
+|rarity=Rare
+|floor=[[Virhst Woodlands]] (F1)
+|enemy1=[[Community Present]]
+|chance1=100%
+|enemyimage1=Community Present.png
+}}
+|material2={{ForgeMaterial
+|name=[[Gift System 2026|Gift of Curiosity Color]]
+|image=Gift of Curiosity Color.png
+|amount=1
+|rarity=Rare
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Wa, the Curious]]
+|chance1=0.5%
+|enemyimage1=Wawa.png
+}}
+|material3={{ForgeMaterial
+|name=[[Gift System 2026|Gift of Fractures]]
+|image=Gift of Fractures.png
+|amount=1
+|rarity=Legendary
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material4={{ForgeMaterial
+|name=[[Gift System 2026|Gift of Giving]]
+|image=Gift of Giving.png
+|amount=1
+|rarity=Legendary
+|floor=[[Helmfirth]] (F6)
+|enemy1= The player must talk to NPC near shops to begin mission. ([[Gift System 2026|Complete information]])
+|chance1=100%
+|enemyimage1=F6 Npc 2.png
+}}
+|material5={{ForgeMaterial
+|name=[[Gift System 2026|Gift of Glitches]]
+|image=Gift of Glitches.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1= The player must touch 4 points (known as Glitches) across map. ([[Gift System 2026|Complete information]])
+|chance1=100%
+}}
+|material6={{ForgeMaterial
+|name=[[Gift System 2026|Gift of Haunting]]
+|image=Gift of Haunting.png
+|amount=1
+|rarity=Legendary
+|floor=[[Permafrost Purgatory]] (Event Floor)
+|enemy1= The player must go to Graveyard area and wait 4 minutes and 45 seconds for Ghost to appear. ([[Gift System 2026|Complete information]])
+|chance1=25%
+}}
+|material7={{ForgeMaterial
+|name=[[Gift System 2026|Gift of Hidden Gems]]
+|image=Gift of Hidden Gems.png
+|amount=1
+|rarity=Uncommon
+|floor=[[Arcadia]] (F1)
+|enemy1= The player must find [[Common Crystals Trader]] and buy 100 Common Crystals for 75 Vel each. ([[Gift System 2026|Complete information]])
+|chance1=100%
+}}
+|material8={{ForgeMaterial
+|name=[[Gift System 2026|Gift of Lost Archives]]
+|image=Gift of Lost Archives.png
+|amount=1
+|rarity=Rare
+|floor=[[Sector-235]] (F12)
+|enemy1= The player must defeat four bosses to obtain crafting material from each. ([[Gift System 2026|Complete information]])
+|chance1=100%
+}}
+|material9={{ForgeMaterial
+|name=[[Gift System 2026|Gift of Meadows]]
+|image=Gift of Meadows.png
+|amount=1
+|rarity=Legendary
+|floor=[[Blooming Plateau]] (F8)
+|enemy1= The player and four other players (five in total) must sit on one of benches on stage near spawn point to begin quest. ([[Gift System 2026|Complete information]])
+|chance1=100%
+}}
+|material10={{ForgeMaterial
+|name=[[Gift System 2026|Gift of Rats]]
+|image=Gift of Rats.png
+|amount=1
+|rarity=Rare
+|floor=[[Glutton's Lair]] (F12.5)
+|enemy1= [[King of Rats]]
+|enemyimage1=King of Rats.png
+|chance1=20%
+}}
+|material11={{ForgeMaterial
+|name=[[Gift System 2026|Gift of Shade]]
+|image=Gift of Shade.png
+|amount=1
+|rarity=Rare
+|floor=[[Transylvania]] (F10)
+|enemy1= The player must find 4 levers on map. Once this is done, return to spawn and enter cave on left and complete the obby. ([[Gift System 2026|Complete information]])
+|chance1=100%
+}}
+|material12={{ForgeMaterial
+|name=[[Gift System 2026|Gift of Sorrowful Solace]]
+|image=Gift of Sorrowful Solace.png
+|amount=1
+|rarity=Legendary
+|floor=[[Avalanche Expanse]] (F3)
+|enemy1= The player must wait 8 minutes (time will depend on server, not player) until blizzard occurs. ([[Gift System 2026|Complete information]])
+|chance1=100%
+}}
+|material13={{ForgeMaterial
+|name=[[Gift System 2026|Gift of the Seeker]]
+|image=Gift of the Seeker.png
+|amount=1
+|rarity=Legendary
+|floor=[[Redveil Grove]] (F2)
+|enemy1= The player must go to dungeon and click/tap five emblems at base of various statues. ([[Gift System 2026|Complete information]])
+|chance1=100%
+}}
+|material14={{ForgeMaterial
+|name=[[Gift System 2026|Gift of Unluck]]
+|image=Gift of Unluck.png
+|amount=1
+|rarity=Rare
+|floor=[[Locations|Any Floor]]
+|enemy1= The player must die until gift appears, with small probability. You can reset your character until you get it.
+}}
+|result=Gift System 2026
+|resultname=The Parting Gift
+|resultimage=The Parting Gift.png
+|resulttype=Material (Gift)
+|resultrarity=Tribute
+}}
+
+{{Unavailable|type=Item|desc=These items have been removed from the forge, so The Final Gift and its title can no longer be obtained in any way, and Gift of Shards can only be obtained through trading.}}
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Gift System|Shard of Knowledge]]
+|image=Shard of Knowledge.png
+|amount=1
+|rarity=Rare
+|floor=[[Avalanche Expanse]] (F3)
+|enemy1=Find 1 shard located somewhere specific on the map.
+|chance1=100%
+}}
+|material2={{ForgeMaterial
+|name=[[Gift System|Shard of Power]]
+|image=Shard of Power.png
+|amount=1
+|rarity=Rare
+|floor=[[Entoloma Gloomlands]] (F7)
+|enemy1=Find 1 shard located somewhere specific on the map.
+|chance1=100%
+}}
+|material3={{ForgeMaterial
+|name=[[Gift System|Shard of Endurance]]
+|image=Shard of Endurance.png
+|amount=1
+|rarity=Rare
+|floor=[[Blooming Plateau]] (F8)
+|enemy1=Find 1 shard located somewhere specific on the map.
+|chance1=100%
+}}
+|material4={{ForgeMaterial
+|name=[[Gift System|Shard of Wrath]]
+|image=Shard of Wrath.png
+|amount=1
+|rarity=Rare
+|floor=|floor=[[Va' Rok]] (F9)
+|enemy1=Find 1 shard located somewhere specific on the map.
+|chance1=100%
+}}
+|result=Gift System 2026
+|resultname=Gift of Shards
+|resultimage=Gift of Shards.png
+|resulttype=Material (Gift)
+|resultrarity=Legendary
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Gift System|Gift of Beginnings]]
+|image=Gift of Beginnings.png
+|amount=1
+|rarity=Common
+|floor=[[Virhst Woodlands]] (F1)
+|enemy1=[[Mobs/Drops|Any Mob]]
+|chance1=0.5%
+}}
+|material2={{ForgeMaterial
+|name=[[Gift System|Gift of Trading]]
+|image=Gift of Trading.png
+|amount=1
+|rarity=Uncommon
+|floor=[[Locations|Any Floor]]
+|enemy1=Trade with different players (can't re-trade same person).
+|chance1=20%
+}}
+|material3={{ForgeMaterial
+|name=[[Gift System|Gift of Mimics]]
+|image=Gift of Mimics.png
+|amount=1
+|rarity=Rare
+|floor=[[Virhst Woodlands|F1]], [[Hidden Wilds|F4]] and [[Blooming Plateau|F8]]
+|enemy1= [[Mimic]]
+|chance1=0.1%
+|enemyimage1=Mimic.png
+}}
+|material4={{ForgeMaterial
+|name=[[Gift System|Gift of Riches]]
+|image=Gift of Riches.png
+|amount=1
+|rarity=Rare
+|floor=[[Locations|Any Floor with a Merchant]]
+|enemy1=Spend 1 Million [[Vel]]
+|chance1=100%
+}}
+|material5={{ForgeMaterial
+|name=[[Gift System|Gift of Snow]]
+|image=Gift of Snow.png
+|amount=1
+|rarity=Rare
+|floor=[[Frosty Fields]] (Event Floor)
+|enemy1= Can be found randomly in '''Frosty Fields''' encased in a small cube of ice.
+|chance1=100%
+}}
+|material6={{ForgeMaterial
+|name=[[Gift System|Gift of Shards]]
+|image=Gift of Shards.png
+|amount=1
+|rarity=Legendary
+|floor=[[Helmfirth]] (F6)
+|enemy1= [[Crystal Forge]]
+|chance1=100%
+}}
+|material7={{ForgeMaterial
+|name=[[Gift System|Gift of Eternal Bloom]]
+|image=Gift of Eternal Bloom.png
+|amount=1
+|rarity=Rare
+|floor=[[Blooming Plateau]] (F8)
+|enemy1= Find the purple and white flower
+|chance1=100%
+}}
+|material8={{ForgeMaterial
+|name=[[Gift System|Gift of Luck]]
+|image=Gift of Luck.png
+|amount=1
+|rarity=Legendary
+|floor=[[Locations|Any Floors with Mobs]]
+|enemy1= From all mobs in the game
+|chance1=0.02%
+}}
+|material9={{ForgeMaterial
+|name=[[Gift System|Gift of Shine]]
+|image=Gift of Shine.png
+|amount=1
+|rarity=Legendary
+|floor=[[Locations|Gift of Shine]]
+|enemy1= Kill a mob that's glowing
+}}
+|material10={{ForgeMaterial
+|name=[[Gift System|Gift of OG]]
+|image=Gift of OG.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1= Drops from [[Cybold]], [[OG Za, the Eldest]] and [[Duality Reaper]].
+|chance1=0.01% or 0.1%
+}}
+|material11={{ForgeMaterial
+|name=[[Gift System|Gift of Remaster]]
+|image=Gift of Remaster.png
+|amount=1
+|rarity=Legendary
+|floor=[[Desolate Dunes|F5]], [[Va'Rok|F9]] and [[Transylvania|F10]]
+|enemy1= Probability of obtaining after dropping a [[Lightning Hammer]], [[Flame Hammer]], [[Orenmir]] or [[Misery's End]].
+|chance1=20%
+}}
+|material12={{ForgeMaterial
+|name=[[Gift System|Gift of Life]]
+|image=Gift of Life.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Duality Reaper]]
+|enemyimage1=NewDualityReaper.png
+|chance1=0.25%
+}}
+|material13={{ForgeMaterial
+|name=[[Gift System|Gift of Helmfirth]]
+|image=Gift of Helmfirth.png
+|amount=1
+|rarity=Rare
+|floor=[[Helmfirth]] (F6)
+|enemy1=Collect 14 presents scattered around the town within the 10 minute time limit.
+|chance1=100%
+}}
+|material14={{ForgeMaterial
+|name=[[Gift System|Gift of Everfrost]]
+|image=Gift of Everfrost.png
+|amount=1
+|rarity=Tribute
+|floor=[[Frosty Fields]] (Event Floor)
+|enemy1=[[Kloff, Marauder of the Frost]]
+|enemyimage1=Kloff, Marauder of the Frost.png
+|chance1=0.14%
+}}
+|result=Gift System 2026
+|resultname=The Final Gift
+|resultimage=The Final Gift.png
+|resulttype=Material (Gift)
+|resultrarity=Tribute
+}}
+
+|-| Halloween Treats =
+{{Unobtainable|type=Item|desc=These items are no longer available because Spooky Hollow has ended, these items can only be obtained through trading.}}
+
+These items are exclusively found in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]] during the '''Halloween 2024''' event. Additionally, a mechanic called '''"Evolution"''' was introduced, where previously crafted items are used as materials to create a stronger sword.
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Spooky Craft Items|Cursed Energy]]
+|image=Cursed Energy.png
+|amount=175
+|rarity=Uncommon
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Spooky Hollow (2024)|All Mobs/Bosses]] except [[Dark Spirit]], [[Abyssal Spider]], [[Decayed Warrior]] and [[Vampiric Bat]].
+|chance1=Varies
+}}
+|material2={{ForgeMaterial
+|name=[[Spooky Craft Items|Nightmare Fuel]]
+|image=Nightmare Fuel.png
+|amount=8
+|rarity=Legendary
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]]
+|chance1=2%
+|enemyimage1=Count Dracula, Vlad Tepes..png
+|enemy2=[[Quests]]
+|chance2=20%
+}}
+|material3={{ForgeMaterial
+|name=[[Spooky Craft Items|Cursed Bone]]
+|image=Cursed Bone.png
+|amount=200
+|rarity=Uncommon
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Spooky Hollow (2024)|All Mobs/Bosses]]
+|chance1=20%
+}}
+|material4={{ForgeMaterial
+|name=[[Candies|Crawling Spider Candy]]
+|image=Crawling Spider Candy.png
+|amount=350
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|material5={{ForgeMaterial
+|name=[[Candies|Dreaded Skull Candy]]
+|image=Dreaded Skull Candy.png
+|amount=350
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|material6={{ForgeMaterial
+|name=[[Candies|Ghastly Ghost Candy]]
+|image=Ghastly Ghost Candy.png
+|amount=350
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|material7={{ForgeMaterial
+|name=[[Candies|Spooky Eye Candy]]
+|image=Spooky Eye Candy.png
+|amount=350
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|result=Primordial Nightmare (Sealed)
+|resultimage=Primordial Nightmare (Sealed).png
+|resulttype=Greatsword
+|resultrarity=Legendary
+}}
+
+'''Evolution'''
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Spooky Craft Items|Cursed Energy]]
+|image=Cursed Energy.png
+|amount=950
+|rarity=Uncommon
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Spooky Hollow (2024)|All Mobs/Bosses]] except [[Dark Spirit]], [[Abyssal Spider]], [[Decayed Warrior]] and [[Vampiric Bat]].
+|chance1=Varies
+}}
+|material2={{ForgeMaterial
+|name=[[Spooky Craft Items|Nightmare Fuele]]
+|image=Nightmare Fuel.png
+|amount=12
+|rarity=Legendary
+|floor=[[Count Dracula, Vlad Tepes|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]]
+|chance1=2%
+|enemyimage1=Count Dracula, Vlad Tepes..png
+|enemy2=[[Quests]]
+|chance2=20%
+}}
+|material3={{ForgeMaterial
+|name=[[Spooky Craft Items|Cursed Bone]]
+|image=Cursed Bone.png
+|amount=1,250
+|rarity=Uncommon
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Spooky Hollow (2024)|All Mobs/Bosses]]
+|chance1=20%
+}}
+|material4={{ForgeMaterial
+|name=[[Candies|Crawling Spider Candy]]
+|image=Crawling Spider Candy.png
+|amount=900
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|material5={{ForgeMaterial
+|name=[[Candies|Dreaded Skull Candy]]
+|image=Dreaded Skull Candy.png
+|amount=900
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|material6={{ForgeMaterial
+|name=[[Candies|Ghastly Ghost Candy]]
+|image=Ghastly Ghost Candy.png
+|amount=900
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|material7={{ForgeMaterial
+|name=[[Candies|Spooky Eye Candy]]
+|image=Spooky Eye Candy.png
+|amount=900
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|material8={{ForgeMaterial
+|name=[[Primordial Nightmare (Sealed)]]
+|image=Primordial Nightmare (Sealed).png
+|amount=1
+|rarity=Legendary
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+}}
+|result=Primordial Nightmare
+|resultimage=Primordial Nightmare.png
+|resulttype=Greatsword
+|resultrarity=Tribute
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Spooky Craft Items|Upper Wings of Primordial Terror]]
+|image=Upper Wings of Primordial Terror.png
+|amount=1 💀
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Terror Incarnate]]
+|chance1=0.57%
+|enemyimage1=Terror Incarnate.png
+}}
+|material2={{ForgeMaterial
+|name=[[Spooky Craft Items|Lower Wings of Primordial Terror]]
+|image=Lower Wings of Primordial Terror.png
+|amount=2
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Terror Incarnate]]
+|chance1=1.25%
+|enemyimage1=Terror Incarnate.png
+}}
+|material3={{ForgeMaterial
+|name=[[Spooky Craft Items|Cursed Energy]]
+|image=Cursed Energy.png
+|amount=350
+|rarity=Uncommon
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Spooky Hollow (2024)|All Mobs/Bosses]] except [[Dark Spirit]], [[Abyssal Spider]], [[Decayed Warrior]] and [[Vampiric Bat]].
+|chance1=Varies
+}}
+|material4={{ForgeMaterial
+|name=[[Spooky Craft Items|Cursed Bone]]
+|image=Cursed Bone.png
+|amount=250
+|rarity=Uncommon
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Spooky Hollow (2024)|All Mobs/Bosses]]
+|chance1=20%
+}}
+|material5={{ForgeMaterial
+|name=[[Candies|Crawling Spider Candy]]
+|image=Crawling Spider Candy.png
+|amount=666
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|material6={{ForgeMaterial
+|name=[[Candies|Dreaded Skull Candy]]
+|image=Dreaded Skull Candy.png
+|amount=666
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|material7={{ForgeMaterial
+|name=[[Candies|Ghastly Ghost Candy]]
+|image=Ghastly Ghost Candy.png
+|amount=666
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|material8={{ForgeMaterial
+|name=[[Candies|Spooky Eye Candy]]
+|image=Spooky Eye Candy.png
+|amount=666
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|result=Primordial Oracle (Sealed)
+|resultimage=Primordial Oracle (Sealed).png
+|resulttype=Rapier
+|resultrarity=Legendary
+}}
+
+'''Evolution'''
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Spooky Craft Items|Primordial Core of Terror]]
+|image=Primordial Core of Terror.png
+|amount=1
+|rarity=Legendary
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Terror Incarnate]]
+|chance1=0.1%
+|enemyimage1=Terror Incarnate.png
+}}
+|material2={{ForgeMaterial
+|name=[[Spooky Craft Items|Upper Wings of Primordial Terror]]
+|image=Upper Wings of Primordial Terror.png
+|amount=2 💀
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Terror Incarnate]]
+|chance1=0.57%
+|enemyimage1=Terror Incarnate.png
+}}
+|material3={{ForgeMaterial
+|name=[[Spooky Craft Items|Lower Wings of Primordial Terror]]
+|image=Lower Wings of Primordial Terror.png
+|amount=4
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Terror Incarnate]]
+|chance1=1.25%
+|enemyimage1=Terror Incarnate.png
+}}
+|material4={{ForgeMaterial
+|name=[[Spooky Craft Items|Cursed Energy]]
+|image=Cursed Energy.png
+|amount=1,000
+|rarity=Uncommon
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Spooky Hollow (2024)|All Mobs/Bosses]] except [[Dark Spirit]], [[Abyssal Spider]], [[Decayed Warrior]] and [[Vampiric Bat]].
+|chance1=Varies
+}}
+|material5={{ForgeMaterial
+|name=[[Spooky Craft Items|Cursed Bone]]
+|image=Cursed Bone.png
+|amount=1,500
+|rarity=Uncommon
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Spooky Hollow (2024)|All Mobs/Bosses]]
+|chance1=20%
+}}
+|material6={{ForgeMaterial
+|name=[[Candies|Crawling Spider Candy]]
+|image=Crawling Spider Candy.png
+|amount=2,500
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|material7={{ForgeMaterial
+|name=[[Candies|Dreaded Skull Candy]]
+|image=Dreaded Skull Candy.png
+|amount=2,500
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|material8={{ForgeMaterial
+|name=[[Candies|Ghastly Ghost Candy]]
+|image=Ghastly Ghost Candy.png
+|amount=2,500
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|material9={{ForgeMaterial
+|name=[[Candies|Spooky Eye Candy]]
+|image=Spooky Eye Candy.png
+|amount=2,500
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|material10={{ForgeMaterial
+|name=[[Primordial Oracle (Sealed)]]
+|image=Primordial Oracle (Sealed).png
+|amount=1
+|rarity=Legendary
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+}}
+|result=Primordial Oracle
+|resultimage=Primordial Oracle.png
+|resulttype=Rapier
+|resultrarity=Tribute
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Spooky Craft Items|Maiden's Tears]]
+|image=Maiden's Tears.png
+|amount=10
+|rarity=Legendary
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Enraged Wendigo]]
+|chance1=1.3%
+|enemyimage1=Enraged Wendingo.png
+}}
+|material2={{ForgeMaterial
+|name=[[Spooky Craft Items|Upper Wings of Primordial Terror]]
+|image=Upper Wings of Primordial Terror.png
+|amount=1 💀
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Terror Incarnate]]
+|chance1=0.57%
+|enemyimage1=Terror Incarnate.png
+}}
+|material3={{ForgeMaterial
+|name=[[Spooky Craft Items|Cursed Energy]]
+|image=Cursed Energy.png
+|amount=500
+|rarity=Uncommon
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Spooky Hollow (2024)|All Mobs/Bosses]] except [[Dark Spirit]], [[Abyssal Spider]], [[Decayed Warrior]] and [[Vampiric Bat]].
+|chance1=Varies
+}}
+|material4={{ForgeMaterial
+|name=[[Candies|Crawling Spider Candy]]
+|image=Crawling Spider Candy.png
+|amount=500
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|material5={{ForgeMaterial
+|name=[[Candies|Dreaded Skull Candy]]
+|image=Dreaded Skull Candy.png
+|amount=500
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|material6={{ForgeMaterial
+|name=[[Candies|Ghastly Ghost Candy]]
+|image=Ghastly Ghost Candy.png
+|amount=500
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|material7={{ForgeMaterial
+|name=[[Candies|Spooky Eye Candy]]
+|image=Spooky Eye Candy.png
+|amount=500
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|result=Maiden's Weep (Sealed)
+|resultimage=Maiden's Weep (Sealed).png
+|resulttype=Spear
+|resultrarity=Legendary
+}}
+
+'''Evolution'''
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Spooky Craft Items|Maiden's Tears]]
+|image=Maiden's Tears.png
+|amount=10
+|rarity=Legendary
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Enraged Wendigo]]
+|chance1=1.3%
+|enemyimage1=Enraged Wendingo.png
+}}
+|material2={{ForgeMaterial
+|name=[[Spooky Craft Items|Cursed Energy]]
+|image=Cursed Energy.png
+|amount=1,250
+|rarity=Uncommon
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Spooky Hollow (2024)|All Mobs/Bosses]] except [[Dark Spirit]], [[Abyssal Spider]], [[Decayed Warrior]] and [[Vampiric Bat]].
+|chance1=Varies
+}}
+|material3={{ForgeMaterial
+|name=[[Spooky Craft Items|Upper Wings of Primordial Terror]]
+|image=Upper Wings of Primordial Terror.png
+|amount=2 💀
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Terror Incarnate]]
+|chance1=0.57%
+|enemyimage1=Terror Incarnate.png
+}}
+|material4={{ForgeMaterial
+|name=[[Candies|Crawling Spider Candy]]
+|image=Crawling Spider Candy.png
+|amount=1,800
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|material5={{ForgeMaterial
+|name=[[Candies|Dreaded Skull Candy]]
+|image=Dreaded Skull Candy.png
+|amount=1,800
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|material6={{ForgeMaterial
+|name=[[Candies|Ghastly Ghost Candy]]
+|image=Ghastly Ghost Candy.png
+|amount=1,800
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|material7={{ForgeMaterial
+|name=[[Candies|Spooky Eye Candy]]
+|image=Spooky Eye Candy.png
+|amount=1,800
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|material8={{ForgeMaterial
+|name=[[Maiden's Weep (Sealed)]]
+|image=Maiden's Weep (Sealed).png
+|amount=1
+|rarity=Legendary
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+}}
+|result=Maiden's Weep
+|resultimage=Maiden's Weep.png
+|resulttype=Spear
+|resultrarity=Tribute
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Spooky Craft Items|Cursed Bone]]
+|image=Cursed Bone.png
+|amount=2,000
+|rarity=Uncommon
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Spooky Hollow (2024)|All Mobs/Bosses]]
+|chance1=Varies
+}}
+|material2={{ForgeMaterial
+|name=[[Spooky Craft Items|Cursed Energy]]
+|image=Cursed Energy.png
+|amount=1,500
+|rarity=Uncommon
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Spooky Hollow (2024)|All Mobs/Bosses]] except [[Dark Spirit]], [[Abyssal Spider]], [[Decayed Warrior]] and [[Vampiric Bat]].
+|chance1=Varies
+}}
+|material3={{ForgeMaterial
+|name=[[Spooky Craft Items|Upper Wings of Primordial Terror]]
+|image=Upper Wings of Primordial Terror.png
+|amount=3 💀
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Terror Incarnate]]
+|chance1=0.57%
+|enemyimage1=Terror Incarnate.png
+}}
+|material4={{ForgeMaterial
+|name=[[Spooky Craft Items|Lower Wings of Primordial Terror]]
+|image=Lower Wings of Primordial Terror.png
+|amount=3
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Terror Incarnate]]
+|chance1=1.25%
+|enemyimage1=Terror Incarnate.png
+}}
+|material5={{ForgeMaterial
+|name=[[Candies|Spooky Eye Candy]]
+|image=Spooky Eye Candy.png
+|amount=6,666
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|material6={{ForgeMaterial
+|name=[[Candies|Dreaded Skull Candy]]
+|image=Dreaded Skull Candy.png
+|amount=6,666
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|material7={{ForgeMaterial
+|name=[[Candies|Ghastly Ghost Candy]]
+|image=Ghastly Ghost Candy.png
+|amount=6,666
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|material8={{ForgeMaterial
+|name=[[Candies|Crawling Spider Candy]]
+|image=Crawling Spider Candy.png
+|amount=6,666
+|rarity=Rare
+|floor=[[Spooky Hollow (2024)|Spooky Hollow]] (Event Floor)
+|enemy1=[[Count Dracula, Vlad Tepes]], [[Enraged Wendigo]], [[Terror Incarnate]], [[Candy Bags|Small Candy Bag]] and [[Candy Bags|Big Candy Bag]]
+|chance1=Varies
+}}
+|result=Hellfire Pumpkin
+|resultimage=Hellfire Pumpkin.png
+|resulttype=Companion
+|resultrarity=Tribute
+}}
+
+|-| Nightmares Forged =
+{{Unobtainable|type=Item|desc=These items are no longer available because Permafrost Purgatory has ended.}}
+
+These items are exclusively found in [[Permafrost Purgatory]] during the '''Nightmare before Christmas 2025''' event.
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Nightmare Craft Items|Dark Energy]]
+|image=Dark Energy.png
+|amount=75
+|rarity=Uncommon
+|floor=[[Permafrost Purgatory]] (Event Floor)
+|enemy1=[[Skeletal Mage]] and [[Terror Incarnātus, The Eldritch Unbound]]
+|chance1=20% and 50%
+}}
+|material2={{ForgeMaterial
+|name=[[Nightmare Craft Items|Nightmarish Lower Wings of Terror]]
+|image=Nightmarish Lower Wings.png
+|amount=5
+|rarity=Rare
+|floor=[[Permafrost Purgatory]] (Event Floor)
+|enemy1=[[Skeletal Mage]]
+|enemyimage1=SkeletalMage.png
+|chance1=8%
+}}
+|material3={{ForgeMaterial
+|name=[[Nightmare Craft Items|Nightmarish Skull Candy]]
+|image=Nightmarish Skull Candy1.png
+|amount=1,200
+|rarity=Rare
+|floor=[[Permafrost Purgatory]] (Event Floor)
+|enemy1=[[Watcher (Spooky Hollow)|Watcher]], [[Ghost]], [[Terror Incarnātus, The Eldritch Unbound]], [[Skeletal Mage]] or [[Nightmare Candy Bag|Nightmare Candy Bag]]
+|chance1=Varies
+}}
+|material4={{ForgeMaterial
+|name=[[Nightmare Craft Items|Nightmarish Eye Candy]]
+|image=Nightmarish Eye Candy1.png
+|amount=1,200
+|rarity=Rare
+|floor=[[Permafrost Purgatory]] (Event Floor)
+|enemy1=[[Watcher (Spooky Hollow)|Watcher]], [[Ghost]], [[Terror Incarnātus, The Eldritch Unbound]], [[Skeletal Mage]] or [[Nightmare Candy Bag|Nightmare Candy Bag]]
+|chance1=Varies
+}}
+|material5={{ForgeMaterial
+|name=[[Nightmare Craft Items|Nightmarish Ghost Candy]]
+|image=Nightmarish Ghost Candy1.png
+|amount=1,200
+|rarity=Rare
+|floor=[[Permafrost Purgatory]] (Event Floor)
+|enemy1=[[Watcher (Spooky Hollow)|Watcher]], [[Ghost]], [[Terror Incarnātus, The Eldritch Unbound]], [[Skeletal Mage]] or [[Nightmare Candy Bag|Nightmare Candy Bag]]
+|chance1=Varies
+}}
+|material6={{ForgeMaterial
+|name=[[Nightmare Craft Items|Nightmarish Spider Candy]]
+|image=Nightmarish Spider Candy1.png
+|amount=1,200
+|rarity=Rare
+|floor=[[Permafrost Purgatory]] (Event Floor)
+|enemy1=[[Watcher (Spooky Hollow)|Watcher]], [[Ghost]], [[Terror Incarnātus, The Eldritch Unbound]], [[Skeletal Mage]] or [[Nightmare Candy Bag|Nightmare Candy Bag]]
+|chance1=Varies
+}}
+|result=Glacier Key
+|resultimage=Glacier Key.png
+|resulttype=Greatsword
+|resultrarity=Tribute
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Nightmare Craft Items|Dark Energy]]
+|image=Dark Energy.png
+|amount=40
+|rarity=Uncommon
+|floor=[[Permafrost Purgatory]] (Event Floor)
+|enemy1=[[Skeletal Mage]] and [[Terror Incarnātus, The Eldritch Unbound]]
+|chance1=20% and 50%
+}}
+|material2={{ForgeMaterial
+|name=[[Nightmare Craft Items|Nightmarish Lower Wings of Terror]]
+|image=Nightmarish Lower Wings.png
+|amount=2
+|rarity=Rare
+|floor=[[Permafrost Purgatory]] (Event Floor)
+|enemy1=[[Skeletal Mage]]
+|enemyimage1=SkeletalMage.png
+|chance1=8%
+}}
+|material3={{ForgeMaterial
+|name=[[Nightmare Craft Items|Nightmarish Upper Wings of Terror]]
+|image=Nightmarish Upper Wings.png
+|amount=2
+|rarity=Rare
+|floor=[[Permafrost Purgatory]] (Event Floor)
+|enemy1=[[Terror Incarnātus, The Eldritch Unbound]]
+|enemyimage1=Terror-Incarnātus-The-Eldritch-Unbound.png
+|chance1=1%
+}}
+|material4={{ForgeMaterial
+|name=[[Nightmare Craft Items|Nightmarish Skull Candy]]
+|image=Nightmarish Skull Candy1.png
+|amount=800
+|rarity=Rare
+|floor=[[Permafrost Purgatory]] (Event Floor)
+|enemy1=[[Watcher (Spooky Hollow)|Watcher]], [[Ghost]], [[Terror Incarnātus, The Eldritch Unbound]], [[Skeletal Mage]] or [[Nightmare Candy Bag|Nightmare Candy Bag]]
+|chance1=Varies
+}}
+|material5={{ForgeMaterial
+|name=[[Nightmare Craft Items|Nightmarish Eye Candy]]
+|image=Nightmarish Eye Candy1.png
+|amount=800
+|rarity=Rare
+|floor=[[Permafrost Purgatory]] (Event Floor)
+|enemy1=[[Watcher (Spooky Hollow)|Watcher]], [[Ghost]], [[Terror Incarnātus, The Eldritch Unbound]], [[Skeletal Mage]] or [[Nightmare Candy Bag|Nightmare Candy Bag]]
+|chance1=Varies
+}}
+|material6={{ForgeMaterial
+|name=[[Nightmare Craft Items|Nightmarish Ghost Candy]]
+|image=Nightmarish Ghost Candy1.png
+|amount=800
+|rarity=Rare
+|floor=[[Permafrost Purgatory]] (Event Floor)
+|enemy1=[[Watcher (Spooky Hollow)|Watcher]], [[Ghost]], [[Terror Incarnātus, The Eldritch Unbound]], [[Skeletal Mage]] or [[Nightmare Candy Bag|Nightmare Candy Bag]]
+|chance1=Varies
+}}
+|material7={{ForgeMaterial
+|name=[[Nightmare Craft Items|Nightmarish Spider Candy]]
+|image=Nightmarish Spider Candy1.png
+|amount=800
+|rarity=Rare
+|floor=[[Permafrost Purgatory]] (Event Floor)
+|enemy1=[[Watcher (Spooky Hollow)|Watcher]], [[Ghost]], [[Terror Incarnātus, The Eldritch Unbound]], [[Skeletal Mage]] or [[Nightmare Candy Bag|Nightmare Candy Bag]]
+|chance1=Varies
+}}
+|result=Hallow Christmas
+|resultimage=Hallow Christmas.png
+|resulttype=Armor
+|resultrarity=Tribute
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Nightmare Craft Items|Dark Energy]]
+|image=Dark Energy.png
+|amount=100
+|rarity=Uncommon
+|floor=[[Permafrost Purgatory]] (Event Floor)
+|enemy1=[[Skeletal Mage]] and [[Terror Incarnātus, The Eldritch Unbound]]
+|chance1=20% and 50%
+}}
+|material2={{ForgeMaterial
+|name=[[Nightmare Craft Items|Nightmarish Lower Wings of Terror]]
+|image=Nightmarish Lower Wings.png
+|amount=2
+|rarity=Rare
+|floor=[[Permafrost Purgatory]] (Event Floor)
+|enemy1=[[Skeletal Mage]]
+|enemyimage1=SkeletalMage.png
+|chance1=8%
+}}
+|material3={{ForgeMaterial
+|name=[[Nightmare Craft Items|Nightmarish Upper Wings of Terror]]
+|image=Nightmarish Upper Wings.png
+|amount=10
+|rarity=Rare
+|floor=[[Permafrost Purgatory]] (Event Floor)
+|enemy1=[[Terror Incarnātus, The Eldritch Unbound]]
+|enemyimage1=Terror-Incarnātus-The-Eldritch-Unbound.png
+|chance1=1%
+}}
+|material4={{ForgeMaterial
+|name=[[Nightmare Craft Items|Primordial Nightmare Core]]
+|image=Primordial Nightmare Core.png
+|amount=1
+|rarity=Legendary
+|floor=[[Permafrost Purgatory]] (Event Floor)
+|enemy1=[[Terror Incarnātus, The Eldritch Unbound]]
+|enemyimage1=Terror-Incarnātus-The-Eldritch-Unbound.png
+|chance1=0.08%
+}}
+|material5={{ForgeMaterial
+|name=[[Nightmare Craft Items|Nightmarish Skull Candy]]
+|image=Nightmarish Skull Candy1.png
+|amount=2,500
+|rarity=Rare
+|floor=[[Permafrost Purgatory]] (Event Floor)
+|enemy1=[[Watcher (Spooky Hollow)|Watcher]], [[Ghost]], [[Terror Incarnātus, The Eldritch Unbound]], [[Skeletal Mage]] or [[Nightmare Candy Bag|Nightmare Candy Bag]]
+|chance1=Varies
+}}
+|material6={{ForgeMaterial
+|name=[[Nightmare Craft Items|Nightmarish Eye Candy]]
+|image=Nightmarish Eye Candy1.png
+|amount=2,500
+|rarity=Rare
+|floor=[[Permafrost Purgatory]] (Event Floor)
+|enemy1=[[Watcher (Spooky Hollow)|Watcher]], [[Ghost]], [[Terror Incarnātus, The Eldritch Unbound]], [[Skeletal Mage]] or [[Nightmare Candy Bag|Nightmare Candy Bag]]
+|chance1=Varies
+}}
+|material7={{ForgeMaterial
+|name=[[Nightmare Craft Items|Nightmarish Ghost Candy]]
+|image=Nightmarish Ghost Candy1.png
+|amount=2,500
+|rarity=Rare
+|floor=[[Permafrost Purgatory]] (Event Floor)
+|enemy1=[[Watcher (Spooky Hollow)|Watcher]], [[Ghost]], [[Terror Incarnātus, The Eldritch Unbound]], [[Skeletal Mage]] or [[Nightmare Candy Bag|Nightmare Candy Bag]]
+|chance1=Varies
+}}
+|material8={{ForgeMaterial
+|name=[[Nightmare Craft Items|Nightmarish Spider Candy]]
+|image=Nightmarish Spider Candy1.png
+|amount=2,500
+|rarity=Rare
+|floor=[[Permafrost Purgatory]] (Event Floor)
+|enemy1=[[Watcher (Spooky Hollow)|Watcher]], [[Ghost]], [[Terror Incarnātus, The Eldritch Unbound]], [[Skeletal Mage]] or [[Nightmare Candy Bag|Nightmare Candy Bag]]
+|chance1=Varies
+}}
+|result=Primordial Imprisonment
+|resultimage=Primordial Imprisonment.png
+|resulttype=Katana
+|resultrarity=Tribute
+}}
+</tabber>
+
+==Trivia== 
+*The '''Crystal Forge''' was added in the Version 83 Update.
+*The crystals beside the tomb resemble <span style="color:#117CAE">Rare Upgrade Crystals</span>.
+**Additionally, the large statues surrounding the area hold [[Steel Katana]]s.
+*Prior to a previous update, the '''Crystal Forge''' used to be a PvP zone.
+*<span style="color:#340001">Burst Upgrade Crystals</span> were added on '''November 24th, 2022''' as part of '''Version 173'''.
+**<span style="color:#AB8C42">Tribute Upgrade Crystals</span> have been added as of '''Version 183'''.
+*[[Spooky Hollow (SB2 Event)|Spooky Hollow]] has a crystal forge but its called '''''"the great beacon of souls"''''' by [[ololoogooogolgolgog]], the NPC from the same floor.
+*It takes 125 <span style="color:#2BAA44">Uncommon Upgrade Crystal</span> to make 1 <span style="color:#340001">Burst Upgrade Crystal</span>.
+*As of '''Version 182''', the recipe for '''Negative Suit''' and '''Red Crafter's Outfit''' does not work making them unobtainable as a result.
+**As of July 27th 2023, the recipes have been fixed again.
+* The Crystal Forge had a bug that says it takes 10 <span style="color:#2BAA44">Uncommon Upgrade Crystals</span> to make a <span style="color:#117CAE">Rare Upgrade Crystal</span>, but it actually took 5, but the button disappeared if you had fewer than 10 <span style="color:#2BAA44">Uncommon Upgrade Crystals</span>.
+**This has since been fixed as of '''Version 183'''.
+*During '''July 30th, 2023''', the original level 250 <span style="color:#340001">Burst</span> items became '''Tier 1''' and then introduced the level 300 '''Tier 2''' and level 350 '''Tier 3'''.
+**As a result Tier 1 <span style="color:#340001">Burst</span> item recipe changed to become cheaper and no longer uses limited Halloween <span style="color:#970DAA">Legendary</span> items.
+**Interestingly, all of the Tier 3 <span style="color:#340001">Burst</span> weapons have their name start with the letter "O".
+*'''Tier 1, Tier 2''' and '''Tier 3''' shields were added on '''September 20th, 2023'''.
+* Gifts to craft were added on '''February 17th, 2024'''.
+*On April 29th, 2025, Tier 3 accessory (shield) and armor received a buff to their regeneration.
+**On May 15th, 2025, Tier 3 weapons received a buff to their criticals and regeneration.
+*On September 12th, 2025, a small QoL update was released allowing the use of both upgraded and non-upgraded items for crafting.
+[[Category:Helmfirth]]
+[[Category:Crystal Forge]]
+[[Category:F6]]
+[[Category:Locations]]
+[[Category:Upgrade]]
+[[Category:Consumable]]
+[[Category:Crafting]]

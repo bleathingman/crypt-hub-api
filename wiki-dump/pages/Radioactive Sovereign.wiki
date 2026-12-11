@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|name={{PAGENAME}}
+|type=Spear
+|rarity=Tribute
+|level=300
+|dmg=Clean: 12,500
+Max: 25,000
+|crit=75%
+|abilities=*+35% Health Regeneration
+*+35% Stamina Regeneration
+|obtain=[[Limor the Devourer]]
+|image = <gallery>
+Radioactive Sovereign.png | Icon
+Radioactive Sovereign ING.png | In-game
+</gallery>
+}}
+==Overview==
+'''{{PAGENAME}}''' is a {{Tribute}} level 300 Spear, dropped by [[Limor the Devourer]] in [[Sector-235]]. It has a 75% critical chance and does 12,500 damage. When upgraded to +20, it does 25,000 damage. In addition, it grants the user a 35% buff to both Stamina and Health Regeneration.
+
+The drop rate for this item is '''1/16,000'''.
+
+
+[[Category:Items]]
+[[Category:Tribute]]
+[[Category:Spear]]
+[[Category:Level 300]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

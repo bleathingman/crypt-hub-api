@@ -1,0 +1,67 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:♥️ Chest Icon.png|centre|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Rose
+| icon = Rose.png
+| image1 = Rosess.png
+| image2 = Rose GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Heartwarmth
+| icon = Heartwarmth.png
+| image1 = Redheart.png
+| image2 = Heartwarmth GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Wandering Love
+| icon = Wandering Love.png
+| image1 = Pinkheart.png
+| image2 = Wandering Love GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Chocolate
+| icon = Chocolate.png
+| image1 = Chocolates.png
+| image2 = Chocolate GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Spiral Love
+| icon = Spiral Love.png
+| image1 = Tinyheart.png
+| image2 = Spiral Love GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Soul
+| icon = Soul.png
+| image1 = Soulsss.png
+| image2 = Soul GIF.gif
+}}
+|}
+
+==Trivia==
+*The ♥️ Chest was originally called Valentine's Aura Chest.
+*The '''Soul''' aura is a reference to the game ''Undertale'', specifically its seven human souls. '''Heartwarmth''' and '''Rose''' arereferences to '''Heart''' and '''Petals''' from the [[Release Celebration Aura Chest]].
+*Some of the drop chances shown in-game were inaccurate. Most of these rates were higher, such rates were:[[File:ValentineOriginalStats.png|center|thumb|323x323px]]
+<br />
+[[Category:Robux]]
+[[Category:Aura]]
+[[Category:Common]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Items]]
+[[Category:Accessory]]
+[[Category:Accessories]]
+[[Category:Burst Store]]
+[[Category:Chest]]
+[[Category:Legendary]]

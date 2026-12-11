@@ -1,0 +1,36 @@
+<span style="font-weight:800;font-size:130%;font-style:italic;background: linear-gradient(180deg, #FFFFFF 50%, #000000 50%);-webkit-background-clip:text;color:transparent;text-shadow:none;">Corrupted Light</span>
+
+{{unavailable|type=Mini-boss}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = Yang Incarnate.webp
+|found = 
+*[[Eternal Domain Dungeon]]
+|hp = 90 Hits (base)
+|exp = 15%
+|vel = 500-750
+|type=Event Mini-boss
+|dmg=0% (Normal Hit)|description=}}
+==Overview==
+'''{{PAGENAME}}''' is one of mini-bosses of [[Eternal Domain Dungeon]]. When defeated, it grants the player with 15% Experience and 500-750 Vel.
+
+==Trivia==
+*
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Skills
+! style="text-align:center;" |Description
+|-
+|<span style="color:#ffca28">Spirit Blast</span>
+[[File:YangSpiritBlast.gif|200px]]
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> 2s
+*<span style="color:#ffca28">Damage:</span> 31%
+*<span style="color:#ffca28">Description:</span> Spawns large red line at a random player.
+|}
+
+
+[[Category:Event Mini-boss]]
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Mini-boss]]

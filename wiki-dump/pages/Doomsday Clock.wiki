@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name=Doomsday Clock
+|type=Longsword
+|rarity=Common|level=25
+|dmg= 441
+|crit=12%|obtain=[[Abyssal Spider]]
+|image=<gallery>
+Doomsday Clock.png | Icon
+Doomsday Clock in-game.png | In-game
+</gallery>
+|abilities=N/A}}
+==Overview==
+Doomsday Clock is a level 25 <span style="color:#AEAEAE">Common</span> Longsword dropped by [[Abyssal Spider]] in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. It has a 12% critical chance and deals 441 damage. This weapon can not be upgraded to do more damage.
+
+The drop rate for this item is 5%.
+
+==Trivia==
+*This weapon is very powerful compared to the other level 25 [https://swordburst2.fandom.com/wiki/Item_Database#Longswords_ Longsword], which deals only 102 base damage ([[Ethereal Edge]]).
+
+[[Category:Drop Item]]
+[[Category:Spooky Hollow]]
+[[Category:Event]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 25]]
+[[Category:Common]]
+[[Category:Weapons]]
+[[Category:Event Item]]
+[[Category:Items]]

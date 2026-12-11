@@ -1,0 +1,25 @@
+{{ItemID}}
+{{Item_infobox|name=Deity's Might|type=Spear|rarity=Rare|level=98|dmg=Clean: 1,212
+Maxed: 1,939|crit=21%|obtain=[[Wendigo]]|image=<gallery>
+Deity's Might.png | Icon
+Dietys_might.png | In-game
+Deity's Might Concept Art.png | Concept Art
+</gallery>|abilities=+2% Stamina Regeneration}}
+==Overview==
+'''Deity's Might''' is a <span style="color:#117CAE">Rare</span> level 98 spear dropped by [[Wendigo]] in [[Transylvania]]. It has a 21% critical chance and deals 1,212 damage. When upgraded to +15, it does 1,939 damage. In addition, it grants the user a +2% stamina regeneration buff.
+
+The drop rate for this item is 1%.
+==Trivia== 
+*'''Deity's Might''' was designed by [https://www.roblox.com/users/95235908/profile TriZZby (supercarlothetitan)].
+*The shape of this spear resembles the likes of a swordstaff or a sha, judging by its long, sword-blade-like head.
+*This spear's head is very similar to the blade of [[Seraphic Gaze]].
+
+[[Category:Spear]]
+[[Category:Rare]]
+[[Category:Level 98]]
+[[Category:Regeneration]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Item]]

@@ -1,0 +1,47 @@
+{{Location infobox
+|image = 
+<gallery>
+Desert Ruins.png
+</gallery>
+|floor = [[Desolate Dunes|F5]]
+|level = 43 - 46
+|theme = F5
+|type = Inhabited
+|inhabitants = *[[Angry Cactus]]
+*[[Girdled Lizard]]
+}}
+==Overview==
+The '''Desert Ruins''' are an area in [[Desolate Dunes]].
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c58f38" | Enemy
+! style="text-align:center; background-color: #c58f38" | Respawn Time
+! style="text-align:center; background-color: #c58f38" | Health
+! style="text-align:center; background-color: #c58f38" | Exp
+! style="text-align:center; background-color: #c58f38" | Damage
+! class="unsortable" style="text-align:center; background-color: #c58f38" | Vel
+! class="unsortable" style="text-align:center; background-color: #c58f38" | Drops
+|-
+|[[Girdled Lizard]]
+|30s
+|6,000
+|135
+|300
+|100 - 150
+| {{ItemIcon|Sandstone Rapier}}
+|-
+|[[Angry Cactus]]
+|30s
+|7,750
+|150
+|365
+|100 - 150
+| {{ItemIcon|Golden Blade}}
+|}
+
+[[Category:F5]]
+[[Category:Desolate Dunes]]
+[[Category:Locations]]
+[[Category:Level 43]]
+[[Category:Level 46]]

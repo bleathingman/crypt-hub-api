@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Seraphic Gale.webp | Icon
+Seraphic Gale In-game.png | In-game
+</gallery>
+|type=Rapier (Angelic Theme)
+|rarity=Legendary
+|level=415
+|dmg=Clean: 32,000
+Max: 64,000|crit=38%|abilities=*40% Health Regeneration
+*40% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 500,000,000
+|obtain=*[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 415 Rapier, purchasable for 500,000,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 38% critical chance and does 32,000 damage. When [[Upgrading|upgraded]] to +20, it does 64,000 damage. In addition, it grants the user a +40% health regeneration buff and 40% stamina regeneration buff.
+
+==Trivia==
+*'''{{PAGENAME}}''' was designed and modeled by [https://www.roblox.com/users/45171578/profile shani776].
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''May 6th, 2026'''.
+
+
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Rapier]]
+[[Category:Level 415]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

@@ -1,0 +1,26 @@
+{{NoItem}}{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+|type = Skin
+|obtain = * [[Candy Bags|Small Candy Bag]]
+|rarity = Uncommon
+|level = 0
+|image = <gallery>
+Toxic Ooze Aura.png | Icon
+ToxicOozeING.png | In-game
+ToxicOozeGif.gif | In-game (GIF)
+</gallery>
+}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#2BAA44">Uncommon</span> level 0 aura obtained from [[Candy Bags|Small Candy Bag]].
+
+The drop rate for this item itself is 0.25%, but since it depends on two factors, the actual rate is 0.1625%.
+==Trivia ==
+
+[[Category:Accessory]]
+[[Category:Legendary]]
+[[Category:Level 1]]
+[[Category:Aura]]
+[[Category:Event]]
+[[Category:Sleepy Hollow]]

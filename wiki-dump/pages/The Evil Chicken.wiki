@@ -1,0 +1,28 @@
+{{Unavailable|type=mob}}
+{{Mob_infobox
+|name=The Evil Chicken
+|image=<gallery>
+The Evil Chicken.png
+</gallery>
+|type=Event Mob
+|found=[[Virhst Woodlands]]
+|hp=2,000 hits
+|exp=0
+|dmg=9%
+|drops=
+* [[Tasteful Vengeance]] [[File:Tasteful Vengeance.png|20px]]
+|vel=0-1
+|respawn time=1m 5s}}
+
+== Overview==
+'''The Evil Chicken''' is a mob found in [[Virhst Woodlands]]. It has 2,000 hits of hp and respawns every 1 minute and 5 seconds. When defeated, the player will obtain 0-1 [[Vel]]. It has a 25% chance to drop [[Tasteful Vengeance]].
+
+'''The Evil Chicken''' requires '''60''' hits for credit.
+
+==Trivia==
+
+[[Category:Virhst Woodlands]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Mob]]
+[[Category:Mobs]]

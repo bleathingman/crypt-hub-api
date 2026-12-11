@@ -1,0 +1,30 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Floria Blade.png | Icon
+In-gameFloria.png | In-game
+</Gallery>
+|level = 67 
+|dmg = Clean: 677
+Max: 947
+|crit = 15% 
+|type = Katana 
+|rarity = Common
+|cost=[[File:ShopVelIcon.png|20px]] 42,500
+|obtain= [[Helmfirth Weapon Shop]]
+|description=A bright pastel-blue and dark purple katana with some neon white portions. It seems familiar.}}
+
+== Overview ==
+<b>Floria Blade</b> is a <span style="color:#AEAEAE">Common</span> level 67 katana, purchasable for 42,500 [[Vel]] from the [[Helmfirth Weapon Shop]] in  [[Helmfirth]]. It has a 15% critical chance and does 677 damage. When [[Upgrading|upgraded]] to +10, it does 947 damage.
+
+== Trivia ==
+*'''Floria Blade''' originates from the anime series ''Sword Art Online.''
+* This weapon is occasionally confused with [[Floria’s Gift|Floria's Gift]], a limited dagger, due to their similar names.
+
+[[Category:Common]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Katana]]
+[[Category:Level 67]]
+[[Category:Shop Item]]
+[[Category:Weapons]]

@@ -1,0 +1,21 @@
+{{unavailable|type=location}}
+{{Location infobox
+|image = Entrance tower.png
+|floor = [[Redveil Grove|F2]]
+|level = 12+
+|type = Inhabited
+|inhabitants = *[[Pearl Keeper]]
+*[[Wasp]]}}
+== Overview ==
+'''Aphid Overpass''' is an area in [[Redveil Grove]], inhabited by [[Pearl Keeper|Pearl Keepers]] and [[Wasp|Wasps]]. 
+
+This is also where [[Redveil Tower]] is located.
+
+== Trivia ==
+
+* Technically speaking, this area no longer exists due to the remaster of '''Floor 2''', however, the distinct arch is still present.
+
+[[Category:F2]]
+[[Category:F2]]
+[[Category:Redveil Grove]]
+[[Category:Locations]]

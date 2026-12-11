@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Item_infobox
+|name=Azure Tide
+|image=<gallery>
+AzureTide.webp | Icon (In-game)
+Azure Tide.png | Icon (Original)
+azure tide front.png | In-game
+</gallery>
+|type=Rapier
+|rarity=Legendary
+|level = 435
+|dmg=Clean: 34,970
+Max: 69,940
+|crit=14%
+|abilities=+25% Health Regeneration
++25% Stamina Regeneration
+|obtain=[[Aeganatos, The Sunken Sovereign]]}}
+== Overview ==
+'''Azure Tide''' is a level 435 {{Legendary}} rapier, dropped by [[Aeganatos, The Sunken Sovereign]] in [[Atlantis]]. It has a 14% critical chance and deals 34,970 damage. When [[Upgrading|upgraded]] to +20, it deals 69,940 damage. In addition, it grants the user a +25% health and stamina regeneration buff.
+
+The drop rate of this item is '''0.125% (1/800)'''.
+
+== Trivia ==
+* This weapon has an incorrect icon, displaying the icon for the [[Aquatic Burst]] weapon instead.
+* This weapon was added to the game on '''October 20th, 2025.'''
+
+
+[[Category:Rapier]]
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Atlantis]]
+[[Category:Boss Drop]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

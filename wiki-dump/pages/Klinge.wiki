@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Klinge.png | Icon
+Klinge Ingame.png | In-game
+</gallery>
+|type = Katana
+|obtain = [[Advanced Shop]]
+|level = 36
+|rarity = Common
+|crit = 15%
+|dmg = Clean: 225
+Max: 315
+|cost=[[File:ShopVelIcon.png|20px]] 9,000
+|description=A well-crafted katana with a basic metal blade, metal handguard and wooden handle. Very useful for travellers.}}
+
+== Overview ==
+'''Klinge''' is a <span style="color:#AEAEAE">Common</span> level 36 katana, purchasable for 9,000 Vel at the [[Advanced Shop]] in [[Arcadia]]. It has 15% critical chance and deals 225 damage. When [[Upgrading|upgraded]] to +10, it does 315 damage.
+
+== Trivia ==
+* "Klinge" is a German word for blade or sword.
+*This weapon has a similar weapon design to [[Kinoko Edge]] and [[Florance]].
+*'''Klinge '''and [[Steel Katana]] are very similar in appearance.
+[[Category:Arcadia]]
+[[Category:Advanced Shop]]
+[[Category:Common]]
+[[Category:F1]]
+[[Category:Shop Item]]
+[[Category:Katana]]
+[[Category:Level 36]]
+[[Category:Weapons]]
+[[Category:Items]]

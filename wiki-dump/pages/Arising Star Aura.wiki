@@ -1,0 +1,21 @@
+{{NoItem}}
+{{Unobtainable}}
+{{Item infobox|name=Arising Star Aura|image=<gallery>
+Arising Star.png | Icon
+ArisingStarING.png | In-game
+Arising Star Aura GIF.gif|Effect
+</gallery>|type=Skin|rarity=Legendary|level=0|obtain=[[Idol Star Bundle]]}}
+
+== Overview ==
+'''Arising Star Aura''' is a <span style="color:#970DAA">Legendary</span> level 0 aura, obtained from [[Idol Star Bundle]].
+
+== Trivia ==
+
+
+[[Category:Legendary]]
+[[Category:Level 0]]
+[[Category:Aura]]
+[[Category:Event Item]]
+[[Category:Items]]
+[[Category:Event]]
+[[Category:Burst Store]]

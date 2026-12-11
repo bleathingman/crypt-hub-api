@@ -1,0 +1,36 @@
+{{Contributor item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Dragons Fang.png | Icon
+Dragons Fang in game.png | In-game
+Dragons Fang Render.png | Render
+</gallery>
+|cost=Untradable
+|type=Blade of Darkness (Greatsword)
+|rarity=Tribute
+|level=1
+|dmg=90,000
+|crit=15%
+|obtain=[[]]
+|abilities=+25% Health Regeneration
+}}
+==Overview==
+<b>{{PAGENAME}}</b> is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 1 Greatsword. This weapon can not be dropped as it is a [[Contributors Weapons|Contributor Weapon]] made for [https://www.roblox.com/users/200675481/profile theflamingdragon99]. It has a 15% critical chance and does 90,000 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +25% health regeneration buff.
+
+This weapon was created for [https://www.roblox.com/users/200675481/profile theflamingdragon99]'s contributions to the Swordburst 2 game.
+==Trivia==
+.
+[[Category:Longsword]]
+[[Category:Contibutor]]
+[[Category:Tributes]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Unobtainable]]
+[[Category:1HSword]]
+[[Category:Contributor Weapon]]
+[[Category:Items]]
+[[Category:Tribute]]

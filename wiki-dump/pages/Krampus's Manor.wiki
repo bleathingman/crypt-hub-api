@@ -1,0 +1,66 @@
+{{unavailable|type=location|desc=The [[Frosty Fields]] is over.}}
+{{Location infobox
+|image = 
+<gallery>
+Krampus's Manor.png
+</gallery>
+|floor = 
+*[[Frosty Fields 2024]]
+*[[Frosty Fields|Frosty Fields 2023]]
+|level = 75-340<big>+</big>
+|type = Event
+|theme=WinterEvent
+|inhabitants = 
+*[[File:MinibossIcon.png|20x20px]] [[Krampus]]
+}}
+==Overview==
+'''{{PAGENAME}}''' is a located of [[Frosty Fields 2024|Frosty Fields]]. This area is inhabited by [[Krampus]].
+
+'''Krampus's Manor''' was an area located after descending a slope that led to a forest filled with enemies.
+
+==Drops==
+===2024===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #1073c1" | Enemy
+! style="text-align:center; background-color: #1073c1" | Respawn Time
+! style="text-align:center; background-color: #1073c1" | Health
+! style="text-align:center; background-color: #1073c1" | Exp
+! style="text-align:center; background-color: #1073c1" | Damage
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Vel
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Krampus]]'''
+|45s
+|450 Hits
+|350
+|10%
+|10,000-15,000
+|{{ItemIcon|Subzero}} {{ItemIcon|Empyrean Scythe}} {{ItemIcon|Krampus's Catastrophe}} {{ItemIcon|Tree}} {{ItemIcon|Aetherius}} {{ItemIcon|Candy Cane Slasher}} {{ItemIcon|Lucent}} {{ItemIcon|Mystic's Saber}}
+|}
+
+===2023===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #1073c1" | Enemy
+! style="text-align:center; background-color: #1073c1" | Respawn Time
+! style="text-align:center; background-color: #1073c1" | Health
+! style="text-align:center; background-color: #1073c1" | Exp
+! style="text-align:center; background-color: #1073c1" | Damage
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Vel
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Krampus]]'''
+|45s
+|450 Hits
+|350
+|10%
+|100-300
+|{{ItemIcon|Subzero}} {{ItemIcon|Empyrean Scythe}} {{ItemIcon|Krampus's Catastrophe}} {{ItemIcon|Tree}} {{ItemIcon|Aetherius}} {{ItemIcon|Candy Cane Slasher}} {{ItemIcon|Lucent}}
+|}
+
+==Trivia==
+
+[[Category:Locations]]
+[[Category:Frosty Fields]]
+[[Category:Event]]
+[[Category:Level 40]]
+[[Category:Level 200]]

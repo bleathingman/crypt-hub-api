@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Item infobox
+|type = Accessory (Shield)
+|image = <gallery>
+Liberator's Vengeance.png | Icon
+OG Liberator's Vengeance.png | Scrapped Model Icon
+LiberatorsIngame.png | In-game
+Liberator SAO.jpg | SAO
+</gallery>
+|def = 2,250
+|level = 100
+|abilities =
+*+6% Health Regeneration
+*-3% Stamina Regeneration
+|rarity = Legendary
+|obtain = [[Grim the Overseer]]
+| description = 
+}}
+==Overview==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 100 accessory, dropped by [[Grim the Overseer]] in [[Transylvania]]. It has 2,250 defense and grants a +6% health regeneration buff but inflicts a -3% stamina regeneration debuff.
+
+The drop rate for this item is 0.25%.
+<br style="clear:both;" />
+
+== Trivia== 
+*This is the second shield not to have "shield" in its name, after [[Ruby Bulwark]].
+**Although this shield drops in an earlier floor, it was added after '''Ruby Bulwark'''.
+*On release, the yellow design on this shield had a z-fighting issue similarly to [[Council]].
+*'''Liberator's Vengeance''' is a reference to ''[https://swordartonline.fandom.com/wiki/Liberator Liberator],'' the shield of the ''Sword Art Online'' character ''Heathcliff.''
+** Quite fittingly, this shield drops from '''Grim the Overseer''', who resembles the ''Gamemaster'' from ''Sword Art Online'', another form of ''Heathcliff''.
+
+[[Category:F10]]
+[[Category:Drop Item]]
+[[Category:Legendary]]
+[[Category:Level 100]]
+[[Category:Regeneration]]
+[[Category:Transylvania]]
+[[Category:Shields]]
+[[Category:Boss Drop]]
+[[Category:Health]]
+[[Category:Debuff]]
+[[Category:Accessory]]

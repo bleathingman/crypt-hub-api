@@ -1,0 +1,33 @@
+{{Contributor item}}
+{{Item infobox
+|name = Divine Rapier
+| image = <gallery>
+Divine Rapier Temporary Icon.png | Icon
+DivineRapierING.png | In-game
+</gallery>
+|cost=Untradable
+|type=This goes to Maximum (Rapier)
+|rarity=Tribute
+|level=100
+|dmg=9,999,999,999
+|crit=99%
+|abilities=+125% Health and Stamina Regeneration
+}}
+==Overview==
+<b>Divine Rapier</b> is a level 1 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Rapier. This weapon can not be dropped as it is a [[Contributors Weapons|Special Weapon]] made by [https://www.roblox.com/es/users/309775741/profile Ayana] for [https://www.roblox.com/users/13444058/profile Max]. It has a 99% critical chance and does 9,999,999,999 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +125% health and stamina regeneration buff.
+==Trivia== 
+*This weapon does the same damage as [[Yato's Calamity]].
+*Although this weapon is made for '''Max''', he usually uses a different one every time he joins the game. 
+*As far as we know, there are '''three''' people (Devs) who have this weapon.
+
+[[Category:Contibutor]]
+[[Category:Tributes]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Rapier]]
+[[Category:Unobtainable]]
+[[Category:Contributor Weapon]]
+[[Category:Items]]

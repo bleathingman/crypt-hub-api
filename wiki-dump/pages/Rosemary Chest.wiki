@@ -1,0 +1,61 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:RosemaryChest.png|centre|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Heart's Content
+| icon = Heart's Content.png
+| image1 = Heart's Content ingame.png
+| image2 = Heart's Content GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Valentine Essence
+| icon = Valentine Essence.png
+| image1 = Valentine Essence1.png
+| image2 = Valentine Essence GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Ruby Delight
+| icon = Ruby Delight.png
+| image1 = Ruby Delight ingame.png
+| image2 = Ruby Delight GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Sweetheart
+| icon = Sweetheart.png
+| image1 = Sweetheart ingame.png
+| image2 = Sweetheart GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Wickedheart
+| icon = Wickedheart.png
+| image1 = Wickedheart ingame.png
+| image2 = Wickedheart GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Love Struck
+| icon = Love Struck.png
+| image1 = Love Struck ingame.png
+| image2 = Lovestruck GIF.gif
+}}
+|}
+
+[[Category:Chest]]
+[[Category:Aura]]
+[[Category:Burst Store]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Legendary]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]

@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Item infobox
+|name = Shadow Cleaver
+| image = <gallery>
+Shadow Cleaver.png | Icon
+shadowcleaver.png | In-game
+</gallery>
+| type = Katana
+| level = 155
+| rarity = Uncommon
+| crit = 15%
+| dmg = Clean: 2,300
+Max: 3,220
+| obtain = [[Shadow Figure]]
+| abilities =
++5% Health Regeneration
+| description =
+|cost=}}
+
+==Overview==
+The <b>{{PAGENAME}}</b> is an <span style="color:#2BAA44">Uncommon</span> level 155 Katana, dropped from the [[Shadow Figure|Shadow Figures]] in [[Hypersiddia]]. It has a 15% critical chance and does 2,300 damage. When [[Upgrading|upgraded]] to +10, it does 3,220 damage. In addition, it grants the user a +5% health regeneration buff.
+
+The drop rate for this item is 2%.
+
+==Trivia==
+
+* Despite being called '''Shadow Cleaver''', it does not resemble a shadow at all.
+
+[[Category:Hypersiddia]]
+[[Category:Uncommon]]
+[[Category:Level 155]]
+[[Category:Katana]]
+[[Category:Drop Item]]
+[[Category:F11]]
+[[Category:Regeneration]]
+[[Category:Weapons]]
+[[Category:Health]]

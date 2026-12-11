@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Glided Thorn.png | Icon
+1722935286648.jpg | In-game 
+7 Weapon based on.png | Anime
+</gallery>
+|type=JoJo's Bizarre Adventure (Limited Rapier)
+|rarity=Uncommon
+|level=20
+|dmg=Clean: 99
+Max: 138|crit=5%|abilities=*+3% Health Regeneration
+*+3% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 5,000
+|obtain=*[[Arcadia Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#2BAA44">Uncommon</span> level 20 Rapier, purchasable for 5,000 Vel from the [[Arcadia Exclusive Shop]] in [[Arcadia]]. It has a 5% critical chance and does 99 damage. When [[Upgrading|upgraded]] to +10, it does 138 damage. In addition, it grants the user a +3% health regeneration buff and +3% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Arcadia Exclusive Shop]] on '''August 3rd, 2024'''.
+*This rapier is the longest rapier you can get, dethroning even [[Cerulean Gilded Blade]], though as a result for it's long range it has a low crit for compensation for balancing.
+
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/Hirohiko_Araki Hirohiko Araki]|source=[https://en.wikipedia.org/wiki/JoJo%27s_Bizarre_Adventure Original Design]|desc=This weapon is based on Bruford's weapon or specifically Jonathan Joestar's version after it was handed to him. David Production is responsible for the visual adaptation in the anime, while the concept and design of the weapon come from the original work.|img=[[File:7 Weapon based on.png|240x200px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Uncommon]]
+[[Category:Rapier]]
+[[Category:Level 20]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

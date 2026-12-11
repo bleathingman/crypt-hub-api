@@ -1,0 +1,288 @@
+{{Unobtainable|type=Item|desc='''The Gift System''' event has ended. No items in this event can be obtained through trading. <br>}}
+== Overview ==
+'''Gift system''' is a returning mechanic. This was added on '''January 27th, 2026''' for the "Gift Hunt" Update. Similar to the [[Gift System|Gift System (2024)]] And the [[Egg Hunt (SB2 Event)|Egg Hunt (2025)]]. These are made up of '''16''' Gifts, with unique puzzles and riddles.
+<gallery widths="220" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1">
+File:Gift Hunt 2026.webp
+</gallery>
+This event started from '''January 27th''', ended on''' March 26th,''' '''2026.'''
+== Description of Gifts ==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left;"
+|<span style="background: linear-gradient(to bottom, #ffff7f, #ffff20); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Community</big></span> [[File:Gift of Community.png|32px]]: "One present. Many hands. Only together it can be opended."
+|-
+|<span style="background: linear-gradient(to bottom, #fca7fc, #ffc9fc); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Curiosity Color</big></span> [[File:Gift of Curiosity Color.png|32px]]: "Come to the forgotten Deity that's full of Curiosity and slay them for a chance to tame them."
+|-
+|<span style="background: linear-gradient(to bottom, #ff00ff, #ff74e6); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Fractures</big></span> [[File:Gift of Fractures.png|32px]]: "Every battle leaves something behind. Piece by piece, persistence forms something whole"
+|-
+|<span style="background: linear-gradient(to bottom, #aa0000, #00aa00); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Giving</big></span> [[File:Gift of Giving.png|32px]]: "True generosity spreads quickly. Help a town remember they joy of giving."
+|-
+|<span style="background: linear-gradient(to bottom, #00ff00, #000); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Glitches</big></span> [[File:Gift of Glitches.png|32px]]: "Reality falters where it was never even meant to bend. Chase what refuse to stay still."
+|-
+|<span style="background: linear-gradient(to bottom, #69349d, #113400); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Haunting</big></span> [[File:Gift of Haunting.png|32px]]: "In the coldest resting place, you are never truly alone. Wait... and let the dead guide you."
+|-
+|<span style="background: linear-gradient(to bottom, #fff, #00aaff); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Hidden Gems</big></span> [[File:Gift of Hidden Gems.png|32px]]: "Sometimes the greatest treasures are hidden in plain sight... and sold cheaply to those who presist."
+|-
+|<span style="background: linear-gradient(to bottom, #f9f901, #000); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Lost Archives</big></span> [[File:Gift of Lost Archives.png|32px]]: "Four keepers of the forgotten truths, take their remnants and descend beneath what is buried to bind and learn the secret of the wasteland."
+|-
+|<span style="background: linear-gradient(to bottom, #cb4568, #55aaff); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Meadows</big></span> [[File:Gift of Meadows.png|32px]]: "Gather souls where benches rest, in silence the fountains shed their bloom. The meadow scatter its light only to those who return what is lost."
+|-
+|<span style="background: linear-gradient(to bottom, #cbc806, #cbc907); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Rats</big></span> [[File:Gift of Rats.png|32px]]: "Where cheese is left behind, rats are never far. The lair remember every crumb."
+|-
+|<span style="background: linear-gradient(to bottom, #444443, #2d2d2d); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Shade</big></span> [[File:Gift of Shade.png|32px]]: "Explore the vast city of shade, stumple upon secrets across landmarks and a concealed path near spawn where skills is stripped only balance earns the gift."
+|-
+|<span style="background: linear-gradient(to bottom, #b2ffff, #0882c3); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Sorrowful Solace</big></span> [[File:Gift of Sorrowful Solace.png|32px]]: "When the storm arrives, sorrow falls like snow. Endure the cold, and collect what remains."
+|-
+|<span style="background: linear-gradient(to bottom, #aa0000, #c98808); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of the Seeker</big></span> [[File:Gift of the Seeker.png|32px]]: "Within the creeping maze, five symbols await a knowing touch, follow their shifting patterns until the glow holds true or time coils back upon your path."
+|-
+|<span style="background: linear-gradient(to bottom, #3d0a57, #000); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Unluck</big></span> [[File:Gift of Unluck.png|32px]]: "Not every loss is empty. Very rarely, misfortune gives back."
+|-
+|<span style="background: linear-gradient(to bottom, #0471fd, #33bfff); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>The Parting Gift</big></span> [[File:The Parting Gift.png|32px]]: "All gifts serve a purpose. Together, they become the last."
+|-
+|<span style="background: linear-gradient(to bottom, #aa0000, #000); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Recognition</big></span> [[File:Gift of Recognition.png|32px]]: "Be in the right company, and a gift may appear."
+|}
+
+== Gifts ==
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1"
+! style="text-align:center;" |Gift
+! style="text-align:center;" |Obtaining
+! style="text-align:center;" |Floor
+! style="text-align:center;" |Gift Items
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #ffff7f, #ffff20); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Community</span><br>[[File:Gift of Community.png|60px]]</center>
+|<br><p style="text-align:justify;">✦ To obtain this gift, the player has to defeat [[Community Present]]. This is located deep in forest to left of spawn. Once defeated, drop rate for this gift is '''100%'''.<br>
+Keep in mind that gift has '''50,000 hits''' of life and same quantity of hits required to obtain reward ('''15,000''' hits), therefore only three players can obtain it.</p>
+[[File:Community Present Location.png|center|thumb|400x400px|Location of the Present (Click/tap on image to enlarge).]]
+|[[Virhst Woodlands|F1]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1">
+File:Ghost Blade.png|link=Ghost Blade
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #fca7fc, #ffc9fc); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Curiosity Color</span><br>[[File:Gift of Curiosity Color.png|60px]]</center>
+|<br><p style="text-align:justify;">✦ To obtain this gift, the player must defeat [[Wa, the Curious]], located deep in [[Lair of Deceit|Hyperssidia dungeon]]. Once defeated, drop rate for this gift is '''0.5%'''.<br>
+In case you can't find dungeon, here is an interactive map of Hyperssidia ([https://swordburst2.fandom.com/wiki/Map:Hypersiddia_(F11) Click Here]).</p>
+[[File:Floor11DungeonMaze.png|center|thumb|250x250px|Location of the [[Wa, the Curious]] inside the Dungeon (Click/tap on image to enlarge).]]
+|[[Hypersiddia|F11]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1">
+File:Tundra Plate.png|link=Tundra Plate
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #ff00ff, #ff74e6); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Fractures</span><br>[[File:Gift of Fractures.png|60px]]</center>
+|<br><p style="text-align:justify;">✦ To obtain this gift, the player must collect '''100 Fractured Shards''' and craft it at [[Crystal Forge]] on [[Helmfirth|Floor 6]]<br>
+These Fractured Shards can be dropped by any mob/boss in game, and drop rate for this item is '''10%'''.</p>
+<gallery widths="160" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="2">
+File:Fractured Shard.png|thumb| Fractured Shards Icon
+File:Crystal Forge 257.png|thumb| Crystal Forge in game
+</gallery>
+|[[Crystal Forge|F6]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1">
+File:Sky Needle.png|link=Sky Needle
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #aa0000, #00aa00); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Giving</span><br>[[File:Gift of Giving.png|60px]]</center>
+|<br><p style="text-align:justify;">✦ To obtain this gift, the player must talk to NPC near shops to begin mission (on map it appears in blue).<br>➡︎ The player has 5 minutes to finish mission and must hand 15 gifts to each person (on map they appear in red).<br>➡︎ Townspeople appear in houses all over map. (You can find them in any order).</p>
+[[File:F6 Map Gift Hunt.png|center|thumb|400x400px|Location of the Presents (Click/tap on image to enlarge).]]
+|[[Helmfirth|F6]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1">
+File:Festive Pike.png|link=Festive Pike
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #00ff00, #000); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Glitches</span><br>[[File:Gift of Glitches.png|60px]]</center>
+|<br><p style="text-align:justify;">✦ To obtain this gift, the player must touch 4 points (known as Glitches) across map, and each point must be touched in order.<br>
+Click/tap image to enlarge it. If you're on mobile and part is cut off, open in new tab or tap title (do this after enlarging it).</p>
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4"> 
+Glitch Location Map -1.png | Location of the 1st glitch. 
+Glitch Location Map -2.png | Location of the 2nd glitch. 
+Glitch Location Map -3.png | Location of the 3rd glitch (2 routes). 
+Glitch Location Map -4.png | Location of the 4th glitch (2 routes). 
+</gallery>
+|[[Hypersiddia|F11]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1">
+File:Cold Harvest.png|link=Cold Harvest
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #69349d, #113400); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Haunting</span><br>[[File:Gift of Haunting.png|60px]]</center>
+|<br><p style="text-align:justify;">✦ To obtain this gift, the player must go to Graveyard area and wait 4 minutes and 45 seconds for [[Ghost]] to appear.<br>'''Ghost''' will point you in direction of correct gravestone, so you must go to spot it's facing.<br>Upon unearthing gravestone, you will have '''25%''' chance of obtaining gift.</p>
+[[File:Graveyard.png|center|thumb|340x340px| Graveyard Location]]
+|[[Permafrost Purgatory|Event]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1">
+File:Sweet Tooth.png|link=Sweet Tooth
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #fff, #00aaff); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Hidden Gems</span><br>[[File:Gift of Hidden Gems.png|60px]]</center>
+|<br><p style="text-align:justify;">✦ To obtain this gift, the player must find [[Common Crystals Trader]] and buy '''100''' [[Upgrade Crystal|Common Crystals]] for '''75 Vel''' each (7,500 in total).</p>
+[[File:Arcadia MapGift.png|center|thumb|320x320px|Common Crystal Trader Location]]
+|[[Arcadia|F1]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1">
+File:Boreal Mail.png|link=Boreal Mail
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #f9f901, #000); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Lost Archives</span><br>[[File:Gift of Lost Archives.png|60px]]</center>
+|<br><p style="text-align:justify;">✦ To obtain this gift, the player must defeat four bosses to obtain crafting material from each. Drop rate for this material is '''1%''' for each boss.<br>
+➡︎ Bosses to defeat are: [[Suspended Unborn]], [[C-618 Uriotol, The Forgotten Hunter]], [[Limor the Devourer]], and [[Warlord]].</p>
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:Unborn Lether.png|thumb|Unborn Lether from Suspended Unborn
+File:Warlord Mask.png|thumb|Warlord Mask from Warlord
+File:Limor Sludge.png|thumb|Limor Sludge from Limor the Devourer
+File:Hunter Core.png|thumb|Hunter Core from C-618 Uriotol
+</gallery>
+<br><p style="text-align:justify;">➡︎ Once all four items are obtained, bring them to altar near secret laboratory (Under bridge before going to [[Domain of the Undoer]] you can fall down from far right of bridge with leaves and look behind from altar as shown on map).</p>
+[[File:Altar Location.png|center|thumb|360px|Altar Location]]
+|[[Sector-235|F12]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1">
+File:Sea Carver.png|link=Sea Carver
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #cb4568, #55aaff); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Meadows</span><br>[[File:Gift of Meadows.png|60px]]</center>
+|<br><p style="text-align:justify;">✦ To obtain this gift, the player and four other players (five in total) must sit on one of benches on stage near spawn point to begin quest."</p>
+[[File:Gift of Meadows Lo1.png|center|thumb|260px|Benches Location]]
+<p style="text-align:justify;">➡︎ Then, five players must collectively collect 20 rosebushes scattered throughout map and dungeon (it is necessary to click on rosebushes for collections to be registered).<br>➡︎ Once quest has begun, no player who has not participated can restart new quest until all five players have collected 20 rosebushes, and only five will receive gift.</p>
+[[File:Gift of Meadows Lo2.png|center|thumb|120px|Rosebushes in game]]
+|[[Blooming Plateau|F8]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1">
+File:Cinder Crust.png|link=Cinder Crust
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #cbc806, #cbc907); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Rats</span><br>[[File:Gift of Rats.png|60px]]</center>
+|<br><p style="text-align:justify;">✦ To obtain this gift, the player must find 5 cheeses scattered across map. When message appears indicating that [[King of Rats|Rat King]] has appeared (this message will appear to person who found last cheese), you must go to area where main boss appears and defeat '''Rat King''' that appears next to him to get '''20%''' chance of obtaining gift.<br>
+Keep in mind that cheeses can appear in any order and even in same locations (map below only lists all locations, not order in which cheeses appear). If there are many people playing, you should pay attention to boss area to avoid losing kill.</p>
+[[File:Gluttons Map.png|center|thumb|400x400px|Location of the Cheeses and the red skull is the boss's location. (Click/tap on image to enlarge).]]
+|[[Glutton's Lair|F12.5]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1">
+File:Blood Sabre.png|link=Blood Sabre
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #444443, #2d2d2d); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Shade</span><br>[[File:Gift of Shade.png|60px]]</center>
+|<br><p style="text-align:justify;">✦ To obtain this gift, the player must find 4 levers on map (order doesn't matter).<br>➡︎ Once this is done, return to spawn and enter cave on left. Complete obby and gift will be in chest at end. Abilities (such as sprinting, rolling, etc.) will be disabled inside cave.<br>➡︎Click/tap image to enlarge it. If you're on mobile and part is cut off, open in new tab or tap title (do this after enlarging it).</p>
+[[File:Lever Locations Map.png|center|thumb|380px|Lever Locations]]
+|[[Transylvania|F10]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1">
+File:Dark Fang.png|link=Dark Fang
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #b2ffff, #0882c3); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Sorrowful Solace</span><br>[[File:Gift of Sorrowful Solace.png|60px]]</center>
+|<br><p style="text-align:justify;">✦ To obtain this gift, the player must wait 8 minutes (time will depend on server, not player) until blizzard occurs.<br>➡︎ During blizzard, 15 snowflakes will appear near starting point, in canyon, on bridge, and on hilltops (not in dungeon or miniboss area).<br>➡︎ Snowflakes appear randomly in predetermined locations.<br>➡︎ Blizzard will last 4 minutes and if player does not manage to get them all in that time all progress will be lost and must repeat it again.</p>
+|[[Avalanche Expanse|F3]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1">
+File:Frost Slayer.png|link=Frost Slayer
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #aa0000, #c98808); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of the Seeker</span><br>[[File:Gift of the Seeker.png|60px]]</center>
+|<br><p style="text-align:justify;">✦ To obtain this gift, the player must go to dungeon and click/tap five emblems at base of various statues. These symbols are: Rat, Cat, Snowflake, Star, and Eye.<br>➡︎ Order in which they must be clicked is random and requires trial and error.<br>In case you can't find dungeon, here is an interactive map of Redveil Grove ([https://swordburst2.fandom.com/wiki/Map:Redveil_Grove_(F2) Click Here]).</p>
+[[File:1stFloor2MazeSymbol.png|320px|center]]<br>
+[[File:2ndFloor2MazeSymbol.png|320px|center]]
+|[[Redveil Grove|F2]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1">
+File:Gold Guard.png|link=Gold Guard
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #3d0a57, #000); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Unluck</span><br>[[File:Gift of Unluck.png|60px]]</center>
+|<br><p style="text-align:justify;">✦ To obtain this gift, the player must die until gift appears, with small probability. You can reset your character until you get it.</p>
+|[[Locations|Any]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1">
+File:Saint's Wrath.png|link=Saint's Wrath
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #0471fd, #33bfff); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">The Parting Gift</span><br>[[File:The Parting Gift.png|60px]]</center>
+|<br><p style="text-align:justify;">✦ To obtain this gift, the player must craft it using all previously mentioned gifts except for <span style="background: linear-gradient(to bottom, #aa0000, #000); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Recognition</span>.</p>
+|[[Crystal Forge|F6]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1">
+File:Glacial Insight.png|link=Glacial Insight
+File:Cosmetic Tags.png|link=https://swordburst2.fandom.com/wiki/Cosmetic_Tags#28
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #aa0000, #000); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Recognition</span><br>[[File:Gift of Recognition.png|60px]]</center>
+|<br><p style="text-align:justify;">✦ To receive this gift, the player must be on same floor as contributor or developer listed below:<br>[https://swordburst2.fandom.com/wiki/Developers Ayanakojj / Vienyx / Lonewolfclasher / BGMDev / axioql / nam1chu / Reizothedev]<br>Gift does not send any notification to player upon receipt, and you will only receive one. Upon encountering another contributor or developer, gift will no longer be dropped.</p>
+|[[Locations|Any]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1">
+File:Twin Flash.png|link=Twin Flash
+</gallery>
+|}
+
+==Item Properties==
+{| class="mw-collapsible mw-collapsed article-table" data-expandtext="Show" data-collapsetext="Hide"; border="1"; style="width: 100%; style= text-align: center; color: #ffebee; font-size: 14px; "
+! style="text-align:center;" | Gift/Shard/Craft Item
+! style="text-align:center;" | Type
+! style="text-align:center;" | Rarity
+! style="text-align:center;" | Tradable
+|-
+|<span style="background: linear-gradient(to bottom, #ffff7f, #ffff20); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Community</span> [[File:Gift of Community.png|32px]]
+| rowspan="21" |<div style="font-size:10pt;color:White;">Material</div>
+| rowspan="2"|<span style="color:#117CAE">Rare</span>
+|X
+|-
+|<span style="background: linear-gradient(to bottom, #fca7fc, #ffc9fc); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Curiosity Color</span> [[File:Gift of Curiosity Color.png|32px]]
+|X
+|-
+|<span style="background: linear-gradient(to bottom, #ff00ff, #ff74e6); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Fractures</span> [[File:Gift of Fractures.png|32px]]
+| rowspan="4"|<span style="color:#970DAA">Legendary</span>
+|X
+|-
+|<span style="background: linear-gradient(to bottom, #aa0000, #00aa00); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Giving</span> [[File:Gift of Giving.png|32px]]
+|X
+|-
+|<span style="background: linear-gradient(to bottom, #00ff00, #000); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Glitches</span> [[File:Gift of Glitches.png|32px]]
+|X
+|-
+|<span style="background: linear-gradient(to bottom, #69349d, #113400); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Haunting</span> [[File:Gift of Haunting.png|32px]]
+|X
+|-
+|<span style="background: linear-gradient(to bottom, #fff, #00aaff); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Hidden Gems</span> [[File:Gift of Hidden Gems.png|32px]]
+|{{Uncommon}}
+|X
+|-
+|<span style="background: linear-gradient(to bottom, #f9f901, #000); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Lost Archives</span> [[File:Gift of Lost Archives.png|32px]]
+|{{Rare}}
+|X
+|-
+|<span style="background: linear-gradient(to bottom, #cb4568, #55aaff); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Meadows</span> [[File:Gift of Meadows.png|32px]]
+|{{Legendary}}
+|X
+|-
+|<span style="background: linear-gradient(to bottom, #cbc806, #cbc907); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Rats</span> [[File:Gift of Rats.png|32px]]
+| rowspan="2"|{{Rare}}
+|X
+|-
+|<span style="background: linear-gradient(to bottom, #444443, #2d2d2d); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Shade</span> [[File:Gift of Shade.png|32px]]
+|X
+|-
+|<span style="background: linear-gradient(to bottom, #b2ffff, #0882c3); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Sorrowful Solace</span> [[File:Gift of Sorrowful Solace.png|32px]]
+| rowspan="2"|{{Legendary}}
+|X
+|-
+|<span style="background: linear-gradient(to bottom, #aa0000, #c98808); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of the Seeker</span> [[File:Gift of the Seeker.png|32px]]
+|X
+|-
+|<span style="background: linear-gradient(to bottom, #3d0a57, #000); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Unluck</span> [[File:Gift of Unluck.png|32px]]
+|{{Rare}}
+|X
+|-
+|<span style="background: linear-gradient(to bottom, #0471fd, #33bfff); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">The Parting Gift</span> [[File:The Parting Gift.png|32px]]
+|{{Tribute}}
+|X
+|-
+|<span style="background: linear-gradient(to bottom, #aa0000, #000); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Recognition</span> [[File:Gift of Recognition.png|32px]]
+|{{Legendary}}
+|X
+|-
+|<span style="color:#00FFF3">Fractured Shard</span> [[File:Fractured Shard.png|32px]]
+|<span style="color:#117CAE">Rare</span>
+|X
+|-
+|<span style="color:#000">Unborn Lether</span> [[File:Unborn Lether.png|32px]]
+| rowspan="4" |{{Legendary}}
+|X
+|-
+|<span style="color:#46FF00">Warlord Mask</span> [[File:Warlord Mask.png|32px]]
+|X
+|-
+|<span style="color:#46FF00">Limor Sludge</span> [[File:Limor Sludge.png|32px]]
+|X
+|-
+|<span style="color:#FF0000">Hunter Core</span> [[File:Hunter Core.png|32px]]
+|X.
+|}
+
+== Trivia ==
+'''March 8th, 2026'''. Gift of Community's Hitlives was nerfed from 500k to 50k Hitlives
+
+[[Category:Information]]

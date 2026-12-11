@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Whispering Slayer.png | Icon
+Whispering Slayer in game.png | In-game
+Whispering Slayer Render.png| Render 1
+Whispering Slayer Render 2.jpg| Render 2
+</gallery>
+|type=Attack on Titan (Limited Longsword)
+|rarity=Legendary
+|level=300
+|dmg=Clean: 11,425
+Max: 22,850|crit=12%|abilities=*+15% Health Regeneration
+*+15% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 65,000,000
+|obtain=*[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 300 longsword, purchasable for 65,000,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 15% critical chance and does 11,425 damage. When [[Upgrading|upgraded]] to +20, it does 22,850 damage. In addition, it grants the user a +15% health regeneration buff and +15% stamina regeneration buff.
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''August 10th, 2024'''.
+*This sword is an exact replica of the weaponry used by the Paradis Island military in Attack on Titan.
+
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/Hajime_Isayama Hajime Isayama]|source=[https://en.wikipedia.org/wiki/Attack_on_Titan Original Design]|desc= It is used by the soldiers of the Survey Corps. In the anime adaptation, the visual design was carried out by Wit Studio (in the early seasons) and MAPPA (in the later seasons).|img=[[File:13 Weapon based on.webp|240x160px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 300]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

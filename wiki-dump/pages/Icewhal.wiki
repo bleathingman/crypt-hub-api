@@ -1,0 +1,40 @@
+{{Mob infobox
+|found =
+*[[Avalanche Expanse]]
+*[[Frozen Tundra]] <small>(formerly)</small>
+*[[Freezing Lake]]
+*[[Catacombs (Powers Event)]]
+|type = Mob
+|respawn time = 30s
+|exp = 120
+|vel = 25 - 30
+|drops = 
+*[[Chilling Edge]] [[File:Chilling Edge.png|20x20px]]
+*[[Crystal Espada]] [[File:Crystal Espada.png|20x20px]]
+|hp = 2,400
+|dmg = 230
+|image = <gallery>
+Iceh.png | Original
+Icewhal (Lo).png | Loneageedon
+Icewhalv2.png | Catacombs
+deformed3.png | SBO
+</gallery>
+|description = A wolf with frozen fur, embedded with crystals naturally formed by the harsh winds.
+}}
+==Overview==
+The '''Icewhal''' is a mob found in the [[Avalanche Expanse]]. It has 2,400 HP and spawns every 30 seconds.
+
+When defeated, the player will obtain 120 [[Experience]] and 25 - 30 [[Vel]]. It has a 4% chance to drop [[Crystal Espada]] or [[Chilling Edge]].
+<br style="clear:both;" />
+
+==Trivia==
+*The '''Icewhal''' is a returning mob from ''Swordburst Online''. In the first game, it much less resembled a wolf-like creature.
+*This mob is a lesser version of the miniboss, the [[Alpha Icewhal]].
+*This mob used to be found in [[Frozen Tundra]] area of [[Avalanche Expanse]] but, due to the '''v158''' update, they were removed for an unknown reason.
+
+[[Category:Mobs]]
+[[Category:Avalanche Expanse]]
+[[Category:F3]]
+[[Category:Event Catacombs]]
+[[Category:Freezing Lake]]
+[[Category:Frozen Tundra]]

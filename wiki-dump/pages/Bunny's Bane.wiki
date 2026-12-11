@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|type=Bunny Tribute (Greatsword (Battle Axe))
+|rarity=Tribute
+|level=400
+|dmg=Damage based on level.
++160 per level
+|crit=35%
+|abilities=+30% Health Regeneration
++30% Stamina Regeneration
+|obtain=[[Alpha Killer Bunny]]
+|image=<gallery>
+BunnyBane.webp | Icon
+Bunny's Bane in game.png | In game
+</gallery>}}
+== Overview ==
+'''Bunny's Bane''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 400 Greatsword, dropped by [[Alpha Killer Bunny]] in [[Egg Realm 2026 (SB2 Event)|Egg Realm]] during the 2026 Easter Event. It has a 35% critical chance. This weapon can not be upgraded to do more damage. In addition, it grants the user a +30% stamina regeneration and health regeneration buff.
+
+The drop rate for this item is 0.01% (1/10,000).
+== Trivia ==
+
+[[Category:Level 400]]
+[[Category:Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Greatsword]]
+[[Category:Tributes]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]
+[[Category:Damage Scaling]]
+[[Category:Weapons]]

@@ -1,0 +1,375 @@
+{{Unavailable|type = location|desc = The [[w:c:Roblox:Powers|Roblox Powers event]] is over.}}
+{{DISPLAYTITLE:Catacombs}}
+{{Location_infobox
+| name = Catacombs
+|image = Catacombs RPEA.png
+|floor = 1
+|level = 1-50
+|theme = FE3
+|type = Event
+|inhabitants =
+* [[Ruined Kobold Knight]] 
+* [[Giant Ruins Hornet]] 
+* [[Pearl Keeper]] 
+* [[Icewhal]] 
+* [[Bamboo Spiderling]] 
+* [[Bamboo Spider]]
+* [[Boneling]] 
+* [[Sand Scorpion]] 
+* [[Green Patrolman]] 
+* [[Patrolman Elite]] 
+* [[Centaurian Defender]] 
+* [[File:MinibossIcon.png|20px]] [[Alpha Icewhal]]
+* [[File:MinibossIcon.png|20px]] [[Fire Scorpion]]
+* [[File:BossIcon.png|20px]] [[Sa'jun (Catacombs)|Sa'jun]] }}
+'''<i>Not to be confused with the F4 dungeon [[Catacombs]].</i>'''
+==Overview==
+The <b>Catacombs</b> are an area accessible from the [[Virhst Woodlands]], part of the [[w:c:Roblox:Powers|Roblox Powers event]]. After wave 10 is defeated and '''[[Sa'jun (Catacombs)|Sa'jun]]''' is killed, [[Infinity Slash]], a limited skill for dual longswords, is given to all players within the server.
+<br style="clear:both;" />
+
+==Mobs==
+{| class="article-table" border="1" style="width:100%;"
+! class="unsortable" style="text-align:center; background-color: #021c35" |Wave
+! class="unsortable" style="text-align:center; background-color: #021c35" |Mobs
+! class="unsortable" style="text-align:center; background-color: #021c35" |Number of enemies
+! class="unsortable" style="text-align:center; background-color: #021c35" |HP
+! class="unsortable" style="text-align:center; background-color: #021c35" |Drops
+|-
+|'''Wave 1'''
+|
+*[[Ruined Kobold Knight]]
+*[[Ruin Kobold Knight]]
+|
+*X4
+*X9
+|
+*12 Hits
+*6 Hits
+|
+*-
+*{{ItemIcon|Decaying Shroud}} {{ItemIcon|Kobold Helmet}}
+|-
+|'''Wave 2'''
+|
+*[[Giant Ruins Hornet]]
+*[[Ruined Kobold Knight]]
+*[[Pearl Keeper]]
+|
+*X3
+*X5
+*X3
+|
+*18 Hits
+*12 Hits
+*15 Hits
+|
+*{{ItemIcon|Cyclone Blade}}
+*-
+*{{ItemIcon|Dusty Robe}}
+|-
+|'''Wave 3'''
+|
+*[[File:MinibossIcon.png|20px]] [[Alpha Icewhal]]
+*[[Icewhal]]
+*[[Giant Ruins Hornet]]
+|
+*X2
+*X6
+*X7
+|
+*35 Hits
+*22 Hits
+*18 Hits
+|
+*{{ItemIcon|Cerberus}} {{ItemIcon|Frost Bite}}
+*-
+*{{ItemIcon|Dusty Robe}}
+|-
+|'''Wave 4'''
+|
+*[[Bamboo Spider]]
+*[[Bamboo Spiderling]]
+*[[Boneling]]
+|
+*X3
+*X8
+*X10
+|
+*24 Hits
+*18 Hits
+*22 Hits
+|
+*{{ItemIcon|Elfie Blade}}
+*-
+*{{ItemIcon|Storm Breaker}}
+|-
+|'''Boss Wave<br>(Wave 5)'''
+|
+*[[File:MinibossIcon.png|20px]] [[Fire Scorpion]]
+*[[Sand Scorpion]]
+*[[Bamboo Spider]]
+*[[Bamboo Spiderling]]
+|
+*X1
+*X5
+*X3
+*X5
+|
+*170 Hits
+*24 Hits
+*24 Hits
+*18 Hits
+|
+*{{ItemIcon|Heremus}} {{ItemIcon|Necromancer's Cloak}}
+*{{ItemIcon|Sabaku}} {{ItemIcon|Desert Shroud}}
+*{{ItemIcon|Elfie Blade}}
+*-
+|-
+|'''Wave 6'''
+|
+*[[Green Patrolman]]
+*[[Sand Scorpion]]
+*[[Bamboo Spider]]
+|
+*X3
+*X7
+*X4
+|
+*24 Hits
+*24 Hits
+*24 Hits
+|
+*{{ItemIcon|Sandgem Blade}} 
+*{{ItemIcon|Sabaku}} {{ItemIcon|Desert Shroud}}
+*{{ItemIcon|Elfie Blade}}
+|-
+|'''Wave 7'''
+|
+*[[Green Patrolman]]
+*[[Sand Scorpion]]
+*[[Patrolman Elite]]
+|
+*X10
+*X3
+*X3
+|
+*24 Hits
+*24 Hits
+*24 Hits
+|
+*{{ItemIcon|Sandgem Blade}} 
+*{{ItemIcon|Sabaku}} {{ItemIcon|Desert Shroud}}
+*{{ItemIcon|Sandstorm}}
+|-
+|'''Wave 8'''
+|
+*[[Green Patrolman]]
+*[[Patrolman Elite]]
+*[[Centaurian Defender]]
+
+|
+*X12
+*X5
+*X2
+|
+*24 Hits
+*24 Hits
+*40 Hits
+|
+*{{ItemIcon|Sandgem Blade}} 
+*{{ItemIcon|Sandstorm}}
+*{{ItemIcon|Sunray Buster}}
+|-
+|'''Wave 9'''
+|
+*[[Green Patrolman]]
+*[[Patrolman Elite]]
+*[[Centaurian Defender]]
+|
+*X3
+*X8
+*X3
+|
+*24 Hits
+*24 Hits
+*40 Hits
+|
+*{{ItemIcon|Sandgem Blade}} 
+*{{ItemIcon|Sandstorm}}
+*{{ItemIcon|Sunray Buster}}
+|-
+|'''Final Wave<br>(Wave 10)'''
+|
+*[[File:BossIcon.png|20px]] [[Sa'jun (Catacombs)|Sa'jun]]
+*[[Green Patrolman]]
+*[[Patrolman Elite]]
+*[[Centaurian Defender]]
+|
+*X1
+*X6
+*X3
+*X3
+|
+*450 Hits
+*24 Hits
+*24 Hits
+*40 Hits
+|
+*{{ItemIcon|Sand Aerosol}} {{ItemIcon|Flame Hammer}} {{ItemIcon|Lightning Hammer}} {{ItemIcon|Fiery Sabre}} {{ItemIcon|Necromancer's Plate}} {{ItemIcon|Golem Shield}} {{ItemIcon|Stamina Regen Necklace}} {{ItemIcon|Upgrade Protection Scroll}} [[File:Power Pauldrons.png|20x20px|link=https://www.roblox.com/catalog/2713325342]] {{ItemIcon|Infinity Slash}}
+*{{ItemIcon|Sandgem Blade}} 
+*{{ItemIcon|Sandstorm}}
+*{{ItemIcon|Sunray Buster}}
+|}
+
+==Complete Information==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #021c35" |Enemy
+! style="text-align:center; background-color: #021c35" |Wave
+! style="text-align:center; background-color: #021c35" |Health
+! style="text-align:center; background-color: #021c35" |Exp
+! style="text-align:center; background-color: #021c35" |Damage
+! class="unsortable" style="text-align:center; background-color: #021c35" |Vel
+! class="unsortable" style="text-align:center; background-color: #021c35" |Drops
+|-
+|[[Ruin Kobold Knight]]
+|1
+|6 Hits
+|15
+|75
+|1 - 26
+| -
+|-
+|[[Ruined Kobold Knight]]
+|1, 2
+|12 Hits
+|15
+|75
+|1 - 26
+| -
+|-
+|[[Pearl Keeper]]
+|2
+|15 Hits
+|15
+|75
+|1 - 26
+| {{ItemIcon|Dusty Robe}}
+|-
+|[[Giant Ruins Hornet]]
+|2, 3
+|18 Hits
+|15
+|75
+|1 - 26
+| {{ItemIcon|Cyclone Blade}}
+|-
+|[[Icewhal]]
+|3
+|22 Hits
+|15
+|75
+|1 - 26
+| {{ItemIcon|Chilling Edge}} {{ItemIcon|Crystal Espada}}
+|-
+|[[Alpha Icewhal|'''Alpha Icewhal''']]
+|3
+|35 Hits
+|15
+|75
+|1 - 26
+| {{ItemIcon|Cerberus}} {{ItemIcon|Frost Bite}}
+|-
+|[[Bamboo Spiderling]]
+|4-5
+|18 Hits
+|15
+|75
+|1 - 26
+| -
+|-
+|[[Bamboo Spider]]
+|4, 5, 6
+|24 Hits
+|15
+|75
+|1 - 26
+|{{ItemIcon|Elfie Blade}}
+|-
+|[[Boneling]]
+|4
+|22 Hits
+|15
+|75
+|1 - 26
+|{{ItemIcon|Storm Breaker}}
+|-
+|[[Sand Scorpion]]
+|5, 6, 7
+|24 Hits
+|15
+|75
+|1 - 26
+|{{ItemIcon|Sabaku}} {{ItemIcon|Desert Shroud}}
+|-
+|[[Green Patrolman]]
+|6, 7, 8, 9, 10
+|24 Hits
+|15
+|75
+|1 - 26
+|{{ItemIcon|Sandgem Blade}}
+|-
+|[[File:MinibossIcon.png|20px]] [[Fire Scorpion|'''Fire Scorpion''']]
+|5
+|170 Hits
+|6
+|75
+|1 - 26
+|{{ItemIcon|Heremus}} {{ItemIcon|Necromancer's Cloak}}
+|-
+|[[Patrolman Elite]]
+|7, 8, 9, 10
+|24 Hits
+|15
+|75
+|1 - 26
+| {{ItemIcon|Sandstorm}}
+|-
+|[[Centaurian Defender]]
+|8, 9, 10
+|40 Hits
+|15
+|75
+|1 - 26
+| {{ItemIcon|Sunray Buster}}
+|-
+|[[File:BossIcon.png|20px]] [[Sa'jun (Catacombs)|'''Sa'jun''']]
+|10
+|225 Hits (Base)
+|6
+|75
+|1 - 26
+| {{ItemIcon|Sand Aerosol}} {{ItemIcon|Flame Hammer}} {{ItemIcon|Lightning Hammer}} {{ItemIcon|Fiery Sabre}} {{ItemIcon|Necromancer's Plate}} {{ItemIcon|Golem Shield}} {{ItemIcon|Stamina Regen Necklace}} {{ItemIcon|Upgrade Protection Scroll}} [[File:Power Pauldrons.png|20x20px|link=https://www.roblox.com/catalog/2713325342]] {{ItemIcon|Infinity Slash}}
+|}
+
+==Trivia==
+*Like in other events, all mobs deal and receive a set amount of damage, requiring a certain number of hits to be killed and dealing a specific percentage of players' HP, regardless of what weapons or armor are used.
+*This is the only event that takes in a group of people as a party and sends them to a new area.
+*Many of the mobs in this event are affected by abnormal lighting in this area.
+* All mobs in this event can drop items and exp like they would in their normal environments.
+*Despite there being ten waves, all of the mobs are from floors 1-5.
+[[Category:Event]]
+[[Category:Locations]]
+[[Category:F1]]
+[[Category:Event Catacombs]]
+[[Category:Virhst Woodlands]]
+[[Category:Redveil Grove]]
+[[Category:Avalanche Expanse]]
+[[Category:Hidden Wilds]]
+[[Category:Desolate Dunes]]
+[[Category:Arena]]
+[[Category:Dungeon]]
+[[Category:F2]]
+[[Category:F3]]
+[[Category:F4]]
+[[Category:F5]]

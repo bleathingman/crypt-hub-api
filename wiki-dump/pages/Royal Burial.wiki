@@ -1,0 +1,50 @@
+{{Location infobox
+|image = RoyalB.png
+|theme = HalloweenEvents
+|floor = [[Spooky Hollow (SB2 Event)|Spooky Hollow]]
+|level = 160-225
+|type = Miniboss Room
+|inhabitants = *[[Cursed Skeleton]]
+*[[File:MinibossIcon.png|20px]] [[Egnor, the Undead King]]}}
+==Overview==
+'''Royal Burial''' is a miniboss room located under the graveyard of [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. This area is inhabited by 3 [[Cursed Skeleton]] and [[Egnor, the Undead King]].
+
+==Trivia==
+*This area was moved from near the pumpkin patch to its current position.
+**The developers forgot to move the trigger for the '''Royal Burial''' location notification.
+***Because of this, the current Royal Burial location is technically not official and its soundtrack cannot be heard in game.
+**The old entrance can still be seen near the pumpkin patch.
+*Every single item and mob from this area is either bone or death themed.
+*Strangely, there is only 1 coffin inside the room, despite there being 3 [[Cursed Skeleton]] present.  
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c32903" | Enemy
+! style="text-align:center; background-color: #c32903" | Respawn Time
+! style="text-align:center; background-color: #c32903" | Health
+! style="text-align:center; background-color: #c32903" | Exp
+! style="text-align:center; background-color: #c32903" | Damage
+! class="unsortable" style="text-align:center; background-color: #c32903" | Vel
+! class="unsortable" style="text-align:center; background-color: #c32903" | Drops
+|-
+|[[Cursed Skeleton]]
+|30s
+|35 Hits
+|40
+|4%
+|50 - 75
+| {{ItemIcon|Undead Ranger}} {{ItemIcon|Boneplated Shield}}
+|-
+|[[File:MinibossIcon.png|20px]] [[Egnor, the Undead King]]
+|45s
+|250 Hits
+|200
+|7%
+|100 - 300
+| {{ItemIcon|Hallow’s Remnant}} {{ItemIcon|Plutonic Visage}} {{ItemIcon|Death Spike}}
+|}
+
+[[Category:Spooky Hollow]]
+[[Category:Event]]
+[[Category:Locations]]
+[[Category:Royal Burial]]

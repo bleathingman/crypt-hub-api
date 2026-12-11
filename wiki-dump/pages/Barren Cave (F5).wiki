@@ -1,0 +1,40 @@
+<i>Not to be confused with the [[Barren Cave|Barren Cave in Floor 3]].</i>
+{{Location infobox
+|name=Barren Cave
+|image = 
+<gallery>
+Barren Cave.png
+</gallery>
+|floor = [[Desolate Dunes|F5]]
+|level = 46 - 48
+|type = Inhabited
+|theme = F5
+|inhabitants = [[Sand Scorpion]]
+}}
+==Overview==
+The '''Barren Cave''' are an area in [[Desolate Dunes]].
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c58f38" | Enemy
+! style="text-align:center; background-color: #c58f38" | Respawn Time
+! style="text-align:center; background-color: #c58f38" | Health
+! style="text-align:center; background-color: #c58f38" | Exp
+! style="text-align:center; background-color: #c58f38" | Damage
+! class="unsortable" style="text-align:center; background-color: #c58f38" | Vel
+! class="unsortable" style="text-align:center; background-color: #c58f38" | Drops
+|-
+|[[Sand Scorpion]]
+|30s
+|11,000
+|195
+|430
+|150 - 175
+| {{ItemIcon|Sabaku}} {{ItemIcon|Desert Shroud}}
+|}
+
+[[Category:F5]]
+[[Category:Desolate Dunes]]
+[[Category:Locations]]
+[[Category:Level 46]]
+[[Category:Level 48]]

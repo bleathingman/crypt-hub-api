@@ -1,0 +1,39 @@
+{{unavailable|type=Mini-boss}}
+{{Mob_infobox
+|image=
+<gallery>
+Rat..png  | Frosty Fields
+Big Fat Rat.png | Spooky Hollow (Scrapped)
+</gallery>
+|type=Event Mini-boss
+|found=*[[Frosty Fields 2024]]
+*[[Frosty Fields|Frosty Fields 2023]]
+|respawn time=45s
+|hp=185 hits
+|exp=350
+|dmg=14%
+|drops=
+* [[Glacial Artifact]] [[File:Glacial Artifact.png|20px]]
+* [[Ice Dawn Blade]] [[File:Ice Dawn Blade.png|20px]]
+* [[Drakovir]] [[File:Drakovir.png|20px]]
+* [[Cetosar]] [[File:Cetosar.png|20px]]
+* [[Powered Icicle]] [[File:Powered Icicle.png|20px]]
+* [[Cold Soul Blade]] [[File:Cold Soul Blade.png|20px]]
+* [[Frostbound Doomblade]] [[File:Frostbound Doomblade.png|20px]]
+|vel=1,000-3,000
+|description=TBA
+}}
+==Overview==
+'''{{PAGENAME}}''' is a mini-boss found in [[Frosty Fields 2024|Frosty Fields]]. When defeated, the player will obtain 350 [[Experience]] and 1,000-3,000 [[Vel]]. They have a 0.4% chance to drop [[Cold Soul Blade]], [[Cetosar]], [[Glacial Artifact]], [[Ice Dawn Blade]], [[Drakovir]], [[Frostbound Doomblade]], or [[Powered Icicle]].
+==Trivia==
+*Before '''{{PAGENAME}}''' was released, it was known as "Big Fat Rat".
+*'''{{PAGENAME}}''' was originally going to be part of the [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow 2023]] event, but wasn't finished on time to be added.
+**His Halloween version would've been a rather normal looking brown rat, whereas his current version is white.
+*Unlike other event mini-bosses, '''{{PAGENAME}}''' has no skills.
+
+[[Category:Event Mini-Boss]]
+[[Category:Spooky Hollow]]
+[[Category:Frosty Fields]]
+[[Category:Mini-Boss]]
+[[Category:Event]]
+[[Category:Mobs]]

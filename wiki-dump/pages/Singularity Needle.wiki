@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Singularity Needle.png | Icon
+Image-64.png | In-game
+</gallery>
+|type= SBO (Limited Rapier)
+|rarity=Legendary
+|level=175
+|dmg=Clean: 2,972
+Max: 5,944
+|crit=15%
+|abilities=*12% Health Regeneration
+*12% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 30,000,000
+|obtain=[[Helmfirth Exclusive Shop]]|description=TBA}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 175 Rapier, purchasable for 30,000,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a 15% critical chance and does 2,972 damage. When [[Upgrading|upgraded]] to +20, it does 5,944 damage. In addition, it grants the user a +12% health regeneration buff and +12% stamina regeneration buff.
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''August 17th, 2024'''.
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Rapier]]
+[[Category:1HSword]]
+[[Category:Level 150]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

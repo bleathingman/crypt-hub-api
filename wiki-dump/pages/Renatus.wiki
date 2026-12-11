@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Item_infobox
+|name=Renatus
+|type=Rapier
+|rarity=Rare
+|level=250
+|dmg=Clean: 5,556
+Maxed: 8,889
+|crit=11%
+|obtain=[[Orange Failed Experiment]]
+|image=<gallery>
+Renatus.png | Icon
+Renatus Ingame.png | In-game
+</gallery>
+|abilities=*+10% Health Regeneration
+*-4% Stamina Regeneration}}
+==Overview==
+Renatus is a <span style="color:#117CAE">Rare</span> level 250 rapier dropped by [[Orange Failed Experiment|Orange Failed Experiments]] in [[Sector-235]]. It has an 11% critical chance and deals 5,556 damage. When upgraded to +15, it does 8,889 damage. In addition, it grants the user a +10% Health Regeneration buff but inflicts a -4% Stamina Regeneration debuff.
+
+The drop rate for this item is 1%.
+
+==Trivia==
+*Despite originally being created to be a greatsword, '''Renatus''' is a rapier.
+*For some reason there are 2 rare level 250 rapiers, the other being [[Sunset]].
+
+[[Category:Rapier]]
+[[Category:Rare]]
+[[Category:Drop Item]]
+[[Category:Level 250]]
+[[Category:F12]]
+[[Category:Sector-235]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Weapons]]
+[[Category:Items]]

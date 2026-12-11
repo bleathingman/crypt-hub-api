@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Demon Shield.png | Icon
+Demon-IG.png | In-game
+</gallery>
+|type = Accessory (Shield)
+|obtain = [[Mortis the Flaming Sear]]
+|rarity = Legendary
+|def = 1,875
+|level = 85
+|abilities =
+* +3% Health Regeneration
+* +3% Stamina Regeneration
+|description = A glossy, purple shield with the face of a demon carved into it.
+}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 85 accessory dropped by [[Mortis the Flaming Sear]]. It has 1,875 defense and grants +3% health and stamina regeneration buffs.
+
+This is used in crafting [[Positive Shield]].
+
+The drop rate of this item is 0.25%.
+
+== Trivia ==
+*'''Demon Shield''' is the first <span style="color:#970DAA">Legendary</span> accessory to exist in-game.
+* Prior to the 2019 New Year's Update, this shield was only slightly weaker defense-wise than [[Fire Seeker Shield]], exchanging defense for stronger status buffs.
+** The roles were then reversed after the '''v158''' rebalancing update where '''Fire Seeker''' shield has less defense but greater regeneration buffs.
+[[Category:F9]]
+[[Category:Accessory]]
+[[Category:Drop Item]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Shields]]
+[[Category:Va' Rok]]
+[[Category:Boss Drop]]
+[[Category:Level 85]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Stamina]]
+[[Category:Health]]

@@ -1,0 +1,114 @@
+{{DISPLAYTITLE:Egg Realm (2026)}}
+{{unavailable|type=location|desc=The '''Egg Realm 2026''' is over.}}
+{{Location_infobox
+|name = Egg Realm
+|theme = EasterEvent
+|type = Event
+|image = Egg Realm 2025 (SB2 Event).png
+|floor=Is accessible on menu
+|level= 35-400
+|inhabitants = 
+*<s>[[Easter Reaper]]</s>
+*[[Gemulite]]
+*[[Crystalite]]
+*[[Easterian Knight]]
+*[[File:MinibossIcon.png|20x20px]] [[Egg Mimic]]
+*[[File:MinibossIcon.png|20x20px]] [[Killer Bunny]]
+*[[File:BossIcon.png|20x20px]] [[Alpha Killer Bunny]]
+|description=}}
+==Overview==
+The '''Egg Realm''' is a limited-time exclusive Swordburst 2 event map to celebrate Easter.
+
+This event was released on April 5th, 2026.
+
+This event ended on ???.
+
+==Information==
+<div style="border: 1px solid #aa3f7c; padding: 10px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 15px; clear: both;">
+<b><center>This page is the core of the entire event, so all other event pages can be accessed here.</center></b>
+</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="140" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="7" bordercolor="#aa3f7c" bordersize="1" ;="" clear:="" both;"="">
+Egg Hunt NPC 2025.png|<center><b><big>[[Egg Hunt (SB2 Event)|Egg Hunt Event]]</big></b></center>|link=Egg Hunt (SB2 Event)
+</gallery>
+|}
+==Trivia==
+*This event brought back the 2025 items plus 4 new items.
+**On April 12th, 2026, 2 new drops were added.
+
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #aa3f7c" | Enemy
+! style="text-align:center; background-color: #aa3f7c" | Respawn Time
+! style="text-align:center; background-color: #aa3f7c" | Health
+! style="text-align:center; background-color: #aa3f7c" | Exp
+! style="text-align:center; background-color: #aa3f7c" | Damage
+! class="unsortable" style="text-align:center; background-color: #aa3f7c" | Vel
+! class="unsortable" style="text-align:center; background-color: #aa3f7c" | Drops
+|-
+|[[Crystalite]]
+|30s
+|16 Hits
+|30
+|2%
+|5 - 35
+|{{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Gemulite]]
+|30s
+|24 Hits
+|45
+|2%
+|10 - 50
+|{{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Easterian Knight]]
+|30s
+|32 Hits
+|60
+|3%
+|20 - 65
+|{{ItemIcon|Divine Kaleido}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #aa3f7c" | Enemy
+! style="text-align:center; background-color: #aa3f7c" | Respawn Time
+! style="text-align:center; background-color: #aa3f7c" | Health
+! style="text-align:center; background-color: #aa3f7c" | Exp
+! style="text-align:center; background-color: #aa3f7c" | Damage
+! class="unsortable" style="text-align:center; background-color: #aa3f7c" | Vel
+! class="unsortable" style="text-align:center; background-color: #aa3f7c" | Drops
+|-
+|[[File:MinibossIcon.png|20x20px]] [[Egg Mimic|'''Egg Mimic''']]
+|45s
+|225 Hits
+|250
+|6%
+|75 - 350 
+|{{ItemIcon|Rare Upgrade Crystal}}{{ItemIcon|image=Legendary Upgrade Crystal.png}} {{ItemIcon|Redeemer}} {{ItemIcon|Sword of Sunday}} {{ItemIcon|Iridescent Breeze}}{{ItemIcon|Easters Shock}} {{ItemIcon|Midnight Bunny Helm}}
+|-
+|[[File:MinibossIcon.png|20x20px]] [[Killer Bunny|'''Killer Bunny''']]
+|45s
+|175 Hits
+|225
+|5%
+|50 - 250
+|{{ItemIcon|Easterian Shield}} {{ItemIcon|Easterian Tsurugi}} {{ItemIcon|Chroma Carver}} {{ItemIcon|Rabbit Trace}} {{ItemIcon|Carrot Claw Gauntlet}} {{ItemIcon|Easterian Attire}} {{ItemIcon|Eggcellent Burst Body Aura}}
+|-
+|[[File:BossIcon.png|20x20px]] '''[[Alpha Killer Bunny]]'''
+|90s
+| 250 Hits
+|275
+|7%
+|100 - 500
+|{{ItemIcon|Easterian Blade}} {{ItemIcon|Easterian Partisan}} {{ItemIcon|Reaping Spring}} {{ItemIcon|Pastel Edge}} {{ItemIcon|Carrot Carver}} {{ItemIcon|Bunny Blessing}} {{ItemIcon|Carrot Cartridge Belt}} {{ItemIcon|Bunny's Bane}}
+|}
+[[Category:Event]]
+[[Category:Locations]]
+[[Category:Egg Realm 2026]]
+[[Category:Egg Realm]]
+[[Category:Level 35]]
+[[Category:Level 400]]

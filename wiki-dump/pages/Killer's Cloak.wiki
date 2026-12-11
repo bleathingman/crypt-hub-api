@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item_infobox|name = Killer's Cloak
+|image = 
+<gallery>
+Killer's Cloak.png | Icon
+Killer's Cloak In-Game Front.png | In-Game (Front)
+Killer's Cloak In-Game Back.png | In-Game (Back)
+</gallery>
+|type = Armor
+|rarity = Uncommon
+|level = 92
+|def = Clean: 7,781
+Max: 10,893
+|obtain = [[Shady Villager]]|cost=None}}
+
+== Overview ==
+'''Killer's Cloak '''is a level 92 <span style="color:#2BAA44">Uncommon</span> armor dropped by [[Shady Villager|Shady Villagers]] in [[Transylvania]]. At base, it has a 7,781 defense. When [[Upgrading|upgraded]] to +10, it provides the player with a 10,893 defense.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+* At +10 upgrades, '''Killer's Cloak''' overpowers a +15 [[Holy Knight Armor]], with a difference of 726 defense.
+* It looks similar and could be based on Joel's clothes in Assassin's Creed.
+*As of '''Version 179,''' this armor had it's level and defense buffed.
+
+[[Category:Armor]]
+[[Category:Uncommon]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Drop Item]]
+[[Category:Items]]

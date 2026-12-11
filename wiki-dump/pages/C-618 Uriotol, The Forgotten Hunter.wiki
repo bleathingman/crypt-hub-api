@@ -1,0 +1,46 @@
+{{Mob_infobox
+|name = {{PAGENAME}}
+|image = 
+<gallery>
+Uriotol..png | In-game
+UriotolCloseUp.png | Mask close-up
+UriotolOld.png | Old unused model
+</gallery>
+|type = Mini-boss
+|found = 
+* [[Sector-235]]
+* [[Sector 01 Entrance]]
+|respawn time = 45s
+|hp = 4,000,000
+|dmg = 18,500
+|exp = 25,000
+|vel = 9,000-12,500
+|drops = 
+* [[Blood's Influence]] [[File:Blood's Influence.png|20x20px]]
+* [[Vanquished Tunic]] [[File:Vanquished Tunic.png|20x20px]]
+* [[Chronolyx]] [[File:Chronolyx.png|20x20px]]
+* [[Infernal Sovereign]] [[File:Infernal Sovereign.png|20x20px]]
+* [[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+*[[Infernal Ore]] [[File:Infernal Ore.png|20x20px]]
+|description=}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is an mini-boss found in [[Sector-235]]. When defeated, it grants the player with 25,000 [[Experience]] and can drop [[Blood's Influence]],  [[Vanquished Tunic]], [[Chronolyx]], [[Upgrade Crystal|Legendary Upgrade Crystal]] or [[Infernal Ore]].
+<br style="clear:both;" />
+
+== Trivia==  
+
+*'''{{PAGENAME}}''' had unique AI, being smart enough to go around the fence near its spawn point to prevent AFK farming. 
+**In a later update, the fence was removed entirely.
+*'''{{PAGENAME}}''' was the hardest-hitting mini-boss in the game, dealing 25x the amount of damage per hit as [[Duality Reaper]], the former strongest mini-boss at the time. At level 250, a player wearing [[Negative Suit]] will be killed within 3 hits, the second leaving the player at roughly 4% of their health. 
+**As a result, '''{{PAGENAME}}''' has lower than average HP to counteract the high damage output.
+***This mini-boss damage was nerfed heavily from 75,000 to the current 18,500 along with the xp.
+*'''{{PAGENAME}}''' had 2 scrapped drops, a longsword and a lance <small>(rapier)</small>. The design of these weapons match '''{{PAGENAME}}''''s color scheme.
+**'''{{PAGENAME}}''' also had a scrapped mob that would guard them. Their design can be found on the [[Sector 01 Entrance]] page.
+[[File:UriotolScrappedLS.png|400px|thumb|Scrapped longsword]]
+[[File:UriotolScrappedLance.png|400px|thumb|Scrapped Lance]]
+
+[[Category:Mini-Boss]]
+[[Category:F12]]
+[[Category:Sector-235]]
+[[Category:Mobs]]

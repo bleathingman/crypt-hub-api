@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name=Floria's Gift
+|type=Limited Dagger <small>(Longsword)</small>
+|rarity=Legendary
+|level=75
+|dmg=Clean: 994
+Max: 1,988
+|crit=12%
+|abilities=*+3% Health Regen
+*+6% Stamina Regen
+|image=<gallery>
+Floria’s Gift.png | Icon 
+Flowerrr.png | In-game
+</gallery>
+|obtain=<s>[[Egg Mimic]]</s>
+}}
+
+== Overview ==
+'''Floria's Gift'''  is a level 75 <span style="color:#970DAA">Legendary</span> dagger that was dropped by the [[Egg Mimic]] in the [[Egg Realm (SB2 Event)|Egg Realm]]. It has a 12% critical chance and deals 994 damage. When [[Upgrading|upgraded]] to +20, it deals 1,988 damage. In addition, it grants the user a +3% health regeneration buff and a +6% stamina regeneration buff.
+
+The drop rate for this item was 0.08%.
+
+== Trivia ==
+* This was the third dagger to be added, after [[Ruby Edge]] and [[Saturn]].
+* At first, this weapon was held at an odd angle, its blade facing diagonally from the wielder's hand.
+* Like the other drops from the '''Egg Mimic''' during the first '''Easter event''', it was not made obtainable again in the [[Egg Realm 2023 (SB2 Event)|Second Easter Event]].
+
+[[Category:Legendary]]
+[[Category:Dagger]]
+[[Category:Event Item]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Unobtainable]]
+[[Category:Longsword]]
+[[Category:Level 75]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Egg Realm]]
+[[Category:Egg Realm 2021]]
+[[Category:Items]]

@@ -1,0 +1,12 @@
+{{Mob_infobox|name=Dywane|type=Mob|found=Arcadia|respawn time=|hp=99,999,999,999|exp=|dmg=|drops=|vel=1 - 2|image=DAROCK.png|description=🗿}}
+
+== Overview ==
+'''Dywane''' is a mob found in [[Arcadia]].
+
+== Trivia ==
+
+* Not only does '''Dywane''' have an extremely large health pool, but it also regenerates it's HP incredibly rapidly, making it borderline unkillable.
+* This mob is a joke based on the celebrity ex-wrestler and actor '''Dwayne "The Rock" Johnson'''.
+[[Category:Mobs]]
+[[Category:Arcadia]]
+[[Category:F1]]

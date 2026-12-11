@@ -1,0 +1,69 @@
+{{NoItem}}
+<tabber>
+10m Boost Token=
+{{Item_infobox|name=Boost Tokens|image=<gallery>
+10m Boost Token.png
+</gallery>
+|type=Item
+|rarity=Rare
+|obtain=[[Remnants Merchant]]}}
+
+== Overview ==
+'''Boost Tokens''' give the player 3x boost for a set amount of time. A longer token adds more time.<br>
+
+'''None of these tokens can be traded.'''
+
+|-|30m Boost Token=
+{{Item_infobox|name=Boost Tokens|image=<gallery>
+30m Boost Token.png
+</gallery>
+|type=Item
+|rarity=Legendary
+|obtain=[[Bundles]]}}
+
+== Overview ==
+'''Boost Tokens''' give the player 3x boost for a set amount of time. A longer token adds more time.<br>
+
+'''None of these tokens can be traded.'''
+
+|-|1h Boost Token=
+{{Item_infobox|name=Boost Tokens|image=<gallery>
+1h Boost Token.png
+</gallery>
+|type=Item
+|rarity=Tribute
+|obtain=[[Bundles]]}}
+
+== Overview ==
+'''Boost Tokens''' give the player 3x boost for a set amount of time. A longer token adds more time.<br>
+
+'''None of these tokens can be traded.'''
+
+|-|Wave skip Token=
+{{Item_infobox|name=Boost Tokens|image=<gallery>
+Wave Skip Token.png
+</gallery>
+|type=Item
+|rarity=Legendary
+|obtain=[[Remnants Merchant]] & [[Bundles]]}}
+
+== Overview ==
+'''Wave Skip Token''' skips one regular wave. It cannot skip a special wave or a boss wave.<br>
+
+'''None of these tokens can be traded.'''
+<br style="clear:both;" />
+</tabber>
+==Table==
+{| class="article-table"
+! Token !! Rarity !! What it does !! Where to get it
+|-
+| [[10m Boost Token]] {{ItemIcon|10m Boost Token}} || {{Rare}} || 10 minutes of 3x boost || [[Remnants Merchant]] in [[Helmfirth]], for 150,000 [[Floor Remnants]]
+|-
+| [[30m Boost Token]] {{ItemIcon|30m Boost Token}} || {{Legendary}} || 30 minutes of 3x boost || [[Bundles#The Maow Bundle|The Maow Bundle]]
+|-
+| [[1h Boost Token]] {{ItemIcon|1h Boost Token}} || {{Tribute}} || 1 hour of 3x boost || [[Bundles#The Maow Bundle|The Maow Bundle]] and [[Bundles#Twin Tail Star Bundle|Twin Tail Star Bundle]] (3)
+|-
+| [[Wave Skip Token]] {{ItemIcon|Wave Skip Token}} || {{Legendary}} || Skips a regular wave || [[Remnants Merchant]] in [[Helmfirth]], for 45,000 [[Floor Remnants]]
+|}
+[[Category:Information]]
+[[Category:Items]]

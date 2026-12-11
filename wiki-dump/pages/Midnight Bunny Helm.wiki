@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|type=Accessory (Helmet)
+|image=<gallery>
+Midnight Bunny Helm.png | Icon
+Midnight Bunny Helm in game.png | In-game
+</gallery>
+|def=5,000
+|level=100
+|abilities=* +35% Health Regeneration
+* +35% Stamina Regeneration
+|rarity=Legendary
+|obtain=[[Egg Mimic]]
+|description=
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:Magenta">Legendary</span> level 100 accessory, dropped by [[Egg Mimic]] in [[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]] It has 5,000 defense and grants a +35% health and stamina regeneration buff.
+
+The drop rate for this item is 1%.
+
+==Trivia==
+
+[[Category:Level 100]]
+[[Category:Mini-Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Accessory]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]

@@ -1,0 +1,71 @@
+<i>Not to be confused with the [[Catacombs (Powers Event)|Catacombs from the Powers Event]].</i>
+{{Location infobox
+|floor = [[Hidden Wilds|F4]]
+|level = 40
+|type = Dungeon
+|theme = F4
+|inhabitants = 
+* [[Boneling]]
+* [[Bamboo Spider]]
+* [[Bamboo Spiderling]]
+* [[Dungeon Dweller]]
+|image = CatacombsF4.png
+}}
+==Overview==
+The '''Catacombs''' are the main dungeon of [[Hidden Wilds]]. It is a series of corridors and small rooms containing large numbers of mobs that lead to the [[Lion's Throne Room]], within which is [[Irath the Lion]].
+
+==Trivia==
+*'''Catacombs''' are defined as underground tombs.
+**Unlike actual catacombs, this area seems to resemble some sort of underground temple with a grand chamber at the end rather than some underground tombs.
+*This is the only location in the game to share its name with another, being the '''Catacombs''' within the '''ROBLOX Powers Event'''
+*This area, before the series of thin corridors, is a very popular area for grinding [[experience]] due to the large number of enemies.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #459329" | Enemy
+! style="text-align:center; background-color: #459329" | Respawn Time
+! style="text-align:center; background-color: #459329" | Health
+! style="text-align:center; background-color: #459329" | Exp
+! style="text-align:center; background-color: #459329" | Damage
+! class="unsortable" style="text-align:center; background-color: #459329" | Vel
+! class="unsortable" style="text-align:center; background-color: #459329" | Drops
+|-
+|[[Bamboo Spiderling]]
+|30s
+|3,000
+|150
+|350
+|50 - 75 
+| -
+|-
+|[[Boneling]]
+|30s
+|6,000
+|230
+|375
+|75 - 100
+|{{ItemIcon|Storm Breaker}}
+|-
+|[[Bamboo Spider]]
+|30s
+|7,750
+|260
+|365
+|100 - 125
+|{{ItemIcon|Elfie Blade}}
+|-
+|[[Dungeon Dweller]]
+|30s
+|9,250
+|280
+|300
+|100 - 125
+|{{ItemIcon|Florance}}
+|}
+
+[[Category:F4]]
+[[Category:Hidden Wilds]]
+[[Category:Locations]]
+[[Category:Dungeon]]
+[[Category:Catacombs]]
+[[Category:Level 40]]

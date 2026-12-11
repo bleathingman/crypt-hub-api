@@ -1,0 +1,50 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Hero's Triumph Outline.png | Icon
+Hero's Triumph new in-game.png | In-game (New)
+Hero's triumph.png | In-game (Old)
+Hero's Triumph Render.jpeg | Render
+Hero's Triumph Concept Art.jpeg | Concept
+ | Early Model
+</gallery>
+| type = Longsword
+| level = 1
+| rarity = Tribute
+| crit = 8%
+| dmg = Clean: 1,000
+Max: 2,000
+| obtain = <s>Get 1st place in an event</s>
+| abilities =
+*  1% Health Regeneration
+*  1% Stamina Regeneration
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a level 1 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Longsword, which was obtained by getting 1st place in a BGM Stream Event.  As of the end of November 2023, it can no longer be obtained anymore.   It has an 8% critical chance and does 1,000 damage. When upgraded to +20, it does 2,000 damage. In addition, it grants the user a +1% health and stamina regeneration buff.
+
+This item was not obtained through normal means.
+
+==Owners==
+Total Known Supply: 100'''+'''
+==Trivia==
+
+* The model for this weapon was changed on Dec. 1st, 2023.
+* This weapon used to deal 5,000 damage clean and 10,000 damage max, but was nerfed on Nov. 14th, 2023.
+* This sword was originally modeled for [https://www.roblox.com/users/1801714748/profile BGM]'s competition for the [[Liminal Scythe]] remodel, but was instead selected to be used as a prize in his live events on YouTube.
+** It was modeled by [https://www.roblox.com/users/126585274/profile Emerald] based off of concept art made by [https://www.roblox.com/users/1001345842/profile Littin].
+* There are estimated to be only 50 of these swords that are planned to be given away.  The rest were given to Contributors or other involved staff with the game.
+* <s>The price of this item in trades isn't very clear, but one has been sold for as low as 25 OML.</s>
+
+[[Category:Tributes]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 1]]
+[[Category:Longsword]]
+[[Category:Unobtainable]]
+[[Category:F-1]]
+[[Category:Event Item]]
+[[Category:1HSword]]

@@ -1,0 +1,563 @@
+== Overview ==
+This page is dedicated to organizing and showcasing a variety of builds, purposing for different scenarios throughout the entire game.
+
+== Gear ==
+Type a level, or a defense or regen number. The card is the best set you can equip.
+
+<div id="sb2-gear-gen"></div>
+
+== List Of Builds == 
+<div class="mw-collapsible mw-collapsed" style="border:1px solid #202020; padding:0px; background:#202020; width:100%; margin:0 auto;">
+<div class="mw-collapsible-toggle" style="float:none; text-align:center; font-weight:bold; cursor:pointer;">
+<h3 style="border-radius:0px; border: 1px solid #2A8C85; text-align:center; -moz-border-radius:8px; background-color: rgba(20, 20, 20, 0.25);">'''<center>Accessible / Semi-Accessible</center>'''</h3>
+</div>
+<div class="mw-collapsible-content">
+<div style="border: 1px solid #2A8C85; padding: 10px; background-color: #202020; margin-bottom: 15px; clear: both;">
+==Accessible Build==
+* Note: Accessible Builds / Mini-maxed Builds are dedicated to builds that are generally obtainable by anyone and can serve as references for end-game builds or preparation for future floors. Merchant items are considered obtainable, as the merchant's inventory will always rotate through different themes every so often.
+<tabber>
+|-|1st Best=
+{{Builds
+|title= Build #1
+|stat= 
+|acc1=Ascendant Insignia.png |acc1link=Ascendant Insignia
+|acc2=Ascendant Insignia.png |acc2link=Ascendant Insignia
+|companion=Mini Atheon.png |companionlink=Mini Atheon
+|armor=Bloodsail Marauder.png |armorlink=Bloodsail Marauder
+|weapon1=Angel's Grace.png |weapon1link=Angel's Grace
+|weapon2=Angel's Grace.png |weapon2link=Angel's Grace
+|title2= Alternatives:
+|alt1=Corrupted Wings.png |altlink1=Corrupted Wings
+|alt2=Chaos Bringer.png |altlink2=Chaos Bringer
+}}
+* '''2x Ascendant Insignia''' = 320,000 HP + 90% Both Stamina & Health Regeneration (1,321,000 HP)
+** 2x '''Corrupted Wings''' provides 344,000 HP + 100% Health & 70% Stamina Regeneration giving you a total of 1,345,000 HP. A better alternative than '''Chaos Bringer''' as it surpasses it both in Defense and Regeneration but with Ascendant Insignia you are trading off 24,000HP and 10% less Health Regeneration for 20% more Stamina Regeneration.
+** 2x '''Chaos Bringer''' provides 400,000 HP + 50% Both Stamina & Health Regeneration giving you a total of 1,425,850 HP. This is only ideal if you want to go for a full HP Build along with the min-maxed sword and companion you can get your hands to.
+* '''Mini-Atheon passive''' = Deals 2x damage of the sword you're holding
+* '''Max Bloodsail Marauder''' = 1,001,000 HP + 45% Both Stamina & Health Regeneration
+* '''Angel's Grace''' = 145,000 Damage + 80% Crit + 60% Health & 70% Stamina Regeneration (Multiply Regeneration by 2 if you own 2x Angel's Grace)
+
+|-|2nd Best=
+{{Builds
+|title= Build #2
+|stat= 
+|acc1=Ascendant Insignia.png |acc1link=Ascendant Insignia
+|acc2=Ascendant Insignia.png |acc2link=Ascendant Insignia
+|companion=Mini Atheon.png |companionlink=Mini Atheon
+|armor=Bloodsail Marauder.png |armorlink=Bloodsail Marauder
+|weapon1=Sea Splitter.png |weapon1link=Sea Splitter
+|title2= Alternatives:
+|alt1=Corrupted Wings.png |altlink1=Corrupted Wings
+|alt2=Chaos Bringer.png |altlink2=Chaos Bringer
+}}
+* '''2x Ascendant Insignia''' = 320,000 HP + 90% Both Stamina & Health Regeneration (1,321,000 HP)
+** 2x '''Corrupted Wings''' provides 344,000 HP + 100% Health & 70% Stamina Regeneration giving you a total of 1,345,000 HP. A better alternative than '''Chaos Bringer''' as it surpasses it both in Defense and Regeneration but with Ascendant Insignia you are trading off 24,000HP and 10% less Health Regeneration for 20% more Stamina Regeneration.
+** 2x '''Chaos Bringer''' provides 400,000 HP + 50% Both Stamina & Health Regeneration giving you a total of 1,425,850 HP. This is only ideal if you want to go for a full HP Build along with the min-maxed sword and companion you can get your hands to.
+* '''Mini-Atheon passive''' = Deals 2x damage of the sword you're holding
+* '''Max Bloodsail Marauder''' = 1,001,000 HP + 45% Both Stamina & Health Regeneration
+* '''Max Sea Splitter''' = 110,000 Damage + 45% Crit + 60% Both Stamina & Health Regeneration
+
+|-|3rd Best=
+{{Builds
+|title= Build #3
+|stat= 
+|acc1=Ascendant Insignia.png |acc1link=Ascendant Insignia
+|acc2=Ascendant Insignia.png |acc2link=Ascendant Insignia
+|companion=Mini Atheon.png |companionlink=Mini Atheon
+|armor=Bloodsail Marauder.png |armorlink=Bloodsail Marauder
+|weapon1=Yato's Calamity.png |weapon1link=Yato's Calamity
+|title2= Alternatives:
+|alt1=Corrupted Wings.png |altlink1=Corrupted Wings
+|alt2=Chaos Bringer.png |altlink2=Chaos Bringer
+|alt3=Enchanted Falls.png |altlink3=Enchanted Falls
+|alt4=Demon's Fang.png |altlink4=Demon's Fang
+}}
+* '''2x Ascendant Insignia''' = 320,000 HP + 90% Both Stamina & Health Regeneration (1,321,000 HP)
+** 2x '''Corrupted Wings''' provides 344,000 HP + 100% Health & 70% Stamina Regeneration giving you a total of 1,345,000 HP. A better alternative than '''Chaos Bringer''' as it surpasses it both in Defense and Regeneration but with Ascendant Insignia you are trading off 24,000HP and 10% less Health Regeneration for 20% more Stamina Regeneration.
+** 2x '''Chaos Bringer''' provides 400,000 HP + 50% Both Stamina & Health Regeneration giving you a total of 1,425,850 HP. This is only ideal if you want to go for a full HP Build along with the min-maxed sword and companion you can get your hands to.
+* '''Mini-Atheon passive''' = Deals 2x damage of the sword you're holding
+* '''Max Bloodsail Marauder''' = 1,001,000 HP + 45% Both Stamina & Health Regeneration
+* '''Yato's Calamity''' = 90,000 Damage + 35% Crit + 60% Both Stamina & Health Regeneration + 17.297 studs long
+** Enchanted Falls & Demon's Fang have the same stats as Yato's Calamity but not as reliable.
+
+|-|4th Best=
+{{Builds
+|title= Build #4
+|stat= 
+|acc1=Ascendant Insignia.png |acc1link=Ascendant Insignia
+|acc2=Ascendant Insignia.png |acc2link=Ascendant Insignia
+|companion=Mini Atheon.png |companionlink=Mini Atheon
+|armor=Bloodsail Marauder.png |armorlink=Bloodsail Marauder
+|weapon1=King's Current.png |weapon1link=King's Current
+|weapon2=King's Current.png |weapon2link=King's Current
+|title2= Alternatives:
+|alt1=Corrupted Wings.png |altlink1=Corrupted Wings
+|alt2=Chaos Bringer.png |altlink2=Chaos Bringer
+|alt3=Rei Rei.png |altlink3=Rei Rei
+|alt4=Ruler's Demise.png |altlink4=Ruler's Demise
+|alt5=Permaspire.webp |altlink5=Permaspire
+}}
+* '''2x Ascendant Insignia''' = 320,000 HP + 90% Both Stamina & Health Regeneration (1,321,000 HP)
+** 2x '''Corrupted Wings''' provides 344,000 HP + 100% Health & 70% Stamina Regeneration giving you a total of 1,345,000 HP. A better alternative than '''Chaos Bringer''' as it surpasses it both in Defense and Regeneration but with Ascendant Insignia you are trading off 24,000HP and 10% less Health Regeneration for 20% more Stamina Regeneration.
+** 2x '''Chaos Bringer''' provides 400,000 HP + 50% Both Stamina & Health Regeneration giving you a total of 1,425,850 HP. This is only ideal if you want to go for a full HP Build along with the min-maxed sword and companion you can get your hands to.
+* '''Mini-Atheon passive''' = Deals 2x damage of the sword you're holding
+* '''Max Bloodsail Marauder''' = 1,001,000 HP + 45% Both Stamina & Health Regeneration
+* '''2x Max King's Current''' = 88,000 Damage + 45% Crit + 50% Both Stamina & Health Regeneration (100% if dual)
+** Rei Rei, Ruler's Demise & Permaspire are alternatives if you have them already but getting 2x Max King's Current is more ideal than these other 3.
+
+</tabber>
+==Semi-Accessible Build==
+* Note: Semi-Accessible Builds follow the same principle as Accessible Builds, but require a few items that are no longer obtainable due to being from past events.
+<tabber>
+|-|1st Best=
+{{Builds
+|title= Build #1
+|stat= 
+|acc1=Ascendant Insignia.png |acc1link=Ascendant Insignia
+|acc2=Ascendant Insignia.png |acc2link=Ascendant Insignia
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Bloodsail Marauder.png |armorlink=Bloodsail Marauder
+|weapon1=Angel's Grace.png |weapon1link=Angel's Grace
+|weapon2=Angel's Grace.png |weapon2link=Angel's Grace
+|title2= Alternatives:
+|alt1=Corrupted Wings.png |altlink1=Corrupted Wings
+|alt2=Chaos Bringer.png |altlink2=Chaos Bringer
+|alt3=Glorp.png |altlink3=Glorp
+|alt4=THING.png |altlink4=Kitsune Pals
+|alt5=Mini Atheon.png |altlink5=Mini Atheon
+}}
+* '''2x Ascendant Insignia''' = 320,000 HP + 90% Both Stamina & Health Regeneration (1,321,000 HP)
+** 2x '''Corrupted Wings''' provides 344,000 HP + 100% Health & 70% Stamina Regeneration giving you a total of 1,345,000 HP. A better alternative than '''Chaos Bringer''' as it surpasses it both in Defense and Regeneration but with Ascendant Insignia you are trading off 24,000HP and 10% less Health Regeneration for 20% more Stamina Regeneration.
+** 2x '''Chaos Bringer''' provides 400,000 HP + 50% Both Stamina & Health Regeneration giving you a total of 1,425,850 HP. This is only ideal if you want to go for a full HP Build along with the min-maxed sword and companion you can get your hands to.
+* '''Hellfire Pumpkin passive''' = Lifesteal 40% of the damage dealt by your equipped weapon, applied 4 times within a single interval.
+** '''THING''' = Provides the highest Speed and Jump boost.
+** '''Glorp''' = Stun any mob for 3seconds with a massive range and has a cooldown of 5 seconds.
+** '''Mini-Atheon''' = Deals 2x damage of the sword you're holding
+* '''Max Bloodsail Marauder''' = 1,001,000 HP + 45% Both Stamina & Health Regeneration
+* '''Angel's Grace''' = 145,000 Damage + 80% Crit + 60% Health & 70% Stamina Regeneration (Multiply Regeneration by 2 if you own 2x Angel's Grace)
+
+|-|2nd Best=
+{{Builds
+|title= Build #2
+|stat= 
+|acc1=Ascendant Insignia.png |acc1link=Ascendant Insignia
+|acc2=Ascendant Insignia.png |acc2link=Ascendant Insignia
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Bloodsail Marauder.png |armorlink=Bloodsail Marauder
+|weapon1=Sea Splitter.png |weapon1link=Sea Splitter
+|title2= Alternatives:
+|alt1=Corrupted Wings.png |altlink1=Corrupted Wings
+|alt2=Chaos Bringer.png |altlink2=Chaos Bringer
+|alt3=Glorp.png |altlink3=Glorp
+|alt4=THING.png |altlink4=Kitsune Pals
+|alt5=Mini Atheon.png |altlink5=Mini Atheon
+}}
+* '''2x Ascendant Insignia''' = 320,000 HP + 90% Both Stamina & Health Regeneration (1,321,000 HP).
+** 2x '''Corrupted Wings''' provides 344,000 HP + 100% Health & 70% Stamina Regeneration giving you a total of 1,345,000 HP. A better alternative than '''Chaos Bringer''' as it surpasses it both in Defense and Regeneration but with Ascendant Insignia you are trading off 24,000HP and 10% less Health Regeneration for 20% more Stamina Regeneration.
+** 2x '''Chaos Bringer''' provides 400,000 HP + 50% Both Stamina & Health Regeneration giving you a total of 1,425,850 HP. This is only ideal if you want to go for a full HP Build along with the min-maxed sword and companion you can get your hands to.
+* '''Hellfire Pumpkin passive''' = Lifesteal 40% of the damage dealt by your equipped weapon, applied 4 times within a single interval.
+** '''THING''' = Provides the highest Speed and Jump boost.
+** '''Glorp''' = Stun any mob for 3seconds with a massive range and has a cooldown of 5 seconds.
+** '''Mini-Atheon''' = Deals 2x damage of the sword you're holding.
+* '''Max Bloodsail Marauder''' = 1,001,000 HP + 45% Both Stamina & Health Regeneration.
+* '''Max Sea Splitter''' = 110,000 Damage + 45% Crit + 60% Both Stamina & Health Regeneration.
+
+|-|3rd Best=
+{{Builds
+|title= Build #3
+|stat= 
+|acc1=Ascendant Insignia.png |acc1link=Ascendant Insignia
+|acc2=Ascendant Insignia.png |acc2link=Ascendant Insignia
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Bloodsail Marauder.png |armorlink=Bloodsail Marauder
+|weapon1=Primordial Imprisonment.png |weapon1link=Primordial Imprisonment
+|title2= Alternatives:
+|alt1=Mini Atheon.png |altlink1=Mini Atheon
+|alt2=Glorp.png |altlink2=Glorp
+|alt3=THING.png |altlink3=Kitsune Pals
+|alt4=Chaos Bringer.png |altlink4=Chaos Bringer
+|alt5=Glacial Insight.png |altlink5=Glacial Insight
+}}
+* '''2x Ascendant Insignia''' = 320,000 HP + 90% Both Stamina & Health Regeneration (1,321,000 HP)
+** 2x '''Corrupted Wings''' provides 344,000 HP + 100% Health & 70% Stamina Regeneration giving you a total of 1,345,000 HP. A better alternative than '''Chaos Bringer''' as it surpasses it both in Defense and Regeneration but with Ascendant Insignia you are trading off 24,000HP and 10% less Health Regeneration for 20% more Stamina Regeneration.
+** 2x '''Chaos Bringer''' provides 400,000 HP + 50% Both Stamina & Health Regeneration giving you a total of 1,425,850 HP. This is only ideal if you want to go for a full HP Build along with the min-maxed sword and companion you can get your hands to.
+* '''Hellfire Pumpkin passive''' = Lifesteal 40% of the damage dealt by your equipped weapon, applied 4 times within a single interval.
+** '''THING''' = Provides the highest Speed and Jump boost.
+** '''Glorp''' = Stun any mob for 3seconds with a massive range and has a cooldown of 5 seconds.
+** '''Mini-Atheon''' = Deals 2x damage of the sword you're holding
+* '''Max Bloodsail Marauder''' = 1,001,000 HP + 45% Both Stamina & Health Regeneration
+* '''Primordial Imprisonment''' = 103,500 Damage (scalable) + 55% Crit + -40% Health & 100% Stamina Regeneration.
+** '''Glacial Insight''' = 100,800 Damage (scalable) + 60% Crit + 35% Both Health & Stamina Regeneration.
+
+
+|-|4th Best=
+{{Builds
+|title= Build #4
+|stat= 
+|acc1=Ascendant Insignia.png |acc1link=Ascendant Insignia
+|acc2=Ascendant Insignia.png |acc2link=Ascendant Insignia
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Bloodsail Marauder.png |armorlink=Bloodsail Marauder
+|weapon1=Ancient Godpiercer.png |weapon1link=Ancient Godpiercer
+|title2= Alternatives:
+|alt1=Mini Atheon.png |altlink1=Mini Atheon
+|alt2=Corrupted Wings.png |altlink2=Corrupted Wings
+|alt3=Chaos Bringer.png |altlink3=Chaos Bringer
+|alt4=Yato's Calamity.png |altlink4=Yato's Calamity
+}}
+* '''2x Ascendant Insignia''' = 320,000 HP + 90% Both Stamina & Health Regeneration (1,321,000 HP)
+** 2x '''Corrupted Wings''' provides 344,000 HP + 100% Health & 70% Stamina Regeneration giving you a total of 1,345,000 HP. A better alternative than '''Chaos Bringer''' as it surpasses it both in Defense and Regeneration but with Ascendant Insignia you are trading off 24,000HP and 10% less Health Regeneration for 20% more Stamina Regeneration.
+** 2x '''Chaos Bringer''' provides 400,000 HP + 50% Both Stamina & Health Regeneration giving you a total of 1,425,850 HP. This is only ideal if you want to go for a full HP Build along with the min-maxed sword and companion you can get your hands to.
+* '''Hellfire Pumpkin passive''' = Lifesteal 40% of the damage dealt by your equipped weapon, applied 4 times within a single interval.
+** '''THING''' = Provides the highest Speed and Jump boost.
+** '''Glorp''' = Stun any mob for 3seconds with a massive range and has a cooldown of 5 seconds.
+** '''Mini-Atheon''' = Deals 2x damage of the sword you're holding
+* '''Max Bloodsail Marauder''' = 1,001,000 HP + 45% Both Stamina & Health Regeneration
+* '''Ancient Godpiercer''' = 100,000 Damage + 40% Crit + 50% Both Health & Stamina Regeneration.
+** '''Yato's Calamity''' = 90,000 Damage + 35% Crit + 60% Both Stamina & Health Regeneration + 17.297 studs long
+</tabber>
+</div>
+</div>
+</div>
+
+
+<div class="mw-collapsible mw-collapsed" style="border:1px solid #202020; padding:0px; background:#202020; width:100%; margin:0 auto;">
+<div class="mw-collapsible-toggle" style="float:none; text-align:center; font-weight:bold; cursor:pointer;">
+<h3 style="border-radius:0px; border: 1px solid #2A8C85; text-align:center; -moz-border-radius:8px; background-color: rgba(20, 20, 20, 0.25);">'''<center>Hit Based / Normal HP Enemies</center>'''</h3>
+</div>
+<div class="mw-collapsible-content">
+<div style="border: 1px solid #2A8C85; padding: 10px; background-color: #202020; margin-bottom: 15px; clear: both;">
+==Hit Based Enemy Builds==
+''(note: It's best to keep the swords max and armor clean and pair it with pumpkin as much as possible. The less HP you have with high damage the more you gain from pumpkin lifesteal)''
+*Note: Angel's grace only adds 20% if dual wielded to health regen and 40% to stamina when compared to king's current
+
+===Full Health Regeneration===
+
+<tabber>
+|-|2nd Best =
+{{Builds
+|title=Health Regeneration:
+|stat= 265%
+|acc1=Carrot Cartridge Belt.png |acc1link=Carrot Cartridge Belt
+|acc2=Carrot Cartridge Belt.png |acc2link=Carrot Cartridge Belt
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Easterian Attire.png |armorlink=Easterian Attire
+|weapon1=King's Current.png |weapon1link=King's Current
+|weapon2=King's Current.png |weapon2link=King's Current
+|title2= Alternatives:
+|alt1=Galactic Demolisher.png |altlink1=Galactic Demolisher
+}}
+|-|1st Best=
+{{Builds
+|title=Health Regeneration:
+|stat= 285%
+|acc1=Carrot Cartridge Belt.png |acc1link=Carrot Cartridge Belt
+|acc2=Carrot Cartridge Belt.png |acc2link=Carrot Cartridge Belt
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Easterian Attire.png |armorlink=Easterian Attire
+|weapon1=Angel's Grace.png |weapon1link=Angel's Grace
+|weapon2=Angel's Grace.png |weapon2link=Angel's Grace
+}}
+</tabber>
+=== Full Stamina Regeneration ===
+
+
+<tabber>
+|-|2nd Best =
+{{Builds
+|title=Stamina Regeneration:
+|stat= 285%
+|acc1=Ecliptic Void Shield.png |acc1link=Ecliptic Void Shield
+|acc2=Ecliptic Void Shield.png |acc2link=Ecliptic Void Shield
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Bloodsteel Titan.png |armorlink=Bloodsteel Titan
+|weapon1=King's Current.png |weapon1link=King's Current
+|weapon2=King's Current.png |weapon2link=King's Current
+|title2= Alternatives:
+|alt1=Galactic Demolisher.png |altlink1=Galactic Demolisher
+|alt2=Primordial Imprisonment.png |altlink2=Primordial Imprisonment
+}}
+|-|1st Best=
+{{Builds
+|title=Stamina Regeneration:
+|stat= 325%
+|acc1=Ecliptic Void Shield.png |acc1link=Ecliptic Void Shield
+|acc2=Ecliptic Void Shield.png |acc2link=Ecliptic Void Shield
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Bloodsteel Titan.png |armorlink=Bloodsteel Titan
+|weapon1=Angel's Grace.png |weapon1link=Angel's Grace
+|weapon2=Angel's Grace.png |weapon2link=Angel's Grace
+}}
+</tabber>
+
+=== Balanced Regeneration=== 
+<tabber>
+|-|2nd Best =
+{{Builds
+|title=Health/Stamina Regeneration:
+|stat= 246%
+|acc1=Ascendant Insignia.png |acc1link=Ascendant Insignia
+|acc2=Ascendant Insignia.png |acc2link=Ascendant Insignia
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Hallow Christmas.png |armorlink=Hallow Christmas
+|weapon1=King's Current.png |weapon1link=King's Current
+|weapon2=King's Current.png |weapon2link=King's Current
+|title2= Alternatives:
+|alt1=Galactic Demolisher.png |altlink1=Galactic Demolisher
+}}
+|-|1st Best=
+{{Builds
+|title=Health/Stamina Regeneration:
+|stat= 286%
+|acc1=Ascendant Insignia.png |acc1link=Ascendant Insignia
+|acc2=Ascendant Insignia.png |acc2link=Ascendant Insignia
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Hallow Christmas.png |armorlink=Hallow Christmas
+|weapon1=Angel's Grace.png |weapon1link=Angel's Grace
+|weapon2=Angel's Grace.png |weapon2link=Angel's Grace
+}}
+</tabber>
+
+==Damage Based Enemy Builds==
+
+''Note: You don't have to keep your armor clean, best to have them maxed.''
+
+
+===Full Health Regeneration:===
+<tabber>
+|-|4th Best =
+{{Builds
+|title=Health Regeneration:
+|stat= 250%
+|acc1=Corrupted Wings.png |acc1link=Corrupted Wings
+|acc2=Corrupted Wings.png |acc2link=Corrupted Wings
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Nightveil Revenant.png |armorlink=Nightveil Revenant
+|weapon1=King's Current.png |weapon1link=King's Current
+|weapon2=King's Current.png |weapon2link=King's Current
+|title2= Alternatives:
+|alt1=Galactic Demolisher.png |altlink1=Galactic Demolisher
+}}
+|-|3rd Best=
+{{Builds
+|title=Health Regeneration:
+|stat= 265%
+|acc1=Corrupted Wings.png |acc1link=Corrupted Wings
+|acc2=Corrupted Wings.png |acc2link=Corrupted Wings
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Easterian Attire.png |armorlink=Easterian Attire
+|weapon1=King's Current.png |weapon1link=King's Current
+|weapon2=King's Current.png |weapon2link=King's Current
+|title2= Alternatives:
+|alt1=Galactic Demolisher.png |altlink1=Galactic Demolisher
+}}
+|-|2nd Best=
+{{Builds
+|title=Health Regeneration:
+|stat= 270%
+|acc1=Corrupted Wings.png |acc1link=Corrupted Wings
+|acc2=Corrupted Wings.png |acc2link=Corrupted Wings
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Nightveil Revenant.png |armorlink=Nightveil Revenant
+|weapon1=Angel's Grace.png |weapon1link=Angel's Grace
+|weapon2=Angel's Grace.png |weapon2link=Angel's Grace
+}}
+|-|1st Best=
+{{Builds
+|title=Health Regeneration:
+|stat= 285%
+|acc1=Corrupted Wings.png |acc1link=Corrupted Wings
+|acc2=Corrupted Wings.png |acc2link=Corrupted Wings
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Easterian Attire.png |armorlink=Easterian Attire
+|weapon1=Angel's Grace.png |weapon1link=Angel's Grace
+|weapon2=Angel's Grace.png |weapon2link=Angel's Grace
+}}
+</tabber>
+
+===Full Stamina Regeneration===
+
+
+<tabber>
+|-|4th Best =
+{{Builds
+|title=Stamina Regeneration:
+|stat= 276%
+|acc1=Ecliptic Void Shield.png |acc1link=Ecliptic Void Shield
+|acc2=Ecliptic Void Shield.png |acc2link=Ecliptic Void Shield
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Hallow Christmas.png |armorlink=Hallow Christmas
+|weapon1=King's Current.png |weapon1link=King's Current
+|weapon2=King's Current.png |weapon2link=King's Current
+|title2= Alternatives:
+|alt1=Galactic Demolisher.png |altlink1=Galactic Demolisher
+|alt2=Primordial Imprisonment.png |altlink2=Primordial Imprisonment
+}}
+|-|3rd Best=
+{{Builds
+|title=Stamina Regeneration:
+|stat= 285%
+|acc1=Ecliptic Void Shield.png |acc1link=Ecliptic Void Shield
+|acc2=Ecliptic Void Shield.png |acc2link=Ecliptic Void Shield
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Bloodsteel Titan.png |armorlink=Bloodsteel Titan
+|weapon1=King's Current.png |weapon1link=King's Current
+|weapon2=King's Current.png |weapon2link=King's Current
+|title2= Alternatives:
+|alt1=Galactic Demolisher.png |altlink1=Galactic Demolisher
+|alt2=Primordial Imprisonment.png |altlink2=Primordial Imprisonment
+}}
+|-|2nd Best=
+{{Builds
+|title=Stamina Regeneration:
+|stat= 296%
+|acc1=Ecliptic Void Shield.png |acc1link=Ecliptic Void Shield
+|acc2=Ecliptic Void Shield.png |acc2link=Ecliptic Void Shield
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Hallow Christmas.png |armorlink=Hallow Christmas
+|weapon1=Angel's Grace.png |weapon1link=Angel's Grace
+|weapon2=Angel's Grace.png |weapon2link=Angel's Grace
+}}
+|-|1st Best=
+{{Builds
+|title=Stamina Regeneration:
+|stat= 325%
+|acc1=Ecliptic Void Shield.png |acc1link=Ecliptic Void Shield
+|acc2=Ecliptic Void Shield.png |acc2link=Ecliptic Void Shield
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Bloodsteel Titan.png |armorlink=Bloodsteel Titan
+|weapon1=Angel's Grace.png |weapon1link=Angel's Grace
+|weapon2=Angel's Grace.png |weapon2link=Angel's Grace
+}}
+</tabber>
+
+===Balanced Regeneration===
+
+
+
+<tabber>
+|-|4th Best =
+{{Builds
+|title=Health/Stamina Regeneration:
+|stat= 235%
+|acc1=Ascendant Insignia.png |acc1link=Ascendant Insignia
+|acc2=Ascendant Insignia.png |acc2link=Ascendant Insignia
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Bloodsail Marauder.png |armorlink=Bloodsail Marauder
+|weapon1=King's Current.png |weapon1link=King's Current
+|weapon2=King's Current.png |weapon2link=King's Current
+|title2= Alternatives:
+|alt1=Galactic Demolisher.png |altlink1=Galactic Demolisher
+}}
+|-|3rd Best=
+{{Builds
+|title=Health/Stamina Regeneration:
+|stat= 246%
+|acc1=Ascendant Insignia.png |acc1link=Ascendant Insignia
+|acc2=Ascendant Insignia.png |acc2link=Ascendant Insignia
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Bloodsail Marauder.png |armorlink=Bloodsail Marauder
+|weapon1=King's Current.png |weapon1link=King's Current
+|weapon2=King's Current.png |weapon2link=King's Current
+|title2= Alternatives:
+|alt1=Galactic Demolisher.png |altlink1=Galactic Demolisher
+}}
+|-|2nd Best=
+{{Builds
+|title=Health/Stamina Regeneration:
+|stat= 255% / 275%
+|acc1=Ascendant Insignia.png |acc1link=Ascendant Insignia
+|acc2=Ascendant Insignia.png |acc2link=Ascendant Insignia
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Hallow Christmas.png |armorlink=Hallow Christmas
+|weapon1=Angel's Grace.png |weapon1link=Angel's Grace
+|weapon2=Angel's Grace.png |weapon2link=Angel's Grace
+}}
+|-|1st Best=
+{{Builds
+|title=Health/Stamina Regeneration:
+|stat= 266% / 286%
+|acc1=Ascendant Insignia.png |acc1link=Ascendant Insignia
+|acc2=Ascendant Insignia.png |acc2link=Ascendant Insignia
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Hallow Christmas.png |armorlink=Hallow Christmas
+|weapon1=Angel's Grace.png |weapon1link=Angel's Grace
+|weapon2=Angel's Grace.png |weapon2link=Angel's Grace
+}}
+</tabber>
+</div>
+</div>
+</div>
+
+
+
+<div class="mw-collapsible mw-collapsed" style="border:1px solid #202020; padding:0px; background:#202020; width:100%; margin:0 auto;">
+<div class="mw-collapsible-toggle" style="float:none; text-align:center; font-weight:bold; cursor:pointer;">
+<h3 style="border-radius:0px; border: 1px solid #2A8C85; text-align:center; -moz-border-radius:8px; background-color: rgba(20, 20, 20, 0.25);">'''<center>Miscellaneous Builds </center>'''</h3>
+</div>
+<div class="mw-collapsible-content">
+<div style="border: 1px solid #2A8C85; padding: 10px; background-color: #202020; margin-bottom: 15px; clear: both;">
+===Tank Build===
+Note: The more damage the weapon does, the better it is for regeneration.
+
+<tabber>
+|-|3rd Best=
+{{Builds
+|title=Total Life:
+|stat= 1.345.850
+|acc1=Ascendant Insignia.png |acc1link=Ascendant Insignia
+|acc2=Ascendant Insignia.png |acc2link=Ascendant Insignia
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Bloodsail Marauder.png |armorlink=Bloodsail Marauder
+}}
+|-|2nd Best=
+{{Builds
+|title=Total Life:
+|stat= 1.385.850
+|acc1=Ascendant Insignia.png |acc1link=Ascendant Insignia
+|acc2=Chaos Bringer.png |acc2link=Chaos Bringer
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Bloodsail Marauder.png |armorlink=Bloodsail Marauder
+}}
+|-|1st Best=
+{{Builds
+|title=Total Life:
+|stat= 1.425.850
+|acc1=Chaos Bringer.png |acc1link=Chaos Bringer
+|acc2=Chaos Bringer.png |acc2link=Chaos Bringer
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|armor=Bloodsail Marauder.png |armorlink=Bloodsail Marauder
+}}
+</tabber>
+
+===Speed Build===
+{{Builds
+|title=Speed Boost:
+|stat= +33%
+|acc1=Easterian Flame Body Aura.png |acc1link=Easterian Flame Body Aura
+|acc2=Easterian Flame Body Aura.png |acc2link=Easterian Flame Body Aura
+|companion=Hellfire Pumpkin.png |companionlink=Hellfire Pumpkin
+|title2= Alternatives:
+|alt1=THING.png |altlink1=Kitsune Pals
+|alt2=Mini Atheon.png |altlink2=Mini Atheon
+|alt3=Heartstruck Bear.png |altlink3=Heartstruck Bear
+|alt4=Rainbow Fish.png |altlink4=Fish Pals
+|alt5=Crimson Kitsune.png |altlink5=Kitsune Pals
+}}
+
+===Jump Build===
+{{Builds
+|title=Jump Boost:
+|stat= +50%
+|acc1=Idol Star Body Aura.png |acc1link=Idol Star Body Aura
+|acc2=Idol Star Body Aura.png |acc2link=Idol Star Body Aura
+|companion=Godly Bunny.png |companionlink=Bunny Pals
+|title2= Alternatives:
+|alt1=THING.png |altlink1=Kitsune Pals
+|alt2=Mini Atheon.png |altlink2=Mini Atheon
+|alt3=Glorp.png |altlink3=Glorp
+|alt4=Egg of Brilliance.png |altlink4 = Egg of Brilliance
+}}
+</div>
+</div>
+</div>

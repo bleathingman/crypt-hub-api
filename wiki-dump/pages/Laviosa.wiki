@@ -1,0 +1,27 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox|name={{PAGENAME}}|type=Limited Merchant
+(Limited Spear)|rarity=Uncommon|level=150|dmg=Clean: 2,425 
+Max: 3,395|crit=23%|abilities=* +5% Health Regeneration
+* +5% Stamina Regeneration|cost=[[File:ShopVelIcon.png|20px]] 500,000|obtain=*[[Helmfirth Exclusive Shop]]|image=<gallery>
+Laviosa.png | Icon
+Laviosa in game.png.png | In-game
+</gallery>}}
+
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#2BAA44">Uncommon</span> level 150 spear, purchasable for 500,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 23% critical chance and does 2,425 damage. When [[Upgrading|upgraded]] to +10, it does 3,395 damage. In addition, it grants the user a +5% health regeneration buff and +5% stamina regeneration buff.
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on the '''July 14th, 2024'''.
+
+[[Category:Uncommon]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Spear]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Level 150]]
+[[Category:Helmfirth]]
+[[Category:Limited Merchant]]
+[[Category:Items]]

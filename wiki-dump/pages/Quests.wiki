@@ -1,0 +1,343 @@
+==Overview==
+'''Quests''' are a mechanic in the game Swordburst 2, consisting of daily and weekly missions that will grant different rewards to players who complete them.<br>
+'''Quests''' increase their rewards based on your level. The only quest that will appear if you are not max level is Some Levels, since it requires you to level up and will appear for the last time 5 levels before reaching the max level. If this happens, you will be able to obtain the maximum possible reward.<br>
+Here is a list of the values to calculate for some missions based on the level:
+<div class="mw-collapsible mw-collapsed" style="border: 1px solid #ccc; padding: 30px; margin-bottom: 20px; background-color: #242327;">
+<div class="mw-collapsible-toggle">[Click to Expand/Collapse]</div> <div class="mw-collapsible-content">
+<br><br>
+'''Some Enemies''': The objective is to defeat 250 enemies. For each level, the reward increases by 150 experience points and 1,000 Vel. For example, a level 55 player completing this mission will earn 55,000 Vel and 8,250 experience points, while a maximum-level player will earn 400,000 Vel and 60,000 experience points.<br>
+'''Quests''' are added based on your level. For example, a lower level will have easier missions compared to a higher level, and some missions are adjusted to your current level.<br>
+'''Enemies Galore''': The goal is to defeat 5,000 enemies. For each level, the reward increases by 5,000 Vel and 450 experience points.<br>
+'''Deal More Damage''': The amount of damage increases by 1,250,000 per level. For each level, the reward increases by 5,000 Vel and 500 experience points.<br>
+'''Better With Friends''': The amount of damage varies by 800,000 per level. For each level, the reward increases by 6,500 Vel and 550 experience points.
+</div></div>
+
+==Total Quest==
+The registered missions/quests are as follows (the values are tailored for players at the maximum level ( {{DamageLvl|lvlmax=yes}} ), while some missions are exclusive to certain player levels or may vary from player to player; however, the values will still be adjusted to the maximum level for easier conversion):
+<div class="mw-collapsible mw-collapsed old-shop"><div class="mw-collapsible-toggle">
+<div class="old-shop-backg">[[File:Divine_Garden_Revamp.png]]</div>
+<div class="old-shop-ov"></div><h2><span class="old-shop-title">Daily Quests <span class="old-shop-status">(Click)</span></span></h2></div><div class="mw-collapsible-content">
+Note: The "Let's do some waves" and "More Wave" quests will always appear in the quest list and count towards the final quest's progress.
+{| class="wikitable wave-table wave-normal"
+! style="text-align:center; background-color: #27E3EF; color: #000000;" |Title
+! style="text-align:center; background-color: #27E3EF; color: #000000;" |Quest
+! style="text-align:center; background-color: #27E3EF; color: #000000;" |Rewards
+|-
+|<center>'''Let's do some waves!'''</center>
+|Clear 100 Hard waves.
+|[[File:Elite Waves Key.png|26x26px|link=Elite Waves Key]] X1 <sub>(100%)</sub>
+|-
+|<center>'''More waves!'''</center>
+|Clear 150 Hard waves.
+|[[File:Elite Waves Key.png|26x26px|link=Elite Waves Key]] X1 <sub>(100%)</sub>
+|-
+|<center>'''Some Enemies'''</center>
+|Kill 250 Enemies.
+|
+<br>[[File:Experience.png|26x26px|link=Experience]] {{DamageLvl|base=150}}<br>
+[[File:ShopVelIcon.png|26x26px|link=Vel]] {{DamageLvl|base=1000}}
+|-
+|<center>'''Collecting Vel'''</center>
+|
+<br>Collect {{DamageLvl|base=6250}} Vel
+|
+<br>[[File:Experience.png|26x26px|link=Experience]] {{DamageLvl|base=250}}<br>
+|-
+|<center>'''Better With Friends'''</center>
+|
+<br>Deal {{DamageLvl|base=15000}} damage with friends or party members.
+|
+<br>[[File:Experience.png|26x26px|link=Experience]] {{DamageLvl|base=300}}<br>
+[[File:ShopVelIcon.png|26x26px|link=Vel]] {{DamageLvl|base=1000}}
+|-
+|<center>'''Time to Upgrade'''</center>
+|Upgrade Rare equipment 25 times
+|<br>[[File:Rare Upgrade Crystal.png|26x26px|link=https://swordburst2.fandom.com/wiki/Upgrade_Crystal#Rare]] X50 <sub>(100%)</sub><br>
+[[File:Upgrade Protection Scroll.png|26x26px|link=Upgrade Protection Scroll]] X5 <sub>(25%)</sub>
+|-
+|<center>'''Rare Finger'''</center>
+| Drop 5 Rare Items
+|
+<br>[[File:ShopVelIcon.png|26x26px|link=Vel]] {{DamageLvl|base=750}}
+|-
+|<center>'''Chest Heist'''</center>
+|Collect 10,000 Vel from Gold Chest's
+|[[File:ShopVelIcon.png|26x26px|link=Vel]] 75,000
+|-
+|<center>'''Some Levels'''</center>
+|Gain 5 Levels
+|
+<br>[[File:ShopVelIcon.png|26x26px|link=Vel]] {{DamageLvl|base=850}}
+|-
+|<center>'''Some Bosses'''</center>
+|Kill 25 Boss enemies
+|
+<br>[[File:Experience.png|26x26px|link=Experience]] {{DamageLvl|base=275}}<br>
+[[File:ShopVelIcon.png|26x26px|link=Vel]] {{DamageLvl|base=1500}}
+|-
+|<center>'''Master Blacksmith'''</center>
+|Max upgrade Legendary equipment
+|<br>[[File:Uncommon Upgrade Crystal.png|26x26px|link=https://swordburst2.fandom.com/wiki/Upgrade_Crystal#Uncommon]] X50 <sub>(100%)</sub><br>
+[[File:Rare Upgrade Crystal.png|26x26px|link=https://swordburst2.fandom.com/wiki/Upgrade_Crystal#Rare]] X25 <sub>(100%)</sub><br>
+[[File:Legendary Upgrade Crystal.png|26x26px|link=https://swordburst2.fandom.com/wiki/Upgrade_Crystal#Legendary]] X40 <sub>(100%)</sub><br>
+[[File:Tribute Upgrade Crystal.png|26x26px|link=https://swordburst2.fandom.com/wiki/Upgrade_Crystal#Tribute]] X10 <sub>(75%)</sub><br>
+[[File:Upgrade Protection Scroll.png|26x26px|link=Upgrade Protection Scroll]] X5 <sub>(50%)</sub><br>
+|-
+|<center>'''Daily Completion'''</center>
+| Complete 5 Daily Quests
+|<br>[[File:Resurrection Crystal.png|26x26px|link=Resurrection Crystal]] X3 <sub>(100%)</sub><br>
+[[File:Legendary Upgrade Crystal.png|26x26px|link=https://swordburst2.fandom.com/wiki/Upgrade_Crystal#Legendary]] X25 <sub>(100%)</sub><br>
+[[File:Experience.png|26x26px|link=Experience]] {{DamageLvl|base=1250}}<br>
+[[File:ShopVelIcon.png|26x26px|link=Vel]] {{DamageLvl|base=10000}}
+|}
+</div>
+</div>
+
+<div class="mw-collapsible mw-collapsed old-shop"><div class="mw-collapsible-toggle">
+<div class="old-shop-backg">[[File:Mall.png]]</div>
+<div class="old-shop-ov"></div><h2><span class="old-shop-title">Weekly Quests <span class="old-shop-status">(Click)</span></span></h2></div><div class="mw-collapsible-content">
+If a player has the quest The Mythical Flame, the final Weekly Completion count will be 4 in total instead of 5, in case you want to skip it to get the final reward.
+{| class="wikitable wave-table wave-normal"
+! style="text-align:center; background-color: #EFB527; color: #000000;" |Title
+! style="text-align:center; background-color: #EFB527; color: #000000;" |Quest
+! style="text-align:center; background-color: #EFB527; color: #000000;" |Rewards
+|-
+|<center>'''Hoarding Vel'''</center>
+|
+<br>Collect {{DamageLvl|base=62500}} Vel
+|[[File:Vel Coin Shield.png|26x26px|link=Vel Coin Shield]] X1 <sub>(15%)</sub><br>
+[[File:Experience.png|26x26px|link=Experience]] {{DamageLvl|base=1750}}
+|-
+|<center>'''Firey Trial'''</center>
+|Kill 50 Atheon's
+|<br>[[File:Undying Flame Essence.png|26x26px|link=Undying Flame Essence]] X1 <sub>(10%)</sub><br>
+[[File:Legendary Upgrade Crystal.png|26x26px|link=https://swordburst2.fandom.com/wiki/Upgrade_Crystal#Legendary]] X25 <sub>(100%)</sub><br>
+[[File:Burst Upgrade Crystal.png|26x26px|link=https://swordburst2.fandom.com/wiki/Upgrade_Crystal#Burst]] X20 <sub>(100%)</sub><br>
+[[File:Experience.png|26x26px|link=Experience]] 850,000<br>
+[[File:ShopVelIcon.png|26x26px|link=Vel]] 6,500,000
+|-
+|<center>'''Enemies Galore'''</center>
+|Kill 2,500 enemies
+|
+<br>[[File:Experience.png|26x26px|link=Experience]] {{DamageLvl|base=450}}<br>
+[[File:ShopVelIcon.png|26x26px|link=Vel]] {{DamageLvl|base=5000}}
+|-
+|<center>'''Bosses Galore'''</center>
+|Kill 200 Boss enemies
+|
+<br>[[File:Experience.png|26x26px|link=Experience]] {{DamageLvl|base=1000}}<br>
+[[File:ShopVelIcon.png|26x26px|link=Vel]] {{DamageLvl|base=6000}}
+|-
+|<center>'''Deal More Damage'''</center>
+|
+<br>Deal {{DamageLvl|base=1250000}}
+|
+<br>[[File:Experience.png|26x26px|link=Experience]] {{DamageLvl|base=500}}<br>
+[[File:ShopVelIcon.png|26x26px|link=Vel]] {{DamageLvl|base=5000}}
+|-
+|<center>'''Legendary Finger'''</center>
+|Drop a Legendary Item
+|
+<br>[[File:ShopVelIcon.png|26x26px|link=Vel]] {{DamageLvl|base=3050}}
+|-
+|<center>'''Better With Friends'''</center>
+|
+<br>Deal {{DamageLvl|base=800000}} damage with friends or party members
+|
+<br>[[File:Experience.png|26x26px|link=Experience]] {{DamageLvl|base=550}}<br>
+[[File:ShopVelIcon.png|26x26px|link=Vel]] {{DamageLvl|base=6500}}
+|-
+|<center>'''The Mythical Flame'''</center>
+|Drop 1 Undying Flame Essence
+|<br>[[File:Undying Flame Essence.png|26x26px|link=Undying Flame Essence]] X1 <sub>(1%)</sub><br>
+[[File:Burst Upgrade Crystal.png|26x26px|link=https://swordburst2.fandom.com/wiki/Upgrade_Crystal#Burst]] X30 <sub>(100%)</sub><br>
+|-
+|<center>'''Maxed Out Blacksmith'''</center>
+|Max upgrade Tribute equipment
+|<br>[[File:Rare Upgrade Crystal.png|26x26px|link=https://swordburst2.fandom.com/wiki/Upgrade_Crystal#Rare]] X45 <sub>(100%)</sub><br>
+[[File:Legendary Upgrade Crystal.png|26x26px|link=https://swordburst2.fandom.com/wiki/Upgrade_Crystal#Legendary]] X60 <sub>(100%)</sub><br>
+[[File:Tribute Upgrade Crystal.png|26x26px|link=https://swordburst2.fandom.com/wiki/Upgrade_Crystal#Burst]] X20 <sub>(100%)</sub><br>
+[[File:Burst Upgrade Crystal.png|26x26px|link=Upgrade Protection Scroll]] X10 <sub>(30%)</sub><br>
+[[File:Upgrade Protection Scroll.png|26x26px|link=Upgrade Protection Scroll]] X12 <sub>(50%)</sub><br>
+|-
+|<center>'''Big Bad Mushroom'''</center>
+|Kill 100 [[Smashroom the Mushroom Behemoth]]s 
+<span style="color: yellow;">'''''(This quest is only available for intermediate levels.)'''''</span>
+|<br>[[File:Rare Upgrade Crystal.png|26x26px|link=https://swordburst2.fandom.com/wiki/Upgrade_Crystal#Rare]] X10 <sub>(100%)</sub><br>
+[[File:Legendary Upgrade Crystal.png|26x26px|link=https://swordburst2.fandom.com/wiki/Upgrade_Crystal#Legendary]] X20 <sub>(100%)</sub><br>
+[[File:Upgrade Protection Scroll.png|26x26px|link=Upgrade Protection Scroll]] X5 <sub>(75%)</sub><br>
+[[File:Experience.png|26x26px|link=Experience]] 125,000<br>
+[[File:ShopVelIcon.png|26x26px|link=Vel]] 450,000
+|-
+|<center>'''Weekly Completion'''</center>
+|Complete 5 Weekly Quests
+|<br>[[File:Resurrection Crystal.png|26x26px|link=Resurrection Crystal]] X10 <sub>(100%)</sub><br>
+[[File:Legendary Upgrade Crystal.png|26x26px]] X75 <sub>(100%)</sub><br>
+[[File:Shadow Shard.png|26x26px|link=Shadow Shard]] X5 <sub>(35%)</sub><br>
+[[File:Experience.png|26x26px|link=Experience]] {{DamageLvl|base=3500}}<br>
+[[File:ShopVelIcon.png|26x26px|link=Vel]] {{DamageLvl|base=40000}}
+|}
+</div>
+</div>
+
+<div class="mw-collapsible mw-collapsed old-shop"><div class="mw-collapsible-toggle">
+<div class="old-shop-backg">[[File:F6_Thumb.png]]</div>
+<div class="old-shop-ov"></div><h2><span class="old-shop-title">NPC Quests <span class="old-shop-status">(Click)</span></span></h2></div><div class="mw-collapsible-content">
+These quests must be accepted, and they will last as long as your daily missions.
+
+'''Saburo's Investigation''' can only be completed once.
+{| class="wikitable wave-table wave-normal"
+! style="text-align:center; background-color: #EFB527; color: #000000;" |Title
+! style="text-align:center; background-color: #EFB527; color: #000000;" |Quest
+! style="text-align:center; background-color: #EFB527; color: #000000;" |Rewards
+|-
+|<center>'''Itsuki's Daily Trial'''</center>
+|
+<br>Clear 200 Hard waves
+|[[File:Floor Remnants.png|26x26px|link=Floor Remnants]] X45,000 <sub>(100%)</sub><br>
+[[File:Elite Waves Key.png|26x26px|link=Elite Waves Key]] X1 <sub>(50%)</sub><br>
+|-
+|<center>'''Saburo's Investigation'''</center>
+|
+<br>Collect 1 Floor Remnant
+|[[File:Elite Waves Key.png|26x26px|link=Elite Waves Key]] X1 <sub>(100%)</sub><br>
+|}
+</div>
+</div>
+
+{{Unavailable|type=Quests}}
+<div class="mw-collapsible mw-collapsed old-shop"><div class="mw-collapsible-toggle">
+<div class="old-shop-backg">[[File:Spooky Hollow 2024.png]]</div>
+<div class="old-shop-ov"></div><h2><span class="old-shop-title">Spooky Hollow Quests <span class="old-shop-status">(Click)</span></span></h2></div><div class="mw-collapsible-content">
+{| class="wikitable wave-table wave-hard"
+! style="text-align:center; background-color: #DE911B; color: #000000;" | Title
+! style="text-align:center; background-color: #DE911B; color: #000000;" | Quest
+! style="text-align:center; background-color: #DE911B; color: #000000;" | Rewards
+|-
+|<center>'''That Pesky Vampire'''</center>
+|Kill 10 [[Count Dracula, Vlad Tepes]]'s.
+|<br>[[File:Ghastly Ghost Candy.png|26x26px|link=Candies]] X75 <sub>(100%)</sub><br>
+[[File:Dreaded Skull Candy.png|26x26px|link=Candies]] X75 <sub>(100%)</sub><br>
+[[File:Crawling Spider Candy.png|26x26px|link=Candies]] X75 <sub>(100%)</sub><br>
+[[File:Spooky Eye Candy.png|26x26px|link=Candies]] X75 <sub>(100%)</sub><br>
+[[File:Big Candy Bag.png|26x26px|link=https://swordburst2.fandom.com/wiki/Candy_Bags#Big_Candy_Bag]] X5 <sub>(100%)</sub><br>
+[[File:Nightmare Fuel.png|26x26px|link=https://swordburst2.fandom.com/wiki/Spooky_Craft_Items#Nightmare_Fuel]] X1 <sub>(20%)</sub>
+|-
+|<center>'''The Antlers Of Doom'''</center>
+|Kill 10 [[Enraged Wendigo]]'s.
+|<br>[[File:Ghastly Ghost Candy.png|26x26px|link=Candies]] X75 <sub>(100%)</sub><br>
+[[File:Dreaded Skull Candy.png|26x26px|link=Candies]] X75 <sub>(100%)</sub><br>
+[[File:Crawling Spider Candy.png|26x26px|link=Candies]] X75 <sub>(100%)</sub><br>
+[[File:Spooky Eye Candy.png|26x26px|link=Candies]] X75 <sub>(100%)</sub><br>
+[[File:Big Candy Bag.png|26x26px|link=https://swordburst2.fandom.com/wiki/Candy_Bags#Big_Candy_Bag]] X5 <sub>(100%)</sub><br>
+[[File:Maiden's_Tears.png|26x26px|link=https://swordburst2.fandom.com/wiki/Spooky_Craft_Items#Maiden's_Tears]] X1 <sub>(20%)</sub>
+|-
+|<center>'''Quite The Wealthy Fellow'''</center>
+|Find a '''Golden Pumpkin'''.
+|<br>[[File:Ghastly Ghost Candy.png|26x26px|link=Candies]] X50 <sub>(100%)</sub><br>
+[[File:Dreaded Skull Candy.png|26x26px|link=Candies]] X50 <sub>(100%)</sub><br>
+[[File:Crawling Spider Candy.png|26x26px|link=Candies]] X50 <sub>(100%)</sub><br>
+[[File:Spooky Eye Candy.png|26x26px|link=Candies]] X50 <sub>(100%)</sub><br>
+[[File:Small Candy Bag.png|26x26px|link=Candy Bags]] X10 <sub>(50%)</sub><br>
+[[File:Big Candy Bag.png|26x26px|link=https://swordburst2.fandom.com/wiki/Candy_Bags#Big_Candy_Bag]] X5 <sub>(25%)</sub>
+|-
+|<center>'''Vanquish The Terror'''</center>
+|Kill 5 [[Terror Incarnate]]'s.
+|<br>[[File:Ghastly Ghost Candy.png|26x26px|link=Candies]] X150 <sub>(100%)</sub><br>
+[[File:Dreaded Skull Candy.png|26x26px|link=Candies]] X150 <sub>(100%)</sub><br>
+[[File:Crawling Spider Candy.png|26x26px|link=Candies]] X150 <sub>(100%)</sub><br>
+[[File:Spooky Eye Candy.png|26x26px|link=Candies]] X150 <sub>(100%)</sub><br>
+[[File:Big Candy Bag.png|26x26px|link=https://swordburst2.fandom.com/wiki/Candy_Bags#Big_Candy_Bag]] X10 <sub>(100%)</sub>
+|-
+|<center>'''A Spooky Treat!'''</center>
+|Open 10 [[Candy Bags|Small Candy Bag's]].
+|<br>[[File:Ghastly Ghost Candy.png|26x26px|link=Candies]] X25 <sub>(100%)</sub><br>
+[[File:Dreaded Skull Candy.png|26x26px|link=Candies]] X25 <sub>(100%)</sub><br>
+[[File:Crawling Spider Candy.png|26x26px|link=Candies]] X25<sub>(100%)</sub><br>
+[[File:Spooky Eye Candy.png|26x26px|link=Candies]] X25 <sub>(100%)</sub><br>
+[[File:Small Candy Bag.png|26x26px|link=Candy Bags]] X20 <sub>(25%)</sub>
+|-
+|<center>'''A Scary Treat!'''</center>
+|Open 10 [[Candy Bags|Big Candy Bag's]].
+|<br>[[File:Ghastly Ghost Candy.png|26x26px|link=Candies]] X50 <sub>(100%)</sub><br>
+[[File:Dreaded Skull Candy.png|26x26px|link=Candies]] X50 <sub>(100%)</sub><br>
+[[File:Crawling Spider Candy.png|26x26px|link=Candies]] X50<sub>(100%)</sub><br>
+[[File:Spooky Eye Candy.png|26x26px|link=Candies]] X50 <sub>(100%)</sub><br>
+[[File:Big Candy Bag.png|26x26px|link=https://swordburst2.fandom.com/wiki/Candy_Bags#Big_Candy_Bag]] X20 <sub>(25%)</sub>
+|-
+|<center>'''Spooky Completion'''</center>
+|Complete 4 Halloween Quests.
+|<br>[[File:Ghastly Ghost Candy.png|26x26px|link=Candies]] X100 <sub>(100%)</sub><br>
+[[File:Dreaded Skull Candy.png|26x26px|link=Candies]] X100 <sub>(100%)</sub><br>
+[[File:Crawling Spider Candy.png|26x26px|link=Candies]] X100 <sub>(100%)</sub><br>
+[[File:Spooky Eye Candy.png|26x26px|link=Candies]] X100 <sub>(100%)</sub><br>
+[[File:Big Candy Bag.png|26x26px|link=https://swordburst2.fandom.com/wiki/Candy_Bags#Big_Candy_Bag]] X5 <sub>(100%)</sub><br>
+[[File:Souls Lament Aura.png|26x26px|link=Souls Lament Aura]] X1 <sub>(15%)</sub><br>
+[[File:Hell's Star Aura.png|26x26px|link=Hell's Star Aura]] X1 <sub>(10%)</sub><br>
+[[File:ShopVelIcon.png|26x26px|link=Vel]] 1,500,000
+|}
+</div>
+</div>
+<div class="mw-collapsible mw-collapsed old-shop"><div class="mw-collapsible-toggle">
+<div class="old-shop-backg">[[File:Eternal_Domain_1.5.png]]</div>
+<div class="old-shop-ov"></div><h2><span class="old-shop-title">Dungeon Quest <span class="old-shop-status">(Click)</span></span></h2></div><div class="mw-collapsible-content">
+{| class="wikitable wave-table wave-hard"
+! style="text-align:center; background-color: #336f1e; color: #fff;" |Title
+! style="text-align:center; background-color: #336f1e; color: #fff;" |Quest
+! style="text-align:center; background-color: #336f1e; color: #fff;" |Rewards
+|-
+|<center>'''Fabled Completion'''</center>
+|Complete Eternal Dungeon 10 times.
+|[[File:Aethierian Nova Aura.png|26x26px|link=Aethierian Nova Aura]] (x2)
+|}
+</div>
+</div>
+
+<div class="mw-collapsible mw-collapsed old-shop"><div class="mw-collapsible-toggle">
+<div class="old-shop-backg">[[File:Villagesmall.png]]</div>
+<div class="old-shop-ov"></div><h2><span class="old-shop-title">Permafrost Purgatory <span class="old-shop-status">(Nightmarish Dailies)</span></span></h2></div><div class="mw-collapsible-content">
+{| class="wikitable wave-table wave-hard"
+! style="text-align:center; background-color: #DE911B; color: #000000;" | Title
+! style="text-align:center; background-color: #DE911B; color: #000000;" | Quest
+! style="text-align:center; background-color: #DE911B; color: #000000;" | Rewards
+|-
+|<center>'''Undead Witch?'''</center>
+|Kill 10 [[Skeletal Mage]]'s.
+|<br>[[File:Nightmarish Ghost Candy.png|26x26px|link=Nightmarish Candies]] X50 <sub>(25%)</sub><br>
+[[File:Nightmarish Skull Candy.png|26x26px|link=Nightmarish Candies]] x50 <sub>(25%)</sub><br>
+[[File:Nightmarish Spider Candy.png|26x26px|link=Nightmarish Candies]] X50 <sub>(25%)</sub><br>
+[[File:Nightmarish Eye Candy.png|26x26px|link=Nightmarish Candies]] X50 <sub>(25%)</sub><br>
+[[File:Nightmarish Candy Bag.png|26x26px|link=https://swordburst2.fandom.com/wiki/Candy_Bags#Big_Candy_Bag]] X3 <sub>(50%)</sub><br>
+|-
+|<center>'''Vanquish The Nightmare'''</center>
+|Kill 5 [[Terror Incarnātus, The Eldritch Unbound]]'s.
+|<br>[[File:Nightmarish Ghost Candy.png|26x26px|link=Nightmarish Candies]] X50 <sub>(25%)</sub><br>
+[[File:Nightmarish Skull Candy.png|26x26px|link=Nightmarish Candies]] x50 <sub>(25%)</sub><br>
+[[File:Nightmarish Spider Candy.png|26x26px|link=Nightmarish Candies]] X50 <sub>(25%)</sub><br>
+[[File:Nightmarish Eye Candy.png|26x26px|link=Nightmarish Candies]] X50 <sub>(25%)</sub><br>
+[[File:Nightmarish Candy Bag.png|26x26px|link=https://swordburst2.fandom.com/wiki/Candy_Bags#Big_Candy_Bag]] X3 <sub>(50%)</sub><br>
+|-
+|<center>'''Nightmarish Treat'''</center>
+|Open 10 [[Nightmare Candy Bag]]'s.
+|<br>[[File:Nightmarish Ghost Candy.png|26x26px|link=Nightmarish Candies]] X50 <sub>(25%)</sub><br>
+[[File:Nightmarish Skull Candy.png|26x26px|link=Nightmarish Candies]] x50 <sub>(25%)</sub><br>
+[[File:Nightmarish Spider Candy.png|26x26px|link=Nightmarish Candies]] X50 <sub>(25%)</sub><br>
+[[File:Nightmarish Eye Candy.png|26x26px|link=Nightmarish Candies]] X50 <sub>(25%)</sub><br>
+[[File:Nightmarish Candy Bag.png|26x26px|link=https://swordburst2.fandom.com/wiki/Candy_Bags#Big_Candy_Bag]] X3 <sub>(50%)</sub><br>
+|-
+|<center>'''Nightmarish Completion'''</center>
+|Complete 3 NBCDaily Quests.
+|<br>[[File:Nightmarish Ghost Candy.png|26x26px|link=Nightmarish Candies]] X100 <sub>(100%)</sub><br>
+[[File:Nightmarish Skull Candy.png|26x26px|link=Nightmarish Candies]] x100 <sub>(100%)</sub><br>
+[[File:Nightmarish Spider Candy.png|26x26px|link=Nightmarish Candies]] X100 <sub>(100%)</sub><br>
+[[File:Nightmarish Eye Candy.png|26x26px|link=Nightmarish Candies]] X100 <sub>(100%)</sub><br>
+[[File:Nightmarish Candy Bag.png|26x26px|link=https://swordburst2.fandom.com/wiki/Candy_Bags#Big_Candy_Bag]] X4 <sub>(100%)</sub><br>
+[[File:Azure Voltage.png|26x26px|link=Azure Voltage Aura]] X1 <sub>(10%)</sub><br>
+[[File:ShopVelIcon.png|26x26px|link=Vel]] {{DamageLvl|base=3750}}
+|}
+</div>
+</div>
+==Trivia==
+*The '''Quests''' were added on '''September 7th, 2024'''.
+
+[[Category:Information]]

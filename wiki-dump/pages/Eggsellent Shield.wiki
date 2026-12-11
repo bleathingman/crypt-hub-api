@@ -1,0 +1,42 @@
+{{Unavailable|type=Ability|desc=This Skill is currently <b>not obtainable</b> in game via normal means of farming.}}
+{{Ability_infobox|image=<gallery>Eggsellent Shield.png | Icon
+Eggsellent Shield Activation.gif | Activation
+Eggsellent Shield Blast Damage.gif | Blast Damage
+Eggsellent Shield blast distance.gif | Maximum Blast Distance
+Eggsellent Shield Atheon Nuke.gif | Blocking Atheon's Nuke
+</gallery>|name={{PAGENAME}}|obtain=[[Egg Hunt (SB2 Event)|Egg Hunt Event]]|effect=Tank 100% Damage of any 3 Hits|cost=*40% start up
+*0% per second|cooldown=30s|type=*Offensive
+*Defensive|damage=400%
+<small>(15,000 minimum)</small>|description=A bit eggy, but it'll keep you safe!
+
+This shield blocks 4 incoming hits. After the egg cracks, it shatters and deals damage to all nearby enemies.
+
+This skill will save the amount of hits you have taken, only going on cooldown once broken! 
+
+THIS WILL SAVE YOU!|duration=Infinite}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a [[Skills|skill]] obtained by completing the [[Egg Hunt (SB2 Event)|Egg Hunt Event]] Index 3 times which consisted in collecting 22 eggs across different floors 1-12.
+
+When activating this skill, 40% of your stamina will be used and it will not regenerate until the shield has been broken or deactivated. It will not go on cooldown until the shield has been broken or manually deactivated.
+
+When using this skill you can tank all damage from any 3 attacks. This includes attacks that would usually one shot any player (e.g. [[Atheon|Atheon's]] Nuke or [[Kloff, Marauder of the Frost|Kloff, Marauder of the Frost's]] Frost Storm). Once the shield breaks, it makes a shield blast which does damage to whoever is near the player at the time of the shield breaking.
+
+The shield blast deals 400% damage of the current wielded weapon, with a minimum damage of 15,000. This blast can critically strike to deal 2x more damage. It can also stack with [[Cursed Enhancement]], to deal an additional 2.5x damage. 
+
+'''As it is a skill, this cannot be traded.'''
+
+== Trivia ==
+
+* This is the fifth event skill added to the game.
+** The first being [[Infinity Slash]] and the second being [[Summon Tree]], however this was later was re-added as a non-event drop at a later time,the third being [[Vampiric Rampage]], and finally the last one being [[Everfrost Strike]]
+*This skill can also block negative effects. [[Everfrost Strike|Everfrost Strike's]] debuff of slowing movement speed and inability to use skills is completely negated. [[Meteor Shot|Meteor Shot's]] damage over time ticks after the initial hit are also ignored.
+*This skill was rebalanced on '''May 22nd, 2025'''. The changes are as follows:
+**Damage went from 300% -> 400%.
+**Amount of hits went from 4 -> 3.
+**Cooldown went from 10s -> 30s.
+*Being near [[Summon Tree]] used to not regenerate your stamina while '''Eggsellent Shield''' was active. This was changed at an '''unknown date'''.
+
+[[Category:Skills]]
+[[Category:Event]]
+[[Category:Drop]]

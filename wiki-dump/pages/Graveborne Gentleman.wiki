@@ -1,0 +1,26 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name=Graveborne Gentleman|type=Armor|rarity=Legendary|level=440|abilities=+40% Health Regeneration
++40% Stamina Regeneration|obtain=[[Skeletal Mage]]|def=Clean: 487,000
+Max: 681,800|image=<gallery>
+Graveborne Gentleman1.png | Icon
+Graveborne Gentleman Front1.png| In-game (Front)
+Graveborne Gentleman Back1.png| In-game (Back)
+</gallery>}}
+
+'''Graveborne Gentleman''' is a {{Legendary}} level 440 armor, dropped by [[Skeletal Mage]] in [[Permafrost Purgatory]].  At base, it provides the player with 487,000 defenses, and when [[Upgrading|upgraded]] to +20, it provides the player with 681,800 defense. In addition, it grants the user +40% health and stamina regeneration buff.
+
+The drop rate for this item is '''0.133334% (1/299).'''
+<br style="clear:both;" />
+
+== Trivia ==
+* This armour was added to the game on '''December 15th, 2025.'''
+*On '''March 8th, 2026''', the drop rate of this item changed from '''0.16667%''' to '''0.33334%'''.
+[[Category:Armor]]
+[[Category:Level 440]]
+[[Category:Legendary]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Regeneration]]
+[[Category:Event Item]]
+[[Category:Event]]

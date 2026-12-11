@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|type = Accessory (Shield)
+|obtain = [[Fire Scorpion]]
+|image = <gallery>
+Golem_Shield.png | Icon
+Golem.png | In-game
+</gallery>
+|rarity = Uncommon
+|def = 750
+|level = 48
+|abilities = *+3% Health Regeneration
+*-2% Stamina Regeneration
+| description = A bronze shield with a nice, metallic finish. It seems to have the shape of some sort of chest plate.
+}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is an <span style="color:#2BAA44">Uncommon</span> level 48 accessory dropped by [[Fire Scorpion]] in the [[Desolate Dunes]]. It has 750 defense and grants the user a +3% health regeneration buff but inflicts a -2% stamina regeneration debuff.
+
+The drop rate of this item is 3%.
+
+== Trivia ==
+* After the 2019 New Year's Update, '''Golem Shield'''<nowiki/>'s health regeneration was incorrectly set to 60% instead of 6%. This bug was been fixed on the 3rd of January.
+* The '''Golem Shield''' used to drop from from [[Sa'jun the Centurian Chieftain|Sa'jun]]<nowiki/> [[Sa'jun the Centurian Chieftain|the Centurian Chieftain]] until it was moved to drop from '''Fire Scorpion''', just like [[Clover Shield]] during '''March 2nd, 2023'''.
+
+[[Category:Accessory]]
+[[Category:Drop Item]]
+[[Category:Shields]]
+[[Category:Uncommon]]
+[[Category:Regeneration]]
+[[Category:F5]]
+[[Category:Desolate Dunes]]
+[[Category:Boss Drop]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Debuff]]
+[[Category:Level 48]]
+[[Category:Items]]

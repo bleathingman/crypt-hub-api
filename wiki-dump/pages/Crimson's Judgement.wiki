@@ -1,0 +1,28 @@
+{{ItemID}}
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item infobox|name=Crimson's Judgement|image=<gallery>
+Crimson's Judgement.png | Icon
+crimsons judgement.png | In-game
+Crimson's Judgement Effect.gif|Effect
+</gallery>|type=Limited FL Greatsword|rarity=Legendary|level=1|dmg=Damage based on level. +145 per level.|crit=20%|obtain=[[Crimson Bundle]]|cost= 2,500 [[File:RobuxIcon.png|15px]]|abilities=*+20% Stamina Regeneration
+*+20% Health Regeneration}}
+
+== Overview ==
+'''Crimson's Judgement''' is a <span style="color:#970DAA">Legendary</span> level 1 Greatsword, that is obtained from the [[Burst Store]] limited [[Crimson Bundle]]. It has a 20% critical chance and has a damage output equal to 145x your level. This weapon can not be [[Upgrading|upgraded]]. In addition, it grants the user a 20% stamina regeneration buff and a 20% health regeneration buff.
+
+==Trivia==
+* This sword is the original cosmetic weapon of [https://fabled-legacy-roblox.fandom.com/wiki/Cosmetics#Judgement_Pack Fabled Legacy].
+
+[[Category:Greatsword]]
+[[Category:Legendary]]
+[[Category:Event Item]]
+[[Category:Weapons]]
+[[Category:Event]]
+[[Category:Greatsword]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Level 1]]
+[[Category:Items]]
+[[Category:2HSword]]
+[[Category:Damage Scaling]]
+[[Category:Burst Store]]

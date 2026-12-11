@@ -1,0 +1,32 @@
+{{NoItem}}{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+|type = Skin
+|obtain = [[Terror Incarnātus, The Eldritch Unbound]]
+|rarity = Legendary
+|level = 0
+|image = <gallery>
+Fuscia Malice Aura.png | Icon
+Fuscia Malice ING.png | In-game
+Fuscia Malice GIF.gif | In-game GIF
+</gallery>
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 0 aura obtained from [[Terror Incarnātus, The Eldritch Unbound]].
+
+The drop rate of this item is 0.8% (1/125).
+
+== Trivia ==
+*[https://www.roblox.com/users/24059009/profile nam1chu] made the icon of this aura.
+*On '''March 8th, 2026''', the drop rate of this item changed from '''0.4%''' to '''0.8%'''.
+
+
+[[Category:Accessory]]
+[[Category:Legendary]]
+[[Category:Level 1]]
+[[Category:Aura]]
+[[Category:Event]]
+[[Category:Sleepy Hollow]]
+[[Category:Items]]
+[[Category:Event Item]]
+[[Category:Event Aura]]

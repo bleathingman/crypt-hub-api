@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+| image = <gallery>
+Aurum Claw Icon.png | Icon
+yesphaseroomimhungry.png | In-game (Current Animation)
+Aurum Claw in-game.png | In-game (Old Animation)
+</gallery>
+| type = Scythe
+| rarity = Uncommon
+| level = 48
+| crit = 18%
+| dmg = Clean: 389
+Max: 544
+| obtain = [[Desert Vulture]]
+| description = 
+|cost=None}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is an <span style="color:#2BAA44">Uncommon</span> level 48 scythe, dropped from [[Desert Vulture]] in [[Desolate Dunes]]. It has an 18% critical chance and deals 389 damage. When [[Upgrading|upgraded]] to +10, it does 544 damage.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+
+[[Category:Weapons]]
+[[Category:Uncommon]]
+[[Category:F5]]
+[[Category:Desolate Dunes]]
+[[Category:Drop Item]]
+[[Category:Scythe]]
+[[Category:Level 48]]
+[[Category:2HSword]]

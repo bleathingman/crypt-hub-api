@@ -1,0 +1,30 @@
+{{ItemID}}
+
+{{Item infobox
+|type = Rapier
+|obtain = [[Girdled Lizard]]
+|level = 46
+|rarity = Uncommon
+|crit = 11%
+|dmg = Clean: 362
+Max: 506
+|image = <gallery>
+Sandstone Rapier.png | Icon
+File:SandstoneInGame.png | In-game
+</gallery>
+|description = A simple rapier made from brown and cream sandstone. Its guard is dome-shaped and its pommel has a simple, brown gem embedded in it.}}
+
+== Overview ==
+'''Sandstone Rapier''' is an <span style="color:#2BAA44">Uncommon</span> level 46 rapier, dropped by [[Girdled Lizard|Girdled Lizards]] in [[Desolate Dunes]]. It has a 11% critical chance and deals 362 damage. When [[Upgrading|upgraded]] to +10, it does 506 damage.
+
+The drop rate for this item is 2%.
+== Trivia ==
+* '''Sandstone Rapier '''has an extremely similar hilt to [[Heremus]].
+
+[[Category:Rapier]]
+[[Category:Weapons]]
+[[Category:Level 46]]
+[[Category:F5]]
+[[Category:Uncommon]]
+[[Category:Drop Item]]
+[[Category:Desolate Dunes]]

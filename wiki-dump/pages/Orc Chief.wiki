@@ -1,0 +1,32 @@
+{{Unavailable
+|type= mob
+|desc=The [[w:c:Roblox:Roblox Heroes (2018)|Roblox Heroes event]] is over.
+}}
+
+{{Mob_infobox
+|name = Orc Chief
+|image = Orc Chief.png
+|type = Event Mini-boss
+|found = [[Goblin Hideout]]
+|hp = 140 Hits
+|dmg = 4% HP
+|vel = 50-150
+|respawn time = 180s
+|description = An orc armed with a stone mace and adorned with wooden armour reinforced with strips of metal. It has a nose-ring, two horns, two tusks and large, red eyes.}}
+== Overview ==
+The '''Orc Chief''' was a mini-boss that could be found in the [[Goblin Hideout]], part of the ROBLOX Heroes Event.
+
+This mob did not give any drops other than vel.
+==Trivia==
+*This seems to be an elite version of the [[Orc]] from the [[Destroyed Arcadia]] location of the same event.
+**Ironically, this enemy did less damage than the regular '''Orc'''.
+[[Category:Mobs]]
+[[Category:Unavailable]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Goblin Hideout]]
+[[Category:Event]]
+[[Category:Event Mini-Boss]]
+[[Category:Mini-Boss]]
+[[Category:Mob]]
+[[Category:Event Mob]]

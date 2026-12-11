@@ -1,0 +1,49 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Rendering Spirit.png | Icon
+Rendering Spirit ingame.png | In-game
+Spirit Render.png | Fan Art
+</gallery>
+| type = Katana
+| level = 225
+| rarity = Legendary
+| crit = 15%
+| dmg = Clean: 4,569
+Max: 9,138
+| obtain = <s>[[Magnor, the Necromancer]]</s>
+| abilities =
+* 9% Health Regeneration
+* 9% Stamina Regeneration
+| description =}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 225 katana, dropped from [[Magnor, the Necromancer]]. It has a 15% critical chance and does 4,569 damage. When [[Upgrading|upgraded]] to +20, it does 9,138 damage. In addition, it grants the user a +9% health regeneration buff and +9% stamina regeneration buff.
+
+The drop rate for this item is 0.25%
+
+== Trivia ==
+
+* This sword matches the glowing purple theme of the area containing [[Magnor, the Necromancer]], the miniboss that drops it.
+* '''Rendering Spirit''' is likely related to [[Devouring Spirit]] and [[Vengeful Spirit]], as they have similar blades and handle, and they have the word "Spirit" in their name.
+*While it is tied for the 2nd most powerful katana in the game, <s>it is still used in the making of [[Brimlash]].</s>
+**This weapon was temporarily tied for the most powerful katana in the game again as [[Brimlash]] has had its upgrade scaling broken.
+*** ''This has since been fixed.''
+*** This sword has been buffed in version 182
+
+[[Category:Legendary]]
+[[Category:Mini-Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Katana]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Spooky Hollow]]
+[[Category:Health]]
+[[Category:Level 225]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Items]]

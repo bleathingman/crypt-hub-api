@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item infobox
+|name=Lagspike
+|image=<gallery>
+Lagspike.png | Icon
+Снимок экрана 2026-10-14 175829.png | In-game
+Png Special Wave Chest.png | Reward Chest
+</gallery>
+|type=Greatsword
+|rarity=Legendary
+|level=225
+|dmg=Clean: 4,569
+Max: 9,138
+|crit=21%
+|obtain=[[The Between#Reward Chest|Reward Chest]]
+|abilities=+10% Health Regeneration
++10% Stamina Regeneration
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Legendary}} level 225 Greatsword, dropped by [[The Between#Reward Chest|Reward Chest]] in [[The Between]]. It has a 21% critical chance and does 4,569 damage. When [[Upgrading|upgraded]] to +20, it does 9,138 damage. In addition, it grants the user a +10% health regeneration buff and a +10% stamina regeneration buff.
+This can be found in the special wave that has the PNG mobs.
+
+The drop rate for this item is '''5%''' on Normal, Hard, and Elite.
+
+== Trivia ==
+This item was added on '''October 13, 2026.'''
+
+[[Category:Legendary]]
+[[Category:Greatsword]]
+[[Category:Level 225]]
+[[Category:Drop Item]]
+[[Category:Drop]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Items]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

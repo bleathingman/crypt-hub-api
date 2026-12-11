@@ -1,0 +1,63 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:FrostChest.png|centre|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+|+
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Flake Flurry
+| icon = Flake Flurry.png
+| image1 = Flake Flurry1.png
+| image2 = Flake Flurry GIF1.gif
+}}
+|-
+{{Aura Gallery
+| title = Flash Freeze
+| icon = Flash Freeze.png
+| image1 = Flash Freeze1.png
+| image2 = Flash Freze GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Golden Glint
+| icon = Golden Glint.png
+| image1 = Golden Glint1.png
+| image2 = Golden Glint GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Party Explosion
+| icon = Party Explosion.png
+| image1 = Party Explosion1.png
+| image2 = Party Explosion GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Candied Aurora
+| icon = Candied Aurora.png
+| image1 = Candied Aurora1.png
+| image2 = Candied Aurora GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Peppermint Swirl
+| icon = Peppermint Swirl.png
+| image1 = Peppermint Swirl1.png
+| image2 = Peppermint Swirl GIF.gif
+}}
+|}
+
+[[Category:Chest]]
+[[Category:Aura]]
+[[Category:Burst Store]]
+[[Category:Common]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Legendary]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Accessories]]
+[[Category:Items]]

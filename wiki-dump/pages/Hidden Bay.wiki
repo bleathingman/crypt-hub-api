@@ -1,0 +1,11 @@
+{{Location_infobox|theme = F10|name = Hidden Bay|image = Hidden Bay.png|floor = [[Transylvania|F10]]|type = Secret Area}}
+==Overview==
+The '''Hidden Bay '''is an area in [[Transylvania]], found at the end of the [[Mysterious Tunnel]].<br>
+It currently serves little purpose other than for exploration.
+
+== Trivia ==
+* This is the third beach in the game, after the one in the [[Virhst Woodlands]] and [[Paradise Cove]].
+
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Locations]]

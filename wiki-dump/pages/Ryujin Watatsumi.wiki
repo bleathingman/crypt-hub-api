@@ -1,0 +1,27 @@
+{{Contributor item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Ryujin Watatsumi.png | Icon
+Ryujin Watatsumi in-game.png | In-game
+Ryujin Watatsumi Concept Art.png | Concept Art
+</gallery>
+|cost=Untradable
+|type=Jelo Custom <small>(Spear)</small>
+|rarity=Tribute
+|level=1
+|dmg=200,000
+|crit=63%
+|abilities=+17% Health Regeneration
+}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 1 Spear. This weapon cannot be dropped as it is a [[Contributors Weapons|Contributor Weapon]] made for '''Jelo'''. It has a 63% critical chance and does 200,000 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +17% health regeneration buff.
+
+This weapon was created for '''Jeloflyy''' 's contributions to '''Swordburst''' 2 game.
+<br style="clear:both;" />
+
+==Trivia==
+*This spear was created by Yato.
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/Tetsuya_Nomura Tetsuya Nomura]|source=[https://terrabattle2.fandom.com/wiki/Trishula Original Design]|desc=The original weapon is called Trishula, and its design and artwork were created by Tetsuya Nomura for Terra Battle 2, developed by Mistwalker Studio.|img=[[File:Original design 28.png|200x140px|right]]}}
+[[Category:Weapons]]

@@ -1,0 +1,74 @@
+{{ItemID}}
+{{Item infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Corrupted Omen.png|Icon
+Corrupted Omen in-game.png|In-game
+Corrupted Omen gif.gif | In-game effect
+</gallery>
+|type=Longsword
+|level=350
+|rarity=Burst
+|crit=39%
+|dmg=Clean: 80%
+Max: 100%
+|obtain=[[Wave Defense Forge]]
+|abilities=* 52% Health Regeneration
+* 52% Stamina Regeneration
+|cost=Untradable
+|description=}}
+== Overview ==
+'''Corrupted Omen''' is a Burst level 350 longsword, from the [[Wave Defense Forge]]. It has a 39% critical chance. '''{{PAGENAME}}''' '''has no fixed damage.''' It copies the strongest '''upgradeable''' weapon in your inventory.
+
+It always uses that weapon's '''clean (base) damage'''. Upgrading that weapon does '''nothing'''. Only upgrading '''{{PAGENAME}}''' raises the damage.
+
+''Example'' with [[Sea Splitter]] '''(55,000 base damage)''':
+{| class="article-table"
+! {{PAGENAME}} !! Damage
+|-
+| Clean (+0) || '''44,000'''
+|-
+| +20 || '''88,000'''
+|-
+| +25 || '''110,000'''
+|}
+Your Sea Splitter can be +0 or +20, the numbers stay the same.
+
+'''Note:''' weapons that are stronger than Sea Splitter but can't be upgraded or don't have base damage (e.g. [[Yato's Calamity]], [[Angel's Grace]]) are ignored.
+
+In addition, it grants the user a +52% health and stamina regeneration buff.
+
+To craft, it requires 12 Million [[Vel]] as well as the following items:
+
+* 1 [[Omen]] {{ItemIcon|Omen}}
+* 1 [[Corrupted Flame]] {{ItemIcon|Corrupted Flame}}
+* 3 [[Elite Shard]] {{ItemIcon|Elite Shard}}
+* 1 [[Refined Remnant]] {{ItemIcon|Refined Remnant}}
+* 1 [[Ancient Data Chip]] {{ItemIcon|Ancient Data Chip}}
+* 1 [[Experimental Ore]] {{ItemIcon|Experimental Ore}}
+* 1 [[Infernal Ore]] {{ItemIcon|Infernal Ore}}
+* 2 [[Nuclear Ore]] {{ItemIcon|Nuclear Ore}}
+* 2 [[Radiated Ore]] {{ItemIcon|Radiated Ore}}
+* 10 [[Rare Shard]] {{ItemIcon|Rare Shard}}
+* 20 [[Normal Shard]] {{ItemIcon|Normal Shard}}
+
+== Trivia ==
+
+* Corrupted Omen '''ignore non upgradable or scaled item'''.
+* This weapon was added to the game on '''October 13th, 2026'''.
+
+[[Category:Level 350]]
+[[Category:Longsword]]
+[[Category:Burst]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Wave Defense Forge]]
+[[Category:Item]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Untradable]]
+[[Category:The Between]]
+[[Category:Wave Defense]]

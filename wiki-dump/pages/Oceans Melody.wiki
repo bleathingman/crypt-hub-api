@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Oceans Melody.png | Icon
+Oceans Melody Front.png | In-Game (Front)
+Oceans Melody Back.png | In-Game (Back)
+Oceans Melody Pity Flametail_Knight.png | Pity
+</gallery>
+|type = Greatsword (Axe)
+|rarity = Tribute
+|level = 445
+|dmg = Clean: 40,000
+Max: 80,000
+|crit = 40%
+|obtain = [[Kraken]]
+|description =
+|name={{PAGENAME}}
+|abilities=*35% Health regeneration
+*35% Stamina regeneration
+|cost=}}
+== Overview ==
+'''Oceans Melody''' is a level 445 {{Tribute}} greatsword dropped by [[Kraken]] in [[Atlantis]]. It has a 40% critical chance and does 40,000 damage. When upgraded to +20, it does 80,000 damage. In addition, it grants the user a +35% health and stamina regeneration buff.
+
+The drop rate for this weapon is '''0.01% (1/10,000)''', however, it is guaranteed to drop after '''650''' kills due to a unique pity system.
+
+== Trivia ==
+* This weapon was added to the game on '''October 20th, 2025.'''
+* Oceans Melody was made tradeable on '''January 27th, 2026.'''
+
+[[Category:Level 450]]
+[[Category:Greatsword]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]
+[[Category:Tributes]]
+[[Category:Pity]]
+[[Category:Weapons]]

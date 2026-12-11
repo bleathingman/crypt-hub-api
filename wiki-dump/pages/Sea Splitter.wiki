@@ -1,0 +1,50 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Sea Splitter.png | Icon
+Sea Splitter ING.png | In-Game
+Sea Splitter GIF.gif | Effects
+SeaSplitter.png | In-Game (Old)
+Sea Splitter Pity HinanawiEndearment.png | Pity
+</gallery>
+|type = Heart of Atlantis Tribute Spear <small>(Spear)</small>
+|rarity = Tribute
+|level = 450
+|dmg = Clean: 55,000
+Max: 110,000
+|crit = 45%
+|obtain = [[Aeganatos, The Sunken Sovereign]]
+|description =
+|name={{PAGENAME}}
+|abilities=*60% Health regeneration
+*60% Stamina regeneration
+|cost=}}
+==Overview==
+'''{{PAGENAME}}''' is a level 450 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Spear, dropped by [[Aeganatos, The Sunken Sovereign]] in [[Atlantis]]. It has a 45% critical chance and deals 55,000 damage. When [[Upgrading|upgraded]] to +20, it deals 110,000 damage. In addition, it grants the user a +60% stamina regeneration buff and a +60% health regeneration buff.
+
+The drop rate of this item is '''0.002% (1/50,000)''', however, it is guaranteed to drop after '''3,000''' kills due to a unique pity system.
+
+==Trivia== 
+*This weapon was added to the game on '''October 20th, 2025'''.
+*It is the second strongest weapon as of '''October 20th, 2025''' that is obtainable by all players <small>(Beaten by [[Angel's Grace]] for first)</small>. It beats the third best; [[Ancient Godpiercer]], by an average of ~16,600 damage per hit.
+**It used to be the third strongest upon release when its damage considerably lower than '''Ancient Godpiercer'''. It also used to do just ~5,000 more damage on average compared to '''Ancient Godpiercer''', before it was nerfed on '''October 25th, 2025'''. 
+*This weapon's damage was 48,500 upon release <small>(97,000 when maxed out at +20)</small>, but was then buffed to 54,000 a few hours later.
+*On '''October 25th, 2025''', this weapon was given a pity of 3,000. Its base damage was also buffed by 1,000.
+*'''Sea Splitter''' was untradeable on release.
+**It was made tradeable on '''January 27th, 2026.'''
+*This weapon is the strongest upgradeable weapon as of '''October 13th, 2026'''.
+[[Category:Atlantis]]
+[[Category:Drop Item]]
+[[Category:Tributes]]
+[[Category:Spear]]
+[[Category:Weapons]]
+[[Category:Level 450]]
+[[Category:Tribute]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]
+[[Category:Boss Drop]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]
+[[Category:Pity]]

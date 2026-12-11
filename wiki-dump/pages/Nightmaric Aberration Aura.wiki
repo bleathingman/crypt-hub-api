@@ -1,0 +1,19 @@
+{{NoItem}}
+{{Item infobox
+|name = {{PAGENAME}}
+|type = Skin
+|obtain = [[Atheon]]
+|rarity = Legendary
+|level = 0
+|image = <gallery>
+Nightmaric Aberration Aura.png | Icon
+Nightmaric Aberration Ingame.png | In-game
+MedalTVRoblox20260610031032536-trim-1781050297708-ezgif.com-video-to-gif-converter.gif | In-game (GIF)
+</gallery>
+}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 0 aura obtained from [[Atheon]].
+
+The drop rate for this item is '''0.1%'''.
+== Trivia ==

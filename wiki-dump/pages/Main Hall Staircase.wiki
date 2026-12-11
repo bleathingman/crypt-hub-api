@@ -1,0 +1,16 @@
+
+{{unavailable|type=location|desc=It has been removed from the game.}}
+
+{{Location_infobox|image = MainStaircase.png|type = Boss Staircase|floor = [[Transylvania|F10]]}}
+
+== Overview ==
+The '''Main Hall Staircase''' is an area located in [[Transylvania]] that leads to the [[Lair of Torment]], the boss room, containing [[Grim the Overseer]] and [[Undead Servant]]s.
+
+==Trivia==
+*This area was removed.
+
+[[Category:Dungeon]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Locations]]
+[[Category:Eve Citadel]]

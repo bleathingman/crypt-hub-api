@@ -1,0 +1,97 @@
+{{unavailable|type=location|desc=The [[Snowflake Gorge (SB2 Event)|Snowflake Gorge]] is over.}}
+{{DISPLAYTITLE:Snowflake Gorge}}
+{{Location_infobox
+|name = Snowflake Gorge
+|type = Event
+|image = [[File:Snowflake.png|thumb|415x415px]]
+|floor=Was accessible in [[Arcadia|Floor 1]]
+|level=1+
+|theme=WinterEvent
+|inhabitants = *[[Evergreen Sentinel]]
+*[[Crystalite]]
+*[[Gemulite]]
+*[[Icy Imp]]
+*[[File:BossIcon.png|20px]] [[Wintula the Punisher]]
+|description=N/A}}
+
+== Overview ==
+The '''Snowflake Gorge''' was a limited-time exclusive Swordburst 2 event map originally constructed by '''EpicFishBowl'''. accessible by touching the icy teleport tunnel at [[Arcadia]].
+
+This event was released on '''December 30th, 2020''', and ended on '''February 6th, 2021'''.
+
+==Trivia==
+*'''Snowflake Gorge''' was the first winter event on '''Swordburst 2''' implemented by the '''SB2 development team'''.
+*Unlike the [[Destroyed Arcadia]] and [[Catacombs (Powers Event)|Catacombs]] Roblox events, this event was hosted by the [https://swordburst2.fandom.com/wiki/Developers/Contributors development team] of '''Swordburst 2'''.
+* All mobs within this floor base their damage inflicted on players by a set % of that player's HP. regardless of armour quality, all players will receive the same amount of damage. The health of all the mobs are determined by a set number of hits, rather than numerical or direct damage points.
+
+* Since level and item power is irrelevant to killing mobs on this floor, it is recommended for players to equip themselves with items that increase their health regeneration.
+
+==Drops==
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #18abc2" | Enemy
+! style="text-align:center; background-color: #18abc2" | Respawn Time
+! style="text-align:center; background-color: #18abc2" | Health
+! style="text-align:center; background-color: #18abc2" | Exp
+! style="text-align:center; background-color: #18abc2" | Damage
+! class="unsortable" style="text-align:center; background-color: #18abc2" | Vel
+! class="unsortable" style="text-align:center; background-color: #18abc2" | Drops
+|-
+|[[Evergreen Sentinel]]
+|25s
+|35 Hits
+|70
+|4%
+|10 - 100
+| {{ItemIcon|Icebreaker}} {{ItemIcon|Upgrade Protection Scroll}} {{ItemIcon|Summon Tree}}
+|-
+|[[Crystalite]]
+|25s
+|18 Hits
+|60
+|3%
+|10 - 40
+| {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Gemulite]]
+|25s
+|25 Hits
+|60
+|3%
+|10 - 40
+| {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Icy Imp]]
+|30s
+|30 Hits
+|80
+|4%
+|10 - 45
+| {{ItemIcon|Crystalline}}
+|}
+
+===Boss===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #18abc2" | Enemy
+! style="text-align:center; background-color: #18abc2" | Respawn Time
+! style="text-align:center; background-color: #18abc2" | Health
+! style="text-align:center; background-color: #18abc2" | Exp
+! style="text-align:center; background-color: #18abc2" | Damage
+! class="unsortable" style="text-align:center; background-color: #18abc2" | Vel
+! class="unsortable" style="text-align:center; background-color: #18abc2" | Drops
+|-
+|[[File:BossIcon.png|20px]] [[Wintula the Punisher|'''Wintula the Punisher''']]
+|35s
+|500 Hits
+|250
+|6%
+|17 - 451
+| {{ItemIcon|Permafrost}} {{ItemIcon|Peppermint Slasher}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+[[Category:Event]]
+[[Category:Unavailable]]
+[[Category:F1]]
+[[Category:Arcadia]]
+[[Category:Snowflake Gorge]]
+[[Category:Locations]]

@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name=Petaled Spiral
+|type=Limited HI Spear <small></small>
+|rarity=Tribute
+|level=420
+|dmg=Clean: 35,000
+Maxed: 70,000
+|crit=30%
+|obtain=[[Helmfirth Exclusive Shop]]
+|abilities=+60% Stamina Regeneration
++60% Health Regeneration
+|image=<gallery>
+Petaled Spiral.png | Icon
+Petaled SpiralING.png | In-game
+Petaled Spiral Effect.gif | Effect
+</gallery>
+|cost=[[File:ShopVelIcon.png|20px]] 400,000,000}}
+== Overview ==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 420 Spear, purchasable for 400,000,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a 30% critical chance and does 35,000 damage. When [[Upgrading|upgraded]] to +20, it does 70,000 damage. In addition, it grants the user a +60% health regeneration buff and +60% stamina regeneration buff.
+<br style="clear:both;" />
+
+== Trivia ==
+* This spear is based on Abyss Flower: Liminal Spiral from Honkai Impact 3rd.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Spear]]
+[[Category:Level 400]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

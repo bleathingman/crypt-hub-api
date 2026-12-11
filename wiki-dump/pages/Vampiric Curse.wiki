@@ -1,0 +1,49 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Vampiric Curse.png | Icon
+Vampiric.png | In-game
+</gallery>
+| type = Rapier
+| level = 225
+| rarity = Legendary
+| crit = 11%
+| dmg = Clean: 4,569
+Max: 9,138
+| obtain = <s>[[Headless Horseman]]</s>
+| abilities =
+*  9% Health Regeneration
+*  9% Stamina Regeneration
+| description =}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 225 rapier, dropped from the [[Headless Horseman]]. It has an 11% critical chance and does 4,569 damage. When [[Upgrading|upgraded]] to +20, it does 9,138 damage. In addition, it grants the user a +9% health and stamina regeneration buff.
+
+The drop rate for this item is 0.25%
+<br style="clear:both;" />
+
+== Trivia ==
+
+* The guard resembles bat wings, adding to its vampire theme.
+* Although '''Vampiric Curse''' model was leaked 3 years ago, It only officially has been used in the [[Spooky Hollow (SB2 Event)|Spooky Hollow]].
+* This is the fifth longest rapier, after [[Endless Light]] and [[Rosepoint]].
+*Red dots at the guard of this sword may portray eyes or vampire bite marks.
+*Despite being severely nerfed, this weapon can still find ''redemption'' and <s>greater purpose in the crafting of [[Redemption]]</s>, being represented as the bat wing guard in said item.
+**As of '''November 25th, 2022''', This weapon has been unnerfed, and temporarily made stronger than [[Redemption]] again due to an issue with Upgrade scaling for Burst items.
+***''This has since been fixed.''
+***This sword has been buffed in '''Version 182'''. 
+
+[[Category:Legendary]]
+[[Category:Rapier]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Spooky Hollow]]
+[[Category:Boss Drop]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Level 225]]

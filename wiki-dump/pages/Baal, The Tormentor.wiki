@@ -1,0 +1,50 @@
+{{Mob infobox
+|image = Baal.png
+|found = *[[Transylvania]]
+*[[Baal's Chamber]]
+|hp = 550,000
+|respawn time = 45s
+|vel = 300 - 1,500
+|exp = 1,087
+|drops =
+* [[Dark Purifier]] [[File:Dark Purifier.png|20x20px]]
+* [[Misery's End]] [[File:Misery's End.png|20x20px]]
+* [[Tormenter]] [[File:Tormenter.png|20x20px]]
+* [[Kusanagi]] [[File:Kusanagi.png|20x20px]]
+* [[Crown of Thorns]] [[File:Crown of Thorns.png|20x20px]]
+* [[Nightshade]] [[File:Nightshade.png|20x20px]]
+* [[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|name=Baal, The Tormentor
+|dmg=2,250|type=Mini-boss|description=A towering demon that resembles a stereotypical vampire with its giant, spiked cloak. Two red glowing hands float next to it. While continuously tormented itself, it takes great pleasure in inflicting unimaginable pain, suffering, and sometimes death upon those weaker than itself.}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is the mini-boss of [[Transylvania]]. They are located within [[Baal's Chamber]], an arena which can be found by turning right immediately after the rope bridge and going down the slope next to the waterfall, then turning left and going through the set of doors.
+
+On defeat, they have a 0.125% chance to drop [[Dark Purifier]], [[Misery's End]], [[Tormenter]] or [[Kusanagi]], a 0.25% chance to drop [[Nightshade]], a 1.5% chance to drop [[Crown of Thorns]], and a 2.5% chance to drop [[Legendary Upgrade Crystal]].
+
+== Strategy==
+While other players attack the boss head-on, one can stand back and attack the Baal's hands as they are a part of their hitbox. If players are far enough, they may successfully attack it while not getting hit.
+
+'''Baal''' deals heavy damage and hits fairly quickly, so fighting them head-on is dangerous unless alongside plenty of other people.
+
+This mini-boss can be defeated extremely easily by using other players or the [[Shady Villager|Shady Villagers]] that are within the chamber to boost up and onto '''Baal'''<nowiki/>'s head by jumping on top and then off of them. This means that '''Baal''' cannot attack you. The only risk is falling off again, whether it be by '''Shady Villagers''' stacking or other players jumping up and pushing you off.
+
+==Trivia== 
+*Baal<nowiki/>'s Name used to be just Baal, but was changed to Baal, The Tormentor.
+*'''Baal'''<nowiki/>'s appearance is much like that of Count Dracula, due to the trench coat and its intimidating mantle.
+**This was 4 years ago before [[Count Dracula, Vlad Tepes]] was officially released as a mini-boss.
+*This boss has a tendency to fling players out of the map and kill them, much like [[Formaug the Jungle Giant]].
+*This mini-boss was likely named after Ba'al (or Bael), a demon in Christianity or potentially Baal-zebub, a demon in several Abrahamic religions 
+**Although there are many religious figures that contain 'Baal', these are the most likely sources for '''Baal'''<nowiki/>'s name as they are specifically demons, fitting in with the theme of this miniboss and '''Transylvania''' as a whole.
+*This is the first mob in the game to have 10 health bars.
+*Prior to the dungeon update in [[Hypersiddia]], the '''Baal, the Tormentor''' was tied with the [[Gargoyle Reaper]] for damage as they both dealt the most damage out of all mobs in the game. They have since been surpassed by enemies such as the [[???????]] and [[Duality Reaper]].
+*As of '''Version 179''', this miniboss received a damage cap limited to 49,500 damage per hit.
+* Prior to the '''Upgrade Protection Scroll''' being added to their drop table, this was the first mini-boss to exclusively drop legendary items.
+*During '''November 25th, 2023''', this boss has received an xp buff and '''Legendary Upgrade Crystal''' in it's drop table.
+*'''Nightshade''' was added to '''Baal, The Tormentor's''' drop pool on '''July 7th, 2025'''.
+
+[[Category:Mobs]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Mini-Boss]]
+[[Category:Baal's Chamber]]

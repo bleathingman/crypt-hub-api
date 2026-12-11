@@ -1,0 +1,54 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Negative Suit.png | Icon
+NegativeSuit.PNG | In-game (Front)
+NegativeSuitBack.PNG | In-game (Back)
+</gallery>
+| type = Armor
+| level = 250
+| rarity = Burst
+| def = Clean: 94,282
+Max: 131,994
+| obtain = [[Crystal Forge]]
+| abilities =
+* 9% Health Regeneration
+* 9% Stamina Regeneration
+| cost = Untradable
+| description =Extremely powerful, achromatic plates of an unknown metal, created with several powerful sets of armor.}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a level 250 <span style="color:#340001">Burst</span> armor, crafted in the [[Crystal Forge]]. At base, it has a defense of 94,282. When [[Upgrading|upgraded]] to +25, it provides the player 131,994 defense. In addition, it grants the user a 9% health and stamina regeneration buff.
+
+To craft, it requires 2 Million [[Vel]] as well as the following non-upgraded items:
+*One [[Upgrade Crystal|Burst Upgrade Crystal]]. {{ItemIcon|Burst Upgrade Crystal}}
+*One [[Cultist Robes of Light]]. {{ItemIcon|Cultist Robes of Light}}
+*One [[Cultist Robes of Evil]]. {{ItemIcon|Cultist Robes of Evil}}
+*One [[Retrograde Platemail]]. {{itemIcon|Retrograde Cloak}}
+
+== Trivia ==
+* On November 25th, 2022, This armor was buffed. Its base defense was increased to 36,620.
+** Shortly after, on November 28th, '''Negative Suit'''<nowiki/>'s health regeneration was buffed from 15% to 18% and it was given a +18% stamina regeneration buff.
+** Later, its base defense was buffed further from 94,282, however, its regeneration buffs were halves down to +9% in both.
+*The name of this armor references its design, being similar to negative film in real life.
+**Alternatively, this armor design could be a nod to "Conflict Matter" which is a color scheme that dual Black & White designs refer to.
+*This armor, along with the other [[:Category:Crafting|craftable]] items received a buff in v174 that increased its Health Regeneration, and additionally added Stamina Regeneration to the armor.
+*Like several other Lvl 250 <span style="color:#340001">Bursts</span>, the design of '''Negative Suit''' is a combination of the items used in its [[:Category:Crafting|crafting]]. 
+**[[Retrograde Platemail]] makes up the vast majority of the design, representing all but the left arm.
+**The left arm is a full sleeve similar to the [[Cultist Robes of Evil]] and [[Cultist Robes of Light|Light]]. Additionally, the cultist robes lend their color schemes to '''Negative Suit'''.
+**[[Midnight Kin]] does not seem to have any impact on '''Negative Suit'''<nowiki/>'s appearance. Fittingly, it was later removed from its crafting recipe.
+*Upon the release of [[Sector-235|Floor 12]], [[Solem Mantle]] and [[Dystopian Guardian]] were both stronger than '''Negative Suit''' despite them both being <span style="color:#117CAE">Rare</span> and having either a lower or equal level to it.
+**This was corrected on '''August 12th, 2023'''. Ironically, this caused even more issues with other armours in '''F12''' until they were corrected shortly afterwards.
+*Crafting this armor is seen as redundant due to the release of [[Vampirique]], an armor with the same lvl.
+[[Category:Burst]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Crystal Forge]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Armor]]
+[[Category:Level 250]]
+[[Category:Untradable]]

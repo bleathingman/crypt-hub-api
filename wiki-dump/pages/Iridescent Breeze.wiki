@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = Iridescent Breeze
+|type = Limited Rapier
+|rarity = Legendary
+|dmg = Clean: 1,350
+Max: 2,700
+|abilities = 
++5% Stamina Regeneration
++5% Health Regeneration
+|obtain = [[Egg Mimic]]
+|level = 100
+|image=<gallery>
+Iridescent Breeze.png | Icon
+IridescentBreeze.png | In-Game
+</gallery>|crit=11%
+|description=|cost=No price found}}
+==Overview==
+'''Iridescent Breeze''' is a Limited, <span style="color:#970DAA">Legendary</span> level 100 [[Item Database|Rapier]], dropped by '''[[Egg Mimic]]''' in the [[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]. It has a 11% critical chance and deals 1,350 damage. When upgraded to +20, it does 2,700 damage. In addition, it grants its wielder a +5% stamina regeneration buff, and a +5% health regeneration buff.
+
+The drop rate for this item is 2%.
+
+==Trivia==
+
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Rapier]]
+[[Category:Weapons]]
+[[Category:Egg Realm 2025]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 100]]
+[[Category:Mini-Boss Drop]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Items]]
+[[Category:Egg Realm]]

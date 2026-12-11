@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Blossem TwinBlade.png | Icon
+Blossom TwinBlade.jpeg | In-game
+</gallery>
+|type=Limited Merchant (Limited Spear)
+|rarity=Rare
+|level=40
+|dmg=Clean: 425
+Max: 680|crit=27%|abilities=*+11% Health Regeneration
+*+11% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 1,250,000
+|obtain=*[[Arcadia Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 40 Spear, purchasable for 1,250,000 Vel from the [[Arcadia Exclusive Shop]] in [[Arcadia]]. It has a 27% critical chance and does 425 damage. When [[Upgrading|upgraded]] to +15, it does 680 damage. In addition, it grants the user a +11% health regeneration buff and +11% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''July 21st, 2024'''.
+
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Rare]]
+[[Category:Spear]]
+[[Category:Level 40]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

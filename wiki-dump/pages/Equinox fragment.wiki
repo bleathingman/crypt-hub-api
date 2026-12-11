@@ -1,0 +1,38 @@
+{{Contributor item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Equinox.png | Icon
+EquinoxInGame.png | In-game
+</gallery>
+|cost=Untradable
+|type=The Opposing Flame <small>(Longsword)</small>
+|rarity=Tribute
+|level=1
+|dmg=70,000
+|crit=36%
+|abilities=+3% Health Regeneration
++9% Stamina Regeneration
+}}
+==Overview==
+<b>{{PAGENAME}}</b> is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 1 Longsword. This weapon can not be dropped as it is a [[Contributors Weapons|Contributor Weapon]] made for [https://www.roblox.com/users/58958322/profile JoyOrigin]. It has a 36% critical chance and does 70,000 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +3% health regeneration buff and +9% stamina regeneration buff.regeneration buff.
+
+This weapon was created for [https://www.roblox.com/users/58958322/profile JoyOrigin]'s contributions to the Swordburst 2 game.
+
+==Trivia==
+*This weapon comes from the emobdiment of a physical fragment with the event in which the sun crosses the celestial equator, causing darkness and light to be of equal strength and influence.
+*This weapon had its critical chance buffed from 24% to 36%. There was also a rework of the regeneration stats that moved 3% of the health regeneration into the stamina regeneration, making it a 3% / 9% split as opposed to the previous 6% / 6% split.
+**This weapon also had its type changed from a Contributor Longsword to The Opposing Flame.
+
+[[Category:Longsword]]
+[[Category:Contibutor]]
+[[Category:Tributes]]
+[[Category:Tribute]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Unobtainable]]
+[[Category:Contributor Weapon]]
+[[Category:1HSword]]

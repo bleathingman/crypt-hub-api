@@ -1,0 +1,47 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Dark Null.png | Icon
+Dark Null Ingame.png | In-game
+Dark Null Render.jpg | Old Render
+</gallery>
+| type = Greatsword
+| level = 300
+| rarity = Burst
+| crit = 18%
+| dmg = Clean: 9,958
+Max: 24,895
+| obtain = [[Crystal Forge]]
+| cost = Untradable
+| abilities = 80% Health Regeneration}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a level 300 <span style="color:#340001">burst</span> greatsword, crafted at the [[Crystal Forge]]. It has an 18% critical chance and does 9,958 damage. When upgraded to +25, it does 24,895 damage. In addition, it grants the user an 80% Health regeneration buff.
+
+To craft, it requires 6 Million [[Vel]] as well as the following non-upgraded items: 
+*Two [[Upgrade Crystal|Burst Upgrade Crystals]]. {{ItemIcon|Burst Upgrade Crystal}}
+*Three [[Photon Claymore|Photon Claymores]]. {{ItemIcon|Photon Claymore}} 
+*One [[Digitalizer]]. {{ItemIcon|Digitalizer}}
+*Two [[Rejuvenator|Rejuvenators]]. {{ItemIcon|Rejuvenator}}
+*One [[Spectral Lineage]]. {{ItemIcon|Spectral Lineage}}
+
+==Trivia==
+
+*This weapon has the highest health regeneration bonus out of any item in the game, far surpassing [[Gungnir]], [[Red Crafter's Outfit]] and the [[Crown of Thorns]].
+*If used in combination with the '''Red Crafter's Outfit''' and 2 [[Apotheosis|Apotheoses]], it is possible to achieve a health regeneration bonus of a staggering '''200%''', far surpassing the previous best combination of '''Red Crafter's Outfit''', 2 '''Crowns of Thorns''' and [[Easterian Partisan]].
+*This has close resemblance to the '''Defiled Greatsword''' in the '''Calamity Mod'''.
+
+[[Category:Greatsword]]
+[[Category:Burst]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Crystal Forge]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Level 300]]
+[[Category:Untradable]]
+[[Category:2HSword]]

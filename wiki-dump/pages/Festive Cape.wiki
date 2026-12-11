@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Festive Cape.png | Icon
+FestiveCapeingame.png | In-game
+</gallery>
+|type = Cape (Accessory)
+|rarity = Rare
+|abilities = +25% Stamina Regeneration
+|obtain = [[Festive Gifts]]
+|description = A green cloak, woven with the needles of a conifer tree. When held to one's ear, rumors state that the sound of distant carols can be heard.
+|cost=None
+|level=1}}
+==Overview==
+<b>{{FULLPAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 1 accessory, previously obtainable by purchasing the [[Festive Gifts|Small Festive Gift]] for 750 R$ in the [[Burst Store]]. It grants a +25% stamina regeneration buff.
+
+== Trivia ==
+* This accessory was part of the 2017 Christmas Event.
+** It came out of the Big Gift of the [[Festive Gifts]]
+* When it was released, the animated part of the cape would induce drag and slow down the wearer. This has been fixed.
+* The accessory's description once misinformed players that it was from the Small Festive Gift of the Festive Gifts. This has been fixed.
+*'''Festive Cape''' and [[Festive Scarf]] were the first accessories to be added in the game.
+* This item has the tendency to stretch out and glitch when moving into dungeon areas and doors (more specifically, warping to different locations); the same often happens with '''Festive Scarf''' and other scarf-like or cape-like items.
+*This accessory used to have the highest stamina regeneration out of all other accessories in the game, providing 25% stamina regeneration.
+**this has since been beaten by [[Apotheosis]] and [[Svalinn]], released on '''September 20th, 2023'''.
+**It also used to have the highest stamina regeneration among all items in the game. It has been dethroned by items such as [[Permafrost]] (having the same amount of regeneration) and [[Ancient Storm]] (having 80% stamina regeneration).
+**Out of all items overall however, it is tied with [[Permafrost]] that drops from the [[Snowflake Gorge (SB2 Event)|Snowflake Gorge]] event and <s>[[Meteor Depths]], a Tier 1 Burst weapon.</s> ('''Meteor Depths has been nerfed to 18% as of the [[Sector-235|Floor 12]] update''')
+*This is used in the maximum stamina regeneration set.
+**The set is: '''Permafrost''' (+25%) and [[Purple Crafter’s Outfit|Purple Crafters Outfit]] (+20%) and 2 '''Festive Capes''' (+50%) for a total of +95%.
+***If you dont want to spend robux on Festive Capes then you can instead use 2 [[Skull Mask]] or 2 [[Formaug's Necklace]] (Both +21%) but this will drop the total regeneration to +87%. 
+
+[[Category:Accessory]]
+[[Category:Rare]]
+[[Category:Regeneration]]
+[[Category:Burst Store]]
+[[Category:Event Item]]
+[[Category:Robux]]
+[[Category:Stamina]]
+[[Category:Level 1]]
+[[Category:Event]]
+[[Category:Items]]

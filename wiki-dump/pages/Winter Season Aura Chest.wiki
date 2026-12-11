@@ -1,0 +1,60 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}[[File:WinterSeasonChest.png|centre|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Candy Cane
+| icon = Candy Cane.png
+| image1 = Candycane.png
+| image2 = Candy Cane GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Chilling Snowflake
+| icon = Chilling Snowflake.png
+| image1 = CHILLIN.png
+| image2 = Chilling Snowflake GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Coal Studded
+| icon = Coal Studded.png
+| image1 = Coals.png
+| image2 = Coal Studded GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Holiday Swirl
+| icon = Holiday Swirl.png
+| image1 = Holidays.png
+| image2 = Holiday Swirl GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Polychrome Snowflakes
+| icon = Polychrome Snowflakes.png
+| image1 = Polysnow.png
+| image2 = Polychrome Snowflakes GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Holiday Spirit
+| icon = Holiday Spirit.png
+| image1 = FINAL.png
+| image2 = Holiday Spirit GIF.gif
+}}
+|}
+[[Category:Aura]]
+[[Category:Chest]]
+[[Category:Common]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Burst Store]]
+[[Category:Unobtainable]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Accessories]]
+[[Category:Items]]

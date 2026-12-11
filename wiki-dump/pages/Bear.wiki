@@ -1,0 +1,28 @@
+{{Mob infobox
+|image = <gallery>
+bearr.png | New
+bear.png | Old
+</gallery> 
+|found = [[Virhst Woodlands]]
+|type = Mob
+|respawn time = 30s
+|exp = 16
+|vel = 1 - 21
+|drops = *[[Spirit of Suma]] [[File:Spirit of Suma.png|20x20px]]
+*[[Brass Heavyweight]] [[File:Brass Heavyweight.png|20x20px]]
+|hp = 200
+|dmg = 40
+|description = A large brown bear with red eyes and silver claws.
+}}
+
+==Overview ==
+'''Bear''' is an enemy found in the [[Virhst Woodlands]]. It has 200 HP and spawns every 30 seconds.
+
+When defeated, the player will obtain 16 [[Experience]] and 1 - 21 [[Vel]]. It has a 2% chance to drop [[Spirit of Suma]] and a 4% chance to drop [[Brass Heavyweight]].
+
+==Trivia==
+*'''Bear''' is the first mob to have two attack animations.
+[[Category:Mobs]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Mob]]

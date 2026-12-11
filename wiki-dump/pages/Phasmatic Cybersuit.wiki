@@ -1,0 +1,52 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Phasmatic_Cybersuit.png | Icon
+PhasmaticCybersuitFront.png | In-game (Front)
+PhasmaticCybersuitBack.png | In-game (Back)
+Dark Falz Persona.jpg | PSO2
+Dark_falz_Persona_Oracle.png.png | PSO2 Episode Oracle
+</gallery>
+| type = Armor
+| level = 300
+| rarity = Burst
+| def = Clean: 223,462
+Max: 312,846
+| obtain = [[Crystal Forge]]
+| abilities =
+* 10% Health Regeneration
+* 10% Stamina Regeneration
+| cost = Untradable
+| description =A fancy cyber-tuxedo that secretly protects you from harm. Never judge a book by it's cover.}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a level 300 <span style="color:#340001">Burst</span> armor, crafted in the [[Crystal Forge]]. At base, it has a defense of 223,462. When [[Upgrading|upgraded]] to +25, it provides the player 312,846 defense. In addition, it grants the user a 10% health and stamina regeneration buff.
+
+To craft, it requires 8 Million [[Vel]] as well as the following non-upgraded items: 
+*Four [[Upgrade Crystal|Burst Upgrade Crystals]]. {{ItemIcon|Burst Upgrade Crystal}}
+*Two [[Solem Mantle|Solem Mantles]]. {{ItemIcon|Solem Mantle}}
+*Six [[Falz's Raiment|Falz's Raiments]]. {{ItemIcon|Falz's Raiment}}
+*Two [[Dystopian Guardian|Dystopian Guardians]]. {{ItemIcon|Dystopian Guardian}}
+*Three [[Voived Cloak|Voived Cloaks]]. {{ItemIcon|Voived Cloak}}
+*Three [[Imperial Scouter|Imperial Scouters]].{{ItemIcon|Imperial Scouter}}
+
+== Trivia ==
+* This is the only forged <span style="color:#340001">Burst</span> that requires no <span style="color:#970DAA">Legendary</span> items, making it far easier to craft than others.
+** Because of this, it renders [[Vanquished Tunic]] and [[Exiled Deathplate]] mostly obsolete. The only things that make '''Phasmatic Cybersuit''' less viable are its slightly higher level requirement and the difficulty in upgrading it.
+** Despite this, it has less defense than a clean [[Infernum Loricam]], even when maxed. Due to the large number of [[Atheon|Atheon's]] drops available via trading for relatively cheap prices and the ease in upgrading '''Infernum''', it can be argued that '''Phasmatic Cybersuit''' is not particularly useful.
+* The health and stamina regeneration were lowered from 20% to 10% during '''September 23rd, 2023'''.
+* This armor is a reference to [https://phantasystar.fandom.com/wiki/Persona Dark Falz Persona]'s outfit from [https://phantasystar.fandom.com/wiki/Phantasy_Star_Online_2 Phantasy Star Online 2]
+
+[[Category:Armor]]
+[[Category:Burst]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Crystal Forge]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Level 300]]
+[[Category:Untradable]]
+[[Category:Stamina]]

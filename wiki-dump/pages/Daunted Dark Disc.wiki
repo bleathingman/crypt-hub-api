@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Daunted_Dark_Disc.png | Icon
+Daunted Dark Disc In-game.png | In-game
+</gallery>
+| type = Disc <small>(Longsword)</small>
+| level = 290
+| rarity = Tribute
+| crit = 75%
+| dmg = Clean: 11,375
+Max: 22,750
+| obtain = [[Sector-235]]
+| abilities = 17% Health Regeneration
+| description =}}
+==Overview==
+<b>{{PAGENAME}}</b> is a level 290 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] disc, dropped from all mobs/chests in [[Sector-235]]. It has a 75% critical chance and deals 11,375 damage. When [[Upgrading|upgraded]] to +20, it deals 22,750 damage. In addition, it grants the user a +17% health regeneration buff.
+
+The drop rate for this item is:
+*0.002% (1/50,000) from [[Sector-235|normal mobs]]. [[File:Elite Scav..png|20x20px]]
+*0.003% (1/33,333) from [[Sector-235|4 mini-bosses]]. [[File:MinibossIcon.png|20x20px]][[File:MinibossIcon.png|20x20px]][[File:MinibossIcon.png|20x20px]][[File:MinibossIcon.png|20x20px]]
+*0.006% (1/16,666) from [[Chests|Ancient Chests]]. [[File:AncientC.png|20x20px]]
+*0.008% (1/12,500) from [[Chests|Ancient Wood Chest]]. [[File:AncientWoodenChest.png|20x20px]]
+*0.006% (1/16,666) from [[Suspended Unborn]]. [[File:BossIcon.png|20x20px]]
+*0.006% (1/16,666) from [[Atheon]]. [[File:BossIcon.png|20x20px]]
+
+==Trivia==
+*This weapon, along with its identical counterparts [[Derezzed Dark Disc]], [[Destined Dark Disc]] and [[Divulged Dark Disc]], has the '''second''' highest critical rate of any weapon in the game, following [[Angel's Grace]].
+*These set of weapons are references to the disc weapons from the [https://en.wikipedia.org/wiki/Tron Tron] series, which were inspired by an Indian weapon called [https://en.wikipedia.org/wiki/Chakram Chakram].
+*If you were to dual wield 2 '''Daunted Dark Disc's''' You would be like the [https://tron.fandom.com/wiki/Rinzler Rinzler] from [https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwj5t_mW3NKCAxU2UkEAHRXHBY4QFnoECCwQAQ&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FTron%3A_Legacy&usg=AOvVaw2VK6veucK73TkhRM4GxtGG&opi=89978449 Tron: Legacy]. 
+
+[[Category:Level 290]]
+[[Category:Sector-235]]
+[[Category:Tributes]]
+[[Category:Longsword]]
+[[Category:Weapons]]
+[[Category:Level 290]]
+[[Category:F12]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:1HSword]]
+[[Category:Tribute]]
+[[Category:Mini-Boss Drop]]
+[[Category:Items]]

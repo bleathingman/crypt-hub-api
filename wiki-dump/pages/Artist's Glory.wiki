@@ -1,0 +1,62 @@
+{{ItemID}}
+{{Contributor item|desc=This page is dedicated to a unique item owned by an '''event winner''' for their participation and victory in the event organized on the main '''Swordburst 2''' server, which '''cannot be obtained''' in any way.}}
+{{Item infobox
+|name = Artist's Glory
+| image = <gallery>
+ArtistGloryIconReal.png | Icon
+ArtistGloryEffect.gif | Trail Effect
+Artist's Glory in game..png | In-game (2025)
+Artist's Glory in game.png | In-game (2024)
+</gallery>
+| type = Drawing Event (Spear)
+| level = 1
+| rarity = Legendary
+| crit = 10%
+| dmg = -500
+| obtain = Win a Drawing Event
+| abilities =
+*10% Health Regeneration
+*10% Stamina Regeneration
+| description =Artist's Glory is meant to be rewarded to Artists that got 1st Place in an Art Contest}}
+
+==Overview==
+<b>Artist's Glory</b> is a level 1 <span style="color:#970DAA">Legendary</span> Spear. This weapon can not be dropped as it is a '''Special Weapon''' made by '''Bondrewd_TheNovel''' for the winner of a drawing event. It has a 10% critical chance and does -500 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +10% health and stamina regeneration buff.
+
+{| class="article-table" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 42%; text-align: left; color: #202020; font-size: 14px;"
+|colspan="2" style="background-color: #202020" |<center><span style="color:#ffffff"><b>'''Winners'''</b></span></center>
+|- span style="background: linear-gradient(to bottom, #FFC266, #FFFFFF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"
+|[https://www.roblox.com/users/355940846/profile NshRobin]
+|November 1st, 2024
+|- span style="background: linear-gradient(to bottom, #66FBFF, #FFFFFF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"
+|[https://www.roblox.com/users/195409239/profile Fischkeki]
+|July 10th, 2025
+|- span style="background: linear-gradient(to bottom, #D3D3FF, #A76EEE); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"
+|[https://www.roblox.com/users/484936358/profile EIariz]
+|May 25th, 2026
+|}
+==Trivia== 
+* '''Art Contest''' will usually be host in the [https://discord.gg/sb2 Official Discord Server] 
+* This weapon has an incorrect icon, displaying the icon for the [[Ravaged Guilt]] weapon instead.
+* '''Artist's Glory''' is the first weapon that heals through its negative damage <small>(Confirmed by Fischkeki)</small>.
+
+==Gallery==
+
+{| class="wikitable" style="width:100%; margin:auto; text-align:center; border:4px solid #C7B722; clear: both;"
+|
+{| class="wikitable" style="width:100%; text-align:center; border:none; clear: both;"
+| [[File:Winner Artwork.png|360px|]] <br/>Winner - '''NshRobin'''
+| [[File:Winner Artwork 2.png|360px|]] <br/>Winner - '''Fischkeki'''
+| [[File:SUMMER BANNER Artwork.jpg|360px|]] <br/>Winner - '''ISpyAriane'''
+|}
+|}
+
+[[Category:Event]]
+[[Category:Legendary]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Spear]]
+[[Category:Unobtainable]]
+[[Category:Items]]

@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Item_infobox
+|name=Azureveil Strikeblade
+|type=Longsword
+|rarity=Legendary
+|level=175
+|dmg=Clean: 2,879
+Maxed: 5,758
+|crit=12%
+|obtain=[[Za, the Eldest]]
+|image=<gallery>
+Azureveil Strikeblade.png | Icon
+Azureveil StrikebladeInGame.png | In-game
+</gallery>
+|abilities=*+3% Health Regeneration
+*+8% Stamina Regeneration}}
+==Overview==
+Azureveil Strikeblade is a level 175 <span style="color:#970DAA">Legendary</span> longsword dropped by [[Za, the Eldest]] in [[Hypersiddia]]. It has a 12% critical chance and deals 2,879 damage. When upgraded to +20, it does 5,758 damage. In addition, it grants the user a +3% health regeneration buff and a +8% stamina regeneration buff.
+
+The drop rate for this item is 0.125%.
+<br style="clear:both;" />
+
+==Trivia== 
+*This sword is a recolor of [[Xilphas]]. Both weapons are used differently however, with this weapon being a '''Longsword''' rather than a '''Katana'''. Additionally, the blade of this weapon is Green instead of Blue.
+*Despite being 25 levels lower, this weapon did more damage than the Level 200 <span style="color:#970DAA">Legendary</span> weapons, rendering them obsolete. This was likely an oversight, though it is unclear if it will be fixed.
+**This has since been corrected to it's current damage. 
+***This weapon was also stronger than the [[Tributes|<span style="color:#AB8C42">Tribute</span>]] weapons of its level, [[Azure Starlight]] and [[Blitzvollmond]].
+
+
+[[Category:Longsword]]
+[[Category:Legendary]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:F11]]
+[[Category:Hyperdsiddia]]
+[[Category:Weapons]]
+[[Category:Level 175]]
+[[Category:Drop Item]]

@@ -1,0 +1,25 @@
+{{ItemID}}
+{{Item infobox|name=Aurora's Reach|image=<gallery>
+Aurora's Reach.png| Icon
+Aurora'sReach.webp| In-game
+</gallery>|type=Limited Spear|rarity=Uncommon|level=250|dmg=Clean: 9,500
+Max: 13,300|crit=20%|abilities=*+18% Health Regeneration
+*+18% Stamina Regeneration|obtain=[[Rekindled Unborn]]}}
+
+== Overview ==
+'''Aurora's Reach''' is a <span style="color:#2BAA44">Uncommon</span> level 250 Spear dropped by [[Rekindled Unborn]] in [[Undershroud]]. It has a 20% critical chance and does 9,500 damage. When upgraded to +10, it does 13,300 damage. In addition, it grants the user a +18% health regeneration buff and +18% stamina regeneration buff.
+
+The drop rate for this item is '''0.1% (1/1,000)'''.
+
+== Trivia ==
+
+[[Category:Level 250]]
+[[Category:Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Spear]]
+[[Category:Uncommon]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]
+[[Category:Weapons]]

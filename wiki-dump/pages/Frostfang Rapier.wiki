@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Frostfang Rapier.png | Icon
+frostfang rapier.png | In-game
+</gallery>
+|type=Limited Rapier
+|rarity=Uncommon
+|level=60
+|dmg=Clean: 591
+Max: 827
+|crit=8%
+|abilities=*+6% Health Regeneration
+*+6% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 80,000
+|obtain=[[Arcadia Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#2BAA44">Uncommon</span> level 60 Rapier, purchasable for 80,000 Vel from the [[Arcadia Exclusive Shop]] in [[Arcadia]]. It has a 8% critical chance and does 591 damage. When [[Upgrading|upgraded]] to +10, it does 827 damage. In addition, it grants the user a +6% health regeneration buff and +6% stamina regeneration buff.
+<br style="clear:both;" />
+
+==Trivia==
+*This item was added to the [[Arcadia Exclusive Shop]] on '''September 7th, 2024'''.
+
+{{OriginalExternalCredits|creator=[https://www.deviantart.com/albinosdoll AlbinosDoll]|source=[https://www.deviantart.com/albinosdoll/art/Points-PayPal-Auction-15-closed-904699336 Original Design]|desc=The creator of this weapon is AlbinosDoll, and it was acquired by mhachina.|img=[[File:Original design 9.png|200x140px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Uncommon]]
+[[Category:Rapier]]
+[[Category:Level 24]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

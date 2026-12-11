@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Top Hat.png | Icon
+Top Hat In-game.png | In-game
+</gallery>
+|type = Accessory (Hat)
+|obtain = [[Shady Villager]]
+|rarity = Uncommon
+|abilities =
+*+14% Stamina Regeneration
+*+7% Health Regeneration
+|description = A simple, fabric top hat. It emits a dark aura that enhances its wearer.|cost = |level=88}}
+==Overview==
+'''Top Hat''' is an <span style="color:#2BAA44">Uncommon</span> level 88 accessory, dropped by [[Shady Villager]] in [[Transylvania]]. It grants the user a +14% stamina regeneration and +7% health regeneration buff.
+
+The drop rate for this item is 2%
+<br style="clear:both;" />
+
+== Trivia ==
+* Although in-game its regenerative stats are displayed as 15% health regeneration and 8% stamina regeneration, this is due to the game's unusual rounding. In reality, it gives +14% stamina and +7% health regeneration.
+*This item was added in the 2018 New Year's Update.
+* Before '''v158''', moving the camera inside of the '''Top Hat''' used to reveal a rig, much like the [[Fire Seeker Shield]] which had a visible rig between the wearer's back and the shield itself.
+* Prior to being buffed significantly, this was gener<nowiki/>ally obs<nowiki/>olete due to its mediocre stamina regeneration boost. Prior to '''v170''', it only granted a +7% stamina regeneration buff.
+**Before the rework of shields in '''v170''', the '''Top Hat''' w<nowiki/>as compl<nowiki/>etely useless as the [[Dark Paladin Shield|Dark]], [[Light Paladin Shield|Light]] and [[Void Paladin Shield|Void Paladin Shields]] had far better stats.
+*This hat resembles the hats that [[Angry Snowman|Angry Snowmen]] wear, though<nowiki/> a darker colour.
+**It was finally added as [[Festive Top Hat]] after the [[Winter Event 2022 (SB2 Event)|Winter Ev]]<nowiki/>[[Winter Event 2022 (SB2 Event)|ent (2022)]] release.
+*This is the only <span style="color:#2BAA44">Uncommon</span> item sold in a shop.
+**Overall, however, it is the second, as [[Sun Set]] was initially <span style="color:#2BAA44">Uncommon</span>. This was immediately changed to avoid being able to obtain large numbers of [[Upgrade Crystal|uncommon crystals]] just through buying from a cheap shop.
+*This item used to be purchasable from the [[Transylvania Shop]] but was changed to drop from [[Shady Villager]].
+
+[[Category:F10]]
+[[Category:Accessory]]
+[[Category:Transylvania]]
+[[Category:Regeneration]]
+[[Category:Uncommon]]
+[[Category:Level 88]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Drop Item]]

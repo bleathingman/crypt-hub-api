@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Shimo.png | Icon
+ShimoIngame.png |In-game
+</gallery>
+|type = Limited Katana
+|obtain = [[Glacius Howler]]
+|level = 85
+|rarity = Uncommon
+|crit = 15%
+|dmg = 2,172
+|description =
+|cost=None
+|abilities=*10% Health Regeneration
+*-10% Stamina Regeneration
+}}
+
+== Overview ==
+'''Shimo''' is an <span style="color:#2BAA44">Uncommon</span> level 85 Katana dropped by [[Glacius Howler]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has a 15% critical chance and deals 2,172 Damage. This weapon can not be upgraded to do more damage. In addition it provides the user a +10% health regeneration and -10% stamina regeneration buff.
+
+The drop rate for this item was 3%.
+
+== Trivia ==
+
+[[Category:Uncommon]]
+[[Category:Katana]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Level 85]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]

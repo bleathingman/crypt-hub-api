@@ -1,0 +1,39 @@
+*Map
+[[File:F8 main.png|center|thumb|700x600px|]]
+
+*Dungeon Map
+[[File:F8 dungeon.png|center|thumb|700x600px|]]
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left;"
+! style="text-align:center;" |Location
+! style="text-align:center;" |Photo
+|-
+| Next to staircase to [[Hippogriff]] area.
+|[[File:SOE 1.png|thumb|450px]]
+|-
+|Close to the circular dungeon teleporter pad in the town area after going through the entrance gate.
+|[[File:SOE 2.png|thumb|450px]]
+|-
+|At the graves near spawn (go right when leaving spawn).
+|[[File:SOE 3.png|thumb|450px]]
+|-
+|To the left of the gate entrance that leads to the dungeon teleporter pad.
+|[[File:SOE 4.png|thumb|450px]]
+|-
+|On one of the stone pathways in the open area right before dungeon entrance (away from checkpoint).
+|[[File:Shard of Endurance 5.png|thumb|450px]]
+|-
+|In the dungeon on top of some stones, opposite way of the boss staircase (back of image).
+|[[File:Shard of Endurance 6.png|thumb|450px]]
+|-
+|On top of the floating island by the windmill near spawn (accessible from the giant staircase on left side of map; opposite of one that leads to the mini-boss, [[Hippogriff]]).
+|[[File:Shard of Endurance 7.png|thumb|450px]]
+|}
+
+==More Locations==
+*Inside the castle walls near one of the houses.
+*One of the pathways where there's a lot of birds (near the door to the tower).
+
+[[Category:Information]]
+[[Category:Event]]
+[[Category:Blooming Plateau]]

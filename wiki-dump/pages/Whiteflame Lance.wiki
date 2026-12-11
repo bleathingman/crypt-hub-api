@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox
+|name=Whiteflame Lance
+|image=<gallery>
+Whiteflame Lance.png | Icon
+Whiteflame Lance in-game.png | In-game
+Whiteflame Lance in-game gif.gif | In-game effect
+</gallery>
+|type=Rapier
+|rarity=Legendary
+|level=455
+|dmg=Clean: 39,530
+Max: 79,060
+|crit=35%
+|obtain=[[The Between#Reward Chest|Reward Chest]]
+|abilities=+20% Health Regeneration
++40% Stamina Regeneration
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Legendary}} level 455 Rapier, dropped by [[The Between#Reward Chest|Reward Chest]] in [[The Between]]. It has a 35% critical chance and does 39,530 damage. When [[Upgrading|upgraded]] to +20, it does 79,060 damage. In addition, it grants the user a +20% health regeneration buff and +40% stamina regeneration buff.
+
+The drop rate for this item is '''0.2%''' on Normal, '''0.24%''' on Hard, and '''0.3%''' on Elite.
+
+[[Category:Legendary]]
+[[Category:Rapier]]
+[[Category:Level 455]]
+[[Category:Drop Item]]
+[[Category:Drop]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Items]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = Darkash
+| image = <gallery>
+Darkash.png | Icon
+DarkAsh.png | In-game
+</gallery>
+| type = Greatsword
+| level = 200
+| rarity = Legendary
+| crit = 10%
+|dmg= Level Based<br>+100 per level
+| obtain = [[Candy Bags#Big Candy Bag|Big Candy Bag]]
+| abilities =
+* 10% Health Regeneration
+* 10% Stamina Regeneration
+| description =}}
+==Overview==
+<b>Darkash</b> is a level 200 <span style="color:#970DAA">Legendary</span> Greatsword dropped by [https://swordburst2.fandom.com/wiki/Candy_Bags#Big_Candy_Bag Big Candy Bag] in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. It has a 10% critical chance. In addition, it grants the user a +10% health and stamina regeneration buff.
+
+The drop rate for this item itself is 1%, but since it depends on two factors, the actual rate is 0.75%.
+
+==Trivia==
+
+[[Category:Legendary]]
+[[Category:Items]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Spooky Hollow]]
+[[Category:Level 190]]
+[[Category:Damage Scaling]]

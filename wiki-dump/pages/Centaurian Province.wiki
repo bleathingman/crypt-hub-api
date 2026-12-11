@@ -1,0 +1,58 @@
+{{Location infobox
+|image = 
+<gallery>
+Centurian Province.png | Preview
+Centurian P.png | Village
+</gallery>
+|floor = [[Desolate Dunes|F5]]
+|level = 43 - 48
+|theme = F5
+|type = Inhabited
+|inhabitants = *[[Angry Cactus]]
+*[[Green Patrolman]]
+*[[Centaurian Defender]]
+}}
+==Overview==
+The '''Centaurian Province''' is an area in [[Desolate Dunes]].
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c58f38" | Enemy
+! style="text-align:center; background-color: #c58f38" | Respawn Time
+! style="text-align:center; background-color: #c58f38" | Health
+! style="text-align:center; background-color: #c58f38" | Exp
+! style="text-align:center; background-color: #c58f38" | Damage
+! class="unsortable" style="text-align:center; background-color: #c58f38" | Vel
+! class="unsortable" style="text-align:center; background-color: #c58f38" | Drops
+|-
+|[[Angry Cactus]]
+|30s
+|7,750
+|150
+|365
+|100 - 150
+| {{ItemIcon|Golden Blade}}
+|-
+|[[Green Patrolman]]
+|30s
+|10,000
+|205
+|300
+|150 - 175
+| {{ItemIcon|Sandgem Blade}}
+|-
+|[[Centaurian Defender]]
+|30s
+|20,000
+|300
+|400
+|150 - 200
+| {{ItemIcon|Sunray Buster}} {{ItemIcon|Fiery Sabre}} {{ItemIcon|Sandstone Spear}} {{ItemIcon|Stamina Regen Necklace}}
+|}
+
+[[Category:F5]]
+[[Category:Desolate Dunes]]
+[[Category:Locations]]
+[[Category:Level 43]]
+[[Category:Level 46]]
+[[Category:Level 48]]

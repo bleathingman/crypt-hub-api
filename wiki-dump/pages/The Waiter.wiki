@@ -1,0 +1,35 @@
+{{RotatingFloors|floor=12.5|type=miniboss}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = <gallery> 
+The Waiter..png | Model
+The Waiter.png | Front
+</gallery>
+|found = [[Glutton's Lair]]
+|respawn time = 45s
+|hp = 50,000,000
+|exp = 35,000
+|vel = 20,000-30,000
+|dmg = 135,000
+|drops = 
+* [[Butcher's Glory]] [[File:Butcher's Glory.png|20x20px]]
+* [[Ham]] [[File:Ham.png|20x20px]]
+* [[The Kitchen Cavalry]] [[File:The Kitchen Cavalry.png|20x20px]]
+* [[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|type=Mini boss
+|description=
+}}
+
+==Overview==
+'''{{PAGENAME}}''' is a mini boss found in the mini-floor [[Glutton's Lair]]. When defeated, it grants the player with 35,000 [[Experience]] and 20,000-30,000 [[Vel]]. They have a 0.125% chance to [[Butcher's Glory]], [[The Kitchen Cavalry]] or [[Ham]] and a 2.5% chance to drop [[Upgrade Crystal|Legendary Upgrade Crystal]].
+
+
+==Trivia==
+*
+
+[[Category:Mobs]]
+[[Category:Mini Boss]]
+[[Category:Glutton's Lair]]
+[[Category:F12.5]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]

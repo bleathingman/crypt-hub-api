@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Lovetap.png | Icon
+1722935383177.jpg | In-game
+</gallery>
+|type=Jujutsu Kaisen (Limited Hammer (Longsword))
+|rarity=Legendary
+|level=50
+|dmg=Clean: 450
+Max: 900|crit=15%|abilities=*+5% Health Regeneration
+*+5% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 750,000
+|obtain=[[Arcadia Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 50 Hammer, purchasable for 750,000 Vel from the [[Arcadia Exclusive Shop]] in [[Arcadia]]. It has a 15% critical chance and does 450 damage. When [[Upgrading|upgraded]] to +20, it does 900 damage. In addition, it grants the user a +5% health regeneration buff and +5% stamina regeneration buff.
+<br style="clear:both;" />
+
+==Trivia==
+* This item was added to the [[Arcadia Exclusive Shop]] on '''August 3rd, 2024'''.
+* This weapon is based on '''Nobara Kugisaki's''' weapon from the series '''Jujutsu Kaisen'''.
+
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/Gege_Akutami Gege Akutami]|source=[https://en.wikipedia.org/wiki/Jujutsu_Kaisen Original design]|desc=This weapon belongs to the character Nobara Kugisaki from that series. Although MAPPA is responsible for the visual adaptation in the anime, the concept and design of the hammer come from the original work.|img=[[File:1 Weapon based on.png|200x200px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 50]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

@@ -1,0 +1,10 @@
+
+{{Ability infobox|name=Reaper Frenzy|type=Offensive|obtain=Level 21|damage=100% x 8|cost=45%|cooldown=10s|description=Perform a multi-hit combo that devastates enemies!|image=<gallery>
+ReaperFrenzyIconYes.png | Icon
+ReaperFrenzy.gif | In-Use
+</gallery>}}
+== Overview ==
+'''Reaper Frenzy''' is a scythe [[Skills|skill]] obtained by reaching Level 21.
+When used, it does 100% of your equipped weapon's base damage in a combination strike ( 8 Swings ). Total damage output 100% x 8
+
+== Trivia ==

@@ -1,0 +1,624 @@
+<div style="background-color: #167615; color: black; padding: 10px; font-size: 14px; font-weight: bold; text-align: center;">
+<h4 style="padding:2.5px; text-align:center; -moz-border-radius:8px; background-color: rgba(47, 231, 45, 0.6); ">'''Current Events'''</h4>
+*[[Helmfirth Exclusive Shop|Exclusive Shop]] + (Since October 9th, 2026)
+
+*[[Codes]]
+Visit the event pages to find all the information.
+</div>
+
+<h2 style="padding:2.5px; text-align:left; -moz-border-radius:8px; background-color: rgba(39, 227, 239, 0.1); ">'''Overview'''</h2>
+This page compiles all the temporary events of Swordburst 2 (except for Robux (chests), items that were never mentioned as limited, [[Experience|EXP]] or [[Vel]] boost events, or any event available only to a specific group of people), with a summary of their duration, type, and a brief overview. For more details, check the page for each event.
+
+In summary, the following list only includes events in which all players could participate in and that featured a boss or merchant.
+
+<div style="border: 1px solid #4776AD; background-color: #202020; color: black; padding: 10px; font-size: 14px; font-weight: bold; text-align: center;">
+<h5 style="padding:2.5px; text-align:center; -moz-border-radius:8px; background-color: rgba(33, 161, 204, 0.8); ">Here, codes are also counted as small events, so it’s recommended to visit their respective page</h5>
+<span style="background: linear-gradient(to bottom, #34BAC9, #AB34C9, #CC2CF2); -webkit-background-clip: text; -webkit-text-fill-color: transparent; display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;"><big>[[Codes|Enter Code]]</big></span>
+</div>
+
+<h2 style="padding:2.5px; text-align:left; -moz-border-radius:8px; background-color: rgba(39, 227, 239, 0.1); ">'''All Events'''</h2>
+
+{{EventBox
+|name = Exclusive Shop
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = October 9th, 2026
+|end = Ongoing
+|status = Ongoing
+|description = Sixteenth edition of the merchant.
+|color = #31586A
+}}
+{{EventBox
+|name = Exclusive Shop
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = September 20th, 2026
+|end = October 9th, 2026
+|duration = 30 Days
+|description = Return of the fifteenth edition of the merchant.
+|color = #31586A
+}}
+{{EventBox
+|name = Nami's Birthday
+|link = Pink Kitty
+|image = Pink Kitty.png
+|start = September 18th, 2026
+|end = September 19th, 2026
+|duration = 2 Days
+|description = A small gift to celebrate Nami's birthday (Only available if you are on the same server).
+|color = #6A3161
+}}
+{{EventBox
+|name = Exclusive Shop
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = August 30th, 2026
+|end = September 20th, 2026
+|duration = 22 Days
+|description = Return of the fourteenth edition of the merchant.
+|color = #31586A
+}}
+{{EventBox
+|name = Exclusive Shop
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = August 08th, 2026
+|end = August 30th, 2026
+|duration = 23 Days
+|description = Return of the fifth edition of the merchant.
+|color = #31586A
+}}
+{{EventBox
+|name = BGM's Birthday
+|link = Glorp
+|image = Glorp.png
+|start = August 05th, 2026
+|end = August 05th, 2026
+|duration = 1 Day
+|description = A small gift to celebrate BGM's birthday (Only available if you are on the same server).
+|color = #3B6A31
+}}
+{{EventBox
+|name = Vieny's Birthday
+|link = Star Brewed Tea
+|image = Star Brewed Tea.png
+|start = July 30th, 2026
+|end = July 30th, 2026
+|duration = 1 Day
+|description = A small gift to celebrate Vieny's birthday (Only available if you are on the same server).
+|color = #676A31
+}}
+{{EventBox
+|name = Exclusive Shop
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = May 31st, 2026
+|end = August 08th, 2026
+|duration = 70 Days
+|description = Return of the seventh edition of the merchant.
+|color = #31586A
+}}
+{{EventBox
+|name = Exclusive Shop
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = May 5th, 2026
+|end = May 31st, 2026
+|duration = 27 Days
+|description = Fifteenth edition of the exclusive merchant.
+|color = #31586A
+}}
+{{EventBox
+|name = Exclusive Shop
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = April 5th, 2026
+|end = May 5th, 2026
+|duration = 31 Days
+|description = Return of the third edition of the merchant.
+|color = #31586A
+}}
+{{EventBox
+|name = Egg Hunt Event
+|link = Egg Hunt (SB2 Event)
+|image = SB2EH.webp
+|start = April 5th, 2026
+|end = June 9th, 2026
+|duration = 66 Days
+|description = Return of the Egg Hunt with 20 eggs to find.
+|color = #40316A
+}}
+{{EventBox
+|name = Egg Realm 2026
+|link = Egg Realm 2026 (SB2 Event)
+|image = Egg Realm 2025 (SB2 Event).png
+|start = April 5th, 2026
+|end = June 9th, 2026
+|duration = 66 Days
+|description = New Egg Realm that brought the same as last year plus four new items.
+|color = #54316A
+}}
+{{EventBox
+|name = April fool's day Mini-event
+|link = The Evil Chicken
+|image = The Evil Chicken.png
+|start = March 31st, 2026
+|end = April 5th, 2026
+|duration = 6 Days
+|description = Wait, this isn't a joke.
+|color = #6B6B6B
+}}
+{{EventBox
+|name = Exclusive Shop
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = March 23rd, 2026
+|end = April 5th, 2026
+|duration = 14 Days
+|description = Return of the eleventh edition of the merchant.
+|color = #31586A
+}}
+{{EventBox
+|name = 2026 Valentines Event
+|link = Broken Bearus
+|image = SB2 Val Icon.webp
+|start = March 8th, 2026
+|end = June 9th, 2026
+|duration = 94 Days
+|description = Event to celebrate Valentine's Day, but due to its launch time and duration, it is considered the bear event with 4 more items.
+|color = #6A3164
+}}
+{{EventBox
+|name = Exclusive Shop
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = March 8th, 2026
+|end = March 23rd, 2026
+|duration = 16 Days
+|description = Fourteenth edition of the exclusive merchant.
+|color = #31586A
+}}
+{{EventBox
+|name = Gift System (2026)
+|link = Gift System 2026
+|image = The Parting Gift.png
+|start = January 27th, 2026
+|end = March 26th, 2026
+|duration = 59 Days
+|description = Return of the Gift System with new presents!
+|color = #40316A
+}}
+{{EventBox
+|name = New Year Mini-Event
+|link = Mega Present
+|image = Mega Present.png
+|start = January 6th, 2026
+|end = January 27th, 2026
+|duration = 21 Days
+|description = Small event to celebrate the New Year.
+|color = #676A31
+}}
+{{EventBox
+|name = Permafrost Purgatory
+|link = Permafrost Purgatory
+|image = Villagesmall.png
+|start = December 15th, 2025
+|end = March 26th, 2026
+|duration = 102 Days
+|description = New Halloween event that added new items and skills.
+|color = #6A3132
+}}
+{{EventBox
+|name = Exclusive Shop
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = October 25th, 2025
+|end = March 8th, 2026
+|duration = 134 Days
+|description = Return of the tenth edition of the merchant.
+|color = #31586A
+}}
+{{EventBox
+|name = Ayana's Birthday
+|link = Ayana's Birthday
+|image = Ayana's birthday Floor 2 Map.png
+|start = September 21st, 2025
+|end = September 27th, 2025
+|duration = 6 Days
+|description = Ayana's birthday celebration.
+|color = #6B1919
+}}
+{{EventBox
+|name = Exclusive Shop
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = September 21st, 2025
+|end = October 5th, 2025
+|duration = 15 Days
+|description = Thirteenth edition of the exclusive merchant.
+|color = #31586A
+}}
+{{EventBox
+|name = Exclusive Shop
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = September 13th, 2025
+|end = September 21st, 2025
+|duration = 9 Days
+|description = Return of the sixth edition of the merchant.
+|color = #31586A
+}}
+{{EventBox
+|name = Exclusive Shop
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = September 4th, 2025
+|end = September 13th, 2025
+|duration = 9 Days
+|description = Return of the fourth edition of the merchant.
+|color = #31586A
+}}
+{{EventBox
+|name = SB2 x FB Collab (Part 2)
+|link = Eternal Domain Dungeon
+|image = EternalDomainTest.png
+|start = September 4th, 2025
+|end = September 21st, 2025
+|duration = 17 Days
+|description = First collaboration of Swordburst 2! (Part 2)
+|color = #316A31
+}}
+{{EventBox
+|name = SB2 x FB Collab (Part 1)
+|link = Eternal Domain
+|image = Eternal Domain 1.5.png
+|start = August 16th, 2025
+|end = September 21st, 2025
+|duration = 36 Days
+|description = First collaboration of Swordburst 2! (Part 1)
+|color = #316A31
+}}
+{{EventBox
+|name = Vienyx's Tea Day
+|link = Vienyx's Tea Day
+|image = Vienyx's Birthday Sign.png
+|start = July 29th, 2025
+|end = August 16th, 2025
+|duration = 17 Days
+|description = Vienyx's birthday celebration.
+|color = #676A31
+}}
+{{EventBox
+|name = Exclusive Shop
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = July 7th, 2025
+|end = August 16th, 2025
+|duration = 40 Days
+|description = Twelfth edition of the exclusive merchant.
+|color = #31586A
+}}
+{{EventBox
+|name = Exclusive Shop
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = June 13th, 2025
+|end = June 29th, 2025
+|duration = 17 Days
+|description = Return of the first edition of the merchant.
+|color = #31586A
+}}
+{{EventBox
+|name = Exclusive Shop
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = May 31st, 2025
+|end = June 13th, 2025
+|duration = 14 Days
+|description = Eleventh edition of the exclusive merchant.
+|color = #31586A
+}}
+{{EventBox
+|name = Loneageedon
+|link = Loneageedon
+|image = Cake.png
+|start = May 18th, 2025
+|end = May 19th, 2025
+|duration = 1 Day
+|description = A lovely celebration!
+|color = #9b63ab
+}}
+{{EventBox
+|name = Egg Hunt Event
+|link = Egg Hunt (SB2 Event)
+|image = SB2EH.webp
+|start = April 30th, 2025
+|end = June 13th, 2025
+|duration = 45 Days
+|description = New Egg Hunt with 22 eggs to find.
+|color = #40316A
+}}
+{{EventBox
+|name = Egg Realm 2025
+|link = Egg Realm 2025 (SB2 Event)
+|image = Egg Realm 2025 (SB2 Event).png
+|start = April 30th, 2025
+|end = June 13th, 2025
+|duration = 45 Days
+|description = New Egg Realm that brought the same as last year plus four new items.
+|color = #54316A
+}}
+{{EventBox
+|name = Exclusive Shop
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = March 26th, 2025
+|end = May 31st, 2025
+|duration = 66 Days
+|description = Tenth edition of the exclusive merchant. From this date onward, the merchant was only available in Helmfirth.
+|color = #31586A
+}}
+{{EventBox
+|name = 2025 Valentines Event
+|link = Broken Bearus
+|image = Broken Bearus Icon.webp
+|start = February 24th, 2025
+|end = May 31st, 2025
+|duration = 96 days
+|description = Event to celebrate Valentine's Day, but due to its launch time and duration, it is considered the bear event.
+|color = #6A3164
+}}
+{{EventBox
+|name = Frosty Fields Exclusive Shop
+|link = Frosty Fields Exclusive Shop
+|image = FFEM.png
+|start = February 6th, 2025
+|end = March 26th, 2025
+|duration = 49 Days
+|description = After the Frosty Fields event launched, a merchant was added for the occasion.
+|color = #31686A
+}}
+{{EventBox
+|name = New Year Mini-Event
+|link = Mega Present
+|image = Mega Present.png
+|start = January 2nd, 2025
+|end = January 9th, 2025
+|duration = 8 Days
+|description = Small event to celebrate the New Year.
+|color = #676A31
+}}
+{{EventBox
+|name = Frosty Fields 2024
+|link = Frosty Fields 2024
+|image = Frosty Fields.png
+|start = December 31st, 2024
+|end = March 26th, 2025
+|duration = 86 Days
+|description = New winter event that brought back some items.
+|color = #31686A
+}}
+{{EventBox
+|name = Spooky Hollow 2024
+|link = Spooky Hollow 2024 (SB2 Event)
+|image = Spooky Hollow 2024.png
+|start = November 16th, 2024
+|end = February 2nd, 2025
+|duration = 79 Days
+|description = New Halloween event that brought back some items and added new mechanics.
+|color = #6A3132
+}}
+{{EventBox
+|name = Exclusive Shop (F1/F6)
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = October 14th, 2024
+|end = November 17th, 2024
+|duration = 35 Days
+|description = Ninth edition of the exclusive merchant. The merchants in Arcadia and Helmfirth offered different item selections.
+|color = #31586A
+}}
+{{EventBox
+|name = Exclusive Shop (F1/F6)
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = October 6th, 2024
+|end = October 14th, 2024
+|duration = 9 Days
+|description = Eighth edition of the exclusive merchant. The merchants in Arcadia and Helmfirth offered different item selections.
+|color = #31586A
+}}
+{{EventBox
+|name = Exclusive Shop (F1/F6)
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = September 7th, 2024
+|end = October 6th, 2024
+|duration = 30 Days
+|description = Seventh edition of the exclusive merchant. The merchants in Arcadia and Helmfirth offered different item selections.
+|color = #31586A
+}}
+{{EventBox
+|name = Exclusive Shop (F1/F6)
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = August 27th, 2024
+|end = September 7th, 2024
+|duration = 12 Days
+|description = Sixth edition of the exclusive merchant. The merchants in Arcadia and Helmfirth offered different item selections.
+|color = #31586A
+}}
+{{EventBox
+|name = Exclusive Shop (F1/F6)
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = August 17th, 2024
+|end = August 24th, 2024
+|duration = 8 Days
+|description = Fifth edition of the exclusive merchant. The merchants in Arcadia and Helmfirth offered different item selections.
+|color = #31586A
+}}
+{{EventBox
+|name = Exclusive Shop (F1/F6)
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = August 3rd, 2024
+|end = August 17th, 2024
+|duration = 15 Days
+|description = Fourth edition of the exclusive merchant. The merchants in Arcadia and Helmfirth offered different item selections.
+|color = #31586A
+}}
+{{EventBox
+|name = Exclusive Shop (F1/F6)
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = July 21st, 2024
+|end = July 28th, 2024
+|duration = 8 Days
+|description = Third edition of the exclusive merchant. The merchants in Arcadia and Helmfirth offered different item selections.
+|color = #31586A
+}}
+{{EventBox
+|name = Exclusive Shop (F1/F6)
+|link = Helmfirth Exclusive Shop
+|image = F6 NPC.jpeg
+|start = July 14th, 2024
+|end = July 21st, 2024
+|duration = 8 Days
+|description = Second edition of the exclusive merchant. The merchants in Arcadia and Helmfirth offered different item selections.
+|color = #31586A
+}}
+{{EventBox
+|name = Exclusive Shop (F1/F6)
+|link = Helmfirth Exclusive Shop
+|image = ArcadiaM.png
+|start = July 6th, 2024
+|end = July 14th, 2024
+|duration = 9 Days
+|description = First edition of the exclusive merchant. The merchants in Arcadia and Helmfirth offered the same types of items, except for a Spear that was exclusive to Helmfirth.
+|color = #6A6631
+}}
+{{EventBox
+|name = Gift System (2024)
+|link = Gift System
+|image = The Final Gift.png
+|start = February 17th, 2024
+|end = April 7th, 2024
+|duration = 50 Days
+|description = New mechanic and event in SB2, although it's an expansion of the winter event, it's so large and involves more floors that it is considered a separate event.
+|color = #40316A
+}}
+{{EventBox
+|name = New Year Mini-Event
+|link = Mega Present
+|image = Mega Present.png
+|start = January 1st, 2024
+|end = January 4th, 2024
+|duration = 4 Days
+|description = Small event to celebrate the New Year.
+|color = #676A31
+}}
+{{EventBox
+|name = Frosty Fields 2023
+|link = Frosty Fields
+|image = Frosty Fields.png
+|start = December 24th, 2023
+|end = April 7th, 2024
+|duration = 105 Days
+|description = 3rd winter event in SB2, bringing new exclusive items.
+|color = #31686A
+}}
+{{EventBox
+|name = Spooky Hollow 2023
+|link = Spooky Hollow 2023 (SB2 Event)
+|image = Spooky Hollow 2023.png
+|start = October 28th, 2023
+|end = December 1st, 2023
+|duration = 34 Days
+|description = Spooky Hollow was revamped with a new map and new items.
+|color = #6A3132
+}}
+{{EventBox
+|name = Egg Realm 2023
+|link = Egg Realm 2023 (SB2 Event)
+|image = Egg Realm2023.png
+|start = April 10th, 2023
+|end = April 29th, 2023
+|duration = 20 Days
+|description = Event to celebrate Easter with new exclusive items themed around it.
+|color = #54316A
+}}
+{{EventBox
+|name = Winter Event 2022
+|link = Winter Event 2022 (SB2 Event)
+|image = Freezing Lake (Winter Event 2022).png
+|start = December 24th, 2022
+|end = February 21st, 2023
+|duration = 59 Days
+|description = This event didn’t feature its own map and also brought back items from a previous event. Something that would later be repeated in other events.
+|color = #31686A
+}}
+{{EventBox
+|name = Spooky Hollow
+|link = Spooky Hollow (SB2 Event)
+|image = Spookyhollowbanner.PNG
+|start = October 30th, 2022
+|end = December 10th, 2022
+|duration = 41 Days
+|description = First event to celebrate Halloween in SB2, and also the first major event in the game (from the contributor team).
+|color = #6A3132
+}}
+{{EventBox
+|name = Egg Realm 2021
+|link = Egg Realm (SB2 Event)
+|image = Egland.jpg
+|start = April 4th, 2021
+|end = April 19th, 2021
+|duration = 16 Days
+|description = Small event to celebrate Easter with a single boss that dropped exclusive items.
+|color = #54316A
+}}
+{{EventBox
+|name = Snowflake Gorge
+|link = Snowflake Gorge (SB2 Event)
+|image = Snowflake.png
+|start = December 30th, 2020
+|end = February 6th, 2021
+|duration = 38 Days
+|description = First event made by the Swordburst 2 contributor team, which brought the first exclusive legendary item from a boss.
+|color = #31686A
+}}
+{{EventBox
+|name = Powers Event
+|link = Catacombs (Powers Event)
+|image = Catacombs.png
+|start = January 17th, 2019
+|end = January 31st, 2019
+|duration = 15 Days
+|description = Event organized by Roblox in which Swordburst 2 participated. The event brought an exclusive ability to the game, as well as a catalog item.
+|color = #31356A
+}}
+{{EventBox
+|name = Roblox Heroes Event
+|link = Destroyed Arcadia
+|image = Goblin Hideout.png
+|start = June 5th, 2018
+|end = June 19th, 2018
+|duration = 15 Days
+|description = Event hosted by Roblox in which Swordburst 2 participated. The event did not bring any exclusive items for the game itself, but it did offer two catalog items.
+|color = #31356A
+}}
+{{EventBox
+|name = ThanksGiving Event
+|link = Gorrock the Grove Protector
+|image = Gorrockp.png
+|start = November 22nd, 2017
+|end = December 1st, 2017
+|duration = 10 Days
+|description = Small Thanksgiving event that added a Boss on floor 2 (After a while, its items were added to other bosses on the same floor).
+|color = #6A4A31
+}}
+__NOTOC__
+
+[[Category:Event]]
+[[Category:Information]]

@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Sunset Relic.png | Icon
+Sunset Relic in-game.png | In-game
+</gallery>
+|type = Greatsword
+|rarity = Uncommon
+|level = 24
+|dmg = Clean: 95
+Max: 133
+|crit = 18%
+|obtain = [[Bushback Tortoise]]
+|description = 
+}}
+
+== Overview ==
+'''Sunset Relic''' is an <span style="color:#2BAA44">Uncommon</span> level 24 greatsword dropped by the [[Bushback Tortoise]] in [[Redveil Grove]]. It has a 18% critical chance and deals 95 damage. When [[Upgrading|upgraded]] to +10, it does 133 damage.
+
+The drop rate of this item is 2%.
+
+==Trivia==
+
+[[Category:F2]]
+[[Category:Drop Item]]
+[[Category:Level 24]]
+[[Category:Greatsword]]
+[[Category:Redveil Grove]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:2HSword]]

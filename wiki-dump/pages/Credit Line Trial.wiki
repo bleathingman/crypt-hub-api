@@ -1,0 +1,13 @@
+These notes name who first dropped, crafted, obtained, or owned an item.
+
+This sentence stays on the page.
+
+
+first
+
+*
+* "The first floor to drop this weapon is Floor 10."
+* "The 2nd way to craft it is at the anvil."
+* "Your first attempt to get the drop may fail."
+* "The third skill is used rop their defense."
+*

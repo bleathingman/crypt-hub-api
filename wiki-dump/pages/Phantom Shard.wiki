@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Phantom Shard.png | Icon
+PhantShIng.png | In-game
+</gallery>
+| type = Rapier
+| level = 180
+| rarity = Rare
+| crit = 11%
+| dmg = Clean: 3,038
+Max: 4,860
+| obtain = <s>[[Spiritual Hound]]</s>
+| abilities =
++8% Stamina Regeneration
+| description =}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 180 rapier, dropped from [[Spiritual Hound|Spiritual Hounds]]. It has an 11% critical chance and does 3,038 damage. When [[Upgrading|upgraded]] to +15, it does 4,860 damage. In addition, it grants the user a +8% stamina regeneration buff.
+
+The drop rate for this item is 1.5%.
+
+== Trivia ==
+
+* Both the name and overall design are very good choices, considering the mob it drops from.
+
+[[Category:Event]]
+[[Category:Spooky Hollow]]
+[[Category:Rare]]
+[[Category:Weapons]]
+[[Category:Rapier]]
+[[Category:Drop Item]]
+[[Category:Event Item]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Level 180]]

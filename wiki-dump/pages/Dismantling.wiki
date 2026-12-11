@@ -1,0 +1,19 @@
+== Overview ==
+[[File:Dismantling.png|thumb|right|The dismantling interface.|380x380px]]
+<b>Dismantling</b> is a mechanic that allows the player to destroy items for [[Upgrade Crystal|Upgrade Crystals]], which can be used for {{lc: [[Upgrading]]}}. You can dismantle items at [[The Forge]].
+
+== Dismantling ==
+The item you want to dismantle has to be unequipped. Go onto the side of [[The Forge]] that says <i>Dismantle</i>. Select the item that you want to dismantle and it will tell you what type of [[Upgrade Crystal]] that you will receive, which will match the rarity of the item. Click <i>Dismantle</i> to dismantle the item.
+
+Upgraded weapons will give an added [[Upgrade Crystal]] of the weapon's rarity per each upgrade, meaning a +7 weapon, when dismantled will give the player 8 [[Upgrade Crystal|Upgrade Crystals]] in total.
+
+== Trivia ==
+* A common sword used for getting Common Crystals is the [[Steel Longsword]], [[Steel Katana|Katana]], [[Steel Rapier|Rapier]] or [[Steel Greatsword|Greatsword]] sold in the [[Novice Shop]] for 100 [[Vel]].
+* If a weapon with aura is dismantled, the player will get the [[Auras|aura]] back.
+[[Category:Information]]
+[[Category:Items]]
+[[Category:The Forge]]
+[[Category:Upgrade]]
+[[Category:F6]]
+[[Category:F1]]
+[[Category:Arcadia]]

@@ -1,0 +1,44 @@
+{{ItemID}}
+{{Item infobox
+| image = <gallery>
+Bone Reaper.png | Icon
+ReaperSomethingscytheyes.png | In-game (Current Animation)
+BoneReaperInGame.PNG | In-game (Old)
+</gallery>
+| type = Scythe
+| rarity = Uncommon
+| level = 92
+| crit = 18%
+| dmg = Clean: 1,036
+Max: 1,450
+| obtain = [[Shady Villager]]
+| description = A jagged metal scythe that brutally hacks apart its foes. It seems particularly adept at breaking bones.
+|cost=None}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is an <span style="color:#2BAA44">Uncommon</span> level 92 scythe, dropped from [[Shady Villager|Shady Villagers]] in [[Transylvania]]. It has an 18% critical chance and deals 1,036 damage. When [[Upgrading|upgraded]] to +10, it does 1,450 damage.
+
+This is used in crafting [[Meteor Depths]]. [[File:Meteor Depths.png|25x25px]]
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+*'''Bone Reaper''' is tied with [[Misery's End]] for being the second scythe added to the game, the first was [[Cataclysm]], the fourth being [[Permafrost]], fifth is a tie between [[Dark Harvest]] and [[Hallowing Eye]], and [[Meteor Depths]] is seventh. 
+**Like the other scythes, it is functionally identical to a greatsword.
+* This weapon is included in the models of both [[Shady Villager|Shady Villagers]] and [[Grim the Overseer]].
+*'''Bone Reaper''' is the first <span style="color:#2BAA44">Uncommon</span> scythe.
+* While equipping this scythe, users have reported glitching through the maps of any floor.
+*With the blade being black in color and its edge gray, it shares similar features with [[Mercurius]], [[Almace]], and [[Fleshrender]]. All <span style="color:#2BAA44">Uncommon</span> weapons from the same floor.
+**This group of weapons represent all 4 sword types.
+*The gray color makes up the core of [[Meteor Depths]], the weapon it helps to make.
+*As of '''Version 179''', the <span style="color:#2BAA44">Uncommon</span> weapons of F10 had their levels and damage swapped with the <span style="color:#AEAEAE">Common</span> weapons for balancing.
+*At release, Bone Reaper had their weapon category say Longsword rather than Scythe. This has been fixed
+[[Category:Weapons]]
+[[Category:Uncommon]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Drop Item]]
+[[Category:Scythe]]
+[[Category:Level 92]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]

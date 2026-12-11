@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Unobtainable|desc=This item item is no longer obtainable, it's only available through trading of this item or the [[Gift of Snow]].}}
+{{Item infobox
+|image = <gallery>
+Sled Slayer.png | Icon
+Sled Slayer In-game.png | In-game
+</gallery>
+|type = Limited Rapier
+|obtain = [[Gift System|Gift of Snow]]
+|level = 100
+|rarity = Legendary
+|crit = 11%
+|dmg = 2,602
+|description = 
+|cost=None
+|abilities=*+20% Stamina Regeneration
+*+20% Health Regeneration}}
+
+== Overview ==
+'''Sled Slayer''' is a <span style="color:#970DAA">Legendary</span> level 100 Rapier that is obtained from the [[Gift System|Gift of Snow]] during the 2023 Winter Event. It has an 11% critical chance and deals 2,602 damage. This item is not upgradable. In addition it provides the user a +20% health and stamina regeneration buff.
+
+== Trivia ==
+
+[[Category:Legendary]]
+[[Category:Rapier]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Level 100]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]

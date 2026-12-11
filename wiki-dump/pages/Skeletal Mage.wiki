@@ -1,0 +1,56 @@
+{{Unavailable|type=mob}}
+<span style="font-weight:800;font-size:130%;font-style:italic;background:linear-gradient(360deg,#552672,#a954fd,#552672);-webkit-background-clip:text;color:transparent;text-shadow:0 0 2px rgba(22, 173, 239),0 0px 4px rgba(85, 171, 187),0 1 2px rgba(0, 162, 255);">The Cursed Mage</span><br>
+{{Mob infobox
+|name = Skeletal Mage
+|image = SkeletalMage.png
+|found = *[[Permafrost Purgatory]]
+|respawn time = 45 s
+|hp = 2,750 Hits
+|exp = 6,089 (0.01%)
+|drops =
+*[[Venomous Singularity]] [[File:Venomous Singularity1.png|20x20px]]
+*[[Demon Pride]] [[File:Demon Pride.png|20x20px]]
+*[[Graveborne Gentleman]] [[File:Graveborne Gentleman1.png|20x20px]]
+*[[Nightveil Revenant]] [[File:Nightveil Revenant.png|20x20px]]
+*[[Summon Undead]] [[File:Summon Undead.png|20x20px]]
+*[[Nightmarish Candies]] [[File:Nightmarish Spider Candy1.png|20x20px]][[File:Nightmarish Eye Candy1.png|20x20px]][[File:Nightmarish Skull Candy1.png|20x20px]]
+*[[Nightmare Candy Bag]] [[File:Nightmare Candy Bag.png|20x20px]]
+*[[Nightmare Craft Items]] [[File:Dark Energy.png|20x20px]][[File:Nightmarish Lower Wings.png|20x20px]]
+|vel = 125,000-165,000
+|type=Event Mini-boss
+|dmg= 10 + 9% HP}}
+
+==Overview==
+'''Skeletal Mage''' is a mini-boss of [[Permafrost Purgatory]]. They has 2,750 hits of HP and spawn every 45 s.
+
+When defeated, the player receives 6,089 (0.01%) experience and 125,000-165,000 vel. It has a 20% chance to drop [[Dark Enegy]], a 16% chance to drop  [[Nightmarish Spider Candy]], [[Nightmarish Skull Candy]] or [[Nightmarish Eye Candy]], and a 8% chance to drop [[Nightmare Craft Items|Nightmarish Lower Wings of Terror]], a 6% [[Nightmare Candy Bag]], a 0.8% chance to drop [[Venomous Singularity]], a 0.5% chance to drop [[Demon Pride]], a 0.33334% chance to drop [[Graveborne Gentleman]], a 0.2% chance to drop [[Summon Undead]], and a 0.02% chance to drop [[Nightveil Revenant]].
+
+==Trivia== 
+* This boss originally was going to be a Witch, idea from Bons and Lone but it was rushed and Reizothedev have to make something else
+
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Skills
+! style="text-align:center;" |Description
+|-
+|<span style="color:#ffca28">Arcane Barrage</span>
+[[File:Arcane Barrage.gif|200px]]
+|
+<span style="color:#ffca28">Cooldown Skill:</span> 15s <br>
+<span style="color:#ffca28">Damage:</span> 15% <br>
+<span style="color:#ffca28">Description:</span> Skeletal Mage will cast a homing magic spell that chases players around him dealing damage at massive rate.
+|-
+|<span style="color:#ffca28">Arcane Blasts</span>
+[[File:Arcane Blasts.gif|200px]]
+|
+<span style="color:#ffca28">Cooldown Skill:</span> 30s <br>
+<span style="color:#ffca28">Damage:</span> 75% <br>
+<span style="color:#ffca28">Description:</span> Skeletal Mage will cast a wide spread magic attack around him dealing deadly damage.
+|}
+
+
+[[Category:Event]]
+[[Category:Permafrost Purgatory]]
+[[Category:Mob]]
+[[Category:Mobs]]
+[[Category:Event Mob]]

@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item_infobox|name=Superior|type=Longsword|rarity=Legendary|level=285|dmg=Clean: 9,763
+Maxed: 19,526|crit=12%|obtain=[[Warlord]]|image=<gallery>
+Superior.png | Icon
+Superior In-game.png | In-game
+</gallery>|abilities=
+*+6% health regeneration
+*+6% stamina regeneration}}
+
+==Overview==
+Superior is a <span style="color:#970DAA">Legendary</span> level 285 longsword dropped by [[Warlord]] in [[Sector-235]]. It has a 12% critical chance and does 9,763 damage. When upgraded to +20, it does 19,526 damage. In addition, it grants the user a +6% health regeneration and stamina regeneration buffs.
+
+This is used in crafting [[Omen]]. [[File:Omen.png|25x25px]]
+
+The drop rate for this item is 0.1%.
+
+== Trivia==
+
+*[[Warlord]], the mini-boss this weapon drops from, wields a larger version of '''Superior'''.
+**Despite being held like a greatsword by '''Warlord''', this drops as a long sword.
+**This also adds to the list of bosses to drop their own weapon.
+*The end of Superior's Blade is similar to that of [[Life's Limit]] or [[Hellreaver]].
+*'''Superior''' also has similarities to [[Shade]], sharing some of its colour palette and both having a glowing icon on the blade 
+**However, the icon on '''Superior''' is different to that of [[Shade]].
+*Each weapon type in '''Sector-235''' has 2 lvl 285 <span style="color:#970DAA">Legendary</span> each, with the exception of this sword being the only lvl 285 longsword.
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Longsword]]
+[[Category:Legendary]]
+[[Category:Level 285]]
+[[Category:1HSword]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Weapons]]

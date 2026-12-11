@@ -1,0 +1,222 @@
+{{Location infobox
+|image = <gallery>
+newf8.png | Preview
+F8 Revamp.png | Revamp (Old)
+F8 Thumb.png | Preview (Oldest)
+SAO Floor 47.webp | Anime
+</gallery>
+|floor = 8
+|theme = F8
+|type = Inhabited
+|inhabitants = 
+*[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+*[https://swordburst2.fandom.com/wiki/Chests#Gold Gold Chest]
+* [[Giant Praying Mantis]]
+* [[Petal Knight]]
+* [[Leaf Rhino]]
+* [[Sky Raven]]
+* [[Wingless Hippogriff]]
+* [[Forest Wanderer]]
+* [[Dungeon Crusader]]
+* [[File:MinibossIcon.png|20px]] [[Hippogriff]]
+* [[File:BossIcon.png|20px]] [[Formaug the Jungle Giant]]
+<center>Removed</center>
+*<s>[[Mimic]]</s>
+|level = 65 - 75+
+|description = A rather beautiful floor, giving the sense of paradise, despite the fact that fierce monsters inhabit this floor.  There are ruins in some areas of the map, suggesting that this floor was once inhabited by a civilization, before being terrorized by their invaders.}}
+==Overview==
+<b>Blooming Plateau</b> is the 8th floor in the game. It is a picturesque plateau, featuring many trees, stone ruins and huge flora. It is an inhabited floor, consisting of 6 different sub-areas.
+
+*[[Divine Garden]]
+*[[Bellesea Keep]]
+*[[Bellesea Peak]]
+*[[Ruined Temple]]
+*[[Mechanical Labyrinth]]
+*[[Giant's Lair]]
+
+It is unlocked after defeating [[Smashroom|Smashroom the Mushroom Behemoth]] in [[Entoloma Gloomlands]].
+
+==Map Description==
+<div class="mw-collapsible mw-collapsed" style="border: 1px solid #ccc; padding: 30px; margin-bottom: 20px; background-color: #202020;">
+<div class="mw-collapsible-toggle">[Click to Expand/Collapse]</div> <div class="mw-collapsible-content">
+<br><br>
+In this area, the player spawns in the [[Divine Garden]], overlooking a large body of water. Surrounding the spawn location are [[Giant Praying Mantis]]es, [[Petal Knight]]s, [[Leaf Rhino]]s, and [[Sky Raven]]s. The primary island is largely flat with tall, thin trees, gigantic flora, cobblestone paths and some stone ruins.
+
+The mini-boss of this floor is the [[Hippogriff]]. It can be found by going up the '''right''' giant, highly-reflective staircase - the other leads nowhere and exists to confuse players.
+
+At the edge of the island, directly opposite of the spawn pad, is [[Bellesea Keep]]. A large portal lies on the balcony at the end of the castle, leading to the [[Ruined Temple]], a large ring surrounded by cobblestone paths and several buildings as well as the tower. It is inhabited by several '''Leaf Rhinos''' and '''Sky Ravens'''.
+
+The boss maze is the [[Mechanical Labyrinth]]. Its main inhabitants are large hordes of [[Forest Wanderer]]s, though further into the dungeon, [[Wingless Hippogriff|Wingless Hippogriffs]] and [[Dungeon Crusador]]s are present. At the end of the maze is a staircase which leads to the [[Giant's Lair]], containing [[Formaug the Jungle Giant]], four '''Dungeon Crusadors''' and a door leading to the teleporter room.
+
+</div></div>
+
+==Interactive Map==
+<interactive-map name="Blooming Plateau (F8)" />
+
+== Trivia==
+*The floor is based on the main settlement of the 47th floor in Sword Art Online, [[w:c:SAO:Floria|Floria]].
+*This is the first floor to have teleport pads within it aside from the usual spawn and boss room ones.
+*This is the first floor to have multiple legendary drops, being [[Valikaze]] and the [[Dragonskull Robe]].
+*The tree in the boss room is most likely [[Wikipedia:Yggdrasil|Yggdrasil]].
+*This is the only floor to not have an uncommon armor drop.
+* The old spawn area was similar to the spawn area in Swordburst Online's Floor 8 but more detailed.
+*As of '''July 18th, 2020''', this floor has been revamped.
+** It was soon after adjusted to be less bright as, prior to this, it was quite difficult to see when in '''Bellesea Keep''', however, this was done by just haphazardly lowering the ambient brightness, making the entirety of the floor very dark compared to its bright, sunny skybox and intended theme.
+*As of '''July 29th, 2022''', this floor has been revamped a second time, reverting '''Bellesea Keep''' to its original state and doing other things to significantly improve the floor such as adding ruins, more foliage and fixing the aforementioned lighting.
+**This second revamp was done by [https://www.roblox.com/users/1390415574 EpicFishBowl]
+*There are no shared drops among the mobs on this floor
+*Strangely, level 70 drops can be found across all rarities excluding legendary.
+
+==Drops==
+<div style="border: 1px solid #54c6d2; padding: 2px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 5px; clear: both;">
+<b><center>Tributes dropped on this floor.</center></b>
+</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="90" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="2" bordercolor="#54c6d2" bordersize="1" ;="" clear:="" both;"="">
+Azure Starlight.png|<center><b><big>[[Azure Starlight]]</big></b></center>|link=Azure Starlight
+Blitzvollmond.png|<center><b><big>[[Blitzvollmond]]</big></b></center>|link=Blitzvollmond
+</gallery>
+|}
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #54c6d2" | Enemy
+! style="text-align:center; background-color: #54c6d2" | Respawn Time
+! style="text-align:center; background-color: #54c6d2" | Health
+! style="text-align:center; background-color: #54c6d2" | Exp
+! style="text-align:center; background-color: #54c6d2" | Damage
+! class="unsortable" style="text-align:center; background-color: #54c6d2" | Vel
+! class="unsortable" style="text-align:center; background-color: #54c6d2" | Drops
+|-
+|[[Giant Praying Mantis]]
+|30s
+|24,000
+|165
+|550
+|50 - 100
+|{{ItemIcon|Esperanza}}
+|-
+|[[Petal Knight]]
+|30s
+|30,000
+|180
+|650
+|50 - 100
+|{{ItemIcon|Endarkener}}{{ItemIcon|Petal Knight Cloak}}{{ItemIcon|Petal Knight Helmet}}
+|-
+|[[Leaf Rhino]]
+|30s
+|35,000
+|195
+|650
+|50 - 100
+|{{ItemIcon|Final Wish}}{{ItemIcon|Jade Blade}}
+|-
+|[[Sky Raven]]
+|30s
+|37,500
+|203
+|800
+|50 - 100
+|{{ItemIcon|Breeze}}{{ItemIcon|Aspiration}}
+|-
+|[[Forest Wanderer]]
+|30s
+|41,000
+|203
+|735
+|50 - 100
+|{{ItemIcon|Lycophyte Claymore}}{{ItemIcon|Skull Mask}}{{ItemIcon|Mending Spirit}}
+|-
+|[[Wingless Hippogriff]]
+|30s
+|45,500
+|203
+|800
+|50 - 100
+|{{ItemIcon|Radiance}}{{ItemIcon|Mending Spirit}}
+|-
+|[[Dungeon Crusader]]
+|30s
+|95,000
+|248
+|1,000
+|50 - 100
+| {{ItemIcon|Council}}{{ItemIcon|Shadow's Edge}}{{ItemIcon|Trident Shield}}{{ItemIcon|Mending Spirit}}
+|}
+
+===Chests===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #54c6d2" | Chests
+! style="text-align:center; background-color: #54c6d2" | Respawn Time
+! style="text-align:center; background-color: #54c6d2" | Health
+! class="unsortable" style="text-align:center; background-color: #54c6d2" | Vel
+! class="unsortable" style="text-align:center; background-color: #54c6d2" | Drops
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+|1m 30s
+|1
+|150 - 375
+| {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Gold Gold Chest]
+|3m
+|1
+|500 - 3,000
+| {{ItemIcon|Moonless Sky}} {{ItemIcon|Ryu}} {{ItemIcon|Life's Privilege}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #54c6d2" | Enemy
+! style="text-align:center; background-color: #54c6d2" | Respawn Time
+! style="text-align:center; background-color: #54c6d2" | Health
+! style="text-align:center; background-color: #54c6d2" | Exp
+! style="text-align:center; background-color: #54c6d2" | Damage
+! class="unsortable" style="text-align:center; background-color: #54c6d2" | Vel
+! class="unsortable" style="text-align:center; background-color: #54c6d2" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Hippogriff]]</b>
+|45s
+|275,000
+|600
+|1,350
+|150 - 450
+| {{ItemIcon|Ryu}} {{ItemIcon|Life's Privilege}} {{ItemIcon|Conqueror}}{{ItemIcon|Amethyst Prismblade}}{{ItemIcon|Cobalt Titan}}{{ItemIcon|Holy Knight Shield}}{{ItemIcon|Mending Spirit}}
+|-
+|[[File:BossIcon.png|20px]] <b>[[Formaug the Jungle Giant]]</b>
+|1m 30s
+|375,000
+|2,338
+|1,500
+|150 - 450
+|{{ItemIcon|Formaug's Demise}}{{ItemIcon|Trinity}}{{ItemIcon|Valikaze}}{{ItemIcon|Rosa Expanse}}{{ItemIcon|Crystalized Spear}}{{ItemIcon|Dragonskull Robe}} {{ItemIcon|Formaug's Necklace}} {{ItemIcon|Guardian Angel}} {{ItemIcon|Summon Tree}}
+|}
+
+===Mob Removed===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #54c6d2" | Enemy
+! style="text-align:center; background-color: #54c6d2" | Respawn Time
+! style="text-align:center; background-color: #54c6d2" | Health
+! style="text-align:center; background-color: #54c6d2" | Exp
+! style="text-align:center; background-color: #54c6d2" | Damage
+! class="unsortable" style="text-align:center; background-color: #54c6d2" | Vel
+! class="unsortable" style="text-align:center; background-color: #54c6d2" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <s><b>[[Mimic]]</b></s>
+|30s
+|225 Hits
+|250
+|6%
+|75 - 350
+|{{ItemIcon|Gift of Mimics}}
+|}
+
+[[Category:F8]]
+[[Category:Blooming Plateau]]
+[[Category:Locations]]
+[[Category:Floors]]
+[[Category:Tributes]]
+[[Category:Level 70]]
+[[Category:Level 72]]
+[[Category:Level 75]]

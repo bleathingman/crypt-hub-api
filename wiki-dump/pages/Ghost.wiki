@@ -1,0 +1,32 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = Ghost
+|image = PhaseRoomGhost.png
+|found = *[[Permafrost Purgatory]]
+|respawn time = 30s
+|hp = 100 Hits
+|exp = 1,218 (0.002%)
+|drops =
+*[[Bloodwing]] [[File:Bloodwing.png|20x20px]]
+*[[Rotblight Husk]] [[File:Rotblight Husk.png|20x20px]]
+*[[Skincarver Acolyte]] [[File:Skincarver Acolyte.png|20x20px]]
+*[[Nightmarish Candies]] [[File:Nightmarish Spider Candy.png|20x20px]][[File:Nightmarish Eye Candy.png|20x20px]]
+*[[Nightmare Candy Bag]] [[File:Nightmare Candy Bag.png|20x20px]]
+|vel = 40,000-90,000
+|type=Event Mob
+|dmg= 6% HP}}
+
+==Overview==
+'''Ghost''' is a mob of [[Permafrost Purgatory]]. They has 100 hits of HP and spawn every 30s.
+
+When defeated, the player receives 50 experience and 100-500 vel. It has a 4% chance to drop [[Rotblight Husk]] or [[Bloodwing]], a 2% chance to drop [[Skincarver Acolyte]] or [[Nightmare Candy Bag]], and a 8% chance to drop [[Nightmarish Eye Candy]] and [[Nightmarish Spider Candy]].
+
+==Trivia== 
+*
+
+
+[[Category:Event]]
+[[Category:Permafrost Purgatory]]
+[[Category:Mob]]
+[[Category:Mobs]]
+[[Category:Event Mob]]

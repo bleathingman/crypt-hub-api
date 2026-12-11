@@ -1,0 +1,39 @@
+
+{{Mob infobox
+| found = *[[Transylvania]]
+*[[Old Transylvania]] 
+*[[Elm Street]] 
+*[[Upper Transylvania]] 
+*[[Central Transylvania]]
+| drops =
+* [[Insomnia]] [[File:Insomnia.png|20x20px]]
+* [[Solaris]] [[File:Solaris.png|20x20px]]
+| image = <gallery>
+grunt.png 
+</gallery>
+| hp =70,000 
+| respawn time =30s 
+| vel =1 - 35
+| exp = 233
+| description = A dark variant of the Boneling from Hidden Wilds. It possesses identical animations as the Rotling.
+|dmg=825|type=Mob}}
+
+==Overview==
+The <b>{{PAGENAME}}</b> is a mob found in [[Transylvania]]. 
+
+It has a 1% chance of dropping [[Insomnia]] or [[Solaris]].
+
+== Trivia==
+*This mob is a resized and recolored version of the [[Rotling]].
+*Although difficult to see due to the dark lighting in '''Transylvania''', the '''Grunt''' has a dark-gray shell and a crimson body.
+*The '''Grunt '''is faster than a player that is not sprinting. 
+**This, combined with its large attack range, makes it very annoying to deal with for weaker players.
+***Its attack range is comparable to that of the sword [[Worldslayer]], though '''Grunts''' reach in all directions at once, not just vertically or horizontally.
+
+[[Category:Mobs]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Old Transylvania]]
+[[Category:Elm Street]]
+[[Category:Upper Transylvania]]
+[[Category:Central Transylvania]]

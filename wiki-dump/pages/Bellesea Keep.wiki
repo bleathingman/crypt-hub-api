@@ -1,0 +1,57 @@
+{{Location_infobox
+|name = Bellesea Keep
+|image =
+<gallery>
+Bellesea Keep Revamp.png | Preview
+bellesea keep.png | Preview (Old)
+</gallery>
+|floor = [[Blooming Plateau|F8]]
+|level = 70 - 72
+|type = Inhabited
+|theme = F8
+|inhabitants = 
+* [[Petal Knight]]
+* [[Sky Raven]]
+}}
+== Overview ==
+The '''Bellesea Keep''' is a sub-area located within [[Blooming Plateau]]. It is an inhabited area, home to the [[Sky Raven]] and the [[Petal Knight]].
+
+This sub-area leads to a teleportation pad to the boss dungeon.
+<br style="clear:both;" />
+
+==Trivia==
+*There is a truss on one of the walls of the castle that allow a player to climb on top of the ramparts of the castle.
+*In the '''Blooming Platea'''<nowiki/>'''u''''s first remaster, the castle was recolored to be bright, pastel blue and highly reflective. With the second remaster, it was reverted back due to visibility issues.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #54c6d2" | Enemy
+! style="text-align:center; background-color: #54c6d2" | Respawn Time
+! style="text-align:center; background-color: #54c6d2" | Health
+! style="text-align:center; background-color: #54c6d2" | Exp
+! style="text-align:center; background-color: #54c6d2" | Damage
+! class="unsortable" style="text-align:center; background-color: #54c6d2" | Vel
+! class="unsortable" style="text-align:center; background-color: #54c6d2" | Drops
+|-
+|[[Petal Knight]]
+|30s
+|30,000
+|180
+|650
+|50 - 100
+|{{ItemIcon|Endarkener}}{{ItemIcon|Petal Knight Cloak}}{{ItemIcon|Petal Knight Helmet}}
+|-
+|[[Sky Raven]]
+|30s
+|37,500
+|203
+|800
+|50 - 100
+|{{ItemIcon|Breeze}}{{ItemIcon|Aspiration}}
+|}
+
+[[Category:Locations]]
+[[Category:Blooming Plateau]]
+[[Category:F8]]
+[[Category:Level 70]]
+[[Category:Level 72]]

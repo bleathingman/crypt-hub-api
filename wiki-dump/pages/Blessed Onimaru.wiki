@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name=Blessed Onimaru
+|image= <gallery>
+Blessed Onimaru.png | Icon
+Blessed Onimaru In-game.png | In-game
+</gallery>
+|type=Limited Greatsword
+|rarity=Rare
+|level=145
+|dmg=3,360
+|crit=18%
+|abilities=+3% Health Regeneration
++3% Stamina Regeneration
+|cost=None
+|obtain=[[Ghost of the Present]]
+|description=
+}}
+
+==Overview==
+'''Blessed Onimaru''' was a <span style="color:#117CAE">Rare</span> level 145 Greatsword dropped by [[Ghost of the Present]] in [[Frosty Fields]] during the 2023 Winter Event. It has an 18% crit chance and does 3,360 damage. This weapon can not be upgraded to do more damage. In addition, it grants a +3% health and stamina regeneration buff.
+
+The drop rate is 1%.
+
+== Trivia==
+
+
+[[Category:Rare]]
+[[Category:Greatsword]]
+[[Category:Event Item]]
+[[Category:Items]]
+[[Category:Level 145]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:2HSword]]
+[[Category:Mini-Boss Drop]]
+[[Category:Event Mini-Boss Drop]]

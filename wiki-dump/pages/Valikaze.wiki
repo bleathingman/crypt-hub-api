@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Valikaze.png | Icon
+Valikazeingame.png | In-game
+</gallery>
+|rarity = Legendary
+|level = 75
+|dmg = Clean: 902
+Max: 1,804
+|crit = 15%
+|type = Katana
+|obtain = [[Formaug the Jungle Giant]]
+|description = An elegant katana with a beautiful light-gold, lilac and neon white color scheme. It has a serrated, neon edge and a holy appearance.
+|cost=None|abilities=+3% Health Regeneration
++4% Stamina Regeneration}}
+
+== Overview ==
+<b>Valikaze</b> is a level 75 <span style="color:#970DAA">Legendary</span> katana, dropped from [[Formaug the Jungle Giant]] in [[Blooming Plateau]]. It has a 15% critical chance and deals 902 damage. When [[Upgrading|upgraded]] to +20, it does 1,804 damage. In addition, it grants the user a +3% health regeneration buff and +4% stamina regeneration buff.
+
+The drop rate for this item is 0.25% 
+
+== Trivia ==
+*'''Valikaze''' is the first <span style="color:#970DAA">Legendary</span> katana.
+* This is one of the <span style="color:#970DAA">Legendary</span> items in '''Blooming Plateau''', the other being [[Dragonskull Robe]].
+* There was a bug where '''Valikaze''' didn't register attacks when '''Blooming Plateau''' first came out.
+* A +10, '''Valikaze''' does slightly more damage than a +15 rare of the same level.
+*'''Valikaze'''<nowiki/>'s name's meaning is likely a combination of Estonian and Japanese, as "sound wind", or possibly the combination of English and Japanese, as "Valiant wind"
+* People often address this weapon as "Vali" as a nickname.
+*When maxed, this katana deals the exact same amount of damage as a maxed [[Z Striker]] or [[Doomslayer]].
+*This weapon had its regeneration values changed on '''November 28th, 2022'''.
+[[Category:Blooming Plateau]]
+[[Category:Drop Item]]
+[[Category:F8]]
+[[Category:Katana]]
+[[Category:Legendary]]
+[[Category:Level 75]]
+[[Category:Weapons]]
+[[Category:Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]

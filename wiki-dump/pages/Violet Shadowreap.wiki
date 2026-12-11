@@ -1,0 +1,27 @@
+{{ItemID}}
+{{Item_infobox|name=Violet Shadowreap|type=Scythe|rarity=Rare|level=160|dmg=Clean: 2,300
+Maxed: 3,680|crit=18%|obtain=[[Armageddon Eagle]]|image=<gallery>
+Violet Shadowreap.png | Icon
+violetsomethingphaseroomyes.png | In-game (Current Animation)
+Violet Shadowreap ingame.png | In-game (Old)
+</gallery>|abilities=+5% Stamina Regeneration|cost=}}
+==Overview==
+'''Violet Shadowreap''' is a <span style="color:#117CAE">rare</span> level 160 scythe dropped by [[Armageddon Eagle|Armageddon Eagles]] in [[Hypersiddia]]. It has an 18% critical chance and deals 2,300 damage. When upgraded to +15, it does 3,680 damage. In addition, it grants the user a +5% stamina regeneration buff.
+
+The drop rate for this item is 1%.
+==Trivia==
+*Upon release, this weapon was incorrectly set to be a <span style="color:#970DAA">legendary</span>. Likewise, [[DragonFang Scythe|Dragonfang Scythe]] (added in the same update) was incorrectly set to be <span style="color:#117CAE">rare</span>. Presumably, their rarities were mixed up. This was fixed shortly after their addition.
+*Despite being Level 160, '''Violet Shadowreap''' deals less damage than other Level 160 weapons. This is most likely an oversight.
+*This scythe's model is an edited version of [[Rejuvenator]]. The two scythes are very similar, with the main differences being their color schemes and the shapes of their blades.
+*This weapon, due to the back shaft being so large, resembles more of a pickaxe than scythe. [[Misery's End]] also has a similar occurrence as this.
+
+[[Category:Scythe]]
+[[Category:Rare]]
+[[Category:Level 160]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Items]]

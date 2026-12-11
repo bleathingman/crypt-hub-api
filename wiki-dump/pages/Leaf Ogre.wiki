@@ -1,0 +1,29 @@
+{{Mob infobox
+|image =
+<gallery>
+LeafO.png| Current
+Leaf Ogre AB.png |Ayana's Birthday
+</gallery>
+|found = *[[Redveil Grove]]
+*[[Ancient Forest]]
+*[[Redveil Plains]]
+|type = Mob
+|respawn time = 30s
+|exp = 34
+|vel = 10 - 25
+|hp = 625
+|dmg = 90
+|description = A small creature protected within its many layers of autumn leaves.
+|drops=[[Gem Blade]] [[File:Gem Blade.png|20x20px]]
+}}
+== Overview ==
+The '''Leaf Ogre''' is a mob found in [[Redveil Grove]]. It has 625 HP and spawns every 30 seconds.
+
+When defeated, the player will obtain 34 [[Experience]] and 10 - 25 [[Vel]]. It has a 4% chance to drop [[Gem Blade]]. 
+
+== Trivia ==
+* This mob's model was re-used for the [[Snowgre]] in the [[Avalanche Expanse]], a stronger variant of this mob with different colors and no leaves on its shoulder.
+[[Category:Mobs]]
+[[Category:F2]]
+[[Category:Redveil Grove]]
+[[Category:Leafy Plains]]

@@ -1,0 +1,31 @@
+{{Mob_infobox
+|name = DJ Reaper
+|image = DJ Reaper.png
+|type = Mob
+|found = 
+*[[Hypersiddia]]
+*[[Lair of Deceit]]
+|respawn time = 30s
+|hp = 210,000
+|exp = 400
+|vel = 100 - 600
+|drops = 
+*[[Alaric]] [[File:Alaric.png|20x20px]]
+*[[Nova Star]] [[File:Nova Star.png|20x20px]]
+*[[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=|dmg=~3000}}
+
+== Overview==
+The '''DJ Reaper''' is an enemy found in [[Hypersiddia]]. When defeated, it grants the player 400 [[Experience]] and has a 1% chance to drop [[Alaric]], [[Nova Star]] or [[Upgrade Crystal|Upgrade Crystal]].
+<br style="clear:both;" />
+
+==Trivia==
+
+*This is one of four reapers, the others being the regular [[Reaper]], [[Elite Reaper]], [[Pumpkin Reaper]] and [[Duality Reaper]].
+
+[[Category:F11]]
+[[Category:Mobs]]
+[[Category:Hypersiddia]]
+[[Category:Dungeon]]
+[[Category:Lair of Deceit]]
+[[Category:Reaper]]

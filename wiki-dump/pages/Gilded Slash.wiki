@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|name={{PAGENAME}}
+|type=Scythe
+|rarity=Tribute
+|level=65
+|dmg=Clean: 1,500
+Max: 3,000
+|crit=20%
+|abilities=*+25% Health Regeneration
+*+25% Stamina Regeneration
+|obtain=[[Desolate Dunes]]
+|image = <gallery>
+Gilded Slash.png | Icon
+Gilded Slash in-game.png| In-game
+</gallery>
+}}
+==Overview==
+'''{{PAGENAME}}''' is a {{Tribute}} level 65 Scythe, dropped by All mobs except [[Sa'jun the Centurian Chieftain]] in [[Desolate Dunes]]. It has a 20% critical chance and does 1,500 damage. When upgraded to +20, it does 3,000 damage. In addition, it grants the user a 25% buff to both Stamina and Health Regeneration.
+
+The drop rate for this item are:
+*'''0.004% (1/25,000)''' from [[Desolate Dunes|normal mobs]]
+*'''0.01% (1/10,000)''' from [[Fire Scorpion]]. [[File:MinibossIcon.png|20x20px]]
+
+
+[[Category:Items]]
+[[Category:Tribute]]
+[[Category:Scythe]]
+[[Category:Level 65]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

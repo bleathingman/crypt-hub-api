@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item infobox
+|name=Dystopian Guardian
+|image=<gallery>
+Dystopian_Guardian.png | Icon
+DystopianFront.png | In-game (Front)
+DystopianBack.png | In-game (Back)
+</gallery>
+|type=Armor
+|rarity=Rare
+|level=250
+|def=Clean: 86,930
+Max: 121,702
+|abilities=* +9% Health Regeneration
+* +6% Stamina Regeneration
+|obtain=[[Scav]]
+|description=TBA}}
+==Overview==
+'''Dystopian Guardian''' is a level 250 <span style="color:#117CAE">Rare</span> armor, dropped by [[Scav|Scavs]] in [[Sector-235]]. At base, it has a defense of 86,930. When [[Upgrading|upgraded]] to +15, it provides the player 121,702 defense. In addition, it grants the user a 9% health regeneration buff and a 6% stamina regeneration.
+
+This is used in crafting [[Phasmatic Cybersuit]]. [[File:Phasmatic Cybersuit.png|25x25px]]
+
+The drop rate for this item is 1%.
+
+==Trivia==
+*On July 27th, '''{{PAGENAME}}''''s buffs changed from 1% health and stamina to 9% health and 6% stamina.
+*Upon the release of '''Floor 12''', '''Dystopian Guardian''' had even more defense than [[Negative Suit]] despite it being a <span style="color:#117CAE">Rare</span>. This was fixed by nerfing it on August 15th, 2023.
+[[Category:Rare]]
+[[Category:Armor]]
+[[Category:Level 250]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Items]]

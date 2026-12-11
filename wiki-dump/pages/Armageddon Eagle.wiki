@@ -1,0 +1,36 @@
+{{Mob_infobox
+|name = {{PAGENAME}}
+|image = Armageddon Eagle.png
+|type = Mob
+|found = 
+* [[Hypersiddia]]
+* [[Cybernetic Citadel]]
+* [[HighwayIntersection]]
+* [[Malware Gateway]]
+* [[Lair of Deceit]]
+|respawn time = 30s
+|hp = 168,750
+|exp = 600
+|vel = 100 - 500
+|drops = 
+*[[Energy Blade (Purple)]] [[File:Energy Blade (Purple).png|20x20px]]
+*[[Violet Shadowreap]] [[File:Violet Shadowreap.png|20x20px]]
+*[[Lich Blade]] [[File:Lich Blade.png|20x20px]]
+*[[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=|dmg=2450}}
+
+==Overview==
+The '''Armageddon Eagle''' is a mob found in [[Hypersiddia]]. When defeated, it grants the player with 600 [[Experience]] and may drop [[Energy Blade (Purple)]], [[Lich Blade]], [[Upgrade Crystal|Legendary Upgrade Crystal]] or [[Violet Shadowreap]].
+
+==Trivia==
+
+*This mob seems to be a stronger variant of the [[Command Falcon]], being very similar but with a larger size, different coloration and different patterns.
+**Ironically, it had less drops than them, which is no longer true with the addition of the [[Violet Shadowreap]].
+
+[[Category:F11]]
+[[Category:Mobs]]
+[[Category:Hypersiddia]]
+[[Category:Dungeon]]
+[[Category:Lair of Deceit]]
+[[Category:HighwayIntersection]]
+[[Category:Malware Gateway]]

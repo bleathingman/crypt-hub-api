@@ -1,0 +1,37 @@
+{{Mob_infobox
+|name = Command Falcon
+|image = Command Falcon-0.png
+|type = Mob
+|found = *[[Hypersiddia]]
+*[[HighwayIntersection]]
+*[[Cybernetic Citadel]]
+*[[Malware Gateway]]
+*[[Miniboss Arena]]
+*[[Lair of Deceit]]
+|respawn time = 30s
+|hp = 101,250
+|exp = 500
+|vel = 75 - 250
+|drops =
+* [[God Module]] [[File:God Module.png|20x20px]]
+* [[Portalripper]] [[File:Portalripper.png|20x20px]]
+* [[Y Striker]] [[File:Y Striker.png|20x20px]]
+* [[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description = A robot designed after the Sky Ravens in Floor 8. It is composed of black metal, with some feathers around the head and tail for decoration, and feather-like lasers on the edge of the "wings". Whatever purpose it had before it turned rogue is unknown.
+|dmg=1,000}}
+==Overview==
+The '''Command Falcon''' is a mob found in [[Hypersiddia]]. When defeated, it grants the player 500 [[Experience]] and may drop [[Y Striker]], [[God Module]], [[Portalripper]] and [[Upgrade Crystal|Legendary Upgrade Crystal]].
+
+==Trivia==
+*As part of '''Hypersiddia'''’s Dungeon Update, <b>{{PAGENAME}}</b> now possesses blue trails at the end of its wings.
+*The '''Command Falcon''' is very similar to the [[Sky Raven]] from [[Blooming Plateau]]. They have the same model but the '''Command Falcon''' has a dark blue color scheme.
+*The name ''''Command Falcon'''<nowiki/>' may be a reference to the character Captain Falcon from F-Zero.
+[[Category:Mobs]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Dungeon]]
+[[Category:Lair of Deceit]]
+[[Category:HighwayIntersection]]
+[[Category:Cybernetic Citadel]]
+[[Category:Malware Gateway]]
+[[Category:Miniboss Arena]]

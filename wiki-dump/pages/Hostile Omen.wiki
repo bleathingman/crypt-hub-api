@@ -1,0 +1,28 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image =Hostile Omen.png
+|found = *[[Spooky Hollow (SB2 Event)|Spooky Hollow]]
+*[[Saint Inn]]
+*[[Elkwood Wilderness]]
+|respawn time = 30s
+|hp = 35 Hits
+|exp = 40
+|drops = [[Hallow Merchant]] [[File:Hallow Merchant.png|20x20px]]
+|vel = 50 - 75
+|type=Event Mob
+|dmg=4% HP}}
+
+== Overview ==
+The '''{{PAGENAME}}''' was a mob found in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. When defeated, it had a 4% chance to drop [[Hallow Merchant]]
+
+==Trivia==
+
+* The '''Hostile Omen''' was a recolor of the [[Reaper]], though with different particles and without eyes or quills.
+
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Spooky Hollow]]
+[[Category:Reaper]]
+[[Category:Saint Inn]]
+[[Category:Elkwood Wilderness]]

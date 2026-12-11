@@ -1,0 +1,13 @@
+== Overview ==
+The '''Party''' system was introduced in '''Version 54'''. This allows you to create a party with other people in your server by going to the Menu > Players and then clicking 'Party' next to their name to invite them to your current party, creating a new party if you are not currently in one. 
+
+The party menu appears in the top right of the screen. It shows the health of all its members and prevents PvP damage between party members. The leader is shown by a star next to the player's name. Party members do not share [[experience]], [[Vel]] or drops. Players that leave a server do not get removed from the party.
+
+In late '''2025''' or early '''2026''', a feature was added to this "system", now allowing the "Better With Friends" quests (both daily and weekly) to be completed through this option without the need to add unknown people to your '''Roblox''' connections.
+
+== Trivia ==
+* The party system once allowed up to four players at maximum per party, though this was later increased to eight.
+** Before the increase, there was a glitch that allowed parties to include more than four users. This was often used for large PvP battles between different groups.
+* Drop chances do not change if all party members are attacking the same mob. This is a common misconception, much like the idea that more players fighting the same mob decreases drop chances.
+*After almost '''8 years''', this system was finally given a real use.
+[[Category:Information]]

@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Crimson Blaze.png | Icon
+Crimson Blaze in game.png | In-game
+Crimson Blaze in game G.gif | Aura Effect
+</gallery>
+|type= (Limited Katana)
+|rarity=Tribute
+|level=400
+|dmg=Clean: 28,700
+Max: 57,400
+|crit=42%
+|abilities=*+65% Health Regeneration
+*+65% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 250.000.000
+|obtain=[[Frosty Fields]]}}
+
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 400 Katana, purchasable for 250,000,000 Vel from the [[Frosty Fields Exclusive Shop]]. It has a 42% critical chance and does 28,700 damage. When [[Upgrading|upgraded]] to +20, it does 57,400 damage. In addition, it grants the user a +65% health regeneration buff and +65% stamina regeneration buff.
+
+==Trivia==
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Katana]]
+[[Category:Level 400]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Frosty Fields]]

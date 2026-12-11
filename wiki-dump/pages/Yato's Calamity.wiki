@@ -1,0 +1,48 @@
+{{ItemID}}
+<div style="background-color: #3A638C; border: 1px solid #393756; padding: 10px; margin: 10px 0;">
+<i>Do not confuse with the main developer's sword, [[Yato's Calamity]]. Sharing the same name may lead to confusion.</i>
+</div>
+{{DISPLAYTITLE:Yato's Calamity}}
+{{Item infobox
+|name = Yato's Calamity
+| image = <gallery>
+Yato's Calamity.png | Icon
+YatosCalamity.webp | In-game
+Yato's Calamity Hitbox.png | Hitbox
+</gallery>
+| type = Administrator Blade <small>(Greatsword)</small>
+| level = 450
+| rarity = Tribute
+| crit = 35%
+| dmg = 90,000
+| obtain = [[Rekindled Unborn]]
+| abilities =
+*  60% Health Regeneration
+*  60% Stamina Regeneration
+| description =}}
+==Overview==
+<b>Yato's Calamity</b> is a level 450 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Greatsword dropped by [[Rekindled Unborn]] in [[Undershroud]]. It has a 35% critical chance and does 90,000 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +60% health and stamina regeneration buff, as well as a [[Cosmetic Tags|Cosmetic Tag]].
+
+The drop rate for this weapon is 0.002% (1/50,000).
+
+==Trivia==
+*This weapon is the original version of [[Yato's Calamity]].
+*This is the longest obtainable weapon in the game.
+*Interestingly, this weapon's hitbox is much longer than its model, making it even more powerful and desired. (See picture above.)
+*Having the same name as its counterpart, there may be a chance that it is the first item in the game to share a name with another weapon, or it could be that the original weapon changed its name at some point.
+*This weapon was changed to level 415 on the 10th of October, 2025.
+*This weapon was changed to level 450 on the 25th of October, 2025.
+
+{{OriginalExternalCredits|creator=[https://x.com/shi_b_a/highlights @shi_b_a (芝)]|source=[https://x.com/shi_b_a/status/1120482090708078592 Original Design]|desc=The original design was published on April 22, 2019, on the social media platform 'X'.|img=[[File:Original design 1.png|140px|right]]}}
+[[Category:Tribute]]
+[[Category:Items]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Helmfirth]]
+[[Category:F6]]
+[[Category:Level 415]]

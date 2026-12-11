@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name=SkullCleaver
+|image= <gallery>
+SkullCleaver.png | Icon
+SkullCleaver In-game.png | In-game
+SkullCleaver Render.png | Render
+</gallery>
+|type=Limited Greatsword
+|rarity=Legendary
+|level=100
+|dmg=2,680
+|crit=18%
+|abilities=+11% Health Regeneration
++9% Stamina Regeneration
+|cost=None
+|obtain=[[Ghost of the Present]]
+|description=
+}}
+
+==Overview==
+'''SkullCleaver''' is a <span style="color:#970DAA">Legendary</span> level 100 Greatsword dropped by [[Ghost of the Present]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has an 18% crit chance and does 2,680 damage. This weapon can not be upgraded to do more damage. In addition, it grants a +11% health and +9% stamina regeneration buff.
+
+The drop rate for this item was 0.1%
+
+== Trivia==
+*The model for this weapon was originally made for [[Sector-235|Floor 12]].
+
+[[Category:Legendary]]
+[[Category:Greatsword]]
+[[Category:Event Item]]
+[[Category:Items]]
+[[Category:Level 100]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:2HSword]]
+[[Category:Mini-Boss Drop]]
+[[Category:Event Mini-Boss Drop]]

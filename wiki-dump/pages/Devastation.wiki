@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Devastation.webp | Icon
+Devastation In-game.png | In-game
+Devastation Effect.gif | Effect
+</gallery>
+| type = Corrupted (Katana)
+| level = 400
+| rarity = Legendary
+| crit = 35%
+| dmg = Clean: 31,200
+Max: 62,400
+| obtain = [[Corrupted Atheon]]
+| abilities = *+30% Health Regeneration
+*+50% Stamina Regeneration
+| cost = None
+| description = }}
+
+== Overview ==
+
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 400 Katana, dropped by [[Corrupted Atheon]] in [[Atheon's Realm]]. It has a 35% critical chance and does 31,200 damage. When [[Upgrading|upgraded]] to +20, it does 62,400 damage. In addition, it grants the user a +30% health regeneration buff and a +50% stamina regeneration buff.
+
+The drop rate for this item itself is '''0.235% (1/425)'''.
+*Since it depends on 2 probabilities (the drop chance itself and the chance of the Corrupted Boss appearing) and taking into account the pity, the drop rate for this item is '''0.095% (1/1,059)'''.
+
+== Trivia ==
+* Despite having an overall red design, the swing trail for this sword is purple.
+* This katana is really bendy and it will sink in the ground if use with Ninja Animation
+
+[[Category:Legendary]]
+[[Category:Katana]]
+[[Category:Level 400]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:Items]]
+[[Category:Weapons]]

@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Unobtainable|desc=This item item is no longer obtainable, it's only available through trading of this item or the [[Gift of Mimics]] <small>(50%)</small>.}}
+{{Item infobox
+|image = <gallery>
+Aristera.png | Icon
+Aristera In-game.webp | In-game
+</gallery>
+|type = Limited Longsword
+|obtain = [[Gift System|Gift of Mimics]]
+|level = 150
+|rarity = Uncommon
+|crit = 12%
+|dmg = 2,400
+|description =
+|cost = None
+|abilities = 
+*+3% Health Regeneration
+}}
+
+== Overview ==
+'''Aristera''' is a <span style="color:#2BAA44">Uncommon</span> level 150 Longsword that is obtained from the [[Gift System|Gift of Mimics]] during the 2023 Winter Event. It has a 21% critical chance and deals 2,400 damage. This item is not upgradable. In addition it provides the user a +3% Health Regeneration.
+
+The drop rate for this item is '''50%''' when opening the '''Gift'''.
+
+== Trivia ==
+
+
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Uncommon]]
+[[Category:Level 150]]
+[[Category:Longsword]]

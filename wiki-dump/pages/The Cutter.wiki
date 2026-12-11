@@ -1,0 +1,37 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.5|type=item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+The Cutter.png | Icon
+The Cutter 2.png| In-game
+</gallery>
+| type = Longsword <small> Dagger <small>
+| level = 325
+| rarity = Common
+| crit = 12%
+| dmg = Clean: 7,617
+Max: 10,663
+| obtain = [[Jelly Slime]]
+| description =
+|cost=None|abilities=*+11% Health Regeneration
+*+11% Stamina Regeneration}}
+==Overview==
+'''{{PAGENAME}}''' was a <span style="color:#AEAEAE">Common</span> level 325 Longsword, dropped by [[Jelly Slime]] in [[Glutton's Lair]]. It has an 12% critical chance and does 7,617 damage. When [[Upgrading|upgraded]] to +10, it does 10,663 damage. In addition, it grants the user +11% health regeneration and +11% stamina regeneration buffs.
+
+The drop rate for this item is 4%.
+==Trivia==
+
+[[Category:Common]]
+[[Category:Longsword]]
+[[Category:Level 325]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:F12.5]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:Glutton's Lair]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]

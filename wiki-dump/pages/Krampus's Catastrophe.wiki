@@ -1,0 +1,53 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+| name= Krampus's Catastrophe
+| type= Greatsword
+| rarity= Tribute
+| level= 340
+| dmg= Damage based on level.<br>+125 per level
+| crit= 36%
+| obtain= [[Krampus]]
+| abilities = *12% Stamina Regeneration
+*50% Health Regeneration
+| image = <gallery>
+Krampus's Catastrophe.png | Icon
+Krampus catastrophe ingame.png | In-game
+Krampus's Catastrophe Wings GIF.gif | Wings
+Krampus's Catastrophe Render.png | Render
+PityKrampusCatastrophe2025.png | Pity (2024)
+PityKrampusCatastrophe.png | Pity (2023)
+</gallery>
+}}
+==Overview ==
+'''Krampus's Catastrophe''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 340 Greatsword, dropped by [[Krampus]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has a 36% critical chance. This weapon can not be upgraded to do more damage. In addition, it grants the user a +12% stamina regeneration and +50% health regeneration buff.
+
+The drop rate for this item is 0.004%, however, it is guaranteed to drop after '''15,000 kills''' from the pity system. (see photo above)
+
+==Trivia==
+*This is one of the only limited <span style="color:#AB8C42">Tributes</span> in the entire game.
+*This weapon used to have 30% regeneration for both stamina and health but has since been changed during a hotfix after the event's release.
+*On '''February 4th, 2024''', animated avatar wings were added as a built-in feature to '''Krampus's Catastrophe''' (see GIF above), making it one of the most unique items in the entire game. The only other known weapon to give a special visual effect on the wielder's avatar like this is [[Fractured Falls]] and [[Angel's Grace]].
+**The wings are purely cosmetic, giving no real advantages to the player.
+*As of the release of [[Frosty Fields|Frosty Fields 2024]], the pity for this weapon was changed from 10,000 to 15,000 kills, it also had its damage changed based on level.
+
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Tributes]]
+[[Category:Greatsword]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:2HSword]]
+[[Category:Mini-Boss Drop]]
+[[Category:Tribute]]
+[[Category:Level 340]]
+[[Category:Accessory]]
+[[Category:Accessories]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Items]]
+[[Category:Pity]]
+[[Category:Damage Scaling]]

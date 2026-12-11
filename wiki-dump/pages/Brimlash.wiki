@@ -1,0 +1,63 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Brimlash.png | Icon
+Brimlash ingame.png| In-game
+Brimlash Render Old.png | Render (Old)
+</gallery>
+| type = Katana
+| level = 250
+| rarity = Burst
+| crit = 15%
+| dmg = Clean: 5,556
+Max: 13,890
+| obtain = [[Crystal Forge]]
+| abilities =
+* 17% Health Regeneration
+* 8% Stamina Regeneration
+| cost = Untradable
+| description =Many blades of legend have been infused into this mighty saber. Wield it with honor.}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a level 250 <span style="color:#340001">Burst</span> katana, crafted in the [[Crystal Forge]]. It has a 15% critical chance and does 5,556 damage. When [[Upgrading|upgraded]] to +25, it does 13,890 damage. In addition, it grants the user a 17% health regeneration buff and a 8% stamina regeneration buff.
+
+To craft, it requires 1 Million [[Vel]] as well as the following non-upgraded items:
+*One [[Upgrade Crystal|Burst Upgrade Crystal]]. {{ItemIcon|Burst Upgrade Crystal}}
+*One [[Andalusite Blade]]. {{ItemIcon|Andalusite Blade}}
+*One [[Kusanagi]]. {{ItemIcon|Kusanagi}}
+*One [[Terminus]]. {{ItemIcon|Terminus}}
+
+== Trivia ==
+
+*Brimlash is designed by [https://www.roblox.com/users/2910590276/profile Endless_Eternal (Kakurikun)] and modelled by [https://www.roblox.com/users/309775741/profile YatoFett].
+*This sword is roughly based on [https://calamitymod.wiki.gg/wiki/Brimlash Brimlash] from the '''Terraria Calamity Mod''', being named after it and having a similar design.
+*On November 25th, 2022, This weapon was buffed. Its base damage was increased from 3,662 to 4,375.
+**Initially, there was an error that meant the damage displayed was inaccurate. This was fixed on December 12th of the same year.
+**Shortly after, on November 28th, '''Brimlash'''<nowiki/>'s critical chance was increased from 15% to 19%. Additionally, its health regeneration boost was increased from +15% to +20% and it gained a +10% stamina regeneration boost.
+***Later, its damage was buffed further from 4,375 at base to 5,556. However, its critical chance was reverted back to 15%.
+****Then, around the release of [[Sector-235|Floor 12]], its regeneration boosts were nerfed to 17% health regeneration and 8% stamina regeneration.
+*Upon closer inspection, the "eye" above the hilt is actually a clockface.
+* This sword's design seems to be a twisted amalgamation of the 4 swords it requires to make.
+** Its colour is taken from [[Andalusite Blade]].
+** The silver middle of the blade's base represents [[Kusanagi]] in its entirety, along with the coloured notches running up that section.
+*** '''Brimlash''' has 2 bands at each interval whereas '''Kusanagi''' only has 1.
+** The randomly-placed colored dashes, the length of this weapon, and perhaps the glowing circle are from [[Terminus]].
+** Although it is no longer included in the crafting recipes, the blade's sharp protrusions could be from [[Rendering Spirit]].
+
+*The solid colored blade emerging from the guard is quite similar to [[Dismay]].
+*Originally, this weapon had a white-blue blade rather than a magenta-pink one (see “Render (Old)” gallery picture).
+
+[[Category:Burst]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Crystal Forge]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Katana]]
+[[Category:Level 250]]
+[[Category:Untradable]]

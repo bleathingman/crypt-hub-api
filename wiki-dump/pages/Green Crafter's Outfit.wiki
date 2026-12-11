@@ -1,0 +1,48 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+GreenCrafterIcon.png | Icon
+GreenCrafterIngame.PNG | In-game (Front)
+GreenCrafterIngameBack.PNG | In-game (Back)
+</gallery>
+|type = Attire <small>(Armor)</small>
+|obtain = <s>[[Evergreen Sentinel]]</s>
+|level = 33
+|rarity = Uncommon
+|def = Clean: 790
+Max: 1,106
+|abilities = *+12% Stamina Regeneration
+*+8% Health Regeneration
+|cost = [[Market]]
+|description=An outfit that consists of a green vest that is worn over a white shirt, black pants, and green shoes. While almost worthless in combat, it is valued highly among collectors.}}
+
+== Overview ==
+[[Green Crafter's Outfit]] is a <span style="color:#2BAA44">Uncommon</span> level 33 armor, dropped by [[Evergreen Sentinel]] during the [[Winter Event 2022 (SB2 Event)|Winter 2022 event]]. At base, it has 790 defense. When [[Upgrading|upgraded]] to +10, it provides the player with 1,106 defense. Additionally, it also provides 8% Health Regeneration and 12% Stamina Regeneration, as well as a [[Cosmetic Tags|Cosmetic Tag]], if you collect this attire and its four [[Item Database|counterparts]].
+
+The drop rate for this armor was 0.075%.
+
+==Trivia==
+*Prior to a shadow update, this armor had a special gimmick to it in the fact the Health it gave was negative, but in turn it drastically increased your regeneration stats by 125% each.
+**No one knows why this was reverted, or why the stats were chosen to be that way in the first place initially. Regardless, this unintentionally had an extremely strong interaction with the event it came with, since all event mobs deal %-damage based on your max HP, equipping this armor would completely max out your Health and Stamina regeneration with no real downside attached to it.
+**During this period, if you had equipped the armor at the minimum level (Level 50), assuming the armor was maxed, this armor would make your HP equal 1, meaning any attack from any enemy in game would kill you instantly.
+*The original In-game icon for this armor was a stat sheet stating "Glass Cannon" Having maxed Attack and minimal defense and speed.
+**The picture can be found on the fandom wiki page for [https://tropedia.fandom.com/wiki/Glass_Cannon Glass Cannon]
+*This is the 4th [[Crafter's Outfit]] variant to be added into the game.
+**This [[Crafter's Outfit|Crafters Outfit]] variant is both the lowest level and rarity of the crafters outfit variants.
+**This is the only crafters variant to drop from a mob.
+*During the Crafter Rework update, this item went from a Lvl 50 <span style="color:#AEAEAE">Common</span>, to a lvl 33 <span style="color:#2BAA44">Uncommon</span> item to match it's background with the green coloring of the outfit. The health and Stamina regen were also both buffed from 5% to 8% and 12% respectively, while receiving a heavy defense nerf.
+*As of the 2023 Easter Event, '''Green Crafter's Outfit''' defense was buffed to 790 defense. 
+[[Category:Attire]]
+[[Category:Level 33]]
+[[Category:Common]]
+[[Category:Drop Item]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Armor]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]
+[[Category:Winter Event 2022]]
+[[Category:Crafter's]]

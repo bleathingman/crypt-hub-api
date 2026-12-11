@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Tyrant Revolver ico.webp | Icon
+Tyrant Revolver in game.png | In-game
+</gallery>
+|type=Angelic Theme (Rapier)
+|rarity=Legendary
+|level=380
+|dmg=Clean: 29,000 
+Max: 58,000
+|crit=40%
+|abilities=+32% Stamina Regeneration 
++56% Health Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 350,000,000
+|obtain=[[Helmfirth Exclusive Shop]]}}
+
+==Overview==
+'''{{PAGENAME}}''' is a {{Legendary}} level 380 Rapier, purchasable for 350,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 40% critical chance and deals 29,000 damage. When [[Upgrading|upgraded]] to +20, it does 58,000 damage. In addition, it grants the user a +56% health regeneration buff and a +32% stamina regeneration buff.
+
+==Trivia==
+*'''{{PAGENAME}}''' was designed and modeled by [https://www.roblox.com/users/45171578/profile shani776].
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''May 6th, 2026'''.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Rapier]]
+[[Category:Level 380]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

@@ -1,0 +1,30 @@
+{{Ability_infobox
+|name=Water Domain
+|image=<gallery>
+Water Domain.png | icon
+WaterDomainCharge.gif | Charging In-Game
+WaterDomainInUse.gif| Full-Charge In-Use
+</gallery>
+|type=Offensive
+|obtain=[[Aeganatos, The Sunken Sovereign]]
+|damage=10x, 100% damage
+|effect=Area Damage
+|cooldown=10s charge time
+|duration=10s
+|description=Charge up a domain overtime. Once charged, release the domain to damage nearby targets, Higher charge up does more damage.
+|cost=15% Charge cost, 100% usage cost}}
+== Overview ==
+'''{{PAGENAME}}''' is a universal [[Skills|skill]] dropped by [[Aeganatos, The Sunken Sovereign]].
+
+The droprate for this skill is '''0.067% (1/1492)''', however, it is guaranteed to drop after '''600''' kills due to a unique pity system.
+
+This skill deals 10 ticks of damage, each  dealing 100% of your weapon's damage.
+
+'''As it is a skill, it cannot be traded.'''
+
+[[Category:Drop Item]]
+[[Category:Skills]]
+[[Category:Boss Drop]]
+[[Category:Atlantis]]
+[[Category:F12.75]]
+[[Category:Pity]]

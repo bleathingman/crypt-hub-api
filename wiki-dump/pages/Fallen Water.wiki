@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Fallen Water.png | Icon
+Fallen Water Ingame.png | In-game
+Fallen Water GIF.gif | Effect
+</gallery>
+|type = Sin of Atlantis <small>(Katana)</small>
+|rarity = Tribute
+|level = 450
+|dmg = Clean: 40,000
+Max: 80,000
+|crit = 45%
+|obtain = [[Aeganatos, The Sunken Sovereign]]
+|description =
+|name={{PAGENAME}}
+|abilities=*40% Health regeneration
+*40% Stamina regeneration
+|cost=}}
+==Overview==
+'''{{PAGENAME}}''' is a level 450 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Katana, dropped by [[Aeganatos, The Sunken Sovereign]] in [[Atlantis]]. It has a 45% critical chance and deals 40,000 damage. When [[Upgrading|upgraded]] to +20, it deals 80,000 damage. In addition, it grants the user a +40% stamina regeneration buff and a +40% health regeneration buff.
+
+The drop rate of this item is '''0.01% (1/10,000)'''.
+
+==Trivia==
+* On '''October 25th, 2025''', this weapon's critical chance was buffed from 30% -> 45%, along with its damage and regeneration stats being buffed from 36k -> 40k, 72k -> 80k and 29% -> 40%.
+* Fallen Water was made tradeable on '''January 27th, 2026.'''
+
+[[Category:Atlantis]]
+[[Category:Drop Item]]
+[[Category:Tributes]]
+[[Category:Katana]]
+[[Category:Weapons]]
+[[Category:Level 450]]
+[[Category:Tribute]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]
+[[Category:Boss Drop]]
+[[Category:Mini-Floor]]
+[[Category:F12.25]]

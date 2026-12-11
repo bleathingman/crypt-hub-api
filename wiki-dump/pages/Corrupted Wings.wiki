@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+CAWING.webp | Icon
+Corrupted Wings In-game Front.gif | In-game (Front)
+Corrupted Wings In-game Back.gif | In-game (Back)
+</gallery>
+|type = Accessory (Wings)
+|rarity = Tribute
+|level = 400
+|def = 172,000
+|obtain = [[Corrupted Atheon]]
+|abilities = *+35% Stamina Regeneration
+*+50% Health Regeneration
+|desc=|description=.|cost=Tradeable}}
+==Overview==
+'''{{PAGENAME}}''' is a {{Tribute}} level 400 accessory, dropped by [[Corrupted Atheon]] in [[Atheon's Realm]]. It has 172,000 defense and grants a +35% stamina regeneration buff and a +50% health regeneration buff.
+
+The drop rate for this item is '''0.04% (1/2,500)'''. However, it is guaranteed to drop after '''350''' kills from the pity system.
+
+==Trivia ==
+* This item was added to the game on '''May 31st, 2026'''.
+* '''Corrupted Wings''' also come with a red spiky halo when equipped
+* This item was made tradeable on '''October 9th, 2026'''. 
+[[Category:Tribute]]
+[[Category:Level 400]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Accessory]]
+[[Category:Shields]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:Shield]]

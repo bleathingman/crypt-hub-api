@@ -1,0 +1,47 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Hailstorm.png | Icon
+wrath.png | In-game
+Hailstorm In-game.png | In-game (Animation)
+HailstormEffect.gif | Effect
+</gallery>
+|type= (Limited Rapier)
+|rarity=Tribute
+|level=340
+|dmg=Clean: 21,000
+Max: 42,000
+|crit=30%
+|abilities=*+25% Health Regeneration
+*+25% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 100.000.000
+|obtain=[[Helmfirth Exclusive Shop]]}}
+
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 340 Rapier, purchasable for 100,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]]. It has a 30% critical chance and does 21,000 damage. When [[Upgrading|upgraded]] to +20, it does 42,000 damage. In addition, it grants the user a +25% health regeneration buff and +25% stamina regeneration buff.
+<br style="clear:both;" />
+
+==Trivia==
+*This weapon was added to the [[Helmfirth Exclusive Shop]] on '''October 6th, 2024'''.
+*This weapon has a built-in aura and emits a white light. <small>(See effect for details)</small>
+*The weapon has a striking resemblance to [[Hero's Triumph|Hero’s Triumph]].
+**This may be due to the sword possibly being based of this rapier as it was made first or just a mere coincidence.
+*This weapon was made for the game [https://www.roblox.com/games/428375933/The-Legend-of-The-Bone-Sword-RPG The Legend of the Bone Sword RPG], later to be added to the shop in '''Helmfirth''' with permission due to one of the contributors having worked on that game prior.
+
+{{OriginalExternalCredits|creator=[https://www.deviantart.com/epic-soldier/gallery Epic-Soldier]|source=[https://www.deviantart.com/epic-soldier/art/Prismatic-sky-shatterer-CLOSED-558456044 Original Design]|desc=The designer of this weapon was Epic-Soldier, and it was auctioned and purchased by '''fake-magical-girl'''.|img=[[File:Original design 22.png|200x140px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Rapier]]
+[[Category:Level 340]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

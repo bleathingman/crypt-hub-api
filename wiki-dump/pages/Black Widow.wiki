@@ -1,0 +1,35 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image =Black Widow.png
+|found = *[[Spooky Hollow (SB2 Event)|Spooky Hollow]]
+*[[Elkwood Wilderness]]
+|respawn time = 30s
+|hp = 15 Hits
+|exp = 30
+|drops = [[Fangtooth]] [[File:Fangtooth.png|20x20px]]
+|vel = 5 - 50
+|type=Event Mob
+|dmg=3% HP}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a mob found in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. They have 15 hits of health, when defeated it grants the player 30 [[experience]] and 5-50 Vel. It has a 1.5% chance to drop [[Fangtooth]].
+
+==Trivia==
+
+* This mob is a recolored [[Bamboo Spiderling]] or [[Bamboo Spider]].
+**As the '''Bamboo Spiderling''' is not animated, this is the only mob in this event to have no animations.
+*This mob has the lowest health in the [[Spooky Hollow (SB2 Event)|Spooky Hollow]] event.
+**It is also the weakest mob of any event.
+***This is no longer the case after the release of [[Icy Snowman]].
+* Because event mobs use a percentage based system (rather than a base number system like normal mobs), you can get some cartoonish numbers, both low and high (in this case low numbers).
+* Using the steel starter weapons, this mob has a health equivalent of 75.  
+**This would make it the 3rd weakest mob in terms of health, slightly above the same health as a [[Hermit Crab]].
+*Using the starter armor, this mob would have a damage equivalent of 4.
+** This would put it in dead last for damage, dealing not even half the damage of [[Frenzy Boar]] (the weakest mob in the game).
+[[Category:Spooky Hollow]]
+[[Category:Mobs]]
+[[Category:Event]]
+[[Category:Spider]]
+[[Category:Elkwood Wilderness]]
+[[Category:Event Mob]]

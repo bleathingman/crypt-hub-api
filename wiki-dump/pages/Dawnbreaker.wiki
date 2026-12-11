@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox 
+|image = <gallery>
+Dawnbreaker.png | Icon
+Dawnbreakeringame.png | In-game
+</gallery>
+|type = Longsword 
+|obtain = [[Blightmouth]] 
+|level = 62 
+|rarity = Uncommon 
+|crit = 12% 
+|dmg = Clean: 617
+Max: 863
+|cost=None|description=A tough longsword once carried by warriors before you, now taken by the Entoloman wildlife.}}
+
+==Overview==
+<b>Dawnbreaker</b> is an <span style="color:#2BAA44">Uncommon</span> level 62 longsword, dropped by [[Blightmouth]]s in [[Entoloma Gloomlands]]. It has a 12% critical chance and does 617 damage. When [[Upgrading|upgraded]] to +10, it does 863 damage.              
+
+The drop rate for this item is 2%.              
+
+== Trivia ==
+*'''Dawnbreaker'''<nowiki/>'s model is similar to [[Celeste]] in general shape.
+*<b>Dawnbreaker </b>shares its name with the sword in The Elder Scrolls 5: Skyrim.
+*The color design of this sword is similar to [[Blazeguard]].
+[[Category:Drop Item]]
+[[Category:Entoloma Gloomlands]]
+[[Category:F7]]
+[[Category:Level 62]]
+[[Category:Longsword]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:1HSword]]

@@ -1,0 +1,49 @@
+{{ItemID}}
+
+{{Item infobox
+|name = Demon's Fang
+| image = <gallery>
+DMFRemodel2yesBGMCOOL.png | Icon
+Demonfangnewingamelook.png | In-game
+Demonfangnewin-gameeffect.gif | Aura Effect (Newest)
+Demon's Fang Render.png | Render
+demonfangscythe.jpg | In-game (Old)
+Demon'sFangNewFixedGIF.gif | Aura Effect (Old)
+Demon's Fang New GIF.gif | Broken Effect (Old)
+Demons Fang.png | In-game (Oldest)
+Demon's Fang GIF.gif | Aura Effect (Oldest)
+</gallery>
+| type = Scythe
+| level = 450
+| rarity = Tribute
+| crit = 35%
+| dmg = 90,000
+| obtain = [[Rekindled Unborn]]
+| abilities =
+*  60% Health Regeneration
+*  60% Stamina Regeneration
+| description =}}
+==Overview==
+'''Demon's Fang''' is a level 450 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Scythe dropped by [[Rekindled Unborn]] in [[Undershroud]]. It has a 35% critical chance and does 90,000 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +60% health and stamina regeneration buff, as well as a [[Cosmetic Tags|Cosmetic Tag]].
+
+The drop rate for this weapon is '''0.002% (1/50,000)'''.
+==Trivia==
+*This weapon is the original version of [[Venom's Fang]].
+*This weapon was remodeled on '''September, 14th, 2025''' due to copyright issues, then remodeled once again on '''Janurary 7th, 2026'''.
+**The '''second''' model was much more detailed but stays faithful to the original design, and has a much more defined '''built-in aura''', displaying an eye on the circle of the scythe, a ghost gliding from the hilt of the grip, and electrifying plasma emanating off of the point of the now longer blade. '''(See aura effect above.)'''
+**The '''third''' ''(and currently present)'' model is completely overhauled, though still maintains hints of the original design with finer detail than the last. The grip is now straight, with chains following up it. The blade is more rounded, slightly shorter, yet sharper, with engravings. The '''built-in aura''' now pulsates in and out around the blade, with wave-like plasma following up the grip and down to the tip of the scythe, and a circular glowing compass just above the grip. '''(See aura effect above.)'''
+*This weapon was changed to level 415 on the '''10th of October, 2025'''.
+*This weapon was changed to level 450 on the '''25th of October, 2025'''.
+
+[[Category:Tribute]]
+[[Category:Items]]
+[[Category:Scythe]]
+[[Category:2HSword]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Helmfirth]]
+[[Category:F6]]
+[[Category:Level 415]]

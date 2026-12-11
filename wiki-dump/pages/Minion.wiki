@@ -1,0 +1,35 @@
+{{Mob infobox
+| image = Minio.png
+| found = *[[Transylvania]]
+*[[Forgotten Wash]] 
+*[[Old Transylvania]]
+*[[Eve Citadel]]
+*[[Main Hall]]
+*[[Furnace Room]]
+| drops =
+[[Mercurius]] [[File:Mercurius.png|20x20px]]
+| exp = 203
+|respawn time = 30s
+|hp = 50,000
+|vel = 0 - 25|dmg=800|type=Mob|description=An impish creature clad in basic body armor. It skulks around the outskirts of Transylvania as well as the sinister citadel at its core.}}
+
+==Overview==
+The '''Minion''' is found in [[Transylvania]] in the lake area in multiple locations near spawn.
+
+When killed, it has a 2% chance of dropping [[Mercurius]].
+
+==Trivia==
+*The '''Minion''' looks the same as the [[Winged Minion]], although, the skin color of the '''Minion''' is blue, the '''Winged Minion'''<nowiki/>'s skin color is red.
+* The '''Minion''' looks similar to the [[Goblin Bandit]] in [[Destroyed Arcadia]] in the Roblox Heroes Event.
+*The '''Minion''' is similar to [[Icy Imp]] in [[Snowflake Gorge (SB2 Event)|Snowflake Gorge]]
+
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Dungeon]]
+[[Category:Eve Citadel]]
+[[Category:Main Hall]]
+[[Category:Furnace Room]]
+[[Category:Old Transylvania]]
+[[Category:Forgotten Wash]]

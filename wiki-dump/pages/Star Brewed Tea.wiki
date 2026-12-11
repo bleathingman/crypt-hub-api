@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Star Brewed Tea Icon.png | Icon
+Star Brewed Tea In-game.png| In-Game
+Star Brewed Tea Drinking.gif | Drinking (In-use)
+08231-ezgif.com-video-to-gif-converter.gif | Rainbow
+Star Brewed Tea Closed Up.png | Tea Cup Closed-up
+</gallery>
+|type= Brew With The Stars (Rapier)
+|rarity=Tribute
+|level=-1
+|dmg= Clean/Max: 0
+|crit=9,999,999,999%
+|cost=Untradeable
+|obtain=Joining Vienyx in game only on July 30th 2026.}}
+==Overview==
+<b>{{PAGENAME}}</b> is a level -1 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Rapier, dropped by [https://www.roblox.com/users/478848349/profile Vienyx] during his '''Birthday''' in 2026. It has a (10¹⁰−1)% critical chance and does 0 damage. When [[Upgrading|upgraded]] to +20, it does 0.00 damage 🤑.
+
+The only way to get this item was by joining [https://www.roblox.com/users/478848349/profile Vienyx] in-game on '''July 30, 2026'''.
+==Trivia==
+*'''Star Brewed Tea''' has a unique animation.
+*'''Star Brewed Tea''' has different versions.
+
+[[Category:Tributes]]
+[[Category:Rapier]]
+[[Category:Drop Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Level -1]]
+[[Category:Tribute]]

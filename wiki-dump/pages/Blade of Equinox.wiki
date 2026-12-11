@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Blade of Equinox.png | Icon | Icon
+Blade of Equinox In-game.png | In-game
+Blade of Equinox Gif.gif | In-game GIF
+</gallery>
+|type=Limited Dark Sword (Katana)
+|rarity=Legendary
+|level=340
+|dmg=Clean: 16,580
+Max: 33,160
+|crit=20%
+|abilities=*+25% Health Regeneration
+*+15% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 80,000,000
+|obtain=[[Helmfirth Exclusive Shop]]}}
+== Overview ==
+'''Blade of Equinox''' is a <span style="color:#970DAA">Legendary</span> level 340 Katana, purchasable for 80,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]]. It has a 20% critical chance and does 16,580 damage. When [[Upgrading|upgraded]] to +20, it does 33,160 damage. In addition, it grants the user a +25% health regeneration buff and +15% stamina regeneration buff.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Katana]]
+[[Category:Level 340]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

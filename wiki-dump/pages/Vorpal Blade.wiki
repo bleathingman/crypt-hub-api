@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Vorpal Blade.png | Icon
+In-gameVorpalBlade.png | In-game
+</gallery>
+| type = Greatsword
+| level = 92
+| rarity = Rare
+| obtain = [[Guard Hound]]
+|dmg = Clean: 1,112
+Max: 1,779
+|crit = 18%|cost=None|description=A large, hooked greatsword once used to slay a terrible monster terrorising a town by a boy.}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 92 greatsword, dropped from [[Guard Hound|Guard Hounds]] in [[Transylvania]]. It has an 18% critical chance and deals 1,112 damage. When [[Upgrading|upgraded]] to +15, it does 1,779 damage.
+
+The drop rate for this item is 1%.
+
+== Trivia ==
+* The name '''Vorpal Blade''' is a reference to ''Lewis Carroll's'' poem "Jabberwocky", published in 1,872 as part of his novel ''Through the Looking-Glass, and What Alice Found There''.
+** The poem told the story of an unnamed boy who slayed the monstrous Jabberwock and became a hero in his town. The weapon the boy used was called the "Vorpal Sword", crucial to the naming of this blade.
+
+* This was the first sword to have a hook in its blade, with the second being [[Sawhook Blade]].
+* The color palette is the same as [[Insomnia]] and [[Lightbringer]].
+** It is also similar to [[Solaris]], though less faded.
+[[Category:Drop Item]]
+[[Category:Items]]
+[[Category:F10]]
+[[Category:Greatsword]]
+[[Category:Level 92]]
+[[Category:Rare]]
+[[Category:Transylvania]]
+[[Category:Weapons]]
+[[Category:2HSword]]

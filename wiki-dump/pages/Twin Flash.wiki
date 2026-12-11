@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item infobox
+|name=Twin Flash
+|image=<gallery>
+Twin Flash.png | Icon
+Twin Flash ING.png| In-game
+</gallery>
+type=Rapier
+|rarity=Tribute
+|level=1
+|dmg=Damaged based on level.
++50 per level
+|crit=15%
+|obtain=[[Gift System 2026|Gift of Recognition]]
+|type=Rapier
+|cost=Untradeable
+|abilities=*+25% Stamina Regeneration
+*+25% Health Regeneration}}
+== Overview ==
+<b>{{PAGENAME}}</b> is a {{Tribute}} level 1 Rapier, obtained from opening the [[Gift System 2026|Gift of Recognition]] during the [[Gift System 2026|2026 Gift Hunt]]. It has a 15% critical chance and deals damage based on the player's level (+50 per level). This weapon cannot be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a +25% health regeneration and +25% stamina regeneration buff.
+
+The drop rate for this item is '''100%''' when opening the '''Gift'''.
+
+== Trivia ==
+
+[[Category:Legendary]]
+[[Category:Items]]
+[[Category:Rapier]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Gift System]]
+[[Category:Level 1]]
+[[Category:Damage Scaling]]

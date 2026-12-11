@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Unobtainable|desc=This item item is no longer obtainable, it's only available through trading of this item or the [[Gift of Trading]].}}
+{{Item infobox
+|image = <gallery>
+Umbra.png | Icon
+Umbra In-game.png | In-game
+</gallery>
+|type = Limited Spear
+|obtain = [[Gift System|Gift of Trading]]
+|level = 80
+|rarity = Legendary
+|crit = 21%
+|dmg = 1,600
+|description =
+|cost = None
+|abilities = 
+}}
+
+== Overview ==
+'''Umbra''' is a <span style="color:#970DAA">Legendary</span> level 80 Spear that is obtained from the [[Gift System|Gift of Trading]] during the 2023 Winter Event. It has a 21% critical chance and deals 1,600 damage. This item is not upgradable.
+
+== Trivia ==
+
+
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Legendary]]
+[[Category:Level 80]]
+[[Category:Spear]]

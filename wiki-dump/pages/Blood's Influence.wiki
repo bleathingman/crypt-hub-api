@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox|name=Blood's Influence|image=<gallery>
+Blood Influence Icon.png | Icon
+Blood's Influence1.png | In-game
+Blood's Influence Render.jpg | Old Render
+</gallery>|type=Longsword|rarity=Legendary|level=275|dmg=Clean: 9,052
+Max: 18,104|crit=12%|obtain=[[C-618 Uriotol, The Forgotten Hunter]]|description=TBA|abilities=+11% Health Regeneration}}
+
+== Overview ==
+'''Blood's Influence''' is a <span style="color:#970DAA">Legendary</span> level 275 longsword that is dropped from [[C-618 Uriotol, The Forgotten Hunter]] in [[Sector-235]]. It has a 12% critical chance and does 9,052 damage. When upgraded to +20, it does 18,104 damage. In addition, it grants the user a +11% health regeneration buff.
+
+This is used in crafting [[Omen]]. [[File:Omen.png|25x25px]]
+
+The drop rate for this item is 0.1%.
+
+== Trivia ==
+
+* Much like the old [[Worldslayer]] or [[Obsidian]], Blood's Influence's blade has a colour gradient.
+
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Weapons]]

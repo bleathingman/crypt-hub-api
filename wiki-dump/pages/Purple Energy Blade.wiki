@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Item_infobox
+|name = Purple Energy Blade
+|image = 
+<gallery>
+Energy Blade (Purple).png | Icon
+Purple Engery Blade In-game.png | In-game
+</gallery>
+|type = Phaseblade
+(Longsword)
+|rarity = Uncommon
+|level = 120
+|dmg = Clean: 1,586
+Max: 2,220
+|crit = 12%
+|obtain = [[Armageddon Eagle]]
+|description=A purple lightsaber as classified as a longsword.}}
+
+==Overview==
+'''Purple Energy Blade''' is an <span style="color:#2BAA44">Uncommon</span> level 120 phaseblade, dropped by [[Armageddon Eagle|Armageddon Eagles]] in [[Hypersiddia]]. It has a 12% critical chance and deals 1,586 damage. When [[Upgrading|upgraded]] to +10, it does 2,220 damage.
+
+The drop rate for this item is 2%.
+
+==Trivia ==
+*This is a variant of [[Blue Energy Blade]].
+**Similar to its blue counterpart and the [[Ionized Phaser]], this sword is the same color as the mob that drops it.
+***This trait is shared among all 3 [[:Category:Phaseblade|Phaseblade]] type weapons.
+*'''Purple Energy Blade'''<nowiki/>'s model and its variant are possibly inspired by Kirito's Lightsaber from the anime series of ''Sword Art Online II''.
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Uncommon]]
+[[Category:Longsword]]
+[[Category:Hypersiddia]]
+[[Category:F11]]
+[[Category:Level 110]]
+[[Category:Phaseblade]]
+[[Category:1HSword]]

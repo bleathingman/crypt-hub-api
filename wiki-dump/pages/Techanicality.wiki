@@ -1,0 +1,47 @@
+{{ItemID}}
+{{Item_infobox
+|name=Techanicality
+|type=Spear
+|rarity=Legendary
+|level=200
+|dmg=Clean: 3,662
+Max: 7,324
+|crit=21%
+|abilities=
+*+9% Health Regeneration
+*+6% Stamina Regeneration
+|cost=No price found.
+|obtain=[[Saurus, the All-Seeing]]
+|description=While Saurus was conquering Hypersiddia and decimating the cities' army with its troops, scientists were developing a strange glaive that would terminate any machine struck by it. They were seen as a threat by the All-Seeing and eliminated before they could finish the project. This is a prototype of that glaive.
+|image=<gallery>
+Techanicality.png | Icon
+Techanicalty new.jpeg | In-game
+Technicality_In_Game.png | In-game (Old)
+</gallery>}}
+== Overview ==
+'''Techanicality''' is a <span style="color:#970DAA">Legendary</span> level 200 spear dropped by [[Saurus, the All-Seeing]] in [[Hypersiddia]]. It does 3,662 damage and has a 21% critical chance. When [[Upgrading|upgraded]] to +20, it does 7,324 damage. In addition, it grants a +9% health regeneration buff and a +6% stamina regeneration buff.
+
+This is used in crafting [[Pneuma]]. [[File:Pneuma.png|25x25px]]
+
+The drop rate for this item is 0.25%
+
+== Trivia ==
+* [https://www.roblox.com/users/182345000/profile SnoLoFi] is the modeller for this weapon.
+* This is the first weapon added to be titled as a spear. It is tied with [[Dreadnought]] for the first spear-type weapon.
+*'''Techanicality''' is a misspelling of the word "Technicality".
+*The section near the blade is similar in design to the guard of [[Worldslayer]], a weapon also obtainable from '''Hypersiddia'''.
+*'''Techanicality''' resembles a scrapped spear design leaked by YatoFett called "Avalon," although '''Techanicality''' is much smaller and less detailed.
+* This weapon may resemble the [https://en.wikipedia.org/wiki/Naginata Naginata polearm].
+
+[[Category:Legendary]]
+[[Category:Spear]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:Level 200]]
+[[Category:Items]]
+[[Category:Weapons]]

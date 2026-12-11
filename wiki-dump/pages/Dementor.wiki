@@ -1,0 +1,39 @@
+<span style="font-weight:800;font-size:130%;font-style:italic;background:linear-gradient(180deg,#2f2f2f,#979797);-webkit-background-clip:text;color:transparent;text-shadow:0 10 0px rgba(5, 7, 52),0 2px 5px rgb(17, 45, 190), 0 0 2px rgba(0,2,4,5);">" Overseer of the Shadows... "</span>
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = Dementor.png
+|found = 
+[[Shadow Shard]]
+|respawn time = N/A
+|hp = 500 Hits
+|exp = (0.04%)
+|vel = 80,000-200,000
+|drops =
+ [[Shadow Step]] [[File:Shadow Step.png|20x20px]]
+|type=Event Mob
+|dmg=10%}}
+==Overview==
+The '''{{PAGENAME}}''' is the mob summoned from the [[Shadow Shard]]. When defeated, it grants the player with 0.04% Experience and 80,000-200,000 Vel. They have a 1% chance to drop [[Shadow Step]].
+
+==Trivia==
+*On '''October 13th, 2026''', '''Dementor's''' skill was removed.
+*This is the first mob that can be summoned with an item.
+*The '''Dementor's''' skill was taken from the first version of the [[Enraged Wendigo]] skill, just with its range inverted. ('''Enraged Wendigo''' starts with a straight line followed by a circle, while with '''Dementor''' it's the other way around.)
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="text-align:center; clear: both;"
+
+! style="text-align:center;" |Skill (Removed)
+
+! style="text-align:center;" |Description
+|-
+|<span style="color:#ffca28">Mini Explosive Breath</span>
+[[File:Dementor Skill.gif|200x200px]]
+|
+*<span style="color:#ffca28">Cooldown:</span> 10 seconds
+*<span style="color:#ffca28">Damage:</span> 100%
+*<span style="color:#ffca28">Description:</span> '''{{PAGENAME}}''' shoots a laser in front of them from its mouth, which explodes on impact with the ground (Currently removed).
+|}
+[[Category:Event Mob]]
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Mob]]

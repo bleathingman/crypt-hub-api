@@ -1,0 +1,81 @@
+{{Location_infobox|name = {{PAGENAME}}
+|image = Domain of the Undoer.png
+|floor = [[Sector-235|F12]]
+|type = Inhabited
+|theme = F12
+|level = 210 - 285
+|inhabitants = 
+* [[Bat]]
+* [[Radio Slug]]
+* [[Elite Scav]]
+* [[File:MinibossIcon.png|20px]] [[Warlord]]
+* [[File:MinibossIcon.png|20px]] [[Limor the Devourer]]
+}}
+==Overview==
+The '''{{PAGENAME}}''' is an area in [[Sector-235]].
+
+==Trivia==
+* Going straight through the tunnel leads you to [[Limor the Devourer]] and making a left and going straight will lead you to [[Warlord]].
+* The 4 [[Radio Slug|Radio Slugs]] that inhabited '''Warlord's''' area were replaced by 3 [[Elite Scav|Elite Scavs]] during '''November 25th, 2023'''.
+* This area was created by JoyOrigin.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #a65e1f" | Enemy
+! style="text-align:center; background-color: #a65e1f" | Respawn Time
+! style="text-align:center; background-color: #a65e1f" | Health
+! style="text-align:center; background-color: #a65e1f" | Exp
+! style="text-align:center; background-color: #a65e1f" | Damage
+! class="unsortable" style="text-align:center; background-color: #a65e1f" | Vel
+! class="unsortable" style="text-align:center; background-color: #a65e1f" | Drops
+|-
+|[[Radio Slug]]
+|30s
+|310,000
+|900
+|5,600
+|500-750
+|{{ItemIcon|Bloodrender}}{{ItemIcon|Stinger XE-VII}}{{ItemIcon|Ringblade}}{{ItemIcon|Jaws Of Hell}}{{ItemIcon|Imperial Scouter}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Elite Scav]]
+|30s
+|725,000
+|1,350
+|7,100
+|1,250-1,750
+|{{ItemIcon|Ringmaster}}{{ItemIcon|Throneguard}}{{ItemIcon|Flameborne}}{{ItemIcon|Villainous Tungsten Trident}} {{ItemIcon|Emerald Bulwark}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Bat]]
+|30s
+|840,000
+|1,800
+|7,500
+|1,500-2,000
+|{{ItemIcon|Rejuvenator}}{{ItemIcon|Sokashi}}{{ItemIcon|Felthorn}}{{ItemIcon|Fusion Spear}}{{ItemIcon|Solem Mantle}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Warlord]]'''
+|45s
+|7,500,000
+|35,000
+|25,000
+|6,000-7,500
+|{{ItemIcon|Flamemour}}{{ItemIcon|Superior}}{{ItemIcon|Aoi-tachi}}{{ItemIcon|Falchion}}{{ItemIcon|Gae Bolg}}{{ItemIcon|Nuclear Sovereign}}{{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Nuclear Ore}}
+|-
+|[[File:MinibossIcon.png|20px]] [[Limor the Devourer|'''Limor the Devourer''']]
+|45s 
+|8,750,000
+|20,000 
+|40,000
+|7,500-9,000
+|{{ItemIcon|Witherer}}{{ItemIcon|Ravoris}}{{ItemIcon|Igalima}}{{ItemIcon|Crownsguard Fatigues}}{{ItemIcon|Cypher Mage}}{{ItemIcon|Radioactive Sovereign}}{{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Radiated Ore}}
+|}
+
+[[Category:Locations]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Level 210]]
+[[Category:Level 230]]
+[[Category:Level 240]]
+[[Category:Level 250]]
+[[Category:Level 275]]
+[[Category:Level 285]]

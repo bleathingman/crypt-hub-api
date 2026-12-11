@@ -1,0 +1,22 @@
+{{ItemID}}
+{{Item_infobox|name=Hip Firefly Jar|type=Accessory (Lantern)|rarity=Uncommon|level=59|abilities=*+4% Health Regeneration
+*+8% Stamina Regeneration|obtain=[[Firefly]]|description=Keep you pet fireflies with you at all times :D|image=<gallery>
+Hip Firefly Jar.png | Icon
+HipJar.png | In-game
+</gallery>}}
+
+==Overview==
+<b>Hip Firefly Jar</b> is an <span style="color:#2BAA44">Uncommon</span> level 59 accessory, dropped by [[Firefly]] in [[Entoloma Gloomlands]]. When equipped, it grants a 4% health regeneration buff and an 8% stamina regeneration buff.
+
+The drop rate for this item is 2%.
+
+==Trivia==
+[[Category:Uncommon]]
+[[Category:Level 59]]
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:F7]]
+[[Category:Entoloma Gloomlands]]
+[[Category:Drop Item]]

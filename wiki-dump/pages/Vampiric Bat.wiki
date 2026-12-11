@@ -1,0 +1,33 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = Vampiric Rampage.png
+|found = *[[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow 2024]]
+*[[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow 2023]]
+|respawn time = 20s
+|hp = 10 Hits
+|exp = *200 (2023)
+*1,444 (0.003%) (2024)
+|drops = *[[Dracula's Cape]] [[File:Dracula's Cape.png|20x20px]]
+*[[Candy Bags]] [[File:Small Candy Bag.png|20x20px]][[File:Big Candy Bag.png|20x20px]]
+*[[Spooky Craft Items]] [[File:Cursed Bone.png|20x20px]]
+|vel = 100 - 300
+|type=Event Mob
+|dmg=*2% HP (2023)
+*3% HP (2024)}}
+
+==Overview==
+The '''{{PAGENAME}}''' surrounds [[Count Dracula, Vlad Tepes]], the mini boss of [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. It has 10 hits of HP and spawns with [[Count Dracula, Vlad Tepes]] every 20 seconds.
+
+When defeated, the player receives 1,444 (0.003%) experience and 100-300 vel. It has a 0.085% chance to drop [[Dracula's Cape]], a 0.2% chance to drop [[Cursed Bone]], a 0.5% chance to drop [[Cursed Energy]], 1% chance to drop [[Big Candy Bag]], and a 3% chance to drop [[Small Candy Bag]].
+
+==Trivia== 
+*'''Vampiric Bat''' is the first mob not to spawn normally, but summoned by other mob, in this case [[Count Dracula, Vlad Tepes]].
+
+[[Category:Event]]
+[[Category:Spooky Hollow]]
+[[Category:Mob]]
+[[Category:Mobs]]
+[[Category:Event Mob]]
+[[Category:Spooky Hollow 2023]]
+[[Category:Spooky Hollow 2024]]

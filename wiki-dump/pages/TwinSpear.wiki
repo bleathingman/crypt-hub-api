@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name=TwinSpear
+|type=Limited Spear
+|rarity=Uncommon
+|level=62
+|dmg=870
+|crit=21%
+|cost=
+|obtain=[[Dark Frost Goblin]]
+|description=
+|image=<gallery>
+TwinSpear.png | Icon
+TwinspearRemodel-ING.png | In-game
+TwinSpear In-game.png | Old Model
+</gallery>
+}}
+
+==Overview==
+
+The '''TwinSpear''' is an <span style="color:#2BAA44">uncommon</span> lvl 62 spear, dropped by [[Dark Frost Goblin|Dark Frost Goblins]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has a 21% critical chance and does 870 damage. This weapon can not be upgraded to do more damage.
+
+The drop rate for this item was 3%.
+<br style="clear:both;" />
+
+==Trivia==
+This weapon was remodeled on September 14, 2025, due to copyright issues.
+
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Spear]]
+[[Category:Uncommon]]
+[[Category:Drop Item]]
+[[Category:Level 62]]
+[[Category:Frosty Fields]]
+[[Category:Weapons]]

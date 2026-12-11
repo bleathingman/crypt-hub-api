@@ -1,0 +1,41 @@
+{{Unavailable|type=Aura Chest|desc=The Spooky Chest is now unavailable and its contents can only be obtained through trading.}}
+[[File:Spooky Chest.png|centre|thumb|220x220px]]
+== Feline Glare ==
+[[File:Feline Glare.png|centre|thumb|112x112px]]
+[[File:Feline Glare IMG.webp|center|thumb|310x310px]]
+[[File:FelineGlareAuraGif.gif|center|thumb|310x310px]]
+
+== Ghostly Apparition ==
+[[File:Ghostly Apparition.png|centre|thumb|112x112px]]
+[[File:Ghostly Apparition1.png|centre|thumb|650x650px]]
+[[File:GhostlyApparitionAuraGif.gif|center|thumb|310x310px]]
+
+==Malevolent Webs==
+[[File:Malevolent Webs.png|centre|thumb|112x112px]]
+[[File:Malevolent Webs IMG.png|center|thumb|310x310px]]
+[[File:MalevolentWebsAuraGif.gif|center|thumb|310x310px]]
+
+==Crescent Sky==
+[[File:Crescent Sky.png|centre|thumb|112x112px]]
+[[File:Crescent Sky IMG.webp|center|thumb|310x310px]]
+[[File:CrescentSkyAuraGif.gif|center|thumb|310x310px]]
+
+== Phantasmagoric Bats==
+[[File:Phantasmagoric Bats.png|centre|thumb|112x112px]]
+[[File:Phantasmagoric Bats IMG.webp|center|thumb|310x310px]]
+[[File:PhantasmagoricBatsAuraGif.gif|center|thumb|310x310px]]
+
+==Demonic==
+[[File:Demonic.png|centre|thumb|112x112px]]
+[[File:Demonic IMG.webp|center|thumb|310x310px]]
+[[File:DemonicAuraGif.gif|center|thumb|310x310px]]
+
+[[Category:Chest]]
+[[Category:Aura]]
+[[Category:Burst Store]]
+[[Category:Common]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Legendary]]
+[[Category:Accessory]]
+[[Category:Robux]]

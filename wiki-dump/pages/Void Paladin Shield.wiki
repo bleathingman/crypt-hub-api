@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Void Paladin Shield.png | Icon
+Void Paladin Shield In-game.png | In-game
+</gallery>
+|type = Accessory (Shield)
+|obtain = [[Transylvania Shop]]
+|rarity = Common
+|def = 1475
+|level = 88
+|abilities =
+* +1% Health Regeneration
+* +1% Stamina Regeneration
+|description = A huge, purple and black shield. When on the back it covers its wearer from head to toe.
+|cost=[[File:ShopVelIcon.png|20px]] 75,000}}
+
+== Overview ==
+'''Void Paladin Shield''' is a <span style="color:#AEAEAE">Common</span> level 88 accessory, purchasable for 75,000 [[Vel]] from the [[Transylvania Shop]] in [[Transylvania]]. It has 1,475 defense and grants the user +1% health and stamina regeneration.
+
+== Trivia ==
+*'''Void Paladin Shield''' shares the same defense and model as [[Dark Paladin Shield]] and [[Light Paladin Shield]].
+* Players combine Void Paladin Shield and '''Light Paladin Shield''' to make a shield that appears divided down the middle.
+**Although this usually works, this trick sometimes just results in z-fighting as the shields occupy the same space.
+* Due to the purple/black color scheme, it fits well with armor with similar tones tones such as [[Dragonskull Robe]] and [[Demonic Pelt Armor]].
+
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Shop Item]]
+[[Category:Regeneration]]
+[[Category:Shields]]
+[[Category:Transylvania Shop]]
+[[Category:Accessory]]
+[[Category:Common]]
+[[Category:Level 92]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]
+[[Category:Shield]]

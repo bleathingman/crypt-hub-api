@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Shadow Pierce.png | Icon
+ShadowPiercer1.png | In-game
+</gallery>
+|type=Limited Katana
+|rarity=Rare
+|level=65
+|dmg=Clean: 725
+Max: 1,160
+|crit=6%
+|abilities=*+12% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 100,000
+|obtain=[[Arcadia Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 65 Katana, purchasable for 100,000 Vel from the [[Arcadia Exclusive Shop]]. It has a 6% critical chance and does 725 damage. When [[Upgrading|upgraded]] to +15, it does 1,160 damage. In addition, it grants the user a +12% stamina regeneration buff.
+==Trivia==
+*This item was added to the [[Arcadia Exclusive Shop]] on '''October 16th, 2024'''.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Rare]]
+[[Category:Katana]]
+[[Category:Level 65]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

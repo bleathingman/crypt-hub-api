@@ -1,0 +1,38 @@
+{{RotatingFloors|floor=12.25|type=miniboss}}
+{{Mob infobox
+|name = Tworz, The Ancient
+|image = <gallery> 
+Tworz, The Ancient.png | Current Model
+Tworz Render.png | Render
+</gallery>
+|found = [[Eternal Garden]]
+|respawn time = 45s
+|hp = 50,000,000
+|exp = 35,000
+|dmg = 150,000
+|vel = 20,000-30,000
+|drops = 
+*[[Elysium]] [[File:Elysium.png|20x20px]]
+*[[Blossom Slicer]] [[File:Blossom Slicer.png|20x20px]]
+*[[Blossom Piercer]] [[File:Blossom Piercer.png|20x20px]]
+*[[Deadlock]] [[File:Deadlock.png|20x20px]]
+*[[Hippolyta]] [[File:Hippolyta.png|20x20px]]
+*[[Ivory Titan]] [[File:Ivory Titan.png|20x20px]]
+*[[Chaos Bringer]] [[File:Chaos Bringer.png|20x20px]]
+|type=Mini-boss
+|description=A giant, blossoming cherry tree monster with a dreaded face.
+}}
+
+==Overview==
+'''Tworz, The Ancient''' is the mini-boss of the mini-floor [[Eternal Garden]]. When defeated, it grants the player with 35,000 [[Experience]] and 20,000-30,000 [[Vel]]. They have a 0.125% chance to drop [[Blossom Slicer]], [[Ivory Titan]] or [[Hippolyta]], a 1% chance to drop [[Deadlock]] or [[Blossom Piercer]], a 2% chance to drop [[Elysium]] and a 0.0067% (1/14,925) chance to drop [[Chaos Bringer]].
+
+
+==Trivia==
+*
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:Eternal Garden]]
+[[Category:Mini-Boss]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:F12.25]]

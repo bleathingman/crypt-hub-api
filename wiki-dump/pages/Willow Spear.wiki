@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Willow Spear.png | Icon
+Willow Spear in game.png | In-game
+</gallery>
+|type=The Seven Deadly Sins (Limited Spear)
+|rarity=Rare
+|level=35
+|dmg=Clean: 348
+Max: 556|crit=6%|abilities=*+5% Health Regeneration
+*+5% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 15,000
+|obtain=*[[Arcadia Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 35 Spear, purchasable for 15,000 Vel from the [[Arcadia Exclusive Shop]] in [[Arcadia]]. It has a 6% critical chance and does 348 damage. When [[Upgrading|upgraded]] to +15, it does 556 damage. In addition, it grants the user a +5% health regeneration buff and +5% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Arcadia Exclusive Shop]] on '''August 10th, 2024'''.
+
+
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/Nakaba_Suzuki Nakaba Suzuki]|source=[https://en.wikipedia.org/wiki/The_Seven_Deadly_Sins_(manga) Original Design]|desc= This weapon is based on '''King's''' weapon. A-1 Picture  is responsible for the visual adaptation in the anime, while the concept and design of the spear come from the original work.|img=[[File:9 Weapon based on.png|240x200px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Rare]]
+[[Category:Spear]]
+[[Category:Level 35]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

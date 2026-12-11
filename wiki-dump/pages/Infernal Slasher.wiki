@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name=Infernal Slasher
+|type=Longsword
+|rarity=Common
+|level=25
+|dmg=Clean: 160
+Max: 224
+|crit=14%
+|cost=[[File:ShopVelIcon.png|20px]] 5,000
+|obtain=[[Arcadia Exclusive Shop]]
+|image=<gallery>
+Infernal Slasher.png | Icon
+Infernal_slasher.png | In-game
+</gallery>
+|abilities=*2% Health Regeneration
+*2% Stamina Regeneration
+}}
+
+== Overview ==
+Infernal Slasher is a Common level 25 longsword, obtained through purchasing from the [[Arcadia Exclusive Shop]] in [[Arcadia]]. It has a 14% critical chance and deals 160 damage. When upgraded to +10, it deals 224 damage. In addition, it grants the user a +2% health regeneration buff and +2% stamina regeneration buff.
+
+== Trivia ==
+
+* This weapon was added on '''July 14th, 2024'''.
+
+[[Category:Limited Merchant]]
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Common]]
+[[Category:1HSword]]
+[[Category:Level 35]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]

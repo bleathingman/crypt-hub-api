@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Peppermint Scythe New.png | Icon
+yesphaseroomthisisthescythe.png | In-game (Current)
+Peppermint Scythe in-game.jpg |In-game (Old 2H Animation)
+</gallery>
+|type = Limited Scythe
+|obtain = [[Icy Imp]]
+|level = 55
+|rarity = Rare
+|crit = 18%
+|dmg = 888
+|description =
+|cost=None
+|abilities=*+1% Health Regeneration
+*+4% Stamina Regeneration
+}}
+
+== Overview ==
+'''Peppermint Scythe''' is a <span style="color:#117CAE">Rare</span> level 55 Scythe dropped by the [[Icy Imp]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has a 18% critical chance and deals 888 damage. This weapon can not be upgraded to do more damage. In addition it provides the user a +1% health regeneration and +4% stamina regeneration buff.
+
+The drop rate for this item was 2%.
+
+== Trivia ==
+
+* The icon could be extremely misleading due to it not resembling the in-game appearance in any way.
+
+[[Category:Rare]]
+[[Category:Scythe]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Level 55]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:2HSword]]

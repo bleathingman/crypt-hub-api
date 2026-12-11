@@ -1,0 +1,69 @@
+{{Location_infobox|name = Upper Transylvania|image = Upper Transylvania.png|floor = [[Transylvania|F10]]|type = Inhabited|inhabitants = * [[Clay Giant]]
+* [[Guard Hound]]
+* [[Winged Minion]]
+* [[Grunt]]
+* [[Shady Villager]]|level=88 - 98}}
+== Overview ==
+'''Upper Transylvania '''is an area found in [[Transylvania]]. It is found after [[Central Transylvania]]. It has a large hill with the boss dungeon at the peak.
+
+==Trivia==
+*This area can be difficult to traverse due to the hordes of enemies wandering around the path.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #868f9c" | Enemy
+! style="text-align:center; background-color: #868f9c" | Respawn Time
+! style="text-align:center; background-color: #868f9c" | Health
+! style="text-align:center; background-color: #868f9c" | Exp
+! style="text-align:center; background-color: #868f9c" | Damage
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Vel
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Drops
+|-
+|[[Shady Villager]]
+|30s
+|50,000
+|338
+|1,500
+|10 - 35
+|{{ItemIcon|Bone Reaper}} {{ItemIcon|Dark Star}} {{ItemIcon|Angel's Tears}} {{ItemIcon|Killer's Cloak}} {{ItemIcon|Top Hat}}
+|-
+|[[Winged Minion]]
+|30s
+|60,000
+|218
+|825
+|0 - 25 
+|{{ItemIcon|Almace}} {{ItemIcon|Scarlet Veil Blade}} {{ItemIcon|Fleshrender}} 
+|-
+|[[Grunt]]
+|30s
+|70,000
+|233
+|825
+|0 - 35
+|{{ItemIcon|Solaris}} {{ItemIcon|Insomnia}}
+|-
+|[[Guard Hound]]
+|30s
+|82,500
+|248
+|900
+|0 - 15
+|{{ItemIcon|Broken Greatsword}}{{ItemIcon|Vorpal Blade}} {{ItemIcon|Lightbringer}}
+|-
+|[[Clay Giant]]
+|30s
+|95,000
+|337
+|1,000 
+|25 - 100
+|{{ItemIcon|Cursed Cleaver}}{{ItemIcon|Blood Diamond}}
+|}
+
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Locations]]
+[[Category:Level 88]]
+[[Category:Level 92]]
+[[Category:Level 96]]
+[[Category:Level 98]]

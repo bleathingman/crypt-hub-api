@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Divine Gladiator.png | Icon
+Divine Gladiator in-game.png | In-game
+Divine Gladiator Aura Effect.gif| Aura Effect
+Song of Broken Pines.jpg | Design Reference
+</gallery>
+|type = Limited Greatsword
+|rarity = Tribute
+|level = 400
+|dmg = Clean: 27,450
+Max: 54,900
+|crit = 36%
+|obtain = [[Frosty Fields]]
+|description =A greatsword as light as the sigh of grass in the breeze, yet as merciless to the corrupt as a typhoon.
+|name=Divine Gladiator
+|abilities=*33% Health regeneration
+*33% Stamina regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 200,000,000
+}}
+== Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 400 Greatsword, purchasable for 200,000,000 Vel from the [[Frosty Fields Exclusive Shop]]. It has a 36% critical chance and deals 27,450 damage. When [[Upgrading|upgraded]] to +20, it deals 54,900 damage. In addition, it grants the user a +33% Stamina and Health Regeneration buff.
+<br style="clear:both;" />
+
+==Trivia==
+*This weapon has a built-in aura.
+*This greatsword heavily resembles the [https://genshin-impact.fandom.com/wiki/Song_of_Broken_Pines Song of Broken Pines], it is presumed to be an inspiration for the design of '''Divine Gladiator'''.
+
+[[Category:2HSword]]
+[[Category:Greatsword]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Regeneration]]
+[[Category:Limited Merchant]]
+[[Category:Level 400]]
+[[Category:Tribute]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Frosty Fields]]
+[[Category:Tributes]]
+[[Category:Weapons]]

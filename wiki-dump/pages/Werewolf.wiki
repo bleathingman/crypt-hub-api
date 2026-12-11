@@ -1,0 +1,38 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = Werewolf.png
+|found = *[[Spooky Hollow (SB2 Event)|Spooky Hollow]]
+*[[Elkwood Wilderness]]
+|respawn time = 45s
+|hp = 25 Hits
+|exp = 200
+|drops = [[Upgrade Crystal#Legendary|Legendary Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|vel = 100-300
+|type=Event Mob
+|dmg=7% HP|description=}}
+
+== Overview==
+'''{{PAGENAME}}''' was a mob found in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. They had 25 hits of HP and spawned every 45 seconds.
+
+When defeated, the player would obtain 200 [[experience]] and 100-300 Vel. They had a 1% chance to drop a [[Upgrade Crystal#Legendary|Legendary Upgrade Crystal]].
+
+==Trivia==
+
+*Just like the [[Alpha Werewolf]], this mob had two attack animations: a normal swipe and a rapid kicking motion with the right leg.
+**Other traits they shared are the tendency to push players easily when attacking and having a fast moving speed.
+*This mob had glowing yellow eyes that left an orange trail.
+*This mob had a glitch when it would sometimes run away and automatically die.
+* Despite having 3 health bars, the actual health of this mob was very low.
+**To compensate, it dealt the same damage as a normal [[Spooky Hollow (SB2 Event)|Spooky Hollow]] miniboss.
+*Despite dropping the same amount of vel and experience as the [[Alpha Werewolf]], it had a quarter of its health and did half its damage.
+*While the '''Alpha Werewolf''' had a larger detection radius, this mob had a greater roaming range.
+* This was the only mob in the '''Spooky Hollow''' event that did not drop an event item, only dropping legendary crystals.
+
+[[Category:Spooky Hollow]]
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Elkwood Wilderness]]
+[[Category:Wolf]]
+[[Category:Event Mob]]
+[[Category:Mob]]

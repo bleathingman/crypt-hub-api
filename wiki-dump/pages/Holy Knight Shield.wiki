@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Holy Knight Shield.png | Icon
+Betterholyknight.png | In-Game
+</gallery>
+|type = Accessory (Shield)
+|obtain = [[Hippogriff]]
+|rarity = Common
+|def = 950
+|level = 70
+|abilities =
+* +2% Health Regeneration
+* +2% Stamina Regeneration
+|description = A shield forged for the most loyal of knights, granting the wearer defense and added perks.
+}}
+
+== Overview ==
+'''Holy Knight Shield''' is a <span style="color:#AEAEAE">Common</span> level 70 accessory dropped by the [[Hippogriff]] in [[Blooming Plateau]]. It gives 950 defense and grants +2% health and stamina regeneration buffs.
+
+The drop rate for this item is 6%.
+
+== Trivia ==
+*'''Holy Knight Shield''' is the first shield to drop from a miniboss, the '''Hippogriff'''. The second to drop from a miniboss is the [[Ruby Bulwark]].
+** This shield is the first <span style="color:#AEAEAE">Common</span> shield to drop from any enemy and the first to be added into the game, before the [[Light Paladin Shield|Light]], [[Dark Paladin Shield|Dark]] and [[Void Paladin Shield|Void Paladin Sh]]<nowiki/>[[Void Paladin Shield|ield]].
+* The design of this shield somewhat resembles the Hylian Shield''' '''from the'' Legend of Zelda'' series.
+*'''Holy Knight Shield '''is the second item to have the title '''Holy Knight. '''The first one is [[Holy Knight Armor]].
+[[Category:Shields]]
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:F8]]
+[[Category:Blooming Plateau]]
+[[Category:Drop Item]]
+[[Category:Common]]
+[[Category:Mini-Boss Drop]]
+[[Category:Level 70]]
+[[Category:Stamina]]
+[[Category:Health]]

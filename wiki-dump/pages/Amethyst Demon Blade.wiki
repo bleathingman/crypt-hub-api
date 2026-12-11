@@ -1,0 +1,52 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Amethyst Demon Blade.png | Icon
+NEWADB.png | In-Game 
+ADBanimation.gif | In-Game Animation
+ADB.png | In-game (Old)
+Amethyst Demon Blade Render.jpg | Render
+Amethyst Demon Blade Animation.gif | Animation (Render)
+</gallery>
+|type= (Limited SS Katana)
+|rarity=Tribute
+|level=420
+|dmg=Clean: 35,000
+Max: 70,000
+|crit=40%
+|abilities=*+60% Health Regeneration
+*+60% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 400,000,000
+|obtain=[[Helmfirth Exclusive Shop]]|description=TBA}}
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 420 Katana, purchasable for 400,000,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a 40% critical chance and does 35,000 damage. When [[Upgrading|upgraded]] to +20, it does 70,000 damage. In addition, it grants the user a +60% health regeneration buff and +60% stamina regeneration buff.   
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''March 26th, 2025'''.
+*This is the '''first sword in the game''' to have '''''it's own unique animation.'''''
+**'''Amethyst Demon Blade''''s animation was seen on March 14th, 2025, through a leak on Discord. When the sword was released on March 26th, the animation wasn't added because some players asked Yato to release it without animation to avoid further delays with the update. As a result, its animation was postponed until April 29th (46 days from the 14th), where it wasn't correctly added due to an error. Finally, on May 15th, it was properly implemented (62 days from the 14th).
+***34 and 50 days from release of '''Amethyst Demon Blade'''.
+*This is statistically now the '''third strongest''' sword released from the [[Helmfirth Exclusive Shop]] (as of  '''July 7th, 2025''').
+**The '''strongest''' is now [[Netherbloom]], though the average damage is just 4,600 more at 102,600 compared to '''Amethyst Demon Blade's''' average damage of 98,000.
+**It is also the '''3rd most expensive''' so far, being '''150,000,000''' more [[Vel]] than [[Guardian's Divine Harbinger]], though '''Amethyst''' now falls short by '''''300,000,000''''' '''Vel''' to the '''new most expensive''', [[Netherbloom]].
+***Despite being ''incredibly'' more expensive, '''Amethyst''' still outweighs '''Netherbloom''' in regeneration by 10% and critical hit rate by 5%, though falls slightly shorter in range.
+***One of the main reasons for the price difference was that when '''Guardian's Divine Harbinger''' was released, the max amount '''Vel''' was '''250,000,000'''.
+*Despite it's lackluster range in comparison to it's predecessors, this katana provides some of the highest consistent damage in the game, exceeding [[Spirit Blossom]] due to having a higher critical hit chance.
+**You can still however have better health and stamina regeneration by 20% if you wield Dual [[Spirit Blossom|Spirit Blossoms]].
+
+{{OriginalExternalCredits|creator=''He Tao''|source=[https://scissorseven.fandom.com/wiki/Items#Thousand_Demon_Daggers Original Design]|desc=The Thousand Demon Daggers were created by He Tao for their original version in Scissor Seven, with Studio 3Hz responsible for the visual adaptation for the series.|img=[[File:Original design 35.webp|150x150px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Katana]]
+[[Category:Level 400]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

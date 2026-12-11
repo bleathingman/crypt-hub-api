@@ -1,0 +1,29 @@
+{{unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Frostgre.png
+</gallery>
+|found = 
+*[[Frosty Fields 2024]]
+*[[Frosty Fields|Frosty Fields 2023]]
+|respawn time = 30s
+|hp = 60 Hits
+|exp = 60
+|vel = 30-35
+|type=Event Mob
+|dmg=3%|drops=* [[Cyronid]] [[File:Cyronid.png|20px]]
+* [[Rein Deer Reaper]] [[File:Rein Deer Reaper.png|20px]]
+* [[Icesword]] [[File:Icesword.png|20px]]
+* [[Void's Edge of Frost]] [[File:Void's Edge of Frost.png|20px]]
+}}
+
+==Overview==
+The '''Frostgre''' is a mob found in the [[Frosty Fields 2024|Frosty Fields]].
+
+When defeated, the player will obtain 60 [[Experience]] and 30 - 35 [[Vel]]. It has a 2% chance to drop [[Rein Deer Reaper]], 3% chance to drop [[Icesword]] or [[Void's Edge of Frost]] and 4% chance to drop [[Cyronid]].
+==Trivia==
+
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Frosty Fields]]

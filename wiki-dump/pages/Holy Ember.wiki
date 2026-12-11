@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox|name=Holy Ember|type=Armor|rarity=Legendary|level=340|def=Clean: 335,000
+Max: 469,000|image=<gallery>
+Holy Ember.png | Icon
+Holy_ember_front1.png | In-game (Front)
+Holy_ember_side.png | In-game (Side)
+Holy_ember_back.png | In-game (Back)
+</gallery>|cost=None|obtain=[[Atheon]]|abilities=*+40% Health Regeneration
+*+40% Stamina Regeneration}}
+
+== Overview ==
+'''{{PAGENAME}}''' is <span style="color:#970DAA">Legendary</span> level 340 armor, dropped by [[Atheon]] in [[Atheon's Realm]].  At base, it provides the player with 335,000 defense, and when [[Upgrading|upgraded]] to +20, it provides the player with 469,000 defense. In addition, it grants the user +40% health regeneration buff and a +40% stamina regeneration buff.
+
+The drop rate for this item is '''0.125% (1/800).'''
+*Since it depends on 2 probabilities (the drop chance itself and the chance that the Corrupted Boss does not appear) and taking into account the pity, the drop rate for this item is '''0.075% (1/1,339)'''.
+
+== Trivia ==
+
+* This armor was added to '''Atheon's''' drop pool on '''July 7th, 2025'''.
+* This armor was added to give more armor options for the advanced floors.
+* '''Holy Ember''' appears to be a much more regeneration-friendly option in comparison to any armor around it's level.
+** This essentially makes [[Ivory Titan]] obsolete, since '''Holy Ember''' boasts 20% more regen on both health and stamina, with extremely similar defense stats.
+** '''Holy Ember''' can potentially rival [[Conqueror's Wish]] in usage, though sacrificing 83,294 defense for 15% better regeneration stats.
+** [[Infernum Loricam]], another armor dropped by [[Atheon]], is basically superseded by this armor, as it is better in every statistical way.
+*'''Holy Ember''' shares the second highest Health regeneration stat on any obtainable armor in the game, rivaling the [[Red Crafter's Outfit]] at 40%.
+[[Category:Legendary]]
+[[Category:Armor]]
+[[Category:Drop item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Boss Drop]]
+[[Category:Level 340]]
+[[Category:F12]]
+[[Category:Atheon's Realm]]

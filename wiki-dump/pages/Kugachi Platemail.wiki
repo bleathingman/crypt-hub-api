@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Kugachi Platemail.png | Icon
+Kugachi Platemail Front.jpeg  | In-game (Front)
+Kugachi Platemail Back.jpeg  | In-game (Back)
+Kugachi Platemail Side.jpeg  | In-game (Side)
+</gallery>
+|type=Limited Merchant (Limited Armor)
+|rarity=Legendary
+|level=375
+|def=Clean: 370,000
+Max: 518,000|abilities=*30% Health Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 200,000,000
+|obtain=*[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 375 Armor, purchasable for 200,000,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. At base, it has a 370,000  defense. When upgraded to +20, it provides the player 518,000 defense. In addition, it grants the user a +30% health regeneration buff.
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''July 21st, 2024'''.
+*This armor is weaker than [[Nephelom Plate]], despite being the same level.
+* It's design is based from a Dō-maru, which is a type of armor that Samurai's wore during the 11th century until the 12th and went to be commonly used.
+* This armor's type was incorrectly set as "'''Administrative Class'''", before it got fixed during an update.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Armor]]
+[[Category:Level 375]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Lunar Eclipse.png | Icon
+Lunar Eclipse in-game.png | In-game
+</gallery>
+| type = Katana
+| level = 50
+| rarity = Uncommon
+| crit = 15%
+| dmg = 733
+| obtain = [[Dark Spirit]]
+| abilities =
+* -3% Health Regeneration
+* -3% Stamina Regeneration
+| description =}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is an <span style="color:#2BAA44">Uncommon</span> level 50 Katana, dropped by [[Dark Spirit]] in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. It has a 15% critical chance and does 733 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a -3% health and stamina regeneration buff.
+
+The drop rate for this item is 3%.
+
+== Trivia ==
+*This weapon is very powerful for its level since it does the same base damage as the level 55 katana, [[Boreal Edge]] at max.
+*Lunar Eclipse was designed by [https://www.roblox.com/users/155038316/profile?friendshipSourceType=PlayerSearch frank_boom].
+*The blade has the word "月食" on it, it literally means "Lunar Eclipse" in Chinese, or "Moon Food/Eat" if you read the word seperately.
+
+[[Category:Uncommon]]
+[[Category:Katana]]
+[[Category:Event]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Event Item]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Spooky Hollow]]
+[[Category:Level 50]]

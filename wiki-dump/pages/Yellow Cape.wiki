@@ -1,0 +1,28 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name=Yellow Cape|type=Cape (Accessory)|rarity=Rare|level=1|obtain=[[Egg Mimic]]|image=<gallery>
+Yellow Cape.png | Icon
+bananalol.png | In-game
+</gallery>|abilities=* 3% Health Regeneration
+* 12% Stamina Regeneration}}
+
+== Overview ==
+'''Yellow Cape''' is a <span style="color:#117CAE">Rare</span> level 1 accessory that was dropped by the [[Egg Mimic]] in the [[Egg Realm (SB2 Event)|Egg Realm]]. It grants a 3% health regeneration buff and a 12% stamina regeneration buff.
+
+The drop rate for this item was unknown but presumably 1%.
+
+== Trivia ==
+* On April 11th, 2021, this cape was buffed to grant players regenerative stats; it did not previously have any.
+*This is one of the three capes that dropped from the Egg Mimic, along with [[Purple Cape]] and [[Pink Cape|Pink Cape.]]
+*This is one of the six skinned-mesh cape accessories to be released in '''Version 156'''.
+* Although a cape, it resembles more of an American cheese slice due to its thickness and flat, plasticky texture.
+* This cape has a mild resemblance to ''Mario''<nowiki/>'s cape from ''Super Mario World''.
+
+[[Category:Rare]]
+[[Category:Event Item]]
+[[Category:Accessory]]
+[[Category:Drop Item]]
+[[Category:Level 1]]
+[[Category:Egg Realm]]
+[[Category:Items]]
+[[Category:Egg Realm 2021]]

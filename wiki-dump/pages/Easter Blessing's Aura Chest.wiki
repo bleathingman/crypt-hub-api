@@ -1,0 +1,66 @@
+[[File:Easter Blessing's Aura Chest.webp|center|thumb]]
+==Aura List==
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Blooming Etoile
+| icon =  Blooming Etoile.webp
+| image1 = Blooming Etoile ING.png
+| image2 = Blooming Etoile GIF.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Bunny Blessing Aura 
+| icon = Bunny Blessing Aura.webp  
+| image1 = Bunny Blessing ING.png
+| image2 = Bunny Blessing GIF.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Easter Essence 
+| icon = Easter Essence.webp
+| image1 = Easter Essence ING.png
+| image2 = Easter Essence GIF.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Flourishing Blooms 
+| icon = Flourishing Blooms.webp 
+| image1 = Flourishing Blooms ING.png
+| image2 = Flourishing Blooms GIF.gif
+
+
+}}
+|-
+{{Aura Gallery
+| title = Golden Eggcelence 
+| icon = Golden Eggcelence.webp  
+| image1 = Golden Eggcelence ING.png
+| image2 = Golden Eggcelence GIF.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Grassy Patch 
+| icon = Grassy Patch.webp 
+| image1 = Grassy Patch ING.png
+| image2 = Grassy Patch GIF.gif
+
+}}
+|}
+
+[[Category:Burst Store]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

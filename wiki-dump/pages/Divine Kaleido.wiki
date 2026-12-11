@@ -1,0 +1,44 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = Divine Kaleido
+|type = Limited Greatsword
+|rarity = Legendary
+|dmg = Clean: 902
+Max: 1,804
+|abilities = 
++4% Health Regeneration
++3% Stamina Regeneration
+|obtain = [[Easterian Knight]]
+|level = 75
+|image=<gallery>
+Divine Kaleido.png | Icon
+Divine Kaleido Greatsworsd.png | In-game
+</gallery>|crit=18%
+|description=}}
+==Overview==
+'''Divine Kaleido''' is a <span style="color:#970DAA">Legendary</span> level 75 [[Item Database|greatsword]] that is dropped by [[Easterian Knight]] in [[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]. It has an 18% critical chance and does 902 damage. When upgraded to +20, it does 1,804 damage. In addition, it grants the user a +4% health regeneration buff and a +3% stamina regeneration buff.
+
+The drop rate for this item is '''0.067% (1/1,492)'''.
+
+==Trivia==
+
+* This is the third <span style="color:#970DAA">Legendary</span> sword to drop from a regular mob after [[Rupture]] from [[Undead Servant|Undead Servants]] and the [[Pumpkin Reaper|Pumpkin Reapers]]
+*Despite having the same level requirement as [[Floria’s Gift|Floria's Gift]] and also dropping from an event mob, it does less damage than it.
+**Instead, '''Divine Kaleido''' does the same damage as [[Formaug's Demise]], [[Valikaze]] and [[Rosa Expanse]].
+** This is most likely because it is an event item like '''Floria's Gift'''.
+
+[[Category:Legendary]]
+[[Category:Greatsword]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Egg Realm 2023]]
+[[Category:2HSword]]
+[[Category:Level 75]]
+[[Category:Egg Realm]]
+[[Category:Items]]

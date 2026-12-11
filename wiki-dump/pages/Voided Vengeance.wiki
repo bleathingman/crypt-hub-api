@@ -1,0 +1,29 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|image=<gallery>
+Voided Vengeance.png | Icon
+Voided Vengeance ING.png | In-game
+broken voided.png | Broken
+</gallery>|type=Rapier|crit=15%|dmg=Clean: 5,600 
+Max: 8,960|level=250|rarity=Rare|obtain=[[Helmfirth Exclusive Shop]]|cost=[[File:ShopVelIcon.png|20px]] 20,000,000|description=|abilities=+8% Stamina Regeneration
++5% Health Regeneration}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 250 Rapier, purchasable for 20,000,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a 15% critical chance and does 5,600 damage. When [[Upgrading|upgraded]] to +15, it does 8,960 damage. In addition, it grants the user a +5% health regeneration buff and a +8% stamina regeneration buff.
+
+== Trivia ==
+* This weapon was added to the [[Helmfirth Exclusive Shop]] on '''May 31st, 2025.'''
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Rare]]
+[[Category:Rapier]]
+[[Category:Level 250]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

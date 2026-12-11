@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|type = Rapier
+|image = <gallery>
+Lumiere.png | Icon
+LumiereInGame.png | In-game
+</gallery>
+|dmg = Clean: 66
+Max: 105
+|crit = 11%
+|rarity = Rare
+|level = 15
+|obtain = [[Ruined Kobold Lord]]
+|cost=
+|description=}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 15 Rapier, dropped by the [[Ruined Kobold Lord]] in the [[Virhst Woodlands]]. It has an 11% critical chance and deals 66 damage. When [[Upgrading|upgraded]] to +15, it does 105 damage.
+
+The drop rate for this item is 1%.
+==Trivia==
+*This is the first rare rapier to be added to '''Virhst Woodlands''', 7 years after its release.
+*For some reason '''Lumiere''' has the drop rate of a rare from a mob.
+
+
+[[Category:Rapier]]
+[[Category:Rare]]
+[[Category:Drop Item]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Weapons]]
+[[Category:Level 15]]
+[[Category:Items]]

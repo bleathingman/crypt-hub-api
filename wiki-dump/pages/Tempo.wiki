@@ -1,0 +1,44 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Tempo.png | Icon
+Bbb6aad0-e4d0-4d5c-a970-7586491af649.png | In-game
+Tempo in game.jpeg | In-game (Old)
+</gallery>
+| type = Caff's Tribute <small>(Katana)</small>
+| level = 100
+| rarity = Legendary
+| crit = 15%
+| dmg = Clean: 1,400
+Max: 2,800
+| obtain =
+*<s>[[Arcadia Exclusive Shop]]
+*[[Helmfirth Exclusive Shop]]</s>
+| description = TBA
+|cost=[[File:ShopVelIcon.png|20px]] 575,000|abilities=* +5% Health Regeneration
+* +5% Stamina Regeneration}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 100 katana, purchasable for 575,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 15% critical chance and does 1,400 damage. When [[Upgrading|upgraded]] to +20, it does 2,800 damage. In addition, it grants the user a +5% health regeneration buff and +5% stamina regeneration buff.
+
+==Trivia==
+* This weapon is a Greatsword but it is planned to be a Katana.
+** It has since been changed.
+* This item already removed from the [[Helmfirth Exclusive Shop]] on '''July 14th, 2024'''.
+
+
+
+[[Category:Legendary]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Katana]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Level 100]]
+[[Category:Helmfirth]]
+[[Category:Arcadia]]
+[[Category:Limited Merchant]]
+[[Category:Items]]

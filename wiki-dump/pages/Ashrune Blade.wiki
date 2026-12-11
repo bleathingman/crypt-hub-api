@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Ashrune Blade.png | Icon
+Ashblade.png | In-game
+</gallery>
+|type = Katana
+|obtain = *[[Lingerer]]
+*[[Enraged Lingerer]]
+|level = 78
+|rarity = Uncommon
+|dmg = Clean: 864
+Max: 1,209
+|crit = 15%
+|cost=None|description=A black-and-red katana with a neon red serrated edge and a crimson pommel.}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is an <span style="color:#2BAA44">Uncommon</span> level 78 katana, dropped by [[Lingerer|Lingerers]] and [[Enraged Lingerer|Enraged Lingerers]] in [[Va' Rok]]. It has a 15% critical chance and deals 864 damage. When [[Upgrading|upgraded]] to +10, it does 1,209 damage. The drop rate for this item is 2%.
+
+== Trivia ==
+*'''Ashrune Blade''' is a sort of opposite to [[Valikaze]], with both sharing a serrated, neon edge but opposite styles.
+* This katana's title is the same as [[Ashrune Shield]].
+* The handguard is similar to [[Midnight Gleam Blade]].
+* The pommel on this weapon is a red version of the one on [https://swordburst2.fandom.com/wiki/Cellebore Cellebore].
+* This sword has a near-identical color scheme of a black blade and glowing red edge to both [[Ravenmourne]] and [[Andalusite Blade]].
+** While not having as strong of a resemblance, similarities are present in both [[Oculus]] and [[Chaos Blade]] as well.
+[[Category:Drop Item]]
+[[Category:F9]]
+[[Category:Katana]]
+[[Category:Level 78]]
+[[Category:Uncommon]]
+[[Category:Va' Rok]]
+[[Category:Weapons]]

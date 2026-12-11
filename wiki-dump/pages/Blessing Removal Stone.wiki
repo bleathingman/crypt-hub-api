@@ -1,0 +1,25 @@
+{{NoItem}}
+{{Item_infobox
+|name=Blessing Removal Stone
+|image=Blessing Removal Stone.png
+|type=Consumable
+|rarity=Legendary
+|cost=[[File:Floor Remnants.png|20px]] 20,000
+|obtain=[[Remnants Merchant]]
+|description=Removes blessings from currently equipped weapons.
+}}
+
+== Overview ==
+'''Blessing Removal Stone''' is a consumable that can be purchased with '''20,000''' [[Floor Remnants]] at the [[Remnants Merchant]] in [[Helmfirth]]. This is a one use item and will remove the blessing from the players currently equipped item.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Merchant]]
+[[Category:Legendary]]
+[[Category:Material]]
+[[Category:Level 0]]
+[[Category:Helmfirth]]
+[[Category:Consumable]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Information]]

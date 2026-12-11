@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Hornit.png | Icon
+Hornit_Ingame.png | In-game
+</gallery>
+|obtain = [[Intermediate Shop]]
+|level = 21
+|rarity = Common
+|type = Katana
+|crit = 15%
+|dmg = Clean: 76
+Max: 106
+|cost=[[File:ShopVelIcon.png|20px]] 2,250
+|description=A weapon designed to fend off the giant hornets found in Redveil Grove. Its blade is a bright yellow, though the hilt and handguard are both black.}}
+
+== Overview ==
+'''Hornit '''is a <span style="color:#AEAEAE">Common</span> level 21 katana, purchasable for 2,250 [[Vel]] at the [[Intermediate Shop]] in [[Arcadia]]. It has a 15% critical chance and deals 76 damage. When [[Upgrading|upgraded]] to +10, it does 106 damage.
+
+== Trivia ==
+
+* Hornit's model is used for [[Sabaku]].
+* This weapon's name is a typo of the word horn'''e'''t.
+*[[Fire Loom Blade]] and [[Chilling Edge]] both have the same blade design as '''Hornit'''. 
+
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:Intermediate Shop]]
+[[Category:Katana]]
+[[Category:Level 21]]
+[[Category:Shop Item]]
+[[Category:Weapons]]

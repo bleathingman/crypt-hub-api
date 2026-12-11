@@ -1,0 +1,53 @@
+{{BodyA}}
+[[File:Scenic Harmony Body Aura Chest.png|centre|220x220px]]
+
+{| class="fandom-table" style="text-align:center; width:100%;"
+!Aura
+!Gif
+|-
+{{Aura Gallery
+| title = Cosmic Observer Body Aura
+| icon = Cosmic Observer Body Aura.png
+| image1 = Cosmic Reupload.gif
+}}
+|-
+{{Aura Gallery
+| title = Turbulent Tides Body Aura
+| icon = Turbulent Tides Body Aura.png
+| image1 = Turbulent Reupload.gif
+}}
+|-
+{{Aura Gallery
+| title = Tempest Flow Body Aura
+| icon = Tempest Flow Body Aura.png
+| image1 = Tempest Reupload.gif
+}}
+|-
+{{Aura Gallery
+| title = Solaris Body Aura
+| icon = Solaris Body Aura.png
+| image1 = Solar Reupload.gif
+}}
+|-
+{{Aura Gallery
+| title = Lunar Body Aura
+| icon = Lunar Body Aura.png
+| image1 = Lunar Reupload.gif
+}}
+|-
+{{Aura Gallery
+| title = Floral Breath Body Aura
+| icon = Floral Breath Body Aura.png
+| image1 = Floral Reupload.gif
+}}
+|}
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]

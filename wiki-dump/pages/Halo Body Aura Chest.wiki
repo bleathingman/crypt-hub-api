@@ -1,0 +1,59 @@
+{{BodyA}}{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:halobodyaurachest.png|centre|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center; width:100%;"
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Blue Halo Body Aura
+| icon = Blue Halo Body Aura.png
+| image1 = RobloxScreenShot20201015 192612438 (2).png
+| image2 = Blue Halo BA In-game GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Green/Aqua Halo Body Aura
+| icon = Green Halo Body Aura.png
+| image1 = Lemonhaloaqua.PNG
+| image2 = Aqua Halo BA In-game GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Orange Halo Body Aura
+| icon = Orange Halo Body Aura.png
+| image1 = Orangehalo.png
+| image2 = Orange Halo BA In-game GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Pink Halo Body Aura
+| icon = Pink Halo Body Aura.png
+| image1 = PinkHalo.png
+| image2 = Pink Halo BA In-game GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Yellow Halo Body Aura
+| icon = Yellow Halo Body Aura.png
+| image1 = Yellow Halo BA In-game.png
+| image2 = Yellow Halo Body In-game.gif
+}}
+|-
+{{Aura Gallery
+| title = White Halo Body Aura
+| icon = White Halo Body Aura.png
+| image1 = Whitehalo.png
+| image2 = White Halo BA In-game GIF.gif
+}}
+|}
+
+[[Category:Aura]]
+[[Category:Chest]]
+[[Category:Uncommon]]
+[[Category:Accessory]]
+[[Category:Burst Store]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]

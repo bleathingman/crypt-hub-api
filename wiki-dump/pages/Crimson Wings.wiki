@@ -1,0 +1,20 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox|name = Crimson Wings|image = <gallery>
+Crimson Wings.png | Icon
+crimFront.png | In-game (Front)
+crimBack.png | In-game (Back)
+</gallery>|type = Accessory (Wings)|rarity = Rare|obtain =[[Burst Store]]|cost =499 [[File:RobuxIcon.png|15px]]
+|level = 1|abilities=+21% Health Regeneration}}
+== Overview ==
+'''Crimson Wings''' are a <span style="color:#117CAE">Rare</span> level 1 accessory, was purchasable for 499R$ in the [[Burst Store]]. It grants a +21% health regeneration buff.
+== Trivia ==
+*[[Lapis Wings]] are a retextured version of this accessory, serving as a blue counterpart.
+**These are both the largest and most expensive accessories  in the game.
+*This accessory grants the second highest health regeneration of any singular item in the game, after the [[Crown of Thorns]].
+[[Category:Burst Store]]
+[[Category:Accessory]]
+[[Category:Rare]]
+[[Category:Robux]]
+[[Category:Level 1]]
+[[Category:Items]]

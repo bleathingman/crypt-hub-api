@@ -1,0 +1,50 @@
+{{ItemID}}
+{{Item infobox|name=Black Crafter's Outfit|image=<gallery>
+Blackcrafter.png | Icon
+BlackcrafterFront.png | In-game (Front)
+BlackcrafterBack.png | In-game (Back)
+</gallery>
+|type=Attire <small>(Armor)</small>
+|rarity=Tribute
+|level=275
+|def=Clean: 167,597
+Max: 234,635
+|abilities=*35% Health Regeneration
+*35% Stamina Regeneration
+|obtain=[[Sector-235]]
+|description=TBA
+}}
+
+==Overview==
+'''The Black Crafter's Outfit''' is a level 275 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] attire, dropped from all mobs/chests in [[Sector-235]]. At base, it has a defense of 167,597. When [[Upgrading|upgraded]] to +20, it provides the player 234,635 defense. In addition, it grants the user a 35% health regeneration buff and a 35% stamina regeneration buff, as well as a [[Cosmetic Tags|Cosmetic Tag]], if you collect this attire and its four [[Item Database|counterparts]].
+
+The drop rate for this item is:
+*0.002% (1/50,000) from [[Sector-235|normal mobs]]. [[File:Elite Scav..png|20x20px]]
+*0.003% (1/33,333) from [[Sector-235|4 mini-bosses]]. [[File:MinibossIcon.png|20x20px]][[File:MinibossIcon.png|20x20px]][[File:MinibossIcon.png|20x20px]][[File:MinibossIcon.png|20x20px]]
+*0.006% (1/16,666) from [[Chests|Ancient Chests]]. [[File:AncientC.png|20x20px]]
+*0.008% (1/12,500) from [[Chests|Ancient Wood Chest]]. [[File:AncientWoodenChest.png|20x20px]]
+*0.006% (1/16,666) from [[Suspended Unborn]]. [[File:BossIcon.png|20x20px]]
+*0.006% (1/16,666) from [[Atheon]]. [[File:BossIcon.png|20x20px]]
+
+==Trivia==  
+*'''Black Crafter's Outfit''' is the 5th crafter's outfit in its series, coming after [[Crafter's Outfit]], [[Green Crafter's Outfit]], [[Purple Crafter’s Outfit]] and [[Red Crafter's Outfit]].
+*This armor along with [[Red Crafter's Outfit]] is generally used for events due to the high regen.
+*'''Black Crafter's Outfit''' is the first in its series to not be the same color as its rarity.
+*'''Black Crafter's Outfit''' and the [[Tributes|Discs]] have one of the highest Tribute drop rates (0.008%) from the [[Chests|Ancient Wood Chest]], the other being [[Chests|Neon Chest]] in [[Hypersiddia]] with the same drop rate.
+*This '''Attire''' used to provide the most regeneration out of any armor in the game until the addition of [[Desenorator]] and [[Abyss Sentinel]]
+**Combining '''Black Crafter's Outfit''' with dual [[Apotheosis]] or [[Nightmare Cape]] and dual [[Galactic Demolisher]] or [[King's Current]] gives the player '''215%''' health and stamina regeneration.
+
+[[Category:Attire]]
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:F12]]
+[[Category:Level 175]]
+[[Category:Tributes]]
+[[Category:Tribute]]
+[[Category:Mini-Boss Drop]]
+[[Category:Sector-235]]
+[[Category:Items]]
+[[Category:Crafter's]]

@@ -1,0 +1,43 @@
+{{Mob_infobox
+|name = Reaper
+|image = reapertrans.png
+|type = Mob
+|found = 
+* [[Hypersiddia]]
+* [[Memorial]]
+* [[HighwayIntersection]]
+* [[Lower Streets]]
+|respawn time = 30s
+|hp = 65,000
+|exp = 450
+|vel = 50 - 150
+|drops = 
+*[[Z Striker]] [[File:Z Striker.png|20x20px]]
+*[[Doomslayer]] [[File:Doomslayer.png|20x20px]]
+*[[Solar Beam]] [[File:Solar Beam.png|20x20px]]
+*[[Upgrade Crystal|Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=
+|dmg=850}}
+
+==Overview==
+The '''Reaper''' is an enemy found in [[Hypersiddia]]. When defeated, it grants the player 450 [[Experience]] and has a 4% chance to drop [[Z Striker]], [[Doomslayer]], [[Solar Beam]] and a [[Upgrade Crystal|Legendary Upgrade Crystal]].
+
+==Trivia==
+*As part of '''Hypersiddia'''’s dungeon update, it now possesses a black smoke trail.
+*In the [[Lower Streets]], due to the large numbers, '''Reapers''' have a tendency to swarm players.
+*This is one of five reapers, the others being the [[Elite Reaper]], [[DJ Reaper]], [[Pumpkin Reaper]] and [[Duality Reaper]]. 
+**The '''Reaper''' is one of the most reskinned mob in the game. Its model is directly copied for three other mobs and slightly edited for two others, the '''Duality Reaper''' and [[Hostile Omen]].
+
+*The '''Reaper's''' spines resemble those of a porcupine.
+*The model of the '''Reaper''' has always been new, unlike all of the other mobs introduced upon '''Hypersiddia's''' release.
+* The '''Reaper's''' head and back make up the body of the shopkeeper in the [[Transylvania Shop]].
+* This mob's drops are often sold for cheaper prices than other drops from '''Hypersiddia''', mostly due to the amount of strategies that can be used to grind drops from it as well as the large number of them so easily accessed in the floor.  
+
+[[Category:Mobs]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:HighwayIntersection]]
+[[Category:Memorial]]
+[[Category:Lower Streets]]
+[[Category:Reaper]]
+[[Category:Mob]]

@@ -1,0 +1,42 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.5|type=item}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+The Kitchen Cavalry.png | Icon
+Front.png | In-game (Front)
+Back.png | In-game (Back)
+Side.png | In-game (Side)
+</gallery>
+|type = Exclusive Armor
+|rarity = Legendary
+|level = 400
+|def = Clean: 415,800 
+Max: 582,120
+|obtain = [[The Waiter]]
+|abilities=
+* +25% Health Regeneration
+* +32% Stamina Regeneration
+|desc=|cost=None}}
+==Overview==
+'''{{PAGENAME}}''' was a <span style="color:#970DAA">Legendary</span> level 400 armor, dropped by [[The Waiter]] in [[Glutton's Lair]].  At base, it provides the player with 415,800 defenses, and when [[Upgrading|upgraded]] to +20, it provides the player with 582,120 defense. In addition, it grants the user +25% health and +32% stamina regeneration.
+
+The drop rate for this item is 0.125%.
+
+== Trivia== 
+*The icon for this item was the armor that the game's owner used to wear. 
+**It can also be seen in the image from the game [https://www.roblox.com/games/181070986/Swordburst-Online| Swordburst Online].
+
+[[Category:Level 400]]
+[[Category:Mini-Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Armor]]
+[[Category:Legendary]]
+[[Category:F12.5]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:Glutton's Lair]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]

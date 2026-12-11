@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Cyronid.png| Icon
+CyronidIngame.png |In-game
+</gallery>
+|type = Limited Spear
+|obtain = [[Frostgre]]
+|level = 200
+|rarity = Common
+|crit = 21%
+|dmg = 5,126
+|description =
+|cost=None
+|abilities=
+}}
+
+== Overview ==
+'''Cyronid''' is a <span style="color:#AEAEAE">Common</span> level 200 Spear dropped by [[Frostgre]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has a 21% critical chance and deals 5,126 Damage. This weapon can not be upgraded to do more damage.
+
+The drop rate for this item was 4%.
+
+== Trivia ==
+*'''Cryonid's''' design resembles the star decoration that is usually put on Christmas trees.
+
+[[Category:Common]]
+[[Category:Spear]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Level 200]]
+[[Category:Weapons]]
+[[Category:Drop Item]]

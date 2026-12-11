@@ -1,0 +1,41 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.25|type=item}}
+{{Item infobox
+|image = <gallery>
+Petal Slasher.png | Icon
+Petal Slasher In-game.png |In-game
+</gallery>
+|type = Greatsword
+|obtain = [[Ancient Blossom Knight]]
+|level = 300
+|rarity = Common
+|crit = 18%
+|dmg = Clean: 6,725
+Max: 9,415
+|description =
+|cost=None
+|abilities=*10% Health regeneration
+*10% Stamina regeneration
+}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#AEAEAE">Common</span> level 300 Greatsword dropped by [[Ancient Blossom Knight]] in [[Eternal Garden]]. It has an 18% critical chance and deals 6,725 damage. When upgraded to +10, it does 9,415 damage. In addition, it grants the user a +10% health and stamina regeneration buff.
+
+The drop rate for this item is 4%.
+
+==Trivia==
+*
+
+[[Category:Items]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Eternal Garden]]
+[[Category:Level 300]]
+[[Category:Common]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:F12.25]]

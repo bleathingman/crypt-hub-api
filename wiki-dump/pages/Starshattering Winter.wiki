@@ -1,0 +1,36 @@
+{{Contributor item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+StarshatteringKatana.png | Icon
+Starshattering_In_Game.png | In-game
+</gallery>
+|cost=Untradable
+|type=Winter's Shadow <small>(Longsword)</small>
+|rarity=Tribute
+|level=1
+|dmg=Damage based on level.<br>+350 per level
+|crit=50%
+|abilities=+30% Health and Stamina Regeneration
+}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 1 Katana. This weapon can not be dropped as it is a [[Contributors Weapons|Contributor Weapon]] made for [https://www.roblox.com/users/3931735673/profile Azaerreia]. It has a 50% critical chance and scales by 350 Damage per level. This weapon can not be upgraded to do more damage. In addition, it grants the user a +30% health and stamina regeneration buff.
+
+This weapon was created for Azaerreia's contributions to Swordburst 2 game.
+
+==Trivia==
+
+*{{PAGENAME}} Has a unique animation when next to [https://www.roblox.com/users/478848349/profile Vienyx] using [[Starburst]].
+
+[[Category:Katana]]
+[[Category:Contibutor]]
+[[Category:Tributes]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Unobtainable]]
+[[Category:Contributor Weapon]]
+[[Category:Tribute]]

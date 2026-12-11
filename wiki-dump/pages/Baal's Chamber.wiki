@@ -1,0 +1,42 @@
+{{Location_infobox|name = Baal's Chamber|image = Baal's Chamber.png|floor = [[Transylvania|F10]]|type = Mini-Boss Arena|inhabitants = *[[File:MinibossIcon.png|20px]] [[Baal, The Tormentor]] 
+*[[Shady Villager]]|theme = F10|level=88 - 100}}
+== Overview ==
+'''Baal's Chamber''' is an area in [[Transylvania]], inhabited by [[Baal, The Tormentor|Baal, the Tormentor]] and four [[Shady Villager]]s.
+
+== Trivia ==
+* The structure of this room is almost identical to the [[Lair of Torment]], just with a very different aesthetic, thinner entrance path and no exit path.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #868f9c" | Enemy
+! style="text-align:center; background-color: #868f9c" | Respawn Time
+! style="text-align:center; background-color: #868f9c" | Health
+! style="text-align:center; background-color: #868f9c" | Exp
+! style="text-align:center; background-color: #868f9c" | Damage
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Vel
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Drops
+|-
+|[[Shady Villager]]
+|30s
+|50,000
+|338
+|1,500
+|10 - 35
+|{{ItemIcon|Bone Reaper}} {{ItemIcon|Dark Star}} {{ItemIcon|Angel's Tears}} {{ItemIcon|Killer's Cloak}} {{ItemIcon|Top Hat}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Baal, The Tormentor]]</b>
+| 45s
+|550,000
+|1,087
+|2,225
+|300 - 1,500
+|{{ItemIcon|Dark Purifier}}{{ItemIcon|Misery's End}}{{ItemIcon|Tormenter}}{{ItemIcon|Kusanagi}}{{ItemIcon|Nightshade}}{{ItemIcon|Crown of Thorns}}{{ItemIcon|Legendary Upgrade Crystal}}
+|}
+
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Locations]]
+[[Category:Level 88]]
+[[Category:Level 92]]
+[[Category:Level 96]]
+[[Category:Level 100]]

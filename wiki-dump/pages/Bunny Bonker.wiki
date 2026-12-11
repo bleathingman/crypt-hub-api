@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox|name={{PAGENAME}}|type=Limited FL Hammer <small>(Greatsword)</small>|rarity=Tribute|level=250|dmg=Damage based on level.
++60 per level|crit=25%|obtain=*[[Guardian's Vessel]]
+*[[Eternal Domain Dungeon]]|abilities=*+24% Stamina Regeneration
+*+24% Health Regeneration|image=<gallery>
+Bunny Bonker Icon2.png | Icon
+Bunny Bonker in-game.jpg | In-game
+Bunny Bonker effect.gif | Effect
+Bunny Bonker Swing.gif | Swing
+</gallery>|cost=}}
+== Overview ==
+'''{{PAGENAME}}''' is a level 250 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Hammer dropped by [[Guardian's Vessel]] in [[Eternal Domain]] or [[Eternal Domain Dungeon]] during the 2025 Swordburst 2 x Fabled Legacy collaboration. It has a 25% critical chance and deals damage based on the player's level (+60 per level). In addition, it grants the user a +24% Stamina Regeneration and a +24% Health Regeneration buff.
+
+*The drop rate for this item is '''0.1% (1/1,000)''' from [[Guardian's Vessel]] on [[Eternal Domain]].
+*The drop rate for this item is '''0.2% (1/500)''' from [[Eternal Domain Dungeon]].
+
+== Trivia ==
+* This sword is the original cosmetic weapon of [https://fabled-legacy-roblox.fandom.com/wiki/Cosmetics/Event_Cosmetics#Easter_2024_Cosmetics Fabled Legacy].
+** And it originally came from the Easter 2024 Event from [https://fabled-legacy-roblox.fandom.com/wiki/Easter_Event_(2024)#Loot_Crate_Items Fabled Legacy].
+* This weapon was added to the the game on '''August 16th, 2025.'''
+* This weapon has a built-in aura. <small>(See effect for details)</small>
+* This weapon was untradeable when it was added to the game. It later became tradeable after the Swordburst 2 x Fabled Legacy collaboration ended on '''September 21st, 2025'''.
+
+[[Category:Items]]
+[[Category:Tribute]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Level 250]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Mini-Boss Drop]]
+[[Category:Damage Scaling]]

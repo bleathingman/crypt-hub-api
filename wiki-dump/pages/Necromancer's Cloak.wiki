@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Necromancer's Cloak.png | Icon
+Necrocloak_Front.png| In-game (Front)
+Necrocloak_Back.png | In-game (Back)
+ </gallery>
+|type = Armor
+|obtain = [[Fire Scorpion]]
+|level = 46
+|rarity = Rare
+|def = Clean: 3,124
+Max: 4,373
+|abilities =
++4% Stamina Regeneration
+|description=A black outfit covered by a red cloak, which protects its wearer through dark magic.}}
+
+==Overview==
+'''Necromancer's Cloak''' is a <span style="color:#117CAE">Rare</span> level 46 armor that is dropped by the [[Fire Scorpion]] in the [[Desolate Dunes]]. At base, it has a 3,124 defense. When [[Upgrading|upgraded]] to +15, it provides the player 4,373 defense. In addition, it grants the user a +4 stamina regeneration buff.
+
+The drop rate for this item is 1.5%.
+
+==Trivia== 
+*This piece of armor is a returning armor from ''Swordburst Online''.
+* This armor's texture was originally created by [https://www.roblox.com/users/266280/profile Blotnik].
+*Contrary to popular belief, [[Desert Shroud|Desert Shroud's]] defense never exceeded '''Necromancer's Cloak''' when fully upgraded.
+*'''Necromancer's Cloak''' is a lesser variant of [[Necromancer's Plate]].
+*As it has a unique look and is somewhat rare, it is often sought after as a collectible item.
+*'''Necromancer's Cloak''' is a returning armor from [https://www.roblox.com/games/181070986/Swordburst-Online Swordburst Online].
+**'''Necromancer's Cloak''' also shares its texture with ''Cloak of Flame'' [https://www.roblox.com/games/refer?PageType=GameSearch&PlaceId=258434839&Position=1&LocalTimestamp=2021-01-16T22:09:05.973Z Alfheim Online].
+* This armor was used in the making of [[Red Crafter's Outfit]].
+**This is no longer the case since the removal of Halloween items from Tier 1 Recipes
+
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Rare]]
+[[Category:Level 46]]
+[[Category:F5]]
+[[Category:Desolate Dunes]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Craft Ingredient]]

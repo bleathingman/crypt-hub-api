@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name=Frigid Singularity
+|image=<gallery>
+Frigid Singularity.webp | Icon
+Frigid Singularity in-game.png | In-game
+Frigid Singularity effect.gif | Effect
+</gallery>
+|type=Limited Frozen Wonders Collection (Katana)
+|rarity=Legendary
+|level=350
+|dmg=Clean: 25,000
+Max: 50,000
+|crit=35%
+|cost=[[File:ShopVelIcon.png|20px]] 240,000,000
+|obtain=[[Helmfirth Exclusive Shop]]
+|abilities=+38% Health Regeneration
++38% Stamina Regeneration}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Legendary}} level 350 Katana, purchasable for 240,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 35% critical chance and does 25,000 damage. When [[Upgrading|upgraded]] to +20, it does 50,000 damage. In addition, it grants the user a +38% health regeneration buff and a +38% stamina regeneration buff.
+
+== Trivia ==
+* This weapon was added to the game on '''March 8th, 2026'''.
+* This weapon has a built-in aura. <small>(See effects for details)</small>
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Katana]]
+[[Category:Level 350]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

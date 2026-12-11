@@ -1,0 +1,61 @@
+{{BodyA}}
+[[File:Molten body aura chest.webp|center|thumb]]
+==Aura List From Highest Chance to Lowest Chance==
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!In-game Effect
+|-
+{{Aura Gallery
+| title = Laval Glimmer body Aura
+| icon = Laval glimmer body aura.webp
+| image1 = Laval Glimmer Body Aura In-game.png
+| image2 = Laval Glimmer Body Aura Effect.gif
+}}
+|-
+{{Aura Gallery
+| title = Phreatic Detonation Body Aura
+| icon = Phreatic detonation body aura.webp
+| image1 = Phreatic Detonation Body Aura In-game.png
+| image2 = Phreatic Detonation Body Aura Effect.gif
+}}
+|-
+{{Aura Gallery
+| title = Magmatic Haze Body Aura
+| icon = Magmatic Haze Body Aura.webp 
+| image1 = Magmatic Haze Body Aura In-game.png
+| image2 = Magmatic Haze Body Aura Effect.gif
+}}
+|-
+{{Aura Gallery
+| title = Ignis Catalyst Body Aura
+| icon = Ignis catalyst body aura.webp
+| image1 = Ignis Catalyst Body Aura In-game.png
+| image2 = Ignis Catalyst Body Aura Effect.gif
+}}
+|-
+{{Aura Gallery
+| title = Smoldering Flame Body Aura
+| icon = Smoldering flame aura.webp
+| image1 = Smoldering Flame Body Aura In-game.png
+| image2 = Smoldering Flame Body Aura Effect.gif
+}}
+|-
+{{Aura Gallery
+| title = Monochrome Flare Body Aura
+| icon = Monochrome flare body aura.webp
+| image1 = Monochrome Flare Body Aura In-game.png
+| image2 = Monochrome Flare Body Aura Effect.gif
+}}
+|}
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

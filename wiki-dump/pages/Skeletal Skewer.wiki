@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Skeletal Skewer.png | Icon
+SB2 SkeletalSkewer.png | In-game
+</gallery>
+|type = Rapier
+|level = 24
+|rarity = Rare
+|crit = 11%
+|dmg = Clean: 145
+Max: 232
+|obtain = *<s>[[Gorrock the Grove Protector]]</s> <small>(formerly)</small>
+*[[Pearl Guardian]]
+|cost =None}}
+
+== Overview ==
+'''Skeletal Skewer''' is an <span style="color:#117CAE">Rare</span> level 24 rapier, dropped by [[Gorrock the Grove Protector|<s>Gorrock the Grove Protector</s>]] and [[Pearl Guardian]] in [[Redveil Grove]]. It has an 11% critical chance and deals 145 damage. When [[Upgrading|upgraded]] to +15, it does 232 damage.
+
+The drop rate for this item is 1.5%.
+
+== Trivia ==
+* During the Thanksgiving event, '''Skeletal Skewer''' dealt 544 damage making it as powerful as a level 48 <span style="color:#2BAA44">Uncommon</span> weapon when maxed.
+**It was later nerfed down to 405 damage when maxed, though this was still very powerful, being one point of damage weaker than level 40 <span style="color:#2BAA44">Uncommon</span> weapons.
+***After this, its rarity was changed to <span style="color:#117CAE">Rare</span>, its level was raised to 24 and its raw damage was buffed to 145, though its maxed damage was nerfed to 232.
+* This item, along with [[Vindicator]], was heavily sought after as a vanity item rather than a high damage sword. This was due to it being unobtainable and, as a result, quite rare.
+** Since the Floor 2 revamp ('''January 18th, 2020'''), '''Gorrock the Grove Protector''' has returned and the '''Skeletal Skewer''' is now obtainable. Despite this, its damage was still very high when upgraded until August 2022.
+***Prior to its nerf, it was primarily used as an easy method of getting to higher floors due to its high damage and low level requirement.
+* This sword is very similar to "Wooden Piercing Needle" from One Knight's Bravery.
+** It is also similar to "Wasp Poker" from Sword Manual.
+*** This fits in with '''Redveil Grove'''<nowiki/>'s general theme and the [[Wasp]] enemy.
+*This sword was transferred to '''P'''<nowiki/>'''earl Guardian''' after '''Gorrock the Grove Protector''' was removed in an unknown time.
+
+[[Category:Rapier]]
+[[Category:Redveil Grove]]
+[[Category:Drop Item]]
+[[Category:F2]]
+[[Category:Weapons]]
+[[Category:Event Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Rare]]
+[[Category:Level 24]]

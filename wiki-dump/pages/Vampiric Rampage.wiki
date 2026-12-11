@@ -1,0 +1,51 @@
+{{Unavailable|type=Ability|desc=This Skill is currently <b>not obtainable</b> in game via normal means of farming.}}
+{{Ability_infobox
+|image=<gallery>
+Vampiric Rampage.png | Icon
+Vampiric Rampage In-game.gif | In-game
+VampiricNewPity.webp | Pity (New)
+</gallery>
+|name={{PAGENAME}}
+|obtain=[[Count Dracula, Vlad Tepes]]
+|effect=
+*Increased Walkspeed
+*+2% Health per hit
+|cost= 
+*5% start up
+*3% per second
+|cooldown=8s
+|type=*Mobility
+*Offensive
+*Defensive
+|damage= 25% every 0.5 seconds
+|description=Turn yourself into a swarm of [[Vampiric Bat]]s, leeching health of anyone coming near you.}}
+
+==Overview==
+'''{{PAGENAME}}''' is a skill dropped by [[Count Dracula, Vlad Tepes]] in [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow (2023)]]. When used, you gain a massive speed boost, as well as dealing 25% of your weapon damage every 0.25 seconds and healing 2% <small>(4% if critical hit)</small> each time you land a hit.
+
+The drop rate for this item was 0.08%. However, it has a '''pity system''' where it is guaranteed to drop after '''1500 kills.'''
+
+'''As it is a skill, this cannot be traded.'''
+
+==Trivia==  
+*On '''March 9th, 2026''', '''Vampiric Ramage''' was slightly nerfed from 2 hits per tick to 1 hit per tick. Plus the addition of no longer do 5 Hits when using it with Cursed Enhancement on Event Hit-Based Mob. 
+*The original drop rate for this skill was exactly 1/666 before being nerfed to 1/1000.
+*You can manually disable the skill yourself.
+*This skill appears to be not affected by lag when activated unlike swinging your sword with high ping.
+*Though '''Vampiric Rampage''' only deal 25% of your base damage per hit, in event floor, which mobs have hitlives instead of health, '''Vampiric Rampage''' deals hit damage of 2 instead of 1, pairing with '''Cursed Enhancement''', you'll be dealing 5 hit damage per 0.5 seconds, making killing event mobs/bosses much quicker.
+*Because you heal yourself whenever you hit a mob, this can be used to counteract self harm caused under the effect of [[Cursed Enhancement]].
+*This is the third event skill added to the game.
+**The first being [[Infinity Slash]] and the second being [[Summon Tree]], however the latter was re-added as a non-event drop at a later time.
+* On release, '''{{PAGENAME}}''' had it's in-game description incorrectly set as "Block".
+** This was later corrected to "Draw on dark magic and change to a ghastly form!".
+*'''Vampiric Rampage''' is the second drop to feature a pity system added during '''November 15th, 2023''', the first being [[Undying Flame Essence]].
+*'''April 1st, 2024''' Players can no longer use any skills while '''Vampiric Rampage''' is in effect due to people getting glitched and spamming '''Summon Tree''', to use it infinitely. (but that doesn't matter now, since with enough stamina regen it can stay infinitely as well)
+
+[[Category:Skills]]
+[[Category:Unavailable]]
+[[Category:Mini-Boss Drop]]
+[[Category:Spooky Hollow]]
+[[Category:Event]]
+[[Category:Event Skill]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Pity]]

@@ -1,0 +1,20 @@
+{{Mob_infobox
+|name=Steelfin Skirmisher
+|image=Steelfin Skirmisher1.png
+|type=Mob
+|found=[[Atlantis]]
+|hp=1,500,000
+|exp=13,250
+|dmg=86,000
+|drops=
+*[[Oceans Claw]] [[File:Oceans Claw.png|20x20px]]
+*[[Poseidon's Aegis]] [[File:Poseidon's Aegis.png|20x20px]]
+|vel=9,500-11,000}}
+== Overview ==
+'''{{PAGENAME}}''' is a mob found in the mini-floor [[Atlantis]]. When defeated, it grants the player with 13,250 [[Experience]] and 9,500-11,000 [[Vel]]. They have a 2% chance to drop [[Oceans Claw]], 1% chance to drop [[Poseidon's Aegis]] and a 0.0025% chance to drop [[Curse Atlantis]].
+
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:Atlantis]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

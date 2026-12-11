@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Snowflake Katana.png | Icon
+snowflake katana.png | In-game
+</gallery>
+|type=Limited Katana
+|rarity=Rare
+|level=60
+|dmg=Clean: 612
+Max: 979
+|crit=10%
+|abilities=*+6% Health Regeneration
+*+6% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 100,000
+|obtain=[[Arcadia Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 60 Katana, purchasable for 100,000 Vel from the [[Arcadia Exclusive Shop]] in [[Arcadia]]. It has a 10% critical chance and does 612 damage. When [[Upgrading|upgraded]] to +15, it does 979 damage. In addition, it grants the user a +6% health regeneration buff and +6% stamina regeneration buff.
+==Trivia==
+*This weapon was made for the game [https://www.roblox.com/games/428375933/The-Legend-of-The-Bone-Sword-RPG The Legend of the Bone Sword RPG], later to be added to the shop in '''Arcadia''' with permission due to one of the contributors having worked on that game prior.
+*This item was added to the [[Arcadia Exclusive Shop]] on '''October 6th, 2024'''.
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Uncommon]]
+[[Category:Katana]]
+[[Category:Level 60]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

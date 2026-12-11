@@ -1,0 +1,49 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = Frost Dragon Scythe
+| image = <gallery>
+FrozenDragonScythe.png | Icon
+FrostDragonScytheIngame.PNG | In-game
+</gallery>
+| type = Limited Scythe  <small>(Longsword)</small>
+| level = 38
+| rarity = Legendary
+| crit = 24%
+| dmg = Clean: 336
+Max: 672
+| obtain = <s>[[Withered Wintula]]</s>
+| abilities =
+*3% Stamina Regeneration
+| description = A completely frozen scythe, resembling a Kama. 
+|cost= None}}
+
+== Overview ==
+
+'''Frost Dragon Scythe''' is a <span style="color:#970DAA">Legendary</span> level 38 scythe that was dropped by [[Withered Wintula]] in the [[Avalanche Expanse]] during the [[Winter Event 2022 (SB2 Event)|2022 Winter Event]]. It has a 24% critical chance and does 336 damage. When [[Upgrading|upgraded]] to +20, it does 672 damage. In addition, it grants the user +3% stamina regeneration.
+
+The drop rate for this item was unknown, but presumably 0.25%.
+<br style="clear:both;" />
+
+== Trivia ==
+*This is the first one-handed scythe to be in the game.
+*This weapon bears slight design resemblances to [[Cataclysm]] and [[Meteor Depths]].
+*The design of this weapon seems to resemble a Kama, a one-handed, scythe-like Japanese farming tool.
+*Despite having the same level and rarity, the '''Frost Dragon Scythe''' deals more damage than [[Silver Stream]].
+**This is most likely because it is a limited, event-exclusive weapon.
+*Despite being a one-handed weapon, it has a critical chance of 24%, double the standard amount.
+*This weapon appears to have a draconic style, similar to [[Rising North]]. 
+
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Level 38]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Boss Drop]]
+[[Category:Scythe]]
+[[Category:Winter Event 2022]]

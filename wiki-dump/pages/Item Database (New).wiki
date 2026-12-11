@@ -1,0 +1,400 @@
+<templatestyles src="Template:Item Database (New)/styles.css" />
+[[File:Encyclopedia database.png|300px]]
+
+<div id="item-database-app"></div>
+
+__NOTOC__
+
+<div id="guide-source-overview">
+
+In Swordburst 2, there are 6 different main weapon types — Longswords, Greatswords, Rapiers, Katanas, Spears and Scythes. There are some variants on these base types but they do not affect the major combat mechanics, just range and cosmetic appeal.
+
+The main weapon types have [[Skills|different attack styles and ranges]], varying on each weapon.
+
+== Items==
+<div style="border: 1px solid #C9A227; padding: 10px; background-color: rgba(117, 117, 117, 0.15); margin-bottom: 15px;">
+<b><center>'''''<u>Below is a complete list of all the items found in Swordburst 2, categorised by type and ordered by level.</u>'''''<br>'''This page was last updated on {{#time: d F Y, H:i:s | {{REVISIONTIMESTAMP}}}} (GMT+1).'''<br>Updated List (In the term of items): <span style="color:#00FF35">YES</span></center></b>
+<div style="border: 1px solid #C9A227; padding: 10px; background-color: rgba(117, 117, 117, 0.15); margin-bottom: 15px;">
+<p>'''The following list includes (1,777 Items):<br>
+● 229 Longswords
+● 181 Greatswords
+● 142 Katanas
+● 163 Rapiers
+● 104 Spears
+● 63 Scythes
+● 124 Armors<br>
+● 130 Accessories
+● 39 Companions
+● 370 [[Auras]] / 139 Body Auras
+● 93 Miscellaneous</p>'''
+</div></div>
+
+</div>
+
+<div id="guide-source-rarity">
+
+'''Rarity''' for items determines two things. The drop chance (excluding most burst items), and how many times the item can be upgraded. Generally speaking, rarities also indicate the "Max level" of a floor, such as the legendary drops on floor 9 indicating that level 85 was the max level at the time of floor 9's release. 
+
+Upgrades (see [[Upgrade Crystal]]) for rarities are as follow:
+* <span style="color:#AEAEAE">Commons</span> and <span style="color:#2BAA44">Uncommons</span> can be upgraded to +10
+*<span style="color:#117CAE">Rares</span> can be upgraded to +15
+*<span style="color:#970DAA">Legendaries</span> and <span style="color:#AB8C42">Tributes</span> can be upgraded to +20
+*<span style="color:#340001">Bursts</span> can be upgraded to +25
+
+The drop chances for each rarity significantly increase in difficulty to drop. To learn more about drop chances see [[Mobs/Drops]] and [[Chests]].
+
+</div>
+
+<div id="guide-source-forge">
+
+
+'''The''' '''Forge''' is an area where you can upgrade equipment, including Weapons and Armor. These Forges are currently located in [[Arcadia]], [[Helmfirth]], [[Spooky Hollow (SB2 Event)|Spooky Hollow]], [[Frosty Fields]] and [[Permafrost Purgatory]].
+
+==Dismantle==
+(Main Article: [[Dismantling]])
+
+You can dismantle your gear at the left side of the forge. When you dismantle gear, an upgrade crystal of the same rarity is rewarded. These crystals can then be used to upgrade your gear. An effective way to obtain Common Upgrade Crystals is by dismantling Iron Longswords. A great way to farm for Rare Upgrade Crystals is to farm the [[Rotling]], which spawns in [[Hidden Wilds]]. And finally, an effective method of farming Legendary Upgrade Crystals is to forge 5 [[Upgrade Crystal|Rare Crystals]] to [[Upgrade Crystal|1 Legendary Crystal]] using the [[Crystal Forge]] in [[Helmfirth]]. [[Dismantling]] legendary drops are not recommended as their price worth much more than a Legendary Upgrade Crystal.
+==Upgrading==
+(Main Article: [[Upgrading]]) 
+
+</div>
+
+<div id="guide-source-weapon-types">
+
+<div id="weapon-types-navigation">
+
+</div>
+
+<div id="weapon-types-longswords">
+
+<h3>Longsword</h3>
+
+[[File:Longsword.PNG|thumb|327x327px|Steel longsword]]
+
+'''Longswords''' are single-handed weapons that have a hit rate of 16 times per 10 seconds. They have a critical chance of 12%. You can also use 2 swords at once, but the damage will be an average of the 2 swords if they are different variants or [[Upgrading|upgrade]] levels.
+
+The attack pattern for this weapon strikes at an angle two times and then strikes at an angle in the opposite direction. (45-45-45)
+
+* The Dual Wield is a counterpart of the longsword class. It uses 2 longswords at once that strike with much more range (180-180-360).
+* Longswords lack range when compared to other weapons.
+* Sub-categorical weapon classes of the Longsword include Axes, Daggers, Fans, and Hammers.
+** There are more sub-categories for Longswords than any other weapon type.
+* If you choose to dual wield two Longswords, the damage is calculated by what you have equipped in each hand. Your total damage per hit is 60% of your Right Hand's sword damage plus 40% of your Left Hand's sword damage. Crit chance is also calculated this way, but boosts still add up. For the best results, avoid dual-wielding two Longswords with different damages. Instead, just use the stronger of the two alone, aside from if the increased skill damage and attack radius are extremely important.
+** Note: if you dual wield two of the exact same weapon, the damage will be the same as it would be if you were single wielding it. Critical Chance and attack speed are NOT increased if you choose to Dual Wield, instead your Damage and Crit will be 60% of your Right Hand and 40% of your Left Hand. The only major change is your attack radius and the sum of the regeneration boosts from each sword. This also means you will always lose damage if you use a stronger sword with a weaker one in your left, instead of just single wielding the stronger one.
+
+<h3>Hammers/Axes/Scythes</h3>
+
+[[File:Lightning_hammer.PNG|thumb|150px|Lightning Hammer]]
+[[File:In-gameGearAxe.png|thumb|150px|Gear Axe]]
+[[File:FrostDragonScytheIngame.PNG|thumb|150px|Frost Dragon Scythe]]
+
+'''Hammers''', '''Axes''', and '''Scythes''' are single-handed weapons that have a hit rate of 16 times per 10 seconds. They have a critical chance of 12%.
+
+* These weapons function exactly like Longswords, with the exception of model size and hitboxes.
+
+<h3>Daggers/Fans/Discs/Pillars/Fists</h3>
+
+[[File:RubyEdge.png|thumb|150px|Ruby Edge (Dagger)]]
+[[File:In-gameBreeze.png|thumb|150px|Breeze (Fan)]]
+[[File:Daunted Dark Disc In-game.png|thumb|150px|Daunted Dark Disc]]
+[[File:Formaug's DemiseInGame.png|thumb|150px|Formaug's Demise (Pillar)]]
+
+'''Daggers''', '''Fans''', '''Discs''', '''Pillars''', and '''Fists''' are single-handed weapons that have a hit rate of 16 times per 10 seconds. They have a critical chance of 12%.
+
+The attack pattern for these weapons strikes at an angle two times, then strikes downwards. (45-45-0)
+
+* These weapons function exactly like Longswords, with the exception of model size and hitboxes.
+* Currently, there is only one pillar-type weapon in the game, being [[Formaug's Demise]].
+* Currently, there is only one 'fist'-type weapon in the game, being [[Fist]].
+
+<h3>Crosses</h3>
+
+[[File:Redeemer1.png|thumb|150px|Redeemer (Cross)]]
+
+'''Crosses''' are single-handed weapons that have a hit rate of 16 times per 10 seconds. They have a critical chance of 12%. Currently, there is only one cross-type weapon in the game, being [[Redeemer]].
+
+* This class of weapon is functionally identical to longswords.
+
+<br />
+
+{| style="padding: 10px;"
+|- style="text-align: center;"
+| <h3><span style="color:lime">'''Pros:'''</span></h3>
+| <h3><span style="color:red">'''Cons:'''</span></h3>
+|- style="text-align: left;"
+| style="width: 50%; padding: 10px; vertical-align: left;" |
+* Medium Critical Chance (12%)
+* Single 1H - decent skill damage multiplier (3x)
+* Dual Wield - high skill damage multiplier (3.3x,/5x)
+* Dual Wield - great area of effect (180-180-360)
+* Dual Wield - can stack regeneration stats
+| style="width: 50%; padding: 10px; vertical-align: left;" |
+* Mediocre range
+* Dual Wield - cannot stack damage/critical chance
+* Dual Wield - strongest skill ([[Skills|Infinity Slash]]) is unobtainable by normal means
+* Dual Wield - if two longswords have different damage outputs, it is always less than the stronger variant.
+* Dual Wield - if dual-wielding the same longsword, both must be maxed out for the maximum damage output, else it's weaker than just using the stronger of the two.
+|}
+
+<br />
+
+</div>
+
+<div id="weapon-types-greatswords">
+
+<h3>Greatsword</h3>
+
+[[File:Greatswordfix.PNG|thumb|311x311px|Steel Greatsword]]
+'''Greatswords''' are two-handed weapons that have a hit rate of 16 times per 10 seconds. They have a critical chance of 18%.
+
+The attack pattern for this weapon strikes sideways two times before slashing downwards. (180-180-0)
+* When the [[Animation Packs|Berserker Animation Pack]] is equipped, the attacks cover much more range. (180-360-360) 
+* Sub-categorical weapon classes of the Greatsword include Scythes, Hammers, and Axes.
+
+<h3>Hammers/Axes</h3>
+[[File:Screenshot_129.png|thumb|150px|Blackout (Hammer)]]
+[[File:Ragnarok_In-game.png|thumb|150px|Ragnarok (Axe)]]
+'''Hammers''' and '''Axes''' are two-handed weapons that have a hit rate of 16 times per 10 seconds. They have a critical chance of 18%.
+* These weapons function exactly like Greatswords, with the exception of model size and hitboxes.
+
+
+{| style="padding: 10px;"
+|- style="text-align: center;"
+| <h3><span style="color:lime">'''Pros:'''</span></h3>
+| <h3><span style="color:red">'''Cons:'''</span></h3>
+|- style="text-align: left;"
+| style="width: 50%; padding: 10px; vertical-align: left;" |
+* Medium-Far range
+* High Critical Chance (18%)
+* Provides further area range when using [[Animation Packs|Berserker animations]] (180-180-360)
+* '''Berserker animation pack''' hits downwards very well.
+
+| style="width: 50%; padding: 10px; vertical-align: left;" |
+* Low skill damage multiplier (2.75x)
+* Dynamic animations provide little range when using the Berserker animation pass.
+* Berserker animation pack can barely hit upwards.
+|}
+<br />
+
+</div>
+
+<div id="weapon-types-katanas">
+
+<h3>Katana</h3>
+
+[[File:Katanafix.PNG|thumb|319x319px|Steel Katana]]
+'''Katanas''' are two-handed weapons that have a hit rate of 16 times per 10 seconds. They have a critical chance of 15%.
+
+The attack pattern for this weapon strikes sideways two times, then pushes forward. (180-180-0)
+* This weapon has no counterparts.
+* With the [[Animation Packs|Ninja Animation Pack]], it increases frontal range and provides a wider attack. (60-180-60)
+<br />
+
+
+{| style="padding: 10px;"
+|- style="text-align: center;"
+| <h3><span style="color:lime">'''Pros:'''</span></h3>
+| <h3><span style="color:red">'''Cons:'''</span></h3>
+|- style="text-align: left;"
+| style="width: 50%; padding: 10px; vertical-align: left;" |
+* High skill damage multiplier (3.3x)
+* Decent critical chance (15%)
+* Great area of effect with the [[Animation Packs|Ninja animation pack]] (60-180-60)
+* [[Skills|Leaping Slash]] consumes little stamina
+* Default animations hit upwards very well
+* '''Ninja animation pack''' hits downwards very well
+| style="width: 50%; padding: 10px; vertical-align: left;" |
+* Default animations may not always register hits correctly
+* Dynamic animation provides little range using the '''Ninja animation pass'''. (unless you attack sideways)
+* Ninja animation pack can barely hit upwards.
+|}
+<br />
+
+</div>
+
+<div id="weapon-types-rapiers">
+
+<h3>Rapier</h3>
+
+[[File:SteelRapierInGame.PNG|thumb|317x317px|Steel Rapier]]
+'''Rapiers''' are single-handed weapons that have a hit rate of 16 times per 10 seconds. They have a critical chance of 11%.
+
+The attack pattern for this weapon generally strikes forward, excluding the last attack which strikes at an altered angle. (0-0-0-45)
+* Users believed the hit rate for this weapon was 26 times per 10 seconds before it was debunked by further examination through a video.
+* This weapon's 4th hit does not strike at close or long-range, and will instead in an evenly spaced area.
+<br />
+
+<h3>Lances</h3>
+[[File:Harvester2.png|thumb|150px|Harvester (Lance)]]
+Lances are a subcategory of rapier. Currently, there is only one lance in the game, being [[Harvester]].
+* This class of weapon is functionally identical to rapiers.
+*Although [[Scarlet Lance]] contains the word 'lance' in its name, it is not a lance in the sense that '''Harvester''' is. '''Scarlet Lance''' is a spear lance, whereas '''Harvester''' is a jousting lance.
+
+<h3>Sabres</h3>
+[[File:NovaStarIngame.png|thumb|150px|Nova Star (Sabre)]]
+Sabres are a subcategory of rapier. Currently, there is only one sabre in the game, being [[Nova Star]].
+* This class of weapon is functionally identical to rapiers.
+*Although [[Fiery Sabre]] and [[Rugged Sabre]] contain the word 'sabre' in their names, they are not actually sabres and are classed as katanas.
+*Despite being a rapier and having the word "sabre" in its name, [[Titanium Sabre]] is not technically a sabre, either, as its blade is straight and it is entitled 'rapier,' unlike '''Nova Star'''.
+<br />
+
+
+{| style="padding: 10px;"
+|- style="text-align: center;"
+| <h3><span style="color:lime">'''Pros:'''</span></h3>
+| <h3><span style="color:red">'''Cons:'''</span></h3>
+|- style="text-align: left;"
+| style="width: 50%; padding: 10px; vertical-align: left;" |
+* High skill damage multiplier (3.2x)
+* Medium-Far range
+* Accurate dynamic animation patterns (0-0-0-45)
+* Provides mobility and distance when using [[Skills|Piercing Dash]]
+| style="width: 50%; padding: 10px; vertical-align: left;" |
+* Low critical chance (11%)
+* Narrow area of effect
+|}
+<br />
+
+</div>
+
+<div id="weapon-types-spears">
+
+<h3>Spear</h3>
+
+[[File:RustySpearIngame.png|thumb|327x327px|Rusty Spear]]
+'''Spears''' are two-handed weapons that have a hit rate of 16 times per 10 seconds. They have a critical chance of 21%.
+
+The attack pattern for this weapon strikes at an angle two times, then strikes forward. (45-0-360)
+
+<h3>Staves</h3>
+[[File:DreadnoughtInGame.png|thumb|150px|Dreadnought (Stave)]]
+'''Staves''' are a subcategory of spear. Currently, there is only one stave in the game, being [[Dreadnought]].
+* This class of weapon is functionally identical to spears.
+
+'''Spears''' were released as a category on July 24th, 2023, although the first spears were added as a subcategory of rapier on March 2nd, 2023.
+
+
+{| style="padding: 10px;"
+|- style="text-align: center;"
+| <h3><span style="color:lime">'''Pros:'''</span></h3>
+| <h3><span style="color:red">'''Cons:'''</span></h3>
+|- style="text-align: left;"
+| style="width: 50%; padding: 10px; vertical-align: left;" |
+* High critical chance (21%)
+* Decent area of effect
+| style="width: 50%; padding: 10px; vertical-align: left;" |
+* Low skill damage multiplier (2.8x)
+* Generally low-medium range
+|}
+<br />
+
+</div>
+
+<div id="weapon-types-scythes">
+
+<h3>Scythe</h3>
+
+[[File:ScytheclassingamepictureyesverycoolPhaseRoompleasepayme.png |thumb|327x327px|Hell Curve]]
+[[File:Cata.png|thumb|150px|Cataclysm]]
+'''Scythe''' is a two-handed weapons that have a hit rate of 16 times per 10 seconds. They have various of base crit rate value, since most of Scythe class weapons were from Greatsword.
+
+The attack pattern for this weapon is a spin attack then a slash and another spin (360 - 90 - 360)
+
+This class was added on '''December 15th, 2025''', [https://swordburst2.fandom.com/wiki/Soul_Frost Soul Frost] is the first unique scythe-type weapon that was not being transfered from Greatsword class over. 
+
+{| style="padding: 10px;"
+|- style="text-align: center;"
+| <h3><span style="color:lime">'''Pros:'''</span></h3>
+| <h3><span style="color:red">'''Cons:'''</span></h3>
+|- style="text-align: left;"
+| style="width: 50%; padding: 10px; vertical-align: left;" |
+* High damage (Since scythe was originally Greatsword)
+* Cover alot of area in your swing
+* Scythe Skill have good damage multiplier (100% x 8 times)
+* Reaper Animation Pack's 3rd swing (the throw) increase reach
+| style="width: 50%; padding: 10px; vertical-align: left;" |
+* Bad-looking Idle Pose
+* Reaper Animation Pack is expensive 
+* Without the animation, the attack radius is reduced
+* '''(To be added)'''
+|}
+<br />
+
+</div>
+
+</div>
+
+
+<div id="guide-source-armor">
+
+[[File:BlueNovice.png|thumb|150px|Blue Novice Armor]]
+'''Armor''' is equipped by a player to increase their defense. In this game, unusually, defense does not actually decrease damage taken. Instead, it increases the wearer's HP. This means that a player who has just started the game with the weakest '''armor''' and a player with the strongest will both take the exact same damage from the exact same mob, the only difference is the overall percentage of their HP negated per hit.
+
+'''Limited or exclusive armor.'''
+[[File:Ivory.png|thumb|150px|Current armors of the contributors.]]
+These are exclusive armors that will be available for a limited time in the game, and their acquisition may vary depending on the event. The armors from rotating floors can be exclusive for a while as another floor takes the place of the previous one.
+
+* The only sub-category for '''armor''' is '''attire'''.
+
+<h3>Attire</h3>
+[[File:Crafter Front.png|thumb|150px|Crafter's Outfit (Attire)]]
+'''Attire''' is a sub-category of '''armor'''. It is the same as regular '''armor''', though with very low defense compared to '''armor''' of a similar level. This is because it is intended to be used for cosmetic purposes.
+
+</div>
+
+<div id="guide-source-accessories">
+
+[[File:FestiveCapeingame.png|thumb|150px|Festive Cape]]
+'''Accessories''' are equipable items, usually obtained from mobs or from [[Burst Store]] purchases. Up to two accessories may be equipped simultaneously. Some accessories provide bonuses, such as added defense or regeneration, though many do not and are purely cosmetic. When multiple accessories are equipped, their effects do stack, including when two of the same accessory are equipped.
+
+'''Vanity''' is a feature that lets players change how their accessories look without affecting their stats. This means you can equip an item for its appearance while still keeping the Stats of a different, stronger item.<br>
+For example:<br>
+If your best shield is Apotheosis, but you also own a body aura that you like the look of, you can equip the body aura as a vanity item on your shield slot. You will look like you’re using the aura, but you will keep the stats of the Apotheosis shield.
+
+'''In Short :''' Vanity = look of one item + stats of another.
+
+* Note: Stamina Regeneration and Health Regeneration  from accessories are capped at 250%.
+
+<h3>Shields</h3>
+[[File:Noviceshield.png|thumb|150px|Novice Shield]]
+'''Shields''' are a specific type of accessory that provides large amounts of defence and some regen when equipped. They are generally dropped by bosses, with several exceptions.
+
+<h3>Body Auras</h3>
+[[File:In-gameOrangeBodyAura.png|thumb|150px|Orange Body Aura]]
+'''Body Auras''' are equippable accessory items, obtainable through [[Auras|aura chests]] from the [[Burst Store]] and trading.
+They do '''not''' provide additional stats; they are only cosmetics.<br><br><br><br><br><br><br><br><br>
+
+<br />
+
+</div>
+
+<div id="guide-source-companions">
+
+[[File:Hellfire Pumpkin-IG.PNG|thumb|150px|Hellfire Pumpkin]]
+'''Companions''', also known as '''Pals''', are a type of item that provides additional support through their statistics or abilities.
+When the sword is unsheathed, the companion will orbit around the player. This behavior only applies to the first 8 Pals that were introduced; later companions remain behind the player instead. When the sword is sheathed, the companion remains stationary on a specific part of the player's body.<br>
+Companions have been introduced through several different methods, including limited-time events, permanent drops, and the in-game shop. Some companions are particularly difficult to obtain due to their limited availability.<br>
+Pals also have the '''Vanity''' mechanic. For more information about how Vanity works, see the '''Accessories''' section.
+</div>
+
+<div id="guide-source-auras">
+
+
+'''Auras''' are equippable cosmetic items, obtainable through [[Auras|Aura Chests]], [[Burst Store]], and trading.
+[[File:Magic Flare Aura in game.png|thumb|190px|center]]
+They do '''not''' provide additional stats; they are only cosmetics to customize the look of your character and gear.
+
+</div>
+
+<div id="guide-source-miscellaneous">
+
+
+</div>
+
+
+<div class="item-database-mobile-message">
+<div class="item-database-mobile-message-text">
+This database requires "desktop site" mode.
+</div>
+[https://swordburst2.fandom.com/wiki/Item_Database_(New)?useskin=fandomdesktop Enable desktop site]
+</div>

@@ -1,0 +1,180 @@
+{{Location infobox
+|image = Ayana's birthday Floor 2 Map.png
+|theme = F3L
+|floor = 2 (Special Modification)
+|level = 15+
+|type = Inhabited
+|inhabitants = 
+*[[Chests|Wood Chest]]
+*[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+* [[Leaf Beetle]]
+* [[Leaf Ogre]] 
+* [[Leafray]] 
+* [[Pearl Keeper]] 
+* [[Bushback Tortoise]] 
+* [[Wasp]] 
+* [[Giant Ruins Hornet]]
+* [[File:MinibossIcon.png|20px]] [[Pearl Guardian]]
+* [[File:MinibossIcon.png|20px]] [[Redthorn Tortoise]]
+* [[File:BossIcon.png|20px]] [[Borik the BeeKeeper]]
+<center>Removed</center>
+* [[File:MinibossIcon.png|20px]] <s>[[Gorrock the Grove Protector]]</s>
+|description = A world immersed in an eternal autumn, home to a grand celebration.}}
+== Overview ==
+'''Ayana's Birthday''' was a limited-time exclusive Swordburst 2 modified map in which the map changing to theme Ayana.
+
+This event was released on September 21st, 2025.
+
+== Trivia ==
+* '''Ayana's birthday''' is actually on September 15th.
+* [[Pearl Keeper]] was the only mob that didn’t receive the minor event modification.
+* [[Rock]] was the exclusive item for this small event, where congratulations were given to [[Developers|Ayana]].
+==Drops==
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c57eda" | Enemy
+! style="text-align:center; background-color: #c57eda" | Respawn Time
+! style="text-align:center; background-color: #c57eda" | Health
+! style="text-align:center; background-color: #c57eda" | Exp
+! style="text-align:center; background-color: #c57eda" | Damage
+! class="unsortable" style="text-align:center; background-color: #c57eda" | Vel
+! class="unsortable" style="text-align:center; background-color: #c57eda" | Drops
+|-
+|[[Leaf Beetle]]
+|30s
+|600
+|34
+|75 
+|10 - 25
+|{{ItemIcon|Noir Sunset}}{{ItemIcon|Rock}}
+|-
+|[[Leaf Ogre]]
+|30s
+|625
+|34
+|90 
+|10 - 25
+|{{ItemIcon|Gem Blade}}{{ItemIcon|Rock}}
+|-
+|[[Leafray]]
+|30s
+|750
+|50
+|115 
+|20 - 25
+|{{ItemIcon|Estranged Blade}}{{ItemIcon|Rock}}
+|-
+|[[Pearl Keeper]]
+|30s
+|1,150
+|64
+|125
+|30 - 40
+|{{ItemIcon|Pearl Enguarde}}{{ItemIcon|Rock}}
+|-
+|[[Wasp]]
+|30s
+|1,200
+|60
+|150
+|30 - 40
+|{{ItemIcon|Dusty Robe}}{{ItemIcon|Rock}}
+|-
+|[[Giant Ruins Hornet]]
+|30s
+|1,400
+|100
+|175
+|40 - 50
+|{{ItemIcon|Cyclone Blade}}{{ItemIcon|Rock}}
+|-
+|[[Bushback Tortoise]]
+|30s
+|1,500
+|110
+|150
+|45 - 50
+|{{ItemIcon|Sunset Relic}}{{ItemIcon|Fire Loom Blade}}{{ItemIcon|Rock}}
+|}
+
+===Chests===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c57eda" | Chests
+! style="text-align:center; background-color: #c57eda" | Respawn Time
+! style="text-align:center; background-color: #c57eda" | Health
+! style="text-align:center; background-color: #c57eda" | Exp
+! class="unsortable" style="text-align:center; background-color: #c57eda" | Vel
+! class="unsortable" style="text-align:center; background-color: #c57eda" | Drops
+|-
+|[[Chests|Wood Chest]]
+|45s
+|1
+|10
+|75 - 150
+| {{ItemIcon|Common Upgrade Crystal}}  {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}} {{ItemIcon|Rock}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+|1m 30s
+|1
+|35
+|200 - 375
+| {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}} {{ItemIcon|Rock}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c57eda" | Enemy
+! style="text-align:center; background-color: #c57eda" | Respawn Time
+! style="text-align:center; background-color: #c57eda" | Health
+! style="text-align:center; background-color: #c57eda" | Exp
+! style="text-align:center; background-color: #c57eda" | Damage
+! class="unsortable" style="text-align:center; background-color: #c57eda" | Vel
+! class="unsortable" style="text-align:center; background-color: #c57eda" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Redthorn Tortoise]]</b>
+|45s
+|3,500
+|155
+|160
+|50 - 75
+| {{ItemIcon|Autumn Bulk}}{{ItemIcon|Redguard Shield}}{{ItemIcon|Rock}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Pearl Guardian]]</b>
+|45s
+|5,000
+|180
+|175 
+|50 - 100
+|{{ItemIcon|Garnette}}{{ItemIcon|Skeletal Skewer}}{{ItemIcon|Wood Mask}}{{ItemIcon|Rock}}
+|-
+|[[File:BossIcon.png|20px]] <b>[[Borik the BeeKeeper]]</b>
+|1m 30s
+|7,000
+|290
+|225
+|200 - 300
+|{{ItemIcon|Vindicator}} {{ItemIcon|Eclipse}} {{ItemIcon|Winged Guard Armor}}  {{ItemIcon|Borik's Mask}}{{ItemIcon|Rock}}
+|}
+
+===Mini-boss Removed===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c57eda" | Enemy
+! style="text-align:center; background-color: #c57eda" | Respawn Time
+! style="text-align:center; background-color: #c57eda" | Health
+! style="text-align:center; background-color: #c57eda" | Exp
+! style="text-align:center; background-color: #c57eda" | Damage
+! class="unsortable" style="text-align:center; background-color: #c57eda" | Vel
+! class="unsortable" style="text-align:center; background-color: #c57eda" | Drops
+|-
+|<b>[[Gorrock the Grove Protector|<s>Gorrock the Grove Protector</s>]]</b>
+|10s
+|125,000
+| 175
+|5% HP
+|100 - 301
+|{{ItemIcon|Vindicator}} {{ItemIcon|Skeletal Skewer}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+[[Category:Event]]
+[[Category:Redveil Grove]]
+[[Category:F2]]

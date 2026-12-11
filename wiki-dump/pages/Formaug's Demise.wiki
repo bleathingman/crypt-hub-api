@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Formaug's Demise.png | Icon
+Formaug's_DemiseInGame.png | In-game
+</gallery>
+|type = Pillar <small>(Longsword)</small>
+|obtain = [[Formaug the Jungle Giant]]
+|level = 75
+|rarity = Legendary
+|crit = 12%
+|dmg = Clean: 902
+Max: 1,804
+|description=|abilities=*+8% Health Regeneration
+*-1% Stamina Regeneration}}
+==Overview==
+'''Formaug's Demise''' is a <span style="color:#970DAA">Legendary</span> level 75 pillar, dropped by [[Formaug the Jungle Giant]] in [[Blooming Plateau]]. It has a 12% critical chance and deals 902 damage. When [[Upgrading|upgraded]] to +20, it does 1,804 damage. In addition, it grants the user an +8% health regeneration and inflicts a -1% stamina regeneration debuff.
+
+The drop rate for this item is 0.25%.
+
+==Trivia==
+
+*This weapon is wielded by '''Formaug, the Jungle Giant'''
+*Despite being a one-handed weapon, it has the critical chance of a greatsword.
+**This has since been fixed to the normal critical rate of longswords.
+
+[[Category:Blooming Plateau]]
+[[Category:Drop Item]]
+[[Category:F8]]
+[[Category:Level 75]]
+[[Category:Longsword]]
+[[Category:Legendary]]
+[[Category:Weapons]]
+[[Category:Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Debuff]]
+[[Category:Health]]

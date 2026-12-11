@@ -1,0 +1,58 @@
+{{BodyA}}{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Sparklebodyaurachest.png|centre|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center; width:100%;"
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Blue Sparkle Body Aura
+| icon = Blue Sparkle Body Aura.png
+| image1 = Lemonbluesparkle.PNG
+| image2 = Blue Sparkle BA In-game GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Green Sparkle Body Aura
+| icon = Green Sparkle Body Aura.png
+| image1 = Greensparkle..png
+| image2 = Green Sparkle BA In-game GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Orange Sparkle Body Aura
+| icon = Orange Sparkle Body Aura.png
+| image1 = Orangesparkle.png
+| image2 = Orange Sparkle BA In-game GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Pink Sparkle Body Aura
+| icon = Pink Sparkle Body Aura.png
+| image1 = Purplesparkle.png
+| image2 = Purple Sparkle BA GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Yellow Sparkle Body Aura
+| icon = Yellow Sparkle Body Aura.png
+| image1 = Yellow Sparkle BA In-game.png
+| image2 = Yellow Sparkle Body In-game.gif
+}}
+|-
+{{Aura Gallery
+| title = White Sparkle Body Aura.png
+| icon = White Sparkle Body Aura.png
+| image1 = Whitesparkle.png
+| image2 = White Sparkle BA In-game GIF.gif
+}}
+|}
+[[Category:Aura]]
+[[Category:Chest]]
+[[Category:Uncommon]]
+[[Category:Burst Store]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]

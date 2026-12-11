@@ -1,0 +1,36 @@
+{{Mob infobox
+|image = <gallery>
+ Ruin Knight New.png.png | New
+Ruin_Knight_2.png | Old
+</gallery>
+|type = Mob
+|found = * [[Virhst Woodlands]]
+* [[Decaying Maze]]
+|respawn time = 30s 
+|exp = 20
+|dmg = 25
+|vel = 10 - 15
+|drops = [[Darkheart]] [[File:Darkheart.png|20x20px]]
+|hp = 275
+|description = A blue creature with grey armor, much shorter than the kobold knights, with a spear held diagonally.}}
+
+== Overview ==
+'''Ruin Knight''' is a mob found in the [[Virhst Woodlands]]. It has 270 HP and spawns every 30 seconds.
+
+When defeated, the player will obtain 20 [[experience]] and 10 - 15 [[Vel]]. It has a 2% chance to drop [[Darkheart]].
+
+== Strategy: ==
+To successfully defeat this mob, attempt to loop it by walking around it in a circular or triangular pattern.
+
+When handling a group, try to take pick off each '''Ruin Knight''' individually. This is, however, difficult due to how they tend to swarm players and overwhelm them.
+
+Generally, it would be a better idea to farm [[Bear|Bears]] as they are a much easier option, having less HP, dealing less damage and not having a tendency to spawn in hordes.
+
+== Trivia ==
+*'''Ruin Knights''' are a smaller and weaker variant of [[Ruin Kobold Knight]]s and [[Ruined Kobold Knight]]s.
+* This mob is often farmed for [[Upgrade Crystal|uncommon cry]]<nowiki/>[[Upgrade Crystal|stals]] due to their fast respawn time and huge numbers.
+[[Category:Mobs]]
+[[Category:F1]]
+[[Category:Dungeon]]
+[[Category:Decaying Maze]]
+[[Category:Virhst Woodlands]]

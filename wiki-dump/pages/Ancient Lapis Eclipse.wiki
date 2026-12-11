@@ -1,0 +1,29 @@
+{{ItemID}}
+{{Item infobox|name=Ancient Lapis Eclipse|image=<gallery>
+Ancient Lapis Eclipse.png | Icon
+Ancient Lapis Eclipse in-game.png | In-game
+</gallery>
+|type = Greatsword
+|obtain = [[Frogazoid]]
+|level = 65
+|rarity = Rare
+|crit = 18%
+|dmg = Clean: 652
+Max: 1,043
+|description= }}
+==Overview==
+'''Ancient Lapis Eclipse''' is a level 65 <span style="color:#117CAE">Rare</span> greatsword, dropped by [[Frogazoid]] in [[Entoloma Gloomlands]]. It has a 18% critical chance and does 652 damage. When [[Upgrading|upgraded]] to +15, it does 1,043 damage.
+
+The drop rate for this item is 1%.
+
+==Trivia==
+* This greatsword used to drop from [[Horned Sailfin Iguana]] before being moved to '''Frogazoid''' for balancing.
+
+[[Category:Rare]]
+[[Category:Weapons]]
+[[Category:Level 65]]
+[[Category:Entoloma Gloomlands]]
+[[Category:F7]]
+[[Category:Drop Item]]
+[[Category:2HSword]]
+[[Category:Greatsword]]

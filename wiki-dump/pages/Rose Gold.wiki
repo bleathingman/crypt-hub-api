@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Rose Gold.png | Icon
+Rose Gold In-game.jpeg | In-game
+</gallery>
+|type=Limited Merchant (Limited Rapier)
+|rarity=Uncommon
+|level=35
+|dmg=Clean: 185
+Max: 259|crit=20%|abilities=*+5% Health Regeneration
+*+15% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 200,000
+|obtain=*[[Arcadia Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#2BAA44">Uncommon</span> level 35 Rapier, purchasable for 200,000 Vel from the [[Arcadia Exclusive Shop]] in [[Arcadia]]. It has a 20% critical chance and does 185 damage. When [[Upgrading|upgraded]] to +10, it does 259 damage. In addition, it grants the user a +5% health regeneration buff and +15% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''July 21st, 2024'''.
+
+
+{{OriginalExternalCredits|creator=[https://www.deviantart.com/albinosdoll AlbinosDoll]|source=[https://www.deviantart.com/albinosdoll/art/15-Paypal-Auction-closed-903494955 Original Design]|desc=The creator of this weapon is AlbinosDoll, and it was acquired by noahdopt.|img=[[File:Original design 13.png|200x140px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Uncommon]]
+[[Category:Rapier]]
+[[Category:Level 35]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

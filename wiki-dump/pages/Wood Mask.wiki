@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Wood Mask.png | Icon
+In-gameWoodMask.png | In-game
+</gallery>
+|type = Accessory (Mask)
+|abilities =
++10% Health Regeneration
+|rarity = Common
+|obtain = [[Pearl Guardian]]
+|level=21}}
+
+==Overview==
+<b>Wood Mask</b> is a <span style="color:#AEAEAE">Common</span> level 21 accessory dropped by [[Pearl Guardian]] in [[Redveil Grove]]. It grants a +10% health regeneration buff to its wearer.
+
+The drop chance of this item is 6%.
+
+== Trivia ==
+*This used to be the only mask dropped by a boss.
+*For unknown reasons, '''Wood Mask'''<nowiki/>'s rarity and level were lowered in '''v170'''. Prior to this, it was an <span style="color:#2BAA44">Uncommon</span> level 24 accessory.
+**Because of this, it used to be the second common boss drop, after [[Advocate]], however Advocate is now a <span style="color:#2BAA44">Uncommon</span>.
+*This mask was moved to '''Pearl Guardian''', in an unknown time.
+**It has now been moved again to '''Redthorn Tortoise'''.
+***'''Wood Mask''' was moved back to '''Pearl Guardian'''.
+[[Category:Accessory]]
+[[Category:F2]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Redveil Grove]]
+[[Category:Boss Drop]]
+[[Category:Uncommon]]
+[[Category:Level 21]]
+[[Category:Health]]

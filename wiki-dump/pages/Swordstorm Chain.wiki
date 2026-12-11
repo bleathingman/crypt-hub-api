@@ -1,0 +1,40 @@
+{{Ability_infobox
+|image=<gallery>
+Swordstorm_Chain.png | Icon
+Swordstorm_Chain (In Use).gif | In-game
+FZGateOfBabylon.gif | Fate
+</gallery>
+|type=Offensive
+|obtain=[[Suspended Unborn]]
+|damage=
+<div style="text-align:left;">
+700%
+<small>
+*50% x14
+</small>
+</div>
+|cost=35%
+|description=A blade frenzy from within!
+|cooldown=20s}}
+
+==Overview==
+'''{{PAGENAME}}''' is a universal [[Skills|skill]] dropped by the [[Suspended Unborn]].
+
+The drop rate for this skill is '''0.25% (1/400)'''.
+
+'''As it is a skill, this cannot be traded.'''
+
+==Trivia== 
+*'''Swordstorm Chain''' was added in '''Version 183''' on '''July 24th, 2023'''.
+*The swords used during the skills are [[Dreadnought]] (Blue), [[Nightcleave]] (Green), [[Bloodtome]] (Purple), [[Voltbrand]] (Yellow), the red and orange swords remain unknown as no weapons in the game match their models. 
+**Although '''Voltbrand''' was not released until over a month after '''Swordstorm Chain''', its model was present in this skill from the beginning.
+**The red sword holds a vague resemblance to a recolored [[Severance]].
+*Depending on your framerate, this skill can hit either 14 or 15 times. At 120 fps and lower, you will only hit 14 times at most. At 144 fps and above, you will hit either 14 or 15 times. This appears to be random. This is the first and only skill to behave differently depending on the caster's fps.
+*The transition of the weapons being summoned from various portals may be a reference to Gilgamesh's [https://typemoon.fandom.com/wiki/Gate_of_Babylon Gate of Babylon] from the [https://typemoon.fandom.com/wiki/Fate_series Fate] series.
+**The icon is a representation of what the old '''Swordstorm Chain''' could have looked like, with gates opening and shooting swords out.
+
+[[Category:Skills]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]

@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Leviathens Grasp.png | Icon
+Levi_grasp.png | In-game
+</gallery>
+|type= (Limited Greatsword)
+|rarity=Legendary
+|level=340
+|dmg=Clean: 16,580
+Max: 33,160
+|crit=20%
+|abilities=*+15% Health Regeneration
+*+15% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 120,000,000
+|obtain=[[Helmfirth Exclusive Shop]]|description=TBA}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 340 Greatsword, purchasable for 120,000,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a 20% critical chance and does 16,580 damage. When [[Upgrading|upgraded]] to +20, it does 33,160 damage. In addition, it grants the user a +15% health regeneration buff and +15% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''September 7th, 2024'''.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Level 340]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

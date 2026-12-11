@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Saint's Wrath.png | Icon
+Saint's Wrath Front ING.png | In-game (Front)
+Saint's Wrath Back ING.png | In-game (Back)
+</gallery>
+|type = Armor
+|obtain = [[Gift System 2026|Gift of Unluck]]
+|level = 15
+|rarity = Rare
+|def = 2,240
+|description =
+|abilities= * +2% Stamina Regeneration
+* +2% Health Regeneration
+|cost = Untradeable
+}}
+== Overview ==
+<b>{{PAGENAME}}</b> is a {{Rare}} level 15 Armor, obtained from opening the [[Gift System 2026|Gift of Unluck]] during the [[Gift System 2026|2026 Gift Hunt]]. It has a defense of 2,240. This armor cannot be [[Upgrading|upgraded]] to more defense. In addition, it grants the user a +2% health regeneration and +2% stamina regeneration buff.
+
+The drop rate for this item is '''100%''' when opening the '''Gift'''.
+
+== Trivia ==
+*This item was released with a typo of ( ’ ) instead of ( ' ) leading for the item to be not given upon opening the [[Gift System 2026|Gift of Unluck]].
+
+
+[[Category:Rare]]
+[[Category:Armor]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 15]]
+[[Category:Items]]

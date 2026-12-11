@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name=Egg Smasher
+|type=Limited Greatsword
+|rarity=Rare
+|level=24
+|dmg=Clean: 282
+Max: 451
+|abilities =
++3% Health Regeneration
+|crit=18%
+|obtain=[[Egg Mimic]]|image=<gallery>
+Egg Smasher.png | Icon
+Egggg.png | In-game
+</gallery>|description=A greatsword adorned with various eggs, possibly as a practical joke, possibly just to celebrate Easter.}}
+
+== Overview ==
+'''Egg Smasher''' is a <span style="color:#117CAE">Rare</span> level 24 greatsword that was dropped from the [[Egg Mimic]] in the [[Egg Realm (SB2 Event)|Egg Realm]]. It has an 18% critical chance and deals 282 damage. When [[Upgrading|upgraded]] to +15, it deals 451 damage. In addition, it grants the user a +3% health regeneration buff.
+
+The drop rate for this item was unknown but presumably 1%.
+
+== Trivia ==
+* This sword's guard and lower blade is similar to those of [[Doomslayer|Doomslayer's]].
+* This sword was created and modelled by [https://www.roblox.com/users/204567953/profile RavenousDawn].
+<br />
+[[Category:Greatsword]]
+[[Category:Rare]]
+[[Category:Event Item]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:2HSword]]
+[[Category:Egg Realm]]
+[[Category:Egg Realm 2021]]
+[[Category:Health]]

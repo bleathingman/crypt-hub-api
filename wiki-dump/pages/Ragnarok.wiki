@@ -1,0 +1,46 @@
+{{ItemID}}
+{{Item infobox
+|name = Ragnarok
+|image = <gallery>
+Ragnarok.png | Icon
+Ragnarok In-game.png | In-game
+Ragnarok Ingame.png | Old Model
+</gallery>
+|type = Battle Axe <small>(Greatsword)</small>
+|rarity = Legendary
+|level = 150
+|dmg = Clean: 2,168
+Max: 4,336
+|abilities =
+* +6% Health Regeneration
+* +8% Stamina Regeneration
+|crit = 18%
+|obtain = [[Duality Reaper]]
+}}
+== Overview ==
+'''Ragnarok''' is a <span style="color:#970DAA">Legendary</span> level 150 battle axe, dropped by the [[Duality Reaper]] in [[Hypersiddia]]. It has an 18% critical chance and deals 2,168 damage. When upgraded to +20, it does 4,336 damage. In addition, it grants the user +6% health regeneration and +8% stamina regeneration buffs.
+
+The drop rate for this item is 0.125%.
+
+== Trivia ==
+*'''Ragnarok''' was originally dropped by [[Ka, the Mischief]]. However, the dungeon update for '''Hypersiddia''' changed it to drop from the '''Duality Reaper''' instead.
+**This was likely because '''Ka''', including '''Ragnarok''', had three legendary drops, whereas [[Ra, the Enlightener|Ra]] and [[Da, the Demeanor|Da]] only had one and two respectively.
+*On April 9th, 2021, '''Ragnarok''' was remodelled alongside [[Worldslayer]]. This was done by both '''Threadripperr''' and '''YatoFett'''.
+**This remodel faced criticism due to the significant reduction in '''Ragnarok's''' size and, by extension, range, making it significantly worse functionally than the other Level 150 (then Level 120) <span style="color:#970DAA">Legendary</span> weapons, though the model may be enlarged in the future.
+***'''Ragnarok''' was given large regeneration buffs to compensate for its extremely small hitbox. This is similar to [[Cataclysm]] and [[Misery's End]] as they also have large buffs to compensate for the same issue.
+* This is the third axe in the game and is the first to be classified as greatsword.
+* Its color scheme is comparable to [[Hyperslicer]].
+* '''Ragnarok''' slightly resembles one of Lucis' Royal Arms in [https://en.wikipedia.org/wiki/Final_Fantasy_XV Final Fantasy XV], known as the ''Axe of the Conqueror''.
+* People often address this weapon as "Rag" or "Ragna" as a shortened nickname.
+[[Category:Drop Item]]
+[[Category:F11]]
+[[Category:Greatsword]]
+[[Category:Hypersiddia]]
+[[Category:Legendary]]
+[[Category:Level 120]]
+[[Category:Weapons]]
+[[Category:Axe]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]

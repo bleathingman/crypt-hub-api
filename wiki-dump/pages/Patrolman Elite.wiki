@@ -1,0 +1,34 @@
+{{Mob infobox
+|hp = 12,000
+|dmg = 430
+|image = <gallery>
+elite.png | Original
+ElitePatrolmanv2.png | Catacombs
+</gallery>
+|found = *[[Desolate Dunes]]
+*[[Sajun's Palace]]
+*<s>[[Catacombs (Powers Event)]]</s>
+|respawn time = 30s
+|drops = 
+*[[Sandstorm]] [[File:Sandstorm.png|20x20px]]
+*[[Ruby Pillar]] [[File:Ruby Pillar.png|20x20px]]
+|exp = 220
+|vel = 150 - 175
+|description = The elite ranks of the patrolmen that guard the Desolute Dunes' castle. They are composed of several magnetically attracted hunks of metal.
+|type=Mob}}
+
+== Overview ==
+
+The '''Patrolman Elite''' is a mob found in the [[Desolate Dunes]]. When defeated, it has a 1% chance to drop [[Sandstorm]].
+== Trivia ==
+* The '''Patrolman Elite''' is a stronger variant of the [[Green Patrolman]].
+* This mob was included in the [[Catacombs (Powers Event)|Catacombs (Powers event)]] and appeared with dark blue/purple without its head and with glowing cyan weapons.
+**This was probably because of the lighting in the area.
+**Its lack of a head was due to a bug that was not restricted to only the '''Catacombs'''.
+***[[Lion Protector]]<nowiki/>[[Lion Protector|s]] previously suffered from a similar bug.
+
+[[Category:F5]]
+[[Category:Mobs]]
+[[Category:Desolate Dunes]]
+[[Category:Event Catacombs]]
+[[Category:Dungeon]]

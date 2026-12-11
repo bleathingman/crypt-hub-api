@@ -1,0 +1,46 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Broken Wish (Weapon) Icon Temporary.png | Icon
+Broken Wish (Weapon) In-game.png | In-game
+Cosmos Annihilation render.png | Render 
+</gallery>
+| type = Katana
+| level = 1
+| rarity = Tribute
+| crit = 15%
+| dmg = Clean: 1,000
+Max: 2,000
+| obtain = Win BGM's Broken Wish or Cosmos Annihilation event
+| abilities =
+*  +1% Health Regeneration
+*  +1% Stamina Regeneration
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a level 1 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Katana, obtained by winning BGM's [[Broken Wish]] or <b>{{PAGENAME}}</b> event. It has a 15% critical chance and does 1,000 damage. When upgraded to +20, it does 2,000 damage. In addition, it grants the user a +1% health and stamina regeneration buff.
+
+This item is a replacement for [[Broken Wish]] and is not obtained through normal means.
+
+==Owners==
+Total Known Supply: 100'''+'''
+==Trivia==
+*This weapon's model was created by [https://www.roblox.com/users/200675481/profile theflamingdragon99] and is based on his cat, Cosmo. 
+**It has the same style as [[Broken Promise]].
+*The first such sword was sold for 2,000 OML.
+
+{{OriginalExternalCredits|creator=[https://castlevania.fandom.com/wiki/MercurySteam MercurySteam]|source=[https://castlevania.fandom.com/wiki/Crissaegrim_(Lords_of_Shadow) Original Design]|desc=This weapon belongs to the game '''Castlevania: Lords of Shadow 2''', released on February 25, 2014.|img=[[File:Original design 26.png|200x140px|right]]}}
+
+[[Category:Tributes]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 1]]
+[[Category:Unobtainable]]
+[[Category:F-1]]
+[[Category:Event Item]]
+[[Category:Tribute]]
+[[Category:Katana]]
+[[Category:Items]]

@@ -1,0 +1,49 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Ashfall.png | Icon
+asfhallscythe.jpg | In-game 
+Ashfallingame.png |In-game(old)
+</gallery>
+| type = Ash's Tribute
+<small>(Scythe)</small>
+| level = 125
+| rarity = Tribute
+| crit = 36%
+| dmg = Clean: 2,500
+Max: 5,000
+| obtain = [[Entoloma Gloomlands]]
+| abilities =
+*  6% Health Regeneration
+*  3% Stamina Regeneration
+| description =}}
+==Overview==
+<b>{{PAGENAME}}</b> is a level 125 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] scythe, dropped by all mobs/chests in [[Entoloma Gloomlands]]. It has a 36% critical chance and does 2,500 damage. When [[Upgrading|upgraded]] to +20, it does 5,000 damage. In addition, it grants the user a +6% health regeneration buff and +3% stamina regeneration buff.
+
+The drop rate for this item is:
+*0.003% (1/33,333) from [[Entoloma Gloomlands|normal mobs]] or [[Chests]]. [[File:Jelly.png|20x20px]] [[File:Silver Chest.png|20x20px]]
+*0.007% (1/14,285) from [[Frogazoid]]. [[File:MinibossIcon.png|20x20px]]
+<br style="clear:both;" />
+
+==Trivia==
+*'''Ashfall''' was the weakest '''tribute''' in the game from the time of its release until Dec. 4th, 2023 due to the floor 3 tribute being released.
+*'''{{PAGENAME}}''' is based of ashahepic's first version of their contributor weapon, [[Ashened]].
+**Due to a design oversight, '''{{PAGENAME}}''' still has '''Ashened'''<nowiki/>'s red trail when attacking.
+*Unlike other tributes based on contributors' weapons, '''{{PAGENAME}}''' only has 2x the normal crit% instead of 3x.
+**On top of that, the normal level jump of 25 levels between each floor's tribute, '''{{PAGENAME}}''' is 50 levels behind that of floor 8's tributes.
+*This tribute has the highest drop rate from a miniboss.
+[[Category:Drop Item]]
+[[Category:F7]]
+[[Category:Entoloma Gloomlands]]
+[[Category:Scythe]]
+[[Category:Tributes]]
+[[Category:Level 125]]
+[[Category:Regeneration]]
+[[Category:Weapons]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:2HSword]]
+[[Category:Tribute]]
+[[Category:Mini-Boss Drop]]
+[[Category:Items]]

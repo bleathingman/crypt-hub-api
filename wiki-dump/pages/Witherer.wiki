@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item infobox
+|name = Witherer
+|image = <gallery>
+Witherer Icon.png | Icon
+Withererin-game.png | In-game
+</gallery>
+|type = Greatsword
+|rarity = Legendary
+|level = 275
+|dmg = Clean: 9,052
+Max: 18,104
+|abilities =
+* +6% Health Regeneration
+* +16% Stamina Regeneration
+|crit = 18%
+|obtain = [[Limor the Devourer]]
+|description=TBA}}
+==Overview==
+'''Witherer''' is a <span style="color:#970DAA">Legendary</span> level 275 greatsword, dropped by [[Limor the Devourer]] in [[Sector-235]]. It has an 18% critical chance and deals 9,052 damage. When upgraded to +20, it does 18,104 damage. In addition, it grants the user +6% health regeneration and +16% stamina regeneration buffs.
+
+The drop rate for this item is 0.1%.
+
+
+{{OriginalExternalCredits|creator=[https://www.deviantart.com/epic-soldier/gallery Epic-Soldier]|source=[https://www.deviantart.com/epic-soldier/art/Weapon-adopt-59-CLOSED-850222112 Original Design]|desc=The designer of this weapon was Epic-Soldier, and it was auctioned and purchased by '''shira026'''.|img=[[File:Original design 21.png|200x140px|right]]}}
+
+[[Category:Legendary]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Level 275]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Items]]
+[[Category:Weapons]]

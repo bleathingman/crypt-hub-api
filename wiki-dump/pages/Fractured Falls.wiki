@@ -1,0 +1,63 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Fractured Falls.png | Icon
+Fractured Falls in-game.png | In-game
+Ffnew.gif | Aura Effect (Dual)
+FF single.gif | Aura Effect (Single)
+Pity FFs.png | Pity (2024)
+</gallery>
+|type = Lonely's Tribute (Permacore Scythe)<br><small>(Longsword)</small>
+|obtain = [[Vyroth, The Frostflame]]
+|level = 345
+|rarity = Tribute
+|crit = 24%
+|dmg = Damage based on level.<br>+150 per level
+|description =
+|cost=None
+|abilities=*33% Health Regeneration
+*33% Stamina Regeneration
+}}
+
+== Overview ==
+'''Fractured Falls''' is a {{Tribute}} level 345 Scythe (Longsword), dropped by [[Vyroth, The Frostflame]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has a 24% critical chance and deals 51,750 damage when the user is at level 345, scaling by +150 damage every player level, reaching up to {{DamageLvl|base=150}} damage when at level {{DamageLvl|lvlmax=yes}} (the current max level as of '''September 9th, 2025'''). This weapon can not be [[Upgrading|upgraded]]. In addition, it grants the user a 33% stamina regeneration buff and a 33% health regeneration buff, as well as a [[Cosmetic Tags|Cosmetic Tag]].
+
+The drop rate for this item is '''0.004% (1/25,000)'''. However, it is guaranteed to drop after '''8,000''' kills from the pity system.
+
+== Trivia ==
+*This weapon was made by [https://www.roblox.com/users/360470140/profile '''lonewolfclasher'''] and is based on their contributor weapon, [[Glacier Falls]].
+*At an unknown date after mass complaint, Fractured Falls damage was nerfed from 52,000 to 40,000.
+**On '''May 15th, 2024''', '''Fractured Falls'''' damage was buffed from 40,000 to 52,000.
+***On '''January 1st, 2025''', '''Fractured Falls'''' damage was changed to scale based on the player's level.
+*When dual wielded, ice horns appear on the head of the wielder with a blue flame in between. Their avatar will also be outlined in light blue (only two other weapons give special visual effects to the wielder's avatar, those being [[Krampus's Catastrophe]] and [[Angel's Grace]]).
+*As of the release of [[Frosty Fields|Frosty Fields 2024]], the pity for this weapon was changed from 5,000 to 8,000 kills. It also had its damage changed based on the player's level.
+
+==Gallery==
+<div class="mw-collapsible mw-collapsed" style="border: 1px solid #ccc; padding: 30px; margin-bottom: 20px; background-color: #242327; clear: both;">
+<div class="mw-collapsible-toggle">[Click to Expand/Collapse]</div> <div class="mw-collapsible-content">
+<br><br>
+<gallery widths="200px" bordercolor="#FFFFFF" bordersize="none" position="center" spacing="small" hideaddbutton="true" navigation="true">
+Fractured Falls Lone in-game.png|lonewolfclasher, Creator of Fractured Falls (Photo Credit: EpicFishBowl)
+Fractured Falls Group in-game.png|Group Photo of lonewolfclasher, D0nutcrazy & joshuaking700 (Photo Credit: EpicFishBowl)
+Fractured Falls Group 2 in-game.png|Group Photo of lonewolfclasher, D0nutcrazy & joshuaking700 (Photo Credit: EpicFishBowl)
+</gallery><br>
+</div>
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Tributes]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Boss Drop]]
+[[Category:Longsword]]
+[[Category:Scythe]]
+[[Category:1HSword]]
+[[Category:Tribute]]
+[[Category:Level 345]]
+[[Category:Event Boss Drop]]
+[[Category:Pity]]
+[[Category:Damage Scaling]]

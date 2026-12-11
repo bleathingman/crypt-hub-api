@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item_infobox|name = Cloak of Night
+|image = 
+<gallery>
+Cloak of Night.png | Icon
+Cloak of Night Ingame.gif | In-game
+</gallery>
+|type = Accessory (Cape)
+|rarity = Uncommon
+|level = 1
+|abilities = 
+* +9% Health Regeneration
+* +9% Stamina Regeneration
+|obtain = [[Burst Store]]
+||cost = 399 [[File:RobuxIcon.png|15px]]}}
+== Overview ==
+'''Cloak of Night''' is an <span style="color:#2BAA44">Uncommon</span> level 1 accessory, purchasable for 399R$ in the [[Burst Store]]. It grants the user +9% health and stamina regeneration buffs.
+
+== Trivia ==
+* The accessory is a retexture of the capes before [[Hypersiddia|Hypersiddia's]] release, those being [[Festive Cape]], [[Priest Cloak]], and [[Velvet Cloak]].
+* The cape is fairly popular as its black color allows it to be paired with many accessories and armor.
+* Despite being an <span style="color:#2BAA44">Uncommon</span> accessory, '''Cloak of Night''' in the [[Burst Store]] is incorrectly displayed as a <span style="color:#117CAE">Rare</span> item.
+**This has already been fixed.
+
+[[Category:Burst Store]]
+[[Category:Accessory]]
+[[Category:Uncommon]]
+[[Category:Robux]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Level 1]]
+[[Category:Health]]
+[[Category:Items]]

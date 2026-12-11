@@ -1,0 +1,34 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image =Crumbling Gargoyle..png
+|found = *[[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow 2024]]
+*[[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow 2023]]
+|respawn time = 30s
+|hp = 40 Hits
+|exp = *75 (2023)
+*1,444 (0.003%) (2024)
+|drops = 
+(2024)
+*[[Candy Bags]] [[File:Small Candy Bag.png|20x20px]][[File:Big Candy Bag.png|20x20px]]
+*[[Spooky Craft Items]] [[File:Cursed Bone.png|20x20px]][[File:Cursed Energy.png|20x20px]]
+(2023)
+*[[Devouring Spirit|Devouring Spirit]] [[File:Devouring Spirit.png|20x20px]]
+*[[Vengeful Spirit|Vengeful Spirit]] [[File:Vengeful Spirit.png|20x20px]]
+|vel = 50-100
+|type=Event Mob
+|dmg=4% HP}}
+
+== Overview ==
+The '''{{PAGENAME}}''' is a mob found in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. It has 40 hits of HP and spawns every 30s.
+
+When defeated, it grants the player 1,444 (0.003%) [[Experience]] and 50 - 100 vel. It has a 1.5% chance to drop [[Cursed Bone]], a 1% chance to drop [[Cursed Energy]], a 1% chance to drop [[Big Candy Bag]], and a 3% chance to drop [[Small Candy Bag]].
+
+==Trivia==
+*'''{{PAGENAME}}''' is a recolor and smaller version of [[Gargoyle Reaper]].
+
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Spooky Hollow]]
+[[Category:Spooky Hollow 2023]]
+[[Category:Spooky Hollow 2024]]

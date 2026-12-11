@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Darken Scholar.png | Icon
+Darken Scholar (Front).png | In-game (Front)
+Darken Scholar (Back).png | In-game (Back)
+</gallery>
+|type = Armor
+|rarity = Legendary
+|level = 250
+|def = Clean: 91,560
+Max: 128,184
+|obtain = [[Radioactive Experiment]]
+|abilities=
+* +18% Health Regeneration
+* +18% Stamina Regeneration
+|cost=None}}
+==Overview==
+'''{{PAGENAME}}''' is <span style="color:#970DAA">Legendary</span> level 250 armor, dropped by [[Radioactive Experiment]] in [[Sector-235]].  At base, it provides the player with 91,560 defense,  and when [[Upgrading|upgraded]] to +20, it provides the player with 128,184 defense. In addition, it grants the user +18% health and  +18% stamina regeneration.
+
+The drop rate for this item is 0.1% (1/1000).
+==Trivia==
+
+* This item was added to [[Radioactive Experiment|Radioactive Experiment's]] drop pool on '''March 26th, 2025'''.
+
+[[Category:Legendary]]
+[[Category:Level 250]]
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Debuff]]
+[[Category:Stamina]]
+[[Category:Sector-235]]
+[[Category:F12]]

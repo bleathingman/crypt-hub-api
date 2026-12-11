@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Item infobox
+|name=Flamemour
+|type=Longsword
+|rarity=Legendary
+|level=275
+|dmg=Clean: 9,052
+Maxed: 18,104
+|crit=12%
+|obtain=[[Warlord]]
+|image=<gallery>
+Flamemour.png | Icon
+Снимок экрана 2026-08-23 164012.png | In-game
+</gallery>
+|abilities=
+*+8% Health Regeneration
+*+4% Stamina Regeneration
+}}
+
+==Overview==
+Flamemour is a <span style="color:#970DAA">Legendary</span> level 275 longsword dropped by [[Warlord]] in [[Sector-235]]. It does 9,052 damage clean. When [[Upgrading|upgraded]] to +20, it does 18,104 damage. In addition, it grants the user a 8% health regeneration and 4% stamina regeneration buff.
+
+The drop rate for this item is 0.1%.
+
+==Trivia==
+
+* This is the first longsword with a curved blade.
+
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 275]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Weapons]]

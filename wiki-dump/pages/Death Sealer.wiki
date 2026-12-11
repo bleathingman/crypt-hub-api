@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Death Sealer.webp | Icon
+Death Sealer In-game.png | In-game
+Death Sealer Effect.gif | Effect
+</gallery>
+| type = Corrupted (Scythe)
+| level = 350
+| rarity = Tribute
+| crit = 38%
+| dmg = Clean: 24,725
+Max: 49,450
+| obtain = [[Corrupted Atheon]]
+| abilities = *+38% Health Regeneration
+*+60% Stamina Regeneration
+| cost = None
+| description = }}
+
+== Overview ==
+
+<b>{{PAGENAME}}</b> is a {{Tribute}} level 350 Scythe, dropped by [[Corrupted Atheon]] in [[Atheon's Realm]]. It has a 38% critical chance and does 24,725 damage. When [[Upgrading|upgraded]] to +20, it does 49,450 damage. In addition, it grants the user a +38% health regeneration buff and a +60% stamina regeneration buff.
+
+The drop rate for this item itself is '''0.125% (1/800)'''.
+*Since it depends on 2 probabilities (the drop chance itself and the chance of the Corrupted Boss appearing) and taking into account the pity, the drop rate for this item is '''0.05% (1/1,985)'''.
+== Trivia ==
+
+[[Category:Tribute]]
+[[Category:Scythe]]
+[[Category:Level 350]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:Items]]
+[[Category:Weapons]]

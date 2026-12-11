@@ -1,0 +1,49 @@
+{{Location infobox
+|image = helmfirtharmorshoplemon.PNG
+|floor = [[Helmfirth]]
+|type = Town/Marketplace
+|inhabitants = 1
+| theme = F6
+}}
+== Overview==
+The '''Armor Shop''' is located in [[Helmfirth]]. In this shop, an NPC will sell the player armor for [[Vel]].
+
+
+
+
+
+
+
+
+== Shop ==
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Defense
+!Level
+!Cost
+|-
+|[[Elite Swordsman Armor]] [[File:Elite Swordsman Armor.png|20px]]
+|3,300
+|53
+|[[File:ShopVelIcon.png|20px]] 33,750
+|-
+|[[Demonic Pelt Armor]] [[File:Demonic Pelt Armor.png|20px]]
+|3,904
+|55
+|[[File:ShopVelIcon.png|20px]] 40,000
+|-
+|[[Phantom Cloak]] [[File:Phantom Cloak.png|20px]]
+|4,762
+|67
+|[[File:ShopVelIcon.png|20px]] 52,500
+|}
+[[Category:Shop]]
+[[Category:Helmfirth]]
+[[Category:F6]]
+[[Category:NPC]]
+[[Category:Market Place]]
+[[Category:Armor]]
+[[Category:Level 53]]
+[[Category:Level 55]]
+[[Category:Level 59]]
+[[Category:Common]]

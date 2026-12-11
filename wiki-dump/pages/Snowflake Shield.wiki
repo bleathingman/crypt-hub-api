@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+SnowflakeShield.png | Icon
+SnowflakeShieldIngame.PNG | In-game
+</gallery>
+|type = Accessory (Shield)
+|rarity = Rare
+|level = 32
+|def = 625
+|obtain = <s>[[Jolrock the Snow Protecter]]</s>
+|abilities= +3% Stamina Regeneration
+|desc=}}
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 32 accessory, dropped by [[Jolrock the Snow Protecter]] in [[Avalanche Expanse]] during the 2022 Winter Event. It has 625 defense and grants a +3% Stamina Regeneration buff.
+
+The drop rate for this item is 1%.
+
+== Trivia ==
+*The defense provided from this shield is better than [[Sunshine Shield]] and [[Clover Shield]], but it provides less defense than [[Golem Shield]].
+
+[[Category:Shields]]
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Level 32]]
+[[Category:Rare]]
+[[Category:Drop Item]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Boss Drop]]
+[[Category:F3]]
+[[Category:Avalanche Expanse]]
+[[Category:Event Boss Drop]]
+[[Category:Items]]

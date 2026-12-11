@@ -1,0 +1,38 @@
+{{Mob infobox
+|image = croco.png
+|found = * [[Hidden Wilds]]
+* [[Paradise Cove]]
+* [[Ivory Wilds]]
+|type = Mob
+|respawn time = 30s
+|hp = 2,650
+|dmg = 235
+|exp = 180
+|vel = 50 - 90
+|drops =
+* [[Anduril]] [[File:Anduril.png|20x20px]]
+* [[Pirate's Coat]] [[File:Pirate's Coat.png|20x20px]]
+|description = A simple crocodile looking creature, it has a pair of glowing red eyes, dark green skin and rows of spines along its back. Its mouth is slightly curved and within are rows of teeth.
+}}
+
+==Overview==
+The '''Wattlechin Crocodile''' is a mob found in the [[Hidden Wilds]]. 
+
+It has a 2% chance of dropping [[Anduril]] or [[Pirate's Coat]].
+
+== Strategy==
+The best way to kill the '''Wattlechin Crocodile''' is to attack its tail so it cannot attack you.
+
+==Trivia==
+*The Wattlechin Crocodile used to fly into the sky upon spawning, similar to the [[Leafray]]. This is less frequent due to an update released on November 12th, 2017.
+*Oddly, this mob has a wide snout and fairly small teeth, making it resemble an alligator just as much as a crocodile.
+* This can be considered one of the easiest mobs in the '''Hidden Wilds''' as it is quite easy to loop and has the weakest raw stats of any mob in the floor.
+* Because the '''Wattlechin Crocodile''' drops both an armour and a sword that are the bottom tier of the floor it is an excellent resource for new players in the '''Hidden Wilds'''.
+*By standing on one of these mobs, it is fairly easy for other crocodiles to come over and stack up, making a tower of them.
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:F4]]
+[[Category:Hidden Wilds]]
+[[Category:Paradise Cove]]
+[[Category:Ivory Wilds]]
+[[Category:Reptile]]

@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = Lotus Edge
+|image = <gallery>
+Lotus Edge.png | Icon
+Lotus Edge in game.png | In-game
+</gallery>
+|type = Axe (Greatsword)
+|level = 265
+|rarity = Legendary
+|crit = 24%
+|dmg = Damage based on level.<br>+62 per level
+|obtain = [[Broken Bearus]]
+|abilities =
+* 18% Health Regeneration
+* 18% Stamina Regeneration
+|description =}}
+==Overview==
+'''Lotus Edge''' is a level 265 {{Legendary}} Axe dropped by [[Broken Bearus]] in [[Arcadia]]. It has a 24% critical chance and deals +62 damage every player level. This weapon can not be upgraded to do more damage. In addition, it grants the user a +18% health and 18% stamina regeneration buff.
+
+The drop rate for this item is 0.125%.
+
+[[Category:Event]]
+[[Category:Legendary]]
+[[Category:Items]]
+[[Category:Greatsword]]
+[[Category:Axe]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Arcadia]]
+[[Category:Level 265]]
+[[Category:Damage Scaling]]

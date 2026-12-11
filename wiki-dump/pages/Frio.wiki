@@ -1,0 +1,25 @@
+{{ItemID}}
+{{Item infobox|name=Frio|image=<gallery>
+Frio.png | Icon
+frioIngame.png | In-game
+</gallery>|type=Rapier|rarity=Uncommon|level=32|dmg=Clean: 181<br>Max: 253|crit=11%|obtain=[[Ice Walker]]}}
+
+== Overview ==
+'''Frio''' is an <span style="color:#2BAA44">Uncommon</span> level 32 rapier, dropped from [[Ice Walker|Ice Walkers]] in the [[Avalanche Expanse]]. It has an 11% critical chance and deals 181 damage. When [[Upgrading|upgraded]] to +10, it does 253 damage.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+
+* This sword concept was made by [https://www.roblox.com/users/167655046/profile NotSoAsxer].
+* This sword's visual style is the same as [[Rime]]'s.
+* 'Frio' is a Portuguese word meaning 'cold'.
+*When first released, '''Frio''' was held the wrong way around, much like [[Bloodshard]] was.
+
+[[Category:Uncommon]]
+[[Category:Rapier]]
+[[Category:Level 32]]
+[[Category:Drop Item]]
+[[Category:F3]]
+[[Category:Avalanche Expanse]]
+[[Category:Weapons]]

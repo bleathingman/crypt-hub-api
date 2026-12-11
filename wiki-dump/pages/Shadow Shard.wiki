@@ -1,0 +1,38 @@
+{{NoItem}}
+{{Item infobox
+|name = Shadow Shard
+|image = <gallery>
+Shadow Shard.png | Icon 
+Summon Dementor.gif | In-use
+Summon A Dementor.gif | In-use (Other's POV)
+</gallery>
+|type = Material
+|rarity = Tribute
+|obtain =*[[Remnants Merchant]]
+*[[Quests]]
+*<s>[[Helmfirth Exclusive Shop]]</s>
+|desc=
+|description=[[Dementor]], a being sealed for millions of years. No one knows how the merchant obtained these strange objects.
+|cost=[[File:Floor Remnants.png|20px]]  35,000
+[[File:ShopVelIcon.png|20px]]  10,000,000 (Previously)}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Material, it could be purchased for '''10,000,000''' [[Vel]] at the [[Helmfirth Exclusive Shop]]. It can now be obtained by completing [[Quests]] or purchased for 35,000 [[Floor Remnants]] from the [[Remnants Merchant]].
+
+When used, the crystal summons [[Dementor]].
+
+==Trivia==
+* Due to numerous complaints from players who consider it too expensive and believe that you are only buying the chance to get the ability, it was decided to reduce the price from '''25,000,000''' to '''10,000,000'''.
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''August 10th, 2024'''.
+*On '''October 13th, 2023''', '''Shadow Shard''' was added to the [[Remnants Merchant]].
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Material]]
+[[Category:Level 0]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Helmfirth]]
+[[Category:Quest Item]]

@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Glacial Fin.png | Icon
+Glacial Fin in-game.png | In-game
+</gallery>
+|type = Katana
+|rarity = Uncommon
+|level = 385
+|dmg = Clean: 29,212
+Max: 40,897
+|crit = 15%
+|obtain = [[Cryptic Coelacanth]]
+|description =
+|name={{PAGENAME}}
+|abilities=*15% Health regeneration
+*15% Stamina regeneration
+|cost=Untradeable}}
+
+==Overview==
+'''{{PAGENAME}}''' is a level 385 {{Uncommon}} Katana, dropped by [[Cryptic Coelacanth]] in [[Atlantis]]. It has a 15% critical chance and deals 29,212 damage. When [[Upgrading|upgraded]] to +10, it deals 40,897 damage. In addition, it grants the user a +15% stamina regeneration buff and a +15% health regeneration buff.
+
+The drop rate of this item is '''2% (1/50)'''.
+
+==Trivia== 
+*This weapon was added to the game on '''October 20th, 2025'''.
+
+[[Category:Atlantis]]
+[[Category:Drop Item]]
+[[Category:Uncommon]]
+[[Category:Katana]]
+[[Category:Weapons]]
+[[Category:Level 385]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]
+[[Category:Boss Drop]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

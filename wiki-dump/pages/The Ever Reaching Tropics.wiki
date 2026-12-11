@@ -1,0 +1,69 @@
+{{Location infobox
+|image = TheEverReachingTropics.png
+|floor = [[Hidden Wilds|F4]]
+|theme = F4
+|level = 38 - 40
+|type = Inhabited
+|inhabitants = *[[Birchman]]
+*[[Treehorse]]
+*[[Treeray]]
+*[[Bamboo Spiderling]]
+}}
+== Overview ==
+'''The''' '''Ever Reaching Tropics '''are an area in the [[Hidden Wilds]]. They are very cool
+
+This area is inhabited by [[Birchman|Birchmen]], [[Treeray|Treerays]], [[Bamboo Spiderling|Bamboo Spiderlings]], [[Treehorse|Treehorses]] and the [[Rotling]].
+
+==Trivia==
+*This may be a reference to the Lion King, in which they have an area of green, forest trees. [[Category:Hidden Wilds]]
+*Since the re-addition of [[Summon Tree]], players often fight over this area, the '''Treehorses''' and '''Birchmen'''.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #459329" | Enemy
+! style="text-align:center; background-color: #459329" | Respawn Time
+! style="text-align:center; background-color: #459329" | Health
+! style="text-align:center; background-color: #459329" | Exp
+! style="text-align:center; background-color: #459329" | Damage
+! class="unsortable" style="text-align:center; background-color: #459329" | Vel
+! class="unsortable" style="text-align:center; background-color: #459329" | Drops
+|-
+|[[Treehorse]]
+|30s
+| 3,000
+|190
+|275
+| 50 - 90
+|
+{{ItemIcon|Leaf Blade}} {{ItemIcon|Summon Tree}}
+|-
+|[[Treeray]]
+|30s
+|4,000
+|210
+|330
+|75 - 100
+|{{ItemIcon|Elfie Rapier}}
+|-
+|[[Birchman]]
+| 30s
+|4,500
+| 200
+|275
+|75 - 100 
+|{{ItemIcon|Elfie Greatsword}} {{ItemIcon|Summon Tree}}
+|-
+|[[Bamboo Spider]]
+|30s
+|7,750
+|260
+|365
+|100 - 125
+|{{ItemIcon|Elfie Blade}}
+|}
+
+[[Category:F4]]
+[[Category:Hidden Wilds]]
+[[Category:Locations]]
+[[Category:Level 38]]
+[[Category:Level 40]]

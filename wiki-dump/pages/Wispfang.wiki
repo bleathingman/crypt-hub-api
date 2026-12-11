@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Item infobox
+|name=Wispfang
+|image=<gallery>
+Wispfang.png | Icon
+WispfangGif.gif| In-game
+</gallery>
+|type=Katana
+|rarity=Tribute
+|level=300
+|dmg=Clean: 14,600
+Max: 29,200
+|crit=36%
+|obtain=[[The Between#Reward Chest|Reward Chest]]
+|abilities=+40% Health Regeneration
++30% Stamina Regeneration
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Tribute}} level 300 Katana, dropped by [[The Between#Reward Chest|Reward Chest]] in [[The Between]]. It has a 36% critical chance and does 14,600 damage. When [[Upgrading|upgraded]] to +20, it does 29,200 damage. In addition, it grants the user a +40% health regeneration buff and +30% stamina regeneration buff.
+
+The drop rate for this item is '''1.33% (1/75)''' on Normal, Hard, and Elite.
+
+[[Category:Tribute]]
+[[Category:Katana]]
+[[Category:Level 300]]
+[[Category:Drop Item]]
+[[Category:Drop]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Items]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

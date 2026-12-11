@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Cerulean Gilded Blade.png | Icon
+Cerulean Gilded Blade In-game.png | In-game
+</gallery>
+|type = Limited Rapier
+|obtain = [[Ghost of the Future]]
+|level = 250
+|rarity = Legendary
+|crit = 11%
+|dmg = 11,600
+|description =
+|cost=None
+|abilities=*15% Health Regeneration
+*10% Stamina Regeneration
+}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 250 Rapier dropped by [[Ghost of the Future]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has an 11% critical chance and deals 11,600 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +10% stamina and +15% health regeneration buff.
+
+The drop rate for this item was 0.1%.
+
+== Trivia ==
+
+* This is no longer the longest rapier in the game, after the release of the Rapier Merchant newly added Heavenly Gale is the new longest Rapier in game
+**It was soon dethroned by the lvl 20 rapier, [[Glided Thorn|Gilded Thorn]].
+
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Mini-Boss Drop]]
+[[Category:Rapier]]
+[[Category:Level 255]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Frosty Fields]]

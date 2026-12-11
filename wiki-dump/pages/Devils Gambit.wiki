@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Devils Gambit.png  | Icon
+A9601e92-f86b-4f35-acad-1c0e9298eae3.png | In-game
+</gallery>
+|rarity=Legendary|type=Limited Merchant
+(Limited Greatsword)
+|cost=[[File:ShopVelIcon.png|20px]] 8,000,000
+|dmg=Clean: 5,279
+Max: 10,558
+|level=230
+|crit=20%
+|obtain=*[[Helmfirth Exclusive Shop]]
+|abilities=* +10% Health Regeneration
+* +10% Stamina Regeneration}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 230 Greatsword, purchasable for 8,000,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 20% critical chance and does 5,279 damage. When [[Upgrading|upgraded]] to +20, it does 10,558 damage. In addition, it grants the user a +10% health regeneration buff and stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''July 14th, 2024''',
+
+{{OriginalExternalCredits|creator=[https://www.deviantart.com/albinosdoll AlbinosDoll]|source=[https://www.deviantart.com/albinosdoll/art/Points-PayPal-Auction-15-closed-904699336 Original Design]|desc=The creator of this weapon is AlbinosDoll, and it was acquired by Black-Rott.|img=[[File:Original design 12.png|200x140px|right]]}}
+
+[[Category:Legendary]]
+[[Category:2HSword]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Greatsword]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Level 230]]
+[[Category:Helmfirth]]
+[[Category:Limited Merchant]]
+[[Category:Items]]

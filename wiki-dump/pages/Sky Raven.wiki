@@ -1,0 +1,33 @@
+{{Mob infobox
+|image = Sky.png
+|found = 
+* [[Blooming Plateau]]
+* [[Divine Garden]]
+* [[Bellesea Keep]]
+* [[Bellesea Peak]]
+* [[Ruined Temple]]
+|hp = 37,500
+|dmg = 800
+|respawn time = 30s
+|exp = 203
+|drops =
+* [[Breeze]] [[File:Breeze.png|20x20px]]
+* [[Aspiration]] [[File:Aspiration.png|20x20px]]
+|vel = 50 - 100
+|description = A black raven with orange and blue feathers.|type=Mob}}
+
+== Overview==
+The '''Sky Raven''' is one of the several mobs in the [[Blooming Plateau]]. When defeated, it has a chance to drop [[Aspiration]] or [[Breeze]]. 
+
+== Trivia ==
+* The '''Sky Raven''' shares the same attack animation with the [[Enraged Lingerer]] and [[Lingerer]]. These two mobs just perform it faster.
+*The '''Sky Raven''' was the basis for the models of [[Command Falcon|Command Falcons]] and [[Armageddon Eagle|Armageddon Eagles]].
+* This mob can perceive players from a long distance.
+[[Category:Mobs]]
+[[Category:F8]]
+[[Category:Blooming Plateau]]
+[[Category:Bellesea Peak]]
+[[Category:Divine Garden]]
+[[Category:Ruined Temple]]
+[[Category:Bellesea Keep]]
+[[Category:Mob]]

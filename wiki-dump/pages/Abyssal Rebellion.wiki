@@ -1,0 +1,28 @@
+{{ItemID}}
+{{Item infobox|name=Abyssal Rebellion|image=<gallery>
+Abyssal Rebellion.png | Icon
+abyssalrebellion.png | In-game
+Abyssal Rebellion Effect.gif | Effect
+</gallery>|type=Scythe|rarity=Tribute|level=440|dmg=Clean: 32,450
+Max: 64,900|crit=38%|abilities=60% Health Regeneration
+35% Stamina Regeneration|obtain=[[Helmfirth Exclusive Shop]]|cost=[[File:ShopVelIcon.png|20px]] 500,000,000}}
+
+== Overview ==
+'''Abyssal Rebellion''' is a [[Tributes|Tribute]] level 440 Scythe, purchasable for 500,000,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 38% critical chance and does 32,450 damage. When [[Upgrading|upgraded]] to +20, it does 64,900 damage. In addition, it grants the user a +60% health regeneration buff and +25% stamina regeneration buff.
+
+== Trivia ==
+* This item was added to the [[Helmfirth Exclusive Shop]] on '''October 9th, 2026'''.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Scythe]]
+[[Category:Level 440]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

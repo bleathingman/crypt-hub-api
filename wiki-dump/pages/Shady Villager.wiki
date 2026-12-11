@@ -1,0 +1,44 @@
+{{Mob infobox
+| image =<gallery>
+villager.png | In-game
+Shady Villager Fanart.png| Fan Art
+</gallery>
+| found = *[[Transylvania]]
+*[[Baal's Chamber]] 
+*[[Old Transylvania]]
+*[[Upper Transylvania]] 
+*[[Central Transylvania]]
+*[[Elm Street]]
+*[[Mad Man's Manor]]
+| drops =
+* [[Bone Reaper]] [[File:Bone Reaper.png|20x20px]]
+* [[Dark Star]] [[File:Dark Star.png|20x20px]]
+* [[Angel's Tears]] [[File:Angel's Tears.png|20x20px]]
+* [[Killer's Cloak]] [[File:Killer's Cloak.png|20x20px]]
+* [[Top Hat]] [[File:Top Hat.png|20x20px]]
+|hp = 50,000
+|respawn time = 30s
+|vel = 10 - 35
+|exp = 338
+|description = As the name suggests, this shadowy creature lurks in the villages of Transylvania wielding a scythe that appears to be a Bone Reaper. It wears a dark top hat, dark blue coat, and red pants.
+|dmg=1,500|type=Mob}}
+
+== Overview==
+The <b>{{PAGENAME}}</b> is a mob found in [[Transylvania]]. It has a 2% chance to drop the [[Bone Reaper]], [[Killer's Cloak]] or [[Top Hat]]. It has a 1% chance to drop [[Angel's Tears]] or [[Dark Star]].
+
+==Trivia==
+* The '''Shady Villager''' has little HP but compensates for this with its high damage.
+* The '''Shady Villager''' is the first regular mob to drop four items.
+*The '''Shady Villager''' had the strongest attack of all mobs in the game, dealing twice as much damage as [[Grim the Overseer]], though the mob's damage got nerfed on January 2nd, 2019.
+**This meant that it dealt 3,500 damage, presuming that '''Grim the Oversee'''<nowiki/>'''r''''s damage was always 1,750.
+*The '''Shady Villager''' wields the uncommon scythe known as [[Bone Reaper]] as their weapon.
+*The '''Shady Villager''' is the first mob that attacks players 2 times each attack.
+[[Category:Mobs]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Elm Street]]
+[[Category:Mad Man's Manor]]
+[[Category:Baal's Chamber]]
+[[Category:Old Transylvania]]
+[[Category:Upper Transylvania]]
+[[Category:Central Transylvania]]

@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Bloodtome.png | Icon
+BloodtomeIngame.PNG | In-game
+</gallery>
+|type = Longsword
+|obtain = <s>[[Alpha Werewolf]]</s>
+|level = 225
+|rarity = Legendary
+|crit = 12%
+|dmg = Clean: 4,569
+Max: 9,138
+|description = 
+|cost=None|abilities=+10% Health Regeneration}}
+
+==Overview==
+'''Bloodtome''' is a <span style="color:#970DAA">Legendary</span> level 225 longsword that was dropped by the [[Alpha Werewolf]] in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. It has a 12% critical chance and does 4,569 damage. When [[Upgrading|upgraded]] to +20, it does 9,138 damage. In addition, it grants the user a +10% health regeneration buff. 
+
+The drop rate for this item was 0.25%
+
+== Trivia ==
+
+* This sword was added quite close to the end of the '''Spooky Hollow''' event, making it quite rare and sought after by collectors. 
+
+*
+[[Category:Longsword]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Weapons]]
+[[Category:Spooky Hollow]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:1HSword]]
+[[Category:Level 225]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Items]]

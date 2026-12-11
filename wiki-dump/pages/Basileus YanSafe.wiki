@@ -1,0 +1,50 @@
+<span style="font-weight:800;font-size:130%;font-style:italic;background:linear-gradient(180deg,#005400,#9adf81);-webkit-background-clip:text;color:transparent;text-shadow:0 10 0px rgba(5, 7, 52),0 2px 5px rgb(17, 45, 190), 0 0 2px rgba(0,2,4,5);">Seeker of Immortality</span>
+
+{{unavailable|type=Boss}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = Basileus YanSafe2.png
+|found = 
+*[[Eternal Domain Dungeon]]
+|hp = 300 Hits (base)
+|exp = 25%
+|vel = 500-750
+|type=Event Boss
+|dmg=0% (Normal Hit)|description=}}
+==Overview==
+'''{{PAGENAME}}''' is one of the main boss of [[Eternal Domain Dungeon]]. When defeated, it grants the player with 25% Experience and 500-750 Vel.
+
+==Trivia==
+*
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Skills
+! style="text-align:center;" |Description
+|-
+|<span style="color:#ffca28">Judgement</span>
+[[File:YansafeJudgement.gif|200px]]
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> 16s
+*<span style="color:#ffca28">Damage:</span> 100%
+*<span style="color:#ffca28">Description:</span> Basileus will create very wide red circle over the whole arena except for a green line. Players will have to be in the green line after a certain amount of time. Once time ends, Basileus will chime the balance scale creating an energy burst which deals lethal damage to players that are not in the green line.
+|-
+|<span style="color:#ffca28">Spirit Cross</span>
+[[File:YansafeSpiritSlam.gif|200px]]
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> 6s
+*<span style="color:#ffca28">Damage:</span> 26%
+*<span style="color:#ffca28">Description:</span> Basileus will spawn in two long lines targeting random a player.
+|-
+|<span style="color:#ffca28">Spirit Slam</span>
+[[File:SpiritSlam.gif|200px]]
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> 4s
+*<span style="color:#ffca28">Damage:</span> 31%
+*<span style="color:#ffca28">Description:</span> Basileus will smash his hammer to the ground, creating lines that go wider and wider and deals high damage when impact.
+|}
+
+
+[[Category:Event Boss]]
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Boss]]

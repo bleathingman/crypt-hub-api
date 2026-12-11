@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Aquatic Burst.png | Icon
+Aquatic Burst in-game.png | In-game
+</gallery>
+|type = Rapier
+|rarity = Uncommon
+|level = 390
+|dmg = Clean: 29,812
+Max: 41,737
+|crit = 11%
+|obtain = [[Cobalt Darkray]]
+|description =
+|name={{PAGENAME}}
+|abilities=*15% Health regeneration
+*15% Stamina regeneration
+|cost=}}
+
+==Overview==
+'''{{PAGENAME}}''' is a level 390 {{Uncommon}} Rapier, dropped by [[Cobalt Darkray]] in [[Atlantis]]. It has a 11% critical chance and deals 29,812 damage. When [[Upgrading|upgraded]] to +10, it deals 41,737 damage. In addition, it grants the user a +15% stamina regeneration buff and a +15% health regeneration buff.
+
+The drop rate of this item is '''2% (1/50)'''.
+
+==Trivia== 
+*This weapon was added to the game on '''October 20th, 2025'''.
+
+[[Category:Atlantis]]
+[[Category:Drop Item]]
+[[Category:Uncommon]]
+[[Category:Rapier]]
+[[Category:Weapons]]
+[[Category:Level 390]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]
+[[Category:Boss Drop]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

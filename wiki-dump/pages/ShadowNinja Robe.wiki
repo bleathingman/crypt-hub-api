@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item infobox
+|name = ShadowNinja Robes
+|image = 
+<gallery>
+ShadowNinja Robe.png | Icon
+ShadowNinja Robe Front.png | In-game (Front)
+ShadowNinja Robe Back.png | In-game (Back)
+</gallery>
+|type = Armor
+|rarity = Rare
+|level = 135
+|def = Clean: 10,451
+Max: 14,631
+|abilities =
++8% Stamina Regeneration
+|obtain = [[Shadow Figure]]
+}}
+==Overview==
+'''ShadowNinja Robes''' is a <span style="color:#117CAE">Rare</span> level 135 Armor, this armor is dropped from [[Shadow Figure]] in [[Hypersiddia]]. At base, it has a 10,451 defense. When upgraded to +15, it provides the player 14,631 defense. In addition, it grants the user a +8% stamina regeneration buff.
+
+The drop rate of this item is 1%.
+
+==Trivia==
+*Ironically, the '''ShadowNinja Robe''' didn't drop from '''Shadow Figures''' until the '''F11''' Dungeon update.
+*This item was Unobtainable from September 13th 2022 onwards, which is when the drop tables were changed, as contributors meant to re-add it to the game but forgot to. This was confirmed through a support ticket made by Ghosters-Supreme on April 3rd.
+**This has been fixed during the floor 12 update.
+*Because the [[Coat of Twilight]] has been redesigned, people could use this armor with [[Cloak of Night]], [[Ethereum]] and [[Endarkener]] or [[Necrobrand Longsword]] to cosplay as ''Kirito'', the protagonist of ''Sword Art Online''.
+
+[[Category:Rare]]
+[[Category:Armor]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Drop Item]]
+[[Category:Level 135]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Item]]
+[[Category:Items]]

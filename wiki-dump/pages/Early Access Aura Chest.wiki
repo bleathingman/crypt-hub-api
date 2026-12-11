@@ -1,0 +1,59 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Early Access Chest.png|centre|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Infernal
+| icon = Infernal.png
+| image1 = Infernal In-game.png
+| image2 = Infernal GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Cursed Flame
+| icon = Cursed Flame.png
+| image1 = Cursed Flames In-game.png
+| image2 = CursedFlameEA.gif
+}}
+|-
+{{Aura Gallery
+| title = Galactic
+| icon = Galactic.png
+| image1 = Galactic In-game.png
+| image2 = GalacticEA.gif
+}}
+|-
+{{Aura Gallery
+| title = Moonlit Crescent
+| icon = Moonlit Crescent.png
+| image1 = Moonlit Crescent In-game.png
+| image2 = CrescentMoonlitEA.gif
+}}
+|-
+{{Aura Gallery
+| title = Dark Polychrome
+| icon = Dark Polychrome.png
+| image1 = Dark Poly In-game.png
+| image2 = DarkPolychromeEA.gif
+}}
+|-
+{{Aura Gallery
+| title = Yellow Shock
+| icon = Yellow Shock.png
+| image1 = Yellow Shock In-game.png
+| image2 = YellowShockEA.gif
+}}
+|}
+
+[[Category:Early Access]]
+[[Category:Aura]]
+[[Category:Unobtainable]]
+[[Category:Rare]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]

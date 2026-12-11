@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|type=Limited Greatsword
+|image=<gallery>
+Carrot Carver.webp | Icon
+Carrot Carver in-game.png | In-game
+</gallery>
+|level=400
+|abilities=*25% Health Regeneration
+*25% Stamina Regeneration
+|rarity=Legendary
+|obtain=[[Alpha Killer Bunny]]|description=
+|name=Carrot Carver
+|dmg=Clean: 33,400
+Max: 66,800
+|crit=20%}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a {{Legendary}} level 400 Greatsword, dropped by [[Alpha Killer Bunny]] in [[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]. It has a 20% critical chance and deals 33,400 damage. When [[Upgrading|upgraded]] to +20, it deals 66,800 damage. In addition, it grants the user a +25% health regeneration buff and a +25% stamina regeneration buff.
+
+The drop rate for this item is '''1/800 (0.25%)'''.
+
+== Trivia ==
+* This weapon was added to the game on '''April 5th, 2026'''.
+
+[[Category:Level 400]]
+[[Category:Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Greatsword]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]
+[[Category:Weapons]]

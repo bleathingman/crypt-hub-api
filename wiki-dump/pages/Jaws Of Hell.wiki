@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Jaws of Hell Icon.png | Icon
+Jaws_of_hell_ingame_image.png | In-game
+JOHArt.png | Concept art
+</gallery>
+| type = Rapier
+| level = 210
+| rarity = Uncommon
+| crit = 11%
+| dmg = Clean: 3,989
+Max: 5,584
+| obtain = [[Radio Slug]]
+| description =???
+|cost=None|abilities=8% Health Regeneration}}
+== Overview==
+'''{{PAGENAME}}''' is an <span style="color:#2BAA44">Uncommon</span> level 210 rapier, dropped by [[Radio Slug]] in [[Sector-235]]. It has a 11% critical chance and does 3,989 damage. When [[Upgrading|upgraded]] to +10, it does 5,584 damage. In addition, it grants the user a +8% health regeneration buff.
+
+This is used in crafting [[Ancient Storm]]. [[File:Ancient Storm(updated).png|25x25px]]
+
+The drop rate for this item is 2%.
+
+==Trivia==
+* Jaws of Hell was once used as inspiration for a [[Contributors Weapons|Contributor Weapon]]. The contributor weapon was modeled by [https://www.roblox.com/users/126585274/profile Emerald] and belonged to [https://www.roblox.com/users/1801714748/profile?friendshipSourceType=PlayerSearch BGM] under the name of Plasma Breaker 2.0. The sword later was used as [https://www.roblox.com/users/126585274/profile Emerald's] contributor weapon under the new name of [[Emerald's Wrath]]. The model was later removed from the game after [https://www.roblox.com/users/126585274/profile Emerald] had quit as a contributor.
+[[Category:Uncommon]]
+[[Category:Level 210]]
+[[Category:Rapier]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Weapons]]

@@ -1,0 +1,1238 @@
+{{Location infobox
+|image = <gallery>
+Wave Defense Forge.png
+</gallery>
+|floor = [[Helmfirth]]
+|theme = F6
+|type = Forge
+ }}
+== Overview ==
+The {{PAGENAME}} is a forge located in [[Remnants Merchant]] on [[Helmfirth]]. It resides on the left side inside the building's entrance.
+
+It can be used to craft the following items:
+
+* [[Sentence of Order]] {{ItemIcon|image=Sentence of Order.png}}
+* [[Rubricatus's Crimson Aegis]] {{ItemIcon|image=Rubricatus's Crimson Aegis.png}}
+* [[Corrupted Omen]]{{ItemIcon|image=Corrupted Omen.png}}
+* [[Corrupted Opposer]]{{ItemIcon|image=Corrupted Opposer.png}}
+* [[Corrupted Onslaught]]{{ItemIcon|image=Corrupted Onslaught.png}}
+* [[Corrupted Ordinance]]{{ItemIcon|image=Corrupted Ordinance.png}}
+* [[Corrupted Odyssey]]{{ItemIcon|image=Corrupted Odyssey.png}}
+* [[Corrupted Conqueror's Wish]]{{ItemIcon|image=Corrupted Conqueror's Wish.png}}
+* [[Corrupted Svalinn]]{{ItemIcon|image=Corrupted Svalinn.png}}
+
+== Total materials ==
+Crafting one of each item above, plus a second [[Corrupted Omen]] and a second [[Corrupted Svalinn]], costs:
+
+{| class="article-table"
+! Material !! Amount
+|-
+| [[Normal Shard]] {{ItemIcon|image=Normal Shard.png}} || 235
+|-
+| [[Rare Shard]] {{ItemIcon|image=Rare Shard.png}} || 130
+|-
+| [[Elite Shard]] {{ItemIcon|image=Elite Shard.png}} || 43
+|-
+| [[Refined Remnant]] {{ItemIcon|image=Refined Remnant.png}} || 11
+|-
+| [[Ancient Data Chip]] {{ItemIcon|image=Ancient Data Chip.png}} || 18
+|-
+| [[Corrupted Flame]] {{ItemIcon|image=Corrupted Flame.png}} || 10
+|-
+| [[Radiated Ore]] {{ItemIcon|image=Radiated Ore.png}} || 18
+|-
+| [[Nuclear Ore]] {{ItemIcon|image=Nuclear Ore.png}} || 20
+|-
+| [[Infernal Ore]] {{ItemIcon|image=Infernal Ore.png}} || 18
+|-
+| [[Experimental Ore]] {{ItemIcon|image=Experimental Ore.png}} || 19
+|-
+| [[Omen]] {{ItemIcon|image=Omen.png}} || 2
+|-
+| [[Opposer]] {{ItemIcon|image=Opposer.png}} || 1
+|-
+| [[Onslaught]] {{ItemIcon|image=Onslaught.png}} || 1
+|-
+| [[Ordinance]] {{ItemIcon|image=Ordinance.png}} || 1
+|-
+| [[Odyssey]] {{ItemIcon|image=Odyssey.png}} || 1
+|-
+| [[Conqueror's Wish]] {{ItemIcon|image=Conqueror's Wish.png}} || 1
+|-
+| [[Svalinn]] {{ItemIcon|image=Svalinn.png}} || 2
+|-
+| [[Vel]] || 266,000,000
+|}
+
+=== Corrupted (Bursts T3) ===
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Omen]]
+|image=Omen.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Refined Remnant]]
+|image=Refined Remnant.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Remnants Merchant]]
+|chance1=100% [[File:Floor Remnants.png|20px]] 750,000
+|enemyimage1=Remnants Merchant.png
+}}
+|material3={{ForgeMaterial
+|name=[[Elite Shard]]
+|image=Elite Shard.png
+|amount=3
+|rarity=Burst
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Elite Mode
+|chance1=2% (Pity:3)
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Elite mode
+|chance2=1% (No Pity)
+|enemyimage2="???".png
+}}
+|material4={{ForgeMaterial
+|name=[[Corrupted Flame]]
+|image=Corrupted Flame.png
+|amount=1
+|rarity=Burst
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Corrupted Atheon]]
+|chance1=1% (Pity:50)
+|enemyimage1=Corrupted Atheon Fan Art 2.png
+}}
+|material5={{ForgeMaterial
+|name=[[Rare Shard]]
+|image=Rare Shard.png
+|amount=10
+|rarity=Legendary
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Hard Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Hard mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|material6={{ForgeMaterial
+|name=[[Infernal Ore]]
+|image=Infernal Ore.png
+|amount=2
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[C-618 Uriotol, The Forgotten Hunter]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Uriotol..png
+}}
+|material7={{ForgeMaterial
+|name=[[Nuclear Ore]]
+|image=Nuclear Ore.png
+|amount=2
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Warlord]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Warlord.png
+}}
+|material8={{ForgeMaterial
+|name=[[Radiated Ore]]
+|image=Radiated Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Limor the Devourer]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Limor.png
+}}
+|material9={{ForgeMaterial
+|name=[[Experimental Ore]]
+|image=Experimental Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radioactive Experiment]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Radioactive.png
+}}
+|material10={{ForgeMaterial
+|name=[[Ancient Data Chip]]
+|image=Ancient Data Chip.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Ra, the Enlightener]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Rar.png
+|enemy2=[[Ka, the Mischief]]
+|chance2=0.5% (Pity:100)
+|enemyimage2=Kak.png
+|enemy3=[[Da, the Demeanor]]
+|chance3=0.5% (Pity:100)
+|enemyimage3=Dad.png
+}}
+|material11={{ForgeMaterial
+|name=[[Normal Shard]]
+|image=Normal Shard.png
+|amount=20
+|rarity=Rare
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Normal Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Normal Mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|result=Corrupted Omen
+|resultimage=Corrupted Omen.png
+|resulttype=Longsword
+|resultrarity=Burst
+|cost=12,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Opposer]]
+|image=Opposer.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Refined Remnant]]
+|image=Refined Remnant.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Remnants Merchant]]
+|chance1=100% [[File:Floor Remnants.png|20px]] 750,000
+|enemyimage1=Remnants Merchant.png
+}}
+|material3={{ForgeMaterial
+|name=[[Elite Shard]]
+|image=Elite Shard.png
+|amount=3
+|rarity=Burst
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Elite Mode
+|chance1=2% (Pity:3)
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Elite mode
+|chance2=1% (No Pity)
+|enemyimage2="???".png
+}}
+|material4={{ForgeMaterial
+|name=[[Corrupted Flame]]
+|image=Corrupted Flame.png
+|amount=1
+|rarity=Burst
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Corrupted Atheon]]
+|chance1=1% (Pity:50)
+|enemyimage1=Corrupted Atheon Fan Art 2.png
+}}
+|material5={{ForgeMaterial
+|name=[[Rare Shard]]
+|image=Rare Shard.png
+|amount=10
+|rarity=Legendary
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Hard Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Hard mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|material6={{ForgeMaterial
+|name=[[Infernal Ore]]
+|image=Infernal Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[C-618 Uriotol, The Forgotten Hunter]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Uriotol..png
+}}
+|material7={{ForgeMaterial
+|name=[[Nuclear Ore]]
+|image=Nuclear Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Warlord]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Warlord.png
+}}
+|material8={{ForgeMaterial
+|name=[[Radiated Ore]]
+|image=Radiated Ore.png
+|amount=2
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Limor the Devourer]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Limor.png
+}}
+|material9={{ForgeMaterial
+|name=[[Experimental Ore]]
+|image=Experimental Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radioactive Experiment]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Radioactive.png
+}}
+|material10={{ForgeMaterial
+|name=[[Ancient Data Chip]]
+|image=Ancient Data Chip.png
+|amount=2
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Ra, the Enlightener]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Rar.png
+|enemy2=[[Ka, the Mischief]]
+|chance2=0.5% (Pity:100)
+|enemyimage2=Kak.png
+|enemy3=[[Da, the Demeanor]]
+|chance3=0.5% (Pity:100)
+|enemyimage3=Dad.png
+}}
+|material11={{ForgeMaterial
+|name=[[Normal Shard]]
+|image=Normal Shard.png
+|amount=20
+|rarity=Rare
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Normal Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Normal Mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|result=Corrupted Opposer
+|resultimage=Corrupted Opposer.png
+|resulttype=Greatsword
+|resultrarity=Burst
+|cost=12,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Onslaught]]
+|image=Onslaught.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Refined Remnant]]
+|image=Refined Remnant.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Remnants Merchant]]
+|chance1=100% [[File:Floor Remnants.png|20px]] 750,000
+|enemyimage1=Remnants Merchant.png
+}}
+|material3={{ForgeMaterial
+|name=[[Elite Shard]]
+|image=Elite Shard.png
+|amount=3
+|rarity=Burst
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Elite Mode
+|chance1=2% (Pity:3)
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Elite mode
+|chance2=1% (No Pity)
+|enemyimage2="???".png
+}}
+|material4={{ForgeMaterial
+|name=[[Corrupted Flame]]
+|image=Corrupted Flame.png
+|amount=1
+|rarity=Burst
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Corrupted Atheon]]
+|chance1=1% (Pity:50)
+|enemyimage1=Corrupted Atheon Fan Art 2.png
+}}
+|material5={{ForgeMaterial
+|name=[[Rare Shard]]
+|image=Rare Shard.png
+|amount=10
+|rarity=Legendary
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Hard Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Hard mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|material6={{ForgeMaterial
+|name=[[Infernal Ore]]
+|image=Infernal Ore.png
+|amount=2
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[C-618 Uriotol, The Forgotten Hunter]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Uriotol..png
+}}
+|material7={{ForgeMaterial
+|name=[[Nuclear Ore]]
+|image=Nuclear Ore.png
+|amount=2
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Warlord]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Warlord.png
+}}
+|material8={{ForgeMaterial
+|name=[[Radiated Ore]]
+|image=Radiated Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Limor the Devourer]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Limor.png
+}}
+|material9={{ForgeMaterial
+|name=[[Experimental Ore]]
+|image=Experimental Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radioactive Experiment]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Radioactive.png
+}}
+|material10={{ForgeMaterial
+|name=[[Ancient Data Chip]]
+|image=Ancient Data Chip.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Ra, the Enlightener]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Rar.png
+|enemy2=[[Ka, the Mischief]]
+|chance2=0.5% (Pity:100)
+|enemyimage2=Kak.png
+|enemy3=[[Da, the Demeanor]]
+|chance3=0.5% (Pity:100)
+|enemyimage3=Dad.png
+}}
+|material11={{ForgeMaterial
+|name=[[Normal Shard]]
+|image=Normal Shard.png
+|amount=20
+|rarity=Rare
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Normal Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Normal Mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|result=Corrupted Onslaught
+|resultimage=Corrupted Onslaught.png
+|resulttype=Katana
+|resultrarity=Burst
+|cost=12,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Ordinance]]
+|image=Ordinance.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Refined Remnant]]
+|image=Refined Remnant.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Remnants Merchant]]
+|chance1=100% [[File:Floor Remnants.png|20px]] 750,000
+|enemyimage1=Remnants Merchant.png
+}}
+|material3={{ForgeMaterial
+|name=[[Elite Shard]]
+|image=Elite Shard.png
+|amount=3
+|rarity=Burst
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Elite Mode
+|chance1=2% (Pity:3)
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Elite mode
+|chance2=1% (No Pity)
+|enemyimage2="???".png
+}}
+|material4={{ForgeMaterial
+|name=[[Corrupted Flame]]
+|image=Corrupted Flame.png
+|amount=1
+|rarity=Burst
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Corrupted Atheon]]
+|chance1=1% (Pity:50)
+|enemyimage1=Corrupted Atheon Fan Art 2.png
+}}
+|material5={{ForgeMaterial
+|name=[[Rare Shard]]
+|image=Rare Shard.png
+|amount=10
+|rarity=Legendary
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Hard Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Hard mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|material6={{ForgeMaterial
+|name=[[Infernal Ore]]
+|image=Infernal Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[C-618 Uriotol, The Forgotten Hunter]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Uriotol..png
+}}
+|material7={{ForgeMaterial
+|name=[[Nuclear Ore]]
+|image=Nuclear Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Warlord]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Warlord.png
+}}
+|material8={{ForgeMaterial
+|name=[[Radiated Ore]]
+|image=Radiated Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Limor the Devourer]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Limor.png
+}}
+|material9={{ForgeMaterial
+|name=[[Experimental Ore]]
+|image=Experimental Ore.png
+|amount=2
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radioactive Experiment]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Radioactive.png
+}}
+|material10={{ForgeMaterial
+|name=[[Ancient Data Chip]]
+|image=Ancient Data Chip.png
+|amount=2
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Ra, the Enlightener]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Rar.png
+|enemy2=[[Ka, the Mischief]]
+|chance2=0.5% (Pity:100)
+|enemyimage2=Kak.png
+|enemy3=[[Da, the Demeanor]]
+|chance3=0.5% (Pity:100)
+|enemyimage3=Dad.png
+}}
+|material11={{ForgeMaterial
+|name=[[Normal Shard]]
+|image=Normal Shard.png
+|amount=20
+|rarity=Rare
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Normal Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Normal Mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|result=Corrupted Ordinance
+|resultimage=Corrupted Ordinance.png
+|resulttype=Rapier
+|resultrarity=Burst
+|cost=12,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Odyssey]]
+|image=Odyssey.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Refined Remnant]]
+|image=Refined Remnant.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Remnants Merchant]]
+|chance1=100% [[File:Floor Remnants.png|20px]] 750,000
+|enemyimage1=Remnants Merchant.png
+}}
+|material3={{ForgeMaterial
+|name=[[Elite Shard]]
+|image=Elite Shard.png
+|amount=3
+|rarity=Burst
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Elite Mode
+|chance1=2% (Pity:3)
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Elite mode
+|chance2=1% (No Pity)
+|enemyimage2="???".png
+}}
+|material4={{ForgeMaterial
+|name=[[Corrupted Flame]]
+|image=Corrupted Flame.png
+|amount=1
+|rarity=Burst
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Corrupted Atheon]]
+|chance1=1% (Pity:50)
+|enemyimage1=Corrupted Atheon Fan Art 2.png
+}}
+|material5={{ForgeMaterial
+|name=[[Rare Shard]]
+|image=Rare Shard.png
+|amount=10
+|rarity=Legendary
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Hard Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Hard mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|material6={{ForgeMaterial
+|name=[[Infernal Ore]]
+|image=Infernal Ore.png
+|amount=2
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[C-618 Uriotol, The Forgotten Hunter]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Uriotol..png
+}}
+|material7={{ForgeMaterial
+|name=[[Nuclear Ore]]
+|image=Nuclear Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Warlord]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Warlord.png
+}}
+|material8={{ForgeMaterial
+|name=[[Radiated Ore]]
+|image=Radiated Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Limor the Devourer]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Limor.png
+}}
+|material9={{ForgeMaterial
+|name=[[Experimental Ore]]
+|image=Experimental Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radioactive Experiment]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Radioactive.png
+}}
+|material10={{ForgeMaterial
+|name=[[Ancient Data Chip]]
+|image=Ancient Data Chip.png
+|amount=2
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Ra, the Enlightener]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Rar.png
+|enemy2=[[Ka, the Mischief]]
+|chance2=0.5% (Pity:100)
+|enemyimage2=Kak.png
+|enemy3=[[Da, the Demeanor]]
+|chance3=0.5% (Pity:100)
+|enemyimage3=Dad.png
+}}
+|material11={{ForgeMaterial
+|name=[[Normal Shard]]
+|image=Normal Shard.png
+|amount=20
+|rarity=Rare
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Normal Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Normal Mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|result=Corrupted Odyssey
+|resultimage=Corrupted Odyssey.png
+|resulttype=Spear
+|resultrarity=Burst
+|cost=12,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Conqueror's Wish]]
+|image=Conqueror's Wish.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Refined Remnant]]
+|image=Refined Remnant.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Remnants Merchant]]
+|chance1=100% [[File:Floor Remnants.png|20px]] 750,000
+|enemyimage1=Remnants Merchant.png
+}}
+|material3={{ForgeMaterial
+|name=[[Elite Shard]]
+|image=Elite Shard.png
+|amount=3
+|rarity=Burst
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Elite Mode
+|chance1=2% (Pity:3)
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Elite mode
+|chance2=1% (No Pity)
+|enemyimage2="???".png
+}}
+|material4={{ForgeMaterial
+|name=[[Corrupted Flame]]
+|image=Corrupted Flame.png
+|amount=1
+|rarity=Burst
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Corrupted Atheon]]
+|chance1=1% (Pity:50)
+|enemyimage1=Corrupted Atheon Fan Art 2.png
+}}
+|material5={{ForgeMaterial
+|name=[[Rare Shard]]
+|image=Rare Shard.png
+|amount=10
+|rarity=Legendary
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Hard Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Hard mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|material6={{ForgeMaterial
+|name=[[Infernal Ore]]
+|image=Infernal Ore.png
+|amount=2
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[C-618 Uriotol, The Forgotten Hunter]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Uriotol..png
+}}
+|material7={{ForgeMaterial
+|name=[[Nuclear Ore]]
+|image=Nuclear Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Warlord]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Warlord.png
+}}
+|material8={{ForgeMaterial
+|name=[[Radiated Ore]]
+|image=Radiated Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Limor the Devourer]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Limor.png
+}}
+|material9={{ForgeMaterial
+|name=[[Experimental Ore]]
+|image=Experimental Ore.png
+|amount=2
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radioactive Experiment]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Radioactive.png
+}}
+|material10={{ForgeMaterial
+|name=[[Ancient Data Chip]]
+|image=Ancient Data Chip.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Ra, the Enlightener]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Rar.png
+|enemy2=[[Ka, the Mischief]]
+|chance2=0.5% (Pity:100)
+|enemyimage2=Kak.png
+|enemy3=[[Da, the Demeanor]]
+|chance3=0.5% (Pity:100)
+|enemyimage3=Dad.png
+}}
+|material11={{ForgeMaterial
+|name=[[Normal Shard]]
+|image=Normal Shard.png
+|amount=20
+|rarity=Rare
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Normal Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Normal Mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|result=Corrupted Conqueror's Wish
+|resultimage=Corrupted Conqueror's Wish.png
+|resulttype=Armor
+|resultrarity=Burst
+|cost=14,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Svalinn]]
+|image=Svalinn.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Crystal Forge]]
+|chance1=100%
+|enemyimage1=Forge.png
+}}
+|material2={{ForgeMaterial
+|name=[[Refined Remnant]]
+|image=Refined Remnant.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Remnants Merchant]]
+|chance1=100% [[File:Floor Remnants.png|20px]] 750,000
+|enemyimage1=Remnants Merchant.png
+}}
+|material3={{ForgeMaterial
+|name=[[Elite Shard]]
+|image=Elite Shard.png
+|amount=3
+|rarity=Burst
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Elite Mode
+|chance1=2% (Pity:3)
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Elite mode
+|chance2=1% (No Pity)
+|enemyimage2="???".png
+}}
+|material4={{ForgeMaterial
+|name=[[Corrupted Flame]]
+|image=Corrupted Flame.png
+|amount=1
+|rarity=Burst
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Corrupted Atheon]]
+|chance1=1% (Pity:50)
+|enemyimage1=Corrupted Atheon Fan Art 2.png
+}}
+|material5={{ForgeMaterial
+|name=[[Rare Shard]]
+|image=Rare Shard.png
+|amount=10
+|rarity=Legendary
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Hard Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Hard mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|material6={{ForgeMaterial
+|name=[[Infernal Ore]]
+|image=Infernal Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[C-618 Uriotol, The Forgotten Hunter]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Uriotol..png
+}}
+|material7={{ForgeMaterial
+|name=[[Nuclear Ore]]
+|image=Nuclear Ore.png
+|amount=2
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Warlord]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Warlord.png
+}}
+|material8={{ForgeMaterial
+|name=[[Radiated Ore]]
+|image=Radiated Ore.png
+|amount=1
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Limor the Devourer]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Limor.png
+}}
+|material9={{ForgeMaterial
+|name=[[Experimental Ore]]
+|image=Experimental Ore.png
+|amount=2
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radioactive Experiment]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Radioactive.png
+}}
+|material10={{ForgeMaterial
+|name=[[Ancient Data Chip]]
+|image=Ancient Data Chip.png
+|amount=1
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Ra, the Enlightener]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Rar.png
+|enemy2=[[Ka, the Mischief]]
+|chance2=0.5% (Pity:100)
+|enemyimage2=Kak.png
+|enemy3=[[Da, the Demeanor]]
+|chance3=0.5% (Pity:100)
+|enemyimage3=Dad.png
+}}
+|material11={{ForgeMaterial
+|name=[[Normal Shard]]
+|image=Normal Shard.png
+|amount=20
+|rarity=Rare
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Normal Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Normal Mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|result=Corrupted Svalinn
+|resultimage=Corrupted Svalinn.png
+|resulttype=Accessory (Shield)
+|resultrarity=Burst
+|cost=15,000,000
+}}
+
+=== Sentinel's Embrace ===
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Refined Remnant]]
+|image=Refined Remnant.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Remnants Merchant]]
+|chance1=100% [[File:Floor Remnants.png|20px]] 750,000
+|enemyimage1=Remnants Merchant.png
+}}
+|material2={{ForgeMaterial
+|name=[[Elite Shard]]
+|image=Elite Shard.png
+|amount=10
+|rarity=Burst
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Elite Mode
+|chance1=2% (Pity:3)
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Elite mode
+|chance2=1% (No Pity)
+|enemyimage2="???".png
+}}
+|material3={{ForgeMaterial
+|name=[[Corrupted Flame]]
+|image=Corrupted Flame.png
+|amount=1
+|rarity=Burst
+|floor=[[Atheon's Realm]] (F12)
+|enemy1=[[Corrupted Atheon]]
+|chance1=1% (Pity:50)
+|enemyimage1=Corrupted Atheon Fan Art 2.png
+}}
+|material4={{ForgeMaterial
+|name=[[Rare Shard]]
+|image=Rare Shard.png
+|amount=15
+|rarity=Legendary
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Hard Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Hard mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|material5={{ForgeMaterial
+|name=[[Infernal Ore]]
+|image=Infernal Ore.png
+|amount=3
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[C-618 Uriotol, The Forgotten Hunter]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Uriotol..png
+}}
+|material6={{ForgeMaterial
+|name=[[Nuclear Ore]]
+|image=Nuclear Ore.png
+|amount=3
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Warlord]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Warlord.png
+}}
+|material7={{ForgeMaterial
+|name=[[Radiated Ore]]
+|image=Radiated Ore.png
+|amount=3
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Limor the Devourer]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Limor.png
+}}
+|material8={{ForgeMaterial
+|name=[[Experimental Ore]]
+|image=Experimental Ore.png
+|amount=3
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radioactive Experiment]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Radioactive.png
+}}
+|material9={{ForgeMaterial
+|name=[[Ancient Data Chip]]
+|image=Ancient Data Chip.png
+|amount=2
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Ra, the Enlightener]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Rar.png
+|enemy2=[[Ka, the Mischief]]
+|chance2=0.5% (Pity:100)
+|enemyimage2=Kak.png
+|enemy3=[[Da, the Demeanor]]
+|chance3=0.5% (Pity:100)
+|enemyimage3=Dad.png
+}}
+|material10={{ForgeMaterial
+|name=[[Normal Shard]]
+|image=Normal Shard.png
+|amount=25
+|rarity=Rare
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Normal Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Normal Mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|result=Sentence of Order
+|resultimage=Sentence of Order.png
+|resulttype=Scythe
+|resultrarity=Burst
+|cost=75,000,000
+}}
+
+{{ForgeRecipe
+|material1={{ForgeMaterial
+|name=[[Refined Remnant]]
+|image=Refined Remnant.png
+|amount=1
+|rarity=Burst
+|floor=[[Helmfirth]] (F6)
+|enemy1=[[Remnants Merchant]]
+|chance1=100% [[File:Floor Remnants.png|20px]] 750,000
+|enemyimage1=Remnants Merchant.png
+}}
+|material2={{ForgeMaterial
+|name=[[Elite Shard]]
+|image=Elite Shard.png
+|amount=6
+|rarity=Burst
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Elite Mode
+|chance1=2% (Pity:3)
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Elite mode
+|chance2=1% (No Pity)
+|enemyimage2="???".png
+}}
+|material3={{ForgeMaterial
+|name=[[Rare Shard]]
+|image=Rare Shard.png
+|amount=25
+|rarity=Legendary
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Hard Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Hard mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|material4={{ForgeMaterial
+|name=[[Infernal Ore]]
+|image=Infernal Ore.png
+|amount=3
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[C-618 Uriotol, The Forgotten Hunter]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Uriotol..png
+}}
+|material5={{ForgeMaterial
+|name=[[Nuclear Ore]]
+|image=Nuclear Ore.png
+|amount=3
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Warlord]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Warlord.png
+}}
+|material6={{ForgeMaterial
+|name=[[Radiated Ore]]
+|image=Radiated Ore.png
+|amount=3
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Limor the Devourer]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Limor.png
+}}
+|material7={{ForgeMaterial
+|name=[[Experimental Ore]]
+|image=Experimental Ore.png
+|amount=3
+|rarity=Legendary
+|floor=[[Sector-235]] (F12)
+|enemy1=[[Radioactive Experiment]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Radioactive.png
+}}
+|material8={{ForgeMaterial
+|name=[[Ancient Data Chip]]
+|image=Ancient Data Chip.png
+|amount=4
+|rarity=Legendary
+|floor=[[Hypersiddia]] (F11)
+|enemy1=[[Ra, the Enlightener]]
+|chance1=0.5% (Pity:100)
+|enemyimage1=Rar.png
+|enemy2=[[Ka, the Mischief]]
+|chance2=0.5% (Pity:100)
+|enemyimage2=Kak.png
+|enemy3=[[Da, the Demeanor]]
+|chance3=0.5% (Pity:100)
+|enemyimage3=Dad.png
+}}
+|material9={{ForgeMaterial
+|name=[[Normal Shard]]
+|image=Normal Shard.png
+|amount=30
+|rarity=Rare
+|floor=[[The Between]]
+|enemy1=Complete 1 wave defense in Normal Mode
+|chance1=100%
+|enemyimage1=Rubricatus_Temp_Icon.png
+|enemy2=Defeat the boss of wave 75 in Normal Mode
+|chance2=33%
+|enemyimage2="???".png
+}}
+|result=Rubricatus's Crimson Aegis
+|resultimage=Rubricatus's Crimson Aegis.png
+|resulttype=Armor
+|resultrarity=Burst
+|cost=75,000,000
+}}
+
+== Trivia ==
+* This forge was added to the game on '''October 13th, 2026'''.
+* The weapon on the left of the anvil is [https://www.roblox.com/users/161577703/profile axioql's] custom weapon - [[Violence]]. The one on the right is [https://www.roblox.com/users/1801714748/profile BGM's] custom weapon - [[Venom's Fang]]. lonewolfclasher, Vienyx, Ayanakojj (Yato), ReizoTheDev, Shani776, sulierbean3 and Nam1chu are also spread around the room as a token of appreciation and commemoration of those who worked for the update.

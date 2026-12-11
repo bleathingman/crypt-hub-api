@@ -1,0 +1,57 @@
+{{ItemID}}
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item_infobox
+|name={{PAGENAME}}
+|type=Limited Katana Compensation <small>(Katana)</small>
+|rarity=Tribute
+|level=1
+|dmg=Clean: 35,000
+Max: 70,000
+|crit=25%
+|obtain=
+|abilities=+30% Stamina Regeneration
++30% Health Regeneration
+|image=<gallery>
+Rakkii Icon.png | Icon
+Rakkii Real Model.png | Current Model
+Rakkii in-game.jpg | Temp-Model
+new rakkii effect.gif | Current Effect
+Rakkii effect.gif | Old-Effect
+</gallery>
+|cost=Untradable}}
+== Overview ==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 1 katana. It has a 25% critical chance and deals 35,000 damage. When [[Upgrading|upgraded]] to +20, it deals 70,000 damage. In addition, it grants the user a +30% health regeneration buff and +30% stamina regeneration buff.
+
+== Trivia ==
+*'''{{PAGENAME}}''' was awarded to highest placements in Yato's Eternal Domain Speedrun event for Solo, Duo, and Trio.
+*This weapon has a built-in aura. <small>(See effect for details)</small>
+
+== Winners ==
+* [https://www.roblox.com/users/124949071/profile Savyroh] Won the Solo category with a time of 1:43
+* [https://www.roblox.com/users/869786192/profile ReevNoob] & [https://www.roblox.com/users/164768813/profile H4hans] Won the Duo category with a time of 1:46
+* [https://www.roblox.com/users/1574795829/profile JojakDragon], [https://www.roblox.com/users/1945168488/profile Miwawashi] & [https://www.roblox.com/users/475975042/profile Pyrix] Won the Trio category with a time of 1:45
+
+{| class="sortable mw-collapsible mw-collapsed fandom-table"
+|+Rakkii Owners
+|[https://www.roblox.com/users/124949071/profile Savyroh]
+|-
+|[https://www.roblox.com/users/869786192/profile ReevNoob]
+|-
+|[https://www.roblox.com/users/164768813/profile H4hans]
+|-
+|[https://www.roblox.com/users/1574795829/profile JojakDragon]
+|-
+|[https://www.roblox.com/users/1945168488/profile Miwawashi]
+|-
+|[https://www.roblox.com/users/475975042/profile Pyrix]
+|}
+
+[[Category:Tribute]]
+[[Category:Katana]]
+[[Category:Level 1]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

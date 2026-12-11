@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name=Tundra Breaker
+|image=<gallery>
+Tundra Breaker.webp | Icon
+Tundra Breaker in-game.png | In-game
+Tundra Breaker effect.gif | Effect
+</gallery>
+|type=Limited Frozen Wonders Collection (Greatsword)
+|rarity=Legendary
+|level=375
+|dmg=Clean: 27,350
+Max: 54,700
+|crit=38%
+|cost=[[File:ShopVelIcon.png|20px]] 320,000,000
+|obtain=[[Helmfirth Exclusive Shop]]
+|abilities=+24% Health Regeneration
++46% Stamina Regeneration}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Legendary}} level 375, purchasable for 320,000,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 38% critical chance and does 27,350 damage. When [[Upgrading|upgraded]] to +20, it does 54,700 damage. In addition, it grants the user a +24% health regeneration buff and a +46% stamina regeneration buff.
+
+== Trivia ==
+* This weapon was added to the game on '''March 8th, 2026'''.
+* This weapon has a built-in aura. <small>(See effect for details)</small>
+* This weapon has a unique property in that when viewed from certain angles (and certain floors), the blade will brighten with great intensity. It is unknown if this is an intended feature. <small>(This can only be observed with a graphics quality of 6 or higher)</small>
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Greatsword]]
+[[Category:Level 375]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

@@ -1,0 +1,56 @@
+{{Location_infobox
+|floor = [[Va' Rok|F9]]
+|level = 78 - 82
+|type = Inhabited
+|theme = F9
+|inhabitants = 
+*[[Undead Warrior]]
+*[[Undead Berserker]]
+*[[Enraged Lingerer]]
+|image = Twilight cathedral.png
+}}
+== Overview ==
+The '''Twilight Cathedral''' is a Location on [[Va'Rok|Va' Rok]], found within the [[Burning Abyss]]. It is the final portion of the dungeon before the staircase and the boss room, the [[Lair of Doom]].
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #d3461f" | Enemy
+! style="text-align:center; background-color: #d3461f" | Respawn Time
+! style="text-align:center; background-color: #d3461f" | Health
+! style="text-align:center; background-color: #d3461f" | Exp
+! style="text-align:center; background-color: #d3461f" | Damage
+! class="unsortable" style="text-align:center; background-color: #d3461f" | Vel
+! class="unsortable" style="text-align:center; background-color: #d3461f" | Drops
+|-
+|[[Enraged Lingerer]]
+|30s
+|65,000
+|230
+|950
+|50 - 150
+|{{ItemIcon|Dragon's Bane}} {{ItemIcon|Ashrune Blade}} {{ItemIcon|Limbo}}{{ItemIcon|Hellscape}}
+|-
+|[[Undead Warrior]]
+|30s
+|77,000
+|255
+|1,150
+|100 - 200
+|{{ItemIcon|Chaos Blade}} {{ItemIcon|Reikoro}} {{ItemIcon|Holy Knight Armor}}
+|-
+|[[Undead Berserker]]
+|30s
+|135,000
+|281
+|1,500
+|100 - 200
+|{{ItemIcon|Divine Inferno}}{{ItemIcon|recidivist}}{{ItemIcon|Ashrune Shield}} 
+|}
+
+[[Category:F9]]
+[[Category:Locations]]
+[[Category:Va' Rok]]
+[[Category:Dungeon]]
+[[Category:Level 78]]
+[[Category:Level 80]]
+[[Category:Level 82]]

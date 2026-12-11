@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Devil's Ember.png | Icon
+Screenshot 2024-08-11 073504.png | In-Game
+</gallery>
+|type=Solo Leveling (Limited Longsword (Dagger))
+|rarity=Tribute
+|level=400
+|dmg=Clean: 25,000
+Max: 50,000|crit=20%|abilities=*+25% Health Regeneration
+*+25% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 97,000,000
+|obtain=*[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 400 Longsword, purchasable for 97,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 20% critical chance and deals 25,000 damage. When [[Upgrading|upgraded]] to +20, it deals 50,000 damage. In addition, it grants the user a +25% health regeneration buff and +25% stamina regeneration buff.
+<br style="clear:both;" />
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''August 10th, 2024'''.
+
+{{OriginalExternalCredits|creator='''Chugong'''|source=[https://en.wikipedia.org/wiki/Solo_Leveling Original Design]|desc= This weapon is based on '''Sung Jinwoo's''' weapon. DUBU is the artist responsible for the visual adaptation.|img=[[File:12 Weapon based on.png|140x160px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 400]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

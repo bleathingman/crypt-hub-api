@@ -1,0 +1,29 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Sentinel Armor.png | Icon
+Sentinel-redesign.png | In-Game (Front)
+Sentinel-redesign-back.png | In-Game (Back)
+Sentinel Armor in-game.png | Original
+</gallery>
+|type = [[:Category:Armor|Armor]]
+|obtain = [[Novice Shop]]
+|level = 10
+|rarity = Common
+|def = Clean: 87
+Max: 121
+|cost=[[File:ShopVelIcon.png|20px]] 675
+|description=Sturdy chainmail that protects the torso and legs, covered by a blue cloth and held together by a belt. Despite the lack of any arm protection, it provides more defense than the Wrapped Chainmail.}}
+== Overview ==
+'''Sentinel Armor''' is a <span style="color:#AEAEAE">Common</span> level 10 armor, purchasable for 675 Vel at the [[Novice Shop]] in [[Arcadia]]. At base, it has 87 defense. When [[Upgrading|upgraded]] to +10, it provides the player 121 defense.
+==Trivia==
+*This armor set looks quite odd due to the lack of any arms.
+**Previously, its leg texture shared its texture with the arms, meaning the feet had fingerless gloves.
+*This is the only armor that does not have arms (Classic Shirt).
+**A similar armor would be [[Midnight's Embrace]], but it does have a bit of arms (Classic Shirt).
+[[Category:Armor]]
+[[Category:Common]]
+[[Category:Shop Item]]
+[[Category:Novice Shop]]
+[[Category:Level 10]]
+[[Category:Arcadia]]

@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Item infobox
+|name = Blue Energy Blade
+|image = 
+<gallery>
+Energy Blade (Blue).png | Icon
+Screenshot_131-0.png | In-Game
+</gallery>
+|type = Phaseblade
+(Rapier)
+|rarity = Uncommon
+|level = 120
+|dmg = Clean: 1,586
+Max: 2,220
+|crit = 11%
+|obtain = *[[Soul Eater]]
+*[[Ka, the Mischief]] <small>(formerly)</small>
+|description = A blue lightsaber classified as a rapier.
+}}
+==Overview==
+'''Blue Energy Blade''' is an <span style="color:#2BAA44">Uncommon</span> level 120 phaseblade, dropped by [[Soul Eater|Soul Eaters]] and [[Ka, the Mischief]] in [[Hypersiddia]]. It has an 11% critical chance and deals 1,586 damage. When [[Upgrading|upgraded]] to +10, it does 2,220 damage.
+
+The drop rate for this item is 2%.
+
+==Trivia== 
+*This sword is a variant of [[Purple Energy Blade]].
+**Similar to the [[Purple Energy Blade]] and [[Ionized Phaser]], this sword is the same color as the mobs that drop it. 
+***This trait is shared among all 3 [[:Category:Phaseblade|Phaseblades]]
+*'''Blue Energy Blade'''<nowiki/>'s model and its variant are possibly inspired by Kirito's Lightsaber from ''Sword Art Online II''.
+*Despite modelled similarly to a [[Item Database|longsword]], it is classed as a rapier.
+
+[[Category:Rapier]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Uncommon]]
+[[Category:Hypersiddia]]
+[[Category:F11]]
+[[Category:Level 120]]
+[[Category:Mini-Boss Drop]]
+[[Category:Phaseblade]]

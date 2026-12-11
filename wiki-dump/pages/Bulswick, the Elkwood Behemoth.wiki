@@ -1,0 +1,33 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = Bulswick.png
+|found = *[[Spooky Hollow (SB2 Event)|Spooky Hollow]]
+*[[Elkwood Wilderness]]
+|respawn time = 45s
+|hp = 250 Hits
+|exp = 200
+|drops = *[[Elkwood Behemoth]] [[File:Elkwood Behemoth.png|20x20px]]
+*[[Night’s Blossom]][[File:Night’s Blossom.png|20x20px]]
+|vel = 100 - 300
+|type=Event Mini-boss
+|dmg=7% HP}}
+
+== Overview ==
+'''{{PAGENAME}}''' was a mini-boss found in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. They had 250 hits of HP and spawned every 45 seconds.
+
+When defeated, the player would obtain 200 [[experience]] and 100-300 Vel. They had a 1.5% chance to drop [[Elkwood Behemoth]] and a 0.25% chance to drop [[Night’s Blossom|Night's Blossom]].
+
+==Trivia==
+
+* This mob was a reskin of the [[Blooming Plateau|Floor 8]] boss, [[Formaug the Jungle Giant]], though with a different weapon and different feet.
+* Ironically, this mini-boss was slightly shorter than the regular [[Elkwood Giant|Elkwood Giants]].
+* This mini-boss had the second with the longest name, containing exactly 30 characters."
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:Spooky Hollow]]
+[[Category:Elkwood Wilderness]]
+[[Category:Event Mini-Boss]]
+[[Category:Event Mob]]
+[[Category:Mini-Boss]]

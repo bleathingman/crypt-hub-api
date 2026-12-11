@@ -1,0 +1,49 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Ancient Storm(updated).png | Icon
+Ancient Storm Revamp.png| In-game
+Ancient Storm.png | Old Icon
+Ancient Storm2.png| Old Model
+</gallery>
+| type = Rapier
+| level = 300
+| rarity = Burst
+| crit = 11%
+| dmg = Clean: 9,958
+Max: 24,895
+| obtain = [[Crystal Forge]]
+| abilities =
+80% Stamina Regeneration
+| cost = Untradable
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a level 300 <span style="color:#340001">Burst</span> rapier, crafted in the [[Crystal Forge]]. It has an 11% critical chance and does 9,958 damage. When [[Upgrading|upgraded]] to +25, it does 24,895 damage. In addition, it grants the user an 80% stamina regeneration buff.
+
+To craft, it requires 6 Million [[Vel]] as well as the following non-upgraded items:
+*Two [[Upgrade Crystal|Burst Upgrade Crystals]]. {{ItemIcon|Burst Upgrade Crystal}}
+*One [[Rosepoint]]. {{ItemIcon|Rosepoint}}
+*Two [[Felthorn|Felthorns]]. {{ItemIcon|Felthorn}}
+*One [[Binary Encoder]]. {{ItemIcon|Binary Encoder}}
+*Two [[Jaws Of Hell]]. {{ItemIcon|Jaws Of Hell}}
+
+==Trivia==
+
+* '''Ancient Storm''' has the most stamina regeneration from any item, granting a +80% stamina regeneration boost when wielded.
+*'''Ancient Storm''' was remodeled on '''August 25th, 2023'''
+
+[[Category:Burst]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Crystal Forge]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Rapier]]
+[[Category:Level 300]]
+[[Category:Health]]
+[[Category:Untradable]]

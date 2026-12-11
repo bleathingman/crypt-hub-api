@@ -1,0 +1,81 @@
+{{NoItem}}
+{{Contributor item|desc=This page is dedicated to a unique Item owned by a '''Developer''' for their contributions to the game '''SwordBurst 2'''. Despite being an item from a contributor, it was given to people who won in a giveaway during Ayana's Birthday. This item cannot be traded.}}
+{{Item infobox
+|name = Calamitous Flames Aura
+|type = Contributor Aura
+|obtain = Special Event / Giveaway
+|rarity = Tribute
+|level = 0
+|image = <gallery>
+Calamitous Flames Aura.png|Icon
+Calamitous Flames Aura In-game.png | In-game
+Calamitous Flames Aura Swing.gif|Swing Effect
+</gallery>
+|cost=Untradable}}
+
+== Overview ==
+'''Calamitous Flames Aura''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 0 Aura. This aura was originaly [https://www.roblox.com/users/309775741/profile Yato]'s custom aura.
+
+This aura was created for [https://www.roblox.com/users/309775741/profile Yato]'s contributions to Swordburst 2.
+<br style="clear:both;" />
+
+''''' If you are an owner of Calamitous Flames Aura Aura and your name is not on the list, please contact @lukiaas.17 on Discord to be added.'''''
+
+<div class="mw-collapsible mw-collapsed"; padding:12px; background:#000000; width:600%; margin:5 auto;">
+<div class="mw-collapsible-toggle" style="float:none; text-align:center; font-weight:bold; cursor:pointer;">
+<h3 style="border-radius:56px; border: 1px solid #ffffff; text-align:center; -moz-border-radius:2px; background-color: rgba(0, 0, 0, 0.25);">'''<center>List Of Owners (click to expand)</center>'''</h3>
+</div>
+<div class="mw-collapsible-content">
+<div style="border:2px solid #2A8C85; padding: 10px; background-color: #202020; margin-bottom: 15px; clear: both;">
+== Giveaway / Event Onwer's Copies : 12 ==
+{| class="sortable mw-collapsible mw-collapsed fandom-table"
+|+Legit Owners
+|[https://www.roblox.com/users/125428691/profile kashka23] : 1
+|-
+|[https://www.roblox.com/users/497997400/profile TukangWibu] : 1
+|-
+|[https://www.roblox.com/users/645977165/profile Maqiyumz] : 1
+|-
+|[https://www.roblox.com/users/157215976/profile Chubonyos] : 1
+|-
+|[https://www.roblox.com/users/7004311876/profile TestBloxMB908] : 1 
+|-
+|[https://www.roblox.com/users/10418634/profile Azraels_Gift] : 1
+|-
+|[https://www.roblox.com/users/401617333/profile Xzynista] : 1
+|-
+|[https://www.roblox.com/users/104541778/profile ProtoSenpaii] : 1
+|-
+|[https://www.roblox.com/users/3568636132/profile ACC0UNTREDACTED] : 1
+|-
+|[https://www.roblox.com/users/1560324163/profile qwiblahh] : 1
+|-
+|[https://www.roblox.com/users/1437644397/profile r2yko] : 1
+|-
+|[https://www.roblox.com/users/319840797/profile Egglysium] : 1
+|}
+
+== Special Copies : 10 ==
+{| class="sortable mw-collapsible mw-collapsed fandom-table"
+|+Legit Owners
+|[https://www.roblox.com/users/274340482/profile Sadis11] : 2
+|-
+|[https://www.roblox.com/users/373676463/profile slicur] : 1
+|-
+|[https://www.roblox.com/users/292631317/profile mesaryth] : 1
+|-
+|[https://www.roblox.com/users/161577703/profile axioql] : 2
+|-
+|[https://www.roblox.com/users/360470140/profile lonewolfclasher] : 2
+|-
+|[https://www.roblox.com/users/1309364749/profile rcvive] : 2
+|-
+|}
+</div>
+</div>
+</div>
+
+==Trivia==
+* The first ever time this aura was given out was through a giveaway hosted in both the Offical Discord Server and Contributor Server on '''September 15th, 2026''' (Ayana's Birthday) (12 first ever owners)
+* People usually joke around this aura being Campfire Aura while using the code "ilovered" (which is partially true)
+* This aura's idle effect originally was not visible on the equipper's client side, it was intented to be like that untill Ayana decided to fix later.

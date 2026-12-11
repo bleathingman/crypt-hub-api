@@ -1,0 +1,45 @@
+{{Contributor item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Demons_Nightmare.png | Icon
+Demons_Nightmare_In_Game.png | In-game
+</gallery>
+|cost=Untradable
+|type=Contributor Hammer (Scythe)
+|rarity=Tribute
+|level=1
+|dmg=2,500,000
+|crit=54%
+|obtain=[[]]
+|abilities=+11% Health Regeneration
+}}
+
+==Overview ==
+<b>{{PAGENAME}}</b> is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 1 Scythe. This weapon can not be dropped as it is a [[Contributors Weapons|Contributor Weapon]] made for [https://www.roblox.com/users/101291900/profile sulierbean3]. It has a 54% critical chance and does 2,500,000 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +11% health regeneration buff.
+
+This weapon was created for sulierbean3's contributions to the Swordburst 2 game.
+<br style="clear:both;" />
+
+==Trivia ==
+*The [[Tributes|Tribute]] weapon [[Demon's Shadow]] is based on the design for this weapon.
+*This weapon shares the same design as [[Anti-Conflict]] but with a different color scheme.
+*Demon's Nightmare is the weapon (Hammer/Axe Hybrid) of the Nightmare Conflict Demon part of the Demon Face species.
+*This version is a pure red and black version of the Conflict Demon's weapon. 
+*Due to its nature in name this weapon can also be used by the Nightmare Demon, but only at 50% of its true power, while in the Nightmare form the Conflict Demon can use it at maximum potential.
+*The red nightmare energy from the Conflict Demon comes from the ball and chain on his waist, harnessing the energy of nightmare.
+*Even though this weapon is still Demon's Conflict, it seems to have inverted the white spikes to black, stating that pure darkness and evil is being used, and it is unknown where the light energy is converted to while in the nightmare form.
+*There was a bug during May of 2023 where this weapon would drop from [[Transylvania|F10]] because it was accidently named as the tribute. It has since been deleted from all normal players and reinstated as a [[Contributors Weapons|Contributor Weapon]] again.
+
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Contibutor]]
+[[Category:Tributes]]
+[[Category:Tribute]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Hammer]]
+[[Category:Unobtainable]]
+[[Category:Contributor Weapon]]

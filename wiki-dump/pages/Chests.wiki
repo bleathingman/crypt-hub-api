@@ -1,0 +1,438 @@
+==Overview==
+'''Chests''' are randomly occurring entities similar to the [[Item Crystal]]. They drop varying amounts of [[Vel]] and other things when hit, depending on what type of chest it was. Their spawn zones are dotted around each map, and they appear on every Floor except for [[Arcadia]], [[Battle Arena]], [[Helmfirth]], [[Events]] 
+(only appeared in one event), [[Atheon's Realm]] and the [[Locations|Mini Floors]].
+
+During an update the drop tables for chest were updated, placing chest into tiers.
+<div class="mw-collapsible mw-collapsed" style="border: 1px solid #ccc; padding: 30px; margin-bottom: 20px; background-color: #202020;">
+<div class="mw-collapsible-toggle">[Click to Expand/Collapse]</div> <div class="mw-collapsible-content">
+<br><br>
+'''Basic Chest (Tier 1):''' is Wood, these spawn every 45 seconds, has a 8% common, 4% uncommon, 2% rare, 0.167% legendary, and 0.002% Tribute drop chance. Despite the drop rates mentioned before, Wood chest can only drop common and uncommon upgrade crystals.
+
+'''Intermediate Chest (Tier 2):''' is Iron, Ancient, and Diamond, these spawn every 90 seconds, has a 12% common, 6% uncommon, 3% rare, 0.25% legendary, and 0.006% Tribute drop chance. Despite the drop rates mentioned before, chest can only drop 2 types of crystals (And tributes if on a floor that has tributes)
+
+'''Advanced Chest (Tier 3):''' is Gold, Ancient Wood and Neon, these spawn every 180 seconds, has a 16% common, 8% uncommon, 4% rare, 0.333% legendary, and 0.008% Tribute drop chance. Despite the drop rates mentioned before, chest can only drop 2 types of crystals (And tributes if on a floor that has tributes)
+</div></div>
+Below is a list of all the chests in the game, their loot and spawn location.
+
+<tabber>
+Wood={{Mob infobox
+|name = Wooden Chest
+|type = Basic
+|found= 
+*[[Virhst Woodlands]]
+*[[Redveil Grove]]
+*<s>[[Avalanche Expanse]]</s>
+*[[Hidden Wilds]]
+*<s>[[Desolate Dunes]]</s>
+
+|image=
+<gallery>
+Wooden Chest.png| Current
+Wood Chest AB.png |Ayana's Birthday
+</gallery>
+|drops=*[[Upgrade Crystal]] [[File:Common Upgrade Crystal.png|20x20px]] [[File:Uncommon Upgrade Crystal.png|20x20px]]
+*[[Upgrade Protection Scroll]] [[File:Upgrade Protection Scroll.png|20x20px]]
+*<s>[[The Log]] [[File:"No Icon".png|20x20px]] (Floor 4)</s>
+|vel = 75 - 150 <small>(Virhst Woodlands & Redveil Grove)</small>
+100 - 150 <small>(<s>Avalanche Expanse</s>, Hidden Wilds & <s>Desolate Dunes</s>)</small>
+|respawn time= 45s 
+|hp= 1
+|exp = 10 <small>(Redveil Grove)</small>
+20 <small><s>(Avalanche Expanse)</s></small>
+|description = A wooden chest with iron framing.
+}}
+
+==Overview==
+The '''Wooden Chest''' is a chest found from [[Virhst Woodlands]] until [[Hidden Wilds]]. When broken it may drop [[Upgrade Crystal#Common|Common Upgrade Crystal]] at a 8% chance, [[Upgrade Crystal#Uncommon|Uncommon Upgrade Crystal]] at a 4% chance and [[Upgrade Protection Scroll]] at a 2% chance. It will also reward the player with 75 to 150 vel.
+
+==Locations==
+*[https://swordburst2.fandom.com/wiki/Map:Virhst_Woodlands_(F1) Floor 1 Map] (x4 in total)
+*[https://swordburst2.fandom.com/wiki/Map:Redveil_Grove_(F2) Floor 2 Map] (x6 in total)
+*[https://swordburst2.fandom.com/wiki/Map:Hidden_Wilds_(F4) Floor 4 Map] (x12 in total)
+<span style="color: yellow;">'''Floors 3 and 5 do not have wooden chests, even though they appear in the stats.'''</span>
+
+==Trivia==
+The '''Wooden Chest''' is the only tier 1 chest in the game.
+
+|-|Iron={{Mob infobox
+|name = Iron Chest
+|type = Intermediate
+|found=
+*[[Virhst Woodlands]]
+*[[Redveil Grove]]
+*[[Avalanche Expanse]]
+*[[Hidden Wilds]]
+*[[Desolate Dunes]]
+*[[Entoloma Gloomlands]]
+*[[Blooming Plateau]]
+*[[Va' Rok]]
+*[[Transylvania]]
+
+|image=
+<gallery>
+Silver Chest.png| Current
+Iron Chest AB.png |Ayana's Birthday
+</gallery>
+|drops=
+*[[Upgrade Crystal]] [[File:Uncommon Upgrade Crystal.png|20x20px]] [[File:Rare Upgrade Crystal.png|20x20px]]
+*[[Upgrade Protection Scroll]] [[File:Upgrade Protection Scroll.png|20x20px]]
+
+|vel = 200 - 375 <small>(Virhst Woodlands - Avalanche Expanse)</small>
+150 - 375 <small>(Hidden Wilds - Transylvania)</small>
+|respawn time= 90s
+|hp= 1
+|exp = 35 <small>(Redveil Grove & Avalanche Expanse)</small>
+|description = An iron chest with steel framing.
+}}
+
+==Overview==
+The '''Iron Chest''' is a chest found from [[Virhst Woodlands]] until [[Transylvania]]. When broken it may drop [[Upgrade Crystal#Uncommon|Uncommon Upgrade Crystal]] at a 6% chance, [[Upgrade Crystal#Rare|Rare Upgrade Crystal]] at a 3% chance and [[Upgrade Protection Scroll]] at a 3% chance. It will also reward the player with 150 to 375 vel.
+
+==Location==
+*[https://swordburst2.fandom.com/wiki/Map:Virhst_Woodlands_(F1) Floor 1 Map] (x6 in total)
+*[https://swordburst2.fandom.com/wiki/Map:Redveil_Grove_(F2) Floor 2 Map] (x1 in total)
+*[https://swordburst2.fandom.com/wiki/Map:Avalanche_Expanse_(F3) Floor 3 Map] (x8 in total)
+*[https://swordburst2.fandom.com/wiki/Map:Hidden_Wilds_(F4) Floor 4 Map] (x7 in total)
+*[https://swordburst2.fandom.com/wiki/Map:Desolate_Dunes_(F5) Floor 5 Map] (x1 in total)
+*[https://swordburst2.fandom.com/wiki/Map:Entoloma_Gloomlands_(F7) Floor 7 Map] (x16 in total)
+*[https://swordburst2.fandom.com/wiki/Map:Blooming_Plateau_(F8) Floor 8 Map] (x19 in total)
+*[https://swordburst2.fandom.com/wiki/Map:Va%27_Rok_(F9) Floor 9 Map] (x6 in total)
+*[https://swordburst2.fandom.com/wiki/Map:Transylvania_(F10) Floor 10 Map] (x13 in total)
+
+|-|Ancient={{Mob infobox
+|name = Ancient Chest
+|type = Intermediate 
+|found=
+*[[Hidden Wilds]]
+*[[Sector-235]]
+
+|image=AncientC.png
+|drops=
+*<s>[[Cyclone Blade]]</s> ([[Hidden Wilds]]) [[File:Cyclone Blade.png|20x20px]]
+*[[Upgrade Crystal]] [[File:Rare Upgrade Crystal.png|20x20px]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+*[[Upgrade Protection Scroll]] [[File:Upgrade Protection Scroll.png|20x20px]]
+
+|vel = 375 - 1,500 <small>(Hidden Wilds)</small>
+1,000 - 2,500 <small>(Sector-235)</small>
+|respawn time= 90s
+|hp= 1
+|exp = 0
+|description = TBA
+}}
+
+==Overview==
+The '''Ancient Chest''' is a chest found in [[Hidden Wilds]] and [[Sector-235]]. When broken it may drop [[Upgrade Crystal#Rare|Rare Upgrade Crystal]] at a 3% chance, [[Upgrade Crystal#Legendary|Legendary Upgrade Crystal]] at a 0.25% chance and [[Upgrade Protection Scroll]] at a 3% chance. It will also reward the player with 375 to 2,500 vel.
+
+==Location==
+*[https://swordburst2.fandom.com/wiki/Map:Hidden_Wilds_(F4) Floor 4 Map] (x1 in total)
+<gallery widths="150" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="2">
+File:HiddenChestPath1.png|thumb| From spawn go towards this cliff on the beach.
+File:HiddenChestPath2.png|thumb| Follow the path behind the cliff.
+File:HiddenChestPath3.png|thumb| The '''Ancient Chest''' can be found within the cave there.
+</gallery>
+*[https://swordburst2.fandom.com/wiki/Map:Sector-235_(F12) Floor 12 Map] (x9 in total)
+
+|-|Gold={{Mob infobox
+|name = Gold Chest
+|type = Advanced
+|found=
+*[[Hidden Wilds]]
+*[[Desolate Dunes]]
+*[[Entoloma Gloomlands]]
+*[[Blooming Plateau]]
+*[[Va' Rok]]
+*[[Transylvania]]
+
+|image=Golden Chest.png
+|drops=
+*[[Life's Privilege]] ([[Blooming Plateau]]) [[File:Rhitta.png|20x20px]]
+*[[Ryu]] ([[Blooming Plateau]]) [[File:Ryu.png|20x20px]]
+*[[Moonless Sky]] ([[Blooming Plateau]]) [[File:Moonless Sky.png|20x20px]]
+*[[Upgrade Crystal]] [[File:Rare Upgrade Crystal.png|20x20px]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+*[[Upgrade Protection Scroll]] [[File:Upgrade Protection Scroll.png|20x20px]]
+
+|vel = 500 - 3,000 <small>(Blooming Plateau)</small>
+375 - 1,500 <small>(others)</small>
+|respawn time= 180s
+|hp= 1
+|exp = 0
+|description = TBA
+}}
+
+==Overview==
+The '''Gold Chest''' is a chest found from [[Hidden Wilds]] until [[Transylvania]]. When broken it may drop [[Upgrade Crystal#Rare|RareUpgrade Crystal]] at a 4% chance, [[Upgrade Crystal#Legendary|Legendary Upgrade Crystal]] at a 0.333% chance and [[Upgrade Protection Scroll]] at a 4% chance. It will also reward the player with 375 to 3,000 vel.
+
+==Locations==
+*[https://swordburst2.fandom.com/wiki/Map:Hidden_Wilds_(F4) Floor 4 Map] (x1 in total)
+*[https://swordburst2.fandom.com/wiki/Map:Desolate_Dunes_(F5) Floor 5 Map] (x1 in total)
+*[https://swordburst2.fandom.com/wiki/Map:Entoloma_Gloomlands_(F7) Floor 7 Map] (x2 in total)
+*[https://swordburst2.fandom.com/wiki/Map:Blooming_Plateau_(F8) Floor 8 Map] (x7 in total)
+*[https://swordburst2.fandom.com/wiki/Map:Va%27_Rok_(F9) Floor 9 Map] (x9 in total)
+*[https://swordburst2.fandom.com/wiki/Map:Transylvania_(F10) Floor 10 Map] (x10 in total)
+
+|-|Diamond={{Mob infobox
+|name = Diamond Chest
+|type = Intermediate 
+|found=
+[[Hypersiddia]]
+
+|image=diamondchest.png
+|drops=
+*[[Upgrade Crystal]] [[File:Rare Upgrade Crystal.png|20x20px]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+*[[Upgrade Protection Scroll]] [[File:Upgrade Protection Scroll.png|20x20px]]
+
+|vel = 750 - 2,250
+|respawn time= 90s
+|hp= 1
+|exp = 950
+|description = TBA
+}}
+
+==Overview==
+The '''Diamond Chest''' is a chest found exclusively in [[Hypersiddia]]. When broken it may drop [[Upgrade Crystal#Rare|Rare Upgrade Crystal]] at a 3% chance, [[Upgrade Crystal#Legendary|Legendary Upgrade Crystal]] at a 0.25% chance and [[Upgrade Protection Scroll]] at a 3% chance. It will also reward the player with 750 to 2,250 vel and 950 experience.
+
+==Locations==
+*[https://swordburst2.fandom.com/wiki/Map:Hypersiddia_(F11) Floor 11 Map] (x16 in total)
+
+|-|Neon={{Mob infobox
+|name = Neon Chest
+|type = Advanced
+|found=
+[[Hypersiddia]]
+
+|image=Neon Chest.png
+|drops=
+*<s>[[Purple Crafter’s Outfit]]</s> [[File:Purple Crafter’s Outfit.png|20x20px]]
+*[[Upgrade Crystal]]  [[File:Rare Upgrade Crystal.png|20x20px]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+*[[Upgrade Protection Scroll]] [[File:Upgrade Protection Scroll.png|20x20px]]
+
+|vel = 2,250 - 5,250
+|respawn time= 180s
+|hp= 1,250,000
+|exp = 12,500
+|description = TBA
+}}
+
+==Overview==
+The '''Neon Chest''' is a chest found exclusively in [[Hypersiddia]]. When broken it may drop [[Upgrade Crystal#Rare|RareUpgrade Crystal]] at a 4% chance, [[Upgrade Crystal#Legendary|Legendary Upgrade Crystal]] at a 0.333% chance and [[Upgrade Protection Scroll]] at a 4% chance. It will also reward the player with 2,250 to 5,250 vel and 12,500 experience.
+
+==Location==
+*[https://swordburst2.fandom.com/wiki/Map:Hypersiddia_(F11) Floor 11 Map] (x1 in total)
+In [[Lair of Deceit]], (Before the Wall Climb) the teleport is next to the yellow striped wall at the left (if player is facing towards Saurus), and you should find a Forcefield block that teleports you to the location of the Neon Chest.
+
+[[File:Neon chest teleport.png|The teleport that takes you to the Neon Chest spawn area.|240px]]
+
+==Trivia==
+*The '''Neon Chest''' is unique in that it behaves much more like a regular mob than a treasure chest, as it will agro towards players.
+**The '''Ancient Wood Chest''' also behaves like this.
+**This is because when mobs (including chests) are not agro'd to a player, they will regenerate their health at immense speed.
+*The '''Neon Chest''' used to drop [[Purple Crafter’s Outfit]] at a 0.2% chance, but was removed at a later date.
+
+|-|Ancient Wood={{Mob infobox
+|name = Ancient Wood Chest
+|type = Advanced
+|found=
+[[Sector-235]]
+
+|image=AncientWoodenChest.png
+|drops=
+[[Stick]] [[File:Stick.png|20x20px]]
+
+|vel = 10,000 - 15,000
+|respawn time= 180s
+|hp= 5,000,000
+|exp = 5,000
+|description = TBA
+}}
+
+==Overview==
+The '''Ancient Wood Chest''' is a chest found exclusively in [[Sector-235]]. When broken it may drop [[Stick]] at a 0.001% chance. It will also reward the player with 10,000 to 15,000 vel and 5,000 experience.
+
+==Location==
+*[https://swordburst2.fandom.com/wiki/Map:Sector-235_(F12) Floor 12 Map] (x1 in total)
+Under the bridge (Before going to [[Domain of the Undoer]]) you can fall down from the far right of the bridge with leaves and look behind from the altar and find a secret door to a lab then go straight until you see the '''Ancient Wood Chest.'''
+
+[[File:Ezgif-3-dda90ec595.gif|350x350px|The way that takes you to the Ancient Wood Chest spawn area.]]
+
+==Trivia==
+*Despite being on a later floor and having more health than the '''Neon Chest''', the '''Ancient Wood Chest''' gives less than half the experience compared to the '''Neon Chest'''
+
+|-|Halloween={{Mob infobox
+|name = Halloween Chest
+|type = Event
+|found=
+[[Spooky Hollow (SB2 Event)|Spooky Hollow]]
+
+|image=HallowingC.png
+|drops=
+<s>[[Red Crafter's Outfit]]</s> [[File:Red Crafter's Outfit.png|20x20px]]
+
+|vel = 200 - 1,000
+|respawn time= 60s
+|hp= 1
+|exp = 150
+|description = TBA
+}}
+
+==Overview==
+The '''Halloween Chest''' is a chest found exclusively in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. When broken it will reward the player with 200 to 1,000 vel and 150 experience.
+
+==Trivia==
+*Unlike other chest variants, the '''Halloween Chest''' will despawn after roughly a minute.
+**Additionally, the '''Halloween Chest''' spawns 3 at a time.
+*It is unsure what tier this chest is.
+*The '''Halloween Chest''' used to drop [[Red Crafter's Outfit]] at a 0.05% chance, but was removed at a later date.
+
+|-|Candy={{Mob infobox
+|name = Candy Chest
+|type = Event
+|found=
+[[Spooky Hollow (SB2 Event)|Spooky Hollow]]
+
+|image=S.Chest.png
+|drops=
+*[[Upgrade Crystal]] [[File:Uncommon Upgrade Crystal.png|20x20px]] [[File:Rare Upgrade Crystal.png|20x20px]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+*[[Upgrade Protection Scroll]] [[File:Upgrade Protection Scroll.png|20x20px]]
+
+|vel = 1 - 10,000
+|respawn time= 90s
+|hp= 1
+|exp = 200
+|description = TBA
+}}
+
+==Overview==
+The '''Candy Chest''' is a chest found exclusively in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. When broken it may drop [[Upgrade Crystal#Uncommon|Uncommon Upgrade Crystal]] at a 6% chance, [[Upgrade Crystal#Rare|Rare Upgrade Crystal]] at a 3% chance, [[Upgrade Crystal#Legendary|Legendary Upgrade Crystal]] at a 0.25% chance and [[Upgrade Protection Scroll]] at a 3% chance. It will also reward the player with 1 to 10,000 vel and 200 experience.
+
+==Trivia==
+*The '''Candy Chest''' seems to be a tier 2 chest.
+
+|-|Reward=
+{{Mob infobox
+|name = Reward Chest
+|type = Between
+|found=
+[[The Between]]
+|image=
+<gallery>
+The Between Special Wave Chest.png | Special Wave
+The Between Wave -25 Chest.png | Wave #25
+The Between Wave -50 Chest.png | Wave #50
+The Between Wave -75 Chest.png | Wave #75
+The Between Final Wave Chest.png | Wave #100
+</gallery>
+|drops=
+Check [[The Between]] page for all the information.<br>
+{{TagsBox|item=Riftborn Scepter|image=Riftborn Scepter.png}}
+{{TagsBox|item=Infernal Glaive|image=Infernal Glaive.png}}
+{{TagsBox|item=Breachknife|image=Breachknife.png}}
+{{TagsBox|item=Abyssal Talon|image=Abyssal Talon.png}}
+{{TagsBox|item=Ashwail|image=Ashwail.png}}
+{{TagsBox|item=Soulharvest|image=Soulharvest.png}}
+{{TagsBox|item=Stormpiercer|image=Stormpiercer.png}}
+{{TagsBox|item=Vaelith’s Needle|image=Vaelith’s Needle.png}}
+{{TagsBox|item=Nightwatch Reaper|image=Nightwatch Reaper.png}}
+{{TagsBox|item=Lagspike|image=Lagspike.png}}
+{{TagsBox|item=Astral Breach|image=Astral Breach.png}}
+{{TagsBox|item=Verdict Brand|image=Verdict Brand.png}}
+{{TagsBox|item=Cinder Fang|image=Cinder Fang.png}}
+{{TagsBox|item=Cinderbrand|image=Cinderbrand.png}}
+{{TagsBox|item=Dead Signal|image=Dead Signal.png}}
+{{TagsBox|item=Depthpiercer|image=Depthpiercer.png}}
+{{TagsBox|item=Fracture Fang|image=Fracture Fang.png}}
+{{TagsBox|item=Funeral Crescent|image=Funeral Crescent.png}}
+{{TagsBox|item=Hollow Pyre|image=Hollow Pyre.png}}
+{{TagsBox|item=Onslaught Pike|image=Onslaught Pike.png}}
+{{TagsBox|item=Palebrand|image=Palebrand.png}}
+{{TagsBox|item=Riftcleaver|image=Riftcleaver.png}}
+{{TagsBox|item=Riftshard|image=Riftshard.png}}
+{{TagsBox|item=Tempest Crescent|image=Tempest Crescent.png}}
+{{TagsBox|item=Wispfang|image=Wispfang.png}}
+{{TagsBox|item=Whiteflame Lance|image=Whiteflame Lance.png}}
+{{TagsBox|item=Wi-Fi Cutter|image=Wi-Fi Cutter.png}}
+{{TagsBox|item=Deepwarden’s Hook|image=Deepwarden’s Hook.png}}
+{{TagsBox|item=Warden’s Spine|image=Warden’s Spine.png}}
+{{TagsBox|item=Bob’s Edge|image=Bob’s Edge.png}}
+{{TagsBox|item=Censure|image=Censure.png}}
+{{TagsBox|item=Sentinel's Bane|image=Sentinel's Bane.png}}
+{{TagsBox|item=Edict of Ruin|image=Edict of Ruin.png}}
+{{TagsBox|item=Judicator’s Flame|image=Judicator’s Flame.png}}
+{{TagsBox|item=Bob’s Wrath|image=Bob’s Wrath.png}}
+{{TagsBox|item=Riftborn Armor|image=Riftborn Armor.png}}
+{{TagsBox|item=Riftborn Robes|image=Riftborn Robes.png}}
+{{TagsBox|item=Warden Platemail|image=Warden Platemail.png}}
+{{TagsBox|item=Warden Vanguard|image=Warden Vanguard.png}}
+{{TagsBox|item=Nythrane Chainmail|image=Nythrane Chainmail.png}}
+{{TagsBox|item=Nythrane Robes|image=Nythrane Robes.png}}
+{{TagsBox|item=Arch Lightning|image=Arch Lightning.png}}
+{{TagsBox|item=Wind Blast|image=Wind Blast.png}}
+{{TagsBox|item=Summon Void|image=Summon Void.png}}
+{{TagsBox|item=Elite Shard|image=Elite Shard.png}}
+{{TagsBox|item=Rare Shard|image=Rare Shard.png}}
+{{TagsBox|item=Normal Shard|image=Normal Shard.png}}
+{{TagsBox|item=Obtainable Auras (Mobs / Quests)|image=Relentless Surge Aura.png}}
+{{TagsBox|item=Obtainable Auras (Mobs / Quests)|image=Molten Heart Aura.png}}
+{{TagsBox|item=Obtainable Auras (Mobs / Quests)|image=Null Shroud Aura.png}}
+{{TagsBox|item=Obtainable Auras (Mobs / Quests)|image=Chromatic Anomaly Aura.png}}
+{{TagsBox|item=Obtainable Auras (Mobs / Quests)|image=Wandering Radiance Aura.png}}
+{{TagsBox|item=Obtainable Auras (Mobs / Quests)|image=Stormheart Aura.png}}
+{{TagsBox|item=Obtainable Auras (Mobs / Quests)|image=Fractured Veil Aura.png}}
+{{TagsBox|item=Obtainable Auras (Mobs / Quests)|image=Redacted Presence Aura.png}}
+{{TagsBox|item=Catalyst Runes|image=Catalyst Runes.png}}
+|vel = 1 - 3
+|respawn time= After overcoming the wave.
+|hp= 1
+|exp = 0
+|description = 
+}}
+
+==Overview==
+The '''Reward Chest''' is a chest found exclusively in [[The Between]]. When broken it may drop a variety of items, each assigned to different Special Waves or Boss Waves. Depending on the difficulty, some items may have different drop rates or may only be available in certain difficulties. Check each item's page or the [[The Between]] page for more information.
+
+This can be summarized as follows:
+*'''Armor:''' Only available on Normal difficulty.
+*'''Skills/Shards:''' Each one is obtained from one of the three difficulties.
+*'''Auras:''' Only available from Special Waves on Elite difficulty (1% drop rate).
+*'''Weapons:''' Available on all difficulties with the same drop rates, except for Boss Chests (waves 25, 50, 75, and 100).
+*'''Catalyst Runes''': Only available at the end of the waves or every 25 waves in Elite difficulty.
+
+==Trivia==
+* This chest was added to the game on '''October 13th, 2026'''.
+* The chest is considered to have been opened by every player in the same server once someone has dealt damage to it, regardless whether they hit the chest or not.
+* The chest is briefly immune to damage when it initially spawns, indicated by two swords crossed out with an "X" at the end of its nametag.
+
+</tabber>
+
+==General Trivia==          
+*When the Chest update first released, only '''Wood''', '''Iron''' and '''Gold''' chests were added.
+**Upon the release of [[Hypersiddia]]'s dungeon, the '''Neon''' and '''Diamond''' chests were added.
+**In the second remaster of [[Hidden Wilds]], the '''Hidden Chest''' was added.
+**During The [[Spooky Hollow (SB2 Event)|2022 Halloween Event]], the '''Halloween''' and '''Candy''' chests were added.
+**Upon the release of [[Sector-235]], the '''Ancient Chest''' was added.
+**In a later update of [[Sector-235]], the '''Ancient Wood Chest''' was added.
+*Chests can be moved by mobs.
+
+[[Category:Virhst Woodlands]]
+[[Category:Redveil Grove]]
+[[Category:Avalanche Expanse]]
+[[Category:Desolate Dunes]]
+[[Category:Entoloma Gloomlands]]
+[[Category:Blooming Plateau]]
+[[Category:Hidden Wilds]]
+[[Category:Va' Rok]]
+[[Category:Chest]]
+[[Category:Transylvania]]
+[[Category:Hypersiddia]]
+[[Category:Sector-235]]
+[[Category:F1]]
+[[Category:F2]]
+[[Category:F3]]
+[[Category:F4]]
+[[Category:F5]]
+[[Category:F7]]
+[[Category:F8]]
+[[Category:F9]]
+[[Category:F10]]
+[[Category:F11]]
+[[Category:F12]]
+[[Category:Spooky Hollow]]

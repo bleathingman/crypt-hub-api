@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Geryon.png | Icon
+GeryonInGame.png | In-Game
+ScrappedGeryonDesign.png | Scrapped Design
+</gallery>
+|type = Accessory (Shield)
+|rarity = Legendary
+|level = 325
+|def = 44,250
+|obtain = [[Atheon]]
+|abilities = *+4% Stamina Regeneration
+*+6% Health Regeneration
+|desc=|description=.|cost=None}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 325 accessory, dropped by [[Atheon]] in [[Atheon's Realm]]. It has 44,250 defense and grants a +4% stamina regeneration buff and a +6% health regeneration buff.
+
+This is used in crafting [[Svalinn]]. {{ItemIcon|Svalinn}}
+
+The drop rate for this item is '''0.4% (1/250)'''.
+*Since it depends on 2 probabilities (the drop chance itself and the chance that the Corrupted Boss does not appear) and taking into account the pity, the drop rate for this item is '''0.239% (1/418)'''.
+==Trivia ==
+*Like some other drops from [[Atheon]], '''Geryon''''s name seems to originate from Old Mythology.
+**However [https://en.wikipedia.org/wiki/Geryon Geryon from Greek Mythology] seems to have no visual simularties to the item.
+*This accessory used to have a drop rate of '''0.25% (1/400)'''. This was buffed to the current 0.4% on '''April 12th, 2024'''.
+[[Category:Legendary]]
+[[Category:Level 325]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Accessory]]
+[[Category:Shields]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:Shield]]

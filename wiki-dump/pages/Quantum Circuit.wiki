@@ -1,0 +1,29 @@
+{{ItemID}}
+{{Item infobox|name=Quantum Circuit|image=<gallery>
+Quantum Circuit.png | Icon
+Quantum_circuit_front.png | In-game (Front)
+Quantum_circuit_side.png | In-game (Side)
+Quantum_circuit_back.png | In-game (Back)
+</gallery>|type=Armor|rarity=Legendary|level=140|def=Clean: 15,500
+Max: 21,700|obtain=[[Ra, the Enlightener]]}}
+
+== Overview ==
+'''{{PAGENAME}}''' is Legendary level 140 armor, dropped by [[Ra, the Enlightener]] in [[Hypersiddia]].  At base, it provides the player with 15,500 defense,  and when [[Upgrading|upgraded]] to +20, it provides the player with 21,700 defense. In addition, it grants the user +5% health and stamina regeneration.
+
+The drop rate for this item is 1%. (1/100)
+
+== Trivia ==
+
+* This armor was added to '''Ra, the Enlightener's''' drop pool on '''July 7th, 2025'''.
+* This armor was added to give more armor options for the advanced floors.
+* This armor's drop rate is the highest of any legendary armor in the game, tied with [[Sunscorched]].
+[[Category:Legendary]]
+[[Category:Armor]]
+[[Category:Drop item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 140]]
+[[Category:F11]]
+[[Category:Hypersiddia]]

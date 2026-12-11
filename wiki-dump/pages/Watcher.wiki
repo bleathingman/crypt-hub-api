@@ -1,0 +1,34 @@
+{{Mob_infobox
+|name = Watcher
+|image = <gallery>
+Watcher Now.png| New
+Watcher.png | Old
+</gallery>
+|type = Mob
+|found = 
+* [[Hypersiddia]]
+* [[Cybernetic Citadel]]
+* [[Sector 05]]
+|respawn time = 30s
+|hp = 125,000
+|exp = 550
+|vel = 75 - 300
+|drops = 
+*[[X Striker]] [[File:X Striker.png|20x20px]]
+*[[Guardian's Guard]] [[File:Guardian's Guard.png|20x20px]]
+*[[Blade of Glass]] [[File:Blade of Glass.png|20x20px]]
+*[[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=|dmg=~1850}}
+== Overview ==
+The '''Watcher''' is an enemy found in [[Hypersiddia]]. When defeated, it grants the player with 550 [[Experience]] and may drop [[Blade of Glass]], [[X Striker]], [[Guardian's Guard]] or [[Upgrade Crystal|Legendary Upgrade Crystal]].
+
+==Trivia==
+
+*The '''Watcher'''<nowiki/>'s idle animation loo<nowiki/>sely resembles that of the [[Animation Packs|Berserker Animation Pack]].
+* Aside from <nowiki/>singular mobs such as<nowiki/> minibosses, the '''Watcher''' is the scarcest mob in '''Hypersiddia''', appearing in small numbers in only two different areas.
+*For unknown reasons, the '''Watcher'''<nowiki/>'s neon blue colors have been changed multiple times. Firstly, to red. Then, just their swords were red and their bodies had the neon blue lights. Then, later, the changes were reverted entirely back to neon blue all over.
+[[Category:F11]]
+[[Category:Mobs]]
+[[Category:Hypersiddia]]
+[[Category:Cybernetic Citadel]]
+[[Category:Sector 05]]

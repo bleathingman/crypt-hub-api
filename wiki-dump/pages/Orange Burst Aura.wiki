@@ -1,0 +1,27 @@
+{{NoItem}}
+{{Item infobox
+|image = <gallery>
+Orange Burst Aura.png | Icon
+In-gameOrangeBurst.png | In-game Photo
+Orange Burst BA In-game GIF.gif | In-game GIF
+</gallery>
+|type = Accessory
+|obtain = [[Burst Store]]
+|cost = <div style="color:#AB8C42;">400 [[File:RobuxIcon.png|15px]]
+|rarity = Legendary
+|level=1}}
+
+==Overview==
+'''Orange Burst Aura''' is a <span style="color:#970DAA">Legendary</span> level 1 accessory, purchasable for 400R$ in the [[Burst Store]].
+
+==Trivia ==
+* This item is obtainable through trade or the Burst Store.
+*This accessory's name has no mention of it being a body aura rather than a regular weapon aura, potentially causing some confusion.
+* This item heavily resembles the False Super Saiyan's aura in Dragonball Z.
+*This body aura's rarity was changed from <span style="color:#117CAE">Rare</span> to <span style="color:#970DAA">Legendary</span> during '''August 14th, 2024'''.
+[[Category:Accessory]]
+[[Category:Rare]]
+[[Category:Burst Store]]
+[[Category:Robux]]
+[[Category:Level 1]]
+[[Category:Aura]]

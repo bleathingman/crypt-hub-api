@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Unobtainable|desc=This item item is no longer obtainable, it's only available through trading of this item or the [[Gift of Eternal Fire]].}}
+{{Item infobox
+|image = <gallery>
+Infernarch.png | Icon
+JOSH.png | In-game
+</gallery>
+|type = Limited Spear
+|obtain = [[Gift System|Gift of Eternal Fire]]
+|level = 325
+|rarity = Legendary
+|crit = 21%
+|dmg = 32,400
+|description =
+|cost = None
+|abilities = *+25% Health Regeneration
+*+25% Stamina Regeneration
+}}
+
+== Overview ==
+'''Infernarch''' is a <span style="color:#970DAA">Legendary</span> level 325 Spear that is obtained from the [[Gift System|Gift of Eternal Fire]] during the 2023 Winter Event. It has a 21% critical chance and deals 32,400 damage. This item is not upgradable. In addition it provides the user a +25% health and stamina regeneration buff.
+
+== Trivia ==
+[[Category:Spear]]
+[[Category:Level 325]]
+[[Category:Event Item]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Legendary]]

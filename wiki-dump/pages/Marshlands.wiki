@@ -1,0 +1,77 @@
+{{Location_infobox|name = {{PAGENAME}}
+|image = Marshlands.png
+|floor = [[Sector-235|F12]]
+|type = Inhabited
+|level = 200 - 275
+|theme = F12
+|inhabitants = 
+* [[Failed Experiment]]
+* [[Orange Failed Experiment]]
+* [[Blue Failed Experiment]]
+* [[Bat]]
+* [[File:MinibossIcon.png|20px]] [[Radioactive Experiment]]
+}}
+==Overview==
+The '''{{PAGENAME}}''' is an area in [[Sector-235]].
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #a65e1f" | Enemy
+! style="text-align:center; background-color: #a65e1f" | Respawn Time
+! style="text-align:center; background-color: #a65e1f" | Health
+! style="text-align:center; background-color: #a65e1f" | Exp
+! style="text-align:center; background-color: #a65e1f" | Damage
+! class="unsortable" style="text-align:center; background-color: #a65e1f" | Vel
+! class="unsortable" style="text-align:center; background-color: #a65e1f" | Drops
+|-
+|[[Failed Experiment]]
+|30s
+|100,000
+|500
+|3,500
+|250-500
+|{{ItemIcon|Photon Spear}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Blue Failed Experiment]]
+|30s
+|100,000
+|600
+|4,000
+|300-600
+|{{ItemIcon|Bluesteel Edge}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Orange Failed Experiment]]
+|30s
+|125,000
+|600
+|3,500
+|250-500
+|{{ItemIcon|Photon Claymore}}{{ItemIcon|Renatus}}{{ItemIcon|Photon Spear}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Bat]]
+|30s
+|840,000
+|1,800
+|7,500
+|1,500-2,000
+|{{ItemIcon|Rejuvenator}}{{ItemIcon|Sokashi}}{{ItemIcon|Felthorn}}{{ItemIcon|Fusion Spear}}{{ItemIcon|Solem Mantle}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Radioactive Experiment]]'''
+|90s
+|7,000,000 
+|25,000
+|21,313
+|5,500-6,750
+|{{ItemIcon|Starcutter}}{{ItemIcon|Xilphas}}{{ItemIcon|Darken Scholar}}{{ItemIcon|Experimental Sovereign}}{{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Experimental Ore}}
+|}
+
+==Trivia==
+
+[[Category:Locations]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Level 200]]
+[[Category:Level 220]]
+[[Category:Level 230]]
+[[Category:Level 250]]
+[[Category:Level 275]]

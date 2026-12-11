@@ -1,0 +1,67 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Frozen Euphoria.png | Icon
+frozenephoria.jpg | In-game 
+Frozen Euphoria in-game.jpg | In-game(old)
+1723370348074.png | In-game (Broken)
+Frozen Euphoria icon oldest.png | Icon (Oldest)
+Frozen Euphoria oldest.png | In-game (Oldest)
+Frozen Euphoria Aura.gif | Aura Effects (Oldest)
+</gallery>
+| type = Blizzard Curse <small>(Scythe)</small>
+| level = 50
+| rarity = Tribute
+| crit = 20%
+| dmg = Clean: 1,000
+Max: 2,000
+| obtain = [[Avalanche Expanse]]
+| abilities =
+*+15% Stamina Regeneration
+*+15% Health Regeneration
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a level 50 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Scythe (Greatsword), dropped from all mobs/chests in [[Avalanche Expanse]]. It has a 20% critical chance and deals 1,000 damage. When [[Upgrading|upgraded]] to +20, it does deals damage. In addition, it grants the user a +15% stamina regeneration buff and a +15% health regeneration buff.
+
+The drop rate for this item is:
+*'''0.004% (1/25,000)''' from [[Avalanche Expanse|normal mobs]] or [[Chests]]. [[File:C.png|20x20px]] [[File:Silver Chest.png|20x20px]]
+*'''0.004% (1/25,000)''' from [[Alpha Icewhal]]. [[File:MinibossIcon.png|20x20px]]
+*'''0.005% (1/20,000)''' from [[Candle Boi]].
+*'''0.01% (1/10,000)''' from [[Qerach the Forgotten Golem]]. [[File:MinibossIcon.png|20x20px]]
+
+==Trivia ==
+*The design of this weapon was created by [https://www.cgtrader.com/designers/pardus3d pardus3d] and later modified and added to the game.
+*<b>{{PAGENAME}}</b> has the lowest drop chance of any tribute in the game excluding [[Ryu]] and [[Stick]].
+**This is no longer the case since the tribute drop rates were adjusted on '''April 12th, 2024'''.
+*<b>{{PAGENAME}}</b> comes from 2 contributor weapons, both owned by Azaerreia and Vienyx [[Azavee]] that were combined to make this tribute.
+*This is the second tribute that comes from 2 separate weapons, but the first to come from two separate contributors. 
+**The first being [[Demon's Darkness]], which is based off of [[Anti-Conflict]] and [[Demon's Nightmare]].
+*The oldest version of this weapon had a big snowflake show up in the curve of the scythe in its swing trail. It also had a base aura effect and hit swing effects.
+**The current version (as of '''May 31st, 2025''') of this weapon has a spinning crystal at the edge of the hilt that emits a faint blue light. <small>(See crystal for details)</small>
+***The spinning crystal was absent upon release of the current revision. It also lacked an icon, similar to [[Rupture]] and [[Liberator's Vengeance]], but was since fixed on '''December 6th, 2023'''.
+
+==Gallery==
+<div class="mw-collapsible mw-collapsed" style="border: 1px solid #ccc; padding: 30px; margin-bottom: 20px; background-color: #242327; clear: both;">
+<div class="mw-collapsible-toggle">[Click to Expand/Collapse]</div> <div class="mw-collapsible-content">
+<br><br>
+<gallery widths="200px" bordercolor="#FFFFFF" bordersize="none" position="center" spacing="small" hideaddbutton="true" navigation="true">
+Frozen_Front.png | In-game (Front)(Old)
+Frozen_back.png | In-game (Back)(Old)
+</gallery><br></div></div>
+
+{{OriginalExternalCredits|creator=[https://www.cgtrader.com/designers/pardus3d pardus3d (#1)] & [https://en.wikipedia.org/wiki/Netmarble Netmarble (#2)]|source=[https://www.cgtrader.com/3d-models/military/melee/ice-scythe Original Design (#1)] & [https://solo-leveling-arise.fandom.com/wiki/Shadow_Scythe Original Design (#2)]|desc=The design of this weapon has been modified, but it still retains the features of the original design.<br>In this case, the sheet was taken from the game Solo Leveling:ARISE, more specifically from the weapon Shadow Scythe.|img=[[File:Original design 3.png|150x150px|right]]<br>[[File:Original design 29.png|150x150px|right]]}}
+
+[[Category:Level 50]]
+[[Category:Tributes]]
+[[Category:F3]]
+[[Category:Avalanche Expanse]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]
+[[Category:Scythe]]
+[[Category:2HSword]]

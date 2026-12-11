@@ -1,0 +1,30 @@
+{{NoItem}}{{Unobtainable|desc=This item item is no longer obtainable, it's only available through trading of this item or crafting [[The Final Gift]].}}
+{{Item infobox
+|name = {{PAGENAME}}
+|type = Accessory
+|obtain = [[Gift System|The Final Gift]]
+|rarity = Legendary
+|level = 1
+|image = <gallery>
+Final Spectrum Aura.png | Icon
+Final spectrum aura Screenshot.png | In-game
+Final Spectrum In-game GIF.gif | In-game GIF
+</gallery>
+}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 1 accessory obtained from [[Gift System|The Final Gift]].
+
+This aura was added due to the delay of [[Gift System|The Final Gift]].
+<br style="clear:both;" />
+
+== Trivia ==
+*Due to a bug, this aura was not obtainable from [[Gift System|The Final Gift]] until it was fixed on April 24th, 2024.
+**Because of this, many players did not receive '''{{PAGENAME}}''' from the gift and were only able to get it through a refund process held in the Discord servers.
+
+[[Category:Accessory]]
+[[Category:Legendary]]
+[[Category:Level 1]]
+[[Category:Aura]]
+[[Category:Event]]
+[[Category:Frosty Fields]]

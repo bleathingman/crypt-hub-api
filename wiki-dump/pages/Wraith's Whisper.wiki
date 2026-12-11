@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Wraith's Whisper.png | Icon
+Wraith's Whisper in game.png | In-game
+</gallery>
+|type= Fate/stay Night (Limited Longsword)
+|rarity=Legendary
+|level=350
+|dmg=Clean: 20,245
+Max: 40,490 |crit=18%|abilities=*+18% Health Regeneration
+*+18% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 65,000,000
+|obtain=*[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 350 longsword, purchasable for 65,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]]. It has a 18% critical chance and deals 20,245 damage. When [[Upgrading|upgraded]] to +20, it deals 40,490 damage. In addition, it grants the user a +18% health regeneration buff and a +18% stamina regeneration buff.
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on the '''August 3rd, 2024'''.
+
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/Type-Moon Type-Moon]|source=[https://en.wikipedia.org/wiki/Fate/stay_night Original Design]|desc= This weapon is based on EMIYA's (Archer) weapon. For the anime series and other productions, various studios like A-1 Pictures and CloverWorks have participated, although they are not directly involved in the game is responsible for the visual adaptation in the anime, while the concept and design of the weapon come from the original work.|img=[[File:10 and 11 Weapon based on.webp|240x200px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 350]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

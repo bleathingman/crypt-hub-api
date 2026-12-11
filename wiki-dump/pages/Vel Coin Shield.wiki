@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Vel Coin Shield.png | Icon
+Vel Coin Shield In-game.png | In-game
+</gallery>
+|type = Accessory (Shield)
+|rarity = Rare
+|level = 50
+|def = 1,100
+|obtain = 
+*[[Quests]]
+*[[Gift System|Gift of Riches]]
+|abilities= +4% Stamina Regeneration
+|desc=}}
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 50 accessory that is obtained from the [[Gift System|Gift of Riches]] during the 2023 Winter Event or [[Quests]]. It has 1,100 defense and grants a +4% Stamina Regeneration buff.
+
+== Trivia ==
+*
+
+[[Category:Shields]]
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Level 50]]
+[[Category:Rare]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Shield]]
+[[Category:Items]]
+[[Category:Quest Item]]

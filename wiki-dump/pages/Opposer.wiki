@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Opposer.png | Icon
+Opposer ingame.png | In-game
+</gallery>|type=Greatsword|rarity=Burst|level=350|dmg=Clean: 20,245
+Max: 50,612|crit=32%|abilities=+30% Health Regeneration
++30% Stamina Regeneration|cost=Untradable|obtain=[[Crystal Forge]]|description=}}
+==Overview==
+'''Opposer''' is a <span style="color:#340001">Burst</span> level 350 '''Greatsword''', crafted in the [[Crystal Forge]]. It has an 32% Crit chance and deals a base damage of 20,245. When upgraded to +25, it deals 50,612. In addition, it grants the user an +30% health regeneration buff and a +30% stamina regeneration buff..
+
+To craft, it requires 12 Million [[Vel]] as well as the following non-upgraded items:  
+*Three [[Upgrade Crystal|Burst Upgrade Crystals]]. {{ItemIcon|Burst Upgrade Crystal}}
+*One [[Undying Flame Essence]]. {{ItemIcon|Undying Flame Essence}}
+*One [[Starcutter]]. {{ItemIcon|Starcutter}}
+*One [[Reconciler]]. {{ItemIcon|Reconciler}}
+*One [[Exodus]]. {{ItemIcon|Exodus}}
+
+==Trivia==
+*This '''WAS''' the longest obtainable greatsword in the game.
+**Additionally, due to the way it is swung, it has the most range out of any sword in the game when used with the [[Animation Packs|Berserker Animation Pack]]. This is because, although [[Onslaught]] is slightly longer, '''Opposer''' is held at the bottom of its hilt and swung at a full arm's length with the '''berserker animations''', giving it slightly more reach.
+*Interestingly, [[Omen]], '''Opposer''', [[Onslaught]], [[Ordinance]] and [[Odyssey]] all share a similar symbol on their design.
+
+
+* On '''October 8th, 2024''', this became the 2nd longest obtainable greatsword in the game, 1st being [[Yato's Calamity (Helmfirth)|Yato's Calamity]].
+* '''May 16th, 2025 - Opposer's''' critical chance was buffed from '''18%''' -> '''32%'''. 
+
+[[Category:Greatsword]]
+[[Category:Burst]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Crystal Forge]]
+[[Category:Item]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Level 350]]
+[[Category:Untradable]]
+[[Category:2HSword]]

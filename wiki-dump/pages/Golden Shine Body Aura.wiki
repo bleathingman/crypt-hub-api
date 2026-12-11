@@ -1,0 +1,31 @@
+{{NoItem}}
+{{Unobtainable|desc=This item item is no longer obtainable, it's only available through trading of this item or the [[Gift of Shine]] <small>(20%)</small>.}}
+{{Item infobox
+|type = Body Aura
+|obtain = [[Gift System|Gift of Shine]]
+|cost = None
+|rarity = Legendary
+|level = 1
+|image = <gallery>
+Golden Shine Body Aura Fan Art.png | Icon
+Golden Shine Body Aura.jpg | In-game Photo
+Golden Shine BA In-game.gif | In-game GIF
+</gallery>
+|description=}}
+
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 1 accessory that is obtained from the [[Gift System|Gift of Shine]] during the 2023 Winter Event.
+
+The drop rate for this item is '''20%''' when opening the Gift.
+<br style="clear:both;" />
+
+==Trivia==
+*For some reason, this body aura used to have the same icon as [[Scarlet Death Body Aura]] before being replaced with the proper one.
+
+[[Category:Items]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Accessory]]
+[[Category:Legendary]]
+[[Category:Level 1]]
+[[Category:Aura]]

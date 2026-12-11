@@ -1,0 +1,25 @@
+{{Ability_infobox
+|image=<gallery>
+DownwardSmashIcon.png | Icon 
+Downward Smash Updated.gif | In use
+</gallery>
+|type=Offensive
+|obtain=Level 21
+|damage=275%
+|cost=35%
+|description=Shake the earth with a powerful two-handed smash!
+|cooldown=2s}}
+
+==Overview==
+'''Downward Smash''' is a 2-Handed [[Skills|sword skill]] obtained by reaching Level 21.
+
+When used, it does 275% of your equipped weapon's base damage.
+
+==Trivia==
+
+*This skill is the weakest in the game, however, it's easy to attack during its animation, so it's possible to offset the weaker damage.
+**Its low damage multiplier is likely because 2H swords are best suited for PvE rather than PvP, where skills are most useful.
+
+[[Category:Skills]]
+[[Category:Greatsword]]
+[[Category:Level 21]]

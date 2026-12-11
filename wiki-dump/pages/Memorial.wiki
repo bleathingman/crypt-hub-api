@@ -1,0 +1,52 @@
+{{Location_infobox|name = {{PAGENAME}}
+|image = Memorial.PNG
+|floor = [[Hypersiddia|F11]]
+|type = Inhabited
+|level = 110 - 155
+|theme = F11
+|inhabitants = 
+* [[Reaper]]
+* [[Elite Reaper]]
+}}
+== Overview ==
+The '''{{PAGENAME}}''' is an area in [[Hypersiddia]], found next to the spawn portal.
+
+==Trivia==
+*This area contains the contributor sword of [https://www.roblox.com/users/1801714748 BGMMaster] & the contributor hammer [https://www.roblox.com/users/101291900 sulierbean3] embedded in the stones.
+**This area's crystals and stone formations are a reference to their '''ROBL''<nowiki/>''OX game '''''<nowiki/>'Crystal Collection''<nowiki/>'
+***Each crystal represents a person. The green crystal represents BGMMaste'''''<nowiki/>'''''r, the w''<nowiki/>''hite and black crys<nowiki/>tal represents AtomicStriker, the red and black crystal represents ashahepic, and the purple and black crystal represents theflamingdragon99
+****There used to be a rusty crystal to represent EMERALDboy8000ET prior to'''''<nowiki/>''''' his dep''<nowiki/>''arture from Crystal<nowiki/> Collection.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #0482a9" | Enemy
+! style="text-align:center; background-color: #0482a9" | Respawn Time
+! style="text-align:center; background-color: #0482a9" | Health
+! style="text-align:center; background-color: #0482a9" | Exp
+! style="text-align:center; background-color: #0482a9" | Damage
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Vel
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Drops
+|-
+|[[Reaper]]
+|30s
+|70,000
+|450
+|1,225
+|75 - 200
+| {{ItemIcon|Z Striker}} {{ItemIcon|Doomslayer}} {{ItemIcon|Solar Beam}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Elite Reaper]]
+|30s
+|140,000
+|575
+|2,250
+|100 - 475
+| {{ItemIcon|Zaber Blade}} {{ItemIcon|Hyperslicer}} {{ItemIcon|Legendary Upgrade Crystal}}
+|}
+
+[[Category:Locations]]
+[[Category:Hypersiddia]]
+[[Category:F11]]
+[[Category:Level 110]]
+[[Category:Level 120]]
+[[Category:Level 155]]

@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Undead Ranger.png | Icon
+UndeadRangerFront.png | In-game (Front)
+UndeadRangerBack.png | In-game (Back)
+</gallery>
+|type = Armor
+|obtain = <s>[[Cursed Skeleton]]</s>
+|level = 180
+|rarity = Rare
+|def = Clean: 23,380
+Max: 32,732
+|description =
+|abilities=+11% Health Regeneration}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 180 armor, dropped by [[Cursed Skeleton|Cursed Skeletons]] in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. At base, it has a defense of 23,380. When [[Upgrading|upgraded]] to +15, it provides the player 32,732 defense. In addition, it grants the user an +11% health regeneration buff.
+
+The drop rate for this item is 1.5%.
+
+== Trivia ==
+
+* This is the third best armor for health regeneration in the game, only surpassed by [[Red Crafter's Outfit]] and [[Negative Suit]].
+**'''Undead Ranger''', however, has slightly more defense than '''Red Crafter's Outft''', making it a bit more viable on normal floors.
+*Due to its name, '''Undead Ranger''' can be confused for an actual mob.
+** This is not helped by the three enemies in the game that have names beginning with 'Undead'
+
+[[Category:Rare]]
+[[Category:Armor]]
+[[Category:Spooky Hollow]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Level 180]]

@@ -1,0 +1,27 @@
+{{Mob infobox
+|found = *[[Desolate Dunes]]
+*[[Sajun's Palace]]
+*[[Centaurian Province]]
+*<s>[[Catacombs (Powers Event)]]</s>
+|respawn time = 30s
+|exp = 205
+|vel = 150 - 175
+|drops = [[Sandgem Blade]] [[File:Sandgem Blade.png|20x20px]]
+|hp = 10,000
+|dmg = 300
+|image = <gallery>
+Patrolman.png | Original
+BluePatrolMan.png | Catacombs
+</gallery>
+|description = The lowest rank of the patrolmen that guard the castle within the Desolate Dunes. They are humanoid and composed of pieces of green and white metal held together through an unknown force.
+|name=|type=Mob}}
+
+== Overview ==
+The '''Green Patrolman''' is a mob located in the [[Desolate Dunes]]. It has a 2% chance to drop [[Sandgem Blade]].
+==Trivia==
+*Inside the [[Catacombs (Powers Event)]] , the lighting of the map makes the '''Green Patrolman''' appear turquoise.
+[[Category:F5]]
+[[Category:Dungeon]]
+[[Category:Mobs]]
+[[Category:Desolate Dunes]]
+[[Category:Event Catacombs]]

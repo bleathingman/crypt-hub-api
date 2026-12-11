@@ -1,0 +1,34 @@
+{{unavailable|type=Mini-boss}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = Ghost of the Present.png
+|found = *[[Frosty Fields 2024]]
+*[[Frosty Fields|Frosty Fields 2023]]
+*[[Old Helmfirth]]
+|respawn time = 45s
+|hp = 350 Hits
+|exp = 445
+|dmg=8%
+|vel = 5,000-7,500
+|drops = 
+*[[Memories From The Present]] [[File:Memories From The Present.png|20x20px]]
+*[[SkullCleaver]] [[File:SkullCleaver.png|20x20px]]
+*[[Azure Fang]] [[File:Azure Fang.png|20x20px]]
+*[[Azure Chillbreaker]] [[File:Azure Chillbreaker.png|20x20px]]
+|type=Event Mini-boss
+|description=
+}}
+
+==Overview ==
+'''{{PAGENAME}}''' is a mini-boss in [[Frosty Fields 2024|Frosty Fields]], found in [[Old Helmfirth]]. When defeated, it grants the player with 445 [[Experience]] and 5,000-7,500 [[Vel]]. They havea 0.25% chance to drop [[Azure Fang]], [[Azure Chillbreaker]] a 0.1% chance to drop [[Memories From The Present]] or [[SkullCleaver]].
+
+.
+==Trivia==
+
+[[Category:Event Mini-Boss]]
+[[Category:Event]]
+[[Category:Mini-Boss]]
+[[Category:Frosty Fields]]
+[[Category:Mobs]]
+[[Category:Event Mob]]
+[[Category:Mob]]

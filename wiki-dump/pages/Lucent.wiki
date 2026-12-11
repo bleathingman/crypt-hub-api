@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Lucent.png | Icon
+Lucent in-game.png | In-game
+</gallery>
+|type = Limited Spear
+|obtain = [[Krampus]]
+|level = 100
+|rarity = Legendary
+|crit = 21%
+|dmg = 2,602
+|description =
+|cost=None
+|abilities=*+15% Health Regeneration
+*+15% Stamina Regeneration
+}}
+
+== Overview ==
+'''Lucent''' is a level 100 Spear <span style="color:#970DAA">Legendary</span> dropped by [[Krampus]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has a 21% critical chance and deals 2,602 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +15% stamina and health regeneration buff.
+
+The drop rate for this item was 0.4%.
+
+== Trivia ==
+
+
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Spear]]
+[[Category:Level 100]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Boss Drop]]
+[[Category:Mini-Boss Drop]]
+[[Category:Frosty Fields]]
+[[Category:Event Mini-Boss Drop]]

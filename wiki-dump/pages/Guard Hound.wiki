@@ -1,0 +1,33 @@
+{{Mob infobox
+| found = *[[Transylvania]]
+*[[Upper Transylvania]]
+*[[Central Transylvania]]
+*[[Mad Man's Manor]]
+| drops =
+*[[Broken Greatsword]] [[File:Broken Greatsword.png|20x20px]]
+* [[Vorpal Blade]] [[File:Vorpal Blade.png|20x20px]]
+* [[Lightbringer]] [[File:Lightbringer.png|20x20px]]
+| hp =82,500 
+| image = GuardHound.png
+| respawn time =30s
+| vel =0 - 15
+| exp = 248
+| description = A bloodthirsty canine with dark fur and blood red highlights, seeking protection for its owner, [[Grim the Overseer]].
+|dmg=900|type=Mob}}
+
+==Overview==
+The <b>{{PAGENAME}}</b> is a mob found in [[Transylvania]].  
+
+It has a 1% chance to drop [[Lightbringer]] or the [[Vorpal Blade]], and a 2% chance to drop the Broken Greatsword 
+
+==Trivia ==
+*The '''Guard Hound''' looks similar to the [[Dire Wolf]] from [[Virhst Woodlands]].
+[[Category:Mobs]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Upper Transylvania]]
+[[Category:Central Transylvania]]
+[[Category:Mad Man's Manor]]
+[[Category:Wolf]]
+[[Category:Event Mob]]
+[[Category:Mob]]

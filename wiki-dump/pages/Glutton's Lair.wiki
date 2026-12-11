@@ -1,0 +1,182 @@
+{{RotatingFloors|floor=12.5|type=floor}}
+{{Location infobox
+|image = <gallery>
+Floor 13 New Map 1.png | Preview 1
+Floor 13 New Map 2.jpeg | Preview 2
+</gallery>
+|floor = 12.5 (Mini Floor)
+|level = 325+
+|theme = F12U
+|type = Inhabited
+|inhabitants = 
+*[[Cheese-Dip Slime]]
+*[[Burger Mimic]]
+*[[Jelly Slime]]
+*[[Rapapouillie]]
+*[[File:MinibossIcon.png|20px]] [[The Waiter]]
+*[[File:MinibossIcon.png|20px]] [[Meatball Abomination]]
+*[[File:BossIcon.png|20px]] [[Ramseis, Chef of Souls]]
+<center>Removed</center>
+*<s>[[File:MinibossIcon.png|20px]] [[King of Rats]]</s>
+|description=A profound and peculiar mansion. Who knows what kind of evil lurks within its dreadful chambers.|name=Glutton's Lair}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a rotating mini-floor <small>(neither [[Sector-235|floor 12]] nor [[Floor 13]])</small> of Swordburst 2. It came after, and replaced [[Eternal Garden]] as Floor 12.5. It appears to be a giant restaurant with food-like mobs, along with a piano classic piece of Dinner with Luigi as its OST background floor music. 
+
+At the spawn there are 2 ways to go: 
+
+* Turn left and it will lead down the cold storage basement, where [[Ramseis, Chef of Souls]] is at. Before you get to the jump down to '''Ramseis, Chef of Souls''' the 1st freezer on the right side will have a secret door with a '''red light''' to get to [[Meatball Abomination]]. 
+* Turn right and it will lead up to the Dining area of the restaurant upstairs. You'll run across stairs and then the rafters to get to [[The Waiter]].
+
+The floor itself is a dungeon, so it doesn't have a tower labyrinth nowhere like [[Hypersiddia]] and below, and the way to the boss, '''Ramseis, Chef of Souls''', is really short.
+
+Access to this floor is granted to players upon defeating [[Atheon]] in [[Atheon's Realm]].
+
+'''{{PAGENAME}}''' is the 12.5th floor of <i>Swordburst 2</i>. It is an inhabited floor, consisting of 2 [[Locations|sub-areas]]: 
+
+*[[The Meatball's Feast]]
+*'''Glutton's Lair'''
+
+'''Clarification and disambiguation:''' After the release of the first mini floor 12.25 - Eternal Garden, this floor is now called 12.5 to not get both floors confused (This is only in the Wiki to concisely separate the content; in the game, these two floors are correctly called F12.5, mini-floor, or rotating floor).
+
+==Interactive Map==
+<interactive-map name="Glutton's Lair (F12.5)" />
+
+==Rotation Data==
+{| class="article-table" border="1" style="background-color:#202020; color:white; width: 100%"
+! Predecessor
+! Floor Release
+! Floor Removal
+! Total Days
+! Successor
+|-
+| [[Eternal Garden]]
+| August 4th, 2024
+| January 6th, 2025
+| 156 Days
+| [[Eternal Garden]]
+|-
+|[[Eternal Garden]]
+|June 13th, 2025
+|September 4th, 2025
+| 83 Days
+|[[Eternal Garden]]
+|-
+|[[Eternal Garden]]
+|January 27th, 2026
+|April 5th, 2026
+| 68 Days
+|[[Eternal Garden]]
+|-
+|[[Eternal Garden]]
+|June 9th, 2026
+|September 22nd, 2026
+| 106 Days
+|[[Eternal Garden]]
+|}
+
+==Drops==
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #1e0e0b" | Enemy
+! style="text-align:center; background-color: #1e0e0b" | Respawn Time
+! style="text-align:center; background-color: #1e0e0b" | Health
+! style="text-align:center; background-color: #1e0e0b" | Exp
+! style="text-align:center; background-color: #1e0e0b" | Damage
+! class="unsortable" style="text-align:center; background-color: #1e0e0b" | Vel
+! class="unsortable" style="text-align:center; background-color: #1e0e0b" | Drops
+|-
+|[[Cheese-Dip Slime]]
+|30s
+|750,000
+|6,000
+|30,000
+|5,000-7,000
+|{{ItemIcon|Cereal Killer}}{{ItemIcon|Meal Cutter}}{{ItemIcon|Chef's Tool}}{{ItemIcon|Rare Upgrade Crystal}}
+|-
+|[[Burger Mimic]]
+|30s
+|850,000
+|8,000
+|60,000
+|6,500-8,000
+|{{ItemIcon|Server's Revenger}}{{ItemIcon|Cuisine Slicer}}{{ItemIcon|Hell's Server}}{{ItemIcon|Rare Upgrade Crystal}}
+|-
+|[[Jelly Slime]]
+|30s
+|1,000,000
+|6,000
+|37,000
+|5,000-7,000
+|{{ItemIcon|Silent Service}}{{ItemIcon|The Cutter}}{{ItemIcon|The Pastry Punisher}}{{ItemIcon|Rare Upgrade Crystal}}
+|-
+|[[Rapapouillie]]
+|30s
+|1,000,000
+|8,000
+|55,000
+|6,500-8,000
+|{{ItemIcon|Endless Whisker}}{{ItemIcon|Butcher's Bane}}{{ItemIcon|Impaler}}{{ItemIcon|Delicacy Crafter}}{{ItemIcon|Gourmet Guard}}{{ItemIcon|Rare Upgrade Crystal}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #1e0e0b" | Enemy
+! style="text-align:center; background-color: #1e0e0b" | Respawn Time
+! style="text-align:center; background-color: #1e0e0b" | Health
+! style="text-align:center; background-color: #1e0e0b" | Exp
+! style="text-align:center; background-color: #1e0e0b" | Damage
+! class="unsortable" style="text-align:center; background-color: #1e0e0b" | Vel
+! class="unsortable" style="text-align:center; background-color: #1e0e0b" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] '''[[The Waiter]]'''
+|45s
+|50,000,000
+|35,000
+|135,000
+|20,000-30,000
+|{{ItemIcon|Ham}}{{ItemIcon|Butcher's Glory}}{{ItemIcon|The Kitchen Cavalry}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[File:MinibossIcon.png|20px]] [[Meatball Abomination|'''Meatball Abomination''']]
+|45s
+|52,500,000
+|35,000
+|180,000
+|25,000-40,000
+|{{ItemIcon|Meatball Slammer}}{{ItemIcon|Nephelom Plate}}{{ItemIcon|Rare Upgrade Crystal}}
+|-
+|[[File:BossIcon.png|20px]] '''[[Ramseis, Chef of Souls]]'''
+|60s
+|80,000,000
+|80,000
+|250,000
+|40,000-80,000
+|{{ItemIcon|Light Flaming Piercer}}{{ItemIcon|Desenorator}}{{ItemIcon|Chef's Embrace}}{{ItemIcon|Legendary Upgrade Crystal}}
+|}
+
+===Mob Removed===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #1e0e0b" | Enemy
+! style="text-align:center; background-color: #1e0e0b" | Respawn Time
+! style="text-align:center; background-color: #1e0e0b" | Health
+! style="text-align:center; background-color: #1e0e0b" | Exp
+! style="text-align:center; background-color: #1e0e0b" | Damage
+! class="unsortable" style="text-align:center; background-color: #1e0e0b" | Vel
+! class="unsortable" style="text-align:center; background-color: #1e0e0b" | Drops
+|-
+|<s>[[File:MinibossIcon.png|20px]] '''[[King of Rats]]'''</s>
+|Every time the player collects 5 cheeses
+|650 hits
+|2,000
+|5,000
+|3,000-5,000
+|{{ItemIcon|Gift of Rats}}
+|}
+
+[[Category:Locations]]
+[[Category:Floors]]
+[[Category:F12.5]]
+[[Category:Information]]
+[[Category:Glutton's Lair]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]

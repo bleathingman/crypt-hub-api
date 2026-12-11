@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item infobox
+|image = <gallery>
+Declaration.png | Icon
+DeclarationG.png | In-game
+</gallery>
+|type = Limited Longsword
+|obtain = [[Mega Present]]
+|level = 24
+|rarity = Rare
+|crit = 12%
+|dmg = Clean/Max: 2024
+|description = A shiny longsword with a sky blue edge and white blade. It has the year 2024 imprinted above the hilt.
+|cost=Tradeable
+|abilities=N/A
+}}
+==Overview==
+'''Declaration''' is a level 24 <span style="color:#117CAE">Rare</span> Longsword dropped by [[Mega Present]] in [[Arcadia|Festive Arcadia]] during the 2023 Winter Event. It has a 12% critical chance and deals 2024 damage. This weapon can not be upgraded to do more damage.
+
+The drop rate for this item was 7.5%
+<br style="clear:both;" />
+
+==Trivia==
+*This sword's model is based on [[Resolution]].
+** No one knows who made the model for [[Resolution]], not even the players who have the sword.
+*This used to be upgradeable before it was changed a day later after it's release. 
+**This also means the sword retains it's upgrades after the update took place.
+*It was made untradable during '''January 6th, 2024'''.
+*Declaration was made tradeable again on '''October 9th, 2026'''.
+
+[[Category:Event Item]]
+[[Category:Drop Item]]
+[[Category:Rare]]
+[[Category:Level 24]]
+[[Category:1HSword]]
+[[Category:Longsword]]
+[[Category:Untradable]]
+[[Category:Weapons]]

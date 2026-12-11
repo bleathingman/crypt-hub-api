@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Memories From The Past.png | Icon
+Memories From The Past In-game.jpg | In-game
+</gallery>
+|type = Limited Greatsword
+|obtain = [[Ghost of the Past]]
+|level = 200
+|rarity = Legendary
+|crit = 18%
+|dmg = 7,620
+|description =
+|cost=None
+|abilities=*+6% Health Regeneration
+*+1% Stamina Regeneration
+}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 200 Greatsword dropped by [[Ghost of the Past]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has an 18% critical chance and deals 7,620 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +1% stamina and +6% health regeneration buff.
+
+The drop rate for this item was 0.1%.
+
+
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Mini-Boss Drop]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Level 200]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Unobtainable]]

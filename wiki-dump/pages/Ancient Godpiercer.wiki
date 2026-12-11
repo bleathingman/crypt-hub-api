@@ -1,0 +1,44 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox|
+name={{PAGENAME}}|
+type=Limited FL Limited Greatsword <small>(Battle Axe / Greatsword)</small>|
+rarity=Tribute|
+level=450
+|dmg=100,000|
+crit=40%|
+obtain=[[Eternal Domain Dungeon]]
+|abilities=*+50% Stamina Regeneration
+*+50% Health Regeneration
+|image=<gallery>
+Ancient Godpiercer.png | Icon
+Screenshot 2025-09-05 151048.png | In-game
+Ezgif.com-video-to-gif-converter (48).gif | Effect
+AGP upclose effects.gif | Upclose
+AGP500pity.png | Pity 
+</gallery>
+|cost=}}
+== Overview ==
+'''{{PAGENAME}}''' is a level 450 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] greatsword dropped by dropped by completing the [[Eternal Domain Dungeon]] during the 2025 Swordburst 2 x Fabled Legacy collaboration. It has a 40% critical chance and deals 100,000 damage. It can not be [[Upgrading|upgraded]]. In addition, it grants the user a +50% Stamina Regeneration and a +50% Health Regeneration buff.
+
+The drop rate for this item is '''0.004% (1/25,000)''',                                                                                                                                                                                                                                                                              However you can get this weapon after 500 dungeon completions through the pity system 
+
+== Trivia ==
+* This is a premium cosmetic from [https://fabled-legacy-roblox.fandom.com/wiki/Cosmetics#Premium_Cosmetics Fabled Legacy].
+* This weapon was added to the game on '''September 4th, 2025'''.
+* This weapon has a built-in aura. <small>(See effect for details)</small>
+* On '''October 25th, 2025''', this weapon was nerfed from scaling +241 damage per player level <small>(108,450 when at level 450, the max at the time)</small>, to a flat 100,000. The level also increased from 415 -> 450.
+** Ancient Godpiercer was made tradeable on '''January 27th, 2026.'''
+
+[[Category:Items]]
+[[Category:Tribute]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Level 415]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Dungeon Drop]]

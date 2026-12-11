@@ -1,0 +1,45 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.25|type=item}}
+{{Item_infobox
+|name=Verun
+|type=Greatsword <small>(Axe)</small>
+|rarity=Rare
+|level=350
+|dmg=Clean: 11,915 
+Maxed: 19,064
+|crit=18%
+|obtain=[[Eternal Blossom Knight]]
+|image=<gallery>
+Verun.png | Icon
+Verun In-game.png | In-game
+Firstpass verun.png | Render
+</gallery>
+|abilities=
+*+16% health regeneration
+*+16% stamina regeneration
+}}
+
+==Overview==
+'''Verun''' is a <span style="color:#117CAE">Rare</span> level 350 Greatsword (Axe) dropped by [[Eternal Blossom Knight]] in [[Eternal Garden]]. It has a 18% critical chance and does 11,915  damage. When upgraded to +15, it does 19,064 damage. In addition, it grants the user a +16% health regeneration and stamina regeneration buffs.
+
+The drop rate for this item is 1%.
+<br style="clear:both;" />
+
+==Trivia==
+*The creator of '''{{PAGENAME}}''' is [https://www.roblox.com/users/224623638/profile?friendshipSourceType=PlayerSearch MidnightFlameXX]
+
+[[Category:Items]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Greatsword]]
+[[Category:Axe]]
+[[Category:2HSword]]
+[[Category:Eternal Garden]]
+[[Category:Level 350]]
+[[Category:Rare]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:F12.25]]

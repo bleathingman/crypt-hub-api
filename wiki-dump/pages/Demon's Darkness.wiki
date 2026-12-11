@@ -1,0 +1,50 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Demon'sDarkness.png | Icon
+Demon'sDarknessInGame.png | In-game
+</gallery>
+| type = Sulier's [[Tributes|Tribute]]
+<small>(Hammer/Greatsword)</small>
+| level = 225
+| rarity = Tribute
+| crit = 54%
+| dmg = Clean: 5,250
+Max: 10,500
+| obtain = [[Transylvania]]
+| abilities =
++5% Health Regeneration
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a level 225 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] hammer, dropped from all mobs/chests in [[Transylvania]]. It has a 54% critical chance and does 5,250 damage. When [[Upgrading|upgraded]] to +20, it does 10,500 damage. In addition, it grants the user a +5% health regeneration buff.
+
+The drop rate for this item is:
+*0.0025% (1/40,000) from [[Transylvania|normal mobs]]. [[File:Winged minion.png|20x20px]]
+*0.006% (1/16,666) from [[Chests|Iron Chests]]. [[File:Silver Chest.png|20x20px]]
+*0.008% (1/12,500) from [[Chests|Gold Chests]]. [[File:Golden Chest.png|20x20px]]
+*0.005% (1/20,000) from [[Baal, The Tormentor]]. [[File:MinibossIcon.png|20x20px]]
+
+==Trivia==
+
+* This weapon was tied with [[Plasma Fang]] for the highest crit chance of any weapon, until the introduction of [[Sector-235|Floor 12]], the Discs dethrone them, as they have 75% crit chance.
+*This is the first [[:Category:Hammer|Hammer]] type weapon that is also a [[Tributes|Tribute]].
+*This is the 2nd highest level and most powerful hammer, the highest being [[Demon's Light]].
+*Despite being labeled a Hammer, it is technically a Hammer/Axe Hybrid.
+*This sword had a previous name of "Demon's Shadow"
+
+[[Category:Greatsword]]
+[[Category:Level 225]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Tributes]]
+[[Category:Hammer]]
+[[Category:Weapons]]
+[[Category:Tribute]]
+[[Category:2HSword]]
+[[Category:Items]]

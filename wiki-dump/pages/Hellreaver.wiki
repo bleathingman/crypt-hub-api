@@ -1,0 +1,51 @@
+{{ItemID}}
+{{Item infobox
+|type = Greatsword
+|image = <gallery>
+Hellreaver.png | Icon
+hellreaverNewerIGuess.png | In-game
+</gallery>
+|dmg = Clean: 1,086
+Max: 2,172
+|crit = 18%
+|abilities =
+* +7% Health Regeneration
+* -5% Stamina Regeneration
+|rarity = Legendary
+|level = 85
+|obtain = [[Mortis the Flaming Sear]]
+|description = A uniquely designed formation of metallic glass, infused with burning lava to increase damage.
+}}
+
+== Overview ==
+'''Hellreaver''' is a <span style="color:#970DAA">Legendary</span> level 85 greatsword, dropped from [[Mortis the Flaming Sear]] in [[Va' Rok]]. It has an 18% critical chance and deals 1,086 damage. When [[Upgrading|upgraded]] to +20, it does 2,172 damage; in addition, it also grants the user an 7% health regeneration buff but inflicts a -5% stamina regeneration debuff.<br>'''{{PAGENAME}}''' is an [[OML]] along with only '''six''' other weapons.
+
+The drop rate for this item is 0.25%.
+
+== Trivia ==
+
+* This sword's name is often shortened to just 'Hell'.
+* '''Hellreaver''' shares its name with <nowiki>''Hellreaver''</nowiki> from World of Warcraft. Its blade has a similar shape to it, though with different proportions.
+*'''Hellreaver''' has one of the widest hitboxes of any weapon in the game; around three or four studs wide.
+*'''Hellreaver''' is widely sought after because of its transparent blade and large hitbox.
+** Its transparent blade is quite similar to [[Rigormortis]] and [[Lycophyte Claymore]] (albeit bright red rather than green)
+
+* Before '''Floor 9'''<nowiki/>'s nerf, '''Hellreaver''' had a 15% health regeneration bonus and -5% stamina regeneration debuff.
+*This weapon is<nowiki/> often used in PVP battles because of its very large hitbox, similarly to [[Faithkeeper]].
+
+* 
+
+[[Category:Drop Item]]
+[[Category:F9]]
+[[Category:Greatsword]]
+[[Category:Legendary]]
+[[Category:Level 85]]
+[[Category:Regeneration]]
+[[Category:Va' Rok]]
+[[Category:Weapons]]
+[[Category:2HSword]]
+[[Category:Boss Drop]]
+[[Category:Health]]
+[[Category:Debuff]]
+[[Category:Stamina]]
+[[Category:Items]]

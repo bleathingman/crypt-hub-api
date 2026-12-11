@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Rosa Expanse.png | Icon
+RosaExpanseOld.png | Icon (Original)
+Rosa Expanse ingame.png | In-game
+OldRosaExpanseIng.png | In-game (Original)
+</gallery>
+|rarity = Legendary
+|level = 75
+|dmg = Clean: 902
+Max: 1,804
+|crit = 11%
+|type = Rapier
+|obtain = [[Formaug the Jungle Giant]]
+|description =
+|cost=None|abilities=*+3% Health Regeneration
+*+4% Stamina Regeneration|name=Rosa Expanse}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">legendary</span> level 75 rapier, dropped by [[Formaug the Jungle Giant]] in the [[Blooming Plateau]]. It has an 11% critical chance and deals 902 damage. When [[Upgrading|upgraded]] to +20, it does 1,804 damage. In addition, it grants the user a +3% health regeneration buff and a +4% stamina regeneration buff.
+
+The drop rate for this item is 0.25% 
+
+==Trivia==
+*This sword was added August 15th, 2023
+*'''Rosa Expanse''' gets its name from the large rose at the base of its blade.
+
+[[Category:Level 75]]
+[[Category:Legendary]]
+[[Category:Rapier]]
+[[Category:Drop Item]]
+[[Category:F8]]
+[[Category:Blooming Plateau]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Weapons]]
+[[Category:Boss Drop]]
+[[Category:Items]]

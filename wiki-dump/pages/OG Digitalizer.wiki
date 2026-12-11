@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable|desc=This item item is no longer obtainable, it's only available through trading of this item or the [[Gift of OG]] <small>(20%)</small>.}}
+{{Item infobox
+|image = <gallery>
+OG Digitalizer.png | Icon
+OGDigitalizerNew.png | In-game
+</gallery>
+|type = Limited Battle Axe <small>(Greatsword)</small>
+|obtain = [[Gift System|Gift of OG]]
+|level = 130
+|rarity = Legendary
+|crit = 18%
+|dmg = 7,324
+|description = 
+|cost=None
+|abilities=*+4% Stamina Regeneration
+*+9% Health Regeneration}}
+
+==Overview==
+'''OG Digitalizer''' is a <span style="color:#970DAA">Legendary</span> level 130 Battle Axe that is obtained from the [[Gift System|Gift of OG]] during the 2023 Winter Event. It has an 18% critical chance and deals 7,324 damage. This item is not upgradable. In addition it provides the user a +9% health and +4% stamina regeneration buff.
+
+The drop rate for this item is '''20%''' when opening the Gift.
+
+==Trivia==
+
+[[Category:Axe]]
+[[Category:Legendary]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Level 130]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Level 130]]

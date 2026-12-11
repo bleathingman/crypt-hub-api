@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Sabaku.png | Icon
+SabakuF5.PNG | ln-game
+</gallery>
+|type = Katana
+|obtain = [[Sand Scorpion]]
+|level = 46
+|rarity = Uncommon
+|crit = 15%
+|dmg = Clean: 362
+Max: 506
+|description=A katana seemingly made out of sandstone with various shades of brown sandy stone.}}
+
+== Overview ==
+'''Sabaku''' is an <span style="color:#2BAA44">Uncommon</span> level 46 katana, dropped by [[Sand Scorpion|Sand Scorpions]] in [[Desolate Dunes]]. It has a 15% critical chance and deals 362 damage. When [[Upgrading|upgraded]] to +10, it does 506 damage.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+* Sabaku (砂漠) means "desert" in Japanese.
+* '''Sabaku''' appears to be a remodeled [[Hornit]].
+[[Category:Desolate Dunes]]
+[[Category:Drop Item]]
+[[Category:F5]]
+[[Category:Katana]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:Level 46]]
+[[Category:Items]]

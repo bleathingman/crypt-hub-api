@@ -1,0 +1,27 @@
+{{NoItem}}{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+|type = Skin
+|obtain = [https://swordburst2.fandom.com/wiki/Spooky_Hollow_Shop#2024 Hollow Shopkeeper]
+|rarity = Uncommon
+|level = 
+|cost =[[File:ShopVelIcon.png|20px]] 25,000,000
+|image = <gallery>
+Magic Flare Aura.png | Icon
+Magic Flare Aura in game.png | In-game
+MagicFlareGif.gif | In-game (gif)
+</gallery>
+}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#2BAA44">Uncommon</span> level 0 aura, purchasable for 25,000,000 Vel from the [https://swordburst2.fandom.com/wiki/Spooky_Hollow_Shop#2024 Hollow Shopkeeper].
+
+== Trivia ==
+*
+
+[[Category:Accessory]]
+[[Category:Uncommon]]
+[[Category:Level 0]]
+[[Category:Aura]]
+[[Category:Event]]
+[[Category:Spooky Hollow]]

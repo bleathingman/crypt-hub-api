@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Obsidian.png | Icon
+obsidian_rapier_in_game.png |In-game
+</gallery>
+|obtain = *[[Leafray]]  <small>(formerly)</small>
+*[[Intermediate Shop]]
+|level = 21
+|rarity = Common
+|type = Rapier
+|crit = 11%
+|dmg = Clean: 76
+Max: 106
+|description = A jagged rapier that appears to be made of volcanic rock. It has different shades of purple throughout the sword.
+|cost=[[File:ShopVelIcon.png|20px]] 2,250}}
+
+== Overview ==
+'''Obsidian''' is a <span style="color:#AEAEAE">Common</span> level 21 rapier, purchasable for 2,250 Vel from the [[Intermediate Shop]] in [[Arcadia]]. It has an 11% critical chance and does 76 damage. When [[Upgrading|upgraded]] to +10, it does 106 damage.
+
+The drop rate for this item was 4%.
+
+== Trivia ==
+* This item was previously purchasable from the [[Intermediate Shop]] in [[Arcadia]].
+** It also shares its stats with the Lvl 21 shop weapons.
+**This was changed again in '''Version 175''', to be purchasable in '''Intermediate Shop''' in '''Arcadia.'''
+* This sword closely resembles [[Eclipse]] but without interesting effects.
+* This sword has a sheen much like real-life obsidian.
+*This weapon's model, if viewed from the point, is actually hexagonal.
+
+[[Category:Rapier]]
+[[Category:Common]]
+[[Category:Weapons]]
+[[Category:Level 21]]
+[[Category:Drop Item]]
+[[Category:F2]]
+[[Category:Redveil Grove]]
+[[Category:Shop Item]]
+[[Category:Intermediate Shop]]
+[[Category:F1]]
+[[Category:Arcadia]]

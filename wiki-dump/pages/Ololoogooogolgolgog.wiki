@@ -1,0 +1,25 @@
+{{Unavailable|type=NPC}}
+{{Location infobox
+|floor = *[[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow 2024]]
+*[[Spooky Hollow (SB2 Event)|Spooky Hollow 2022]]
+|description = A wise shadowy figure in simple garb, and a hand for a head.
+|image = <gallery>
+oog dark.png
+</gallery>
+|type = Forge
+|theme = HalloweenEvents
+}}
+==Overview==
+'''Ololoogooogolgolgog''' was a shadowy humanoid with a hand for a head. They could be found behind the '''Crystal Forge''' in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. When talked to, he would tell the player ''"I am a great storyteller and a guide for you"''. "Oog" had several different dialogue paths, some were stories and some were informative. One of which told of a ''"harmonious realm no person has reached"'' in which ''"two beings of universal power lived through that land".'' Another dialogue path cryptically explained  how to use the '''Crystal Forge''' in '''Spooky Hollow''', though Oog called it ''"the great beacon of souls"''.
+==Trivia==
+
+*'''Oog''' was added to the game in '''Version 173''', along with the addition of all 3 crafting stations to '''Spooky Hollow'''.
+*This was the only humanoid NPC that was not human, as evidenced by the hand head.
+*For ease of pronunciation, read their name as 'ol ol loo gooo gol gol gog.'
+*This NPC was most likely a reference to the [https://metalgear.fandom.com/wiki/Dwarf_Gekko Dwarf Gekko] from the '''''Metal Gear''''' series.
+*Even before Atheon was added to the game, this NPC mentioned it by name during dialogue options.[https://metalgear.fandom.com/wiki/Dwarf_Gekko] 
+[[Category:Spooky Hollow]]
+[[Category:Event]]
+[[Category:NPC]]
+[[Category:Unavailable]]
+[[Category:Event NPC]]

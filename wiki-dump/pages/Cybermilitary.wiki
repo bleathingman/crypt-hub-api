@@ -1,0 +1,29 @@
+{{ItemID}}
+{{Item_infobox
+|name = Cybermilitary
+|image = 
+<gallery>
+Cybermilitary.png | Icon
+Screenshot 136.png | In-game (Front)
+Cybermilitary Armor Back.png | In-game (Back)
+</gallery>
+|type = Armor
+|rarity = Uncommon
+|level = 110
+|def = Clean: 8,554
+Max: 11,975
+|obtain = [[Soul Eater]]}}
+
+==Overview==
+'''Cybermilitary''' is an <span style="color:#2BAA44">Uncommon</span> level 110 armor, dropped by [[Soul Eater|Soul Eaters]] in [[Hypersiddia]]. At base, it has a defense of 8,554. When [[Upgrading|upgraded]] to +10, it provides the player 11,975 defense.
+
+The drop rate for this item is 2%.
+
+==Trivia==
+*This armour, accompanied by either [[Hellreaver]] or [[Doomslayer]], is often used to mimic the '''DOOM Slayer''' from the '''DooM''' video games.
+[[Category:Uncommon]]
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Hypersiddia]]
+[[Category:F11]]
+[[Category:Level 105]]

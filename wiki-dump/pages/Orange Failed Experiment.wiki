@@ -1,0 +1,28 @@
+{{Mob_infobox
+|name = {{PAGENAME}}
+|image = O Experiment.png
+|type = Mob
+|found = 
+* [[Sector-235]]
+* [[Marshlands]]
+|respawn time = 30s
+|hp = 125,000
+|dmg = 3,500
+|exp = 600
+|vel = 250-500
+|drops = 
+* [[Photon Claymore]] [[File:Photon Claymore.png|20x20px]]
+*[[Renatus]] [[File:Renatus.png|20x20px]]
+* [[Photon Spear]] [[File:Photon Spear.png|20x20px]]
+* [[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is an enemy found in [[Sector-235]]. When defeated, it grants the player with 600 [[Experience]] and drops [[Photon Spear]], [[Photon Claymore]], Renatus or [[Legendary Upgrade Crystal]].
+
+==Trivia==
+
+[[Category:F12]]
+[[Category:Sector-235]]
+[[Category:Mobs]]
+[[Category:Mob]]

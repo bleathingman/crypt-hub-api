@@ -1,0 +1,75 @@
+{{unavailable|type=location|desc=The [[w:c:Roblox:Roblox Heroes (2018)|Roblox Heroes event]] is over.}}
+
+{{Location infobox
+|floor = Was accessible in [[Arcadia]]
+|level = 1+
+|type = Event
+|theme = FE1
+|inhabitants =
+* [[Goblin Bandit]]
+* [[Goblin Thief]]
+* [[File:BossIcon.png|20px]] [[Orc]]
+|image = <gallery>
+RobloxScreenShot20180605 203223761 (2).png | Preview 1
+Destroyed Arcadia.png | Preview 2
+</gallery>
+}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> was a location that was part of the Roblox Heroes event. It is a version of [[Arcadia]] with broken-down buildings inhabited by various hostile mobs.
+
+<h2>Trivia</h2>
+* Unlike other mobs, the mobs in [[Destroyed Arcadia]] and the [[Goblin Hideout]] take a certain number of hits to kill instead of a certain amount of damage, making the event easier for new players.
+**This feature was also later used in the [[Snowflake Gorge (SB2 Event)|Snowflake Gorge]], [[Egg Realm (SB2 Event)|Egg Realm]], and [[Spooky Hollow (SB2 Event)|Spooky Hollow]] events.
+
+==Drops==
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #5a3a39" | Enemy
+! style="text-align:center; background-color: #5a3a39" | Respawn Time
+! style="text-align:center; background-color: #5a3a39" | Health
+! style="text-align:center; background-color: #5a3a39" | Exp
+! style="text-align:center; background-color: #5a3a39" | Damage
+! class="unsortable" style="text-align:center; background-color: #5a3a39" | Vel
+! class="unsortable" style="text-align:center; background-color: #5a3a39" | Drops
+|-
+|[[Goblin Bandit]]
+|30s
+|12 Hits
+|7
+|8%
+|5-21
+| -
+|-
+|[[Goblin Thief]]
+|30s
+|20 Hits
+|10
+|10%
+|15-35
+| -
+|}
+
+===Boss===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #5a3a39" | Enemy
+! style="text-align:center; background-color: #5a3a39" | Respawn Time
+! style="text-align:center; background-color: #5a3a39" | Health
+! style="text-align:center; background-color: #5a3a39" | Exp
+! style="text-align:center; background-color: #5a3a39" | Damage
+! class="unsortable" style="text-align:center; background-color: #5a3a39" | Vel
+! class="unsortable" style="text-align:center; background-color: #5a3a39" | Drops
+|-
+|[[File:BossIcon.png|20px]] [[Orc|'''Orc''']]
+|60s
+|140 Hits
+|55
+|10%
+|50-136
+| [[File:Galactic Helm.png|20x20px|link=https://www.roblox.com/catalog/1829328892]]
+|}
+[[Category:Event]]
+[[Category:Locations]]
+[[Category:Destroyed Arcadia]]
+[[Category:NPC]]
+[[Category:Mini-Floor]]

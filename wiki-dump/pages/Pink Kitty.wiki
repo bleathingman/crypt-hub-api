@@ -1,0 +1,20 @@
+{{NoItem}}
+{{Item infobox|name=Pink Kitty|type=Companion|rarity=Tribute|abilities=*+20% Jumpboost
+*+10% Speed
+|Cost=Untradeable
+|obtain=[https://www.roblox.com/users/24059009/profile nam1chu]
+|image = <gallery>
+Pink Kitty.png | Icon
+Pink Cat do something .gif | Equip On Player
+Pink Kitty closed up.gif | Closed-up
+</gallery>}}
+==Overview==
+'''{{PAGENAME}}''' is a {{Tribute}} level 0 companion, obtained by joining [https://www.roblox.com/users/24059009/profile nam1chu] on september 18 2026. In addition, it grants the user a 20% buff to Jumpboost, a 10% buff to Speed. 
+'''''This pet was created as a gift for Namichu's Birthday'''''
+
+<br style="clear:both;" />
+
+==Trivia== 
+* This companion was added on September 18th, 2026
+* This pet is untradeable.
+[[Category:Tributes]]

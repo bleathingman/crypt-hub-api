@@ -1,0 +1,116 @@
+{{ItemID}}
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Resolution.png | Icon
+ResolutionFront.png | In-Game (Front)
+ResolutionBack.png | In-Game (Back)
+</gallery>
+| type = Limited Longsword
+| level = 23
+| rarity = Rare
+| crit = 12%
+| dmg = Clean: 85
+Max: 2,023
+| obtain = Unobtainable
+| abilities =
+| description = A shining longsword with a gold edge and black blade. It has the year 2023 imprinted above the hilt.}}
+==Overview==
+<b>{{PAGENAME}}</b> is a level 23 <span style="color:#117CAE">Rare</span> Longsword. It has a 12% critical chance and does 85 damage. When upgraded to +15, it does 2,023 damage.
+
+This item is not obtained through normal means.
+
+== Owners ==
+Total Supply: '''66'''
+{| class="sortable mw-collapsible mw-collapsed fandom-table"
+|+Normal Players
+| 5knun2rs: 2
+|-
+| Aitrynx: 1
+|-
+| blazed_skull: 2
+|-
+| ElimineSL: 2
+|-
+| flametail_knight: 2
+|-
+| Jxsarko: 1
+|-
+| Livvyy52: 2
+|-
+| NickB926: 2
+|-
+| Pyrixl: 2
+|-
+| qwiblahh: 2
+|-
+| ruinyoheart: 2
+|-
+| Sadis11: 2
+|-
+| Shani776: 2
+|-
+| Shikkei: 2
+|-
+| Shukktsu: 2
+|-
+| susp6nse: 3
+|-
+| vForsakenWraith: 2
+|-
+| witchbIadde: 2
+|-
+| XxIts_SouIsxX: 2
+|-
+| zcyyan: 1
+|-
+|unveiledgun: 3
+|-
+|camoflagedev: 2
+|-
+|Moongel_sky: 1
+|-
+|Mittskies: 1
+|}
+
+== Special Copies ==
+{| class="sortable mw-collapsible mw-collapsed fandom-table"
+|+ Contributors/Devs
+| Axioql: 3
+|-
+| BGMDev: 2
+|-
+| Bondrewd_theNovel: 2
+|-
+| D0nutCrazy: 2
+|-
+| Jeloflyy: 2
+|-
+| lonewolfclasher: 2
+|-
+| NanoAB: 2
+|-
+| Sulierbean3: 1
+|-
+| theflamingdragon99: 3
+|-
+| Vienyx: 2
+|}
+
+==Trivia==
+*This is a scrapped weapon made for a cancelled New Year's event for 2023, hence the gold and black colors along with the year 2023 written on the blade.
+**The name comes from the annual tradition of making a "New Year's resolution".
+*No one knows who made this sword's model, not even the players who have the sword.
+*This is one of the only upgradable items that has the same stats clean or max.
+*[https://www.roblox.com/users/309775741/profile YatoFett] gave away 1 of this weapon on '''December 23rd, 2023'''.
+**Another one was given on '''January 1st, 2024'''.
+**Resolution was made tradeable on '''January 27th, 2026.'''
+
+[[Category:Rare]]
+[[Category:Weapons]]
+[[Category:Level 23]]
+[[Category:Longsword]]
+[[Category:Unobtainable]]
+[[Category:1HSword]]
+[[Category:Event Item]]

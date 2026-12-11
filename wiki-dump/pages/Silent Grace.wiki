@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name=Silent Grace
+|type=Limited NA Katana <small></small>
+|rarity=Tribute
+|level=405
+|dmg=Clean: 32,000
+Maxed: 64,000
+|crit=25%
+|obtain=[[Helmfirth Exclusive Shop]]
+|abilities=+50% Stamina Regeneration
++50% Health Regeneration
+|image=<gallery>
+Silent Grace.png | Icon
+Silent GraceING.png | In-game
+</gallery>
+|cost=[[File:ShopVelIcon.png|20px]] 200,000,000}}
+== Overview ==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 405 Katana, purchasable for 200,000,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a 25% critical chance and does 32,000 damage. When [[Upgrading|upgraded]] to +20, it does 64,000 damage. In addition, it grants the user a +50% health regeneration buff and +50% stamina regeneration buff.
+
+== Trivia ==
+* This weapon was added to the [[Helmfirth Exclusive Shop]] on '''July 7th, 2025.'''
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Katana]]
+[[Category:Level 400]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

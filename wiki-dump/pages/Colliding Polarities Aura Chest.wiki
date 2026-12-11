@@ -1,0 +1,61 @@
+[[File:Colliding Polarities Chest.png|center|thumb]]
+==Aura List==
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title =Sparkling Woes 
+| icon = Sparkling Woes1.png
+| image1 = Sparkling Woes ING.png
+| image2 = Sparkling Woes.gif
+}}
+|-
+{{Aura Gallery
+| title = Collapsing Eclipse
+| icon = Collapsing Eclipse.png
+| image1 = Colliding Eclipse ING.png
+| image2 = Colliding Eclipse.gif
+}}
+|-
+{{Aura Gallery
+| title = Contrast Current
+| icon = Contrast Current1.png
+| image1 = Contrast Current ING.png
+| image2 = Contrast Current.gif
+}}
+|-
+{{Aura Gallery
+| title = Duality Flutter
+| icon = Duality Flutter1.png
+| image1 = Duality Flutter ING.png
+| image2 = Duality Flutter.gif
+}}
+|-
+{{Aura Gallery
+| title = White Flame
+| icon = White Flame1.png
+| image1 = White Flame ING.png
+| image2 = White Flame GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Dark Flare
+| icon = Dark Flare1.png
+| image1 = Dark Flare ING1.png
+| image2 = Dark Flare GIF.gif
+}}
+|}
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

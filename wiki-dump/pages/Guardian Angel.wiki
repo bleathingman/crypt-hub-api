@@ -1,0 +1,21 @@
+{{ItemID}}
+{{Item infobox|name={{PAGENAME}}|type=Accessory (Shield)|rarity=Tribute|level=80|def=6,000|abilities= *+30% Health Regeneration
+*+15% Stamina Regeneration|obtain=[[Formaug the Jungle Giant]]
+|image = <gallery>
+Guardian Angel.png | Icon
+Guardian AngelING.png | In-game
+</gallery>}}
+==Overview==
+'''{{PAGENAME}}''' is a {{Tribute}} level 80 accessory, dropped by [[Formaug the Jungle Giant]] in [[Blooming Plateau]]. It gives 6000 defense and grants a +15% Stamina Regeneration buff and +30% Health Regeneration buff.
+
+The drop rate for this item is '''0.04% (1/2,500)'''.
+
+
+[[Category:Tributes]]
+[[Category:Accessory]]
+[[Category:Level 80]]
+[[Category:Tribute]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]

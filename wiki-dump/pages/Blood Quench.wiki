@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+| name = {{PAGENAME}}
+| image = <gallery>
+Blood Quench.png | Icon
+Blood Quench in-game.png | In-game
+</gallery>
+| type = Katana
+| level = 200
+| rarity = Legendary
+| crit = 15%
+| dmg = Clean: 7,324
+Max: 7,324
+| obtain = [[Count Dracula, Vlad Tepes]]
+| abilities =
+* 5% Health Regeneration
+* 5% Stamina Regeneration
+| description =}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 200 Katana, dropped by [[Count Dracula, Vlad Tepes]] in [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow]]. It has a 15% critical chance and does 7,324 damage. When [[Upgrading|upgraded]] to +20, it does 7,324 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a 5% health and stamina regeneration buff.
+
+The drop rate for this item was 0.25%.
+
+== Trivia ==
+*This weapon is very powerful compared to the other level 200 [https://swordburst2.fandom.com/wiki/Item_Database#Katanas_ katanas], which deal only 3,662 base damage.
+
+[[Category:Legendary]]
+[[Category:Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Katana]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Spooky Hollow]]
+[[Category:Health]]
+[[Category:Level 200]]
+[[Category:Event Boss Drop]]
+[[Category:Items]]

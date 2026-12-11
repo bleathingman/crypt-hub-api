@@ -1,0 +1,44 @@
+{{RotatingFloors|floor=12.25|type=boss}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = <gallery> 
+Azeis, Spirit of the Blossom.png |Current Model
+Azeis Model Front.png | Full Model
+Azeis, Spirit of the Blossom B.png| Render (Face 1)
+Azeis Render Front.png | Render (Front)
+Azeis Render Back.png | Render (Back)
+Azeis, Spirit of the Blossom A.png | Render (Face 2)
+Azeis, Spirit of the Blossom C.png| Render (Face 3)
+</gallery>
+|found = [[Eternal Garden]]
+|respawn time = 1m
+|hp = 80,000,000
+|exp = 80,000
+|vel = 40,000-80,000
+|dmg = 250,000
+|drops = 
+*[[Sakura's Demise]] [[File:Sakura's Demise.png|20x20px]]
+*[[Lord's Warcry]] [[File:Lord's Warcry.png|20x20px]]
+*[[Sakura's Embrace]] [[File:Sakura's Embrace.png|20x20px]]
+*[[Sakura Paradise]] [[File:Sakura Paradise.png|20x20px]]
+*[[Spirit Blossom]] [[File:Spirit Blossom.png|20x20px]]
+*[[Abyss Sentinel]] [[File:Abyss Sentinel.png|20x20px]]
+
+|type=Boss
+|description=A giant, cloaked humanoid who wields two glowing, fuchsia swords and is one with the blossoming sakura of its habitation.
+}}
+
+==Overview==
+'''{{PAGENAME}}''' is the main boss found in the mini-floor [[Eternal Garden]]. When defeated, it grants the player with 80,000 [[Experience]] and 40,000-80,000 [[Vel]]. They have a '''0.125% (1/800)''' chance to drop [[Sakura's Demise]], [[Sakura's Embrace]] or [[Lord's Warcry]], a '''0.083% (1/1,204)''' chance to drop [[Sakura Paradise]], and a '''0.004% (1/25,000)''' chance to drop [[Spirit Blossom]] or [[Abyss Sentinel]].
+==Trivia==
+
+*Despite having only 15 million less hp than [[Atheon]], it only drops 80,000 xp.
+**This boss alongside [[Ramseis, Chef of Souls|Ramseis, Chef of Souls,]] also has the strongest attack dama<nowiki/>ge out of any mob in the entire game currently (as of '''April 13th, 2025''').
+
+[[Category:Mobs]]
+[[Category:Eternal Garden]]
+[[Category:Mob]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:F12.25]]
+[[Category:Boss]]

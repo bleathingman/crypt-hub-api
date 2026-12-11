@@ -1,0 +1,34 @@
+{{Contributor item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Infinity Wave.png | Icon
+Infinity Wave Compare.PNG | Model
+</gallery>
+|cost=Untradable
+|type=Contributor Blade <small>(Katana)</small>
+|rarity=Tribute
+|level=1
+|dmg=70,000
+|crit=100%
+|abilities=+35% Health and Stamina Regeneration}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a tribute level 1 Katana, This weapon can not be dropped as it is a [[Contributors Weapons|Contributors Weapon]] made for, under the pseudonym, "Tita." It has a 100% critical chance and does 70,000 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +35% health and stamina regeneration buff.
+
+This weapon was created for "Tita's" contributions to Swordburst 2 game.
+
+==Trivia==
+* The regeneration stats has been altered by request of Tita, while also decreasing its critical chance to 100%.
+* The model mainly consist of a blue-lavender-white <b>Terminus</b>, with additional models added onto the sword (notably [[Plutonic Visage|Pluntonic Visage's]] and [[Oblivion|Oblivion's]] blade.
+** Unlike many contributor blades, {{PAGENAME}} contains multiple smaller meshes rather than larger, unified parts.
+* This weapon holds the most insane stats for any item, guaranteeing a critical hit for every move but having the lowest stamina regeneration to date.
+** A single [[Skills|Leaping Slash]] would deal 462,000 damage.
+* The key concept is visualized to resemble the three Omni-s (Latin for "all"). This model is to resemble <u>Omnipresence</u> due to its pure-ranged format.
+[[Category:Katana]]
+[[Category:Contibutor]]
+[[Category:Tributes]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Stamina]]

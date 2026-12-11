@@ -1,0 +1,37 @@
+{{Contributor item}}
+{{Item_infobox
+|name={{PAGENAME}}
+|level=1
+|dmg=N/A
+|crit=N/A
+|type = Exclusive Rapier <small>(Rapier)</small>
+|rarity = Tribute
+|obtain=LeBondreud
+| image = <gallery>
+Abaddon.png | Icon
+Abaddon_InGame.png | In-game
+</gallery>
+|abilities=
+N/A|cost=None}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 1 Rapier. This weapon can not be dropped as it is a [[Contributors Weapons|Contributor Weapon]] made for [https://www.roblox.com/users/189258163/profile LeBondreud]. It has a  N/A critical chance and does  N/A damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a N/A health regeneration buff and a  N/A  stamina regeneration buff.
+
+This weapon was created for LeBondreud's contributions to the Swordburst 2 game.
+
+==Trivia==
+*LeBondreud is mostly a mob modeler and animator, but has also contributed with weapons, accessories, and map assets to the game.
+*LeBondreud made assets for the game such as: [[Terror Incarnātus, The Eldritch Unbound]], [[Aeganatos, The Sunken Sovereign]], [[Sea Splitter]], [[Terror Incarnate]], [[Cursed Visage]] [[Watcher|Watcher, Primordial Oracle]], [[Ramseis, Chef of Souls]], [[Dementor]],[[Meatball Abomination]], [[The Waiter]], [[Cheese-Dip Slime|Cheese-Dip Slime,]] [[Jelly Slime|Jelly Slime,]]  [[Burger Mimic]], [[Light Flaming Piercer]], [[Chef's Embrace]], [[Ham]], [[Meatball Slammer]], [[Azeis, Spirit of the Blossom]], [[Spirit Blossom]], [[Lord's Warcry]], [[Blossom Piercer]], [[Tworz, The Ancient Tree]], [[Eternal Blossom Knight]], [[Ancient Blossom Knight]], [[Kloff, Marauder of the Frost]], [[Ghost of the Past]], [[Ghost of the Present]], [[Ghost of the Future]], [[Dark Frost Goblin]], [[Memories From The Past]], [[Memories From The Present]], [[Memories From The Future]], [[Gift System|Gift of Beginnings]], [[Gift System|Gift of Life]],  [[C-618 Uriotol, The Forgotten Hunter]], [[Infernum Loricam]], [[Solem Mantle]], [[Divine Kaleido]], [[Excomunicator]], [[Vampire Vanquisher]], [[Doomsday Clock]], [[Count Dracula, Vlad Tepes]], [[Death's Maelstrom]], [[Vampiric Bat]], [[Dracula's Cape]], [[Apotheosis]], and [[Bat Wing]].
+*The icon for the weapon isn't a regular icon, but a sketch of Abaddon. An OC of her.
+*The rapier has 2 faces on the handle, which are Abaddon's face.
+
+[[Category:Rapier]]
+[[Category:Contibutor]]
+[[Category:Tribute]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Unobtainable]]
+[[Category:Contributor Weapon]]

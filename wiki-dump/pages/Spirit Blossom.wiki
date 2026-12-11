@@ -1,0 +1,58 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.25|type=item}}
+{{Item infobox
+|image = <gallery>
+Spirit Blossom.png | Icon
+New_Blossom_aura.png | In-game
+Spirit Blossom Dual In-game GIF.gif | Aura Effect
+Azeis Longsword Render.png | Render
+Spirit Blossom Pity.png | Pity
+</gallery>
+|type = Blossom <small>(Longsword)</small>
+|rarity = Tribute
+|level = 410
+|dmg = Clean: 35,000
+Max: 70,000
+|crit = 30%
+|obtain = [[Azeis, Spirit of the Blossom]]
+|description =
+|name=Spirit Blossom
+|abilities=*40% Health regeneration
+*40% Stamina regeneration
+}}
+
+==Overview==
+'''{{PAGENAME}}''' is a level 410 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Longsword, dropped by [[Azeis, Spirit of the Blossom]] in [[Eternal Garden]]. It has a 30% critical chance and deals 35,000 damage. When [[Upgrading|upgraded]] to +20, it deals 70,000 damage. In addition, it grants the user a +40% stamina regeneration buff and a +40% health regeneration buff, as well as a [[Cosmetic Tags|Cosmetic Tag]].
+
+The drop rate of this item is '''0.004% (1/25,500)''', however, it is guaranteed to drop after '''7,500''' kills due to a unique pity system.
+<br style="clear:both;" />
+
+==Trivia== 
+*This weapon used to have the highest consistent damage that is obtainable by all players in the entire game if we exclude weapons from the limited exclusive merchant shops. This is no longer the case due to [[Enchanted Falls]], [[Demon's Fang]], and [[Yato's Calamity (Helmfirth)|Yato's Calamity]] having been added to the game on '''October 7th, 2024'''.
+**Although [[Stick]] has had higher damage before and likely will again in the future, it is highly inconsistent due to updates changing the damage value greatly.
+*Like the other weapon drops from [[Azeis, Spirit of the Blossom|Azeis]], '''{{PAGENAME}}''' also has a unique built-in aura.
+**On '''April 2nd, 2024''', this effect was added to the weapon which uses falling blossoms like the ones seen emanating from [[Azeis, Spirit of the Blossom|Azeis]].
+*Even though it looks more like a katana, it is in fact a longsword, most likely so players can dual wield it like [[Azeis, Spirit of the Blossom|Azeis]].
+*The model shares a similar design to [[Rosepoint]].
+*This sword has been buffed from 30,000 base damage to 35,000 on '''August 23th, 2024'''.
+*This sword has been buffed from 15% critical chance to 22% on '''January 6th, 2025'''.
+*This sword used to not have a pity system prior to '''January 18th, 2025.'''
+*On '''October 25th, 2025''', this weapon had its critical chance increased from 22% -> 30%. Its level also increased from 400 -> 410.
+
+[[Category:Eternal Garden]]
+[[Category:Drop Item]]
+[[Category:Tributes]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Weapons]]
+[[Category:Level 400]]
+[[Category:Tribute]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]
+[[Category:Boss Drop]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:F12.25]]
+[[Category:Pity]]

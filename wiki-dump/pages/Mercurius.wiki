@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+| image = <gallery>
+Mercurius.png | Icon
+Mercurius In-game.png | In-game
+</gallery>
+| type = Longsword
+| rarity = Uncommon
+| level = 92
+| crit = 12%
+| dmg = Clean: 1,036
+Max: 1,450
+| obtain = [[Minion]]
+|description=A crude steel sword sharpened thousands of times to compensate for its mediocre craftmanship. This surprisingly worked and it functions well.}}
+
+== Overview ==
+'''Mercurius''' is an <span style="color:#2BAA44">Uncommon</span> level 92 longsword, dropped by the [[Minion]] in [[Transylvania]]. It has a 12% critical chance and deals 1,036 damage. When [[Upgrading|upgraded]] to +10, it does 1,450 damage.
+
+The drop rate for this item is 2%.
+
+== Trivia  ==
+* '''Mercurius''' has a very similar look to the Zangestsu sword from [https://bleach.fandom.com/wiki/Bleach_Wiki Bleach].
+*With the blade being black in color and its edge gray, it shares similar features with [[Bone Reaper]], [[Almace]], and [[Fleshrender]]. All <span style="color:#2BAA44">Uncommon</span> weapons from the same floor.
+**This group of weapons represent all 4 sword types.
+*As of '''Version 179''', the <span style="color:#2BAA44">Uncommon</span> weapons of [[Transylvania]] had their levels and damage swapped with the <span style="color:#AEAEAE">Common</span> weapons for balancing. 
+[[Category:Drop Item]]
+[[Category:F10]]
+[[Category:Level 92]]
+[[Category:Longsword]]
+[[Category:Transylvania]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:1HSword]]

@@ -1,0 +1,60 @@
+[[File:Fruit Salads Aura Chest.png|center|thumb]]
+Auras from this Chest have no swing trail and can remove the weapon's initial swing trail
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!In-game Effect
+|-
+{{Aura Gallery
+| title = Coconut Aura
+| icon = Coconut Aura.png
+| image1 = Coconut Aura In-game.png  
+| image2 = Coconut Aura Effect.gif
+}}
+|-
+{{Aura Gallery
+| title = Mango Aura.png
+| icon = Mango Aura.png 
+| image1 = Mango Aura In-game.png
+| image2 = Mango Aura Effect.gif
+}}
+|-
+{{Aura Gallery
+| title = Strawberry Aura.png
+| icon = Strawberry Aura.png
+| image1 = Strawberry Aura In-game.png 
+| image2 = Strawberry Aura Effect.gif
+}}
+|-
+{{Aura Gallery
+| title = DragonFruit Aura
+| icon = DragonFruit Aura.png 
+| image1 = Dragonfruit Aura In-game.png
+| image2 = Dragonfruit Aura Effect.gif
+}}
+|-
+{{Aura Gallery
+| title = Watermelon Aura
+| icon = Watermelon Aura.png
+| image1 = Watermelon Aura In-game.png
+| image2 = Watermelon Aura Effect.gif
+}}
+|-
+{{Aura Gallery
+| title = Banana Aura.png
+| icon = Banana Aura.png
+| image1 = Banana Aura In-game.png
+| image2 = Banana Aura Effect.gif
+}}
+|}
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

@@ -1,0 +1,63 @@
+<span style="font-weight:800;font-size:130%;font-style:italic;background:linear-gradient(360deg,#94bb95,#55abbb,#00a2ff);-webkit-background-clip:text;color:transparent;text-shadow:0 0 2px rgba(22, 173, 239),0 0px 4px rgba(85, 171, 187),0 1 2px rgba(0, 162, 255);">Lord of the Ocean</span>
+{{Mob infobox|name=Aeganatos, The Sunken Sovereign
+|image=Screenshot 2025-10-20 214635.png
+|type=Boss
+|found=[[Atlantis]]
+|respawn time=1m <small>(Depending on the servers, the respawn time may increase.)</small>
+|hp=140,000,000
+|exp=120,000
+|dmg=215,000
+|vel=100,000-200,000
+|drops = 
+*[[Current's Divide]] [[File:CurrentsDivideTEMP.png|20x20px]]
+*[[Fallen Water]] [[File:Fallen Water.png|20x20px]]
+*[[Azure Tide]] [[File:Azure Tide.png|20x20px]]
+*[[Sea Splitter]] [[File:Sea Splitter.png|20x20px]]
+*[[Bloodsail Marauder]] [[File:Bloodsail Marauder.png|20x20px]]
+*[[Water Domain]] [[File:Water Domain.png|20x20px]]
+}}
+== Overview ==
+'''{{PAGENAME}}''' is the main boss found in the mini-floor [[Atlantis]]. When defeated, it grants the player with 120,000 [[Experience]] and 100,000-200,000 [[Vel]]. They have a 0.125% chance to drop [[Azure Tide]] and [[Current's Divide]], 0.0067% chance to drop [[Water Domain]], a 0.01% chance to drop [[Fallen Water]], a 0.004% chance to drop [[Bloodsail Marauder]], a 0.0025% chance to drop [[Curse Atlantis]], and a 0.002% chance to drop [[Sea Splitter]].
+
+== Trivia ==
+* This boss was added to the game on '''October 20th, 2025'''.
+* During the fight, there's a chance '''Aeganatos, The Sunken Sovereign''' will summon a smaller, weaker version of [[Leviathan]] that has 25% health of the real '''Leviathan''', and it shares the same drop table.
+* On '''October 25th, 2025''', '''Aeganatos'''' health was increased from 115,000,000 -> 140,000,000.
+* Despite having less damage than [[Azeis, Spirit of the Blossom]] and [[Ramseis, Chef of Souls]], this boss has a significantly higher attack speed than the aforementioned two, making it boast the highest DPS out of any mob in the game when it comes to its basic attack currently (as of '''October 25th, 2025''').
+
+== Skills ==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Skills
+! style="text-align:center;" |Description
+|-
+|<span style="color:#ffca28">Omega Wave</span>
+[[File:Omega Wave.gif|200x200px]]
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> 30s
+*<span style="color:#ffca28">Skill Cast:</span> 5-8s
+*<span style="color:#ffca28">Damage:</span> 100%
+*<span style="color:#ffca28">Description:</span> Aeganatos will charge up an attack for 5-8 seconds and unleashes a devastating wave of water towards a player who have its aggro killing anyone who gets caught in the wave of water.
+|-
+|<span style="color:#ffca28">Ocean Geyser</span>
+[[File:Ocean Geyser.gif|200x200px]]
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> 15s
+*<span style="color:#ffca28">Skill Cast:</span> 3-5s
+*<span style="color:#ffca28">Damage:</span> 6-7%
+*<span style="color:#ffca28">Description:</span> Aeganatos will create very wide pink circle under the players feet following them for 3-5s when the pink circle finally finishes up charging it will then create a blowhole dealing damage at a massive rate. This skill has a 5% chance to spawn a mini-version of [[Leviathan|Leviathan]].
+|-
+|<span style="color:#ffca28">Summon Monster</span>
+[[File:Summon Monster .gif|200x200px]]
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> Random
+*<span style="color:#ffca28">Probability:</span> 5%
+*<span style="color:#ffca28">Description:</span> Aeganatos will spawn a Mini version of [[Leviathan|Leviathan]], which has 1/4 (25%) the health of the original one during the activation of '''Ocean Geyser'''.
+|}
+
+
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:Atlantis]]
+[[Category:Boss]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

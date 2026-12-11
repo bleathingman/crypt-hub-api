@@ -1,0 +1,23 @@
+{{ItemID}}
+{{Item_infobox|name=Rusty Spear|type=Forgotten Spear <small>(Spear)</small>|rarity=Common|level=10|dmg=Clean: 21
+Max: 29|crit=21%|abilities=
+|cost=No price found.|obtain=[[Snowgre]]|description=?|image=<gallery>
+Rusty Spear.png | Icon
+RustySpearIngame.png | In-game
+</gallery>}}
+
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#AEAEAE">Common</span> level 10 spear, dropped by [[Snowgre|Snowgres]] in the [[Avalanche Expanse]]. It has a 21% critical chance and deals 21 damage. When [[Upgrading|upgraded]] to +10, it deals 29 damage.
+
+The drop rate of this item is 4%.
+==Trivia==
+
+*When it was first added, the '''Rusty Spear''' was <span style="color:#117CAE">Rare</span>, Level 0 and dealt 2,050 damage clean, 3,280 when maxed - the same damage as [[Scarlet Lance]] and [[Guardian's Guard]].
+*This spear is based on [[Rusty Rapier]] and exists to create a full set of rusty weapons along with the [[Rusty Greatsword]], [[Rusty Longsword]] and [[Rusty Katana]].
+
+[[Category:Spear]]
+[[Category:Drop Item]]
+[[Category:Avalanche Expanse]]
+[[Category:F3]]
+[[Category:Weapons]]
+[[Category:Common]]

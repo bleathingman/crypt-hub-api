@@ -1,0 +1,38 @@
+{{Contributor item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+MarisMemory.png | Icon
+MarisMemory_In_Game_Red.png | In-game Red
+MarisMemory_In_Game_Blue.png | In-game Blue
+MarisMemory_Concept.png | Concept Art
+</gallery>
+| type = Sanctified Eternal Memories <small>(Spear)</small>
+| level = 1
+| rarity = Tribute
+| crit = 32%
+| dmg = 35,000
+| obtain = Blanka
+| abilities =
+*  17% Health Regeneration
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 1 Spear. This weapon can not be dropped as it is a [[Contributors Weapons|Contributor Weapon]] made for Blanka. It has a 32% critical chance and does 35,000 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +17% health regeneration.
+
+This weapon was created for Blanka's contributions to Swordburst 2 game, and as a memorial to her.
+
+==Trivia==
+
+*{{PAGENAME}} is the first weapon to be able to change colors.
+
+[[Category:Spear]]
+[[Category:Contibutor]]
+[[Category:Tributes]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Unobtainable]]
+[[Category:Contributor Weapon]]
+[[Category:Tribute]]

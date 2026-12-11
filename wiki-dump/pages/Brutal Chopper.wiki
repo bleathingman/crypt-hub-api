@@ -1,0 +1,47 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Brutal Chopper.png | Icon
+Brutal Chopper New in-game.webp | In-game (New)
+Brutal Chopper in-game.png | In-game (Old)
+Mate Chopper anime.webp | SAO
+</gallery>
+| type = Longsword
+| level = 250
+| rarity = Legendary
+| crit = 12%
+| dmg = 11,112
+| obtain = [[Headless Horseman]]
+| abilities =
+*15% Health Regeneration
+*-4% Stamina Regeneration
+| description =}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 250 Longsword, dropped by the [[Headless Horseman]] in [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow]]. It has a 12% critical chance and does 11,112 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a 15% health and -4% stamina regeneration buff.
+
+The drop rate for this item is '''0.1%'''.
+<br style="clear:both;" />
+
+== Trivia ==
+*This weapon is a reference to [https://swordartonline.fandom.com/wiki/Vassago_Casals PoH]'s [https://swordartonline.fandom.com/wiki/Mate_Chopper Mate Chopper] from [https://swordartonline.fandom.com/wiki/Sword_Art_Online_Wiki ''Sword Art Online''].
+*This weapon is very powerful compared to the other level 250 [https://swordburst2.fandom.com/wiki/Item_Database#Longswords_ longswords], which deal only 5,556 base damage. This is why this item cannot be upgraded.
+*Upon release, this sword's model was flipped upside down but was fixed soon after.
+
+[[Category:Legendary]]
+[[Category:Weapons]]
+[[Category:Longsword]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Spooky Hollow]]
+[[Category:Mini-Boss Drop]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:1HSword]]
+[[Category:Event Boss Drop]]
+[[Category:Debuff]]
+[[Category:Items]]

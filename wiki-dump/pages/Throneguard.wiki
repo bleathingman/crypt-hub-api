@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Throneguard.png | Icon
+ThroneGuardInGame.PNG | In-game
+</gallery>
+| type = Rapier
+| level = 230
+| rarity = Rare
+| crit = 11%
+| dmg = Clean: 4,763
+Max: 7,620
+| obtain = [[Elite Scav]]
+| abilities = *+8% Health Regeneration
+*+3% Stamina Regeneration
+| cost = None
+| description =TBA }}
+==Overview==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 230 rapier, dropped by [[Elite Scav]] in [[Sector-235]]. It has an 11% critical chance and does 4,763 damage. When [[Upgrading|upgraded]] to +15, it does 7,620 damage. In addition, it grants the user a +8% health regeneration and 3% stamina regeneration buffs.
+
+The drop rate for this item is 1%.
+==Trivia==
+
+* This rapier resembles a longsword without a guard.
+
+[[Category:Rapier]]
+[[Category:Rare]]
+[[Category:Level 230]]
+[[Category:F12]]
+[[Category:Sector-235]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]

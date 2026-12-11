@@ -1,0 +1,29 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Stamina Regen Necklace.png | Icon
+In-gameStamina.png | In-game 
+</gallery>
+|type = Accessory (Necklace)
+|abilities =
++15% Stamina Regeneration
+|rarity = Uncommon
+|obtain = [[Centaurian Defender]]
+|description = A shimmering emerald, coated with a layer of opaque glass.
+|level=46}}
+
+==Overview==
+<b>Stamina Regen Necklace</b> is an <span style="color:#2BAA44">Uncommon</span> level 46 accessory, dropped by [[Centaurian Defender]] in [[Desolate Dunes]]. When equipped, it grants a 15% stamina regeneration buff.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+*'''Stamina Regen Necklace''' shares its model with [[Health Regen Necklace]].
+[[Category:Accessory]]
+[[Category:Uncommon]]
+[[Category:Regeneration]]
+[[Category:Desolate Dunes]]
+[[Category:F5]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:Stamina]]

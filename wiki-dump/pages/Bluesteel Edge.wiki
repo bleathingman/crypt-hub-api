@@ -1,0 +1,30 @@
+{{ItemID}}
+{{Item infobox
+|name=Bluesteel Edge
+|type=Katana
+|rarity=Common
+|level=200
+|dmg=Clean: 3,662
+Max: 5,126
+|crit=15%
+|obtain=[[Blue Failed Experiment]]
+|image=<gallery>
+Bluesteel_Edge.png | Icon
+Bluesteel edge ingame new.png | In-game (Current)
+bluesteeledgegame.png | In-game (Old)
+</gallery>}}
+== Overview ==
+Bluesteel Edge is a <span style="color:#AEAEAE">Common</span> level 200 katana, dropped by [[Failed Experiment]] in [[Sector-235]]. It has a 15% critical chance and does 3,662 damage. When [[Upgrading|upgraded]] to +10, it does 5,126 damage.
+
+The drop rate for this item is 4%.
+
+== Trivia ==
+Bluesteel Edge was the Longest Katana in the game, until its size was nerfed. It is now the size of a [[Steel Katana]].
+
+[[Category:Common]]
+[[Category:Katana]]
+[[Category:Level 200]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Weapons]]

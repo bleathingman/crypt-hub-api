@@ -1,0 +1,39 @@
+{{Mob infobox
+|name = Soul Eater
+|image = <gallery>
+SoulEater.png | Current Model
+Soul Eater.png | Old Model
+</gallery>
+|type = Mob
+|found = *[[Hypersiddia]]
+*[[Cybernetic Citadel]]
+*[[HighwayIntersection]]
+*[[IndustrialComplex]]
+*[[Malware Gateway]]
+*[[Miniboss Arena]]
+*[[Lair of Deceit]]
+|drops =
+*[[Cybertana]] [[File:Cybertana.png|20x20px]]
+*[[Energy Blade (Blue)]] [[File:Energy Blade (Blue).png|20x20px]]
+*[[Cybermilitary]] [[File:Cybermilitary.png|20x20px]]
+*[[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|respawn time = 30s|hp = 90,500|exp = 475|vel = 75 - 255
+|dmg=925}}
+==Overview==
+The '''Soul Eater''' is a mob found in [[Hypersiddia]]. When defeated, it grants the player with 475 [[Experience]] and may drop [[Energy Blade (Blue)]], [[Cybertana]], [[Cybermilitary]] or [[Upgrade Crystal|Legendary Upgrade Crystal]].
+
+==Trivia==
+*The '''Soul Eater''' was a reskin of the [[Lingerer]] and [[Enraged Lingerer]] from [[Va' Rok]]. Its body was changed to be an extremely dark, navy blue and its eyes were a bright magenta.
+**As part of '''Hypersiddia'''’s Dungeon Update, <b>{{PAGENAME}}</b> has been given a new model. It now has several discs floating behind it and a slimmer, more mechanical-looking body.
+
+[[Category:Mobs]]
+[[Category:Hypersiddia]]
+[[Category:F11]]
+[[Category:Dungeon]]
+[[Category:Lair of Deceit]]
+[[Category:HighwayIntersection]]
+[[Category:Cybernetic Citadel]]
+[[Category:Industrial Complex]]
+[[Category:Malware Gateway]]
+[[Category:Miniboss Arena]]
+[[Category:Mob]]

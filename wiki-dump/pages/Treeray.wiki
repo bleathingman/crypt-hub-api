@@ -1,0 +1,29 @@
+{{Mob infobox
+|image = treerayy.png
+|type = Mob
+|found = *[[Hidden Wilds]]
+*[[The Ever Reaching Tropics]]
+*[[Rotted Ruins]]
+|hp = 4,000
+|dmg = 330
+|respawn time = 30s 
+|exp = 210
+|drops = [[Elfie Rapier]] [[File:Elfie Rapier.png|20x20px]]
+|vel = 75 - 100
+}}
+== Overview ==
+The '''Treeray''' is a mob found in the [[Hidden Wilds]]. When defeated, the player will obtain 210 [[Experience]] and 75 - 100 [[Vel]].
+
+It has a 2% chance of dropping [[Elfie Rapier]].
+
+==  Strategy==
+The '''Treeray'''<nowiki/>'s tail is so long that it extends out of the mob's attack range, meaning that it can be hit without taking damage.
+
+== Trivia ==
+* The model is similar to the [[Leafray]]'s but the "wings" don't have leaves.
+*Despite being labelled as a ray, the '''Leafray''' holds more resemblance to a dragonfly than any sort of ray.
+[[Category:Mobs]]
+[[Category:F4]]
+[[Category:Hidden Wilds]]
+[[Category:The Ever Reaching Tropics]]
+[[Category:Rotted Ruins]]

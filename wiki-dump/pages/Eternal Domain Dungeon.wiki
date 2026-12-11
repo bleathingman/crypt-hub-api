@@ -1,0 +1,275 @@
+{{unavailable|type=Event|desc=The '''Eternal Domain Dungeon''' is over.}}
+<div style="background-color: #8C3A3A; border: 1px solid #393756; padding: 10px; margin: 10px 0;">
+<i>You can check the content of the first part [[Eternal Domain|here]]</i>
+</div>
+{{Location infobox
+| name = Eternal Domain Dungeon
+| floor = Is accessible by the menu
+| theme = F4
+| type = Dungeon
+| inhabitants = 
+* [[Dishonored Soul]]
+* [[Spirit Beastr]]
+* [[Soul Spewer]]
+* [[File:MinibossIcon.png|20px]] [[Guardian's Vessel (Dungeon)|Guardian's Vessel]]
+* [[File:MinibossIcon.png|20px]] [[Yang Incarnate]]
+* [[File:MinibossIcon.png|20px]] [[Yin Incarnate]]
+*[[File:MinibossIcon.png|20px]] [[Pan Ku]]
+* [[File:BossIcon.png|20px]] [[Basileus YanSafe]]
+| level = 5-415
+| image = <gallery>
+EternalDomainTest.png
+</gallery>
+| description =
+}}
+== Overview ==
+'''Eternal Domain Dungeon''' is an event Dungeon accessible on the menu. This Dungeon has been added as part of the 2025 '''Swordburst 2 x Fabled Legacy Collaboration'''.
+
+This event floor in '''Fabled Legacy''' is the seventh dungeon of the game, inspired by Taoism, originating from China. In '''Swordburst 2''', the dungeon was also added with the same enemies.
+
+==Information==
+<div style="border: 1px solid #336F1E; padding: 10px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 15px; clear: both;">
+*At the start of the dungeon, players will have 15 minutes to finish it, otherwise it will reset and they won’t get rewards.
+*Each time a player dies will decrease the remaining timer by 10 seconds, and add 10 seconds to the run timer as penalty.
+*Up to a maximum of 6 players are allowed, and each new player, not counting the host, will increase the enemies’s health by 0.5x.
+*The player who deals the most damage will not receive any kind of benefit, it’s just decoration.
+*You can know how many times you’ve done a dungeon by seeing how many times you’ve defeated the boss.
+</div>
+==Drops==
+<div style="border: 1px solid #336F1E; padding: 10px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 15px; clear: both;">
+<b><center>Dungeon Rewards</center></b>
+</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="90" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="6" bordercolor="#336F1E" bordersize="1" ;="" clear:="" both;"="">
+Ancestor Blades.png|<center><b><big>[[Ancestor Blades]]</big></b></center>|link=Ancestor Blades
+Unsealed Grandhammer.png|<center><b><big>[[Unsealed Grandhammer]]</big></b></center>|link=Unsealed Grandhammer
+Bianyuan.png|<center><b><big>[[Bianyuan]]</big></b></center>|link=Bianyuan
+Mingyun.png|<center><b><big>[[Mingyun]]</big></b></center>|link=Mingyun
+Floral Haze.png|<center><b><big>[[Floral Haze]]</big></b></center>|link=Floral Haze
+Rose Katana.png|<center><b><big>[[Rose Katana]]</big></b></center>|link=Rose Katana
+Reality Carver.png|<center><b><big>[[Reality Carver]]</big></b></center>|link=Reality Carver
+Bunny Bonker.png|<center><b><big>[[Bunny Bonker]]</big></b></center>|link=Bunny Bonker
+Hydrabane.png|<center><b><big>[[Hydrabane]]</big></b></center>|link=Hydrabane
+Weeping Scythe.png|<center><b><big>[[Weeping Scythe]]</big></b></center>|link=Weeping Scythe
+Abysmal Oblivion.png|<center><b><big>[[Abysmal Oblivion]]</big></b></center>|link=Abysmal Oblivion
+Shard of Judgement.png|<center><b><big>[[Shard of Judgement]]</big></b></center>|link=Shard of Judgement
+Crystal of Banishment.png|<center><b><big>[[Shard of Banishment]]</big></b></center>|link=Shard of Banishment
+Emberlith.png|<center><b><big>[[Emberlith]]</big></b></center>|link=Emberlith
+Demoncull.png|<center><b><big>[[Demoncull]]</big></b></center>|link=Demoncull
+Ancient Godpiercer.png|<center><b><big>[[Ancient Godpiercer]]</big></b></center>|link=Ancient Godpiercer
+</gallery>
+|}
+
+==Quest==
+<div style="border: 1px solid #336F1E; padding: 10px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 15px; clear: both;">
+<b><center>Dungeon Quest</center></b>
+<div style="border: 1px solid #336F1E; padding: 10px; background-color: rgba(32, 32, 32, 0.25); margin-bottom: 15px; clear: both;">
+<b><center>
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%" ;text-align:center;
+! style="text-align:center; background-color: #336f1e; color: #fff;" |Title
+! style="text-align:center; background-color: #336f1e; color: #fff;" |Quest
+! style="text-align:center; background-color: #336f1e; color: #fff;" |Rewards
+|-
+|<center>'''Fabled Completion'''</center>
+|Complete Eternal Dungeon 10 times.
+|[[File:Aethierian Nova Aura.png|26x26px|link=Aethierian Nova Aura]] (x2)
+|}
+</center></b>
+</div>
+</div>
+
+==Best Times==
+<div style="border: 1px solid #336F1E; padding: 10px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 15px; clear: both;">
+*On September 6th, 2025, [https://swordburst2.fandom.com/wiki/User:Joshuaking700 Joshuaking700] held a speedrun event in the dungeon for 3 different categories: solo, duo, and trio which had players compete for a top 10 listing.
+*Originally the event was planned to have teams of 4-6 listed aswell but was cut due to a low amount of submissions hence why trio was also cut to top 5.
+*This event lasted until September 20th, 2025, with the following results (coming soon):
+{{DungeonSpeedrun}}
+<br></div>
+
+==Mobs==
+===Normal Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #459329" | Enemy
+! style="text-align:center; background-color: #459329" | Zone
+! style="text-align:center; background-color: #459329" | Health
+! style="text-align:center; background-color: #459329" | Exp
+! style="text-align:center; background-color: #459329" | Damage
+! class="unsortable" style="text-align:center; background-color: #459329" | Vel
+! class="unsortable" style="text-align:center; background-color: #459329" | Drops
+|-
+|[[Dishonored Soul]]
+|1, 2, 4, 5, 8, 9
+|20 Hits
+|4%
+|0%
+|500-750
+| -
+|-
+|[[Spirit Beastr]]
+|1, 2, 4, 5, 8, 9
+|22 Hits
+|4%
+|0%
+|500-750
+| -
+|-
+|[[Soul Spewer]]
+|1, 2, 4, 5, 7, 9
+|24 Hits
+|4%
+|0%
+|500-750
+| -
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #459329" | Enemy
+! style="text-align:center; background-color: #459329" | Zone
+! style="text-align:center; background-color: #459329" | Health
+! style="text-align:center; background-color: #459329" | Exp
+! style="text-align:center; background-color: #459329" | Damage
+! class="unsortable" style="text-align:center; background-color: #459329" | Vel
+! class="unsortable" style="text-align:center; background-color: #459329" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] [[Guardian's Vessel (Dungeon)|Guardian's Vessel]]
+|3
+|120 Hits
+|15%
+|0%
+|500-750
+| -
+|-
+|[[File:MinibossIcon.png|20px]] [[Yang Incarnate]]
+|6
+|90 Hits
+|15%
+|0%
+|500-750
+| -
+|-
+|[[File:MinibossIcon.png|20px]] [[Yin Incarnate]]
+|6
+|90 Hits
+|15%
+|0%
+|500-750
+| -
+|-
+|[[File:MinibossIcon.png|20px]] [[Pan Ku]]
+|6
+|120 Hits
+|15%
+|0%
+|500-750
+| -
+|-
+|[[File:BossIcon.png|20px]] [[Basileus YanSafe]]
+|10 (Final)
+|300 Hits
+|25%
+|0%
+|500-750
+| -
+|}
+
+==Mobs by Zone==
+{| class="article-table" border="1" style="width:100%;"
+! class="unsortable" style="text-align:center; background-color: #459329" |Zone
+! class="unsortable" style="text-align:center; background-color: #459329" |Mobs
+! class="unsortable" style="text-align:center; background-color: #459329" |Number of enemies
+|-
+|'''Zone 1'''
+|
+*[[Dishonored Soul]]
+*[[Spirit Beastr]]
+*[[Soul Spewer]]
+|
+*X3
+*X3
+*X2
+|-
+|'''Zone 2'''
+|
+*[[Dishonored Soul]]
+*[[Spirit Beastr]]
+*[[Soul Spewer]]
+|
+*X1
+*X2
+*X4
+|-
+|'''Zone 3'''
+|
+*[[File:MinibossIcon.png|20px]] [[Guardian's Vessel (Dungeon)|Guardian's Vessel]]
+|
+*X1
+|-
+|'''Zone 4 '''
+|
+*[[Dishonored Soul]]
+*[[Spirit Beastr]]
+*[[Soul Spewer]]
+|
+*X2    X0 
+*X0    X3
+*X4    X3
+|-
+|'''Zone 5'''
+|
+*[[Dishonored Soul]]
+*[[Spirit Beastr]]
+*[[Soul Spewer]]
+|
+*X4
+*X4
+*X3
+|-
+|'''Zone 6'''
+|
+*[[File:MinibossIcon.png|20px]] [[Yang Incarnate]]
+*[[File:MinibossIcon.png|20px]] [[Yin Incarnate]]
+*[[File:MinibossIcon.png|20px]] [[Pan Ku]]
+|
+*X1
+*X1
+*X1
+|-
+|'''Zone 7'''
+|
+*[[Soul Spewer]]
+|
+*X6
+|-
+|'''Zone 8'''
+|
+*[[Dishonored Soul]]
+*[[Spirit Beastr]]
+|
+*X3
+*X3
+|-
+|'''Zone 9'''
+|
+*[[Dishonored Soul]]
+*[[Spirit Beastr]]
+*[[Soul Spewer]]
+|
+*X2
+*X1
+*X2
+|-
+|'''Zone 10'''
+|
+*[[File:BossIcon.png|20px]] [[Basileus YanSafe]]
+|
+*X1
+|}
+
+== Trivia ==
+*This floor is based on a Dungeon in Fabled Legacy called [https://fabled-legacy-roblox.fandom.com/wiki/Eternal_Domain Eternal Domain].
+**This collaborative floor was added on '''September 4th, 2025'''..
+*On September 14th, the contributors joined in on the speedrun event idea by adding a prize for the people who place first in solo, duo, and trio although not a part of the same event.
+
+[[Category:Locations]]

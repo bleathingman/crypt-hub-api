@@ -1,0 +1,42 @@
+{{Currency infobox
+|name=Floor Remnants
+|image=Floor Remnants.png
+|obtain=[[The Between]]
+|type=Currency
+|description=Currency that is used in the Remnants Shop in helmfirth.
+|ColorCurrency=Remnant
+}}
+== Overview ==
+'''Floor Remnants''' is a currency that can be obtained in [[The Between]] through killing Mobs. This Currency is exclusively used to purchase item from the [[Remnants Merchant]] in [[Helmfirth]].
+<br style="clear:both;" />
+{| class="fandom-table" style="width: 100%; text-align: center; border: 1px solid #555; border-radius: 10px; overflow: hidden;"
+! style="background: #303030; border-radius: 9px 0 0 0;" | Source
+! style="background: rgba(76, 175, 80, 0.30); color: #81C784;" | Normal
+! style="background: rgba(255, 193, 7, 0.25); color: #FFD54F;" | Hard
+! style="background: rgba(171, 71, 188, 0.30); color: #CE93D8; border-radius: 0 9px 0 0;" | Elite
+|-
+| style="background: rgba(255,255,255,0.06);" | '''Wave Bosses'''
+| 2,300<br><small>9,200 total</small>
+| 5,250<br><small>21,000 total</small>
+| 11,500<br><small>46,000 total</small>
+|-
+| style="background: rgba(255,255,255,0.06);" | '''Special Waves'''
+| 338<br><small>4,056 total</small>
+| 750<br><small>9,000 total</small>
+| 1,688<br><small>13,504 total</small>
+|-
+| style="background: rgba(255,255,255,0.06);" | '''Enemy Waves'''
+| 8,460
+| 18,800
+| 42,300
+|-
+! style="background: #303030;" | Total Floor Remnants
+! style="background: rgba(76, 175, 80, 0.30); color: #81C784; border-radius: 0 0 0 9px;" | '''21,716'''
+! style="background: rgba(255, 193, 7, 0.25); color: #FFD54F;" | '''48,800'''
+! style="background: rgba(171, 71, 188, 0.30); color: #CE93D8; border-radius: 0 0 9px 0;" | '''101,804'''
+|}
+
+[[Category:Currency]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Information]]

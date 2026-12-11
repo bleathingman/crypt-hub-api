@@ -1,0 +1,57 @@
+{{Location infobox
+|image = KoboldQuarters.png
+|floor = [[Virhst Woodlands|F1]]
+|level = 9 - 15
+|theme = F1
+|inhabitants = 
+*[[Ruin Kobold Knight]]
+*[[File:BossIcon.png|20px]] [[Rahjin the Thief King]]
+|type = Boss Room}}
+== Overview ==
+The '''Kobold Quarter''' is an area in the [[Decaying Maze]] at [[Virhst Woodlands]]. It is the boss room of [[Rahjin the Thief King]], also containing three [[Ruin Kobold Knight]]s guarding him.
+
+As of '''Version 91''', the Throne room has been re-scaled by both sides having huge gaps. The throne's position has been escalated. The portal has now been re-positioned and is placed on a gate under the throne. The ambiance of the room becomes misty.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #193819" | Enemy
+! style="text-align:center; background-color: #193819" | Respawn Time
+! style="text-align:center; background-color: #193819" | Health
+! style="text-align:center; background-color: #193819" | Exp
+! style="text-align:center; background-color: #193819" | Damage
+! class="unsortable" style="text-align:center; background-color: #193819" | Vel
+! class="unsortable" style="text-align:center; background-color: #193819" | Drops
+|-
+|[[Ruin Kobold Knight]]
+|30s
+|450
+|30
+|69
+|10 - 20
+| {{ItemIcon|Kobold Spear}} {{ItemIcon|Decaying Shroud}} {{ItemIcon|Kobold Helmet}}
+|-
+|[[File:BossIcon.png|20px]] <b>[[Rahjin the Thief King]]</b>
+|1m 30s
+|3,500
+|170
+|60
+|75 - 105
+| {{ItemIcon|Gear Axe}} {{ItemIcon|Advocate}} {{ItemIcon|Shirubaeiji}} {{ItemIcon|Coat of Twilight}} {{ItemIcon|Rahjin’s Shield}} 
+|}
+
+== Trivia ==
+
+* In SAO, the "Illfang the Kobold Lord" was the first boss floor. In SB2, it is named '''Rahjin the Thief King''' with green skin and red tunic armor.
+** Their name and design were changed due to copyright issues after Pre-Alpha/Early Access
+* The '''Kobold Quarter''' is a popular farming area for those below level 15.
+*Prior to '''Floor 1'''<nowiki/>'s revamp, the doorway to this area had a lever that needed to be pulled to open the doors.
+
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Locations]]
+[[Category:Dungeon]]
+[[Category:Boss Room]]
+[[Category:Level 9]]
+[[Category:Level 11]]
+[[Category:Level 12]]
+[[Category:Level 15]]

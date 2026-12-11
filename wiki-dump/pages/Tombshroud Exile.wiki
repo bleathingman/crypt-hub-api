@@ -1,0 +1,28 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Tombshroud Exile1.png | Icon
+Tombshroud Exile Front.png| In-game (Front)
+Tombshroud Exile Back.png| In-game (Back)
+</gallery>|type=Armor|rarity=Rare|level=290|def=Clean: 151,000
+Max: 211,400|abilities=* +18% Health Regeneration
+* +18% Stamina Regeneration|obtain=[[Watcher (Spooky Hollow)|Watcher]]|description=TBA}}
+==Overview==
+'''{{{PAGENAME}}''' is a level 290 <span style="color:#117CAE">Rare</span> armor, dropped by [[Watcher (Spooky Hollow)|Watcher]] in [[Permafrost Purgatory]]. At base, it provides the player with 151,000 defense, and when upgraded to +15, it provides the player with 211,400 defense. In addition, it grants the user +18% health and +18% stamina regeneration
+
+
+The drop rate for this item is 2%.
+
+==Trivia==
+*On '''March 8th, 2026''', the drop rate of this item changed from '''1%''' to '''2%'''.
+
+[[Category:Event]]
+[[Category:Rare]]
+[[Category:Items]]
+[[Category:Armor]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Permafrost Purgatory]]
+[[Category:Level 290]]

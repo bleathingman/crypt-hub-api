@@ -1,0 +1,29 @@
+{{unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = Icy Snowman.png
+|found = 
+*[[Frosty Fields 2024]]
+*[[Frosty Fields|Frosty Fields 2023]]
+|respawn time = 30s
+|hp = 13 Hits
+|drops = 
+* [[Osrenta]] [[File:Osrenta.png|20x20px]]
+*[[Abyssal Yule Blade]] [[File:Abyssal Yule Blade.png|20x20px]]
+|exp = 40
+|vel = 20-30
+|type=Event Mob
+|dmg=6%}}
+==Overview==
+The '''Icy Snowman''' is a mob found in the [[Frosty Fields 2024|Frosty Fields]].
+
+When defeated, the player will obtain 40 [[Experience]] and 20 - 30 [[Vel]]. It has a 2% chance to drop [[Osrenta]] and a 3% chance to drop [[Abyssal Yule Blade]].
+==Trivia==
+
+*This mob is a reskin of [[Angry Snowman]].
+*This mob has the lowest health in the [[Frosty Fields]] event.
+**'''Icy Snowman''' deals a high amount of damage to compensate for this.
+
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Frosty Fields]]

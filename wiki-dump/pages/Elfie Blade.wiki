@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Elfie Blade.png | Icon
+ss+(2017-11-04+at+08.12.22).jpg | In-game
+</gallery>
+|type = Longsword
+|obtain = [[Bamboo Spider]]
+|level = 40
+|rarity = Uncommon
+|crit = 12%
+|dmg = Clean: 290
+Max: 406
+|description=A longsword made by those which call the Hidden Wilds home. Its name likely stems from the idea that it was made by elves.}}
+
+==Overview==
+'''Elfie Blade''' is an <span style="color:#2BAA44">Uncommon</span> level 40 longsword, dropped by [[Bamboo Spider|Bamboo Spiders]] in the [[Hidden Wilds]]. It has a 12% critical chance and deals 290 damage. When [[Upgrading|upgraded]] to +10, it does 406 damage. 
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+* '''The Elfie Blade''' originates from the second arc of the anime ''Sword Art Online''. 
+** This blade's name is mentioned in the anime's fictional game ''Alfheim Online''.
+* This longsword is part of the '''Elfie Set''', which also includes the [[Elfie Greatsword]], [[Elfie Rapier]] and [[Leaf Blade]].
+**Unlike the other weapons of the Elfie Set, this sword is Level 40 whereas the others are Level 38.
+
+[[Category:Drop Item]]
+[[Category:F4]]
+[[Category:Hidden Wilds]]
+[[Category:Level 40]]
+[[Category:Longsword]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:1HSword]]
+[[Category:Items]]

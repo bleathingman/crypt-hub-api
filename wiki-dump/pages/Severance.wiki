@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Severance.png | Icon
+SeveranceIngameIcon.png | In-game
+</gallery>
+| type = Longsword
+| level = 200
+| rarity = Common
+| crit = 15%
+| dmg = Clean: 3,662
+Max: 5,126
+| obtain = [[Crystal Lizard]]
+| description =
+|cost=None}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#AEAEAE">Common</span> level 200 Longsword, dropped by [[Crystal Lizard|Crystal Lizards]] in [[Sector-235]]. It has a 15% critical chance and does 3,662 damage. When [[Upgrading|upgraded]] to +10, it does 5,162 damage.
+
+The drop rate for this item is 4%.
+
+==Trivia==
+* '''Severance''' heavily resembles [https://saob.fandom.com/wiki/Kythor's_Sapphirium_Blade Kythor's Sapphirium Blade] from '''SBO''', potentially being based on it.
+
+[[Category:Common]]
+[[Category:Longsword]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Level 200]]
+[[Category:1HSword]]
+[[Category:Weapons]]

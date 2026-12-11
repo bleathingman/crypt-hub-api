@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Candy Spear.png | Icon
+Candy Spear Zerphs.png | In-game
+</gallery>
+|type=SBO (Limited Spear)
+|rarity=Rare
+|level=92
+|dmg=Clean: 1,112
+Max: 1,779
+|crit=10%
+|abilities=*+8% Health Regeneration
+*+8% Stamina Regeneration
+|cost= [[File:ShopVelIcon.png|20px]] 700,000
+|obtain=[[Arcadia Exclusive Shop]]|description=TBA}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 92 Spear, purchasable for 700,000 Vel from the [[Arcadia Exclusive Shop]] in [[Arcadia]]. It has a 10% critical chance and does 1,112 damage. When [[Upgrading|upgraded]] to +15, it does 1,779 damage. In addition, it grants the user a +8% health regeneration buff and +8% stamina regeneration buff.
+==Trivia==
+*This item was added to the [[Arcadia Exclusive Shop]] on '''August 17th, 2024'''.
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Rare]]
+[[Category:Longsword]]
+[[Category:Spear]]
+[[Category:Level 40]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

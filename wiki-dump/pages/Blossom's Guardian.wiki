@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Blossom's Guardian.png | Icon
+Blossoms’s Guardian In-game.jpeg | In-game
+Blossom's Guardian Render.png | Render
+</gallery>
+|type=Limited Merchant (Limited Rapier)
+|rarity=Legendary
+|level=250
+|dmg=Clean: 5,824
+Max: 11,648|crit=15%|abilities=*15% Health Regeneration
+*15% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 40,000,000
+|obtain=*[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 250 Rapier, purchasable for 40,000,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 15% critical chance and does 5,824 damage. When [[Upgrading|upgraded]] to +20, it does 11,648 damage. In addition, it grants the user a +15% health regeneration buff and 15% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''July 21st, 2024'''.
+
+
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Rapier]]
+[[Category:Level 250]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

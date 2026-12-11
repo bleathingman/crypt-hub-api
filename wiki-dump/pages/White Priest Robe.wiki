@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+White Priest Robe.png | Icon
+White Priest Robe in-game.png | In-game (Front)
+White Priest Robe in-game Back.png | In-game (Back)
+</gallery>
+|type = Armor
+|obtain = [[Angry Snowman]]
+|level = 27
+|rarity = Common
+|def = Clean: 720
+Max: 1,008
+|description = An elegant, white robe with red details. It is worn with a brown leather belt and brown leather gloves. Its chest seems to have two holes cut into it.
+}}
+
+== Overview ==
+'''White Priest Robe''' is a <span style="color:#AEAEAE">Common</span> level 27 armor, dropped by [[Angry Snowman|Angry Snowmen]] in [[Avalanche Expanse]]. At base, it has a defense of 720. When [[Upgrading|upgraded]] to +10, it provides the player 1,008 defense.
+
+The drop rate for this item is 4%.
+<br style="clear:both;" />
+
+== Trivia ==
+* '''White Priest Robe''' uses the same texture as [[Dusty Robe]], though recoloured to a more red-and-white theme.
+* This armor's texture is an edit of one originally created by [https://www.roblox.com/users/266280/profile Blotnik].
+* Some players pair this robe with [[Piercing Light]] and [[Velvet Cloak]] to cosplay as ''Asuna'', a character from the anime series ''Sword Art Online''.
+* This is often used alongside [[Silverlight]] as they are of a similar level and both drop from the [[Angry Snowman]].
+* The [[Novice Shop]] shopkeeper and the [[Destroyed Arcadia]] NPCs wear this armour.
+[[Category:Armor]]
+[[Category:Common]]
+[[Category:Drop Item]]
+[[Category:Avalanche Expanse]]
+[[Category:F3]]
+[[Category:Level 27]]

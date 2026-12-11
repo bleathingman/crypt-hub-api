@@ -1,0 +1,320 @@
+== '''Overview''' ==
+'''Codes''' are '''''One-time''''' redeemable items (except for "J4F" codes). Players can enter these codes in-game to receive free items such as boosts, compensation items, and other exclusive rewards. Limited Time code is only valid for a short period and can expire at any time, so players are encouraged to redeem them as soon as possible before they become unavailable.
+ '''''Codes are usually given out in the [https://discord.gg/sb2 Official Discord Server] '''''
+
+{| class="article-table" border="1" style="background-color:#9B4FD8; color:black"
+|'''4''' Active Codes
+|'''38''' Expired codes
+|'''42''' Total Codes Been Given Out
+|}
+<tabber>
+|-| Permanent Code =  
+<table-progress-tracking table-id="Checks" unique-column-index="1">
+<div style="border-radius:12px; overflow:hidden; border:1px solid #444;">
+{| class="article-table" | style="width:100%; text-align:center; font-size:14px; background:#1b1b1b; color:#ffebee; margin:0;"
+|-
+! style="background:#998EE8; color:#ffffff; text-align:center" | Code
+! style="background:#998EE8; color:#ffffff; text-align:center" | Rewards
+! style="background:#998EE8; color:#ffffff; text-align:center" | Requirement
+! style="background:#998EE8; color:#ffffff; text-align:center" | Status
+|-
+|<big><code>'''Welcome'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">30 minutes boost</span>
+| Level 1
+|style="background:#; color:#15FF00;" | '''''Always Active'''''
+|-
+|<big><code>'''Swordburst'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">30 minutes boost</span>
+| Level 1
+|style="background:#; color:#15FF00;" | '''''Always Active'''''
+|-
+|<big><code>'''Upgrade'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">10 of each [[Upgrade Crystal]] beside burst<br>5 [[Upgrade Protection Scroll]]</span>
+| Level 1
+|style="background:#; color:#15FF00;" | '''''Always Active'''''
+|-
+|<big><code>'''Revive'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">1 [[Resurrection Crystal]]</span>
+| Level 1
+|style="background:#; color:#15FF00;" | '''''Always Active'''''
+|-
+|}
+</div>
+</table-progress-tracking>
+
+
+|-| Limited Time Code =  
+<table-progress-tracking table-id="CodeChecks" unique-column-index="1">
+<div style="border-radius:12px; overflow:hidden; border:1px solid #444;">
+{| class="article-table" | style="width:100%; text-align:center; font-size:14px; background:#1b1b1b; color:#ffebee; margin:0;"
+|-
+! style="background:#998EE8; color:#ffffff; text-align:center" | Code
+! style="background:#998EE8; color:#ffffff; text-align:center" | Rewards
+! style="background:#998EE8; color:#ffffff; text-align:center" | Requirement
+! style="background:#998EE8; color:#ffffff; text-align:center" | Status
+|-
+|<big><code>'''thankyoufor1kccu'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">1 Hour boost<br>2 [[Elite Waves Key]]</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''BugFixPatchIsHere'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">2 [[Elite Waves Key]]</span>
+| Level 300
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''800ccuinsane'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">1 [[Elite Waves Key]]</span>
+| Level 300
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''SorryForTheBugsToday'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">1 [[Elite Waves Key]]</span>
+| Level 300
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''Elite'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">10,000 [[Floor Remnants]]</span>
+| Level 100
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''New Possibilities'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">2 [[Vel Crystal]]</span>
+| Level 100
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''Defense'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">30 minutes boost</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''Wave'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">30 minutes boost</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''Ayana'sRatDay'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">1 Hour boost</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''SorryForThePityIssues'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">1 Hour boost</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''SorryForAtheonPityBug'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">1 Hour boost</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''SorryForShutdowns'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">30 minutes boost</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''MiniAtheon'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">30 minutes boost</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''CorruptedAtheonPity'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">40 minutes boost</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''Corrupted'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">30 minutes boost</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''sb2isback'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">1 hour boost</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''HappyHunting'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">45 minutes boost</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''HappyEaster2026'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">2 hours boost</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''TerrorNerfs'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">30 minutes boost</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''FrostedLove'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">1 hour boost</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''UpdatewasReal'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">15 minutes boost</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''Valentines'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">15 minutes boost</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''HappyHunting!'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">1 hour boost</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''TerrorIsLost'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">x1 [[Nightmarish Upper Wings]]</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''HappyNewYear2026'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">1 hour boost</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''InDelayWeTrust'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">20 minutes boost</span>
+| Level 1
+| style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''LoneNeededThis!'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">20 minutes boost</span>
+| Level 1
+| style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''HolidayCheer'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">20 minutes boost</span>
+| Level 1
+| style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''MerryEveMas'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">1 [[Shadow Shard]]<br>5 [[Resurrection Crystal]]<br>10 [[Upgrade Protection Scroll]]<br>40 minutes boost</span>
+|Level 150
+| style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''haveyoubeennaughtythisyear!'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">30 minutes boost</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''SorryNewYearDelay'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">30 minutes boost</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''SorryForDaDelay'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">x1 [[Kaego]]</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''HappyHolidays!'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">50 minutes boost</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''Spooky!'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">3 [[Nightmare Candy Bag|Nightmare Candy Bags]]</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''Arise'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">5 [[Resurrection Crystal|Resurrection Crystals]]</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''Tradingtookanap'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">x1 [[Nightmarish Upper Wings]]<br>15 minutes boost</span>
+|Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''FixesComing'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">3 [[Candy Bags|Big Candy Bag]]</span>
+| Level 1
+|style="background:#; color:#FF2900;" | '''''Expired'''''
+|-
+|<big><code>'''OMGCrystal'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">x1 [[Upgrade Crystal|Common Crystal]]</span>
+| Level 1
+| style="background:#; color:#FF2900;" | '''''Expired'''''
+|}
+</div>
+</table-progress-tracking>
+
+|-| "Just 4 Fun" Code =
+<div style="border-radius:12px; overflow:hidden; border:1px solid #444;">
+{| class="article-table" | style="width:100%; text-align:center; font-size:14px; background:#1b1b1b; color:#ffebee; margin:0;"
+|-
+! style="background:#998EE8; color:#ffffff; text-align:center" | Code
+! style="background:#998EE8; color:#ffffff; text-align:center" | Rewards
+! style="background:#998EE8; color:#ffffff; text-align:center" | Requirement
+! style="background:#998EE8; color:#ffffff; text-align:center" | Status
+|-
+|<big><code>'''ilovegreen/BGM'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">Make Your Equipments and Auras Green</span>
+| Level 1
+|style="background:#; color:#15FF00;" | '''''Always Active'''''
+|-
+|<big><code>'''ilovepurple'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">Make Your Equipments and Auras Purple</span>
+| Level 1
+|style="background:#; color:#15FF00;" | '''''Always Active'''''
+|-
+|<big><code>'''ilovegold'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">Make Your Equipments and Auras Gold</span>
+|Level 1
+|style="background:#; color:#15FF00;" | '''''Always Active'''''
+|-
+|<big><code>'''ilovered'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">Make Your Equipments and Auras Red</span>
+|Level 1
+|style="background:#; color:#15FF00;" | '''''Always Active'''''
+|-
+|<big><code>'''ilovepink'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">Make Your Equipments and Auras Pink</span>
+|Level 1
+|style="background:#; color:#15FF00;" | '''''Always Active'''''
+|-
+|<big><code>'''plsno'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">Make you go invisible, unable to move, remove name tag and can't interact with anything (Rejoin Needed)</span>
+|Level 1
+|style="background:#; color:#15FF00;" | '''''Always Active'''''
+|-
+|<big><code>'''plsyes'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;"> Kicks you from the game with the message "No!" (Have to Rejoin)</span>
+|Level 1
+|style="background:#; color:#15FF00;" | '''''Always Active'''''
+|-
+|<big><code>'''VienyisaMeany'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">A message will pop up on your screen "Vieny = Sad" (Last 5 Seconds)</span>
+|Level 1
+|style="background:#; color:#15FF00;" | '''''Always Active'''''
+|-
+|<big><code>'''BGMisgreen'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">Randomize the size of your head</span>
+|Level 1
+|style="background:#; color:#15FF00;" | '''''Always Active'''''
+|-
+|<big><code>'''[-][-][-][-][-][-][-]'''</code></big>
+|<span style=" display:inline-block; border:2px solid #444; border-radius:10px; padding:4px;">Personal message about how the developers feel working on Swordburst 2</span>
+|Level 1
+|style="background:#; color:#15FF00;" | '''''Always Active'''''
+|}
+</div>
+</tabber>
+
+== '''How To Redeem''' ==
+• Open The Menu and navigate over to the Wrench Icon (Setting)
+at the top is the box where you can use the currently Available Codes.
+[[File:WheretoCode.png|800px]]
+
+== '''Trivia''' ==
+* Codes system were finally added on''' December 15th, 2025'''.
+* <s>There are some hidden codes, that only does funny things to your character. You can find them on BGM's Video about code [https://www.youtube.com/watch?v=BlzWtxWUg5s <nowiki>[Here]</nowiki>]</s>  The video has been privated as of ???.
+
+[[Category:Information]]

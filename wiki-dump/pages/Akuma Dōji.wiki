@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Akuma Dōji.png | Icon
+20251220145145856.jpg | In-game (Current)
+Akuma Doji In-game.png | In-game (Old)
+</gallery>
+|type=Limited SOTE Scythe
+|rarity=Legendary
+|level=250
+|dmg=Clean: 5,800
+Max: 11,600
+|crit=18%
+|abilities=*+20% Health Regeneration
+*+20% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 30,000,000
+|obtain=[[Helmfirth Exclusive Shop]]|description=TBA}}
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 250 Scythe, purchasable for 30,000,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a 18% critical chance and does 5,800 damage. When [[Upgrading|upgraded]] to +20, it does 11,600 damage. In addition, it grants the user a +20% health regeneration buff and +20% stamina regeneration buff.
+
+== Trivia ==
+* This item was added to the [[Helmfirth Exclusive Shop]] on '''March 26th, 2025'''.
+
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/Takaya_Kagami Takaya Kagami]|source=[https://villains.fandom.com/wiki/Shikama_D%C5%8Dji Original Design]|desc=The Shikama Dōji scythe was created by Takaya Kagami for its original version in the Seraph of the End light novel, with Wit Studio also responsible for both the creation and visual adaptation for the anime.|img=[[File:Original design 36.jpg|200x200px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Scythe]]
+[[Category:2HSword]]
+[[Category:Level 250]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

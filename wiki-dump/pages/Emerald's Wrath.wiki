@@ -1,0 +1,51 @@
+{{Unavailable|type=item}}{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+plasmabreaker_icon.png | Icon
+plasmabreaker_in_game.png | In-game
+Plasma breaker 2.0.png | Plasma
+Emerald's wrath.png | Wrath
+Emerald's salt.png | Salt
+Emerald's wrath studio.png | Studio
+</gallery>
+| type = Contributor blade <small>(Greatsword)</small>
+| level = 1
+| rarity = Legendary
+| crit = 18%
+| dmg = Clean: 8,750
+Max: 17,500
+| obtain = EMERALDboy8000
+| abilities =11% Health Regeneration
+| description =}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> was a legendary level 1 Greatsword. This weapon can not be dropped as it is a [[Contributors Weapons]] made for [https://www.roblox.com/users/126585274/profile EMERALDboy8000ET]. It has a 18% critical chance and does 8,750 damage when clean and 17,500 when fully upgraded. In addition, it grants the user a +11% health regeneration buff.
+
+This weapon was created for [https://www.roblox.com/users/126585274/profile EMERALDboy8000ET]'s contributions to the Swordburst 2 game.
+==Trivia==
+*[https://www.roblox.com/users/126585274/profile EMERALDboy8000ET] was known for creating weapons and map assets for the 2022 [[Spooky Hollow (SB2 Event)|Spooky Hollow Event]], and for organizing the [[Winter Event 2022 (SB2 Event)|Winter Event 2022]] as well as creating mobs and map assets for it during his time as a contributor.
+**Despite no longer being a contributor, [https://www.roblox.com/users/126585274/profile EMERALDboy8000ET] has continued to help in Swordburst 2 development in minor roles of modeling assets for the game.
+***His later contributions after retiring as an official contributor include [[Hero's Triumph]], [[Hero's Guardian (Shield)|Hero's Guardian]], and additional graveyard themed map assets for the 2023 [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow Event]].
+***Even without currently having a custom weapon or formal recognition of a title like other contributors or helpers have, he still continues to support the game with contributions of meshes and models when needed.
+****He does have the Content Creator [[Cosmetic Tags|tag]] for his contributions to the game's community on his [https://www.youtube.com/@emeraldboy8000 Youtube channel].
+*This weapons was originally made for [https://www.roblox.com/users/1801714748/profile BGMMasterYTReal] by [https://www.roblox.com/users/126585274/profile EMERALDboy8000ET] as a redesign for his original Contributors Weapon which had the name '''Plasma Breaker'''.
+**After [https://www.roblox.com/users/1801714748/profile BGMMasterYTReal] changed his Contributors Weapon to [[Venom Fang]] and [https://www.roblox.com/users/126585274/profile EMERALDboy8000ET] became a contributor, the sword became [https://www.roblox.com/users/126585274/profile Emerald]'s weapon with the name '''Emerald's Wrath'''.
+*After [https://www.roblox.com/users/126585274/profile EMERALDboy8000ET] quit as a contributor, the name of his sword got changed to '''Emerald's Salt'''.
+**'''Emerald's Salt''' is the only known weapon in the game to heal mobs instead of damaging them.
+***The sword was later fully removed from the game.
+****[https://www.roblox.com/users/126585274/profile EMERALDboy8000ET] also got banned from Swordburst 2 for 6 months during this time, lasting from February to August in 2023.  The reason for this ban was for "info leaking", a common occurrence for contributors to do without permission.  Although [https://www.roblox.com/users/126585274/profile EMERALDboy8000ET] is the only known contributor to have received any form of significant punishment for this kind of action.
+*This weapon shares a resemblance to [[Jaws Of Hell]].  This is due to both weapons being based off of the same concept art.
+**'''Emerald's Wrath''' was created first.
+*
+[[Category:Greatsword]]
+[[Category:Contibutor]]
+[[Category:Legendary]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:2HSword]]
+[[Category:Contributor Weapon]]
+[[Category:Unobtainable]]
+[[Category:Items]]

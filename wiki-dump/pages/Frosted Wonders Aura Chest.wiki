@@ -1,0 +1,66 @@
+[[File:Frosted Wonders Aura Chest.png|center|thumb]]
+==Aura List==
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Christmas Spirit Aura
+| icon = Christmas Spirit.png
+| image1 = Christmas Spirit ING.png
+| image2 = Christmas Spirit GIF.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Jolly Mints Aura
+| icon = Jolly Mints.png
+| image1 = Jolly Mints ING.png
+| image2 = Jolly Mints GIF.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Glittering Aurora Aura
+| icon = Glittering Aurora.png
+| image1 = Glittering Aurora ING.png
+| image2 = Glittering Aurora GIF.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Snowstorm Aura
+| icon = Snowstorm.png
+| image1 = Snowstorm ING.png
+| image2 = Snowstorm GIF.gif
+
+
+}}
+|-
+{{Aura Gallery
+| title = North Star Aura
+| icon = North Star Aura.png
+| image1 = North Star ING.png
+| image2 = North Star GIF.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Prismatic Haze Aura
+| icon = Prismatic Haze.png
+| image1 = Prismatic Haze ING.png
+| image2 = Prismatic Haze GIF.gif
+
+}}
+|}
+
+[[Category:Burst Store]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

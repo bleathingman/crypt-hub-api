@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Nightcleave.png | Icon
+NightcleaveIng.png | In-game
+</gallery>
+| type = Katana
+| level = 180
+| rarity = Rare
+| crit = 15%
+| dmg = Clean: 3,038
+Max: 4,860
+| obtain = <s>[[Bloodshard Spider]]</s>
+| abilities =
+* +5% Health Regeneration
+* +2% Stamina Regeneration
+| description =}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 180 katana, dropped by [[Bloodshard Spider|Bloodshard Spiders]]. It has a 15% critical chance and does 3,038 damage. When [[Upgrading|upgraded]] to +10, it does 4,860 damage. In addition, it grants the user a +5% health regeneration buff and +2% stamina regeneration buff.
+
+The drop rate for this item is 1.5%.
+
+== Trivia ==
+
+* The color scheme of this sword closely resembles that of [[Entoloma Gloomlands]] swords such as [[Kinoko Edge]], [[Blazeguard]], and [[Zircon Buster]].
+* The '''Nightcleave''' is strangely extremely bent as seen on the handle and blade.
+[[Category:Katana]]
+[[Category:Drop Item]]
+[[Category:Rare]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Spooky Hollow]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Weapons]]
+[[Category:Level 180]]
+[[Category:Items]]

@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Dark Paladin Shield.png | Icon
+Dark Paladin Shield In-game.png | In-game
+</gallery>
+|type = Accessory (Shield)
+|obtain = [[Transylvania Shop]]
+|rarity = Common
+|def = 1,475
+|level = 88
+|abilities = +2% Health Regeneration
+|description = A Dark unholy shield looking, from height from player's head to toe
+|cost=[[File:ShopVelIcon.png|20px]] 75,000}}
+
+== Overview ==
+'''Dark Paladin Shield''' is a <span style="color:#AEAEAE">Common</span> level 88 accessory, purchasable for 75,000 [[Vel]] from the [[Transylvania Shop]] in [[Transylvania]]. It has 1,475 defense and grants the user a +2% health regeneration buff.
+
+== Trivia ==
+* This shield shares the same defense and the same shape as [[Light Paladin Shield]] and [[Void Paladin Shield]].
+* When equipped with [[Light Paladin Shield]] or [[Void Paladin Shield]], the player often receives a divided shield, favorable for cosmetics.
+* Due to the black color scheme, it fits well with most black armor, such as [[Demonic Pelt Armor]].
+
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Transylvania Shop]]
+[[Category:Regeneration]]
+[[Category:Shields]]
+[[Category:Accessory]]
+[[Category:Shop Item]]
+[[Category:Common]]
+[[Category:Level 92]]
+[[Category:Health]]
+[[Category:Shield]]
+[[Category:Items]]

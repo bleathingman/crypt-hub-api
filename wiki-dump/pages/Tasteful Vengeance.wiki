@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Tasteful Vengeance.webp | Icon
+Tasteful Vengeance in game.png | In-game
+</gallery>
+|type = CHICKEN (Greatsword)
+|obtain = [[The Evil Chicken]]
+|level = 1
+|rarity = Tribute
+|crit = 1%
+|dmg = 1
+|description = ???
+|abilities=
+*+1% Health Regeneration
+*+1% Stamina Regeneration
+}}
+==Overview==
+'''{{PAGENAME}}''' is a level 1 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Greatsword dropped by [[The Evil Chicken]] in [[Virhst Woodlands]] during the  April Fools' Day mini-event 2026. It has a 1% critical chance and deals 1 damage, this weapon cannot be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a +1% health regeneration buff and a +1% stamina regeneration buff.
+
+The drop rate for this item is 25%. 
+
+==Trivia==
+*'''Tasteful Vengeance''' was released with a bug that allowed it to be upgraded.
+**This was fixed shortly after on new servers.
+
+[[Category:Event Item]]
+[[Category:Drop Item]]
+[[Category:Tribute]]
+[[Category:Level 1]]
+[[Category:Greatsword]]
+[[Category:Weapons]]

@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Luminous Blade.png | Icon
+Luminous Blade in game 2.png | In-game
+</gallery>
+|type = Limited Longsword
+|obtain = [[Kloff, Marauder of the Frost]]
+|level = 225
+|rarity = Legendary
+|crit = 12%
+|dmg = 9,600
+|description =
+|cost=None
+|abilities=*+15% Health Regeneration
+*+15% Stamina Regeneration
+}}
+
+== Overview ==
+'''Luminous Blade''' is a <span style="color:#970DAA">Legendary</span> level 225 Longsword dropped by [[Kloff, Marauder of the Frost]] in [[Frosty Fields]] during the 2024 Winter Event. It has an 12% critical chance and deals 9,600 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +15% stamina and health regeneration buff.
+
+The drop rate for this item was 0.2%.
+
+== Trivia ==
+*This is incorrectly labeled as a rapier in game.
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 225]]
+[[Category:Rapier]]
+[[Category:Mini-Boss Drop]]
+[[Category:Event Mini-Boss Drop]]

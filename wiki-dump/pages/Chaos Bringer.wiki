@@ -1,0 +1,51 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.25|type=item}}
+{{Item infobox
+|image = <gallery>
+Chaos Bringer.png | Icon
+Chaos Bringer In-game.png | In-game
+Chaos Bringer In-game Zoomed.png | In-game (Zoomed)
+Chaos Bringer Aura Effect GIF.gif | Aura Effect
+Borderlands-3-Legendary-Shield-Rough-Rider.jpg | Borderlands 3
+</gallery>
+|type = Sakura Shield (Accessory)
+|rarity = Tribute
+|level = 400
+|def = 200,000
+|obtain = [[Eternal Garden]] 
+|description =
+|name=Chaos Bringer
+|abilities=*+25% Health regeneration
+*+25% Stamina regeneration
+}}
+
+==Overview==
+'''{{PAGENAME}}''' is a level 400 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Shield, dropped by [[Tworz, The Ancient]], [[Eternal Blossom Knight]] and [[Ancient Blossom Knight]] in [[Eternal Garden]]. It has 200,000 defense and grants a +25% health and stamina regeneration buff.
+
+The drop rate for this item is:
+*0.003% (1/33,333) from [[Ancient Blossom Knight]]s. [[File:Ancient Blossom Knight.png|20x20px]]
+*0.0034% (1/29,411) from [[Eternal Blossom Knight]]s. [[File:Eternal Blossom Knight.png|20x20px]]
+*0.0067% (1/14,925) from [[Tworz, The Ancient]]. [[File:MinibossIcon.png|20x20px]]
+
+==Trivia==
+*Using dual '''{{PAGENAME}}''' with [[Bloodsail Marauder]] gives the player the max obtainable HP of 1,401,000.
+**This shield has more defense but less regeneration than the tier 3 burst shield, [[Svalinn]].
+*For some reason this accessory is classified as a shield even though it appears to be a badge.
+*The model of '''{{PAGENAME}}''' is from Rynzlir's contributor shield, '''Peacekeeper'''.
+**'''{{PAGENAME}}''' and '''Peacekeeper''' are based on the Rough Rider shield from Borderlands 3.
+
+[[Category:Eternal Garden]]
+[[Category:Drop Item]]
+[[Category:Tributes]]
+[[Category:Shield]]
+[[Category:Accessory]]
+[[Category:Level 400]]
+[[Category:Tribute]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]
+[[Category:Mini-Boss Drop]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:F12.25]]

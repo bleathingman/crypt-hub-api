@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Item infobox
+|name = Portalripper
+|image =
+<gallery>
+Portalripper.png | Icon
+Screenshot 132.png | In-game
+</gallery>
+|type = Rapier
+|raritg = Rare
+|level = 135
+|dmg = Clean: 1.823
+Max: 2,916
+|abilities =
++4% Health Regeneration
+|crit = 11%
+|obtain = [[Command Falcon]]
+|rarity = Rare
+}}
+==Overview==
+'''Portalripper''' is a <span style="color:#117CAE">Rare</span> level 135 rapier that is dropped by [[Command Falcon|Command Falcons]] in [[Hypersiddia]]. It has an 11% critical chance and does 1,823 damage. When upgraded to +15, it does 2,916 damage. In addition, it grants the user a +4% health regeneration buff.
+
+The drop rate for this item is 1%.
+
+==Trivia==
+*This weapon was created and modeled by [https://www.roblox.com/users/57436909/profile Wiseman_Matt]. 
+**It was originally intended to be a longsword, hence its resemblance to one.
+
+* This sword's icon is extremely similar to [[Achromatic Soul]] as they have a near-identical color scheme and they both resemble longswords.
+*Judging by its name, this weapon could be a weaker counterpart of [[Voidripper]].
+*Upon the release of '''Hypersiddia'''<nowiki/>'s dungeon, this sword was accidentally made unobtainable for just under a month.
+*The pommel of this sword seems <nowiki/>very similar to the [[Fire Seeker Shield]].
+*This sword was accidentally rem<nowiki/>oved from drops at one point during the Floor 11 Dungeon update.
+
+[[Category:Rapier]]
+[[Category:Weapons]]
+[[Category:Rare]]
+[[Category:Drop Item]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Level 135]]
+[[Category:Regeneration]]
+[[Category:Health]]

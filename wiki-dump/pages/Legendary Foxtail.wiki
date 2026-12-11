@@ -1,0 +1,17 @@
+{{ItemID}}
+{{Item_infobox|name = Legendary Foxtail|image = <gallery>
+Legendary Foxtail.png | Icon
+LfoxIng.png | In-game
+</gallery>|type = Accessory (Tail)|rarity = Rare|obtain = [[Burst Store]]
+|cost = 399 [[File:RobuxIcon.png|15px]]
+|level = 1}}
+== Overview ==
+'''Legendary Foxtail''' is a <span style="color:#117CAE">Rare</span> level 1 accessory, purchasable for 399R$ in the [[Burst Store]].
+== Trivia ==
+* Despite this accessory being named '''Legendary Foxtail''', it's not a <span style="color:#970DAA">Legendary</span> accessory.
+* This accessory is a remodel of the [[Orange Foxtail]], but with more tails.
+[[Category:Burst Store]]
+[[Category:Rare]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Level 1]]

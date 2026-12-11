@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|type = Armor
+|obtain = [[Desert Vulture]]
+|level = 46
+|rarity = Uncommon
+|def = Clean: 2,382
+Max: 3,334
+|description = A set of chainmail layered underneath some dusty steel plating. It was once donned by medieval paladins before being lost to the sands.
+|image = <gallery>
+Paladin Armor.png | Icon
+Paladin_Front.png | In-game (Front)
+Paladin_Back.png | In-game (Back)
+paladinsbo.png | SBO
+</gallery>
+}}
+
+== Overview ==
+
+'''Paladin Armor''' is <span style="color:#2BAA44">Uncommon</span> level 46 armor, dropped by [[Desert Vulture]]s in [[Desolate Dunes]]. At base, it has a 2,382 defense. When [[Upgrading|upgraded]] to +10, it provides the player 3,334 defense.
+
+The drop rate for this item is 2%.
+<br style="clear:both;" />
+
+== Trivia ==
+* The name '''Paladin Armor '''originated from an armor back in ''SwordBurst: Online.''
+* This armor's texture resembles mid-14th-15th-century medieval European chain and plate mail armor.
+[[Category:Armor]]
+[[Category:Uncommon]]
+[[Category:F5]]
+[[Category:Drop Item]]
+[[Category:Level 46]]
+[[Category:Desolate Dunes]]

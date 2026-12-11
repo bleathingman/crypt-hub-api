@@ -1,0 +1,39 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.25|type=item}}
+{{Item_infobox
+|name = Blossom Piercer
+|type = Rapier
+|Level = 350
+|rarity = Rare
+|dmg = Clean: 11,915 
+Maxed: 19,064
+|crit = 11%
+|obtain = [[Tworz, The Ancient]]
+|image = <gallery>
+Blossom Piercer.png | Icon
+Blossom Piercer In Game.png | In-game
+</gallery>
+|abilities=
+*+16% health regeneration
+*+16% stamina regeneration
+|level=350}}
+
+== Overview ==
+'''Blossom Piercer''' is a <span style="color:#117CAE">Rare</span> level 350 Rapier drop by [[Tworz, The Ancient]] in [[Eternal Garden]]. It has an 11% critical chance and deal 11,915  damage. When upgraded to +15, it does 19,064 damage. In addition, it grants the user a +11% health and stamina regeneration buff.
+
+The drop rate for this item is 1%.
+
+== Trivia ==
+
+[[Category:Items]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Rapier]]
+[[Category:Eternal Garden]]
+[[Category:Level 350]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Regeneration]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:F12.25]]

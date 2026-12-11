@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|name=Palm Leaf Cleaver
+|type=Longsword
+|rarity=Uncommon
+|level=5
+|dmg=Level Based
++3 per level
+|crit=5%
+|abilities=+4% Health Regeneration
++4% Stamina Regeneration
+|obtain=[[Gorilla Berserker]]
+|image=<gallery>
+Palm Leaf Cleaver.png | Icon
+Palm Leaf Cleaver in-game.png| In-game
+</gallery>}}
+== Overview ==
+'''Palm Leaf Cleaver''' is a {{Uncommon}} level 5 Longsword, dropped by [[Gorilla Berserker]] in [[Virhst Woodlands]]. It has a 5% critical chance and deals damage based on the player's level. This weapon can not be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a +4% health regeneration and a +4% stamina regeneration buff.
+
+The drop rate for this item is '''50% (1/2)'''.
+
+== Trivia ==
+
+* This item was added to the game on '''June 9th, 2026'''.
+
+[[Category:Event]]
+[[Category:Uncommon]]
+[[Category:Items]]
+[[Category:Longsword]]
+[[Category:Weaponsd]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Virhst Woodlands]]
+[[Category:Level 5]]
+[[Category:Damage Scaling]]
+[[Category:Weapons]]

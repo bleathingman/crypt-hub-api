@@ -1,0 +1,32 @@
+{{ItemID}}
+== Overview ==
+{{Item infobox
+|type = Accessory (Cape)
+|obtain = [[Burst Store]]
+|cost = 250 [[File:RobuxIcon.png|15px]]
+|rarity = Uncommon 
+|level = 1
+|abilities =
+* +3% Health Regeneration
+* +12% Stamina Regeneration
+|image = <gallery>
+Priest Cloak.png | Icon
+PriestCloak-IG.png | In-game
+</gallery>
+}}
+
+[[Priest Cloak]] is an <span style="color:#2BAA44">Uncommon</span> level 1 accessory, purchasable for 250R$ in the [[Burst Store]]. It grants the user +3% health regeneration and +12% stamina regeneration buffs.
+
+== Trivia ==
+* Its rarity was originally <span style="color:#117CAE">Rare</span>, but was changed to <span style="color:#2BAA44">Uncommon</span>.
+* Later in recent changes, the cape's color has been changed with a nice pattern along with it, and [[Velvet Cloak]].
+*Since '''v170''', '''Priest Cloak''' and '''Velvet Cloak''' seem to be opposites, having opposing colors and regenerative boosts.
+[[Category:Accessory]]
+[[Category:Uncommon]]
+[[Category:Burst Store]]
+[[Category:Robux]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Level 1]]
+[[Category:Health]]
+[[Category:Items]]

@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name=Floral Haze|image=<gallery>
+Floral Haze Icon.png | Icon
+floral haze.png | In-game
+Floral Haze Effect2.gif | Effect
+</gallery>|type=FL Limited Rapier|rarity=Rare|level=40|dmg=Damage based on level. +13 per level.|crit=6%|obtain=*[[Guardian's Vessel]]
+*[[Eternal Domain Dungeon]]|cost=|abilities=+10% stamina regeneration
++10% health regeneration}}
+
+== Overview ==
+'''Floral Haze''' is a <span style="color:#117CAE">Rare</span> level 40 Rapier dropped by [[Guardian's Vessel]] in [[Eternal Domain]] or [[Eternal Domain Dungeon]] during the 2025 Swordburst 2 x Fabled Legacy collaboration. It has a 6% critical chance and deals damage based on the player's level (+13 per level). In addition, it grants the user a +10% stamina regeneration buff and a +10% health regeneration buff.
+
+*The drop rate for this item is '''2% (1/50)''' from [[Guardian's Vessel]] on [[Eternal Domain]].
+*The drop rate for this item is '''10% (1/10)''' from [[Eternal Domain Dungeon]].
+
+== Trivia ==
+* This sword is the original cosmetic weapon of [https://fabled-legacy-roblox.fandom.com/wiki/Cosmetics#Shop_Weapons Fabled Legacy].
+* This weapon was added to the game on '''August 16th, 2025.'''
+* This weapon was untradeable when it was added to the game. It later became tradeable after the Swordburst 2 x Fabled Legacy collaboration ended on '''September 21st, 2025'''.
+
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Rare]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Mini-Boss Drop]]
+[[Category:Rapier]]
+[[Category:Level 40]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Damage Scaling]]

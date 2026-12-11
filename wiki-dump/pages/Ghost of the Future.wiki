@@ -1,0 +1,33 @@
+{{unavailable|type=Mini-boss}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = Ghost of the Future.png
+|found = *[[Frosty Fields 2024]]
+*[[Frosty Fields|Frosty Fields 2023]]
+*[[Old Helmfirth]]
+|respawn time = 45s
+|hp = 450 Hits
+|exp = 545
+|vel = 5,000-7,500
+|dmg=6%
+|drops = 
+*[[Memories From The Future]] [[File:Memories From The Future.png|20x20px]]
+*[[Cerulean Gilded Blade]] [[File:Cerulean Gilded Blade.png|20x20px]]
+*[[Evergreen Lance]] [[File:Evergreen Lance.png|20x20px]]
+*[[Frostbite Reaver]] [[File:Frostbite Reaver.png|20x20px]]
+*[[Frostbite Reaper]] [[File:Frostbite Reaper.png|20x20px]]
+|type=Event Mini-boss
+|description=
+}}
+
+==Overview==
+'''{{PAGENAME}}''' is a mini-boss in [[Frosty Fields 2024|Frosty Fields]], found in [[Old Helmfirth]]. When defeated, it grants the player with 445 [[Experience]] and 5,000-7,500 [[Vel]]. They have a 0.1% chance to drop [[Memories From The Future]], [[Cerulean Gilded Blade]] or [[Evergreen Lance]], a 0.25% chance to drop [[Frostbite Reaver]] and a 0.005% (1/20,000) chance to drop [[Frostbite Reaper]].
+
+
+[[Category:Event Mini-Boss]]
+[[Category:Event]]
+[[Category:Mini-Boss]]
+[[Category:Frosty Fields]]
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:Event Mob]]

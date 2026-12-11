@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|type=Mecha Shield (Accessory)
+|rarity=Rare
+|level=200
+|obtain=[[Helmfirth Exclusive Shop]]
+|image=<gallery>
+Mecha Shield.png | Icon
+1724181524457.jpg | In-game
+</gallery>
+|abilities=
+*+9% Health Regeneration
+*+9% Stamina Regeneration
+|def=19,000
+|cost=[[File:ShopVelIcon.png|20px]] 2,600,000}}
+
+==Overview==
+'''{{PAGENAME}}''' is a level 200 <span style="color:#117CAE">Rare</span> Accessory purchasable for 2,600,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has 19,000 defense and grants a +9% stamina and 9% health regeneration buff.
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''August 3rd, 2024'''.
+
+
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/Yoshikazu_Yasuhiko Yoshikazu Yasuhiko]|source=[https://en.wikipedia.org/wiki/Gundam Original Design]|desc=The RX-0 Full Armor Unicorn Gundam Plan B is a mecha from the series 'Mobile Suit Gundam: Unicorn.' The design of this mecha, including its axe and shield, is by Yasuhiko Yoshikazu, a well-known mecha designer and animation director in the Gundam franchise and Sunrise team, which is responsible for the production of the anime, is in charge of the visual adaptation.|img=[[File:ShieldUni.png | Mecha-Shield|260x240px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Rare]]
+[[Category:Accessory]]
+[[Category:Level 200]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

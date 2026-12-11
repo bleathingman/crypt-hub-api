@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Seraphim's Light.png | Icon
+Seraphim's Light In-game.png | In-game
+Seraphim's Light Gif.gif | Effect
+</gallery>
+|type=Limited Light Sword <small>(Spear)</small>
+|rarity=Tribute
+|level=435
+|dmg=Clean: 34,000
+Max: 68,000|crit=40%|abilities=*+68% Health Regeneration
+*+30% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 500,000,000
+|obtain=[[Helmfirth Exclusive Shop]]}}
+
+'''Seraphim's Light''' is a {{Tribute}} level 435 Spear, purchasable for 500,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 40% critical chance and deals 34,000 damage. When [[Upgrading|upgraded]] to +20, it does 68,000 damage. In addition, it grants the user a +68% health regeneration buff and a +30% stamina regeneration buff.
+
+== Trivia ==
+
+* This weapon was added to the [[Helmfirth Exclusive Shop]] on '''September 21st, 2025.'''
+* It deals less damage than [[Guardian's Divine Harbinger]] despite it being level 415 Spear.
+* This weapon has an built-in aura. (<small>See effect for details)</small>
+
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Spear]]
+[[Category:Level 415]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

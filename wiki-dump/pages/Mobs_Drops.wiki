@@ -1,0 +1,4148 @@
+== Overview ==
+In Swordburst 2 there are 3 types of mobs with 1 subcategory of mobs. The types of mobs are normal, mini-boss, and boss, with the subcategory being event mobs. (Also a side note about the floors [[Helmfirth]] (floor 6) is not on this table because there are no mobs on this floor). A guide to all (Mini-)Bosses can be found [[Routes|here]].
+
+On some floors there are [[Tributes]].
+==='''Event Mobs'''===
+Event mobs also have the 3 types of mobs, however the difference between floor mobs and event mobs, is that event mobs take and deal damage on a percentage base, rather than damage base. This puts all players on equal standing while doing an event.
+
+=='''Drop Table'''==
+Drop tables for all mobs were changed on February 14th, 2023. Previously, each item had its own drop rate and each mob had its own respawn timers, but that has since been changed to a more uniform system across all floors. The new drop table and respawn timers act according to the below stats. After May 9th, 2023, many of these drop chances were buffed, excluding the Mini-boss <span style="color:#970DAA">Legendary</span> drop chance. 
+
+====Normal====  
+
+*30 second respawn timer
+*4% <span style="color:#AEAEAE">Common</span> drop chance (1/25)
+*2% <span style="color:#2BAA44">Uncommon</span> drop chance (1/50)
+*1% <span style="color:#117CAE">Rare</span> drop chance (1/100)
+*0.083% <span style="color:#970DAA">Legendary</span>/<span style="color:#7333E7">Skill</span> drop chance (1/1,204)
+
+'''Mini-boss'''
+
+*45 second respawn timer
+*6% <span style="color:#AEAEAE">Common</span> drop chance (1/17)
+*3% <span style="color:#2BAA44">Uncommon</span> drop chance (1/33)
+*1.5% <span style="color:#117CAE">Rare</span> drop chance (1/67)
+*0.125% <span style="color:#970DAA">Legendary</span>/<span style="color:#7333E7">Skill</span> drop chance (1/800)
+
+'''Boss''' 
+
+*90 second respawn timer
+*12% <span style="color:#AEAEAE">Common</span> drop chance (1/8)
+*6% <span style="color:#2BAA44">Uncommon</span> drop chance (1/17)
+*3% <span style="color:#117CAE">Rare</span> drop chance (1/33)
+*0.25% <span style="color:#970DAA">Legendary</span>/<span style="color:#7333E7">Skill</span> drop chance (1/400)
+
+<small>Note: in some cases mobs can have irregular drop rates, such as all [[Sector-235]] mini-bosses having 0.1% <span style="color:#970DAA">Legendary</span> drop chance.</small>
+
+<small>[[Ramseis, Chef of Souls|Ramseis]], [[Aeganatos, The Sunken Sovereign|Aeganatos]] and [[Azeis, Spirit of the Blossom|Azeis]] have 60 second spawn time, instead of the standard 90 seconds for all other main bosses.</small>
+
+<small>Since April 11th, 2024, each floor has its own <span style="color:#AB8C42">Tribute</span> drop chance. [[Tributes|Check them out here]]</small>
+
+'''All normal mobs in [[Hypersiddia]] and [[Sector-235]]''' 
+* 0.8% [[Upgrade Crystal|Legendary Upgrade Crystal]] drop chance (1/125)
+
+==Multi-Drop==
+<div class="mw-collapsible mw-collapsed" style="border: 1px solid #ccc; padding: 30px; margin-bottom: 20px; background-color: #202020;">
+<div class="mw-collapsible-toggle">[Click to Expand/Collapse]</div> <div class="mw-collapsible-content">
+<br><br>
+Mobs may occasionally drop multiple items, known as a <b>multi-drop</b>. Assuming that all possible drops from the same mob have the same drop rate, the probability of a multi-drop is
+
+<math>\left(\frac{p}{100}\right)^n</math>
+
+where '''''n''''' is the number of drops obtained, and '''''p''''' is the drop rate as a percentage. In general, the chance of a multi-drop is simply the product of the drop rates of the items one wants to get, expressed in decimal format. For example, the chance of dropping a Durendal is 0.25%, and the chance of dropping a Scarlet Katana is 3%. Hence, the probability of getting a Durendal + Scarlet Katana multi-drop is
+
+<math>\left(\frac{0.25}{100}\right)\left(\frac{3}{100}\right) = \frac{3}{40 \ 000} = 0.0075%</math>
+
+== Drop Odds Calculation ==
+We can calculate the probability of getting a drop in N tries. The odds of getting a drop in N tries is 1 - (odds of not getting a drop in N tries), and the odds of not getting a drop in N tries is <math>\left(1 - \text{drop chance}\right)^n</math>. So the overall formula is
+
+<math>P = 1 -\left(1 - d\right)^N</math>, where P is the probability of getting the drop, d is the drop chance, and N is the number of trials.
+
+Rearranging and taking the log to get N gives
+
+<math>N = \frac{\log\left(1 - P\right)}{\log\left(1 - d\right)} = \log_{1-d}(1 - P)</math> 
+
+So let's say the drop chance is .125%, as it is for [[Undying Flame Essence]].  Since percents are hundredths, this is 0.00125 in decimal. Let's say we want P to be .5, meaning we are asking at what point do we have 50-50 odds of having gotten the drop:
+
+<math>N = \frac{\log\left(.5\right)}{\log\left(.99875\right)}</math> = 554 tries.
+
+Note that this does not mean that double that number of tries gets you a 100% chance; the universe owes you nothing, and you can be arbitrarily unlucky, which is why the pity system for an important untradeable item like  [[Undying Flame Essence]] is critical. For example, to have 99% odds of getting the drop would be
+
+<math>N = \frac{\log (0.01)}{\log (.99875)}</math> = 3,682 tries!
+
+You can also use the original formula for P to determine how lucky you were to get a particular drop. If you got this drop after only 3 attempts, that would be
+
+<math>P =1 -\left(0.99875\right)^3</math> = 0.003745 or a roughly 1 in 267 chance.
+
+These formulas can be used to gauge the difficulty of obtaining certain drops and hence their trading value.
+</div></div>
+==Mobs/Drops==
+<div style="border: 1px solid #4776AD; padding: 10px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 15px; clear: both;">
+*<b>All mobs in this table have a '''1 in 1,000,000''' chance to drop [[Angel's Grace]].<br>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="90" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1" bordercolor="#f3c22b" bordersize="1" ;="" clear:="" both;"="">
+Angel's Grace.png|<center><b><big>[[Angel's Grace]]</big></b></center>|link=Angel's Grace
+</gallery>
+|}
+*The  [[Tributes|<span style="color:#AB8C42">Tributes</span>]] shown in the table are [[Tributes|<span style="color:#AB8C42">Tributes</span>]] with their original drop rates (All floor mobs drop them except the boss). If they are not [[Tributes|<span style="color:#AB8C42">Tributes</span>]] that do this, they will only be shown in the drop table of the mob/boss that drops them.</b>
+</div>
+<br>
+<tabber>
+Events =
+<h2>Events</h2>
+
+<h2 style="clear:both;">[[Gorrock the Grove Protector|ThanksGiving Event]] <span style="color:#d50000>(Finished)</span></h2>
+===Boss===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #671b0e" | Enemy
+! style="text-align:center; background-color: #671b0e" | Respawn Time
+! style="text-align:center; background-color: #671b0e" | Health
+! style="text-align:center; background-color: #671b0e" | Exp
+! style="text-align:center; background-color: #671b0e" | Damage
+! class="unsortable" style="text-align:center; background-color: #671b0e" | Vel
+! class="unsortable" style="text-align:center; background-color: #671b0e" | Drops
+|-
+|[[File:BossIcon.png|20px]] [[Gorrock the Grove Protector]]
+|1m 30s
+|125,000
+|175
+|5%
+|100 - 300
+| {{ItemIcon|Skeletal Skewer}} {{ItemIcon|Vindicator}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+<h2 style="clear:both;">[[Destroyed Arcadia]] <span style="color:#d50000>(Finished)</span></h2> 
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #5a3a39" | Enemy
+! style="text-align:center; background-color: #5a3a39" | Respawn Time
+! style="text-align:center; background-color: #5a3a39" | Health
+! style="text-align:center; background-color: #5a3a39" | Exp
+! style="text-align:center; background-color: #5a3a39" | Damage
+! class="unsortable" style="text-align:center; background-color: #5a3a39" | Vel
+! class="unsortable" style="text-align:center; background-color: #5a3a39" | Drops
+|-
+|[[Goblin Bandit]]
+|30s
+|12 Hits
+|7
+|8%
+|5-21
+| -
+|-
+|[[Goblin Thief]]
+|30s
+|20 Hits
+|10
+|10%
+|15-35
+| -
+|}
+
+===Boss===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #5a3a39" | Enemy
+! style="text-align:center; background-color: #5a3a39" | Respawn Time
+! style="text-align:center; background-color: #5a3a39" | Health
+! style="text-align:center; background-color: #5a3a39" | Exp
+! style="text-align:center; background-color: #5a3a39" | Damage
+! class="unsortable" style="text-align:center; background-color: #5a3a39" | Vel
+! class="unsortable" style="text-align:center; background-color: #5a3a39" | Drops
+|-
+|[[File:BossIcon.png|20px]] [[Orc|'''Orc''']]
+|60s
+|140 Hits
+|55
+|10%
+|50-136
+| [[File:Galactic Helm.png|20x20px|link=https://www.roblox.com/catalog/1829328892]]
+|}
+
+<h2 style="clear:both;">[[Goblin Hideout]] <span style="color:#d50000>(Finished)</span></h2>
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #46331e" | Enemy
+! style="text-align:center; background-color: #46331e" | Respawn Time
+! style="text-align:center; background-color: #46331e" | Health
+! style="text-align:center; background-color: #46331e" | Exp
+! style="text-align:center; background-color: #46331e" | Damage
+! class="unsortable" style="text-align:center; background-color: #46331e" | Vel
+! class="unsortable" style="text-align:center; background-color: #46331e" | Drops
+|-
+|[[Cave Kobold]]
+|30s
+|10 Hits
+|1
+|4%
+|0
+| -
+|-
+|[[Cave Spiderworm]]
+|30s
+|15 Hits
+|1
+|6%
+|0
+| -
+|-
+|[[Goblin Bandit]]
+|30s
+|12 Hits
+|7
+|6%
+|5-21
+| -
+|-
+|[[Goblin Thief]]
+|30s
+|20 Hits
+|10
+|7%
+|15-35
+| -
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #46331e" | Enemy
+! style="text-align:center; background-color: #46331e" | Respawn Time
+! style="text-align:center; background-color: #46331e" | Health
+! style="text-align:center; background-color: #46331e" | Exp
+! style="text-align:center; background-color: #46331e" | Damage
+! class="unsortable" style="text-align:center; background-color: #46331e" | Vel
+! class="unsortable" style="text-align:center; background-color: #46331e" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] [[Kobold Lord|'''Kobold Lord''']]
+|180s
+|100 Hits
+|1
+|4%
+|0
+| -
+|-
+|[[File:MinibossIcon.png|20px]] [[Berserk Spiderworm|'''Berserk Spiderworm''']]
+|180s
+|60 Hits
+|1
+|4%
+|0
+| -
+|-
+|[[File:MinibossIcon.png|20px]] [[Orc Chief|'''Orc Chief''']]
+|180s
+|140 Hits
+|55
+|4%
+|50-150
+| -
+|-
+|[[File:BossIcon.png|20px]] [[Orc King|'''Orc King''']]
+|180s
+|200 Hits
+|75
+|4%
+|250-700
+| [[File:Incredibles 2 Backpack.png|20x20px|link=https://www.roblox.com/catalog/1886253490]]
+|}
+
+<h2 style="clear:both;">[[Catacombs (Powers Event)|Catacombs]] <span style="color:#d50000>(Finished)</span></h2>
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #021c35" |Enemy
+! style="text-align:center; background-color: #021c35" |Wave
+! style="text-align:center; background-color: #021c35" |Health
+! style="text-align:center; background-color: #021c35" |Exp
+! style="text-align:center; background-color: #021c35" |Damage
+! class="unsortable" style="text-align:center; background-color: #021c35" |Vel
+! class="unsortable" style="text-align:center; background-color: #021c35" |Drops
+|-
+|[[Ruin Kobold Knight]]
+|1
+|6 Hits
+|15
+|75
+|1 - 26
+| -
+|-
+|[[Ruined Kobold Knight]]
+|1, 2
+|12 Hits
+|15
+|75
+|1 - 26
+| -
+|-
+|[[Pearl Keeper]]
+|2
+|15 Hits
+|15
+|75
+|1 - 26
+| {{ItemIcon|Dusty Robe}}
+|-
+|[[Giant Ruins Hornet]]
+|2, 3
+|18 Hits
+|15
+|75
+|1 - 26
+| {{ItemIcon|Cyclone Blade}}
+|-
+|[[Icewhal]]
+|3
+|22 Hits
+|15
+|75
+|1 - 26
+| {{ItemIcon|Chilling Edge}} {{ItemIcon|Crystal Espada}}
+|-
+|[[Alpha Icewhal|'''Alpha Icewhal''']]
+|3
+|35 Hits
+|15
+|75
+|1 - 26
+| {{ItemIcon|Cerberus}} {{ItemIcon|Frost Bite}}
+|-
+|[[Bamboo Spiderling]]
+|4-5
+|18 Hits
+|15
+|75
+|1 - 26
+| -
+|-
+|[[Bamboo Spider]]
+|4, 5, 6
+|24 Hits
+|15
+|75
+|1 - 26
+|{{ItemIcon|Elfie Blade}}
+|-
+|[[Boneling]]
+|4
+|22 Hits
+|15
+|75
+|1 - 26
+|{{ItemIcon|Storm Breaker}}
+|-
+|[[Sand Scorpion]]
+|5, 6, 7
+|24 Hits
+|15
+|75
+|1 - 26
+|{{ItemIcon|Sabaku}} {{ItemIcon|Desert Shroud}}
+|-
+|[[Green Patrolman]]
+|6, 7, 8, 9, 10
+|24 Hits
+|15
+|75
+|1 - 26
+|{{ItemIcon|Sandgem Blade}}
+|-
+|[[File:MinibossIcon.png|20px]] [[Fire Scorpion|'''Fire Scorpion''']]
+|5
+|170 Hits
+|6
+|75
+|1 - 26
+|{{ItemIcon|Heremus}} {{ItemIcon|Necromancer's Cloak}}
+|-
+|[[Patrolman Elite]]
+|7, 8, 9, 10
+|24 Hits
+|15
+|75
+|1 - 26
+| {{ItemIcon|Sandstorm}}
+|-
+|[[Centaurian Defender]]
+|8, 9, 10
+|40 Hits
+|15
+|75
+|1 - 26
+| {{ItemIcon|Sunray Buster}}
+|-
+|[[File:BossIcon.png|20px]] [[Sa'jun (Catacombs)|'''Sa'jun''']]
+|10
+|225 Hits (Base)
+|6
+|75
+|1 - 26
+| {{ItemIcon|Sand Aerosol}} {{ItemIcon|Flame Hammer}} {{ItemIcon|Lightning Hammer}} {{ItemIcon|Fiery Sabre}} {{ItemIcon|Necromancer's Plate}} {{ItemIcon|Golem Shield}} {{ItemIcon|Stamina Regen Necklace}} {{ItemIcon|Upgrade Protection Scroll}} [[File:Power Pauldrons.png|20x20px|link=https://www.roblox.com/catalog/2713325342]] {{ItemIcon|Infinity Slash}}
+|}
+
+<h2 style="clear:both;">[[Snowflake Gorge (SB2 Event)|Snowflake Gorge]] <span style="color:#d50000>(Finished)</span></h2>
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #18abc2" | Enemy
+! style="text-align:center; background-color: #18abc2" | Respawn Time
+! style="text-align:center; background-color: #18abc2" | Health
+! style="text-align:center; background-color: #18abc2" | Exp
+! style="text-align:center; background-color: #18abc2" | Damage
+! class="unsortable" style="text-align:center; background-color: #18abc2" | Vel
+! class="unsortable" style="text-align:center; background-color: #18abc2" | Drops
+|-
+|[[Evergreen Sentinel]]
+|25s
+|35 Hits
+|70
+|4%
+|10 - 100
+| {{ItemIcon|Icebreaker}} {{ItemIcon|Upgrade Protection Scroll}} {{ItemIcon|Summon Tree}}
+|-
+|[[Crystalite]]
+|25s
+|18 Hits
+|60
+|3%
+|10 - 40
+| {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Gemulite]]
+|25s
+|25 Hits
+|60
+|3%
+|10 - 40
+| {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Icy Imp]]
+|30s
+|30 Hits
+|80
+|4%
+|10 - 45
+| {{ItemIcon|Crystalline}}
+|}
+
+===Boss===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #18abc2" | Enemy
+! style="text-align:center; background-color: #18abc2" | Respawn Time
+! style="text-align:center; background-color: #18abc2" | Health
+! style="text-align:center; background-color: #18abc2" | Exp
+! style="text-align:center; background-color: #18abc2" | Damage
+! class="unsortable" style="text-align:center; background-color: #18abc2" | Vel
+! class="unsortable" style="text-align:center; background-color: #18abc2" | Drops
+|-
+|[[File:BossIcon.png|20px]] [[Wintula the Punisher|'''Wintula the Punisher''']]
+|35s
+|500 Hits
+|250
+|6%
+|17 - 451
+| {{ItemIcon|Permafrost}} {{ItemIcon|Peppermint Slasher}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+<h2 style="clear:both;">[[Egg Realm (SB2 Event)|Egg Realm 2021]] <span style="color:#d50000>(Finished)</span></h2>
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #b461d8" | Enemy
+! style="text-align:center; background-color: #b461d8" | Respawn Time
+! style="text-align:center; background-color: #b461d8" | Health
+! style="text-align:center; background-color: #b461d8" | Exp
+! style="text-align:center; background-color: #b461d8" | Damage
+! class="unsortable" style="text-align:center; background-color: #b461d8" | Vel
+! class="unsortable" style="text-align:center; background-color: #b461d8" | Drops
+|-
+|[[Crystalite]]
+|25s
+|18 Hits
+|60
+|2%
+|10 - 40
+| {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Gemulite]]
+|25s
+|25 Hits
+|60
+|2%
+|10 - 40
+| {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}}
+|}
+
+===Boss===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #b461d8" | Enemy
+! style="text-align:center; background-color: #b461d8" | Respawn Time
+! style="text-align:center; background-color: #b461d8" | Health
+! style="text-align:center; background-color: #b461d8" | Exp
+! style="text-align:center; background-color: #b461d8" | Damage
+! class="unsortable" style="text-align:center; background-color: #b461d8" | Vel
+! class="unsortable" style="text-align:center; background-color: #b461d8" | Drops
+|-
+|[[File:BossIcon.png|20px]] [[Egg Mimic|'''Egg Mimic''']]
+|35s
+|500 Hits
+|250
+|6%
+|50 - 500
+| {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Floria’s Gift}} {{ItemIcon|Prismatic Apex}} {{ItemIcon|Egg Smasher}} {{ItemIcon|Leaf Blade}} {{ItemIcon|Bloodshard}} {{ItemIcon|Yellow Cape}} {{ItemIcon|Pink Cape}} {{ItemIcon|Purple Cape}}
+|}
+
+<h2 style="clear:both;">[[Spooky Hollow (SB2 Event)|Spooky Hollow 2022]] <span style="color:#d50000>(Finished)</span></h2>
+<h3 style="clear:both;">'''Mobs'''</h3>
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c32903" | Enemy
+! style="text-align:center; background-color: #c32903" | Respawn Time
+! style="text-align:center; background-color: #c32903" | Health
+! style="text-align:center; background-color: #c32903" | Exp
+! style="text-align:center; background-color: #c32903" | Damage
+! class="unsortable" style="text-align:center; background-color: #c32903" | Vel
+! class="unsortable" style="text-align:center; background-color: #c32903" | Drops
+|-
+|[[Black Widow]]
+|30s
+|15 Hits
+|30
+|3%
+|5 - 50
+| {{ItemIcon|Fangtooth}}
+|-
+|[[Bloodshard Spider]]
+|30s
+|30 Hits
+|40
+|4%
+|25 - 50
+| {{ItemIcon|Nightcleave}}
+|-
+|[[Spiritual Hound]]
+|30s
+|30 Hits
+|40
+|4%
+|25 - 50
+| {{ItemIcon|Phantom Shard}}
+|-
+|[[Hostile Omen]]
+|30s
+|35 Hits
+|40
+|4%
+|50 - 75
+| {{ItemIcon|Hallow Merchant}}
+|-
+|[[Harbinger]]
+|30s
+|35 Hits
+|40
+|4%
+|50 - 75
+| {{ItemIcon|Moonlight Catalyst}}
+|-
+|[[Mutated Pumpkin]]
+|30s
+|35 Hits
+|40
+|4%
+|50 - 76
+| {{ItemIcon|Jacko Redeemer}} {{ItemIcon|Hallow’s_Shield}}
+|-
+|[[Cursed Skeleton]]
+|30s
+|35 Hits
+|40
+|4%
+|50 - 75
+| {{ItemIcon|Undead Ranger}} {{ItemIcon|Boneplated Shield}}
+|-
+|[[Mud Brute]]
+|30s
+|40 Hits
+|75
+|5%
+|50 - 100
+| {{ItemIcon|Nightfall}} {{ItemIcon|Noir Cloak}}
+|-
+|[[Stone Gargoyle]]
+|30s
+|40 Hits
+|75
+|5%
+|50 - 100
+| {{ItemIcon|Dismay}}
+|-
+|[[Elkwood Giant]]
+|30s
+|50 Hits
+|100
+|5%
+|50 - 150
+| {{ItemIcon|Sawtooth Blade}}
+|-
+|[[Sorcerer]]
+|30s
+|50 Hits
+|100
+|5%
+|50 - 150
+| {{ItemIcon|Enchanted Whisp}}
+|-
+|[[Werewolf]]
+|45s
+|25 Hits
+|200
+|7%
+|100 - 300
+| {{ItemIcon|Legendary Upgrade Crystal}}
+|}
+
+===Chests===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c32903" | Chests
+! style="text-align:center; background-color: #c32903" | Respawn Time
+! style="text-align:center; background-color: #c32903" | Health
+! style="text-align:center; background-color: #c32903" | Exp
+! class="unsortable" style="text-align:center; background-color: #c32903" | Vel
+! class="unsortable" style="text-align:center; background-color: #c32903" | Drops
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Candy Candy Chest]
+|1m 30s
+|1
+|200
+|1 - 10,000
+| {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Halloween Halloween Chest]
+|1m
+|1
+|150
+|200 - 1,000
+| -
+|}
+
+<h3 style="clear:both;">'''Bosses'''</h3>
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c32903" | Enemy
+! style="text-align:center; background-color: #c32903" | Respawn Time
+! style="text-align:center; background-color: #c32903" | Health
+! style="text-align:center; background-color: #c32903" | Exp
+! style="text-align:center; background-color: #c32903" | Damage
+! class="unsortable" style="text-align:center; background-color: #c32903" | Vel
+! class="unsortable" style="text-align:center; background-color: #c32903" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] [[Alpha Werewolf]]
+|50s
+|100 Hits
+|200
+|15%
+|100 - 300
+| {{ItemIcon|Bloodtome}}
+|-
+|[[File:MinibossIcon.png|20px]] [[The Cucurbita]]
+|45s
+|250 Hits
+|200
+|7%
+|101 - 301
+| {{ItemIcon|Autumn Fright}}
+|-
+|[[File:MinibossIcon.png|20px]] [[Bulswick, the Elkwood Behemoth]]
+|45s
+|250 Hits
+|200
+|7%
+|100 - 300
+| {{ItemIcon|Elkwood Behemoth}} {{ItemIcon|Night’s Blossom}}
+|-
+|[[File:MinibossIcon.png|20px]] [[Egnor, the Undead King]]
+|45s
+|250 Hits
+|200
+|7%
+|100 - 300
+| {{ItemIcon|Hallow’s Remnant}} {{ItemIcon|Plutonic Visage}} {{ItemIcon|Death Spike}}
+|-
+|[[File:MinibossIcon.png|20px]] [[Magnor, the Necromancer]]
+|45s
+|250 Hits
+|200
+|7%
+|100 - 300
+| {{ItemIcon|Rendering Spirit}}
+|-
+|[[File:BossIcon.png|20px]] <b>[[Headless Horseman]]</b>
+|60s
+|600 Hits
+|500
+|10%
+|500 - 1,002
+| {{ItemIcon|Hallowing Eye}} {{ItemIcon|Vampiric Curse}} {{ItemIcon|Midnight Kin}}{{ItemIcon|Spirit Shield}}
+|}
+
+===Mob Removed===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c32903" | Enemy
+! style="text-align:center; background-color: #c32903" | Respawn Time
+! style="text-align:center; background-color: #c32903" | Health
+! style="text-align:center; background-color: #c32903" | Exp
+! style="text-align:center; background-color: #c32903" | Damage
+! class="unsortable" style="text-align:center; background-color: #c32903" | Vel
+! class="unsortable" style="text-align:center; background-color: #c32903" | Drops
+|-
+|<s>[[Pumpkin Reaper]]</s>
+|30s
+|50 Hits
+|125
+|3%
+|350 - 501
+|{{ItemIcon|Autumn Fright}}
+|}
+
+<h2 style="clear:both;">[[Winter Event 2022 (SB2 Event)|Winter Event]] <span style="color:#d50000>(Finished)</span></h2>
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #1073c1" | Enemy
+! style="text-align:center; background-color: #1073c1" | Respawn Time
+! style="text-align:center; background-color: #1073c1" | Health
+! style="text-align:center; background-color: #1073c1" | Exp
+! style="text-align:center; background-color: #1073c1" | Damage
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Vel
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Drops
+|-
+|[[Evergreen Sentinel]]
+|25s
+| 35 Hits
+|70
+|4%
+|10 - 100
+|{{ItemIcon|Icebreaker}} {{ItemIcon|Green Crafter's Outfit}} {{ItemIcon|Summon Tree}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[[Crystalite]]
+|25s 
+|25 Hits
+|60
+|3%
+|10 - 40
+|{{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Gemulite]]
+|25s 
+|25 Hits
+|60
+|3%
+|10 - 40
+|{{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Icy Imp]]
+|30s
+|30 Hits 
+|80
+|4%
+|10 - 45
+|{{ItemIcon|Crystalline}}
+|-
+|[[Holiday Android]]
+|60s
+|15 Hits
+|100
+|5%
+|100 - 221
+|{{ItemIcon|North Star}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Uncommon Upgrade Crystal}}
+|-
+|[[Angry Snowman]]
+|25s
+|1,950 HP
+|50
+|185
+|10 - 91
+|{{ItemIcon|Silverlight}} {{ItemIcon|White Priest Robe}} {{ItemIcon|Festive Top Hat}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #1073c1" | Enemy
+! style="text-align:center; background-color: #1073c1" | Respawn Time
+! style="text-align:center; background-color: #1073c1" | Health
+! style="text-align:center; background-color: #1073c1" | Exp
+! style="text-align:center; background-color: #1073c1" | Damage
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Vel
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] [[Withered Wintula|'''Withered Wintula''']]
+|45s
+|500 Hits
+|250
+|7%
+| 50 - 501
+|{{ItemIcon|Permafrost}} {{ItemIcon|Frost Dragon Scythe}} {{ItemIcon|Peppermint Slasher}} {{ItemIcon|Frozen Edge}}
+|-
+|[[File:BossIcon.png|20px]] [[Jolrock the Snow Protecter|'''Jolrock the Snow Protecter''']]
+|45s
+|250 Hits
+|250
+|10%
+|201 - 500 
+|{{ItemIcon|Advent Crusher}} {{ItemIcon|Winter's Conquest}} {{ItemIcon|Rising North}} {{ItemIcon|Snowflake Shield}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+<h2 style="clear:both;">[[Egg Realm 2023 (SB2 Event)|Egg Realm 2023]] <span style="color:#d50000>(Finished)</span></h2>
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #aa3f7c" | Enemy
+! style="text-align:center; background-color: #aa3f7c" | Respawn Time
+! style="text-align:center; background-color: #aa3f7c" | Health
+! style="text-align:center; background-color: #aa3f7c" | Exp
+! style="text-align:center; background-color: #aa3f7c" | Damage
+! class="unsortable" style="text-align:center; background-color: #aa3f7c" | Vel
+! class="unsortable" style="text-align:center; background-color: #aa3f7c" | Drops
+|-
+|[[Crystalite]]
+|30s
+|16 Hits
+|30
+|2%
+|5 - 35
+|{{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Gemulite]]
+|30s
+|24 Hits
+|45
+|3%
+|10 - 50
+|{{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Easterian Knight]]
+|30s
+|32 Hits
+|60
+|3%
+|20 - 65
+|{{ItemIcon|Divine Kaleido}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #aa3f7c" | Enemy
+! style="text-align:center; background-color: #aa3f7c" | Respawn Time
+! style="text-align:center; background-color: #aa3f7c" | Health
+! style="text-align:center; background-color: #aa3f7c" | Exp
+! style="text-align:center; background-color: #aa3f7c" | Damage
+! class="unsortable" style="text-align:center; background-color: #aa3f7c" | Vel
+! class="unsortable" style="text-align:center; background-color: #aa3f7c" | Drops
+|-
+|[[File:MinibossIcon.png|20x20px]] [[Egg Mimic|'''Egg Mimic''']]
+|45s
+|225 Hits
+|250
+|6%
+|75 - 350 
+|{{ItemIcon|Rare Upgrade Crystal}}{{ItemIcon|image=Legendary Upgrade Crystal.png}} {{ItemIcon|Redeemer}} {{ItemIcon|Sword of Sunday}}
+|-
+|[[File:MinibossIcon.png|20x20px]] [[Killer Bunny|'''Killer Bunny''']]
+|45s
+|175 Hits
+|225
+|5%
+|50 - 250
+|{{ItemIcon|Easterian Shield}} {{ItemIcon|Easterian Tsurugi}}
+|-
+|[[File:BossIcon.png|20x20px]] '''[[Alpha Killer Bunny]]'''
+|90s
+|250 Hits
+|275
+|7%
+|100 - 500
+|{{ItemIcon|Easterian Blade}} {{ItemIcon|Easterian Partisan}}
+|}
+
+<h2 style="clear:both;">[[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow 2023]] <span style="color:#d50000>(Finished)</span></h2> 
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #a72c10" | Enemy
+! style="text-align:center; background-color: #a72c10" | Respawn Time
+! style="text-align:center; background-color: #a72c10" | Health
+! style="text-align:center; background-color: #a72c10" | Exp
+! style="text-align:center; background-color: #a72c10" | Damage
+! class="unsortable" style="text-align:center; background-color: #a72c10" | Vel
+! class="unsortable" style="text-align:center; background-color: #a72c10" | Drops
+|-
+|[[Abyssal Spider]]
+|30s
+|20 Hits
+|40
+|3%
+|25-50
+|{{ItemIcon|Doomsday Clock}}
+|-
+|[[Rotten Brute]]
+|30s
+|35 Hits
+|75
+|3%
+|50-100
+|{{ItemIcon|Vampire Vanquisher}} {{ItemIcon|Verdant Soul}}
+|-
+|[[Cursed Giant]]
+|30s
+| 45 Hits
+|100
+|4%
+|50-150
+|{{ItemIcon|Azurite Apparation}} {{ItemIcon|Jack'O Platemail}}
+|-
+|[[Decayed Warrior]]
+|30s
+| 30 Hits
+|40
+|4%
+|50-75
+|{{ItemIcon|Excomunicator}}
+|-
+|[[Dark Spirit]]
+|30s
+|25 Hits
+|40
+|2%
+|25-50
+|{{ItemIcon|Lunar Eclipse}}
+|-
+|[[Crumbling Gargoyle]]
+|30s
+|40 Hits
+|75
+|4%
+|50-100
+|{{ItemIcon|Devouring Spirit}} {{ItemIcon|Vengeful Spirit}}
+|-
+|[[Vampiric Bat]]
+|20s
+|10 Hits
+|200
+|2%
+|100-300
+|{{ItemIcon|Dracula's Cape}}
+|-
+|[[Tremor]]
+|6s
+|1,000 Hits
+|0
+|100%
+|0-1
+| -
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #a72c10" | Enemy
+! style="text-align:center; background-color: #a72c10" | Respawn Time
+! style="text-align:center; background-color: #a72c10" | Health
+! style="text-align:center; background-color: #a72c10" | Exp
+! style="text-align:center; background-color: #a72c10" | Damage
+! class="unsortable" style="text-align:center; background-color: #a72c10" | Vel
+! class="unsortable" style="text-align:center; background-color: #a72c10" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Enraged Wendigo]]'''
+|45s
+|250 Hits
+|300
+|8%
+|500-750
+|{{ItemIcon|Tsukuyomi}} {{ItemIcon|Death's Maelstorm}} {{ItemIcon|Galerik}} {{ItemIcon|Phantom Zephyr}}
+|-
+|[[File:MinibossIcon.png|20px]] [[Count Dracula, Vlad Tepes|'''Count Dracula, Vlad Tepes''']]
+|45s
+|200 Hits
+|300
+|6%
+|500-750
+|{{ItemIcon|Blood Quench}} {{ItemIcon|Bat Wing}} {{ItemIcon|Vampirique}} {{ItemIcon|Tombo}} {{ItemIcon|Vampiric Rampage}}
+|-
+|[[File:BossIcon.png|20px]] [[Headless Horseman|'''Headless Horseman''']]
+|1m
+|500 Hits
+|500
+|10%
+|500-1,002
+|{{ItemIcon|Brutal Chopper}} {{ItemIcon|Blood Terror}} {{ItemIcon|Tsumukari Muramasa}} {{ItemIcon|Devil's Advocate}}{{ItemIcon|Parasitic Witch}}{{ItemIcon|Medusa}}
+|}
+
+<h2 style="clear:both;">[[Arcadia|New Year Mini-Event]] <span style="color:#d50000>(Finished)</span></h2> 
+===Presents===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #907b6b" | Enemy
+! style="text-align:center; background-color: #907b6b" | Respawn Time
+! style="text-align:center; background-color: #907b6b" | Health
+! style="text-align:center; background-color: #907b6b" | Exp
+! style="text-align:center; background-color: #907b6b" | Damage
+! class="unsortable" style="text-align:center; background-color: #907b6b" | Vel
+! class="unsortable" style="text-align:center; background-color: #907b6b" | Drops
+|-
+|[[Winter Present]]
+|1m 35s
+|1 Hit
+|125
+|0
+|50-500
+|{{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Common Upgrade Crystal}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|'''[[Mega Present]] 2024'''
+|180s
+|10,000 Hits
+|2,500
+|0
+|50-1,000
+|{{ItemIcon|Declaration}} {{ItemIcon|Legendary Upgrade Crystal}}
+|}
+
+<h2 style="clear:both;">[[Frosty Fields]] // [[Gift System|Gift System (2024)]] <span style="color:#d50000>(Finished)</span></h2> 
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #1073c1" | Enemy
+! style="text-align:center; background-color: #1073c1" | Respawn Time
+! style="text-align:center; background-color: #1073c1" | Health
+! style="text-align:center; background-color: #1073c1" | Exp
+! style="text-align:center; background-color: #1073c1" | Damage
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Vel
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Drops
+|-
+|[[Icy Snowman]]
+|30s
+|13 Hits
+|40
+|6%
+|20-30
+|{{ItemIcon|Osrenta}}
+|-
+|[[Glacius Howler]]
+|30s
+|25 Hits
+|50
+|8%
+|25-30
+|{{ItemIcon|Winterbane}} {{ItemIcon|Shimo}}
+|-
+|[[Crystalite]] & [[Gemulite]]
+|30s
+|25 Hits
+|60
+|3%
+| 10-40
+| {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Icy Imp]]
+|30s
+|30 Hits
+|80
+|4%
+|10-50
+|{{ItemIcon|Icebreaker}} {{ItemIcon|Peppermint Scythe}}
+|-
+|[[Frostgre]]
+|30s
+|60 Hits
+|60
+|3%
+|30-35 
+|{{ItemIcon|Rein Deer Reaper}} {{ItemIcon|Icesword}} {{ItemIcon|Cyronid}}
+|-
+|[[Dark Frost Goblin]]
+|30s
+|30 Hits
+|100
+|3%
+|150-200
+|{{ItemIcon|Snowblade}}{{ItemIcon|Akuma Fuyu}}{{ItemIcon|TwinSpear}}{{ItemIcon|Christmas Wish}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #1073c1" | Enemy
+! style="text-align:center; background-color: #1073c1" | Respawn Time
+! style="text-align:center; background-color: #1073c1" | Health
+! style="text-align:center; background-color: #1073c1" | Exp
+! style="text-align:center; background-color: #1073c1" | Damage
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Vel
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Rat]]'''
+|45s
+|185 Hits
+|350
+|14%
+|100-300
+|{{ItemIcon|Cetosar}} {{ItemIcon|Glacial Artifact}} {{ItemIcon|Drakovir}} {{ItemIcon|Ice Dawn Blade}} {{ItemIcon|Powered Icicle}} {{ItemIcon|Cold Soul Blade}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Krampus]]'''
+|45s
+|450 Hits
+|350
+|10%
+|100-300
+|{{ItemIcon|Subzero}} {{ItemIcon|Empyrean Scythe}} {{ItemIcon|Krampus's Catastrophe}} {{ItemIcon|Tree}} {{ItemIcon|Aetherius}} {{ItemIcon|Candy Cane Slasher}} {{ItemIcon|Lucent}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Ghost of the Past]]'''
+|45s
+|250 Hits
+|445
+|5%
+|500-650
+|{{ItemIcon|Nightmaric Hell}}{{ItemIcon|Memories From The Past}}{{ItemIcon|Purple Striker}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Ghost of the Present]]'''
+|45s
+|350 Hits
+|445
+|8%
+|500-650
+|{{ItemIcon|Blessed Onimaru}}{{ItemIcon|Memories From The Present}}{{ItemIcon|SkullCleaver}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Ghost of the Future]]'''
+|45s
+|550 Hits
+|445
+|6%
+|500-650
+|{{ItemIcon|Cerulean Gilded Blade}} {{ItemIcon|Memories From The Future}} {{ItemIcon|Evergreen Lance}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Kloff, Marauder of the Frost]]'''
+|45s
+|400 Hits
+|400
+|8%
+|250-400
+|{{ItemIcon|Winter Merchant}} {{ItemIcon|Nutcracker}} {{ItemIcon|Abridged Amethyst}} {{ItemIcon|Atomizer}} {{ItemIcon|Gift of Everfrost}}
+|-
+|[[File:BossIcon.png|20px]] '''[[Vyroth, The Frostflame]]'''
+|90s
+|850 Hits
+|350
+|10%
+|100-300
+|{{ItemIcon|Scorched Winter}} {{ItemIcon|Fractured Falls}} {{ItemIcon|Arctic Ignition}} {{ItemIcon|Jotunfrost}} {{ItemIcon|Aurora Pyreblade}} {{ItemIcon|Frostfire Twinblades}}
+|}
+
+<h2 style="clear:both;">[[Arcadia|New Year Mini-Event]] <span style="color:#d50000>(Finished)</span></h2>
+===Present===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #907b6b" | Enemy
+! style="text-align:center; background-color: #907b6b" | Respawn Time
+! style="text-align:center; background-color: #907b6b" | Health
+! style="text-align:center; background-color: #907b6b" | Exp
+! style="text-align:center; background-color: #907b6b" | Damage
+! class="unsortable" style="text-align:center; background-color: #907b6b" | Vel
+! class="unsortable" style="text-align:center; background-color: #907b6b" | Drops
+|-
+|'''[[Mega Present]] 2025'''
+|180s
+|10,000 Hits
+|2,500
+|0
+|50-1,000
+|{{ItemIcon|Proclamation}} {{ItemIcon|Legendary Upgrade Crystal}}
+|}
+
+<h2 style="clear:both;">[[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow 2024]] <span style="color:#d50000>(Finished)</span></h2>
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #6d0600" | Enemy
+! style="text-align:center; background-color: #6d0600" | Respawn Time
+! style="text-align:center; background-color: #6d0600" | Health
+! style="text-align:center; background-color: #6d0600" | Exp
+! style="text-align:center; background-color: #6d0600" | Damage
+! class="unsortable" style="text-align:center; background-color: #6d0600" | Vel
+! class="unsortable" style="text-align:center; background-color: #6d0600" | Drops
+|-
+|[[Rotten Brute]]
+|30s
+|35 Hits
+|1,444 (0.003%)
+|3%
+|50-100
+|{{ItemIcon|Vampire Vanquisher}} {{ItemIcon|Verdant Soul}} {{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Cursed Bone}} {{ItemIcon|Cursed Energy}}
+|-
+|[[Cursed Giant]]
+|30s
+|45 Hits
+|1,444 (0.003%)
+|4%
+|50-150
+|{{ItemIcon|Azurite Apparation}} {{ItemIcon|Jack'O Platemail}} {{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Cursed Bone}} {{ItemIcon|Cursed Energy}}
+|-
+|[[Dark Spirit]]
+|30s
+|25 Hits
+|1,444 (0.003%)
+|2%
+|25-50
+|{{ItemIcon|Lunar Eclipse}} {{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Cursed Bone}}
+|-
+|[[Abyssal Spider]]
+|30s
+|20 Hits
+|1,444 (0.003%)
+|2%
+|25-50
+|{{ItemIcon|Doomsday Clock}} {{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Cursed Bone}}
+|-
+|[[Crumbling Gargoyle]]
+|30s
+|40 Hits
+|1,444 (0.003%)
+|4%
+|50-100
+|{{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Cursed Bone}} {{ItemIcon|Cursed Energy}}
+|-
+|[[Decayed Warrior]]
+|30s
+|30 Hits
+|1,444 (0.003%)
+|3%
+|50-75
+|{{ItemIcon|Excomunicator}} {{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Cursed Bone}}
+|-
+|[[Tremor]]
+|6s
+|9M Hits
+|0
+|25%
+|1
+| -
+|-
+|[[Vampiric Bat]]
+|30s
+|10 Hits
+|1,444 (0.003%)
+|3%
+|100-300
+|{{ItemIcon|Dracula's Cape}} {{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Cursed Bone}}
+|-
+|[[Watcher (Spooky Hollow)|Watcher]]
+|30s
+|50 Hits
+|50
+|10%
+|100-500
+|{{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Cursed Bone}} {{ItemIcon|Cursed Energy}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #6d0600" | Enemy
+! style="text-align:center; background-color: #6d0600" | Respawn Time
+! style="text-align:center; background-color: #6d0600" | Health
+! style="text-align:center; background-color: #6d0600" | Exp
+! style="text-align:center; background-color: #6d0600" | Damage
+! class="unsortable" style="text-align:center; background-color: #6d0600" | Vel
+! class="unsortable" style="text-align:center; background-color: #6d0600" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] [[Count Dracula, Vlad Tepes|'''Count Dracula, Vlad Tepes''']]
+|45s
+|200 Hits
+|4,812 (0.01%)
+|7%
+|39,999-40,000
+|{{ItemIcon|Vampiric Rampage}} {{ItemIcon|Tsumukari Muramasa}} {{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Crawling Spider Candy}} {{ItemIcon|Ghastly Ghost Candy}} {{ItemIcon|Spooky Eye Candy}} {{ItemIcon|Dreaded Skull Candy}} {{ItemIcon|Nightmare Fuel}} {{ItemIcon|Cursed Bone}} {{ItemIcon|Cursed Energy}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Enraged Wendigo]]'''
+|45s
+|250 Hits
+|4,812(0.01%)
+|7%
+|39,999-40,000
+| {{ItemIcon|Tsukuyomi}} {{ItemIcon|Death's Maelstorm}} {{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Crawling Spider Candy}} {{ItemIcon|Ghastly Ghost Candy}} {{ItemIcon|Spooky Eye Candy}} {{ItemIcon|Dreaded Skull Candy}} {{ItemIcon|Maiden's Tears}} {{ItemIcon|Cursed Bone}} {{ItemIcon|Cursed Energy}}
+|-
+|[[File:BossIcon.png|20px]] [[Terror Incarnate|'''Terror Incarnate''']]
+|1m
+|2,000 Hits
+|9,624 (0.02%)
+|10%
+|74,999-75,000
+| {{ItemIcon|Bat Wing}} {{ItemIcon|Vampirique}} {{ItemIcon|Scarlet Madness Aura}} {{ItemIcon|Dark Voodo}} {{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Cursed Bone}} {{ItemIcon|Cursed Energy}} {{ItemIcon|Crawling Spider Candy}} {{ItemIcon|Ghastly Ghost Candy}} {{ItemIcon|Spooky Eye Candy}} {{ItemIcon|Dreaded Skull Candy}} {{ItemIcon|Primordial Core of Terror}} {{ItemIcon|Upper Wings of Primordial Terror}} {{ItemIcon|Lower Wings of Primordial Terror}}
+|}
+
+<h2 style="clear:both;">[[Frosty Fields 2024]] <span style="color:#d50000>(Finished)</span></h2>
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #1073c1" | Enemy
+! style="text-align:center; background-color: #1073c1" | Respawn Time
+! style="text-align:center; background-color: #1073c1" | Health
+! style="text-align:center; background-color: #1073c1" | Exp
+! style="text-align:center; background-color: #1073c1" | Damage
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Vel
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Drops
+|-
+|[[Icy Snowman]]
+|30s
+|13 Hits
+|40
+|6%
+|20-30
+|{{ItemIcon|Osrenta}} {{ItemIcon|Abyssal Yule Blade}}
+|-
+|[[Glacius Howler]]
+|30s
+|25 Hits
+|50
+|8%
+|25-30
+|{{ItemIcon|Winterbane}} {{ItemIcon|Shimo}} {{ItemIcon|Crystal Cleaver}}
+|-
+|[[Crystalite]] & [[Gemulite]]
+|30s
+|25 Hits
+|60
+|3%
+| 10-40
+| {{ItemIcon|Holiday Serpent's Crescent}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} 
+|-
+|[[Icy Imp]]
+|30s
+|30 Hits
+|80
+|4%
+|10-50
+|{{ItemIcon|Icebreaker}} {{ItemIcon|Peppermint Scythe}} {{ItemIcon|Peppermint Harvester}} {{ItemIcon|Frostbite Javelin}}
+|-
+|[[Frostgre]]
+|30s
+|60 Hits
+|60
+|3%
+|30-35 
+|{{ItemIcon|Rein Deer Reaper}} {{ItemIcon|Icesword}} {{ItemIcon|Cyronid}} {{ItemIcon|Void's Edge of Frost}}
+|-
+|[[Dark Frost Goblin]]
+|30s
+|30 Hits
+|100
+|3%
+|150-200
+|{{ItemIcon|Snowblade}}{{ItemIcon|Akuma Fuyu}}{{ItemIcon|TwinSpear}}{{ItemIcon|Christmas Wish}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #1073c1" | Enemy
+! style="text-align:center; background-color: #1073c1" | Respawn Time
+! style="text-align:center; background-color: #1073c1" | Health
+! style="text-align:center; background-color: #1073c1" | Exp
+! style="text-align:center; background-color: #1073c1" | Damage
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Vel
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Rat]]'''
+|45s
+|185 Hits
+|350
+|14%
+|1,000-3,000
+|{{ItemIcon|Cetosar}} {{ItemIcon|Glacial Artifact}} {{ItemIcon|Drakovir}} {{ItemIcon|Ice Dawn Blade}} {{ItemIcon|Powered Icicle}} {{ItemIcon|Cold Soul Blade}} {{ItemIcon|Frostbound Doomblade}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Krampus]]'''
+|45s
+|450 Hits
+|350
+|10%
+|10,000-15,000
+|{{ItemIcon|Subzero}} {{ItemIcon|Empyrean Scythe}} {{ItemIcon|Krampus's Catastrophe}} {{ItemIcon|Tree}} {{ItemIcon|Aetherius}} {{ItemIcon|Candy Cane Slasher}} {{ItemIcon|Lucent}} {{ItemIcon|Mystic's Saber}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Ghost of the Past]]'''
+|45s
+|250 Hits
+|445
+|5%
+|5,000-7,500
+|{{ItemIcon|Nightmaric Hell}}{{ItemIcon|Memories From The Past}}{{ItemIcon|Purple Striker}} {{ItemIcon|Icy Dragon's Wrath}} {{ItemIcon|Mystic's Snowbound}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Ghost of the Present]]'''
+|45s
+|350 Hits
+|445
+|8%
+|5,000-7,500
+|{{ItemIcon|Memories From The Present}}{{ItemIcon|SkullCleaver}} {{ItemIcon|Azure Fang}} {{ItemIcon|Azure Chillbreaker}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Ghost of the Future]]'''
+|45s
+|550 Hits
+|445
+|6%
+|5,000-7,500
+|{{ItemIcon|Cerulean Gilded Blade}} {{ItemIcon|Memories From The Future}} {{ItemIcon|Evergreen Lance}} {{ItemIcon|Frostbite Reaver}} {{ItemIcon|Frostbite Reaper}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Kloff, Marauder of the Frost]]'''
+|45s
+|400 Hits
+|400
+|8%
+|4,000-8,000
+|{{ItemIcon|Winter Merchant}} {{ItemIcon|Nutcracker}} {{ItemIcon|Abridged Amethyst}} {{ItemIcon|Atomizer}} {{ItemIcon|Luminous Blade}} {{ItemIcon|Guardian's Icy Fang}} {{ItemIcon|Gift of Everfrost}}
+|-
+|[[File:BossIcon.png|20px]] '''[[Vyroth, The Frostflame]]'''
+|90s
+|850 Hits
+|350
+|10%
+|18,000-30,000
+|{{ItemIcon|Scorched Winter}} {{ItemIcon|Fractured Falls}} {{ItemIcon|Arctic Ignition}} {{ItemIcon|Jotunfrost}} {{ItemIcon|Aurora Pyreblade}} {{ItemIcon|Frostfire Twinblades}} {{ItemIcon|Glacier Cleaver}} {{ItemIcon|Midnight Fury}}
+|}
+
+<h2 style="clear:both;">[[Loneageedon]] <span style="color:#d50000>(Finished)</span></h2>
+===Mob===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c57eda" | Enemy
+! style="text-align:center; background-color: #c57eda" | Respawn Time
+! style="text-align:center; background-color: #c57eda" | Health
+! style="text-align:center; background-color: #c57eda" | Exp
+! style="text-align:center; background-color: #c57eda" | Damage
+! class="unsortable" style="text-align:center; background-color: #c57eda" | Vel
+! class="unsortable" style="text-align:center; background-color: #c57eda" | Drops
+|-
+|[[Candle Boi]]
+|32s
+|5,000
+|200
+|250
+|50 - 100
+| -
+|}
+
+<h2 style="clear:both;">[[Arcadia|2025 Valentines Event]] <span style="color:#d50000>(Finished)</span></h2>
+===Boss===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #907b6b" | Enemy
+! style="text-align:center; background-color: #907b6b" | Respawn Time
+! style="text-align:center; background-color: #907b6b" | Health
+! style="text-align:center; background-color: #907b6b" | Exp
+! style="text-align:center; background-color: #907b6b" | Damage
+! class="unsortable" style="text-align:center; background-color: #907b6b" | Vel
+! class="unsortable" style="text-align:center; background-color: #907b6b" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Broken Bearus]]'''
+|45s
+|700 hits
+|4,812 (0.01%)
+|7%
+|2,500-10,000
+|{{ItemIcon|Everlasting Vow}}{{ItemIcon|Stolen Love}}{{ItemIcon|Aphrodite's Sting}}{{ItemIcon|Flower Fly}}{{ItemIcon|Empty Embrace}}{{ItemIcon|Cupid's Heartbreak}}{{ItemIcon|Heartstruck Bear}}
+|}
+
+<h2 style="clear:both;">[[Egg Realm 2025 (SB2 Event)|Egg Realm 2025]] / [[Egg Hunt (SB2 Event)|Egg Hunt Event]] <span style="color:#d50000>(Finished)</span></h2>
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #aa3f7c" | Enemy
+! style="text-align:center; background-color: #aa3f7c" | Respawn Time
+! style="text-align:center; background-color: #aa3f7c" | Health
+! style="text-align:center; background-color: #aa3f7c" | Exp
+! style="text-align:center; background-color: #aa3f7c" | Damage
+! class="unsortable" style="text-align:center; background-color: #aa3f7c" | Vel
+! class="unsortable" style="text-align:center; background-color: #aa3f7c" | Drops
+|-
+|[[Crystalite]]
+|30s
+|16 Hits
+|30
+|2%
+|5 - 35
+|{{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Gemulite]]
+|30s
+|24 Hits
+|45
+|2%
+|10 - 50
+|{{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Easterian Knight]]
+|30s
+|32 Hits
+|60
+|3%
+|20 - 65
+|{{ItemIcon|Divine Kaleido}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #aa3f7c" | Enemy
+! style="text-align:center; background-color: #aa3f7c" | Respawn Time
+! style="text-align:center; background-color: #aa3f7c" | Health
+! style="text-align:center; background-color: #aa3f7c" | Exp
+! style="text-align:center; background-color: #aa3f7c" | Damage
+! class="unsortable" style="text-align:center; background-color: #aa3f7c" | Vel
+! class="unsortable" style="text-align:center; background-color: #aa3f7c" | Drops
+|-
+|[[File:MinibossIcon.png|20x20px]] [[Egg Mimic|'''Egg Mimic''']]
+|45s
+|225 Hits
+|250
+|6%
+|75 - 350 
+|{{ItemIcon|Rare Upgrade Crystal}}{{ItemIcon|image=Legendary Upgrade Crystal.png}} {{ItemIcon|Redeemer}} {{ItemIcon|Sword of Sunday}} {{ItemIcon|Iridescent Breeze}}
+|-
+|[[File:MinibossIcon.png|20x20px]] [[Killer Bunny|'''Killer Bunny''']]
+|45s
+|175 Hits
+|225
+|5%
+|50 - 250
+|{{ItemIcon|Easterian Shield}} {{ItemIcon|Easterian Tsurugi}} {{ItemIcon|Chroma Carver}}
+|-
+|[[File:BossIcon.png|20x20px]] '''[[Alpha Killer Bunny]]'''
+|90s
+| 250 Hits
+|275
+|7%
+|100 - 500
+|{{ItemIcon|Easterian Blade}} {{ItemIcon|Easterian Partisan}} {{ItemIcon|Reaping Spring}} {{ItemIcon|Pastel Edge}}
+|}
+
+<h2 style="clear:both;">[[Eternal Domain Dungeon|SB2 x Fabled Legacy Collab (Part 2)]] <span style="color:#d50000>(Finished)</span></h2>
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #459329" | Enemy
+! style="text-align:center; background-color: #459329" | Zone
+! style="text-align:center; background-color: #459329" | Health
+! style="text-align:center; background-color: #459329" | Exp
+! style="text-align:center; background-color: #459329" | Damage
+! class="unsortable" style="text-align:center; background-color: #459329" | Vel
+! class="unsortable" style="text-align:center; background-color: #459329" | Drops
+|-
+|[[Dishonored Soul]]
+|1, 2, 4, 5, 8, 9
+|20 Hits
+|4%
+|0%
+|500-750
+| -
+|-
+|[[Spirit Beastr]]
+|1, 2, 4, 5, 8, 9
+|22 Hits
+|4%
+|0%
+|500-750
+| -
+|-
+|[[Soul Spewer]]
+|1, 2, 4, 5, 7, 9
+|24 Hits
+|4%
+|0%
+|500-750
+| -
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #459329" | Enemy
+! style="text-align:center; background-color: #459329" | Zone
+! style="text-align:center; background-color: #459329" | Health
+! style="text-align:center; background-color: #459329" | Exp
+! style="text-align:center; background-color: #459329" | Damage
+! class="unsortable" style="text-align:center; background-color: #459329" | Vel
+! class="unsortable" style="text-align:center; background-color: #459329" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] [[Guardian's Vessel (Dungeon)|Guardian's Vessel]]
+|3
+|120 Hits
+|15%
+|0%
+|500-750
+| -
+|-
+|[[File:MinibossIcon.png|20px]] [[Yang Incarnate]]
+|6
+|90 Hits
+|15%
+|0%
+|500-750
+| -
+|-
+|[[File:MinibossIcon.png|20px]] [[Yin Incarnate]]
+|6
+|90 Hits
+|15%
+|0%
+|500-750
+| -
+|-
+|[[File:MinibossIcon.png|20px]] [[Pan Ku]]
+|6
+|120 Hits
+|15%
+|0%
+|500-750
+| -
+|-
+|[[File:BossIcon.png|20px]] [[Basileus YanSafe]]
+|10 (Final)
+|300 Hits
+|25%
+|0%
+|500-750
+| -
+|}
+
+<h2 style="clear:both;">[[Eternal Domain|SB2 x Fabled Legacy Collab (Part 1)]] <span style="color:#d50000>(Finished)</span></h2>
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #336F1E" | Enemy
+! style="text-align:center; background-color: #336F1E" | Respawn Time
+! style="text-align:center; background-color: #336F1E" | Health
+! style="text-align:center; background-color: #336F1E" | Exp
+! style="text-align:center; background-color: #336F1E" | Damage
+! class="unsortable" style="text-align:center; background-color: #336F1E" | Vel
+! class="unsortable" style="text-align:center; background-color: #336F1E" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] [[Guardian's Vessel]]
+|45s
+|1,250 Hits
+|10%
+|15%
+|500-750
+|{{ItemIcon|Ancestor Blades}} {{ItemIcon|Bianyuan}} {{ItemIcon|Floral Haze}} {{ItemIcon|Reality Carver}} {{ItemIcon|Realm Judgement}} {{ItemIcon|Bunny Bonker}}
+|}
+
+<h2 style="clear:both;">[[Arcadia|New Year Mini-Event]] <span style="color:#d50000>(Finished)</span></h2> 
+===Presents===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #907b6b" | Enemy
+! style="text-align:center; background-color: #907b6b" | Respawn Time
+! style="text-align:center; background-color: #907b6b" | Health
+! style="text-align:center; background-color: #907b6b" | Exp
+! style="text-align:center; background-color: #907b6b" | Damage
+! class="unsortable" style="text-align:center; background-color: #907b6b" | Vel
+! class="unsortable" style="text-align:center; background-color: #907b6b" | Drops
+|-
+|'''[[Mega Present]] 2026'''
+|180s
+|16,000 Hits
+|2,500
+|0
+|50-1,000
+|{{ItemIcon|Liberation}} {{ItemIcon|Legendary Upgrade Crystal}}
+|}
+
+<h2 style="clear:both;">[[Permafrost Purgatory]] // [[Gift System 2026|Gift System (2026)]] <span style="color:#d50000>(Finished)</span></h2> 
+=== Mobs ===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #6d0600" |Enemy
+! style="text-align:center; background-color: #6d0600" |Respawn Time
+! style="text-align:center; background-color: #6d0600" |Health
+! style="text-align:center; background-color: #6d0600" |Exp
+! style="text-align:center; background-color: #6d0600" |Damage
+! class="unsortable" style="text-align:center; background-color: #6d0600" |Vel
+! class="unsortable" style="text-align:center; background-color: #6d0600" |Drops
+|-
+|[[Cursed Visage]]
+|Randomly Spawn in by Terror
+|99 HP
+|4
+|10 HP
+|1-5
+| -
+|-
+|[[Ghost]]
+|30s
+|100 Hits
+|1,218 (0.002%)
+|6%
+|40,000-90,000
+|{{ItemIcon|Bloodwing}} {{ItemIcon|Rotblight Husk}} {{ItemIcon|Skincarver Acolyte}} {{ItemIcon|Nightmare Candy Bag}} {{ItemIcon|Nightmarish Spider Candy}} {{ItemIcon|Nightmarish Eye Candy}}
+|-
+|[[Watcher (Spooky Hollow)|Watcher]]
+|30s
+|200 Hits
+|609 (0.001%)
+|8%
+|30,000-80,000
+|{{ItemIcon|Yuletide's Malice}} {{ItemIcon|Jacko Piercer}}  {{ItemIcon|Tombshroud Exile}} {{ItemIcon|Nightmare Candy Bag}} {{ItemIcon|Nightmarish Skull Candy}} {{ItemIcon|Nightmarish Eye Candy}}
+|-
+|[[Primordial Tentacle]]
+|When Terror is 30% HP
+|1,600 Hits (Attacking 1 will damage all 3)
+|4
+|10 HP
+|1-5
+| -
+|}
+
+=== Bosses ===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #6d0600" |Enemy
+! style="text-align:center; background-color: #6d0600" |Respawn Time
+! style="text-align:center; background-color: #6d0600" |Health
+! style="text-align:center; background-color: #6d0600" |Exp
+! style="text-align:center; background-color: #6d0600" |Damage
+! class="unsortable" style="text-align:center; background-color: #6d0600" |Vel
+! class="unsortable" style="text-align:center; background-color: #6d0600" |Drops
+|-
+|[[File:MinibossIcon.png|20x20px]] [[Skeletal Mage]]
+|45s
+|2,750 Hits
+|6,089 (0.01%)
+|9%
+|125,000-165,000
+|{{ItemIcon|Venomous Singularity}}{{ItemIcon|Demon Pride}}{{ItemIcon|Graveborne Gentleman}}{{ItemIcon|Nightveil Revenant}}{{ItemIcon|Summon Undead}}{{ItemIcon|Nightmare Candy Bag}}{{ItemIcon|Nightmarish Spider Candy}} {{ItemIcon|Nightmarish Eye Candy}} {{ItemIcon|Nightmarish Skull Candy}} {{ItemIcon|Dark Energy}} {{ItemIcon|Nightmarish Lower Wings}}
+|-
+|[[File:BossIcon.png|20x20px]] [[Terror Incarnātus, The Eldritch Unbound]]
+|1m 15s
+|2,900 Hits
+|24,354 (0.04%)
+|10%
+|200,000-250,000
+|{{ItemIcon|Soul Frost}}{{ItemIcon|Crimson Talon}}{{ItemIcon|Fuscia Malice Aura}}{{ItemIcon|Cursed Three Fold Slash}}{{ItemIcon|Nightmare Candy Bag}}{{ItemIcon|Nightmarish Spider Candy}}{{ItemIcon|Nightmarish Eye Candy}}{{ItemIcon|Nightmarish Skull Candy}}{{ItemIcon|Nightmarish Ghost Candy}}{{ItemIcon|Dark Energy}}{{ItemIcon|Nightmarish Upper Wings}}{{ItemIcon|Primordial Nightmare Core}}
+|}
+
+<h2 style="clear:both;">[[The Evil Chicken|April fool's day Mini-event]] <span style="color:#d50000>(Finished)</span></h2>
+===Boss===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #6B6B6B" | Enemy
+! style="text-align:center; background-color: #6B6B6B" | Respawn Time
+! style="text-align:center; background-color: #6B6B6B" | Health
+! style="text-align:center; background-color: #6B6B6B" | Exp
+! style="text-align:center; background-color: #6B6B6B" | Damage
+! class="unsortable" style="text-align:center; background-color: #6B6B6B" | Vel
+! class="unsortable" style="text-align:center; background-color: #6B6B6B" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[The Evil Chicken]]</b>
+|65s
+|2,000 Hits
+|0
+|9%
+|0 - 1
+| {{ItemIcon|Tasteful Vengeance}}
+|}
+
+<h2 style="clear:both;">[[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]] / [[Egg Hunt (SB2 Event)|Egg Hunt Event]] <span style="color:#D50000>(Finished)</span></h2>
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #aa3f7c" | Enemy
+! style="text-align:center; background-color: #aa3f7c" | Respawn Time
+! style="text-align:center; background-color: #aa3f7c" | Health
+! style="text-align:center; background-color: #aa3f7c" | Exp
+! style="text-align:center; background-color: #aa3f7c" | Damage
+! class="unsortable" style="text-align:center; background-color: #aa3f7c" | Vel
+! class="unsortable" style="text-align:center; background-color: #aa3f7c" | Drops
+|-
+|[[Crystalite]]
+|30s
+|16 Hits
+|30
+|2%
+|5 - 35
+|{{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Gemulite]]
+|30s
+|24 Hits
+|45
+|2%
+|10 - 50
+|{{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Easterian Knight]]
+|30s
+|32 Hits
+|60
+|3%
+|20 - 65
+|{{ItemIcon|Divine Kaleido}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #aa3f7c" | Enemy
+! style="text-align:center; background-color: #aa3f7c" | Respawn Time
+! style="text-align:center; background-color: #aa3f7c" | Health
+! style="text-align:center; background-color: #aa3f7c" | Exp
+! style="text-align:center; background-color: #aa3f7c" | Damage
+! class="unsortable" style="text-align:center; background-color: #aa3f7c" | Vel
+! class="unsortable" style="text-align:center; background-color: #aa3f7c" | Drops
+|-
+|[[File:MinibossIcon.png|20x20px]] [[Egg Mimic|'''Egg Mimic''']]
+|45s
+|225 Hits
+|250
+|6%
+|75 - 350 
+|{{ItemIcon|Rare Upgrade Crystal}}{{ItemIcon|image=Legendary Upgrade Crystal.png}} {{ItemIcon|Redeemer}} {{ItemIcon|Sword of Sunday}} {{ItemIcon|Iridescent Breeze}}{{ItemIcon|Easters Shock}} {{ItemIcon|Midnight Bunny Helm}}
+|-
+|[[File:MinibossIcon.png|20x20px]] [[Killer Bunny|'''Killer Bunny''']]
+|45s
+|175 Hits
+|225
+|5%
+|50 - 250
+|{{ItemIcon|Easterian Shield}} {{ItemIcon|Easterian Tsurugi}} {{ItemIcon|Chroma Carver}} {{ItemIcon|Rabbit Trace}} {{ItemIcon|Carrot Claw Gauntlet}} {{ItemIcon|Easterian Attire}} {{ItemIcon|Eggcellent Burst Body Aura}}
+|-
+|[[File:BossIcon.png|20x20px]] '''[[Alpha Killer Bunny]]'''
+|90s
+| 250 Hits
+|275
+|7%
+|100 - 500
+|{{ItemIcon|Easterian Blade}} {{ItemIcon|Easterian Partisan}} {{ItemIcon|Reaping Spring}} {{ItemIcon|Pastel Edge}} {{ItemIcon|Carrot Carver}} {{ItemIcon|Bunny Blessing}} {{ItemIcon|Carrot Cartridge Belt}} {{ItemIcon|Bunny's Bane}}
+|}
+
+<h2 style="clear:both;">[[Arcadia|2026 Valentines Event]] <span style="color:#D50000>(Finished)</span></h2>
+===Boss===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #907b6b" | Enemy
+! style="text-align:center; background-color: #907b6b" | Respawn Time
+! style="text-align:center; background-color: #907b6b" | Health
+! style="text-align:center; background-color: #907b6b" | Exp
+! style="text-align:center; background-color: #907b6b" | Damage
+! class="unsortable" style="text-align:center; background-color: #907b6b" | Vel
+! class="unsortable" style="text-align:center; background-color: #907b6b" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Broken Bearus]]'''
+|1m 30s <small>(Depending on the servers, the respawn time may increase.)</small>
+|700 hits
+|6,089 (0.01%)
+|7%
+|2,500-10,000
+|{{ItemIcon|Lotus Edge}}{{ItemIcon|Heartpierced Rose}}{{ItemIcon|Ethereal Root}}{{ItemIcon|Luminous Blossom}}{{ItemIcon|Everlasting Vow}}{{ItemIcon|Stolen Love}}{{ItemIcon|Aphrodite's Sting}}{{ItemIcon|Flower Fly}}{{ItemIcon|Empty Embrace}}{{ItemIcon|Cupid's Heartbreak}}{{ItemIcon|Heartstruck Bear}}
+|}
+
+|-| The Between =
+<h2>[[The Between]]</h2>
+===Chests===
+<span style="color: yellow;">'''Auras can only be obtained on Elite difficulty, armor can only be obtained on Normal difficulty, and the various types of shards and skills are found on their respective difficulties.'''</span>
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #591818" | Chests
+! style="text-align:center; background-color: #591818" | Wave
+! style="text-align:center; background-color: #591818" | Health
+! class="unsortable" style="text-align:center; background-color: #591818" | Vel
+! class="unsortable" style="text-align:center; background-color: #591818" | Drops
+|-
+|[[Chests|Reward Chest]]
+|Special Wave (Lava)
+|1
+| 1-3
+| {{ItemIcon|Infernal Glaive}} {{ItemIcon|Cinderbrand}} [[File:Molten Heart Aura.png|20px|link=Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense]]
+|-
+|[[Chests|Reward Chest]]
+|Special Wave (Horde)
+|1
+| 1-3
+| {{ItemIcon|Breachknife}} {{ItemIcon|Onslaught Pike}} [[File:Relentless Surge Aura.png|20px|link=Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense]]
+|-
+|[[Chests|Reward Chest]]
+|Special Wave (Blackout)
+|1
+| 1-3
+| {{ItemIcon|Dead Signal}} {{ItemIcon|Nightwatch Reaper}} [[File:Null Shroud Aura.png|20px|link=Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense]]
+|-
+|[[Chests|Reward Chest]]
+|Special Wave (Meme)
+|1
+| 1-3
+| {{ItemIcon|Lagspike}} {{ItemIcon|Wi-Fi Cutter}} [[File:Chromatic Anomaly Aura.png|20px|link=Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense]]
+|-
+|[[Chests|Reward Chest]]
+|Special Wave (Wisp)
+|1
+| 1-3
+| {{ItemIcon|Soulharvest}} {{ItemIcon|Wispfang}} [[File:Wandering Radiance Aura.png|20px|link=Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense]]
+|-
+|[[Chests|Reward Chest]]
+|Special Wave (Tempest)
+|1
+| 1-3
+| {{ItemIcon|Tempest Crescent}} {{ItemIcon|Stormpiercer}} [[File:Stormheart Aura.png|20px|link=Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense]]
+|-
+|[[Chests|Reward Chest]]
+|Special Wave (Rift)
+|1
+| 1-3
+| {{ItemIcon|Riftshard}} {{ItemIcon|Astral Breach}} [[File:Fractured Veil Aura.png|20px|link=Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense]]
+|-
+|[[Chests|Reward Chest]]
+|Special Wave (Bob)
+|1
+| 1-3
+| {{ItemIcon|Bob’s Wrath}} {{ItemIcon|Bob’s Edge}} [[File:Redacted Presence Aura.png|20px|link=Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense]]
+|-
+|[[Chests|Reward Chest]]
+|Wave #25
+|1
+| 1-3
+| {{ItemIcon|Fracture Fang}} {{ItemIcon|Riftcleaver}} {{ItemIcon|Riftborn Scepter}} {{ItemIcon|Vaelith’s Needle}} {{ItemIcon|Riftborn Robes}} {{ItemIcon|Riftborn Armor}}
+|-
+|[[Chests|Reward Chest]]
+|Wave #50
+|1
+| 1-3
+| {{ItemIcon|Abyssal Talon}} {{ItemIcon|Depthpiercer}} {{ItemIcon|Deepwarden’s Hook}} {{ItemIcon|Warden’s Spine}} {{ItemIcon|Warden Platemail}} {{ItemIcon|Warden Vanguard}}
+|-
+|[[Chests|Reward Chest]]
+|Wave #75
+|1
+| 1-3
+| {{ItemIcon|Cinder Fang}} {{ItemIcon|Hollow Pyre}} {{ItemIcon|Ashwail}} {{ItemIcon|Whiteflame Lance}} {{ItemIcon|Funeral Crescent}} {{ItemIcon|Palebrand}} {{ItemIcon|Nythrane Robes}} {{ItemIcon|Nythrane Chainmail}}
+|-
+|[[Chests|Reward Chest]]
+|Wave #100
+|1
+| 1-3
+| {{ItemIcon|Judicator’s Flame}} {{ItemIcon|Edict of Ruin}} {{ItemIcon|Censure}} {{ItemIcon|Verdict Brand}} {{ItemIcon|Sentinel's Bane}} {{ItemIcon|Normal Shard}} {{ItemIcon|Rare Shard}} {{ItemIcon|Elite Shard}} {{ItemIcon|Wind Blast}} {{ItemIcon|Summon Void}} {{ItemIcon|Arch Lightning}}
+|}
+
+|-| Floor 1 =
+<h2>[[Virhst Woodlands]]</h2>
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #193819" | Enemy
+! style="text-align:center; background-color: #193819" | Respawn Time
+! style="text-align:center; background-color: #193819" | Health
+! style="text-align:center; background-color: #193819" | Exp
+! style="text-align:center; background-color: #193819" | Damage
+! class="unsortable" style="text-align:center; background-color: #193819" | Vel
+! class="unsortable" style="text-align:center; background-color: #193819" | Drops
+|-
+|[[Frenzy Boar]]
+|30s
+|50
+|4
+|10
+|1 - 5
+|{{ItemIcon|Light Greatsword}} {{ItemIcon|Light Fields Armor}}
+|-
+|[[Hermit Crab]]
+|30s
+|65
+|6
+|10
+|1 - 5
+| {{ItemIcon|Shizen Katana}} {{ItemIcon|Metallic Rapier}}
+|-
+|[[Wolf]]
+|30s
+|120
+|10
+|20
+|3 - 5
+| {{ItemIcon|Blade of Grass}} {{ItemIcon|Wolf Leather Armor}}
+|-
+|[[Earthen Boar]]
+|30s
+|130
+|14
+|22
+|5 - 7
+| {{ItemIcon|Ruined Longsword}}
+|-
+|[[Earthen Crab]]
+|30s
+|150
+|16
+|28
+|5 - 7
+| {{ItemIcon|Ruined Katana}} {{ItemIcon|Ruined Rapier}}
+|-
+|[[Bear]]
+|30s
+|200
+|16
+|35
+|5 - 10
+| {{ItemIcon|Brass Heavyweight}} {{ItemIcon|Spirit of Suma}}
+|-
+|[[Draconite]]
+|30s
+|250
+|20
+|30
+|10 - 15
+| -
+|-
+|[[Ruin Knight]]
+|30s
+|275
+|20
+|25
+|10 - 15
+| {{ItemIcon|Darkheart}}
+|-
+|[[Ruined Kobold Knight]]
+|30s
+|450
+|30
+|58
+|10 - 20
+| {{ItemIcon|Ruined Greatsword}} {{ItemIcon|Kobold Spear}} {{ItemIcon|Ruined Kobold Helmet}}
+|-
+|[[Ruin Kobold Knight]]
+|30s
+|450
+|30
+|69
+|10 - 20
+| {{ItemIcon|Kobold Spear}} {{ItemIcon|Decaying Shroud}} {{ItemIcon|Kobold Helmet}}
+|}
+
+===Chests===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #193819" | Chests
+! style="text-align:center; background-color: #193819" | Respawn Time
+! style="text-align:center; background-color: #193819" | Health
+! class="unsortable" style="text-align:center; background-color: #193819" | Vel
+! class="unsortable" style="text-align:center; background-color: #193819" | Drops
+|-
+|[[Chests|Wood Chest]]
+|45s
+|1
+|75 - 150
+| {{ItemIcon|Common Upgrade Crystal}}  {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+|1m 30s
+|1
+|200 - 375
+| {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #193819" | Enemy
+! style="text-align:center; background-color: #193819" | Respawn Time
+! style="text-align:center; background-color: #193819" | Health
+! style="text-align:center; background-color: #193819" | Exp
+! style="text-align:center; background-color: #193819" | Damage
+! class="unsortable" style="text-align:center; background-color: #193819" | Vel
+! class="unsortable" style="text-align:center; background-color: #193819" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Dire Wolf]]</b>
+|45s
+|1,500
+|70
+|25
+|40 - 60
+| {{ItemIcon|Skyprince}} {{ItemIcon|Novice Shield}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Ruined Kobold Lord]]</b>
+|45s
+|2,500
+|100
+|69
+|45 - 60
+| {{ItemIcon|Ruin Blade}} {{ItemIcon|Lumiere}}
+|-
+|[[File:BossIcon.png|20px]] <b>[[Rahjin the Thief King]]</b>
+|1m 30s
+|3,500
+|170
+|60
+|75 - 105
+| {{ItemIcon|Gear Axe}} {{ItemIcon|Advocate}} {{ItemIcon|Shirubaeiji}} {{ItemIcon|Coat of Twilight}} {{ItemIcon|Rahjin’s Shield}} 
+|}
+
+<h3 style="clear:both;">Global Boss</h3>
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #193819" | Enemy
+! style="text-align:center; background-color: #193819" | Respawn Time
+! style="text-align:center; background-color: #193819" | Health
+! style="text-align:center; background-color: #193819" | Exp
+! style="text-align:center; background-color: #193819" | Damage
+! class="unsortable" style="text-align:center; background-color: #193819" | Vel
+! class="unsortable" style="text-align:center; background-color: #193819" | Drops
+|-
+|🌎 <b>[[Gorilla Berserker]]</b>
+|1 Hour
+|3,000 Hits
+|4%
+|13%
+|2,500-10,000
+| {{ItemIcon|Rootbreaker}}{{ItemIcon|Solar Spire}}{{ItemIcon|Palm Leaf Cleaver}}{{ItemIcon|Jungle's Grace}}{{ItemIcon|Banananana}}{{ItemIcon|Amber Sting}}{{ItemIcon|Blade Of The Canopy}}
+|}
+
+<h3 style="clear:both;">Mobs Removed</h3>
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #193819" | Enemy
+! style="text-align:center; background-color: #193819" | Respawn Time
+! style="text-align:center; background-color: #193819" | Health
+! style="text-align:center; background-color: #193819" | Exp
+! style="text-align:center; background-color: #193819" | Damage
+! class="unsortable" style="text-align:center; background-color: #193819" | Vel
+! class="unsortable" style="text-align:center; background-color: #193819" | Drops
+|-
+|<s>[[Item Crystal]]</s>
+|1m 5s
+|10
+|0
+|0
+|0 - 1
+| {{ItemIcon|Crafter's Outfit}}
+|-
+|<s>[[Canyon Knight]]</s>
+|30s
+|275
+|9
+|25
+|0 - 15
+| -
+|-
+|<s>[[Crimsonite]]</s>
+|30s
+|250
+|10
+|30
+|1 - 12
+| -
+|-
+|[[File:MinibossIcon.png|20px]] <s><b>[[Mimic]]</b></s>
+|30s
+|225 Hits
+|250
+|6%
+|75 - 350
+|{{ItemIcon|Gift of Mimics}}
+|-
+|<s>[[Community Present]]</s>
+|3m 40s
+|50,000
+|2,500
+|0
+|50 - 1,000
+| {{ItemIcon|Gift of Community}}
+|}
+
+<h2 style="clear:both;">[[Arcadia]]</h2>
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #907b6b" | Enemy
+! style="text-align:center; background-color: #907b6b" | Respawn Time
+! style="text-align:center; background-color: #907b6b" | Health
+! style="text-align:center; background-color: #907b6b" | Exp
+! style="text-align:center; background-color: #907b6b" | Damage
+! class="unsortable" style="text-align:center; background-color: #907b6b" | Vel
+! class="unsortable" style="text-align:center; background-color: #907b6b" | Drops
+|-
+|[[Dummy]]
+|5-10s (Random)
+|75
+|0
+|0
+|0 - 1
+| -
+|-
+|[[Statue]]
+|5-10s (Random)
+|250
+|0
+|0
+|0 - 1
+| -
+|-
+|[[Platemail]]
+|5-10s (Random)
+|600
+|0
+|0
+|0 - 1
+| -
+|-
+|[[Dywane]]
+|N/A
+|1x10<sup>11</sup>-1
+|0
+|0
+|N/A
+| -
+|-
+|[[Iris Dominus Dummy]]
+|N/A
+|1x10<sup>11</sup>-1
+|N/A
+|0
+|N/A
+|{{ItemIcon|Rainbow Rusty Rapier}}
+|-
+|[[Dummy|Gordon Ramsay]]
+|45s
+|1x10<sup>11</sup>-1 Hits
+|N/A
+|0
+|10,000-15,000
+|{{ItemIcon|Spoon Powa}}
+|}
+
+|-| Floor 2 =
+<h2>[[Redveil Grove]]</h2>
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #671b0e" | Enemy
+! style="text-align:center; background-color: #671b0e" | Respawn Time
+! style="text-align:center; background-color: #671b0e" | Health
+! style="text-align:center; background-color: #671b0e" | Exp
+! style="text-align:center; background-color: #671b0e" | Damage
+! class="unsortable" style="text-align:center; background-color: #671b0e" | Vel
+! class="unsortable" style="text-align:center; background-color: #671b0e" | Drops
+|-
+|[[Leaf Beetle]]
+|30s
+|600
+|34
+|75 
+|10 - 25
+|{{ItemIcon|Noir Sunset}}
+|-
+|[[Leaf Ogre]]
+|30s
+|625
+|34
+|90 
+|10 - 25
+|{{ItemIcon|Gem Blade}}
+|-
+|[[Leafray]]
+|30s
+|750
+|50
+|115 
+|20 - 25
+|{{ItemIcon|Estranged Blade}} 
+|-
+|[[Pearl Keeper]]
+|30s
+|1,150
+|64
+|125
+|30 - 40
+|{{ItemIcon|Pearl Enguarde}}
+|-
+|[[Wasp]]
+|30s
+|1,200
+|60
+|150
+|30 - 40
+|{{ItemIcon|Dusty Robe}}
+|-
+|[[Giant Ruins Hornet]]
+|30s
+|1,400
+|100
+|175
+|40 - 50
+|<s>{{ItemIcon|Cyclone Blade}}</s>
+|-
+|[[Bushback Tortoise]]
+|30s
+|1,500
+|110
+|150
+|45 - 50
+|{{ItemIcon|Sunset Relic}}{{ItemIcon|Fire Loom Blade}}
+|}
+
+===Chests===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #671b0e" | Chests
+! style="text-align:center; background-color: #671b0e" | Respawn Time
+! style="text-align:center; background-color: #671b0e" | Health
+! style="text-align:center; background-color: #671b0e" | Exp
+! class="unsortable" style="text-align:center; background-color: #671b0e" | Vel
+! class="unsortable" style="text-align:center; background-color: #671b0e" | Drops
+|-
+|[[Chests|Wood Chest]]
+|45s
+|1
+|10
+|75 - 150
+| {{ItemIcon|Common Upgrade Crystal}}  {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+|1m 30s
+|1
+|35
+|200 - 375
+| {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #671b0e" | Enemy
+! style="text-align:center; background-color: #671b0e" | Respawn Time
+! style="text-align:center; background-color: #671b0e" | Health
+! style="text-align:center; background-color: #671b0e" | Exp
+! style="text-align:center; background-color: #671b0e" | Damage
+! class="unsortable" style="text-align:center; background-color: #671b0e" | Vel
+! class="unsortable" style="text-align:center; background-color: #671b0e" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Redthorn Tortoise]]</b>
+|45s
+|3,500
+|155
+|160
+|50 - 75
+| {{ItemIcon|Autumn Bulk}}{{ItemIcon|Redguard Shield}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Pearl Guardian]]</b>
+|45s
+|5,000
+|180
+|175 
+|50 - 100
+|{{ItemIcon|Garnette}}{{ItemIcon|Skeletal Skewer}}{{ItemIcon|Wood Mask}}
+|-
+|[[File:BossIcon.png|20px]] <b>[[Borik the BeeKeeper]]</b>
+|1m 30s
+|7,000
+|290
+|225
+|200 - 300
+|{{ItemIcon|Vindicator}} {{ItemIcon|Eclipse}} {{ItemIcon|Winged Guard Armor}}  {{ItemIcon|Borik's Mask}}
+|}
+
+===Mini-boss Removed===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #671b0e" | Enemy
+! style="text-align:center; background-color: #671b0e" | Respawn Time
+! style="text-align:center; background-color: #671b0e" | Health
+! style="text-align:center; background-color: #671b0e" | Exp
+! style="text-align:center; background-color: #671b0e" | Damage
+! class="unsortable" style="text-align:center; background-color: #671b0e" | Vel
+! class="unsortable" style="text-align:center; background-color: #671b0e" | Drops
+|-
+|<b>[[Gorrock the Grove Protector|<s>Gorrock the Grove Protector</s>]]</b>
+|10s
+|125,000
+| 175
+|5% HP
+|100 - 301
+|{{ItemIcon|Vindicator}} {{ItemIcon|Skeletal Skewer}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+|-| Floor 3 =
+<h2>[[Avalanche Expanse]]</h2>
+<div style="border: 1px solid #566195; padding: 2px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 5px; clear: both;">
+<b><center>Tribute dropped on this floor.</center></b>
+</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="90" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1" bordercolor="#566195" bordersize="1" ;="" clear:="" both;"="">
+Frozen Euphoria.png|<center><b><big>[[Frozen Euphoria]]</big></b></center>|link=Frozen Euphoria
+</gallery>
+|}
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #566195" | Enemy
+! style="text-align:center; background-color: #566195" | Respawn Time
+! style="text-align:center; background-color: #566195" | Health
+! style="text-align:center; background-color: #566195" | Exp
+! style="text-align:center; background-color: #566195" | Damage
+! class="unsortable" style="text-align:center; background-color: #566195" | Vel
+! class="unsortable" style="text-align:center; background-color: #566195" | Drops
+|-
+|[[Snowgre]]
+|30s
+|1,150
+|80
+|145
+|15 - 30
+| {{ItemIcon|Ethereal Edge}} {{ItemIcon|Rusty Longsword}}{{ItemIcon|Rusty Greatsword}}{{ItemIcon|Rusty Katana}}{{ItemIcon|Rusty Rapier}}{{ItemIcon|Rusty Spear}}
+|-
+|[[Angry Snowman]]
+|30s
+|1,950
+|100
+|185
+|15 - 30
+| {{ItemIcon|Silverlight}} {{ItemIcon|HypoThermic Blade}} {{ItemIcon|White Priest Robe}} {{ItemIcon|Festive Top Hat}}
+|-
+|[[Icewhal]]
+|30s
+|2,400
+|120
+|230
+|25 - 30 
+|{{ItemIcon|Chilling Edge}} {{ItemIcon|Crystal Espada}}
+|-
+|[[Snowhorse]]
+|30s
+|1,500
+|100
+|200 
+|25 - 30
+|{{ItemIcon|Hefty Coat}}
+|-
+|[[Ice Walker]]
+|30s
+|3,200
+|160
+|225 
+|40 - 60
+|{{ItemIcon|Rime}} {{ItemIcon|Frio}}
+|-
+|[[Ice Elemental]]
+|30s 
+|3,650
+|170
+|150
+|40 - 60
+|{{ItemIcon|Deep Freeze}}{{ItemIcon|Freezing Point}}{{ItemIcon|Endeavor}}
+|}
+
+===Chests===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #566195" | Chests
+! style="text-align:center; background-color: #566195" | Respawn Time
+! style="text-align:center; background-color: #566195" | Health
+! style="text-align:center; background-color: #566195" | Exp
+! class="unsortable" style="text-align:center; background-color: #566195" | Vel
+! class="unsortable" style="text-align:center; background-color: #566195" | Drops
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+|1m 30s
+|1
+|35
+|200 - 375
+| {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #566195" | Enemy
+! style="text-align:center; background-color: #566195" | Respawn Time
+! style="text-align:center; background-color: #566195" | Health
+! style="text-align:center; background-color: #566195" | Exp
+! style="text-align:center; background-color: #566195" | Damage
+! class="unsortable" style="text-align:center; background-color: #566195" | Vel
+! class="unsortable" style="text-align:center; background-color: #566195" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Alpha Icewhal]]</b>
+|45s
+|10,000
+|250
+|225 
+|225 - 300
+|{{ItemIcon|Star Duster}}{{ItemIcon|Cerberus}}{{ItemIcon|Defender Armor}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Qerach The Forgotten Golem]]</b>
+|45s
+| 20,000
+|300
+|250
+|225 - 375
+|{{ItemIcon|Frost Bite}}{{ItemIcon|Celeste}}{{ItemIcon|Sunshine Shield}}
+|-
+|[[File:BossIcon.png|20px]] <b>[[Ra'thae the Ice King]]</b>
+| 1m 30s
+| 33,000
+|500
+|275
+| 300 - 450
+|{{ItemIcon|Silver Stream}}{{ItemIcon|Lazarus}}{{ItemIcon|Sorrow's Silk Tunic}}
+|}
+
+===Crystal/Chest Removed===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #566195" | Enemy
+! style="text-align:center; background-color: #566195" | Respawn Time
+! style="text-align:center; background-color: #566195" | Health
+! style="text-align:center; background-color: #566195" | Exp
+! class="unsortable" style="text-align:center; background-color: #566195" | Vel
+! class="unsortable" style="text-align:center; background-color: #566195" | Drops
+|-
+|<s>[[Item Crystal]]</s>
+|1m 5s
+|10
+|0
+|0 - 1
+| {{ItemIcon|Whal Leather Cloak}}
+|-
+|<</s>s>[[Chests|Wood Chest]]</s>
+|45s
+|1
+|20
+|100 - 150
+| {{ItemIcon|Common Upgrade Crystal}}  {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+|-| Floor 4 =
+<h2>[[Hidden Wilds]]</h2>
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #459329" | Enemy
+! style="text-align:center; background-color: #459329" | Respawn Time
+! style="text-align:center; background-color: #459329" | Health
+! style="text-align:center; background-color: #459329" | Exp
+! style="text-align:center; background-color: #459329" | Damage
+! class="unsortable" style="text-align:center; background-color: #459329" | Vel
+! class="unsortable" style="text-align:center; background-color: #459329" | Drops
+|-
+|[[Wattlechin Crocodile]]
+|30s
+|2,650
+|180
+|235
+|50 - 90
+|{{ItemIcon|Anduril}} {{ItemIcon|Pirate's Coat}}
+|-
+|[[Bamboo Spiderling]]
+|30s
+|3,000
+|150
+|350
+
+|50 - 75 
+| -
+|-
+|[[Treehorse]]
+|30s
+| 3,000
+
+|190
+|275
+| 50 - 90
+|
+{{ItemIcon|Leaf Blade}} {{ItemIcon|Summon Tree}}
+|-
+|[[Treeray]]
+|30s
+|4,000
+|210
+|330
+|75 - 100
+|{{ItemIcon|Elfie Rapier}}
+|-
+|[[Birchman]]
+| 30s
+|4,500
+| 200
+|275
+|75 - 100 
+|{{ItemIcon|Elfie Greatsword}} {{ItemIcon|Summon Tree}}
+|-
+|[[Boneling]]
+|30s
+|6,000
+|230
+|375
+|75 - 100
+|{{ItemIcon|Storm Breaker}}
+|-
+|[[Bamboo Spider]]
+|30s
+|7,750
+|260
+|365
+|100 - 125
+|
+{{ItemIcon|Elfie Blade}}
+|-
+|[[Dungeon Dweller]]
+|30s
+|9,250
+|280
+|300
+|100 - 125
+|{{ItemIcon|Florance}}
+|-
+|[[Lion Protector]]
+|30s
+| 15,000
+|400
+|300
+|100 - 125
+|{{ItemIcon|Clover Shield}}{{ItemIcon|Health Regen Necklace}}
+|}
+
+===Chests===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #459329" | Chests
+! style="text-align:center; background-color: #459329" | Respawn Time
+! style="text-align:center; background-color: #459329" | Health
+! class="unsortable" style="text-align:center; background-color: #459329" | Vel
+! class="unsortable" style="text-align:center; background-color: #459329" | Drops
+|-
+|[[Chests|Wood Chest]]
+|45s
+|1
+|100 - 150
+| {{ItemIcon|The Log}} {{ItemIcon|Common Upgrade Crystal}}  {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+|1m 30s
+|1
+|150 - 375
+| {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Ancient Ancient Chest]
+|1m 30s
+|1
+|375 - 1,500
+| {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Gold Gold Chest]
+|3m
+|1
+|375 - 1,500
+| {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #459329" | Enemy
+! style="text-align:center; background-color: #459329" | Respawn Time
+! style="text-align:center; background-color: #459329" | Health
+! style="text-align:center; background-color: #459329" | Exp
+! style="text-align:center; background-color: #459329" | Damage
+! class="unsortable" style="text-align:center; background-color: #459329" | Vel
+! class="unsortable" style="text-align:center; background-color: #459329" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Rotling]]'''
+|45s
+|28,000
+|500
+|325
+|300-600
+|{{ItemIcon|Frenzy}}{{ItemIcon|Salvaje}} {{ItemIcon|Eterna}}
+|-
+|[[File:BossIcon.png|20px]] <b>[[Irath the Lion]]</b>
+|1m 30s
+|65,000 
+|850
+|525
+|525 - 750
+|{{ItemIcon|Dawning Light}} {{ItemIcon|Emerald Strike}}{{ItemIcon|Mitsurin Edge}} {{ItemIcon|Travelling Salesman}}
+|}
+
+===Mob Removed===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #459329" | Enemy
+! style="text-align:center; background-color: #459329" | Respawn Time
+! style="text-align:center; background-color: #459329" | Health
+! style="text-align:center; background-color: #459329" | Exp
+! style="text-align:center; background-color: #459329" | Damage
+! class="unsortable" style="text-align:center; background-color: #459329" | Vel
+! class="unsortable" style="text-align:center; background-color: #459329" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <s><b>[[Mimic]]</b></s>
+| 30s
+|225 Hits
+|250
+|6%
+|75 - 350
+|{{ItemIcon|Gift of Mimics}}
+|}
+
+|-| Floor 5 =
+<h2>[[Desolate Dunes]]</h2>
+<div style="border: 1px solid #566195; padding: 2px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 5px; clear: both;">
+<b><center>Tribute dropped on this floor.</center></b>
+</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="90" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1" bordercolor="#566195" bordersize="1" ;="" clear:="" both;"="">
+Gilded Slash.png|<center><b><big>[[Gilded Slash]]</big></b></center>|link=Gilded Slash
+</gallery>
+|}
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c58f38" | Enemy
+! style="text-align:center; background-color: #c58f38" | Respawn Time
+! style="text-align:center; background-color: #c58f38" | Health
+! style="text-align:center; background-color: #c58f38" | Exp
+! style="text-align:center; background-color: #c58f38" | Damage
+! class="unsortable" style="text-align:center; background-color: #c58f38" | Vel
+! class="unsortable" style="text-align:center; background-color: #c58f38" | Drops
+|-
+|[[Girdled Lizard]]
+|30s
+|6,000
+|135
+|300
+|100 - 150
+| {{ItemIcon|Sandstone Rapier}}
+|-
+|[[Angry Cactus]]
+|30s
+|7,750
+|150
+|365
+|100 - 150
+| {{ItemIcon|Golden Blade}}
+|-
+|[[Desert Vulture]]
+|30s
+|9,250
+|155
+|400
+|100 - 150
+| {{ItemIcon|Aurum Claw}} {{ItemIcon|Paladin Armor}}
+|-
+|[[Giant Centipede]]
+|30s
+|10,000
+|195
+|440
+|150 - 175
+| {{ItemIcon|Rock Claymore}}
+|-
+|[[Sand Scorpion]]
+|30s
+|11,000
+|195
+|430
+|150 - 175
+| {{ItemIcon|Sabaku}} {{ItemIcon|Desert Shroud}}
+|-
+|[[Green Patrolman]]
+|30s
+|10,000
+|205
+|300
+|150 - 175
+| {{ItemIcon|Sandgem Blade}}
+|-
+|[[Patrolman Elite]]
+|30s
+|12,000
+|220
+|430
+|150 - 175
+| {{ItemIcon|Sandstorm}} {{ItemIcon|Ruby Pillar}}
+|-
+|[[Centaurian Defender]]
+|30s
+|20,000
+|300
+|400
+|150 - 200
+| {{ItemIcon|Sunray Buster}} {{ItemIcon|Fiery Sabre}} {{ItemIcon|Sandstone Spear}} {{ItemIcon|Stamina Regen Necklace}}
+|}
+
+===Chests===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c58f38" | Chests
+! style="text-align:center; background-color: #c58f38" | Respawn Time
+! style="text-align:center; background-color: #c58f38" | Health
+! class="unsortable" style="text-align:center; background-color: #c58f38" | Vel
+! class="unsortable" style="text-align:center; background-color: #c58f38" | Drops
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+|1m 30s
+|1
+|150 - 375
+| {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Gold Gold Chest]
+|3m
+|1
+|375 - 1,500
+| {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c58f38" | Enemy
+! style="text-align:center; background-color: #c58f38" | Respawn Time
+! style="text-align:center; background-color: #c58f38" | Health
+! style="text-align:center; background-color: #c58f38" | Exp
+! style="text-align:center; background-color: #c58f38" | Damage
+! class="unsortable" style="text-align:center; background-color: #c58f38" | Vel
+! class="unsortable" style="text-align:center; background-color: #c58f38" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Fire Scorpion]]</b>
+|45s
+|65,000
+|600
+|525
+|675 - 750
+| {{ItemIcon|Desert Storm}} {{ItemIcon|Heremus}}  {{ItemIcon|Necromancer's Cloak}} {{ItemIcon|Golem Shield}} {{ItemIcon|Sun Staff}}
+|-
+|[[File:BossIcon.png|20px]] <b>[[Sa'jun the Centurian Chieftain]]</b>
+|1m 30s
+|125,000
+|1,088
+|750
+|900 - 1125
+| {{ItemIcon|Lightning Hammer}} {{ItemIcon|Flame Hammer}} {{ItemIcon|Sand Aerosol}} {{ItemIcon|Voltbrand}} {{ItemIcon|Solar Flare}} {{ItemIcon|Necromancer's Plate}} {{ItemIcon|Sunscorched}} {{ItemIcon|Sa'jun's Helmet}} {{ItemIcon|Wooden Bulwark Shield}}
+|}
+
+===Chest Removed===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c58f38" | Enemy
+! style="text-align:center; background-color: #c58f38" | Respawn Time
+! style="text-align:center; background-color: #c58f38" | Health
+! class="unsortable" style="text-align:center; background-color: #c58f38" | Vel
+! class="unsortable" style="text-align:center; background-color: #c58f38" | Drops
+|-
+|<s>[[Chests|Wood Chest]]</s>
+|45s
+|1
+|100 - 150
+| {{ItemIcon|Common Upgrade Crystal}}  {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+|-| Floor 6 =
+<h2>[[Undershroud]]</h2>
+===Global Boss===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #396cae" | Enemy
+! style="text-align:center; background-color: #396cae" | Respawn Time
+! style="text-align:center; background-color: #396cae" | Health
+! style="text-align:center; background-color: #396cae" | Exp
+! style="text-align:center; background-color: #396cae" | Damage
+! class="unsortable" style="text-align:center; background-color: #396cae" | Vel
+! class="unsortable" style="text-align:center; background-color: #396cae" | Drops
+|-
+|[[Rekindled Unborn]]
+|2m
+|750 Hits
+|10,000
+|50,000+7%
+|50,000-100,000
+|{{ItemIcon|Vermillion Glory}}{{ItemIcon|Rei Rei}}{{ItemIcon|Divine Decree}}{{ItemIcon|Enchanted Falls}}{{ItemIcon|Demon's Fang}}{{ItemIcon|Dragons Soul}}{{ItemIcon|Yato's Calamity}}{{ItemIcon|Dragons Sight}}{{ItemIcon|Shirokuro}}{{ItemIcon|Widow's Kiss}}{{ItemIcon|Scarlet Mirage}}{{ItemIcon|Aurora's Reach}}{{ItemIcon|Purple Crafter’s Outfit}}{{ItemIcon|Rekindled Vengeance}}{{ItemIcon|Obsidian Titan}}{{ItemIcon|Nightmare Cape}}{{ItemIcon|Common Upgrade Crystal}}{{ItemIcon|Rare Upgrade Crystal}}{{ItemIcon|Legendary Upgrade Crystal}}{{ItemIcon|Upgrade Protection Scroll}}{{ItemIcon|Resurrection Crystal}}
+|}
+
+|-| Floor 7 =
+<h2>[[Entoloma Gloomlands]]</h2>
+<div style="border: 1px solid #5b0164; padding: 2px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 5px; clear: both;">
+<b><center>Tribute dropped on this floor.</center></b>
+</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="90" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1" bordercolor="#5b0164" bordersize="1" ;="" clear:="" both;"="">
+Ashfall.png|<center><b><big>[[Ashfall]]</big></b></center>|link=Ashfall
+</gallery>
+|}
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #5b0164" | Enemy
+! style="text-align:center; background-color: #5b0164" | Respawn Time
+! style="text-align:center; background-color: #5b0164" | Health
+! style="text-align:center; background-color: #5b0164" | Exp
+! style="text-align:center; background-color: #5b0164" | Damage
+! class="unsortable" style="text-align:center; background-color: #5b0164" | Vel
+! class="unsortable" style="text-align:center; background-color: #5b0164" | Drops
+|-
+|[[Jelly Wisp]]
+|30s
+|10,000
+|128
+|400
+|30 - 120
+| {{ItemIcon|Kinoko Edge}}
+|-
+|[[Firefly]]
+|30s
+|12,000
+|131
+|425
+|30 - 135
+| {{ItemIcon|Vitreous}} {{ItemIcon|Hip Firefly Jar}}
+|-
+|[[Shroom Back Clam]]
+|30s
+|15,000
+|135
+|435
+|35 - 145
+| {{ItemIcon|Amethyst Greatsword}} {{ItemIcon|Titan's Guard}}
+|-
+|[[Gloom Shroom]]
+|30s
+|17,500
+|143
+|475
+|35 - 150
+| {{ItemIcon|GloomShroom Blade}}{{ItemIcon|Sporeguard}}{{ItemIcon|Hanging Firefly Jar}}
+|-
+|[[Horned Sailfin Iguana]]
+|30s
+|19,000
+|158
+|515
+|30 - 150
+| {{ItemIcon|Blazeguard}} 
+|-
+|[[Blightmouth]]
+|30s
+|21,000
+|170
+|525
+|30 - 135
+| {{ItemIcon|Dawnbreaker}}
+|-
+|[[Snapper]]
+|30s
+|24,000
+|203
+|525
+|100 - 300
+| {{ItemIcon|Zircon Buster}}
+|}
+
+===Chests===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #5b0164" | Chests
+! style="text-align:center; background-color: #5b0164" | Respawn Time
+! style="text-align:center; background-color: #5b0164" | Health
+! class="unsortable" style="text-align:center; background-color: #5b0164" | Vel
+! class="unsortable" style="text-align:center; background-color: #5b0164" | Drops
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+|1m 30s
+|1
+|150 - 375
+| {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Gold Gold Chest]
+|3m
+|1
+|375 - 1,500
+| {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #5b0164" | Enemy
+! style="text-align:center; background-color: #5b0164" | Respawn Time
+! style="text-align:center; background-color: #5b0164" | Health
+! style="text-align:center; background-color: #5b0164" | Exp
+! style="text-align:center; background-color: #5b0164" | Damage
+! class="unsortable" style="text-align:center; background-color: #5b0164" | Vel
+! class="unsortable" style="text-align:center; background-color: #5b0164" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Frogazoid]]</b>
+|45s
+|90,000
+|900
+|550
+|750 - 1,125
+| {{ItemIcon|Ancient Lapis Eclipse}} {{ItemIcon|Andalusite Blade}} {{ItemIcon|Vengeance Scaled Wraps}} {{ItemIcon|Wisp Spear}} {{ItemIcon|Balanced Regeneration Necklace}} {{ItemIcon|Voided Embrace Shield}}
+|-
+|[[File:BossIcon.png|20px]] <b>[[Smashroom the Mushroom Behemoth]]</b>
+|1m 30s
+|162,500
+|1,838
+|650
+|1,050 - 1,200
+| {{ItemIcon|Azurite Longsword}} {{ItemIcon|Durendal}} {{ItemIcon|Fist}} {{ItemIcon|Scarlet Katana}} {{ItemIcon|Venom Etcher}} {{ItemIcon|Arcana Robe}} {{ItemIcon|Sapphire Platemail}} {{ItemIcon|Righteous Shield}} {{ItemIcon|Gilden Reach}}
+|}
+
+|-| Floor 8 =
+<h2>[[Blooming Plateau]]</h2>
+<div style="border: 1px solid #54c6d2; padding: 2px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 5px; clear: both;">
+<b><center>Tributes dropped on this floor.</center></b>
+</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="90" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="2" bordercolor="#54c6d2" bordersize="1" ;="" clear:="" both;"="">
+Azure Starlight.png|<center><b><big>[[Azure Starlight]]</big></b></center>|link=Azure Starlight
+Blitzvollmond.png|<center><b><big>[[Blitzvollmond]]</big></b></center>|link=Blitzvollmond
+</gallery>
+|}
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #54c6d2" | Enemy
+! style="text-align:center; background-color: #54c6d2" | Respawn Time
+! style="text-align:center; background-color: #54c6d2" | Health
+! style="text-align:center; background-color: #54c6d2" | Exp
+! style="text-align:center; background-color: #54c6d2" | Damage
+! class="unsortable" style="text-align:center; background-color: #54c6d2" | Vel
+! class="unsortable" style="text-align:center; background-color: #54c6d2" | Drops
+|-
+|[[Giant Praying Mantis]]
+|30s
+|24,000
+|165
+|550
+|50 - 100
+|{{ItemIcon|Esperanza}}
+|-
+|[[Petal Knight]]
+|30s
+|30,000
+|180
+|650
+|50 - 100
+|{{ItemIcon|Endarkener}}{{ItemIcon|Petal Knight Cloak}}{{ItemIcon|Petal Knight Helmet}}
+|-
+|[[Leaf Rhino]]
+|30s
+|35,000
+|195
+|650
+|50 - 100
+|{{ItemIcon|Final Wish}}{{ItemIcon|Jade Blade}}
+|-
+|[[Sky Raven]]
+|30s
+|37,500
+|203
+|800
+|50 - 100
+|{{ItemIcon|Breeze}}{{ItemIcon|Aspiration}}
+|-
+|[[Forest Wanderer]]
+|30s
+|41,000
+|203
+|735
+|50 - 100
+|{{ItemIcon|Lycophyte Claymore}}{{ItemIcon|Skull Mask}}{{ItemIcon|Mending Spirit}}
+|-
+|[[Wingless Hippogriff]]
+|30s
+|45,500
+|203
+|800
+|50 - 100
+|{{ItemIcon|Radiance}}{{ItemIcon|Mending Spirit}}
+|-
+|[[Dungeon Crusader]]
+|30s
+|95,000
+|248
+|1,000
+|50 - 100
+| {{ItemIcon|Council}}{{ItemIcon|Shadow's Edge}}{{ItemIcon|Trident Shield}}{{ItemIcon|Mending Spirit}}
+|}
+
+===Chests===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #54c6d2" | Chests
+! style="text-align:center; background-color: #54c6d2" | Respawn Time
+! style="text-align:center; background-color: #54c6d2" | Health
+! class="unsortable" style="text-align:center; background-color: #54c6d2" | Vel
+! class="unsortable" style="text-align:center; background-color: #54c6d2" | Drops
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+|1m 30s
+|1
+|150 - 375
+| {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Gold Gold Chest]
+|3m
+|1
+|500 - 3,000
+| {{ItemIcon|Moonless Sky}} {{ItemIcon|Ryu}} {{ItemIcon|Life's Privilege}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #54c6d2" | Enemy
+! style="text-align:center; background-color: #54c6d2" | Respawn Time
+! style="text-align:center; background-color: #54c6d2" | Health
+! style="text-align:center; background-color: #54c6d2" | Exp
+! style="text-align:center; background-color: #54c6d2" | Damage
+! class="unsortable" style="text-align:center; background-color: #54c6d2" | Vel
+! class="unsortable" style="text-align:center; background-color: #54c6d2" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Hippogriff]]</b>
+|45s
+|275,000
+|600
+|1,350
+|150 - 450
+| {{ItemIcon|Ryu}} {{ItemIcon|Life's Privilege}} {{ItemIcon|Conqueror}}{{ItemIcon|Amethyst Prismblade}}{{ItemIcon|Cobalt Titan}}{{ItemIcon|Holy Knight Shield}}{{ItemIcon|Mending Spirit}}
+|-
+|[[File:BossIcon.png|20px]] <b>[[Formaug the Jungle Giant]]</b>
+|1m 30s
+|375,000
+|2,338
+|1,500
+|150 - 450
+|{{ItemIcon|Formaug's Demise}}{{ItemIcon|Trinity}}{{ItemIcon|Valikaze}}{{ItemIcon|Rosa Expanse}}{{ItemIcon|Crystalized Spear}}{{ItemIcon|Dragonskull Robe}} {{ItemIcon|Formaug's Necklace}} {{ItemIcon|Guardian Angel}} {{ItemIcon|Summon Tree}}
+|}
+
+===Mob Removed===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #54c6d2" | Enemy
+! style="text-align:center; background-color: #54c6d2" | Respawn Time
+! style="text-align:center; background-color: #54c6d2" | Health
+! style="text-align:center; background-color: #54c6d2" | Exp
+! style="text-align:center; background-color: #54c6d2" | Damage
+! class="unsortable" style="text-align:center; background-color: #54c6d2" | Vel
+! class="unsortable" style="text-align:center; background-color: #54c6d2" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <s><b>[[Mimic]]</b></s>
+|30s
+|225 Hits
+|250
+|6%
+|75 - 350
+|{{ItemIcon|Gift of Mimics}}
+|}
+
+|-| Floor 9 =
+<h2>[[Va' Rok]]</h2>
+<div style="border: 1px solid #d3461f; padding: 2px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 5px; clear: both;">
+<b><center>Tributes dropped on this floor.</center></b>
+</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="90" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="2" bordercolor="#d3461f" bordersize="1" ;="" clear:="" both;"="">
+Saishuen.png|<center><b><big>[[Saishuen]]</big></b></center>|link=Saishuen
+Sentient Nexus.png|<center><b><big>[[Sentient Nexus]]</big></b></center>|link=Sentient Nexus
+</gallery>
+|}
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #d3461f" | Enemy
+! style="text-align:center; background-color: #d3461f" | Respawn Time
+! style="text-align:center; background-color: #d3461f" | Health
+! style="text-align:center; background-color: #d3461f" | Exp
+! style="text-align:center; background-color: #d3461f" | Damage
+! class="unsortable" style="text-align:center; background-color: #d3461f" | Vel
+! class="unsortable" style="text-align:center; background-color: #d3461f" | Drops
+|-
+|[[Batting Eye]] 
+|30s
+|41,000
+|213
+|700
+|50 - 100
+|{{ItemIcon|Gladius}}
+|-
+|[[Lingerer]]
+|30s
+|50,000
+|230
+|780
+|50 - 150 
+|{{ItemIcon| Dragon's Bane}} {{ItemIcon|Ashrune Blade}}
+|-
+|[[Fishrock Spider]]
+|30s
+|55,000 
+|221
+|850
+|50 - 200
+|{{ItemIcon|Limbo}}{{ItemIcon|Hellscape}}
+|-
+|[[Undead Warrior]]
+|30s
+|77,000
+|255
+|1,150
+|100 - 200
+|{{ItemIcon|Chaos Blade}} {{ItemIcon|Reikoro}} {{ItemIcon|Holy Knight Armor}}
+|-
+|[[Reptasaurus]]
+|30s
+|90,000
+|264
+|1,100
+|50 - 250
+|{{ItemIcon|Shadowfang}}{{ItemIcon|Molten Piercer}}
+|-
+|[[Ent]]
+|30s
+|135,000
+|281
+|1,650
+|100 - 300
+|{{ItemIcon|Oculus}} {{ItemIcon|Shatterthorn}} {{ItemIcon|Slayer's Plate}}
+|-
+|[[Enraged Lingerer]]
+|30s
+|65,000
+|230
+|950
+|50 - 150
+|{{ItemIcon|Dragon's Bane}} {{ItemIcon|Ashrune Blade}} {{ItemIcon|Limbo}}{{ItemIcon|Hellscape}}
+|-
+|[[Undead Berserker]]
+|30s
+|135,000
+|281
+|1,500
+|100 - 200
+|{{ItemIcon|Divine Inferno}}{{ItemIcon|recidivist}}{{ItemIcon|Ashrune Shield}} 
+|}
+
+===Chests===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #d3461f" | Chests
+! style="text-align:center; background-color: #d3461f" | Respawn Time
+! style="text-align:center; background-color: #d3461f" | Health
+! class="unsortable" style="text-align:center; background-color: #d3461f" | Vel
+! class="unsortable" style="text-align:center; background-color: #d3461f" | Drops
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+|1m 30s
+|1
+|150 - 375
+| {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Gold Gold Chest]
+|3m
+|1
+|375 - 1,500
+| {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #d3461f" | Enemy
+! style="text-align:center; background-color: #d3461f" | Respawn Time
+! style="text-align:center; background-color: #d3461f" | Health
+! style="text-align:center; background-color: #d3461f" | Exp
+! style="text-align:center; background-color: #d3461f" | Damage
+! class="unsortable" style="text-align:center; background-color: #d3461f" | Vel
+! class="unsortable" style="text-align:center; background-color: #d3461f" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Gargoyle Reaper]]</b>
+|45s
+|350,000
+|1,046
+|2,250
+|225 - 1,125
+|{{ItemIcon|Suspension}} {{ItemIcon|Cataclysm}} {{ItemIcon|Oblivion}} {{ItemIcon|Coffin}} {{ItemIcon|Horns}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Polyserpant]]</b>
+|45s
+|400,000
+|893
+|1,000
+|150 - 450
+|{{ItemIcon|Rigormortis}} {{ItemIcon|Ravenmourne}} {{ItemIcon|Magma Infuser}} {{ItemIcon|Fire Seeker Shield}} 
+|-
+|[[File:BossIcon.png|20px]] <b>[[Mortis the Flaming Sear]]</b>
+|1m 30s
+|800,000
+|8,922
+|1,500
+|300 - 1,200
+|{{ItemIcon|Life's Limit}} {{ItemIcon|Hellreaver}}{{ItemIcon|DragonFang Scythe}}{{ItemIcon|Orenmir}} {{ItemIcon|Requiem}} {{ItemIcon|Hellscape Twinblade}} {{ItemIcon|Chaos Platemail}}  {{ItemIcon|Demon Shield}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Spearitual Strike}}
+|}
+
+|-| Floor 10 =
+<h2>[[Transylvania]]</h2>
+<div style="border: 1px solid #868f9c; padding: 2px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 5px; clear: both;">
+<b><center>Tributes dropped on this floor.</center></b>
+</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="90" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="3" bordercolor="#868f9c" bordersize="1" ;="" clear:="" both;"="">
+Plasma Fang.png|<center><b><big>[[Plasma Fang]]</big></b></center>|link=Plasma Fang
+Demon's Darkness.png|<center><b><big>[[Demon's Darkness]]</big></b></center>|link=Demon's Darkness
+Darkflame.png|<center><b><big>[[Darkflame]]</big></b></center>|link=Darkflame
+</gallery>
+|}
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #868f9c" | Enemy
+! style="text-align:center; background-color: #868f9c" | Respawn Time
+! style="text-align:center; background-color: #868f9c" | Health
+! style="text-align:center; background-color: #868f9c" | Exp
+! style="text-align:center; background-color: #868f9c" | Damage
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Vel
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Drops
+|-
+|[[Minion]]
+|30s
+|50,000
+|203
+|800
+|0 - 25
+|{{ItemIcon|Mercurius}}
+|-
+|[[Shady Villager]]
+|30s
+|50,000
+|338
+|1,500
+|10 - 35
+|{{ItemIcon|Bone Reaper}} {{ItemIcon|Dark Star}} {{ItemIcon|Angel's Tears}} {{ItemIcon|Killer's Cloak}} {{ItemIcon|Top Hat}}
+|-
+|[[Winged Minion]]
+|30s
+|60,000
+|218
+|825
+|0 - 25 
+|{{ItemIcon|Almace}} {{ItemIcon|Scarlet Veil Blade}} {{ItemIcon|Fleshrender}} 
+|-
+|[[Grunt]]
+|30s
+|70,000
+|233
+|825
+|0 - 35
+|{{ItemIcon|Solaris}} {{ItemIcon|Insomnia}}
+|-
+|[[Guard Hound]]
+|30s
+|82,500
+|248
+|900
+|0 - 15
+|{{ItemIcon|Broken Greatsword}}{{ItemIcon|Vorpal Blade}} {{ItemIcon|Lightbringer}}
+|-
+|[[Clay Giant]]
+|30s
+|95,000
+|337
+|1,000 
+|25 - 100
+|{{ItemIcon|Cursed Cleaver}}{{ItemIcon|Blood Diamond}}
+|-
+|[[Wendigo]] 
+|30s
+|107,500
+|263
+|1,000
+|10 - 35
+|{{ItemIcon|Mystic Gemblade}} {{ItemIcon|Deity's Might}} {{ItemIcon|Deathplate Armor}}
+|-
+|[[Undead Servant]]
+|30s
+|175,000
+|507
+|1,250
+|10 - 90
+|{{ItemIcon|Rupture}}{{ItemIcon|Nightplate Shield}} 
+|}
+
+===Chests===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #868f9c" | Chests
+! style="text-align:center; background-color: #868f9c" | Respawn Time
+! style="text-align:center; background-color: #868f9c" | Health
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Vel
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Drops
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+|1m 30s
+|1
+|150 - 375
+| {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Gold Gold Chest]
+|3m
+|1
+|375 - 1,500
+| {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #868f9c" | Enemy
+! style="text-align:center; background-color: #868f9c" | Respawn Time
+! style="text-align:center; background-color: #868f9c" | Health
+! style="text-align:center; background-color: #868f9c" | Exp
+! style="text-align:center; background-color: #868f9c" | Damage
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Vel
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Baal, The Tormentor]]</b>
+| 45s
+|550,000
+|1,087
+|2,225
+|300 - 1,500
+|{{ItemIcon|Dark Purifier}}{{ItemIcon|Misery's End}}{{ItemIcon|Tormenter}}{{ItemIcon|Kusanagi}}{{ItemIcon|Nightshade}}{{ItemIcon|Crown of Thorns}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[File:BossIcon.png|20px]] <b>[[Grim the Overseer]]</b>
+|1m 30s
+|1,175,000
+|10,320
+|1,750
+|300 - 1,500
+|{{ItemIcon|Retribution}}{{ItemIcon|Seraphic Gaze}} {{ItemIcon|Faithkeeper}}{{ItemIcon|Obsidian Shadowblade}} {{ItemIcon|Soulrender}}{{ItemIcon|Destiny's Song}} {{ItemIcon|Dreadnought}}  {{ItemIcon|Divine Platemail}} {{ItemIcon|Liberator's Vengeance}} {{ItemIcon|Cursed Enhancement}} {{ItemIcon|Legendary Upgrade Crystal}}
+|}
+
+|-| Floor 11 =
+<h2>[[Hypersiddia]]</h2>
+<div style="border: 1px solid #0482a9; padding: 2px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 5px; clear: both;">
+<b><center>Tributes dropped on this floor.</center></b>
+</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="90" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4" bordercolor="#0482a9" bordersize="1" ;="" clear:="" both;"="">
+Golden Sacred Piercer.png|<center><b><big>[[Golden Sacred Piercer]]</big></b></center>|link=Golden Sacred Piercer
+Pink Sacred Piercer.png|<center><b><big>[[Pink Sacred Piercer]]</big></b></center>|link=Pink Sacred Piercer
+Purple Sacred Piercer.png|<center><b><big>[[Purple Sacred Piercer]]</big></b></center>|link=Purple Sacred Piercer
+Galaxia.png|<center><b><big>[[Galaxia]]</big></b></center>|link=Galaxia
+</gallery>
+|}
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #0482a9" | Enemy
+! style="text-align:center; background-color: #0482a9" | Respawn Time
+! style="text-align:center; background-color: #0482a9" | Health
+! style="text-align:center; background-color: #0482a9" | Exp
+! style="text-align:center; background-color: #0482a9" | Damage
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Vel
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Drops
+|-
+|[[Reaper]]
+|30s
+|70,000
+|450
+|1,225
+|75 - 200
+| {{ItemIcon|Z Striker}} {{ItemIcon|Doomslayer}} {{ItemIcon|Solar Beam}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Elite Reaper]]
+|30s
+|140,000
+|575
+|2,250
+|100 - 475
+| {{ItemIcon|Zaber Blade}} {{ItemIcon|Hyperslicer}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Sentry]]
+|30s
+|25,000
+|300
+|600
+|25 - 100
+| {{ItemIcon|Accel Alpha}} {{ItemIcon|Accel Zulu}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Watcher]]
+|30s
+|125,000
+|550
+|1,800
+|75 - 300
+| {{ItemIcon|X Striker}} {{ItemIcon|Guardian's Guard}} {{ItemIcon|Blade of Glass}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Soul Eater]]
+|30s
+|90,500
+|475
+|1,375
+|75 - 255
+| {{ItemIcon|Cybertana}} {{ItemIcon|Energy Blade (Blue)}} {{ItemIcon|Cybermilitary}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Command Falcon]]
+|30s
+|101,250
+|500
+|1,500
+|75 - 250
+| {{ItemIcon|God Module}} {{ItemIcon|Portalripper}} {{ItemIcon|Y Striker}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Armageddon Eagle]]
+|30s
+|168,750
+|600
+|2,450
+|100 - 500
+| {{ItemIcon|Energy Blade (Purple)}} {{ItemIcon|Violet Shadowreap}} {{ItemIcon|Lich Blade}}  {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Shadow Figure]]
+|30s
+|235,750
+|850
+|1,875
+|100 - 600
+| {{ItemIcon|Achromatic Soul}} {{ItemIcon|Shadow Cleaver}}  {{ItemIcon|Scarlet Lance}}  {{ItemIcon|ShadowNinja Robe}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Meta Figure]]
+|30s
+|375,000
+|1,250
+|3,000
+|101 - 1,001
+| {{ItemIcon|Iridescence}} {{ItemIcon|Contrivance}} {{ItemIcon|Software Defender}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[???????]]
+|30s
+|297,500
+|1,100
+|5,250
+|150 - 750
+| {{ItemIcon|Blackout}} {{ItemIcon|Voidripper}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Rogue Android]]
+|30s
+|329,500
+|1,125
+|2,625
+|150 - 750
+| {{ItemIcon|King's Legacy}} {{ItemIcon|Ionized Phaser}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[DJ Reaper]]
+|30s
+|210,000
+|900
+|3,000
+|100 - 600
+|{{ItemIcon|Alaric}}{{ItemIcon|Nova Star}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Wa, the Curious]]
+|30s
+|812,500
+|1,750
+|2,250
+|150 - 1,500
+|{{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} 
+|}
+
+===Chests===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #0482a9" | Chests
+! style="text-align:center; background-color: #0482a9" | Respawn Time
+! style="text-align:center; background-color: #0482a9" | Health
+! style="text-align:center; background-color: #0482a9" | Exp
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Vel
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Drops
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Diamond Diamond Chest]
+|1m 30s
+|1
+|950
+|750 - 2,250
+| {{ItemIcon|Rare Upgrade Crystal}}  {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Neon Neon Chest]
+|3m
+|1,250,000
+|12,500
+|2,250 - 5,250
+| {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #0482a9" | Enemy
+! style="text-align:center; background-color: #0482a9" | Respawn Time
+! style="text-align:center; background-color: #0482a9" | Health
+! style="text-align:center; background-color: #0482a9" | Exp
+! style="text-align:center; background-color: #0482a9" | Damage
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Vel
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Duality Reaper]]'''
+|45s
+|2,000,000
+|5,500
+|3,000
+|375 - 1,875
+|{{ItemIcon|Ragnarok}}{{ItemIcon|Nyarus Pendelum}}{{ItemIcon|Digitalizer}}{{ItemIcon|Photon Scythe}}{{ItemIcon|Rosepoint}} {{ItemIcon|Midnight's Embrace}} {{ItemIcon|Azured Bastion Shield}} {{ItemIcon|Uncommon Upgrade Crystal}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Za, the Eldest]]'''
+|45s
+|2,500,000
+|6,000
+|3,500
+|375 - 1,875
+|{{ItemIcon|Azureveil Strikeblade}}{{ItemIcon|Virulence}}{{ItemIcon|Toxicity}}{{ItemIcon|Terminus}}{{ItemIcon|Binary Encoder}}{{ItemIcon|Astral Scholar's}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Ra, the Enlightener]]</b>
+|45s
+|1,375,000
+|3,000
+|2,475
+|375 - 1,875
+|{{ItemIcon|Endless Light}}{{ItemIcon|Azure Strike}}{{ItemIcon|Quantum Circuit}}{{ItemIcon|Rare Upgrade Crystal}}{{ItemIcon|Legendary Upgrade Crystal}}{{ItemIcon|Ancient Data Chip}} {{ItemIcon|Summon Pistol}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Ka, the Mischief]]</b>
+|45s
+|1,750,000
+|3,500
+|3,000
+|375 - 1,875
+|{{ItemIcon|Oathkeeper}}{{ItemIcon|Data Shard}}{{ItemIcon|Cultist Robes of Light}}{{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}}{{ItemIcon|Ancient Data Chip}} {{ItemIcon|Summon Rifle}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Da, the Demeanor]]</b>
+|45s
+|2,125,000
+|4,000
+|2,625
+|375 - 1,850
+|{{ItemIcon|Worldslayer}}{{ItemIcon|Cultist Robes of Evil}} {{ItemIcon|Ruby Bulwark}}{{ItemIcon|Rare Upgrade Crystal}}{{ItemIcon|Legendary Upgrade Crystal}}{{ItemIcon|Ancient Data Chip}} {{ItemIcon|Summon Minigun}}
+|-
+|[[File:BossIcon.png|20px]] '''[[Saurus, the All-Seeing]]'''
+|1m 30s
+|4,500,000
+|32,000
+|4,250
+|1,125 - 2,626
+| {{ItemIcon|Solstice}}{{ItemIcon|Spectral Lineage}}{{ItemIcon|Kurenai}}{{ItemIcon|Harvester}}{{ItemIcon|Techanicality}} {{ItemIcon|Retrograde Cloak}}{{ItemIcon|Boomshock Shield}} {{ItemIcon|Angelic Rebellion}} {{ItemIcon|Legendary Upgrade Crystal}}
+|}
+
+===Mobs Removed===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #0482a9" | Enemy
+! style="text-align:center; background-color: #0482a9" | Respawn Time
+! style="text-align:center; background-color: #0482a9" | Health
+! style="text-align:center; background-color: #0482a9" | Exp
+! style="text-align:center; background-color: #0482a9" | Damage
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Vel
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Drops
+|-
+|<s>[[Cybold]]</s>
+|30s
+|25 Hits
+|Percentage XP 
+|6%
+|250 - 101
+|{{ItemIcon|Gift of OG}}
+|-
+|[[File:MinibossIcon.png|20px]]<s>'''[[OG Za, the Eldest]]'''</s>
+|1m 30s
+|175 Hits
+|Percentage XP
+|15,000
+|500 - 1,250
+|{{ItemIcon|Gift of OG}}
+|-
+|[[File:MinibossIcon.png|20px]] <s>'''[[OG Duality Reaper]]'''</s>
+|1m 30s
+|225 Hits
+|Percentage XP
+|11%
+|500 - 1,250
+|{{ItemIcon|Gift of OG}}
+|}
+
+|-| Floor 12 =
+<h2>[[Sector-235]]</h2>
+<div style="border: 1px solid #a65e1f; padding: 2px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 5px; clear: both;">
+<b><center>Tributes dropped on this floor.</center></b>
+</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="90" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="7" bordercolor="#a65e1f" bordersize="1" ;="" clear:="" both;"="">
+Black Crafter's Outfit.png|<center><b><big>[[Black Crafter's Outfit]]</big></b></center>|link=Black Crafter's Outfit
+Derezzed Dark Disc.png|<center><b><big>[[Derezzed Dark Disc]]</big></b></center>|link=Derezzed Dark Disc
+Daunted Dark Disc.png|<center><b><big>[[Daunted Dark Disc]]</big></b></center>|link=Daunted Dark Disc
+Divulged Dark Disc.png|<center><b><big>[[Divulged Dark Disc]]</big></b></center>|link=Divulged Dark Disc
+Destined Dark Disc.png|<center><b><big>[[Destined Dark Disc]]</big></b></center>|link=Destined Dark Disc
+Punisher.png|<center><b><big>[[Punisher]]</big></b></center>|link=Punisher
+Demon's Light.png|<center><b><big>[[Demon's Light]]</big></b></center>|link=Demon's Light
+</gallery>
+|}
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #a65e1f" | Enemy
+! style="text-align:center; background-color: #a65e1f" | Respawn Time
+! style="text-align:center; background-color: #a65e1f" | Health
+! style="text-align:center; background-color: #a65e1f" | Exp
+! style="text-align:center; background-color: #a65e1f" | Damage
+! class="unsortable" style="text-align:center; background-color: #a65e1f" | Vel
+! class="unsortable" style="text-align:center; background-color: #a65e1f" | Drops
+|-
+|[[Crystal Lizard]]
+|30s
+|250,000 
+|600
+|4,500
+|500-1,000
+|{{ItemIcon|Severance}}{{ItemIcon|Mechanized Bloodbane}}{{ItemIcon|Hell Curve}}{{ItemIcon|Titanium Sabre}}{{ItemIcon|Sunset}}{{ItemIcon|Falz's Raiment}}{{ItemIcon|The Relic}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Radio Slug]]
+|30s
+|310,000
+|900
+|5,600
+|500-750
+|{{ItemIcon|Bloodrender}}{{ItemIcon|Stinger XE-VII}}{{ItemIcon|Ringblade}}{{ItemIcon|Jaws Of Hell}}{{ItemIcon|Imperial Scouter}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Newborn Abomination]]
+|30s
+|630,000
+|1,200
+|8,566
+|1,000-1,500 
+|{{ItemIcon|Sentinel}}{{ItemIcon|Ringmaster}}{{ItemIcon|Revolutionizer}}{{ItemIcon|DG-59}}{{ItemIcon|Voived Cloak}}{{ItemIcon|Astra Guidant}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Bat]]
+|30s
+|840,000
+|1,800
+|7,500
+|1,500-2,000
+|{{ItemIcon|Rejuvenator}}{{ItemIcon|Sokashi}}{{ItemIcon|Felthorn}}{{ItemIcon|Fusion Spear}}{{ItemIcon|Solem Mantle}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Scav]]
+|30s
+|400,000
+|1,000
+|6,899
+|1,000-1,500
+|{{ItemIcon|Narcoleptic}}{{ItemIcon|Kineto}}{{ItemIcon|Disintegrator}}{{ItemIcon|Dystopian Guardian}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Elite Scav]]
+|30s
+|725,000
+|1,350
+|7,100
+|1,250-1,750
+|{{ItemIcon|Ringmaster}}{{ItemIcon|Throneguard}}{{ItemIcon|Flameborne}}{{ItemIcon|Villainous Tungsten Trident}} {{ItemIcon|Emerald Bulwark}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Failed Experiment]]
+|30s
+|100,000
+|500
+|3,500
+|250-500
+|{{ItemIcon|Photon Spear}}{{ItemIcon|Abyssal Wanderer}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Blue Failed Experiment]]
+|30s
+|100,000
+|600
+|4,000
+|300-600
+|{{ItemIcon|Bluesteel Edge}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Orange Failed Experiment]]
+|30s
+|125,000
+|600
+|3,500
+|250-500
+|{{ItemIcon|Photon Claymore}}{{ItemIcon|Renatus}}{{ItemIcon|Photon Spear}}{{ItemIcon|Legendary Upgrade Crystal}}
+|}
+
+===Chests===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #a65e1f" | Chests
+! style="text-align:center; background-color: #a65e1f" | Respawn Time
+! style="text-align:center; background-color: #a65e1f" | Health
+! style="text-align:center; background-color: #a65e1f" | Exp
+! class="unsortable" style="text-align:center; background-color: #a65e1f" | Vel
+! class="unsortable" style="text-align:center; background-color: #a65e1f" | Drops
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Ancient Ancient Chest]
+|1m 30s
+|1
+| -
+|1,000 - 2,500
+| {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Ancient_Wood Ancient Wood Chest]
+|3m
+|5,000,000
+|5,000
+|10,000 - 15,000
+| {{ItemIcon|Stick}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #a65e1f" | Enemy
+! style="text-align:center; background-color: #a65e1f" | Respawn Time
+! style="text-align:center; background-color: #a65e1f" | Health
+! style="text-align:center; background-color: #a65e1f" | Exp
+! style="text-align:center; background-color: #a65e1f" | Damage
+! class="unsortable" style="text-align:center; background-color: #a65e1f" | Vel
+! class="unsortable" style="text-align:center; background-color: #a65e1f" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Radioactive Experiment]]'''
+|90s
+|7,000,000 
+|25,000
+|21,313
+|5,500-6,750
+|{{ItemIcon|Starcutter}}{{ItemIcon|Xilphas}}{{ItemIcon|Darken Scholar}}{{ItemIcon|Experimental Sovereign}}{{ItemIcon|Legendary Upgrade Crystal}}{{ItemIcon|Experimental Ore}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Warlord]]'''
+|45s
+|7,500,000
+|35,000
+|25,000
+|6,000-7,500
+|{{ItemIcon|Flamemour}}{{ItemIcon|Superior}}{{ItemIcon|Aoi-tachi}}{{ItemIcon|Falchion}}{{ItemIcon|Gae Bolg}}{{ItemIcon|Nuclear Sovereign}}{{ItemIcon|Legendary Upgrade Crystal}}{{ItemIcon|Nuclear Ore}}
+|-
+|[[File:MinibossIcon.png|20px]] [[Limor the Devourer|'''Limor the Devourer''']]
+|45s 
+|8,750,000
+|20,000 
+|40,000
+|7,500-9,000
+|{{ItemIcon|Witherer}}{{ItemIcon|Ravoris}}{{ItemIcon|Igalima}}{{ItemIcon|Crownsguard Fatigues}}{{ItemIcon|Cypher Mage}}{{ItemIcon|Radioactive Sovereign}}{{ItemIcon|Legendary Upgrade Crystal}}{{ItemIcon|Radiated Ore}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[C-618 Uriotol, The Forgotten Hunter]]'''
+|45s
+|4,000,000
+|25,000
+|18,500
+|9,000-12,500
+|{{ItemIcon|Blood's Influence}}{{ItemIcon|Vanquished Tunic}}{{ItemIcon|Chronolyx}}{{ItemIcon|Infernal Sovereign}}{{ItemIcon|Legendary Upgrade Crystal}}{{ItemIcon|Infernal Ore}}
+|-
+|[[File:BossIcon.png|20px]] '''[[Suspended Unborn]]'''
+|90s
+|15,000,000
+|40,000
+|37,500
+|7,000-8,000
+|{{ItemIcon|Reconciler}}{{ItemIcon|Susawono}}{{ItemIcon|Perception}}{{ItemIcon|Augustus}}{{ItemIcon|Exiled Deathplate}}{{ItemIcon|Verdant Shield}}{{ItemIcon|Legendary Upgrade Crystal}}{{ItemIcon|Swordstorm Chain}}
+|}
+
+==[[Atheon's Realm]]==
+===Special Boss===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #b33b00" | Enemy
+! style="text-align:center; background-color: #b33b00" | Respawn Time
+! style="text-align:center; background-color: #b33b00" | Health
+! style="text-align:center; background-color: #b33b00" | Exp
+! style="text-align:center; background-color: #b33b00" | Damage
+! class="unsortable" style="text-align:center; background-color: #b33b00" | Vel
+! class="unsortable" style="text-align:center; background-color: #b33b00" | Drops
+|-
+|[[File:BossIcon.png|20px]] '''[[Atheon]]'''
+|1m 30s
+|95,000,000
+|110,000
+|85,000
+|75,000-200,000
+|{{ItemIcon|Rapture}}{{ItemIcon|Exodus}}{{ItemIcon|Judgement}}{{ItemIcon|Laevateinn}}{{ItemIcon|Gungnir}} {{ItemIcon|Infernum Loricam}}{{ItemIcon|Holy Ember}}{{ItemIcon|Geryon}}{{ItemIcon|Nightmaric Aberration Aura}}{{ItemIcon|Mini Atheon}}{{ItemIcon|Undying Flame Essence}}{{ItemIcon|Meteor Shot}}{{ItemIcon|Legendary Upgrade Crystal}}{{ItemIcon|Cosmetic Tags}}
+|-
+|[[File:BossIcon.png|20px]] '''[[Corrupted Atheon]]'''
+|33% chance of appearing instead of Atheon
+|190,000,000
+|220,000
+|148,750
+|150,000-400,000
+|{{ItemIcon|Devil's Apocalypse}}{{ItemIcon|Kraydus}}{{ItemIcon|Hollow Curse}}{{ItemIcon|Devastation}}{{ItemIcon|Death Sealer}}{{ItemIcon|Nova Radiance}}{{ItemIcon|Everblade}}{{ItemIcon|Vicious Spirit Aura}}{{ItemIcon|Cinder Plated Armor}}{{ItemIcon|Infernal Flame Armor}}{{ItemIcon|Vestments Corrupted Armor}} {{ItemIcon|Wrathful Tranquility}} {{ItemIcon|Corrupted Wings}} {{ItemIcon|Corrupted Flame}}
+|}
+
+|-| Mini Floors =
+<h2>[[Eternal Garden]] (12.25) <span style="color:#FFA600>(Mini-Floor)</span>
+</h2>
+<div style="border: 1px solid #d797b8; padding: 2px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 5px; clear: both;">
+<b><center>Tribute dropped on this floor.</center></b>
+</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="90" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1" bordercolor="#d797b8" bordersize="1" ;="" clear:="" both;"="">
+Chaos Bringer.png|<center><b><big>[[Chaos Bringer]]</big></b></center>|link=Chaos Bringer
+</gallery>
+|}
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #d797b8" | Enemy
+! style="text-align:center; background-color: #d797b8" | Respawn Time
+! style="text-align:center; background-color: #d797b8" | Health
+! style="text-align:center; background-color: #d797b8" | Exp
+! style="text-align:center; background-color: #d797b8" | Damage
+! class="unsortable" style="text-align:center; background-color: #d797b8" | Vel
+! class="unsortable" style="text-align:center; background-color: #d797b8" | Drops
+|-
+|[[Ancient Blossom Knight]]
+|30s
+|900,000
+|6,000
+|35,000
+|5,000-7,000
+|{{ItemIcon|Petal Slasher}}{{ItemIcon|Sakura Dreams}}{{ItemIcon|Lightbane}}{{ItemIcon|Brownthorn}}{{ItemIcon|Caelum}}
+|-
+|[[Eternal Blossom Knight]]
+|30s
+|1,000,000
+|8,000
+|55,000
+|7,000-9,500
+|{{ItemIcon|Leaf Longsword}}{{ItemIcon|Verun}}{{ItemIcon|Sakura Cleaver}}{{ItemIcon|Shiver}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #d797b8" | Enemy
+! style="text-align:center; background-color: #d797b8" | Respawn Time
+! style="text-align:center; background-color: #d797b8" | Health
+! style="text-align:center; background-color: #d797b8" | Exp
+! style="text-align:center; background-color: #d797b8" | Damage
+! class="unsortable" style="text-align:center; background-color: #d797b8" | Vel
+! class="unsortable" style="text-align:center; background-color: #d797b8" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Tworz, The Ancient]]</b>
+|45s
+|50,000,000
+|35,000
+|150,000
+|20,000-30,000
+|{{ItemIcon|Blossom Slicer}}{{ItemIcon|Elysium}}{{ItemIcon|Blossom Piercer}}{{ItemIcon|Deadlock}}{{ItemIcon|Hippolyta}}{{ItemIcon|Ivory Titan}}
+|-
+|[[File:BossIcon.png|20px]] <b>[[Azeis, Spirit of the Blossom]]</b>
+|1m
+|80,000,000
+|80,000
+|250,000
+|40,000-80,000
+|{{ItemIcon|Sakura's Demise}}{{ItemIcon|Spirit Blossom}}{{ItemIcon|Lord's Warcry}}{{ItemIcon|Sakura's Embrace}}{{ItemIcon|Sakura Paradise}}{{ItemIcon|Abyss Sentinel}}
+|}
+
+
+
+<h2>[[Glutton's Lair]] (12.5) <span style="color:#FFA600>(Mini-Floor)</span> <span style="color:#d50000>(Temporarily Removed)</span> </h2>
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #1e0e0b" | Enemy
+! style="text-align:center; background-color: #1e0e0b" | Respawn Time
+! style="text-align:center; background-color: #1e0e0b" | Health
+! style="text-align:center; background-color: #1e0e0b" | Exp
+! style="text-align:center; background-color: #1e0e0b" | Damage
+! class="unsortable" style="text-align:center; background-color: #1e0e0b" | Vel
+! class="unsortable" style="text-align:center; background-color: #1e0e0b" | Drops
+|-
+|[[Cheese-Dip Slime]]
+|30s
+|750,000
+|6,000
+|30,000
+|5,000-7,000
+|{{ItemIcon|Cereal Killer}}{{ItemIcon|Meal Cutter}}{{ItemIcon|Chef's Tool}}{{ItemIcon|Rare Upgrade Crystal}}
+|-
+|[[Burger Mimic]]
+|30s
+|850,000
+|8,000
+|60,000
+|6,500-8,000
+|{{ItemIcon|Server's Revenger}}{{ItemIcon|Cuisine Slicer}}{{ItemIcon|Hell's Server}}{{ItemIcon|Rare Upgrade Crystal}}
+|-
+|[[Jelly Slime]]
+|30s
+|1,000,000
+|6,000
+|37,000
+|5,000-7,000
+|{{ItemIcon|Silent Service}}{{ItemIcon|The Cutter}}{{ItemIcon|The Pastry Punisher}}{{ItemIcon|Rare Upgrade Crystal}}
+|-
+|[[Rapapouillie]]
+|30s
+|1,000,000
+|8,000
+|55,000
+|6,500-8,000
+|{{ItemIcon|Endless Whisker}}{{ItemIcon|Butcher's Bane}}{{ItemIcon|Impaler}}{{ItemIcon|Delicacy Crafter}}{{ItemIcon|Gourmet Guard}}{{ItemIcon|Rare Upgrade Crystal}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #1e0e0b" | Enemy
+! style="text-align:center; background-color: #1e0e0b" | Respawn Time
+! style="text-align:center; background-color: #1e0e0b" | Health
+! style="text-align:center; background-color: #1e0e0b" | Exp
+! style="text-align:center; background-color: #1e0e0b" | Damage
+! class="unsortable" style="text-align:center; background-color: #1e0e0b" | Vel
+! class="unsortable" style="text-align:center; background-color: #1e0e0b" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] '''[[The Waiter]]'''
+|45s
+|50,000,000
+|35,000
+|135,000
+|20,000-30,000
+|{{ItemIcon|Ham}}{{ItemIcon|Butcher's Glory}}{{ItemIcon|The Kitchen Cavalry}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[File:MinibossIcon.png|20px]] [[Meatball Abomination|'''Meatball Abomination''']]
+|45s
+|52,500,000
+|35,000
+|180,000
+|25,000-40,000
+|{{ItemIcon|Meatball Slammer}}{{ItemIcon|Nephelom Plate}}{{ItemIcon|Rare Upgrade Crystal}}
+|-
+|[[File:BossIcon.png|20px]] '''[[Ramseis, Chef of Souls]]'''
+|60s
+|80,000,000
+|80,000
+|250,000
+|40,000-80,000
+|{{ItemIcon|Light Flaming Piercer}}{{ItemIcon|Desenorator}}{{ItemIcon|Chef's Embrace}}{{ItemIcon|Legendary Upgrade Crystal}}
+|}
+
+===Mob Removed===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #1e0e0b" | Enemy
+! style="text-align:center; background-color: #1e0e0b" | Respawn Time
+! style="text-align:center; background-color: #1e0e0b" | Health
+! style="text-align:center; background-color: #1e0e0b" | Exp
+! style="text-align:center; background-color: #1e0e0b" | Damage
+! class="unsortable" style="text-align:center; background-color: #1e0e0b" | Vel
+! class="unsortable" style="text-align:center; background-color: #1e0e0b" | Drops
+|-
+|<s>[[File:MinibossIcon.png|20px]] '''[[King of Rats]]'''</s>
+|Every time the player collects 5 cheeses
+|650 hits
+|2,000
+|5,000
+|3,000-5,000
+|{{ItemIcon|Gift of Rats}}
+|}
+
+
+<h2>[[Atlantis]] (12.75) <span style="color:#FFA600>(Mini-Floor)</span></h2>
+<div style="border: 1px solid #527BBF; padding: 2px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 5px; clear: both;">
+<b><center>Tributes dropped on this floor</center></b>
+</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="90" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="7" bordercolor="#527BBF" bordersize="1" ;="" clear:="" both;"="">
+File:Curse Atlantis.png|link=%3F%3F%3F|<center><b><big>[[Curse Atlantis]]</big></b></center>
+</gallery>
+|}
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #527BBF" | Enemy
+! style="text-align:center; background-color: #527BBF" | Respawn Time
+! style="text-align:center; background-color: #527BBF" | Health
+! style="text-align:center; background-color: #527BBF" | Exp
+! style="text-align:center; background-color: #527BBF" | Damage
+! class="unsortable" style="text-align:center; background-color: #527BBF" | Vel
+! class="unsortable" style="text-align:center; background-color: #527BBF" | Drops
+|-
+|[[Shark]]
+|30s
+|3,000,000
+|35,000
+|108,000
+|19,000-23,000
+|{{ItemIcon|Midnight Relic}} {{ItemIcon|Coral Strike}} {{ItemIcon|Aurelite Vanguard}}
+|-
+|[[Sea Da Fish]]
+|30s
+|2,350,000
+|24,900
+|99,000
+|14,000-18,000
+|{{ItemIcon|Eyes Deep}} {{ItemIcon|Tide Breaker}}
+|-
+|[[Cryptic Coelacanth]]
+|30s
+|1,500,000
+|11,750
+|82,000
+|9,250-10,750
+|{{ItemIcon|Water Bane}} {{ItemIcon|Glacial Fin}} {{ItemIcon|Mirthtide Marauder}}
+|-
+|[[Xenoglow]]
+|30s
+|1,500,000
+|9,000
+|68,000
+|8,500-9,500
+|{{ItemIcon|Sea Anchored}} {{ItemIcon|Forgotten Waters}}
+|-
+|[[Steelfin Skirmisher]]
+|30s
+|1,500,000
+|13,250
+|86,000
+|9,500-11,000
+|{{ItemIcon|Oceans Claw}} {{ItemIcon|Poseidon's Aegis}}
+|-
+|[[Cobalt Darkray]]
+|30s
+|1,500,000
+|16,000
+|89,000
+|10,750-12,000
+|{{ItemIcon|Seabed Blade}} {{ItemIcon|Aquatic Burst}}
+|-
+|[[Wither Fish]]
+|30s
+|1,500,000
+|11,000
+|80,000
+|9,000-10,500
+|{{ItemIcon|Ocean Fang}} {{ItemIcon|Monarch's Tide}} {{ItemIcon|Coral Crusader}}
+|-
+|[[Plasma Slug]]
+|30s
+|1,500,000
+|8.500
+|62,000
+|7,500-9.000
+|{{ItemIcon|Coral Slicer}} {{ItemIcon|Blackwake Raider}}
+|- 
+|[[Nautilus Arcwave]]
+|30s
+|1,500,000
+|18,000
+|94,000
+|11,000-12,750
+|{{ItemIcon|Abyssal Pressure}} {{ItemIcon|Glacial Waveguard}}
+|-
+|[[Larry the Crab]]
+|30s
+|2,650,000
+|29,000
+|102,000
+|17,000-21,000
+|{{ItemIcon|Oceans Current}} {{ItemIcon|Ocean Blue}}
+|}
+
+===Mini-Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #527BBF" | Enemy
+! style="text-align:center; background-color: #527BBF" | Respawn Time
+! style="text-align:center; background-color: #527BBF" | Health
+! style="text-align:center; background-color: #527BBF" | Exp
+! style="text-align:center; background-color: #527BBF" | Damage
+! class="unsortable" style="text-align:center; background-color: #527BBF" | Vel
+! class="unsortable" style="text-align:center; background-color: #527BBF" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Leviathan]]</b>
+|45s
+|75,000,000
+|85,000
+|165,000
+|60,000-80,000
+|{{ItemIcon|Ocean Royal}} {{ItemIcon|Kings Current}} {{ItemIcon|Artic Reptide}} {{ItemIcon|Crimson Current}} {{ItemIcon|Aqualis Guardian}} {{ItemIcon|Water Blast}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Kraken]]</b>
+|45s
+|65,000,000
+|62,000
+|185,000
+|50,000-70,000
+|{{ItemIcon|Reef's Revenge}} {{ItemIcon|Siren's Harvester}} {{ItemIcon|Oceans Melody}} {{ItemIcon|Crimson Tide}}
+|}
+
+===Main Boss===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #527BBF" | Enemy
+! style="text-align:center; background-color: #527BBF" | Respawn Time
+! style="text-align:center; background-color: #527BBF" | Health
+! style="text-align:center; background-color: #527BBF" | Exp
+! style="text-align:center; background-color: #527BBF" | Damage
+! class="unsortable" style="text-align:center; background-color: #527BBF" | Vel
+! class="unsortable" style="text-align:center; background-color: #527BBF" | Drops
+|-
+|[[File:BossIcon.png|20px]] <b>[[Aeganatos, The Sunken Sovereign]]</b>
+|1m <small>(Depending on the servers, the respawn time may increase.)</small>
+|140,000,000
+|120,000
+|215,000
+|100,000-200,000
+|{{ItemIcon|Current's Divide}} {{ItemIcon|Fallen Water}} {{ItemIcon|Azure Tide}} {{ItemIcon|Sea Splitter}} {{ItemIcon|Bloodsail Marauder}} {{ItemIcon|Water Domain}}
+|}
+</tabber>
+[[Category:Information]]
+[[Category:Mobs]]
+[[Category:Drop Item]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:F2]]
+[[Category:Redveil Grove]]
+[[Category:F3]]
+[[Category:Avalanche Expanse]]
+[[Category:F4]]
+[[Category:Hidden Wilds]]
+[[Category:F5]]
+[[Category:Desolate Dunes]]
+[[Category:F7]]
+[[Category:Entoloma Gloomlands]]
+[[Category:F8]]
+[[Category:Blooming Plateau]]
+[[Category:F9]]
+[[Category:Va' Rok]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:F12]]
+[[Category:Sector-235]]
+[[Category:Mini-Floor]]
+[[Category:Eternal Garden]]
+[[Category:Frosty Fields]]
+[[Category:Glutton's Lair]]
+[[Category:Atlantis]]

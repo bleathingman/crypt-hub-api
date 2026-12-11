@@ -1,0 +1,64 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Summer Chest.png|centre|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Campfire
+| icon = Campfire.png
+| image1 = Campfire Ingame.webp
+| image2 = Campfire GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Abyssal Flame
+| icon = Abyssal Flame.png
+| image1 = Abyssal Flame Ingame.webp
+| image2 = Abyssal Flame GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Fireworks
+| icon = Fireworks.png
+| image1 = Fireworks Ingame.webp
+| image2 = Fireworks GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Fireflies
+| icon = Fireflies.png
+| image1 = Fireflies Ingame.webp
+| image2 = Firefly GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Thunderstorm
+| icon = Thunderstorm.png
+| image1 = Thunderstorm Ingame.webp
+| image2 = Thunderstorm GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Solar
+| icon = Solar.png
+| image1 = Solar Ingame.webp
+| image2 = Solar GIF.gif
+}}
+|}
+== Trivia ==
+* The original textures for these auras were made by [https://www.roblox.com/users/161577703 axioql]
+
+[[Category:Chest]]
+[[Category:Aura]]
+[[Category:Burst Store]]
+[[Category:Common]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Legendary]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]

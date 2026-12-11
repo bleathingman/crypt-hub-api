@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable|desc=This item item is no longer obtainable, it's only available through trading of this item or the [[Gift of Remaster]].}}
+{{Item infobox
+|image = <gallery>
+Misery's Second Chance.png | Icon
+2ndchancemiseryphaseroom.png | In-game (Current Animation)
+Misery's Second Chance In-game 2.jpg | In-game (Old)
+</gallery>
+|type = Limited Scythe
+|obtain = [[Gift System|Gift of Remaster]]
+|level = 100
+|rarity = Legendary
+|crit = 18%
+|dmg = 2,602
+|description = 
+|cost=None
+|abilities=+10% Stamina Regeneration
+}}
+
+==Overview==
+'''Misery's Second Chance''' is a <span style="color:#970DAA">Legendary</span> level 100 Scythe that is obtained from the [[Gift System|Gift of Remaster]] during the 2023 Winter Event. It has an 18% critical chance and deals 2,602 damage. This item is not upgradable. In addition it provides the user a +10% stamina regeneration buff.
+
+The drop rate for this item is 0.025% overall (20% chance when getting a [[Misery's End]] drop to also get a [[Gift System|Gift of Remaster]] from [[Baal, The Tormentor]]).
+
+==Trivia==
+
+[[Category:Scythe]]
+[[Category:2HSword]]
+[[Category:Event]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 100]]
+[[Category:Weapons]]
+[[Category:Legendary]]
+[[Category:Items]]
+[[Category:Event Item]]

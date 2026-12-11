@@ -1,0 +1,40 @@
+{{Mob_infobox|name = {{PAGENAME}} [書]
+|image = <gallery>
+kak.png | Current Model
+Ka.png | Original Model
+</gallery>
+|type = Mini-boss
+|found = *[[Hypersiddia]]
+*[[Miniboss Arena]]
+|respawn time = 45s
+|hp = 1,750,000
+|exp = 3,500
+|vel = 375 - 1,875
+|drops = 
+* [[Oathkeeper]] [[File:Oathkeeper.png|20x20px]]
+* [[Data Shard]] [[File:Data Shard Icon In-game.png|20x20px]]
+* [[Cultist Robes of Light]] [[File:Cultist Robes of Light.png|20x20px]]
+* [[Summon Rifle]] [[File:Summon Rifle.png|20x20px]]
+* [[Ancient Data Chip]] [[File:Ancient Data Chip.png|20x20px]]
+* [[Upgrade Crystal]] [[File:Rare Upgrade Crystal.png|20x20px]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|dmg=3,000}}
+==Overview==
+'''{{PAGENAME}} (kà 書)''' is one of the three minibosses that make up the [[Miniboss Arena]] trio in [[Hypersiddia]], paired with [[Ra, the Enlightener|Ra]] and [[Da, the Demeanor|Da]]. When defeated, it grants the player 3,500 [[Experience]] and has a chance to drop the [[Oathkeeper]], [[Data Shard]], [[Cultist Robes of Light]], [[Summon Rifle]], [[Ancient Data Chip]], [[Upgrade Crystal|Rare Upgrade Crystal]] or an [[Upgrade Crystal|Legendary Upgrade Crystal]].
+
+==Trivia==
+*As part of '''Hypersiddia'''’s Dungeon Update, <b>Ka</b> now welds two rotating, chakram-like disks which are thrown as its form of attack. Its ring has also been given rotating animations.
+*'''Ka''' has 10 Health bars but deals the most damage out of the trio.
+*'''Ka''' walks a bit faster than the player's walk speed.
+*'''Ka''' was previously just a reskin of [[Mortis the Flaming Sear]] with a gigantic ring above its head, though since the aforementioned dungeon update they have been changed slightly.
+*Along with '''Da''', this is the first miniboss to drop a legendary-tier armor.
+*'''Ka''' and '''Ra''' are both words in ancient Egyptian, with '''Ka''' being a principal aspect of the soul of a human being or god, though this definition is controversial as there is no known exact translation.
+*The remodel of this boss was made by BlankkDes
+* Summon Pistol was removed from '''Ka, the Mischief's''' drop table on '''October 13th, 2026''' and replaced with '''Summon Rifle''' instead.
+
+[[Category:F11]]
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:Mini-Boss]]
+[[Category:Hypersiddia]]
+[[Category:Miniboss Arena]]
+[[Category:Seer]]

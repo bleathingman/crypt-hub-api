@@ -1,0 +1,18 @@
+<div class="mw-collapsible mw-collapsed" style="border:1px solid #202020; padding:0px; background:#202020; width:100%; margin:0 auto;">
+<div class="mw-collapsible-toggle" style="float:none; text-align:center; font-weight:bold; cursor:pointer;">
+<h3 style="border-radius:0px; border: 1px solid #2A8C85; text-align:center; -moz-border-radius:8px; background-color: rgba(20, 20, 20, 0.25);">'''<center>Easter 2026 Update</center>'''</h3>
+</div>
+<div class="mw-collapsible-content">
+<div style="border: 1px solid #2A8C85; padding: 10px; background-color: #202020; margin-bottom: 15px; clear: both;">
+TEST
+</div>
+</div>
+</div>
+
+<div class="mw-collapsible mw-collapsed" style="border:1px solid #202020; padding:0px; background:#202020; width:100%; margin:0 auto;">
+<div class="mw-collapsible-toggle" style="float:none; text-align:center; font-weight:bold; cursor:pointer;">
+<h3 style="border-radius:0px; border: 1px solid #2A8C85; text-align:center; -moz-border-radius:8px; background-color: rgba(20, 20, 20, 0.25);">'''<center>April Fool 2026</center>'''</h3>
+</div>
+<div class="mw-collapsible-content">
+<div style="border: 1px solid #2A8C85; padding: 10px; background-color: #202020; margin-bottom: 15px; clear: both;">
+TEST

@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Sunray_Buster.png | Icon
+Sunray-IG.png | ln-game
+Sunray_BusterSBO.png | SBO
+</gallery>
+|type = Greatsword
+|obtain = [[Centaurian Defender]]
+|level = 48
+|rarity = Rare
+|crit = 18%
+|dmg = Clean: 389
+Max: 622
+|description = Crafted under the blazing sun, the '''Sunray Blaster''' glows with heat from a vibrant source of power.
+}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 48 greatsword, dropped by [[Centaurian Defender]]s in the [[Desolate Dunes]]. It has an 18% critical chance and does 389 damage. When [[Upgrading|upgraded]] to +15, it does 622 damage.
+
+The drop rate for this item is 1%.
+
+== Trivia ==
+*'''Sunray Buster''' is a returning sword from ''Swordburst Online''.
+** In ''Swordburst Online'', this weapon had a special status boost labelled "100+ Light."
+
+* The shape of this sword's blade is extremely similar to [https://swordburst2.fandom.com/wiki/Rock_Claymore Rock Claymore]'s and [https://swordburst2.fandom.com/wiki/Cerussite_Greatsword Cerussite Greatsword]'s.
+*The design on the blade of the sword is meant to portray sunrays emanating from the sun.
+[[Category:Desolate Dunes]]
+[[Category:Drop Item]]
+[[Category:F5]]
+[[Category:Greatsword]]
+[[Category:Level 48]]
+[[Category:Rare]]
+[[Category:Weapons]]
+[[Category:Items]]
+[[Category:2HSword]]

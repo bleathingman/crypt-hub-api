@@ -1,0 +1,53 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = Easterian Partisan
+|type = Limited Spear
+(Spear)
+|rarity = Legendary
+|dmg = Clean: 3,662
+Max: 7,324
+|abilities = 
+*+16% Health Regeneration
+*+8% Stamina Regeneration
+|obtain = [[Alpha Killer Bunny]]
+|level = 200
+|image= <gallery>
+EasterSpear.png | Icon
+Easterian partisan spear new.jpeg | In-game 
+Easterian Partisan in game.png| In-game (Old)
+
+</gallery>
+|crit=21%
+|description=}}
+==Overview==
+'''Easterian Partisan''' is a Limited <span style="color:#970DAA">Legendary</span> level 200 limited [[Item Database|Spear]], dropped by [[Alpha Killer Bunny]] in [[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]. It deals 3,662 damage and has a 21% critical chance. When upgraded to +20, it deals 7,324 damage. It also gives a +22% Health regeneration buff and a +11% Stamina regeneration buff.
+
+The drop rate for this item is 0.2%.
+
+== Trivia ==
+
+*The Easterian Partisan is designed by Endless_Eternal (Kakurikun).
+*This weapon had the highest Health Regeneration buff in the game. Surpassing the previous record holder of [[Brimlash]] before [[Sector-235]] released.
+**Now the highest Health Regeneration that can be achieved is using [[Red Crafter's Outfit]] (+40%) and 2 [[Dracula's Cape]] (+100%) and 2 [[Galactic Demolisher]] (+100%) for a staggering total of +240%.
+***However, the extra regen is irrelevant due to it capping at 200%.
+*This is the first ever limited spear in the game.
+*This was the strongest Spear in the game, tied with [[Techanicality]].
+**Before the floor 12th update.
+*This spear has been buffed in Version 182.
+*This Spear's regeneration buffs were nerfed in Version 183.
+*
+[[Category:Boss Drop]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Legendary]]
+[[Category:Spear]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Egg Realm 2023]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 150]]
+[[Category:Egg Realm]]
+[[Category:Items]]

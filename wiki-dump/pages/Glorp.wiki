@@ -1,0 +1,29 @@
+{{NoItem}}
+{{Unobtainable|desc=This item is not obtainable in game via farming and cannot be traded under any circumstances.}}
+
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Glorp.png | Icon
+GlorpING.png | In-game
+Glorpgif.gif | In-game GIF
+Glorp Abducting Skill.gif | Abducting Skill
+</gallery>|type=Companion|rarity=Tribute|level=
+|abilities=
+*+40% Jumpboost
+*Stun (3s)
+|cost=Untradeable
+|obtain=BGM
+|description=
+''Zorp zorp zorp... ''
+[[File:Glorpmeow.ogg]]}}
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 0 ''[[Companions|Companion]].'' It grants the user a +40% Jumpboost and passively stuns mobs for 3 seconds with a cooldown of 5 seconds. This item is primarily obtainable by joining [https://www.roblox.com/users/1801714748/profile BGM] in-game on August 5, which is his birthday. On rare occasions [https://www.roblox.com/users/1801714748/profile BGM] may award it to select players.
+==Trivia==
+* On release, this pet also granted a +20% speed boost but it was quickly removed a day later
+* The stun works by the pet detecting the nearest mob and flying above it, stunning it for 3 seconds.
+
+[[Category:Tribute]]
+[[Category:Item]]
+[[Category:Level 0]]
+[[Category:Untradable]]
+[[Category:Companions]]
+[[Category:Unobtainable]]

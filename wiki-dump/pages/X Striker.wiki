@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+X Striker.png | Icon
+xstriker.png | In-game
+</gallery>
+| type = Longsword
+| level = 155
+| rarity = Uncommon
+| crit = 12%
+| dmg = Clean: 2,300
+Max: 3,220
+| obtain = *[[Watcher]]
+*[[Ra, the Enlightener]] <small>(formerly)</small>
+| abilities = +3% Health Regeneration
+| description = }}
+
+==Overview==
+
+The <b>{{PAGENAME}}</b> is an <span style="color:#2BAA44">Uncommon</span> level 155 longsword, dropped by [[Watcher|Watchers]] in [[Hypersiddia]]. It has a 12% critical chance and does 2,300 damage. When [[Upgrading|upgraded]] to +15, it does 3,220 damage. In addition, it grants the user a +3% health regeneration buff.
+
+The drop rate for this item is 2%.
+
+== Trivia==
+
+* This sword forms a set of -Striker weapons along with [[Z Striker]] and [[Y Striker]].
+**Unlike the other 'striker' weapons, '''X Striker''' does not share many similarities with the other two, instead having a jagged and volcanic style as opposed to a neon-yellow and black lightning bolt style.
+*Before its proper release, this sword was a <span style="color:#970DAA">Legendary</span> weapon. It was then lowered to a <span style="color:#117CAE">Rare</span> weapon and, after that, to an <span style="color:#2BAA44">Uncommon</span> weapon. Ultimately, it swapped places with [[Solstice]].
+
+*This weapon was commissioned by : [https://www.roblox.com/users/1927771523/profile jackelzi]
+
+[[Category:Hypersiddia]]
+[[Category:Level 155]]
+[[Category:Uncommon]]
+[[Category:Longsword]]
+[[Category:Drop Item]]
+[[Category:F11]]
+[[Category:Weapons]]
+[[Category:1HSword]]
+[[Category:Regeneration]]
+[[Category:Health]]

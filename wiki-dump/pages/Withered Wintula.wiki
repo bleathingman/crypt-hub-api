@@ -1,0 +1,27 @@
+{{Unavailable|type=mob}}
+{{Mob infobox|name=Withered Wintula|type=Event Mini-boss|found=<s>[[Avalanche Expanse]]</s>|respawn time=45s|hp=500 hits|exp=250|dmg=7% HP
+|drops=*[[Frost Dragon Scythe]] [[File:Frost Dragon Scythe.png|20x20px]]
+*[[Permafrost]] [[File:Permafrost.png|20x20px]]
+*[[Peppermint Slasher]] [[File:Peppermint Slasher.png|20x20px]]
+*[[Frozen Edge]] [[File:Frozen Edge.png|20x20px]]
+|vel=50 - 501|description=A once mighty foe, now a decaying shell of its former self.|image=<gallery>
+Withered Wintula.png
+</gallery>}}
+
+==Overview==
+'''Withered Wintula''' was a mini-boss found in the [[Winter Event 2022 (SB2 Event)|2022 Winter Event]].
+
+They had a 0.25% drop chance to drop [[Frost Dragon Scythe]], a 1.5% drop chance to drop [[Permafrost]] or [[Peppermint Slasher]], and a 2% drop chance to drop [[Frozen Edge Rapier]].
+==Trivia==
+
+*This mini boss was a reskin of [[Wintula the Punisher]], the boss of [[Snowflake Gorge (SB2 Event)|Snowflake Gorge]], the previous year's Winter event.
+*Despite having a decrepit and withered appearance, this mini-boss is just as powerful as its original variation.
+
+[[Category:Event Mini-Boss]]
+[[Category:Event]]
+[[Category:F3]]
+[[Category:Avalanche Expanse]]
+[[Category:Mobs]]
+[[Category:Mini-Boss]]
+[[Category:Mob]]
+[[Category:Winter Event 2022]]

@@ -1,0 +1,29 @@
+{{ItemID}}
+{{Item infobox|image=<gallery>
+Azured Bastion Shield.png | Icon
+Azured Bastion Shield in-game.png | In-game
+</gallery>|type=Accessory (Shield)|obtain=[[Duality Reaper]]|level=150|rarity=Legendary|def=8,500|description=|cost=None|abilities=*+4% Health Regeneration
+*+4% Stamina Regeneration}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 150 Shield dropped by [[Duality Reaper]] in [[Hypersiddia]]. It provides the player with 8,500 defense. In addition, it grants the user a +4% stamina and health regeneration buff.
+
+The drop rate for this item is 0.125% (1/800).
+<br style="clear:both;" />
+
+== Trivia ==
+* The type of '''Azured Bastion Shield''' is labeled a "Shield" instead of accessory.
+**This already happens with the shield that [[Atheon]] drops.
+* This item was added to [[Duality Reaper|Duality Reaper's]] drop pool on '''March 26th, 2025'''.
+
+[[Category:Legendary]]
+[[Category:Accessory]]
+[[Category:Shields]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Level 150]]

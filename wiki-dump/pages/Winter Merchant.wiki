@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Winter Merchant.png | Icon
+Winter Merchant In-game Front.png | In-game (Front)
+Winter Merchant In-game Back.png | In-game (Back)
+</gallery>
+|type = Limited Armor
+|obtain = [[Kloff, Marauder of the Frost]]
+|level = 225
+|rarity = Legendary
+|def = 110,000
+|description =
+|cost=None
+|abilities=*+8% Health Regeneration
+*+8% Stamina Regeneration
+}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 225 Armor dropped by [[Kloff, Marauder of the Frost]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It provides the player with 110,000 defense. This armor can not be upgraded to more defense. In addition, it grants the user a +8% stamina and health regeneration buff.
+
+The drop rate for this item was 0.2%.   
+
+== Trivia ==
+
+
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Drop Item]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 225]]
+[[Category:Armor]]
+[[Category:Mini-Boss Drop]]
+[[Category:Event Mini-Boss Drop]]

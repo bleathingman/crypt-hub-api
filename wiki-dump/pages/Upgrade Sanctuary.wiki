@@ -1,0 +1,39 @@
+== Overview ==
+The '''Upgrade Sanctuary''' is a location in [[Helmfirth]] toward the left of spawn that is used to add [[Blessings]] to your weapons giving them buffs or debuffs. Though each blessing cost 1 [[Catalyst Runes]] which can be obtained in [[The Between]] every 25 Waves in elite waves.
+
+Blessings can range between buffs and percentages such as +5% - +12% dmg for mobs with reaper (random % for each time rolled)
+
+WIP
+== Ancient Shrine (Bless Equipment) ==
+The '''Ancient Shrine''' in the [[Upgrade Sanctuary]] opens the blessing menu. In-game, the prompt is titled '''Bless Equipment'''.
+
+<div style="border:1px solid #c9a227; border-radius:12px; padding:4px 0 12px; margin:16px 0; background:linear-gradient(180deg, rgba(60,50,20,0.35) 0%, rgba(50,20,70,0.4) 100%);">
+<div style="text-align:center; padding:10px 16px; font-size:1.05em; font-weight:700; letter-spacing:0.02em; border-bottom:1px solid rgba(201,162,39,0.45); color:#fff8d0;">Ancient Shrine...</div>
+
+Below is what the shrine says in each situation, and the reply options shown to the player.
+
+{| class="article-table" style="width:100%; margin:12px 12px 0; max-width:calc(100% - 24px);"
+! When this happens
+! What the shrine says
+! Your responses
+|-
+| You interact with the shrine
+| <span style="color:#e8e0ff;">''You look at the ancient shrine, and feel a mysterious force calling out to your weapon''</span>
+| '''Hold up your weapon to the shrine...''' — opens the [[Blessings]] menu<br>'''Leave''' — ends the conversation
+|-
+| You try to bless without a main-hand weapon
+| <span style="color:#e8e0ff;">''You must have a right handed weapon equipped...''</span>
+| '''I understand.'''
+|-
+| Your equipped weapon is below {{Legendary}} rarity
+| <span style="color:#e8e0ff;">''Your weapon must be of legendary forgery or higher.''</span>
+| '''I understand.'''
+|-
+| You choose '''Leave''' from the first menu
+| <span style="color:#888;">''...''</span>
+| —
+|}
+
+</div>
+
+''Legendary forgery'' is the shrine’s wording for '''{{Legendary}}''' or higher weapon rarity.

@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Vindicator.png | Icon
+Vindicator in-game.png | In-game
+</gallery>
+|type = Longsword
+|obtain =
+* <s>[[Gorrock the Grove Protector]]</s> <small>(formerly)</small>
+* [[Borik the BeeKeeper]]
+|level = 24
+|rarity = Rare
+|crit = 12%
+|dmg = Clean: 145
+Max: 232
+|description = A sword with an autumnal color pallet of brown and orange. Its blade's edges are brown with the flat being orange. It has a brown, metal handguard with an orange circle embedded within. Its hilt is brown and resembles leather. The pommel is round and orange with a brown outline.
+|name = Vindicator|cost=None}}
+
+== Overview ==
+'''Vindicator''' is a <span style="color:#117CAE">Rare</span> level 24 longsword, dropped by [[Gorrock the Grove Protector|<s>Gorrock the Grove Protector</s>]] and [[Borik the BeeKeeper]] in [[Redveil Grove|Redveil Grove.]] It has a 12% critical chance and deals 145 damage. When [[Upgrading|upgraded]] to +15, it does 232 damage.
+
+The drop rate for this item is 3%,
+<br style="clear:both;" />
+
+== Trivia ==
+*'''Vindicator''' has a similar design to [[Dawnbreaker]] and [[Eterna]], though with a different color scheme.
+* This item, along with [[Skeletal Skewer]], was heavily sought after as a vanity item rather than a high damage sword. This was due to it being unobtainable and, as a result, quite rare.
+** After the Floor 2 revamp ('''January 18th, 2020'''), '''Gorrock the Grove Protector''' was returned and the '''Skeletal Skewer''' was obtainable. Despite this, its damage was still very high when upgraded until August 2022.
+***Prior to its nerf, it was primarily used as an easy method of getting to higher floors due to its high damage and low level requirement.
+*During the Thanksgiving event, '''Skeletal Skewer''' dealt 544 damage, making it as powerful as level 48 <span style="color:#2BAA44">Uncommon</span> weapons when maxed.
+**It was later nerfed down to 405 damage when maxed, though this was still very powerful, being one point of damage weaker than level 40 <span style="color:#2BAA44">Uncommon</span> weapons
+***After this, its rarity was changed from <span style="color:#2BAA44">Uncommon</span> to <span style="color:#117CAE">Rare</span>, its level was raised to 24 and its raw damage was buffed to 145, though its maxed damage was nerfed to 232.
+*This sword was transferred to '''Borik the BeeKeeper''' after '''Gorrock the Grove Protector''' was removed at an unknown time.
+[[Category:Drop Item]]
+[[Category:Event Item]]
+[[Category:F2]]
+[[Category:Longsword]]
+[[Category:Redveil Grove]]
+[[Category:Weapons]]
+[[Category:Mini-Boss Drop]]
+[[Category:Rare]]
+[[Category:Level 24]]
+[[Category:1HSword]]

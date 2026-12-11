@@ -1,0 +1,37 @@
+{{Unavailable|type=item}}{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Ohm.png | Model
+Ohm_In_Game.png | In-game
+</gallery>
+| type = The Pinnacle of Life <small>(Katana)</small>
+| level = 1
+| rarity = Tribute
+| crit = N/A
+| dmg = N/A
+| obtain = Kahkurikun
+| abilities =
+N/A
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 1 Katana. This weapon can not be dropped as it is a [[Contributors Weapons|Contributor Weapon]] made for [https://www.roblox.com/users/1160276426/profile Kakurikun]. It has a N/A  critical chance and does N/A damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a N/A health regeneration and N/A stamina regeneration buff.
+
+This weapon was created for Kahurikun's contributions to Swordburst 2.
+
+==Trivia==
+*This weapon has no in-game icon and is just the default question mark placeholder one instead.
+*It was the first take on [[Brimlash]]'s design where [[Worldslayer]] used to be involved in the recipe before [[Rendering Spirit]] made its appearance.
+*This sword may have been inspired by the [https://sword.fandom.com/wiki/Aegis_Sword Aegis Sword], a sword that the main character, [https://xenoblade.fandom.com/wiki/Rex Rex], from [https://xenoblade.fandom.com/wiki/Xenoblade_Chronicles_2 Xenoblade Chronicles 2] uses.
+
+[[Category:Katana]]
+[[Category:Contibutor]]
+[[Category:Tributes]]
+[[Category:Tribute]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Contributor Weapon]]
+[[Category:Unobtainable]]

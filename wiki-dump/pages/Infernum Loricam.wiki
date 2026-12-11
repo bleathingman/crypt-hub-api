@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+AtheonArmor.png | Icon
+InfernumLoricamIngameFront.png | In-game (Front)
+InfernumLoricamIngameBack.png | In-game (Back)
+</gallery>
+|type = Armor
+|rarity = Legendary
+|level = 325
+|def = Clean: 315,597
+Max: 441,835
+|obtain = [[Atheon]]
+|abilities=
+* +21% Health Regeneration
+* +6% Stamina Regeneration
+|description =
+|cost=None}}
+== Overview ==
+'''{{PAGENAME}}''' is <span style="color:#970DAA">Legendary</span> level 325 armor, dropped by [[Atheon]] in [[Atheon's Realm]].  At base, it provides the player with 315,597 defense, and when [[Upgrading|upgraded]] to +20, it provides the player with 441,835 defense. In addition, it grants the user 21% health regeneration buff and a +6% stamina regeneration buff.
+
+This is used in crafting [[Conqueror's Wish]]. [[File:Conqueror's Wish.png|25x25px]]
+
+The drop rate for this item is '''0.4% (1/250)'''.
+*Since it depends on 2 probabilities (the drop chance itself and the chance that the Corrupted Boss does not appear) and taking into account the pity, the drop rate for this item is '''0.239% (1/418)'''.
+== Trivia ==
+*'''{{PAGENAME}}''' is a Latin name; in English it means "Hell Cuirass".
+*This armor used to have a drop rate of '''0.25% (1/400)'''. This was buffed to the current 0.4% on '''April 12th, 2024'''.
+[[Category:Legendary]]
+[[Category:Armor]]
+[[Category:Level 325]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Items]]

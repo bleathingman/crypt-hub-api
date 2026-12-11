@@ -1,0 +1,27 @@
+{{Mob infobox
+|image = <gallery>
+Draco.png | New
+Draconite.png | Old
+</gallery>
+|type = Mob
+|found = * [[Virhst Woodlands]]
+* [[Decaying Maze]]
+|respawn time = 30s
+|exp = 20
+|dmg = 30
+|vel = 10 - 15
+|hp = 250
+|description = Assembled from the weak minerals withing the dungeon, this peculiar mob is considered weak, although challenging to novice adventurers. 
+}}
+
+== Overview ==
+'''Draconite''' is a mob found in the [[Virhst Woodlands]]. It has 250 HP and spawns every 30 seconds.
+
+When defeated, the player will obtain 20 [[Experience]] and 10 - 15 [[Vel]].
+== Trivia ==
+* The two heads resemble the heads of [[Ruin Kobold Knight]] and [[Ruined Kobold Knight]].
+[[Category:Mobs]]
+[[Category:F1]]
+[[Category:Dungeon]]
+[[Category:Decaying Maze]]
+[[Category:Virhst Woodlands]]

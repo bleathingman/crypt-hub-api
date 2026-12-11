@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|type = Armor
+|image = <gallery>
+Slayer's Plate.png | Icon
+Slayer front.png | In-game (Front)
+Slayer back.png | In-game (Back)
+</gallery>
+|def = Clean: 6,529
+Max: 9,140
+|rarity = Uncommon
+|level = 78
+|obtain = [[Ent]]
+|description = Thick, charred and black chainmail and plating with a smoked, brown leather belt, boots and gloves. Its chestplate is adorned with a layer of the same leather.
+|cost=None}}
+
+== Overview ==
+'''Slayer's Plate''' is an <span style="color:#2BAA44">Uncommon</span> level 78 armor, dropped by [[Ent|Ents]] in [[Va' Rok]]. At base, it has a 6,529 defense. When [[Upgrading|upgraded]] to +10, it provides the player with 9,140 defense.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+* This is currently the tenth strongest armor in the game.
+*This armor is often used in [[Battle Arena]], likely because before [[Transylvania|Floor 10']]<nowiki/>s release, it was a powerful and still easily obtainable set of armor.
+
+[[Category:Uncommon]]
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:F9]]
+[[Category:Level 78]]
+[[Category:Va' Rok]]

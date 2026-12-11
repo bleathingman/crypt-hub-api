@@ -1,0 +1,40 @@
+{{NoItem}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Verdant Soul.png | Icon
+Verdant Soul in-game.png | In-game
+</gallery>
+| type = Spear
+| level = 70
+| rarity = Rare
+| crit = 21%
+| dmg = 1,440
+| obtain = [[Rotten Brute]]
+| abilities =
+* 4% Health Regeneration
+* -4% Stamina Regeneration
+| description =}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 70 spear, dropped from [[Rotten Brute]] in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. It has a 21% critical chance and does 1440 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a 4% health and -4% stamina regeneration buff.
+
+The drop rate for this item is 1.5%.
+
+== Trivia ==
+
+* This is the first Spear type weapon that's actually a [https://en.wikipedia.org/wiki/Halberd Halberd].
+* The color scheme is similar to that of [[Ragnarok]].
+
+[[Category:Event]]
+[[Category:Spooky Hollow]]
+[[Category:Rare]]
+[[Category:Weapons]]
+[[Category:Spear]]
+[[Category:Drop Item]]
+[[Category:Event Item]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Level 70]]

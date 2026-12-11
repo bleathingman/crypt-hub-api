@@ -1,0 +1,58 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:BamboozleChestIcon.png|centre|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Night Shade
+| icon = Night Shade.png
+| image1 = Purplecircle.png
+| image2 = NightshadeAuraGif.gif
+}}
+|-
+{{Aura Gallery
+| title = Digital Pixel
+| icon = Digital Pixel.png
+| image1 = Bluesquare.png
+| image2 = DigitalPixelAuraGif.gif
+}}
+|-
+{{Aura Gallery
+| title = Electric
+| icon = Electric.png
+| image1 = Raio.png
+| image2 = ElectricAuraGif.gif
+}}
+|-
+{{Aura Gallery
+| title = Sparkle Dust
+| icon = Sparkle Dust.png
+| image1 = Sparkleee.png
+| image2 = SparkleDustAuraGif.gif
+}}
+|-
+{{Aura Gallery
+| title = Rainbow Mist
+| icon = Rainbow Mist.png
+| image1 = Rainbowsss.png
+| image2 = RainbowMistAuraGif.gif
+}}
+|-
+{{Aura Gallery
+| title = Polychrome
+| icon = Polychrome.png
+| image1 = Polyly.png
+| image2 = PolychromeDripAuraGif.gif
+}}
+|}
+[[Category:Chest]]
+[[Category:Aura]]
+[[Category:Burst Store]]
+[[Category:Rare]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]

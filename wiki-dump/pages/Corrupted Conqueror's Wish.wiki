@@ -1,0 +1,51 @@
+{{ItemID}}{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Corrupted Conqueror's Wish.png | Icon
+Corrupted Conqueror's Wish front.png | Front View
+Corrupted Conqueror's Wish back.png | Rear View
+</gallery>|type=Armor|level=350|rarity=Burst|
+def=
+*Clean: your strongest upgradeable armor's base defense
+*+20: that armor fully upgraded
+*+25: 110% of that armor fully upgraded
+|obtain=[[Wave Defense Forge]]|
+abilities=* +75% Health Regeneration
+* +75% Stamina Regeneration|cost=Untradeable|description=}}
+== Overview ==
+'''{{PAGENAME}}''' is a level 350 {{Burst}} armor, crafted in the [[Wave Defense Forge]]. Its defense copies your strongest armor that can be upgraded.
+
+* Clean, it has the bound armor's base defense
+* +20: same defense as that armor at +20 (100%).
+* +25: 110%
+
+To craft, it requires 14 Million [[Vel]] as well as the following items:
+* 1 [[Conqueror's Wish]] {{ItemIcon|Conqueror's Wish}}
+* 1 [[Corrupted Flame]] {{ItemIcon|Corrupted Flame}}
+* 3 [[Elite Shard]] {{ItemIcon|Elite Shard}}
+* 1 [[Refined Remnant]] {{ItemIcon|Refined Remnant}}
+* 1 [[Ancient Data Chip]] {{ItemIcon|Ancient Data Chip}}
+* 2 [[Experimental Ore]] {{ItemIcon|Experimental Ore}}
+* 2 [[Infernal Ore]] {{ItemIcon|Infernal Ore}}
+* 1 [[Nuclear Ore]] {{ItemIcon|Nuclear Ore}}
+* 1 [[Radiated Ore]] {{ItemIcon|Radiated Ore}}
+* 10 [[Rare Shard]] {{ItemIcon|Rare Shard|image=Rare Shard.png}}
+* 20 [[Normal Shard]] {{ItemIcon|Normal Shard}}
+== Trivia ==
+* This armor was added to the game on '''October 13th, 2026'''.
+* For reference, [[Rubricatus's Crimson Aegis]] has 768,000 defense clean and 1,075,200 at +20. This armor matches those values, and at +25 it has 1,182,720. The extra 10% is the five Burst levels past +20. [[Corrupted Svalinn]] has 230,400 clean from that same armor, which is 30%.
+
+[[Category:Burst]]
+[[Category:Level 350]]
+[[Category:Drop Item]]
+[[Category:Armor]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Wave Defense Forge]]
+[[Category:Item]]
+[[Category:F6]]
+[[Category:Helmfirth]]

@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Phantom Gripper.png | Icon
+Phantom Gripper in game.png | In-game
+</gallery>
+|type= (Limited Longsword)
+|rarity=Legendary
+|level=280
+|dmg=Clean: 8,900
+Max: 17,800
+|crit=10%
+|abilities=*+40% Health Regeneration
+*+40% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 100,000,000
+|obtain=[[Spooky Hollow Shop#2024 Hollow Shopkeeper|Spooky Hollow Shop]]|description=TBA}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 280 Longsword, purchasable for 100,000,000 Vel from the [https://swordburst2.fandom.com/wiki/Spooky_Hollow_Shop#2024 Hollow Shopkeeper]. It has a 10% critical chance and does 8,900 damage. When [[Upgrading|upgraded]] to +20, it does 17,800 damage. In addition, it grants the user a +40% health regeneration buff and +40% stamina regeneration buff.
+==Trivia==
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 280]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

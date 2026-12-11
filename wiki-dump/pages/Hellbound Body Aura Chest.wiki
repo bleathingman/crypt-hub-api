@@ -1,0 +1,62 @@
+{{BodyA}}
+[[File:Hellbound Body Aura.png|center|thumb]]
+==Aura List==
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Arctic Evil
+| icon = ArcticEvil.png
+| image1 = Bluedevil.png
+| image2 = "???".png
+}}
+|-
+{{Aura Gallery
+| title = Fiery Devil
+| icon = FieryDevil.png
+| image1 = Orangedevil.png
+| image2 = "???".png
+}}
+|-
+{{Aura Gallery
+| title = Peony Devil
+| icon = PeonyDevil.png
+| image1 = Pinkdevil.png
+| image2 = "???".png
+}}
+|-
+{{Aura Gallery
+| title = Mischief Evil
+| icon = MischiefEvil.png
+| image1 = Purplerealdevil.png
+| image2 = "???".png
+}}
+|-
+{{Aura Gallery
+| title = Hellraiser Devil
+| icon = HellraiserDevil.png
+| image1 = Reddevil.png
+| image2 = "???".png
+}}
+|-
+{{Aura Gallery
+| title = Shadow Veil
+| icon = ShadowVeil.png
+| image1 = Whitedevil.png
+| image2 = "???".png
+}}
+|}
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

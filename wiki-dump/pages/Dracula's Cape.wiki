@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Dracula's Cape.png | Icon
+Dracula's Cape in-game.png | In-game
+</gallery>
+|type = Cape (Accessory)
+|level=100
+|rarity = Legendary
+|abilities = 
+* 50% Health Regeneration
+* 30% Stamina Regeneration
+|obtain = [[Vampiric Bat]]
+|description =}}
+
+==Overview==
+<b>{{FULLPAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 100 accessory, dropped by [[Vampiric Bat]]s in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. It grants a 50% health and 30% stamina regeneration buff.
+
+The drop rate for this item is 0.085%.
+
+==Trivia==
+
+* This accessory has one of the highest health regeneration, surpassing [[Apotheosis]], though the latter is more viable due to its defense and equal 40% regeneration.
+* This cape makes [[Festive Cape]], almost obsolete due to the massive regeneration boosts it provides and at a relatively low level.
+
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Legendary]]
+[[Category:Boss Drop]]
+[[Category:Stamina]]
+[[Category:Spooky Hollow]]
+[[Category:Health]]
+[[Category:Level 100]]

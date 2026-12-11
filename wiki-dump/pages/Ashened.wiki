@@ -1,0 +1,48 @@
+{{Contributor item}}
+{{Item infobox
+|name=Ashened
+|image=<gallery>
+Ashened.png | Icon
+Ashenednewingame.png | In-game
+Ashened_In_Game_New.png | In-game (old)
+Ashened_In_Game.png | In-game (oldest)
+Ashened_Concept_Art.png | Concept Art
+</gallery>
+|cost=Untradable
+|type=Exclusive Scythe (Scythe)
+|rarity=Tribute
+|level=1
+|dmg=52,000
+|crit=27%
+|abilities=+13% Health and Stamina Regeneration
+}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a level 1 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Scythe. This weapon can not be dropped as it is a [[Contributors Weapons|Contributor Weapon]] made for [https://www.roblox.com/users/528108978/profile ashahepic]. It has a 27% critical chance and does 52,000 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +13% health and stamina regeneration buff.
+
+This weapon was created for [https://www.roblox.com/users/528108978/profile ashahepic]'s contributions to the Swordburst 2 game.
+
+==Trivia==
+*[https://www.roblox.com/users/528108978/profile ashahepic] is a map builder for Swordburst 2.
+**He organized the Halloween event (2022) and worked on floor 12's map, the 2023 Easter event revamp and some other floor revamps.
+*<s>[https://www.roblox.com/users/528108978/profile ashahepic] is the youngest Contributor for the game.</s>
+*The Icon for this weapon is not of the weapon itself and instead is a picture of Jesus. 
+*This scythe went through a remodel which was made by yamikoza and designed by endless_eternal.
+*The 2 Kanjis on the Scythe say Ashfall.
+*As of '''August 25th, 2023''', this scythe got a color scheme change.
+*This Weapon infobox now has the most tabs out of any page.
+*[https://www.roblox.com/users/528108978/profile ashahepic] is currently a retired contributor and no longer supports the game.
+*The earliest model of this weapon was a red-colored version of [https://www.roblox.com/users/528108978/profile ashahepic's] tribute, [[Ashfall]].
+*Despite the model being red, the hitbox trail still remains purple from its second remodel. [[Ashfall]] also has the same problem, the trail being red, despite the weapon being mostly purple.
+
+[[Category:Greatsword]]
+[[Category:Contibutor]]
+[[Category:Tributes]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Scythe]]
+[[Category:2HSword]]
+[[Category:Contributor Weapon]]

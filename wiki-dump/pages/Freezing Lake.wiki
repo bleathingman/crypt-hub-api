@@ -1,0 +1,56 @@
+{{Location infobox
+|floor = [[Avalanche Expanse|F3]]
+|level = 27 - 29
+|type = Inhabited
+|theme = F3
+|inhabitants = *[[Icewhal]]
+*[[Angry Snowman]]
+|image = <gallery>
+E722077d92fb0461d31e9832665ce94d.png| Original
+Freezing Lake Lo.png  | Loneageedon
+Freezing Lake (Winter Event 2022).png| Winter Event
+</gallery>
+}}
+== Overview ==
+The '''Freezing Lake''' is a location found in the [[Avalanche Expanse]]. 
+
+Contrary to its name, the '''Freezing Lake''' is not actually a large frozen lake as a result of '''Floor 3'''<nowiki/>'s remaster. Prior to the remaster, features included large fractures in the ice and large pillars of ice.  There is a small castle found in the background which can only be accessed by climbing out-of-bounds, though it has no interior.
+
+Players can choose to cross a large bridge to the inner dungeon or walk on the lake in pursuit of more enemies.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #566195" | Enemy
+! style="text-align:center; background-color: #566195" | Respawn Time
+! style="text-align:center; background-color: #566195" | Health
+! style="text-align:center; background-color: #566195" | Exp
+! style="text-align:center; background-color: #566195" | Damage
+! class="unsortable" style="text-align:center; background-color: #566195" | Vel
+! class="unsortable" style="text-align:center; background-color: #566195" | Drops
+|-
+|[[Angry Snowman]]
+|30s
+|1,950
+|100
+|185
+|15 - 30
+| {{ItemIcon|Silverlight}} {{ItemIcon|HypoThermic Blade}} {{ItemIcon|White Priest Robe}} {{ItemIcon|Festive Top Hat}}
+|-
+|[[Icewhal]]
+|30s
+|2,400
+|120
+|230
+|25 - 30 
+|{{ItemIcon|Chilling Edge}} {{ItemIcon|Crystal Espada}}
+|}
+
+==Trivia==
+*Here the [[Winter Event 2022 (SB2 Event)|Winter Event 2022]] took place.
+*Players can choose to cross a large bridge to the inner dungeon or walk on the lake in pursuit of more enemies.
+* Due to the new map update, the lake is no longer frozen. It is instead a large, empty grass field. 
+[[Category:F3]]
+[[Category:Avalanche Expanse]]
+[[Category:Locations]]
+[[Category:Level 27]]
+[[Category:Level 29]]

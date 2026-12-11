@@ -1,0 +1,28 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Jacko Piercer1.png | Icon
+Jacko Piercer ING.png | In-game
+</gallery>|type=Limited Spear|level=125|rarity=Rare|crit=21%|dmg=Damage based on level.
++16 per level|obtain=[[Watcher (Spooky Hollow)|Watcher]]|description=???|cost=None|abilities=* +40% Health Regeneration
+* -25% Stamina Regeneration}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 125 Spear, dropped by [[Watcher (Spooky Hollow)|Watcher]] in [[Permafrost Purgatory]]. It has a 21% critical chance. In addition, it also provides the user +40% Health regeneration and -25% Stamina regeneration.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+*On '''March 8th, 2026''', the drop rate of this item changed from '''1%''' to '''2%'''.
+[[Category:Event]]
+[[Category:Rare]]
+[[Category:Items]]
+[[Category:Spear]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Permafrost Purgatory]]
+[[Category:Level 125]]
+[[Category:Damage Scaling]]

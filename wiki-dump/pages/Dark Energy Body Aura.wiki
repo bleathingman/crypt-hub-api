@@ -1,0 +1,27 @@
+{{NoItem}}
+{{Unobtainable}}
+{{Item infobox
+|type = Body Aura
+|obtain = [[Burst Store]]
+|rarity = Rare
+|level = 1
+|image = <gallery>
+Dark Energy Body Aura.png | Icon
+Dark energy.png | In-game Photo
+Dark Energy BA In-game GIF.gif | In-game GIF
+</gallery>
+|cost=<s><div style="color:#AB8C42;">400 </div></s>[[File:RobuxIcon.png|15px]]
+|description = Emanate dark energy!}}
+
+==Overview==
+'''Dark Energy Body Aura''' is a <span style="color:#117CAE">Rare</span> level 1 accessory, was purchasable for 400R$ in the [[Burst Store]].
+
+==Trivia==
+* 
+
+[[Category:Accessory]]
+[[Category:Rare]]
+[[Category:Burst Store]]
+[[Category:Robux]]
+[[Category:Level 1]]
+[[Category:Aura]]

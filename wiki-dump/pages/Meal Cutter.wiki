@@ -1,0 +1,37 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.5|type=item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Meal Cutter.png | Icon
+Meal Cutter in game.png | In-game
+</gallery>
+| type = Rapier
+| level = 325
+| rarity = Common
+| crit = 11%
+| dmg = Clean: 7,617
+Max: 10,663
+| obtain = [[Cheese-Dip Slime]]
+| description =
+|cost=None|abilities=*+10% Health Regeneration
+*+10% Stamina Regeneration}}
+==Overview==
+'''{{PAGENAME}}''' was a <span style="color:#AEAEAE">Common</span> level 325 Rapier, dropped by [[Cheese-Dip Slime]] in [[Glutton's Lair]]. It has an 11% critical chance and does 7,617 damage. When [[Upgrading|upgraded]] to +10, it does 10,663 damage. In addition, it grants the user +10% health regeneration and +10% stamina regeneration buffs.
+
+The drop rate for this item is 4%.
+==Trivia==
+
+[[Category:Common]]
+[[Category:Rapier]]
+[[Category:Level 325]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:F12.5]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:Glutton's Lair]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]

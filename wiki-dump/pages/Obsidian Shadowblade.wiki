@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Item_infobox
+|name=Obsidian Shadowblade
+|type=Greatsword
+|rarity=Legendary
+|level=110
+|dmg=Clean: 1,480
+Maxed: 2,960
+|crit=18%
+|obtain=[[Grim the Overseer]]
+|image=<gallery>
+Obsidian Shadowblade.png | Icon
+Obsidian Shadowblade ingame.png | In-game
+</gallery>
+|abilities=*+10% Health Regeneration
+*-3% Stamina Regeneration}}
+==Overview==
+'''Obsidian Shadowblade''', is a <span style="color:#970DAA">Legendary</span> level 110 greatsword dropped by [[Grim the Overseer]] in [[Transylvania]]. It has a 18% critical chance and deals 1,480 damage. When upgraded to +20, it does 2,960 damage. In addition, it grants the user a +10% health regeneration buff, but it inflicts a -3% stamina regeneration debuff.
+
+The drop rate for this item is 0.25%.
+
+==Trivia==
+*This sword's shape is quite similar to [[Sentient Nexus]], albeit with a different color scheme.
+**'''Obsidian Shadowblade'''<nowiki/>'s color scheme is very similar to [[Falchion|Falchion's]].
+*Like [[Seraphic Gaze]], this sword is ten levels higher than the other '''Transylvanian''' <span style="color:#970DAA">Legendary</span> items.
+*'''Obsidian Shadowblade'''<nowiki/>'s regenerative boosts are essentially a direct upgrade to [[Faithkeeper|Faithkeeper's]], having the same health regeneration bonus but less of a stamina regeneration debuff.
+
+[[Category:Drop Item]]
+[[Category:F10]]
+[[Category:Greatsword]]
+[[Category:Legendary]]
+[[Category:Level 110]]
+[[Category:Regeneration]]
+[[Category:Transylvania]]
+[[Category:Weapons]]
+[[Category:Boss Drop]]
+[[Category:2HSword]]
+[[Category:Health]]
+[[Category:Debuff]]
+[[Category:Stamina]]
+[[Category:Items]]

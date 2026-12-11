@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Piercing Divine.png | Icon
+PiercingDivineING.png | In-game
+</gallery>
+|type= Limited Rapier (Lance)
+|rarity=Legendary
+|level=375
+|dmg=Clean: 22,750
+Max: 45,500
+|crit=15%
+|abilities=*+25% Health Regeneration
+*+25% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 80,000,000
+|obtain=[[Frosty Fields]]
+|description=TBA}}
+
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 375 Rapier, purchasable for 80,000,000 Vel from the [[Frosty Fields Exclusive Shop]]. It has an 15% critical chance and does 22,750 damage. When [[Upgrading|upgraded]] to +20, it does 45,500 damage. In addition, it grants the user a +25% health regeneration buff and +25% stamina regeneration buff.
+
+==Trivia==
+
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Rapier]]
+[[Category:Level 375]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Frosty Fields]]

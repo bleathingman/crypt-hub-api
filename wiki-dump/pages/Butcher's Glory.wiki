@@ -1,0 +1,30 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.5|type=item}}
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Butcher's Glory.png | Icon
+Butcher's Glory in game.png | In-game
+</gallery>|type=Dagger (Longsword)|rarity=Legendary|level=375|dmg=Clean: 22,450
+Max: 44,900|crit=12%|abilities=*+20% Health Regeneration
+*+20% Stamina Regeneration|obtain=[[The Waiter]]}}
+
+==Overview==
+'''{{PAGENAME}}''' was a <span style="color:#970DAA">Legendary</span> level 375 Dagger, dropped by [[The Waiter]] in [[Glutton's Lair]]. It has a 12% critical chance and does 22,450 damage. When upgraded to +20, it does 44,900 damage. In addition, it grants the user a +20% health regeneration and +20% stamina regeneration buffs.
+
+The drop rate for this item is 0.125%.
+==Trivia==
+
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:1HSword]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Glutton's Lair]]
+[[Category:Longsword]]
+[[Category:Boss Drop]]
+[[Category:F12.5]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]

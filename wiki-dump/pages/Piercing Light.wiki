@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Piercing Light.png | Icon
+Piercingingame.jpg | In-game
+</gallery>
+|type = Rapier
+|obtain = [[Helmfirth Weapon Shop]]
+|level = 55
+|rarity = Common
+|crit = 11%
+|dmg = Clean: 524
+Max: 733
+|cost=[[File:ShopVelIcon.png|20px]] 30,000
+}}
+
+== Overview ==
+'''Piercing Light''' is a <span style="color:#AEAEAE">Common</span> level 55 rapier, purchasable for 30,000 [[Vel]] from the [[Helmfirth Weapon Shop]] in [[Helmfirth]]. It has an 11% critical chance and does 524 damage. When [[Upgrading|upgraded]] to +10, it does 733 damage.
+
+== Trivia ==
+*'''Piercing Light''' has a similar blade to [[Frenzy]].
+**Furthermore, its guard is extremely similar to [[Radiance]]'s [[Rusty Rapier]]'s.
+* This rapier is often paired with the [[White Priest Robe]] and [[Velvet Cloak]] to cosplay as Asuna, a character from the anime Sword Art Online.
+[[Category:Rapier]]
+[[Category:Common]]
+[[Category:Level 55]]
+[[Category:F6]]
+[[Category:Shop Item]]
+[[Category:Helmfirth]]
+[[Category:Weapons]]
+[[Category:Items]]

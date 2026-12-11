@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Ringblade Icon.png | Icon
+Ringblade ingame image.png | In-game
+</gallery>
+| type = Katana
+| level = 220
+| rarity = Uncommon
+| crit = 15%
+| dmg = Clean: 4,375
+Max: 6,125
+| obtain = [[Radio Slug]]
+| description =???
+|cost=None|abilities=* +3% Health Regeneration
+* +5% Stamina Regeneration}}
+== Overview==
+'''{{PAGENAME}}''' is a <span style="color:#2BAA44">Uncommon</span> level 220 katana, dropped by [[Radio Slug]] in [[Sector-235]]. It has a 15% critical chance and does 4,375 damage. When [[Upgrading|upgraded]] to +10, it does 6,125 damage. In addition, it grants the user a +3% health regeneration and +5% stamina buff.
+
+This is used in crafting [[Ame no Habakiri]]. [[File:Ame no Habakiri.png|25x25px]]
+
+The drop rate for this item is 2%.
+
+==Trivia==
+* This item seems loosely related to [[Ringmaster]].
+
+[[Category:Uncommon]]
+[[Category:Level 220]]
+[[Category:Katana]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]
+[[Category:Weapons]]

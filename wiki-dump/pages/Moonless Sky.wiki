@@ -1,0 +1,81 @@
+{{ItemID}}
+{{Item_infobox
+| name= Moonless Sky
+| type= BL <small>(Katana)</small>
+| rarity= Tribute
+| level= 75
+| dmg= Clean: 10,500
+Max: 21,000
+| crit= 40%
+| obtain= *[[Chests|Gold Chests in Blooming Plateau]]
+| abilities = *30% Health Regeneration
+*30% Stamina Regeneration
+| image = <gallery>
+Moonless Sky1.png | Icon
+Moonless Sky ING.png | In-game
+Moonless Sky GIF.gif | Effect
+Fnkfdsjkamabomuphaseroomxkjfbksdfbnl.png | Original Design
+Moonless Sky anime ING.png | Anime 
+</gallery>
+|cost=Tradeable}}
+==Overview==
+'''Moonless Sky''' is a level 75 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] dropped by [[Chests|Gold Chests]] at [[Blooming Plateau]] only. It has a 40% critical chance and deals 10,500 damage. When upgraded to +20, it deals 21,000 damage. In addition, it grants the user a +30% health regeneration buff and a +30% stamina regeneration buff.
+
+The drop rate for this item is '''0.003% (1/33,333)''' from [[Chests|Gold Chests]]. [[File:Golden Chest.png|20x20px]]
+
+==Trivia==
+* This weapon was added to the game on '''September 27th, 2025'''.
+* This item is supposedly the replacement for [[Ryu]]/[[Life's Privilege]].
+
+* The original design of this sword was later introduced into the game as [[Corrupted Sky]]
+* Moonless Sky was made tradeable on March 8th, 2026.
+
+== Owners ==
+Total Legit Owners: '''20'''
+* We are only logging people who have proof that they dropped it legitimately from a gold chest. 
+** Proofs must be submitted via direct message to either '''pyrix_''' or '''granifate''' on [https://discord.com/ Discord], or by creating a ticket in the game’s [https://discord.com/invite/sb2 official discord server].
+
+{| class="sortable mw-collapsible mw-collapsed fandom-table"
+|+Moonless Sky Owners
+|[https://www.roblox.com/users/1168704847/profile 1. Blazed_Skull]
+|[https://www.roblox.com/users/154528574/profile 11. NotReiuji]
+|-
+|[https://www.roblox.com/users/7303023384/profile 2. Harvey_cxz]
+|[https://www.roblox.com/users/3894182465/profile 12. SSS_NuWa]
+|-
+|[https://www.roblox.com/users/475975042/profile 3. Pyrixl]
+|[https://www.roblox.com/users/401785324/profile 13. Yuk1n0o]
+|-
+|[https://www.roblox.com/users/2655854772/profile 4. WadleyBabyGod]
+|[https://www.roblox.com/users/285463210/profile 14. 62qx]
+|-
+|[https://www.roblox.com/users/124949071/profile 5. witchbIadde]
+|[https://www.roblox.com/users/203761647/profile 15. Tyrxena]
+|-
+|[https://www.roblox.com/users/2383513051/profile 6. NeonMarkerPH]
+|[https://www.roblox.com/users/292631317/profile 16. Unveiledgun]
+|-
+|[https://www.roblox.com/users/105008790/profile 7. NickB926]
+|[https://www.roblox.com/users/2858021554/profile 17. Drakko2021]
+|-
+|[https://www.roblox.com/users/75348126/profile 8. DarkajdaCZ]
+|[https://www.roblox.com/users/10011518045/profile 18. Shinjiixer]
+|-
+|[https://www.roblox.com/users/1145851954/profile 9. caixukun233233]
+|[https://www.roblox.com/users/35127005/profile 19. Logan2587]
+|-
+|[https://www.roblox.com/users/570791385/profile 10. HoHu_HeHe777]
+|[https://www.roblox.com/users/487760602/profile 20. Me_TheoRite]
+
+[[Category:Tributes]]
+[[Category:Tribute]]
+[[Category:Level 75]]
+[[Category:Katana]]
+[[Category:F8]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Blooming Plateau]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+|}

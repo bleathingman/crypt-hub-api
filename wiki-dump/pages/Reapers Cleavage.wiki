@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Reapers Cleavage.png| Icon
+ReapersCleavage.png | In-game
+</gallery>
+|type=Axe (Limited Greatsword)
+|rarity=Rare
+|level=235
+|dmg=Clean: 4,925
+Max: 7,880
+|crit=6%
+|abilities=*+8% Health Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 4.000,000
+|obtain=[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 235 Greatsword, purchasable for 4,000,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a 6% critical chance and does 4,925 damage. When [[Upgrading|upgraded]] to +15, it does 7,880 damage. In addition, it grants the user a +8% health regeneration buff.
+
+==Trivia==
+* Due to a mistake in the pricing  prior to the update, this Greatsword was 10,000,000 vel, later to be fixed and made 4,000,000
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''October 10th, 2024'''.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Rare]]
+[[Category:Helmfirth]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Level 235]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

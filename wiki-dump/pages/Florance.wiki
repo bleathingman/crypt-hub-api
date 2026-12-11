@@ -1,0 +1,30 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Florance.png | Icon
+FloranceInGame.PNG | In-game
+</gallery>
+|type = Katana
+|obtain = [[Dungeon Dweller]]
+|level = 40
+|rarity = Uncommon
+|crit = 15%
+|dmg = Clean: 290
+Max: 406
+|description=A katana with a plain, slate-turquoise blade, metal handguard and black hilt. It seems to be an upgraded Klinge.}}
+== Overview ==
+'''Florance''' is an <span style="color:#2BAA44">Uncommon</span> level 40 katana, dropped by [[Dungeon Dweller|Dungeon Dwellers]] in [[Hidden Wilds]]. It has a 15% critical chance and does 290 damage. When [[Upgrading|upgraded]] to +10, it does 406 damage.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+*'''Florance '''was the only obtainable [[Katana]] in the '''Hidden Wilds''' until the full re-addition of [[Leaf Blade]].
+*This weapon has a similar design to the [[Kinoko Edge]] and [[Klinge]].
+
+[[Category:Drop Item]]
+[[Category:F4]]
+[[Category:Hidden Wilds]]
+[[Category:Katana]]
+[[Category:Level 40]]
+[[Category:Uncommon]]
+[[Category:Weapons]]

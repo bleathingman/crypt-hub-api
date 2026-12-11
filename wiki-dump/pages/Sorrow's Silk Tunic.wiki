@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Sorrow's Silk Tunic.png | Icon 
+Fronts.png | In-game (Front)
+backs.png | In-game (Back)
+Sorrow front.png | Old
+</gallery>
+|type = Armor
+|obtain = [[Ra'thae the Ice King]]
+|level = 35
+|rarity = Rare
+|def = Clean: 1,536
+Max: 2,150
+|abilities =
++3% Stamina Regeneration
+|name=Sorrow's Silk Tunic|cost=None|description=A beautiful white armor set woven from the finest silk, imbued with the sorrows and regrets of the Ice King himself.}}
+
+== Overview ==
+'''Sorrow's Silk Tunic''' is a <span style="color:#117CAE">Rare</span> level 35 armor, dropped by [[Ra'thae the Ice King|Ra’thae the Ice King]] in [[Avalanche Expanse]] At base, it has 1,536 defense. When [[Upgrading|upgraded]] to +15, it provides the player 2,150 defense. In addition, it grants the user a +3% stamina regeneration buff.
+
+The drop rate for this item is 3%.
+
+== Trivia ==
+* This armor has been redesigned twice, once '''November 20th, 2020''' and again on '''February 14th, 2021'''.
+**This was the first armor to be redesigned twice.
+* This was the strongest armor available in-game before the release of [[Hidden Wilds|Floor 4]].
+* Because they are translucent, the legs change color based on the wearer's body colors.
+
+[[Category:Armor]]
+[[Category:Level 35]]
+[[Category:Rare]]
+[[Category:Drop Item]]
+[[Category:Avalanche Expanse]]
+[[Category:F3]]
+[[Category:Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Items]]

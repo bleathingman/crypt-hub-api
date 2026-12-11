@@ -1,0 +1,26 @@
+{{ItemID}}
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item infobox|name=Leek|image=<gallery>
+Leek.png | Icon
+LeekING.png | In-game
+</gallery>|type=Limited Leek (Longsword)|rarity=Legendary|level=1|dmg=+145 per Level.|crit=30%|obtain=[[Idol Star Bundle]]|cost=Untradable|abilities=*+25% Stamina Regeneration
+*+25% Health Regeneration}}
+
+== Overview ==
+'''Leek''' is a <span style="color:#970DAA">Legendary</span> level 1 Longsword, that is obtained from the [[Burst Store]] limited [[Idol Star Bundle]]. It has a 30% critical chance and has a damage output equal to 145x your level. This weapon can not be [[Upgrading|upgraded]]. In addition, it grants the user a 25% stamina regeneration buff and a 25% health regeneration buff.
+
+==Trivia==
+
+[[Category:Longsword]]
+[[Category:Legendary]]
+[[Category:Event Item]]
+[[Category:Weapons]]
+[[Category:Event]]
+[[Category:Longsword]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Level 1]]
+[[Category:Items]]
+[[Category:1HSword]]
+[[Category:Damage Scaling]]
+[[Category:Burst Store]]

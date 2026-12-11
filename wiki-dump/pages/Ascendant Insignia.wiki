@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Ascendant Insignia.webp | Icon
+Ascendant Insignia back in-game.png | In-game <small>(Back)</small>
+Ascendant Insignia front in-game.png | In-game <small>(Front)</small>
+Ascendant Insignia top in-game.png | In-game <small>(Top)</small>
+</gallery>
+|type = Angelic Theme <small>(Accessory/Shield)</small>
+|rarity = Tribute
+|level = 425
+|def = 160,000
+|obtain = [[Helmfirth Exclusive Shop]]
+|description =
+|name={{PAGENAME}}
+|abilities=*+45% Health regeneration
+*+45% Stamina regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 600,000,000
+}}
+
+==Overview==
+'''{{PAGENAME}}''' is a level 425 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] accessory, purchasable for 600,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]]. It gives 160,000 defense, and grants a +45% health regeneration buff and a +45% stamina regeneration buff.
+
+==Trivia==
+*'''{{PAGENAME}}''' was designed and modeled by [https://www.roblox.com/users/45171578/profile shani776].
+*This item was added to the game on '''May 5th, 2026'''.
+*This item gives the second highest amount of health regeneration, and third highest amount of stamina regeneration for an accessory as of '''June 1st, 2026''', beaten by [[Carrot Cartridge Belt]].
+*The Insignia in the middle appears to be similar to the Insignia shown for the enemy "[https://terrariamods.wiki.gg/wiki/Wrath_of_the_Gods/Nameless_Deity_of_Light Nameless Diety]" from [https://terrariamods.wiki.gg/wiki/Wrath_of_the_Gods Calamity: Wrath of the Gods], a mod for [https://terraria.wiki.gg/ Terraria].
+*This item was level 1 (by mistake) upon release. 
+**On '''May 27th, 2026''', the level of '''Ascendant Insignia''' was corrected to level 425.
+
+[[Category:Tributes]]
+[[Category:Accessory]]
+[[Category:Level 425]]
+[[Category:Tribute]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]

@@ -1,0 +1,32 @@
+*Map
+[[File:F3 main shards.png|center|thumb|700x600px|]]
+
+*Dungeon Map
+[[File:F3 Dungeon.png|center|thumb|700x600px|]]
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left;"
+! style="text-align:center;" |Location
+! style="text-align:center;" |Photo
+|-
+|Inside the secret room under the stairs after entering the dungeon. 
+|[[File:SOK 1.png|thumb|450px]]
+|-
+|On the big [[Icewhal]] frozen pond between the hill to [[Alpha Icewhal]] and the cave with [[Snowgre|Snowgres]].
+|[[File:SOK 2.png|thumb|450px]]
+
+|-
+|At the back of the big ice pond pit under bridge to dungeon entrance.
+|[[File:SOK 3.png|thumb|450px]]
+|-
+|Over the railing near spawn, overlooking the large ice pit and bridge to dungeon tower.
+|[[File:Shard of Knowledge 4.png|thumb|450px]]
+|}
+
+==More Locations== 
+*Tree in area before you cross bridge.
+*On top of an arch in the dungeon, should have a purple water thingy flowing from it.
+*The hallways before you enter mini, move to the right room, there'll be one on top of the pillar.
+
+[[Category:Information]]
+[[Category:Event]]
+[[Category:Avalanche Expanse]]

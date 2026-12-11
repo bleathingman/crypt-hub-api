@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item_infobox|name={{PAGENAME}}
+|image=<gallery>
+Fracture Void.png | Icon
+Fracture Void In-game.png | In-game
+Fracture Void Effect.gif | Effect
+</gallery>
+|type=Umbra (Katana)
+|rarity=Legendary
+|level=380
+|dmg=Clean: 29,000 
+Max: 58,000
+|crit=35%
+|abilities=+50% Stamina Regeneration 
++45% Health Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 350,000,000
+|obtain=[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a {{Legendary}} level 380 Katana, purchasable for 350,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 35% critical chance and deals 29,000 damage. When [[Upgrading|upgraded]] to +20, it does 58,000 damage. In addition, it grants the user a +45% health regeneration buff and a +50% stamina regeneration buff.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Katana]]
+[[Category:Level 380]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

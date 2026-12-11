@@ -1,0 +1,30 @@
+{{ItemID}}
+{{Item_infobox|name=Curse Atlantis|image=<gallery>
+Curse Atlantis.png | Icon
+curse atlantis.png || In-game
+CurseAlantisgif.gif || In-game Effect
+</gallery>|type=Curse of Atlantis (Greatsword (Axe))|rarity=Tribute|level=445|dmg=Clean: 38,000
+Max: 76,000|crit=35%|obtain=[[Atlantis]]|cost=|abilities=29% Health Regeneration
+29% Stamina Regeneration}}
+
+== Overview ==
+'''Curse Atlantis''' is a level 445 {{Tribute}} Greatsword dropped by all mobs in [[Atlantis]]. It has a 35% critical chance and does 38,000 damage. When upgraded to +20, it does 76,000 damage. In addition, it grants the user a +29% health and stamina regeneration buff.
+
+The drop rate for this weapon is '''0.0025% (1/40,000)'''.
+
+== Trivia ==
+
+* This weapon was added to the game on '''October 20th, 2025.'''
+* On '''October 21st, 2025.''' this item got buffed from 32,500 base damage to 35,000.
+** Curse Atlantis was made tradeable on '''January 27th, 2026.'''
+[[Category:Atlantis]]
+[[Category:Drop Item]]
+[[Category:Greatsword]]
+[[Category:Weapons]]
+[[Category:Level 445]]
+[[Category:Tributes]]
+[[Category:Tribute]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Mini-Floor]]

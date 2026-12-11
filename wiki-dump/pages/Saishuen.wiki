@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Saishuen.png | Icon
+Saishuen in-game.png | In-game
+Fan Art Goserman15.png | Fan Art
+</gallery>
+| type = Endless' [[Tributes|Tribute]] <small>(Katana)</small>
+| level = 200
+| rarity = Tribute
+| crit = 45%
+| dmg = Clean: 4,375
+Max: 8,750
+| obtain = [[Va' Rok]]
+| abilities =3% Health Regeneration
+| description =Orenmir's long lost ancestor. It is said that the sword is powered by Mortis' spinal fluid, allowing itself to be on par with Mortis' strength.}}
+==Overview==
+<b>{{PAGENAME}}</b> (最終炎, Saishuen) is a level 200 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] katana, dropped from all mobs/chests in [[Va' Rok]]. It has an 45% critical chance and does 4,375 damage. When [[Upgrading|upgraded]] to +20, it does 8,750 damage. In addition, it grants the user a +3% health regeneration buff.
+
+The drop rate for this item is:
+*0.0025% (1/40,000) from [[Va'Rok|normal mobs]]. [[File:Undeadw.png|20x20px]]
+*0.006% (1/16,666) from [[Chests|Iron Chests]]. [[File:Silver Chest.png|20x20px]]
+*0.008% (1/12,500) from [[Chests|Gold Chests]]. [[File:Golden Chest.png|20x20px]]
+*0.005% (1/20,000) from [[Gargoyle Reaper]]. [[File:MinibossIcon.png|20x20px]]
+*0.005% (1/20,000) from [[Polyserpant]]. [[File:MinibossIcon.png|20x20px]]
+
+==Trivia==
+
+*The '''Saishuen''' is designed by Endless_Eternal (Kakurikun), modelled by ReizoTheDev. It was Endless's first personal weapon.
+*In Japanese, Saishuen (最終炎/サイシュエン) in Kanji directly means '''Last/Final Flame'''.
+*It is revealed that Saishuen is [[Orenmir]]'s ancestor, explains why both swords bear similar appearances (genes inherited by Orenmir) in a respectful manner.
+
+[[Category:Level 200]]
+[[Category:Katana]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Health]]
+[[Category:F9]]
+[[Category:Va' Rok]]
+[[Category:Tributes]]
+[[Category:Mini-Boss Drop]]
+[[Category:Tribute]]
+[[Category:Items]]

@@ -1,0 +1,48 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Cyclone Blade.png | Icon
+CycloneBlade.png | In-game
+SBO StormBlade.png | SBO
+</gallery>
+|type = Longsword
+|rarity = Uncommon
+|level = 24
+|dmg = Clean: 95
+Max: 133
+|crit = 12%
+|obtain = 
+*[[Giant Ruins Hornet]]
+*<s>[[Chests|Hidden Chest]]</s> <small>(formerly)</small>
+|description = A purple sword with a black hilt, made in harmony with the Cyclone Katana.
+}}
+
+== Overview ==
+'''Cyclone Blade''' is an <span style="color:#2BAA44">Uncommon</span> level 24 Longsword dropped by the [[Giant Ruins Hornet]] in [[Redveil Grove]]. It has a 12% critical chance and deals 95 damage. When [[Upgrading|upgraded]] to +10, it does 133 damage.
+
+The drop rate of this item is 2%.
+
+==Trivia==
+*This is the only sword to be obtainable in multiple different floors.
+*'''Cyclone Blade''' is one of the many weapons that returned from Swordburst Online.  Formerly called Storm blade, it could be purchased at the advanced store.
+* Before the update of [[Floor 3]], '''Cyclone Blade''' was the strongest weapon in the game along with [[Eclipse]], [[Fire Loom Blade]].
+*'''Cyclone Blade''' was originally the only longsword that could be obtained as a drop in '''Floor 2'''.
+* This sword looks similar to [[Skyprince]] and [[Blade of Grass]] and has the same model as [[Deep Freeze]].
+* During '''Redveil Grove'''’s first map revamp, the '''Giant Ruins Hornet''' was removed from the game, which caused this item to be unobtainable until this mob was eventually re-added.
+** For an unknown reason, a hidden chest in '''Floor 4''' brought back this weapon during its revamp. 
+*** However, this chest no longer drops it after an unknown date.
+
+==Gallery==
+<gallery>
+File:Hidden Chest entrance 1.png|The entrance to the hidden Floor 4 chest. Can be found near the spawnpoint.
+File:Hidden Chest cave.png|The cave containing the hidden Floor 4 chest.
+</gallery>
+[[Category:F2]]
+[[Category:Drop Item]]
+[[Category:Level 24]]
+[[Category:Longsword]]
+[[Category:Redveil Grove]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:1HSword]]
+[[Category:Items]]

@@ -1,0 +1,24 @@
+{{Ability_infobox
+|image=<gallery>
+SweepingStrikeIcon.png | Icon
+Sweeping Strike Updated.gif | In use
+</gallery>
+|type=Offensive
+|obtain=Level 21
+|damage=300%
+|cost=35%
+|description=Send a powerful slash to take out approaching enemies!
+|cooldown=2s}}
+
+==Overview==
+'''Sweeping Strike''' is a 1-Handed [[Skills|sword skill]] obtained by reaching Level 21.
+
+When used, it does 300% of your equipped weapon's base damage in a angled-frontal slash.
+
+==Trivia==
+
+*This is the 2nd weakest skill in terms of raw damage of the Level 21 skills, but has some range, albeit less than [[Leaping Slash]].
+
+[[Category:Skills]]
+[[Category:Longsword]]
+[[Category:Level 21]]

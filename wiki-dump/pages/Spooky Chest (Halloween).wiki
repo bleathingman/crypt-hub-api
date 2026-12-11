@@ -1,0 +1,62 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Spooky Chest.png|centre|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Feline Glare
+| icon = Feline Glare.png
+| image1 = Feline Glare In-game.png
+| image2 = Feline Glare GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Ghostly Apparition
+| icon = Ghostly Apparition.png
+| image1 = Ghostly Apparition1.png
+| image2 = Ghostly Apparition GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Malevolent Webs
+| icon = Malevolent Webs.png
+| image1 = Screenshot 2024-01-09 145233.png
+| image2 = Malevolent Webs GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Crescent Sky
+| icon = Crescent Sky.png
+| image1 = Crescent Sky In-game.png
+| image2 = Crescent Sky GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Phantasmagoric Bats
+| icon = Phantasmagoric Bats.png
+| image1 = Phantasmagoric Bats In-game.png
+| image2 = Phantasmagoric Bats GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Demonic
+| icon = Demonic.png
+| image1 = Screenshot 2024-01-09 144651.png
+| image2 = Demonic GIF.gif
+}}
+|}
+
+[[Category:Chest]]
+[[Category:Aura]]
+[[Category:Burst Store]]
+[[Category:Common]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Legendary]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Accessories]]
+[[Category:Items]]

@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Shade.png | Icon
+Shade-0.png | In-game
+shade sbo.png | SBO
+</gallery>
+|type = Longsword
+|obtain = [[Helmfirth Weapon Shop]]
+|level = 67
+|rarity = Common
+|crit = 12%
+|dmg = Clean: 677
+Max: 947
+|description = Infused with magma, this obsidian blade emits both a dark and orange aura.
+|cost=[[File:ShopVelIcon.png|20px]] 42,500
+}}
+
+== Overview ==
+<b>Shade</b> is a <span style="color:#AEAEAE">Common</span> level 67 longsword, purchasable for 42,500 [[Vel]] from the [[Helmfirth Weapon Shop]] in [[Helmfirth]]. It has a 12% critical chance and deals 677 damage. When [[Upgrading|upgraded]] to +10, it does 947 damage.  
+<br style="clear:both;" />
+
+== Trivia ==
+* This is another weapon that has been re-introduced from <i>Swordburst Online.</i>
+* The glowing symbol on '''Shade''' is similar to the blackened symbol on [[Endarkener]].
+[[Category:Common]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Shop Item]]
+[[Category:Level 67]]
+[[Category:Longsword]]
+[[Category:Weapons]]
+[[Category:1HSword]]

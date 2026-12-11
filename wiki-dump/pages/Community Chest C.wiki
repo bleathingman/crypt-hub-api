@@ -1,0 +1,62 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Community Aura Chest C.png|center|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Accursed Shadow
+| icon = Accursed Shadow.png
+| image1 = Shadow aura in-game.png
+| image2 = Accursed Shadow In-game Gif.gif
+}}
+|-
+{{Aura Gallery
+| title = Sanguine Stargaze
+| icon = Sanguine Stargaze.png
+| image1 = Sanguine aura in-game.png
+| image2 = Sanguine Stargaze In-game Gif.gif
+}}
+|-
+{{Aura Gallery
+| title = Midnight Eclipse
+| icon = Midnight Eclipse.png
+| image1 = Midnight Eclipse In-Game.png
+| image2 = Midnight Eclipse In-game GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Hollowed Ember
+| icon = Hollowed Ember.png
+| image1 = Hollowed Ember aura in-game.png
+| image2 = Hollowed Ember In-game GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Starry Blizzard
+| icon = Starry Blizzard.png
+| image1 = Starry Blizzard aura in-game.png
+| image2 = Ezgif-8cd3154cf3c279.gif
+}}
+|-
+{{Aura Gallery
+| title = Sunset Flutter
+| icon = Sunset Flutter.png
+| image1 = Flutter aura in-game.png
+| image2 = Sunset Flutter In-game GIF.gif
+}}
+|}
+
+[[Category:Chest]]
+[[Category:Aura]]
+[[Category:Burst Store]]
+[[Category:Common]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Legendary]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]

@@ -1,0 +1,60 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Meteor Depths.png | Icon
+Meteor Depths New.png | In-game
+Meteor Depths ingame.png | Old (Greatsword)
+</gallery>
+| type = Scythe
+| level = 250
+| rarity = Burst
+| crit = 18%
+| dmg = Clean: 5,556
+Max: 13,890
+| obtain = [[Crystal Forge]]
+| abilities = *9% Health Regeneration
+*18% Stamina Regeneration
+| cost = Untradable
+| description =Obliterate your enemies with the force of a meteor strike.}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a level 250 <span style="color:#340001">Burst</span> scythe, crafted in the [[Crystal Forge]]. It has an 18% critical chance and does 5,556 damage. When [[Upgrading|upgraded]] to +25, it does 13,890 damage. In addition, it grants the user a 9% health regeneration buff and 18% stamina regeneration buff.
+
+To craft, it requires 1 Million [[Vel]] as well as the following non-upgraded items:
+*One [[Upgrade Crystal|Burst Upgrade Crystal]]. {{ItemIcon|Burst Upgrade Crystal}}
+*One [[Bone Reaper]]. {{ItemIcon|Bone Reaper}}
+*One [[Cataclysm]]. {{ItemIcon|Cataclysm}}
+*One [[Misery's End]]. {{ItemIcon|Misery's End}}
+
+==Trivia==
+
+*Meteor Depths is designed by [https://www.roblox.com/users/2910590276/profile Endless_Eternal (Kakurikun)] and modelled by [https://www.roblox.com/users/309775741/profile YatoFett].
+*On November 25th, 2022, This weapon was buffed. Its base damage was increased from 3,662 to 4,375.
+**Initially, there was an error that meant the damage displayed was inaccurate. This was fixed on December 12th of the same year.
+**Shortly after, on November 28th, '''Meteor Depths'''<nowiki/>' critical chance was increased from 18% to 23% and it gained a +25% stamina regeneration buff. However, its health regeneration buff was lowered from +21% to +18%.
+***Later, its damage was buffed further from 4,375 at base to 5,556. However, its critical chance was reverted back to 18%.
+****Then, around the release of [[Sector-235|Floor 12]], its regeneration boosts were nerfed to 9% health regeneration and 18% stamina regeneration.
+*This is the 7th [[:Category:Scythe|scythe]] to be added to the game.
+* The design of this weapon roughly resembles a phoenix, with the neon-orange portions making up its feathers and beak. It also holds some resemblance to a meteor entering the atmosphere.
+*The scythes used in creating '''Meteor Depths''' are reflected in its model.
+**The internal gray area is most likely from [[Bone Reaper]].
+**[[Cataclysm]] could be included as the glowing "eye" in the gray area, having a similar one itself.
+** The three spikes on the back are quite similar to those on [[Misery's End]], though on a different area of the scythe and with some physical differences.
+**Although it is no longer included in the crafting recipes, the same macabre orange of [[Hallowing Eye]]'s blade appears on '''Meteor Depths'''<nowiki/>' neon-orange portions.
+**On December 15th, 2025, Meteor Depth's class type was changed from Greatsword to Scythe.  
+
+[[Category:Scythe]]
+[[Category:Burst]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Crystal Forge]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Level 250]]
+[[Category:Untradable]]
+[[Category:Items]]
+[[Category:2HSword]]

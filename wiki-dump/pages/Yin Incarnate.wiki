@@ -1,0 +1,44 @@
+<span style="font-weight:800;font-size:130%;font-style:italic;background: linear-gradient(180deg, #000000 50%, #FFFFFF 50%);-webkit-background-clip:text;color:transparent;text-shadow:none;">Awakened Darkness</span>
+
+{{unavailable|type=Mini-boss}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = Yin Incarnate.webp
+|found = 
+*[[Eternal Domain Dungeon]]
+|hp = 90 Hits (base)
+|exp = 15%
+|vel = 500-750
+|type=Event Mini-boss
+|dmg=0% (Normal Hit)|description=}}
+==Overview==
+'''{{PAGENAME}}''' is one of mini-bosses of [[Eternal Domain Dungeon]]. When defeated, it grants the player with 15% Experience and 500-750 Vel.
+
+==Trivia==
+*
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Skills
+! style="text-align:center;" |Description
+|-
+|<span style="color:#ffca28">Red Spirit Shard Circle</span>
+[[File:RedSpiritShardCircle.gif|200px]]
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> 0s
+*<span style="color:#ffca28">Damage:</span> 15%
+*<span style="color:#ffca28">Description:</span> Creates a large red rings spawned at the front of the side of the arena to the back.
+|-
+|<span style="color:#ffca28">Tri-Slash</span>
+[[File:TriSlash.gif|200px]]
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> 4s
+*<span style="color:#ffca28">Damage:</span> 46%
+*<span style="color:#ffca28">Description:</span> Creates a three spread out short red lines around the Yin Incarnate dealing massive damage to players.
+|}
+
+
+
+[[Category:Event Mini-boss]]
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Mini-boss]]

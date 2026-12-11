@@ -1,0 +1,891 @@
+<div id="hitbox"></div>
+== Hitboxes List ==
+{{#invoke:Sandbox/Blupo/Countdown|hitboxes
+|Lovetap; 2.285; Longswords; 4.87
+|Fist; 1.005; Longswords; Fist; fist.png
+|Flame Hammer; 2.654; Longswords; Hammers; Lightning Hammer.png,Flame Hammer.png; 6.083
+|Frost Dragon Scythe; 3.189; Longswords; 5.125
+|Artic Reaper; 4.472; Longswords; 6.46
+|Storm Bringer; 2.454; Longswords; Hammers; Storm Bringer.png,Mjolnir.png; 4.98
+|The Cutter; 1.548; Longswords; 2.436
+|Fractured Falls; 3.134; Longswords; 5.07
+|Rock; 2.063; Longswords; 1.747
+|Breeze; 4.25; Longswords; 4.247
+|Ruby Edge; 2.540; Longswords; 4.351
+|Pastel Edge; 2.906; Longswords; 5.155
+|Breachknife; 2.568; Longswords; 4.392
+|Stinger XE-VII; 2.640; Longswords; 5.125
+|Saturn; 2.660; Longswords; 4.479
+|Elysium; 2.660; Longswords; 2.616
+|Ham; 2.702; Longswords; 3.799
+|Destined Dark Disc; 2.740; Longswords; Discs; Derezzed Dark Disc.png,Destined Dark Disc.png,Divulged Dark Disc.png,Daunted Dark Disc.png; 2.739
+|Rootbreaker; 2.757; Longswords; 4.265
+|Caelum; 2.837; Longswords; 4.317
+|Palm Leaf Cleaver; 3.002; Longswords; 4.697
+|Abyssal's Aurora; 3.033; Longswords; 6.183
+|Leek; 3.079; Longswords; 8.999
+|Rapture; 3.110; Longswords; 5.938
+|Gear Axe; 3.115; Longswords; 7.672
+|Meatball Slammer; 3.344; Longswords; 3.361
+|Judicator’s Flame; 3.437; Longswords; 5.351
+|Abyssal Prison; 3.460; Longswords; 6.826
+|Azurite Apparation; 4.409; Longswords; 7.568
+|Floria’s Gift; 3.510; Longswords; 6.088
+|Endbringer; 3.535; Longswords; 6.577
+|Frostbite Reaper; 3.541; Longswords; 5.203
+|Butcher's Glory; 3.560; Longswords; 5.889
+|Voltbrand; 3.674; Longswords; 7.715
+|Hand of Heaven; 3.681; Longswords; 8.5
+|Brutal Chopper; 3.705; Longswords; 6.25
+|Gilded Excalibur; 3.779; Longswords; 5.301
+|Oblivion's Edge; 3.802; Longswords; Wraith's Whisper; Oblivion's Edge.png,Wraith's Whisper.png; 6.231
+|Fracture Fang; 3.828; Longswords; 6.438
+|Ocean Fang; 3.849; Longswords; 5.681
+|Server's Revenger; 3.852; Longswords; 6.446
+|Deepwarden’s Hook; 3.922; Longswords; 8.819
+|Cuisine Slicer; 3.978; Longswords; 6.263
+|Devil's Ember; 4.009; Longswords; 5.745
+|Rein Deer Reaper; 4.072; Longswords; 8.36
+|Water Bane; 4.116; Longswords; 6.971
+|Bunny Dagger; 4.132; Longswords; 7.019
+|Leaf Longsword; 4.172; Longswords; 6.365
+|Mirage Echo; 4.175; Longswords; 6.09
+|Azureveil Strikeblade; 4.180; Longswords; 6.544
+|Coral Slicer; 4.297; Longswords; 7.538
+|Infernal Slasher; 4.340; Longswords; 6.399
+|Bred; 4.399; Longswords; 4.595
+|Oceans Claw; 4.423; Longswords; 7.067
+|Mauve; 4.530; Longswords; 8.476
+|Paradoxic Blade; 4.550; Longswords; 8.033
+|Dawnbreaker; 4.600; Longswords; 7.182
+|Eyes Deep; 4.606; Longswords; 8.927
+|Aristera; 4.616; Longswords; Dexi; Aristera.png,Dexi.png; 7.0
+|Bloodwing; 4.658; Longswords; 9.258
+|Akuma no Itami; 4.706; Longswords; Akuma no Itami; Akuma No Itami.png; 7.651
+|Flamemour; 4.785; Longswords; 8.746
+|Crystal Shard; 4.846; Longswords; 8.499
+|Azurite Longsword; 4.860; Longswords; 7.335
+|Mercurius; 4.895; Longswords; 7.805
+|Vindicator; 4.900; Longswords; 7.186
+|Silver's Edge; 4.908; Longswords; 7.598
+|Royal Blade; 4.955; Longswords; 7.069
+|Sandstorm; 4.960; Longswords; 6.85
+|Nightmaric Hell; 4.963; Longswords; 8.423
+|Christmas Wish; 4.963; Longswords; 7.902
+|GloomShroom Blade; 4.965; Longswords; 7.046
+|Mystic Gemblade; 5.005; Longswords; 7.718
+|Seraph's star; 5.022; Longswords; 7.501
+|Solaris; 5.075; Longswords; 7.384
+|Ocean Royal; 5.104; Longswords; 9.038
+|Bloodrender; 5.120; Longswords; 7.485
+|Chaos Blade; 5.125; Longswords; 7.652
+|Nectar Protector; 5.130; Longswords; 7.108
+|Rose Quartz Stinger; 5.131; Longswords; 8.045
+|HypoThermic Blade; 5.135; Longswords; 7.114
+|Star Duster; 5.140; Longswords; 7.259
+|Shade; 5.185; Longswords; 7.471
+|Endarkener; 5.44; Longswords; 7.562
+|Frost Bite; 5.190; Longswords; 7.314
+|Anduril; 5.215; Longswords; 7.104
+|Z Striker; 5.220; Longswords; 7.203
+|Oathkeeper; 5.235; Longswords; 7.888
+|Prismatic Apex; 5.245; Longswords; 8.728
+|Ruined Longsword; 5.250; Longswords; 7.226
+|Kelp Slash; 5.250; Longswords; 7.338
+|Ringmaster; 5.250; Longswords; 8.125
+|Shackled Devour; 5.268; Longswords; 7.643
+|Life's Limit; 5.275; Longswords; 7.692
+|Plutonic Visage; 5.278; Longswords; 8.535
+|Energy Blade (Purple); 5.280; Longswords; 7.662
+|Skyprince; 5.295; Longswords; 7.267
+|Achromatic Soul; 5.300; Longswords; 7.417
+|Ashwail; 5.311; Longswords; 10.564
+|Sand Aerosol; 5.320; Longswords; 7.315
+|Venomous Singularity; 5.322; Longswords; 7.185
+|Severance; 5.350; Longswords; 7.862
+|Necrobrand Longsword; 5.360; Longswords; 7.423
+|Seraphic Gaze; 5.360; Longswords; 7.942
+|Divine Inferno; 5.375; Longswords; 7.326
+|Golden Blade; 5.385; Longswords; 7.354
+|Ethereum; 5.385; Longswords; 7.523
+|Dark Purifier; 5.392; Longswords; 7.929
+|Cyclone Blade; 5.395; Longswords; 7.32
+|Aquaburst; 5.409; Longswords; 7.441
+|OG Divine Inferno; 5.415; Longswords; 7.301
+|Rusty Longsword; 5.420; Longswords; 6.927
+|Deep Freeze; 5.420; Longswords; 7.343
+|Ethereal Edge; 5.425; Longswords; 7.558
+|Retribution; 5.425; Longswords; 8.072
+|X Striker; 5.435; Longswords; 8.536
+|Eterna; 5.460; Longswords; 7.775
+|Holy Excaliber; 5.461; Longswords; 7.062
+|Vermillion Glory; 5.464; Longswords; 9.416
+|Kite Blade; 5.495; Longswords; 7.548
+|Final Star; 5.766; Longswords; 8.812
+|Moonlight Catalyst; 5.500; Longswords; 8.003
+|Gem Blade; 5.505; Longswords; 7.748
+|Angel's Grace; 5.513; Longswords; 7.347
+|Scarlet Steel; 5.513; Longswords; 8.215
+|Blade of Grass; 5.530; Longswords; 7.575
+|Stick; 5.530; Longswords; 8.71
+|Gladius; 5.535; Longswords; 7.671
+|Riftshard; 5.555; Longswords; 7.576
+|Cinder Fang; 5.569; Longswords; 9.329
+|Divine Ruin; 5.573; Longswords; 8.025
+|Resolution; 5.595; Longswords; 8.077
+|Council; 5.600; Longswords; 7.694
+|Cetosar; 5.608; Longswords; 8.902
+|Declaration; 5.614; Longswords; 7.971
+|Sacred Genesis; 5.624; Longswords; 9.5
+|Rogue's Blade; 5.630; Longswords; 7.522
+|Iridescent Breeze; 5.63; Longswords; 10.294
+|Sweet Tooth; 5.643; Longswords; 7.114
+|Hero's Triumph; 5.644; Longswords; 8.0
+|Easterian Blade; 5.650; Longswords; 8.879
+|Steel Edge; 5.660; Longswords; 7.604
+|Icebreaker; 5.685; Longswords; 8.145
+|Luminous Blade; 5.706; Longswords; 8.092
+|Elfie Blade; 5.710; Longswords; 7.707
+|Galactic Demolisher; 5.725; Longswords; 9.125
+|Steel Longsword; 5.740; Longswords; 7.572
+|Darkwrath; 5.763; Longswords; 6.971
+|Medic Blade; 5.765; Longswords; 7.993
+|Snowblade; 5.768; Longswords; 8.2
+|Midnight Fury; 5.819; Longswords; 7.914
+|Icesword; 5.865; Longswords; 8.578
+|Crystalline; 5.890; Longswords; 8.126
+|Knight Claymore; 5.890; Longswords; 8.241
+|Kensai's Shadow; 5.919; Longswords; 6.136
+|Ancestor Blades; 5.932; Longswords; 9.167
+|Emberlith; 5.932; Longswords; 11.958
+|Mechanic Edge; 5.998; Longswords; 9.387
+|Blood Diamond; 6.010; Longswords; 9.213
+|Rupture; 6.120; Longswords; 8.108
+|Yuletide's Malice; 6.139; Longswords; 11.289
+|Death Grim; 6.142; Longswords; 8.67
+|Bloodtome; 6.155; Longswords; 8.478
+|Silver Stream; 6.165; Longswords; 8.866
+|Abyssal Remnant; 6.198; Longswords; 10.901
+|Dark Fang; 6.204; Longswords; 8.452
+|Astral Annihilator; 6.220; Longswords; 9.29
+|Rei Rei; 6.249; Longswords; 2.38
+|Virulence; 6.250; Longswords; 7.913
+|King's Current; 6.262; Longswords; 11.55
+|Blood's Influence; 6.325; Longswords; 9.323
+|Sentinel; 6.340; Longswords; 8.25
+|Broken Greatsword; 6.360; Longswords; 8.94
+|Bob’s Edge; 6.370; Longswords; 10.661
+|Solstice; 6.385; Longswords; 8.492
+|Solstice Saber; 6.385; Longswords; Solstice Saber; Solstice.png; 8.493
+|Darkflame; 6.400; Longswords; 10.048
+|Subzero; 6.405; Longswords; 9.279
+|Desert Storm; 6.409; Longswords; 8.854
+|Silent Service; 6.438; Longswords; 8.877
+|Abyssal Yule Blade; 6.443; Longswords; 8.745
+|Cold Soul Blade; 6.464; Longswords; 8.592
+|Stolen Love; 6.471; Longswords; 9.091
+|Dusklight; 6.494; Longswords; 10.217
+|North Star; 6.495; Longswords; 9.014
+|Sakura's Demise; 6.513; Longswords; 10.599
+|King's Legacy; 6.515; Longswords; 9.356
+|Phantom Gripper; 6.569; Longswords; 9.459
+|Artic Reptide; 6.595; Longswords; 9.293
+|Void Collider; 6.630; Longswords; 9.7
+|Tsukuyomi; 6.760; Longswords; 9.924
+|Midnight's Venom; 6.769; Longswords; 8.882
+|Superior; 6.830; Longswords; 9.449
+|Invocation; 6.837; Longswords; 9.911
+|Tundra Point; 6.845; Longswords; 11.406
+|Kraydus; 6.884; Longswords; 10.631
+|Corrupted Omen; 6.889; Longswords; 11.112
+|Omen; 6.890; Longswords; 11.104
+|Vengeful Spirit; 6.980; Longswords; Vengeful Spirit; Devouring Spirit.png,Vengeful Spirit.png; 9.375
+|Nevalis; 7.001; Longswords; 10.399
+|Galaxia; 7.010; Longswords; 9.289
+|Fallier; 7.053; Longswords; 9.75
+|Wrath of the Sea; 7.059; Longswords; 10.459
+|Whispering Slayer; 7.061; Longswords; 8.744
+|Luminous Blossom; 7.085; Longswords; 9.953
+|Azure Fang; 7.098; Longswords; 9.538
+|Doomsday Clock; 7.142; Longswords; 4.557
+|Shinkurai; 7.200; Longswords; 8.408
+|Suspension; 7.350; Longswords; 7.346
+|Scorched Winter; 7.439; Longswords; 10.411
+|Mystic's Saber; 7.733; Longswords; 9.667
+|Jacko Redeemer; 7.780; Longswords; 9.468
+|Spirit Blossom; 7.817; Longswords; 10.94
+|Ryu; 7.874; Longswords; 3.625
+|Corrupted Sky; 8.139; Longswords; Corrupted Sky; Corrupted Sky.jpg; 10.976
+|Edict of Ruin; 8.960; Longswords; 12.899
+|Redeemer; 9.000; Longswords; 9.0
+|Angelic Rebellion; 9.426; Longswords; 12.878
+|Formaug's Demise; 9.698; Longswords; 9.621
+|Reef's Revenge; 4.471; Longswords; Reef's Revenge; Reef's Revenge.png; 8.381
+|Final Wish; 5.5; Longswords; 7.539
+|Iridescence; 5.63; Longswords; 7.536
+|Rabbit Trace; 6.552; Longswords; 9.783
+|Starburst; 8.363; Longswords; Starburst; StarburstKatana.png; 13.485
+|Blackout; 3.67; Greatswords; 8.337
+|Demon's Darkness; 6.03; Greatswords; Demon's Light; Demon's Darkness.png,Demons Light.png; 9.036
+|Digitalizer; 4.804; Greatswords; 9.508
+|Advent Crusher; 3.724; Greatswords; 9.625
+|Cereal Killer; 3.489; Greatswords; 9.46
+|Divine Decree; 4.683; Greatswords; 10.134
+|Starcutter; 3.565; Greatswords; 9.75
+|Dawning Light; 4.094; Greatswords; 11.09
+|Hallow’s Remnant; 4.119; Greatswords; 11.066
+|Ragnarok; 3.803; Greatswords; 10.968
+|OG Ragnarok; 4.312; Greatswords; 10.468
+|Reapers Cleavage; 5.286; Greatswords; 8.245
+|Midnight Relic; 4.743; Greatswords; 11.382
+|Siren's Harvester; 7.069; Greatswords; 13.032
+|Galerik; 4.166; Greatswords; 9.838
+|Demon Pride; 5.786; Greatswords; 13.719
+|Abysmal Oblivion; 8.629; Greatswords; 18.245
+|The Log; 4.527; Greatswords; 9.251
+|Oceans Melody; 4.658; Greatswords; 11.691
+|Lord's Warcry; 6.105; Greatswords; 11.023
+|Arctic Ignition; 4.757; Greatswords; 12.448
+|Atlantis's Pride; 4.808; Greatswords; 11.822
+|Verun; 6.707; Greatswords; 12.055
+|Curse Atlantis; 6.801; Greatswords; 11.401
+|Spoon Powa; 5.173; Greatswords; 14.026
+|Tasteful Vengeance; 5.289; Greatswords; 8.569
+|Bunny's Bane; 9.293; Greatswords; 13.661
+|Vorpal Blade; 5.360; Greatswords; 8.036
+|Rigormortis; 5.375; Greatswords; 8.673
+|Rusty Greatsword; 5.425; Greatswords; 7.745
+|Gold Guard; 5.462; Greatswords; 11.552
+|Hellreaver; 5.470; Greatswords; 8.576
+|Elfie Greatsword; 5.510; Greatswords; 7.87
+|Flower Fly; 5.564; Greatswords; 8.081
+|Emerald Strike; 5.565; Greatswords; 8.39
+|Trinity; 5.580; Greatswords; 8.221
+|Guardian's Guard; 5.605; Greatswords; 9.429
+|Doomslayer; 5.610; Greatswords; 8.322
+|Noir Sunset; 5.620; Greatswords; 7.882
+|Dark Star; 5.645; Greatswords; 8.385
+|Celeste; 5.690; Greatswords; 8.108
+|Halloween's Vengeance; 5.749; Greatswords; 9.647
+|Enchanted Whisp; 5.780; Greatswords; 9.185
+|Cosmic Fragment; 5.780; Greatswords; 11.873
+|Jade Blade; 5.795; Greatswords; 8.365
+|Durendal; 5.805; Greatswords; 8.333
+|Amethyst Greatsword; 5.820; Greatswords; 8.497
+|Tsunami Blade; 5.875; Greatswords; 8.294
+|Zircon Buster; 5.885; Greatswords; 8.371
+|Faithkeeper; 5.910; Greatswords; 8.351
+|Ruin Blade; 5.925; Greatswords; 8.295
+|Sunstained Greatsword; 5.935; Greatswords; 8.261
+|Ripper; 5.930; Greatswords; 8.298
+|Rime; 5.965; Greatswords; 8.34
+|Everblade; 5.991; Greatswords; Everblade; "???".png; 10.421
+|Bob’s Wrath; 6.645; Greatswords; 9.893
+|Hollow Pyre; 6.908; Greatswords; 12.68
+|Silverlight; 5.989; Greatswords; 8.497
+|OG Spectral Lineage; 6.013; Greatswords; 9.169
+|Cerussite Greatsword; 6.025; Greatswords; 8.525
+|Bianyuan; 6.114; Greatswords; 14.193
+|Advocate; 6.135; Greatswords; 8.513
+|Garnette; 6.135; Greatswords; 8.488
+|Crystalerium Blade; 6.180; Greatswords; 8.628
+|Kythor's Soulrender; 6.181; Greatswords; 8.983
+|Lionheart; 6.245; Greatswords; 8.38
+|Sea Carver; 6.263; Greatswords; 11.774
+|Rock Claymore; 6.275; Greatswords; 8.924
+|Sword of Sunday; 6.290; Greatswords; 10.371
+|Frostmourne; 6.303; Greatswords; 8.304
+|Ruined Greatsword; 6.310; Greatswords; 8.683
+|Light Greatsword; 6.365; Greatswords; 8.872
+|Sun Set; 6.380; Greatswords; 8.807
+|Sunray Buster; 6.515; Greatswords; 8.493
+|Obsidian Shadowblade; 6.545; Greatswords; 10.448
+|Glacier Cleaver; 6.561; Greatswords; 10.775
+|Zaber Blade; 6.790; Greatswords; 9.507
+|Peppermint Slasher; 6.820; Greatswords; 9.757
+|Devils Gambit; 6.821; Greatswords; 10.273
+|SkullCleaver; 6.836; Greatswords; 11.905
+|Interstellar Bone Sword; 6.852; Greatswords; 11.441
+|Cosmic Burst; 6.921; Greatswords; 10.356
+|Windshear; 6.985; Greatswords; 11.367
+|Photon Claymore; 7.090; Greatswords; 9.69
+|Exodus; 7.115; Greatswords; 10.357
+|Dark Null; 7.120; Greatswords; 12.002
+|Chroma Carver; 7.258; Greatswords; 9.813
+|Universal Oblivion; 7.262; Greatswords; 11.815
+|Nyarus Pendelum; 7.267; Greatswords; 11.681
+|Lagspike; 7.269; Greatswords; 11.566
+|Divine Kaleido; 7.315; Greatswords; 11.638
+|Primordial Nightmare (Sealed); 7.435; Greatswords; 12.234
+|Petal Slasher; 7.469; Greatswords; 10.889
+|Snuggle Strike; 7.502; Greatswords; 12.299
+|Toxicity; 7.635; Greatswords; 10.058
+|Slice of Night; 7.714; Greatswords; 12.434
+|Easters Shock; 7.73; Greatswords; 11.823
+|Dark Iris; 7.925; Greatswords; 7.541
+|OG Toxicity; 8.177; Greatswords; 10.728
+|Vampire Vanquisher; 8.166; Greatswords; 10.102
+|The Destroyer; 8.281; Greatswords; 13.16
+|Broken Promise; 8.552; Greatswords; 13.364
+|Riftcleaver; 8.647; Greatswords; 11.965
+|Heart of Catastrophe; 8.749; Greatswords; 14.009
+|Atomizer; 8.755; Greatswords; 12.146
+|Molten Maelstrom; 8.853; Greatswords; 14.351
+|Opposer; 8.882; Greatswords; 14.261
+|Cataclysmic Bone Sword; 8.899; Greatswords; 12.583
+|Glacial Artifact; 8.658; Greatswords; 10.363
+|Carrot Carver; 8.952; Greatswords; 13.164
+|Endless Night; 9.044; Greatswords; 15.791
+|Tundra Breaker; 10.779; Greatswords; 16.336
+|Dread; 10.336; Greatswords; 16.378
+|Current's Divide; 10.195; Greatswords; 14.641
+|Infinity; 11.117; Greatswords; 15.514
+|Nova Radiance; 11.861; Greatswords; 18.546
+|Glacier Key; 12.674; Greatswords; 16.557
+|Crimson's Judgement; 12.695; Greatswords; 18.15
+|Sentinel's Bane; 12.969; Greatswords; 17.952
+|Hollow Curse; 13.849; Greatswords; 18.926
+|Yato's Calamity; 17.297; Greatswords; 21.213
+|Butcher's Bane; 3.748; Greatswords; 10.243
+|Impaler; 3.978; Greatswords; 10.682
+|Hell's Server; 4.407; Greatswords; 10.278
+|Sunset Relic; 4.631; Greatswords; 7.086
+|Endless Whisker; 5.229; Greatswords; 9.227
+|Unsealed Grandhammer; 5.302; Greatswords; 5.603
+|Dragon's Bane; 5.369; Greatswords; 7.882
+|Sentient Nexus; 5.599; Greatswords; 10.944
+|OG Digitalizer; 5.601; Greatswords; 5.604
+|Oculus; 5.614; Greatswords; 8.04
+|Autumn Fright; 5.635; Greatswords; 9.069
+|Seabed Blade; 5.749; Greatswords; 10.131
+|Ancient Lapis Eclipse; 5.846; Greatswords; 9.049
+|Brass Heavyweight; 5.856; Greatswords; 8.066
+|Lycophyte Claymore; 5.86; Greatswords; 8.346
+|Spectral Lineage; 5.864; Greatswords; 9.649
+|Steel Greatsword; 5.92; Greatswords; 8.367
+|God Module; 6.005; Greatswords; 8.72
+|Storm Breaker; 6.05; Greatswords; 8.379
+|Egg Smasher; 6.074; Greatswords; 8.339
+|Slate; 6.074; Greatswords; 8.59
+|Ionized Phaser; 6.09; Greatswords; 9.166
+|Blade of Glass; 6.164; Greatswords; 8.376
+|Elkwood Behemoth; 6.179; Greatswords; 9.532
+|Nirvana; 6.181; Greatswords; 8.934
+|Dragons Soul; 6.213; Greatswords; 6.24
+|Witherer; 6.324; Greatswords; 10.496
+|Ancient Godpiercer; 6.355; Greatswords; 7.067
+|Revolutionizer; 6.41; Greatswords; 9.5
+|Cardinal Slayer; 6.473; Greatswords; 9.837
+|Winter's Conquest; 6.5; Greatswords; 9.157
+|Tide Breaker; 6.52; Greatswords; 10.314
+|Heavy Death-Metal; 6.768; Greatswords; 13.062
+|Divine Gladiator; 6.876; Greatswords; 12.324
+|Azure Chillbreaker; 7.385; Greatswords; 9.816
+|Primordial Nightmare; 7.427; Greatswords; 12.302
+|Excomunicator; 7.447; Greatswords; 10.654
+|HopesEnd; 7.497; Greatswords; 12.239
+|Krampus's Catastrophe; 7.697; Greatswords; 11.841
+|Infernal Despair; 8.031; Greatswords; 12.18
+|Scarlet Veil Blade; 8.033; Greatswords; 11.827
+|Life's Privilege; 8.108; Greatswords; 7.612
+|Memories From The Past; 8.191; Greatswords; 11.748
+|Darkash; 8.223; Greatswords; 11.544
+|Devil's Apocalypse; 8.254; Greatswords; 12.91
+|Lotus Edge; 8.377; Greatswords; 12.339
+|Sea Anchored; 8.476; Greatswords; 11.933
+|Blessed Onimaru; 8.529; Greatswords; 13.807
+|Leviathens Grasp; 8.586; Greatswords; 11.235
+|Bunny Bonker; 8.629; Greatswords; 8.579
+|Reibiku; 8.7; Greatswords; 12.715
+|Corrupted Opposer; 8.881; Greatswords; 14.3
+|DG-59; 8.965; Greatswords; 13.0
+|Yami no Õzora; 9.021; Greatswords; Yami no Õzora; Yami no Õzora.png; 11.797
+|Frostbound Doomblade; 9.041; Greatswords; 11.841
+|Divine Judgement; 9.614; Greatswords; 9.486
+|Silent Finale; 9.625; Greatswords; 12.638
+|Tree; 9.674; Greatswords; 13.849
+|Night's Nexus; 10.228; Greatswords; 13.423
+|Abyssal Pressure; 10.286; Greatswords; 17.388
+|Contrition; 5.335; Greatswords; 7.638
+|Solar Beam; 4.784; Katanas; 7.085
+|Chilling Edge; 4.945; Katanas; 6.631
+|Shirokuro; 5.044; Katanas; 10.801
+|Rusty Katana; 5.150; Katanas; 6.574
+|Boreal Edge; 5.165; Katanas; 7.268
+|Scarlet Katana; 5.300; Katanas; 7.213
+|Autumn Bulk; 5.360; Katanas; 8.034
+|Insomnia; 5.400; Katanas; 7.796
+|Shizen Katana; 5.425; Katanas; 7.156
+|Midnight Gleam Blade; 5.425; Katanas; 7.362
+|Spirit of Suma; 5.430; Katanas; 7.157
+|Cyclone Katana; 5.430; Katanas; 7.161
+|Steel Katana; 5.440; Katanas; 7.165
+|Hiber Blade; 5.440; Katanas; 7.167
+|Hornit; 5.475; Katanas; 7.172
+|Fire Loom Blade; 5.475; Katanas; 7.172
+|Aspiration; 5.500; Katanas; 7.281
+|Nightcleave; 5.505; Katanas; 7.835
+|Ringblade; 5.520; Katanas; 8.557
+|Shadow's Edge; 5.545; Katanas; 7.352
+|Fiery Sabre; 5.550; Katanas; 7.225
+|Ice Dawn Blade; 5.560; Katanas; 9.55
+|Valikaze; 5.570; Katanas; 7.58
+|Leaf Blade; 5.580; Katanas; 7.365
+|Precipice Edge; 5.595; Katanas; 7.575
+|Klinge; 5.600; Katanas; 7.364
+|Freezing Point; 5.625; Katanas; 7.364
+|Florance; 5.625; Katanas; 7.364
+|Mitsurin Edge; 5.625; Katanas; 7.364
+|Sawtooth Blade; 5.625; Katanas; 7.977
+|Ruined Katana; 5.620; Katanas; 7.411
+|Sandgem Blade; 5.630; Katanas; 7.402
+|Shadowfang; 5.635; Katanas; 7.976
+|Sokashi; 5.639; Katanas; 8.202
+|Floria Blade; 5.675; Katanas; 7.407
+|Cursed Cleaver; 5.690; Katanas; 8.154
+|Almace; 5.710; Katanas; 7.987
+|Sabaku; 5.755; Katanas; 7.7
+|Blade of Hallowing Night; 5.756; Katanas; 8.085
+|Hyperslicer; 5.802; Katanas; 8.68
+|Kineto; 5.809; Katanas; 8.14
+|Kurenai; 5.865; Katanas; 8.5
+|Ashrune Blade; 5.875; Katanas; 8.386
+|Kinoko Edge; 5.910; Katanas; 7.758
+|Censure; 5.913; Katanas; 12.435
+|Orenmir; 5.950; Katanas; 8.542
+|BushBack Blade; 5.990; Katanas; 7.714
+|Estranged Blade; 5.990; Katanas; 7.715
+|Lunar Eclipse; 6.014; Katanas; 8.243
+|Reikoro; 6.015; Katanas; 8.102
+|Shirubaeiji; 6.025; Katanas; 8.73
+|Easterian Blade; 5.65; Katanas; 8.879
+|Andalusite Blade; 6.060; Katanas; 7.971
+|Blood Quench; 6.068; Katanas; 9.62
+|Soulrender; 6.085; Katanas; 8.173
+|Narcoleptic; 6.104; Katanas; 8.025
+|Shadow Pierce; 6.137; Katanas; 8.663
+|Xilphas; 6.140; Katanas; 9.875
+|Drakovir; 6.189; Katanas; 10.125
+|Dismay; 6.196; Katanas; 9.581
+|Wispfang; 6.240; Katanas; 9.417
+|Lich Blade; 6.245; Katanas; 8.835
+|Twilight's Dawn; 6.257; Katanas; 11.213
+|Brimlash; 6.285; Katanas; 11.404
+|Azure Starlight; 6.320; Katanas; 10.515
+|Tsumukari Muramasa; 6.339; Katanas; 9.267
+|Ghost Blade; 6.348; Katanas; 9.917
+|Glacial Fin; 6.381; Katanas; 10.299
+|Black Omen; 6.386; Katanas; 8.675
+|Orenmir Resurrected; 6.395; Katanas; 8.642
+|Crimson Catastrophe; 6.502; Katanas; 8.444
+|Liberation; 6.500; Katanas; 12.685
+|Shimo; 6.524; Katanas; 10.0
+|Cybertana; 6.540; Katanas; 9.904
+|Delicacy Crafter; 6.603; Katanas; 9.018
+|Rendering Spirit; 7.159; Katanas; 10.017
+|Eternity; 6.825; Katanas; 10.377
+|Rugged Sabre; 6.865; Katanas; 8.925
+|Widow's Kiss; 6.919; Katanas; 10.058
+|Kusanagi; 7.090; Katanas; 10.027
+|Night’s Blossom; 6.71; Katanas; 9.458
+|Blood Sabre; 7.159; Katanas; 10.647
+|Tempo; 7.195; Katanas; 10.557
+|Void's Edge of Frost; 7.249; Katanas; 9.607
+|Icy Dragon's Wrath; 7.283; Katanas; 9.771
+|Vyroth's Breath; 7.333; Katanas; 9.75
+|Rising North; 7.355; Katanas; 10.42
+|Jotunfrost; 7.409; Katanas; 12.132
+|Judgement; 7.443; Katanas; 10.409
+|Saishuen; 7.520; Katanas; 11.024
+|Fading Light; 7.621; Katanas; 11.656
+|Aoi-tachi; 7.686; Katanas; 10.0
+|Oblivion; 7.690; Katanas; 10.696
+|Snowflake Katana; 7.724; Katanas; 11.532
+|Alaric; 7.842; Katanas; 10.219
+|Amethyst Demon Blade; 7.884; Katanas; 9.695
+|Contrivance; 8.030; Katanas; 11.09
+|Blazing Desire; 8.086; Katanas; 10.634
+|Purple Striker; 8.152; Katanas; 11.863
+|Permafrosted Blade; 8.168; Katanas; 13.216
+|Nether's Edge; 8.342; Katanas; 11.299
+|Worldslayer; 8.450; Katanas; 10.822
+|Fallen Water; 8.493; Katanas; 12.167
+|Fracture Void; 8.842; Katanas; 13.69
+|Yokai Rephaser; 8.842; Katanas; 11.927
+|Interstellar Snowflake Katana; 8.774; Katanas; 11.815
+|Ame no Habakiri; 8.895; Katanas; 11.826
+|Empty Embrace; 8.950; Katanas; 12.928
+|Crimson Conflict; 8.966; Katanas; 8.364
+|Ethereal Root; 9.102; Katanas; 15.842
+|Blade Of The Canopy; 9.141; Katanas; 12.514
+|Kaiun Omamori; 9.155; Katanas; 11.829
+|Silent Grace; 9.185; Katanas; 12.096
+|Blade of Equinox; 9.225; Katanas; 12.53
+|Flamvoiya; 9.228; Katanas; 12.67
+|Crimson Blaze; 9.318; Katanas; 14.434
+|Kaego; 9.443; Katanas; kaego; Kaego.png,Rakkii.png; 14.288
+|Despair; 9.465; Katanas; 13.391
+|Sakura Cleaver; 9.494; Katanas; 13.707
+|Moonless Sky; 9.503; Katanas; 11.849
+|Sakura Dreams; 9.710; Katanas; 13.213
+|Corrupted Onslaught; 10.074; Katanas; 15.342
+|Infinity Wave; 10.303; Katanas; 13.332
+|Rakkii; 10.529; Katanas; Rakkii; Rakkii Icon.png; 15.101
+|Onslaught; 10.075; Katanas; 11.581
+|Destiny Rewriter; 10.341; Katanas; 14.349
+|Primordial Imprisonment; 10.594; Katanas; 16.996
+|Frigid Singularity; 10.666; Katanas; 16.041
+|Dimensional Core; 10.784; Katanas; 13.457
+|Blossom Slicer; 10.863; Katanas; 4.205
+|Cosmos Annihilation; 11.390; Katanas; Cosmos Annihilation; Broken Wish (Weapon) Icon Temporary.png; 15.114
+|Sakura Paradise; 11.937; Katanas; 16.731
+|Rose Katana; 12.089; Katanas; 16.394
+|Dragons Sight; 13.712; Katanas; 18.947
+|Cerberus; 5.459; Katanas; 7.952
+|Susawono; 5.474; Katanas; 10.815
+|Shadow Cleaver; 5.8; Katanas; 8.168
+|Bluesteel Edge; 6.01; Katanas; 8.506
+|Easterian Tsurugi; 6.045; Katanas; 8.874
+|Oceans Current; 6.693; Katanas; 11.435
+|Crimson Tide; 7.851; Katanas; 12.515
+|Frost Slayer; 8.465; Katanas; 13.066
+|Devastation; 9.671; Katanas; 16.77
+|Candy Cane Slasher; 2.502; Rapiers; 10.871
+|Accel Alpha; 3.824; Rapiers; 6.427
+|Accel Zulu; 3.824; Rapiers; 6.427
+|Rose Gold; 4.042; Rapiers; 9.377
+|Perception; 4.500; Rapiers; 8.555
+|Frozen Edge; 4.600; Rapiers; 6.875
+|Blazeguard; 4.860; Rapiers; 6.951
+|Venom Etcher; 4.880; Rapiers; 7.232
+|Vitreous; 4.890; Rapiers; 7.009
+|Ancient Rapier; 4.940; Rapiers; 8.432
+|Obsidian; 4.960; Rapiers; 7.222
+|Rusty Rapier; 5.015; Rapiers; 6.776
+|Aphrodite's Sting; 5.013; Rapiers; 9.214
+|Overdrill; 5.026; Rapiers; 11.899
+|Lazarus; 5.065; Rapiers; 7.542
+|Steel Rapier; 5.075; Rapiers; 6.949
+|Metallic Rapier; 5.075; Rapiers; 7.109
+|Bone Picker; 5.075; Rapiers; 7.169
+|Salvaje; 5.110; Rapiers; 7.223
+|The Pastry Punisher; 5.146; Rapiers; 6.613
+|Chef's Tool; 5.185; Rapiers; 8.493
+|Skeletal Skewer; 5.185; Rapiers; 7.087
+|Lustrous Rapier; 5.270; Rapiers; 7.293
+|Esperanza; 5.255; Rapiers; 7.292
+|Sandstone Rapier; 5.280; Rapiers; 7.327
+|Energy Blade (Blue); 5.280; Rapiers; 7.662
+|Harvester; 5.295; Rapiers; 9.128
+|Renatus; 5.295; Rapiers; 9.125
+|Elfie Rapier; 5.310; Rapiers; 7.042
+|Frenzy; 5.310; Rapiers; 7.042
+|Conqueror; 5.325; Rapiers; 7.47
+|Entangled Thorn; 5.330; Rapiers; 7.686
+|Crystal Espada; 5.370; Rapiers; 7.304
+|Desert Needle; 5.425; Rapiers; 7.37
+|Eclipse; 5.400; Rapiers; 7.812
+|Lumiere; 5.410; Rapiers; 7.376
+|Heremus; 5.470; Rapiers; 7.457
+|Cellebore; 5.485; Rapiers; 7.483
+|Rosa Expanse; 5.499; Rapiers; 9.529
+|Peacekeeper; 5.500; Rapiers; 7.12
+|Piercing Light; 5.550; Rapiers; 7.56
+|Voidripper; 5.550; Rapiers; 7.737
+|Death Gale; 6.979; Rapiers; 9.962
+|Radiance; 5.565; Rapiers; 7.782
+|Destiny's Song; 5.565; Rapiers; 8.08
+|Pearl Enguarde; 5.595; Rapiers; 7.58
+|Crimson Rapier; 5.595; Rapiers; 7.58
+|Requiem; 5.650; Rapiers; 8.344
+|Powered Icicle; 5.658; Rapiers; 7.168
+|Aetherius; 5.669; Rapiers; 8.928
+|Fleshrender; 5.680; Rapiers; 8.36
+|Darkheart; 5.705; Rapiers; 7.699
+|Ruined Rapier; 5.715; Rapiers; 7.577
+|Y Striker; 5.750; Rapiers; 8.454
+|Journey's Beginning; 5.741; Rapiers; 9.832
+|Akuma's Nightmare; 5.781; Rapiers; 8.968
+|Angel's Tears; 5.825; Rapiers; 8.684
+|Stormpiercer; 5.874; Rapiers; 9.0
+|Ravenmourne; 5.980; Rapiers; 8.289
+|Devil's Advocate; 6.028; Rapiers; 9.5
+|Nova Star; 6.125; Rapiers; 8.713
+|Twin Flash; 6.123; Rapiers; 9.939
+|Binary Encoder; 6.165; Rapiers; 8.225
+|Lightbringer; 6.185; Rapiers; 8.518
+|Titanium Sabre; 6.195; Rapiers; 8.875
+|Bloodshard; 6.200; Rapiers; 7.929
+|Frostfang Rapier; 6.203; Rapiers; 10.549
+|Volio; 6.212; Rapiers; 8.317
+|Jaws Of Hell; 6.210; Rapiers; 8.76
+|Fangtooth; 6.200; Rapiers; 9.175
+|Holiday Serpent's Crescent; 6.277; Rapiers; 9.032
+|Vaelith’s Needle; 6.278; Rapiers; 10.529
+|Rainbow Rusty Rapier; 6.301; Rapiers; 8.514
+|Crimson Havoc; 6.361; Rapiers; 9.764
+|Blossom Piercer; 6.373; Rapiers; 8.561
+|Magma Infuser; 6.387; Rapiers; 2.838
+|Astral Breach; 6.403; Rapiers; 12.0
+|Iridescent Breeze; 6.422; Rapiers; 10.294
+|Dreamweaver; 6.420; Rapiers; 10.059
+|Piercing Divine; 6.453; Rapiers; 10.01
+|Meal Cutter; 6.473; Rapiers; 8.706
+|Coral Strike; 6.481; Rapiers; 10.842
+|Sunset; 6.570; Rapiers; 9.25
+|Vampiric Curse; 6.585; Rapiers; 10.114
+|Aurora Pyreblade; 6.625; Rapiers; 12.034
+|Ravoris; 6.656; Rapiers; 9.181
+|Felthorn; 6.720; Rapiers; 9.125
+|Redemption; 6.750; Rapiers; 10.261
+|Sled Slayer; 6.793; Rapiers; 9.771
+|Cerulean Rebellion; 6.809; Rapiers; 9.213
+|Sky Needle; 6.822; Rapiers; 9.99
+|Ordinance; 6.825; Rapiers; 11.749
+|Frozen Borealis; 6.8472; Rapiers; 11.938
+|Singularity Needle; 6.8473; Rapiers; 9.373
+|Whiteflame Lance; 6.850; Rapiers; 12.994
+|Winter's Sting; 6.9425; Rapiers; 9.375
+|Mystic's Snowbound; 6.9433; Rapiers; 9.56
+|Portalripper; 6.9470; Rapiers; 9.494
+|Divine Rapier; 7.014; Rapiers; Divine Rapier; Divine Rapier Temporary Icon.png; 9.276
+|Ancient Storm; 7.1415; Rapiers; 10.649
+|Azure Tide; 7.1421; Rapiers; 11.041
+|Ocean Blue; 7.1482; Rapiers; 10.913
+|Cinderbrand; 7.151; Rapiers; 11.16
+|OG Binary Encoder; 7.2412; Rapiers; 9.578
+|Laevateinn; 7.2422; Rapiers; 10.218
+|Onslaught Pike; 7.267; Rapiers; 10.009
+|Dream Nail; 7.3417; Rapiers; 11.697
+|Hailstorm; 7.3441; Rapiers; 11.23
+|Death Spike; 7.3475; Rapiers; 8.85
+|Crystalized Flower; 7.4430; Rapiers; 11.87
+|Phantom Shard; 7.4430; Rapiers; 9.375
+|Aquatic Burst; 7.4489; Rapiers; 11.38
+|Hydrabane; 7.5477; Rapiers; 16.939
+|Abyssal Talon; 7.548; Rapiers; 11.002
+|Voided Vengeance; 7.6428; Rapiers; 11.695
+|Blossom's Guardian; 7.7486; Rapiers; 9.765
+|Bat Wing; 8.0459; Rapiers; 10.706
+|Rosepoint; 8.1425; Rapiers; 8.909
+|Needolin; 8.1580; Rapiers; 12.626
+|Ghoul Eye; 8.1940; Rapiers; 12.277
+|Wi-Fi Cutter; 8.522; Rapiers; 11.26
+|Depthpiercer; 8.538; Rapiers; 13.569
+|Primordial Oracle; 8.8110; Rapiers; 11.511
+|Primordial Oracle (Sealed); 8.837; Rapiers; 11.729
+|Crecent Silver; 8.8430; Rapiers; 13.131
+|Wasp's Sting; 8.8680; Rapiers; 12.145
+|Memories From The Future; 8.9030; Rapiers; 12.52
+|Permaspire; 9.1780; Rapiers; 15.261
+|Brownthorn; 9.3650; Rapiers; 11.687
+|Verdict Brand; 9.399; Rapiers; 17.626
+|Palebrand; 9.527; Rapiers; 14.598
+|Lightbane; 9.7650; Rapiers; 13.313
+|Purple Sacred Piercer; 10.0000; Rapiers; Piercers; Purple Sacred Piercer.png,Pink Sacred Piercer.png,Golden Sacred Piercer.png; 9.995
+|Heavenly Gale; 10.0280; Rapiers; 13.571
+|Tyrant Revolver; 8.939; Rapiers; 13.625
+|Cerulean Gilded Blade; 10.313; Rapiers; 13.478
+|Warden’s Spine; 10.229; Rapiers; 15.372
+|Seraphic Gale; 10.6440; Rapiers; 15.124
+|Glided Thorn; 11.2690; Rapiers; 14.059
+|Hero's Guardian (Weapon); 12.2420; Rapiers; Hero's Guardian (Weapon); Hero's Guardian New Icon.png; 12.424
+|Star Brewed Tea; 1.063; Rapiers; 1.091
+|Throneguard; 5.17; Rapiers; 8.0
+|Limbo; 5.44; Rapiers; 8.457
+|Night's Current; 5.61; Rapiers; 9.358
+|Falchion; 5.699; Rapiers; 9.658
+|Rosemary; 5.719; Rapiers; 7.646
+|Frio; 6.054; Rapiers; 8.39
+|Sawhook Blade; 6.055; Rapiers; 9.0
+|Shattered Hatred; 6.058; Rapiers; 12.552
+|Scarlet Mirage; 6.072; Rapiers; 9.416
+|Nightfall; 6.09; Rapiers; 8.999
+|Bloodstained; 6.131; Rapiers; 8.354
+|Crystal Cleaver; 6.155; Rapiers; 9.239
+|Ruby Pillar; 6.375; Rapiers; 8.279
+|Endless Light; 6.489; Rapiers; 9.615
+|Corrupted Ordinance; 6.824; Rapiers; 11.748
+|Floral Haze; 8.305; Rapiers; 15.955
+|Shiver; 8.724; Rapiers; 11.789
+|Heartpierced Rose; 9.482; Rapiers; 16.048
+|Vortix; 1.283; Spears; 9.81
+|Candy Spear; 1.439; Spears; 9.33
+|Deity's Might; 5.483; Spears; 12.495
+|Dreadnought; 2.135; Spears; 10.149
+|Flameborne; 2.280; Spears; 9.843
+|Fusion Spear; 2.626; Spears; 11.089
+|Rusty Spear; 2.323; Spears; 8.0
+|Monarch's Tide; 2.349; Spears; 10.715
+|Molten Piercer; 2.472; Spears; 10.855
+|Recidivist; 2.586; Spears; 9.704
+|Endeavor; 2.933; Spears; 7.875
+|Sandstone Spear; 2.963; Spears; 10.445
+|Disintegrator; 2.967; Spears; 10.488
+|Aurora's Reach; 3.014; Spears; 11.117
+|Photon Spear; 3.048; Spears; 10.316
+|Lucent; 3.190; Spears; 11.399
+|Hellscape; 3.190; Spears; 10.856
+|Scarlet Lance; 3.234; Spears; 11.788
+|Laviosa; 3.267; Spears; 10.86
+|Heart Slasher; 3.267; Spears; 11.828
+|Osrenta; 3.294; Spears; 11.413
+|Azure Strike; 3.312; Spears; 12.095
+|Celestial Quasar; 3.331; Spears; 14.354
+|Sun Staff; 3.389; Spears; 8.435
+|Easterian Partisan; 3.400; Spears; 9.961
+|Catastrophic Devastation; 3.435; Spears; 15.581
+|Light Flaming Piercer; 3.498; Spears; 13.272
+|Kobold Spear; 3.605; Spears; 9.963
+|Ancient Spear; 3.611; Spears; 9.203
+|Villainous Tungsten Trident; 3.678; Spears; 11.33
+|Solar Flare; 3.708; Spears; 9.676
+|Deadlock; 3.817; Spears; 17.76
+|Infernarch; 3.836; Spears; 13.55
+|Techanicality; 3.840; Spears; 12.099
+|Willow Spear; 4.025; Spears; 10.447
+|Everlasting Vow; 4.034; Spears; 9.998
+|Wisp Spear; 4.097; Spears; 9.973
+|Dead Signal; 4.229; Spears; 14.699
+|Riftborn Scepter; 4.313; Spears; 12.539
+|Infernal Glaive; 4.328; Spears; 11.373
+|Gilden Reach; 4.428; Spears; 11.125
+|Solar Spire; 4.599; Spears; 11.711
+|Umbra; 4.627; Spears; 12.139
+|Amethyst Prismblade; 4.747; Spears; 12.569
+|Punisher; 4.850; Spears; 12.874
+|Glacier's Gift; 4.851; Spears; 13.388
+|Festive Pike; 5.010; Spears; 10.139
+|Crystalized Spear; 5.058; Spears; 12.246
+|Corrupted Odyssey; 5.095; Spears; 18.494
+|Odyssey; 5.096; Spears; 18.494
+|Frostbite Javelin; 5.109; Spears; 11.305
+|Demoncull; 6.414; Spears; 18.336
+|Gungnir; 5.179; Spears; 16.333
+|Frozen Shard; 5.291; Spears; 12.985
+|Reality Carver; 5.337; Spears; 14.47
+|Phantom Zephyr; 5.484; Spears; 17.053
+|Igalima; 5.500; Spears; 13.33
+|Coleak Operate; 5.634; Spears; 15.606
+|Hell's Embrace; 5.635; Spears; 12.167
+|Parasitic Witch; 5.685; Spears; 17.298
+|TwinSpear; 5.712; Spears; 15.261
+|Glacial Insight; 5.722; Spears; 13.809
+|Memories From The Present; 5.744; Spears; 17.147
+|Augustus; 5.767; Spears; 15.762
+|Sakura's Embrace; 5.823; Spears; 14.948
+|Sea Splitter; 5.853; Spears; 16.391
+|Verdant Soul; 5.976; Spears; 14.42
+|Seraphim's Light; 5.990; Spears; 17.283
+|Evergreen Lance; 6.139; Spears; 16.513
+|Armageddon; 6.146; Spears; 14.749
+|Jacko Piercer; 6.178; Spears; 16.019
+|Sovereign spears; 6.31; Spears; Sovereign spears; Infernal Sovereign.png,Nuclear Sovereign.png,Radioactive Sovereign.png,Experimental Sovereign.png; 15.016
+|Pneuma; 6.364; Spears; 15.035
+|Void Piercer; 6.562; Spears; 12.573
+|Data Shard; 6.569; Spears; 12.134
+|Mingyun; 7.145; Spears; 16.436
+|Abridged Amethyst; 7.396; Spears; 17.233
+|Maiden's Weep; 7.718; Spears; 5.12
+|Nebula Impact; 7.774; Spears; 13.219
+|Maiden's Weep (Sealed); 7.779; Spears; 14.626
+|Mecha Javelin; 7.996; Spears; 13.999
+|Godslayer's Fury; 8.047; Spears; 17.763
+|Crimson Talon; 8.202; Spears; 11.947
+|Crystalized Parasol; 8.291; Spears; 15.882
+|Petaled Spiral; 8.806; Spears; 14.489
+|Blitzvollmond; 9.273; Spears; 9.25
+|Justice Halberd; 5.693; Spears; 12.195
+|Blossem TwinBlade; 11.529; Spears; 11.57
+|Hellscape Twinblade; 11.855; Spears; 11.989
+|Ravaged Guilt; 13.178; Spears; 13.025
+|Guardian's Divine Harbinger; 13.381; Spears; 19.023
+|Death's Maelstrom; 13.636; Spears; 13.491
+|Astronomic Syzygy; 14.655; Spears; 14.669
+|Frostfire Twinblades; 15.282; Spears; 15.527
+|Wrathful Tranquility; 18.423; Spears; 18.143
+|Sandstorm V2; 3.426; Spears; 10.497
+|Cyronid; 3.926; Spears; 3.95
+|Hippolyta; 4.877; Spears; 16.481
+|Proclamation; 5.24; Spears; 15.451
+|Jungle's Grace; 6.559; Spears; 12.338
+|Bone Reaper; 3.560; Scythes; 7.614
+|Tormenter; 5.92; Scythes; 10.625
+|Misery's End; 3.905; Scythes; 7.722
+|Cataclysm; 3.965; Scythes; 7.941
+|Rejuvenator; 4.380; Scythes; 9.885
+|Rose Reaper; 4.447; Scythes; 9.148
+|Permafrost; 4.750; Scythes; 8.267
+|Hell Curve; 4.770; Scythes; 8.822
+|Aurum Claw; 4.820; Scythes; 8.594
+|Crimson Lust; 5.013; Scythes; 8.845
+|DragonFang Scythe; 5.017; Scythes; 9.775
+|Frostbite Reaver; 5.059; Scythes; 9.304
+|Peppermint Harvester; 5.162; Scythes; 7.501
+|Doom Albaxross; 5.244; Scythes; 10.053
+|Winterbane; 5.340; Scythes; 8.515
+|Dark Harvest; 5.370; Scythes; 8.778
+|Akuma Fuyu; 5.498; Scythes; 9.021
+|Guardian's Icy Fang; 5.523; Scythes; 9.723
+|Horror Frost; 5.844; Scythes; 10.683
+|Violet Shadowreap; 5.560; Scythes; 10.985
+|Sakura's Edge; 5.581; Scythes; 11.25
+|Ashfall; 5.688; Scythes; 10.375
+|Misery's Second Chance; 6.012; Scythes; 8.971
+|Netherbloom; 6.11; Scythes; 10.752
+|Peppermint Scythe; 6.237; Scythes; 9.26
+|Photon Scythe; 6.262; Scythes; 9.561
+|Meteor Depths; 6.324; Scythes; 10.949
+|Akuma Dōji; 6.334; Scythes; 11.146
+|Omniscythe; 6.505; Scythes; 8.108
+|Plasma Fang; 6.724; Scythes; 9.239
+|Nightfall Harvester; 6.858; Scythes; Nightfall Harvester; Nightfall Havester.png; 9.898
+|Dark Voodo; 6.858; Scythes; 12.569
+|Death Sealer; 11.645; Scythes; 16.528
+|Soulharvest; 5.871; Scythes; 8.563
+|Funeral Crescent; 6.639; Scythes; 8.273
+|Tempest Crescent; 7.035; Scythes; 9.388
+|Cupid's Heartbreak; 7.041; Scythes; 10.561
+|Plasmatic Core; 7.168; Scythes; 10.656
+|Empyrean Scythe; 7.183; Scythes; 9.82
+|Astral Abyss; 7.223; Scythes; 9.36
+|Soul Frost; 7.310; Scythes; 14.77
+|Sentence of Order; 7.386; Scythes; 10.167
+|Grim Crescent; 7.656; Scythes; 11.541
+|Reconciler; 5.009; Scythes; 9.125
+|Reaping Spring; 7.698; Scythes; 8.635
+|Demon's Fang; 7.825; Scythes; 7.79
+|Enchanted Falls; 7.837; Scythes; 12.584
+|Mechanized Bloodbane; 7.925; Scythes; 9.824
+|Blood Terror; 6.073; Scythes; 10.047
+|Cold Harvest; 8.171; Scythes; 8.096
+|Frozen Euphoria; 8.372; Scythes; 12.001
+|Niflheim; 8.520; Scythes; 10.749
+|Liminal Scythe; 8.730; Scythes; Liminal Scythe; Liminal Scythe Outline.png; 8.669
+|Nightwatch Reaper; 8.773; Scythes; 11.233
+|Winter's Crescent; 8.788; Scythes; 12.5
+|Chromatic Spirit; 9.036; Scythes; 7.843
+|Gilded Slash; 9.136; Scythes; 14.595
+|Winged Slicer; 9.158; Scythes; 9.571
+|Ruler's Demise; 10.294; Scythes; 13.95
+|Abyssal Rebellion; 10.395; Scythes; 14.799
+|Weeping Scythe; 11.378; Scythes; 13.35
+|Hallowing Eye; 5.875; Scythes; 5.874
+|Astral Crescent; 6.954; Scythes; 7.893
+|Glacier Falls; 7.905; Scythes; 7.966
+|Duality Scythe; 8.143; Scythes; 8.154
+|Deific Touch; 9.806; Scythes; 14.859
+}}
+
+== Overview ==
+This page is dedicated to showing how long a weapon's hitbox is. The buttons at the top switch the list between shortest and longest, and can sort by weapon length too. Some clarifications to keep in mind is that some two-headed blade weapon like hero's guardian or ravaged guilt are calculated by adding up both end of the blade together, in truth you are holding in the middle so it true length is half.
+
+== How to use Comparator == 
+* Find your 2 swords from the list, it can be any sword from any weapon type. Next to the weapon should be a "Compare" button, click compare on the 2 weapon you want to compare and check the given result.
+
+[[File:Hitbox Example.png|thumb|left|400px|Aetheral Cage Equipped on a Weapon.]]
+* Additionally, you can also visualize a weapon's full hitbox by using [https://swordburst2.fandom.com/wiki/Polarized_Chest Aetheral Cage] Aura 
+<br style="clear:both;" />
+
+== Trivia ==
+* Add a weapon on its own line as <code>Name; length; Category</code> (optional 4th field: icon count, or display name + filenames for skins). The list sorts shortest to longest in each category.

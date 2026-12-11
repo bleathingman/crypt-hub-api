@@ -1,0 +1,61 @@
+{{BodyA}}
+[[File:Charming Shot Body Auras.webp|center|thumb]]
+==Aura List==
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Heart Candy Body Aura
+| icon = Heart Candy Body Aura.webp
+| image1 = Heart Candy Body Aura ING.png
+| image2 = Heart Candy Body Aura GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Crystal Hearts Body Aura
+| icon = Crystal Hearts Body Aura.webp
+| image1 = Crystal Hearts Body Aura ING.png
+| image2 = Crystal Hearts Body Aura GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Cupid's Arrow Body Aura
+| icon = Cupid's Arrow Body Aura.webp
+| image1 = Cupid's Arrow Body Aura ING.png
+| image2 = Cupid's Arrow Body Aura GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Enamored Hearts Body Aura
+| icon = Enamored Hearts Body Aura.webp
+| image1 = Enamored Hearts Body Aura ING.png
+| image2 = Enamored Hearts Body Aura GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Lover's Daydream Body Aura
+| icon = Lover's Daydream Body Aura.webp
+| image1 = Lover's Daydream Body Aura ING.png
+| image2 = Lover's Daydream Body Aura GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Corrupted Lovestorm Body Aura
+| icon = Corrupted Lovestorm Body Aura.webp
+| image1 = Corrupted Lovestorm Body Aura ING.png
+| image2 = Corrupted Lovestorm Body Aura GIF.gif
+}}
+|}
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

@@ -1,0 +1,88 @@
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item infobox 
+|name = {{PAGENAME}}
+|image = Nightmare Candy Bag.png | Icon
+|type = Material
+|rarity = Rare
+|obtain = *[https://swordburst2.fandom.com/wiki/Permafrost_Purgatory Permafrost Purgatory]
+*[[Quests]]
+|desc=
+|description=
+|cost=Untradeable}}
+==Functionality==
+'''Candy Bags''' work thanks to a new mechanic called '''Trick or Treat''', where, when opening a bag, the game decides which outcome you'll get. The probabilities for this vary between the two candy bags. If the game selects '''Treat''', you'll have a small chance of receiving an item. However, if '''Trick''' is chosen, you'll get mostly useless items or a jumpscare.
+
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> material dropped in [[Permafrost Purgatory]].
+
+It has : 
+* 2% drop chance from all the mobs in '''[[Permafrost Purgatory]]'''.
+* 12% drop chance from [https://swordburst2.fandom.com/wiki/Terror_Incarn%C4%81tus,_The_Eldritch_Unbound Terror Incarnātus, The Eldritch Unbound]
+* 6% drop chance from [https://swordburst2.fandom.com/wiki/Skeletal_Mage Skeletal Mage]
+
+
+
+Once you open the candy bag, the chance of getting '''Treat''' is 75%, while '''Trick''' has a 25% chance.
+
+If you get '''Treat,''' the chance of receiving an item is (The first probability is for the item itself, while the second is the actual probability, as it depends on two factors for it to drop.):
+*0.5% (0.375%) [[Specter Encounter Aura]] [[File:Specter Encounter Aura.png|20x20px]]
+*1% (0.75%) [[Jack-o's Light Aura]] [[File:Jack-o's Light Aura.png|20x20px]]
+*98.5% (49.00125%) [[Nightmarish Candies]] (17-25) [[File:Nightmarish Eye Candy.png|20x20px]][[File:Nightmarish Skull Candy.png|20x20px]][[File:Nightmarish Ghost Candy.png|20x20px]][[File:Nightmarish Spider Candy.png|20x20px]]
+
+On the other hand, if you get '''Trick''', you'll receive:
+
+*50% (12.5%) Makes your head big. 
+*35% (8.75%) Gives 1 [[Vel]]
+*25% (6.25%) Picks One of the 9 jumpscares. 
+*25% (6.25%) Gives 100 [[Common Upgrade Crystal]]s.
+*5% (1.25%) Makes your character skinny, Randomize your accessory's size and randomly replaces your humanoid parts into white bricks.
+*1% (0.25%) To give a false Tribute. ([[File:Tricked!.png|20x20px]]<span id="9" style="background: linear-gradient(to bottom, #a00c0c, #a00c0c); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Tricked!</span>)
+
+==List of False tributes==
+{| class="sortable mw-collapsible mw-collapsed fandom-table"
+|+
+|[[Plasma Aura]] [[File:Plasma Aura Icon.png|20x20px]]
+|[[Liminal Scythe]] [[File:Liminal Scythe Outline.png|20x20px]]
+|[[Angel's Grace]] [[File:Angel's Grace.png|20x20px]]
+|[[Niflheim]] [[File:Niflheim.png|20x20px]]
+|[[Corrupted Sky]] [[File:Corrupted Sky.jpg|20x20px]]
+|[[Moonless Sky]] [[File:Moonless Sky.png|20x20px]]
+|}
+
+==Trivia==
+TBA.
+
+==Jumpscares==
+{| class="article-table" border="1" style="background-color:#202020; color:white"
+! Jumpscare
+! Sound effect
+|-
+|[[File:BGM Jumpscare.png|100px]]
+| [[File:BGM jumpscare.mp3|thumb]]
+|-
+|[[File:Lebon Jumpscare.png|100px]]
+| [[File:I wonder if he wants to sniff me.mp3|thumb]]
+|-
+|[[File:Lone Jumpscare xmas.png|100px]]
+| [[File:Git Gud!.mp3|thumb]]
+|-
+|[[File:Atomic Jumpscare.png|100px]]
+| [[File:Atomic Jumpscare sound.mp3|thumb]]
+|-
+|[[File:Vieny Jumpscare.png|100px]]
+| [[File:Vieny Jumpscare sound.mp3|thumb]]
+|-
+|[[File:CursedOne Jumpscare.png|100px]]
+| [[File:The scariest jumpscare among them.mp3|thumb]]
+|-
+|[[File:Tremor Jumpscare.png|100px]]
+| [[File:Grief Horror map - Jumpscare.mp3|thumb]]
+|-
+|[[File:Yato Jumpscare.png|100px]]
+| [[File:Crunching noises.mp3|thumb]]
+|}
+
+[[Category:Rare]]
+[[Category:Consumable]]
+[[Category:Items]]
+[[Category:Spooky Hollow]]

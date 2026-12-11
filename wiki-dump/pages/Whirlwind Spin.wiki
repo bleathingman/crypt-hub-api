@@ -1,0 +1,26 @@
+{{Ability_infobox
+|image=<gallery>
+WhirlwindSpinIcon.png | Icon
+Whirlwind Spin Updated.gif | In use
+</gallery>
+|type=Offensive
+|obtain=Level 21
+|damage=400%
+|cost=35%
+|description=Get a slice in on all surrounding enemies!
+|cooldown=2s}}
+
+==Overview ==
+The '''Whirlwind Spin''' is a Dual-Wielding [[Skills|sword skill]] obtained by reaching Level 21.
+
+When used, it does 400% of your equipped weapon's base damage.
+
+==Trivia==
+
+*This Skill may be based on '''Double Circular''', the Dual Blades Skill from ''Sword Art Online''.
+*It was buffed from 330% to 400% during '''November 16th, 2023'''.
+*This is the 2nd strongest obtainable sword skill in the game, only second to [[Infinity Slash]] which is an exclusive skill.
+
+[[Category:Skills]]
+[[Category:Longsword]]
+[[Category:Level 21]]

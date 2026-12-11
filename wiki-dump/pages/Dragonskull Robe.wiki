@@ -1,0 +1,44 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Dragonskull Robe.png | Icon
+DSR_front.jpg | In-game (Front)
+DSR_back.png | In-game (Back)
+SBOdsr.png | SBO
+</gallery>
+|type = Armor
+|rarity = Legendary
+|level = 75
+|def = Clean: 7,529
+Max: 10,540
+|abilities =
+* +3% Health Regeneration
+* +4% Stamina Regeneration
+|obtain = [[Formaug the Jungle Giant]]
+|description = A mahogany red robe that appears to be tattered and layered over a black shirt. The shoes resemble the Crafter's Outfit and has a purple dragon head covering the left arm.
+|cost=None}}
+== Overview  ==
+'''Dragonskull Robe''' is a <span style="color:#970DAA">Legendary</span> level 75 armor, dropped by [[Formaug the Jungle Giant]] in [[Blooming Plateau]].  At base, it has a 7,529 defense. When upgraded to +20, it provides the player 10,540 defense. In addition, it grants the user +3% health regeneration and +4% stamina regeneration buffs.
+
+This is used in crafting [[Red Crafter's Outfit]]. [[File:Red Crafter's Outfit.png|25x25px]]
+
+The drop for this item is 0.25%.
+
+== Trivia ==
+*'''Dragonskull Robe''' is the first <span style="color:#970DAA">Legendary</span> armor.
+*'''Dragonskull Robe''' is one of many items, originating from the game ''Swordburst Online''.
+* Players often refer to this item as "DSR", an abbreviation of the original name.
+* This armor has the same boots as [[Crafter's Outfit]].
+*Despite being from the '''Blooming Plateau''', this armor's design is quite sinister, being more reminiscent of [[Transylvania|Floor 10]].
+**Likewise, the <span style="color:#970DAA">Legendary</span> armor of '''Floor 10''', [[Divine Platemail]], is much closer to '''Blooming Plateau'''<nowiki/>'s bright, holy theme.
+
+[[Category:Armor]]
+[[Category:Blooming Plateau]]
+[[Category:F8]]
+[[Category:Level 75]]
+[[Category:Drop Item]]
+[[Category:Legendary]]
+[[Category:Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]

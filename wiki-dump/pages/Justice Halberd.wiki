@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Gae Bolg.png | Icon
+Gae bolg ingame.png | In-game
+</gallery>
+| type = Spear
+| level = 285
+| obtain = [[Warlord]]
+| rarity = Legendary
+| crit = 21%
+| dmg = Clean: 9,763
+Max: 19,526
+| abilities = *27% Health Regeneration
+*9% Stamina Regeneration
+}}
+==Overview==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 285 spear, dropped by [[Warlord]] in [[Sector-235]]. It has an 21% critical chance and does <span data-darkreader-inline-color="" data-darkreader-inline-bgcolor="">9,763 damage. When </span>[[Upgrading|upgraded]] <span data-darkreader-inline-color="" data-darkreader-inline-bgcolor="">to +20, it does 19,526 damage</span>. In addition, it grants the user a 27% health regeneration and 9% stamina buff.
+
+The drop rate for this item is 0.1%.
+==Trivia==
+
+*According to Justice Halberd's designer, Endless_Eternal (Kakurikun),  the early version or prototype of '''Justice Halberd''' was ideally painted entirely red, and was originally called '''Gae Bolg'''. This may have been a homage to [https://typemoon.fandom.com/wiki/C%C3%BA_Chulainn_(Lancer) Cú Chulainn]'s Gae Bolg from the [https://typemoon.fandom.com/wiki/Fate_series Fate] series.
+*'''Justice Halberd''' used to be unobtainable due to a <s>typo of the name</s> of the spear for '''Warlord'''.
+**This has since been fixed.
+*On release, the orange design on this spear had a z-fighting issue similarly to [[Council]] and [[Liberator's Vengeance]].
+*As of '''August 27th, 2023''', This weapon has been renamed to '''Justice Halberd''' due to reports of people getting banned for typing out the weapon's name in chat.
+**Despite having '''Halberd''' in its name, it isn't technically a real halberd since Halberds require an axehead, a spearhead or spike and a beak opposite of the axehead, whilst the '''Justice Halberd''' has 2 axeheads and a spearhead.
+**One of the weapon from [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow 2023]], [[Verdant Soul]], is in fact a halberd.
+*While being level 285, the damage is that of a 275.
+*As of '''October 28th, 2023''', '''Justice Halberd's''' damage was fixed to match the lvl 285 weapons.
+[[Category:Legendary]]
+[[Category:Spear]]
+[[Category:Drop Item]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Level 285]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Mini-Boss Drop]]
+[[Category:Weapons]]

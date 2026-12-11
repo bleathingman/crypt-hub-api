@@ -1,0 +1,84 @@
+==''' Overview''' ==
+Interactive maps are dynamic maps displayed in your browser that make it easier to explore the game world. They show detailed, clickable locations of important areas, such as boss and miniboss locations, chests, NPCs, and points of interest. You can zoom in, filter, and search for specific markers.
+
+These maps cover 100% of each area, including dungeons. If a location has its own separate map, you can find it under that location's marker. If you're looking for specific routes or more detailed location names, check out the following pages:
+
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="2" bordercolor="#566195" bordersize="1" ;="" clear:="" both;"="">
+RobloxScreenShot20180605 203223761 (2).png|<center><b><big>[[Locations]]</big></b></center>|link=Locations
+Sb2_Routes.png|<center><b><big>[[Routes]]</big></b></center>|link=Routes
+</gallery>
+
+==''' Maps''' ==
+<div class="mw-collapsible" style="border:1px solid #202020; padding:10px 20px; background:#202020; width:100%; margin:0 auto;">
+<div class="mw-collapsible-toggle" style="float:none; text-align:center; font-weight:bold; cursor:pointer;">
+<h3 style="border-radius:3px; border: 1px solid #FFC500; text-align:center; background-color: rgba(20, 20, 20, 0.25); margin:0;">Main Floors</h3>
+</div>
+<div class="mw-collapsible-content" style="margin-top:10px;">
+<div class="icon-main-box-map">
+<div class="icon-box-map">
+[[File:Arcadia Map Icon 1.png|300px|link=Map:Arcadia_And_Battle_Arena_(F1)]]
+</div>
+<div class="icon-box-map">
+[[File:Virhst Woodlands Map Icon 1.png|300px|link=Map:Virhst Woodlands (F1)]]
+</div>
+<div class="icon-box-map">
+[[File:Battle Arena Map Icon 1.png|300px|link=Map:Arcadia_And_Battle_Arena_(F1)]]
+</div>
+<div class="icon-box-map">
+[[File:Redveil Grove Map Icon 1.png|300px|link=Map:Redveil Grove (F2)]]
+</div>
+<div class="icon-box-map">
+[[File:Avalanche Expance Map Icon 1.png|300px|link=Map:Avalanche Expanse (F3)]]
+</div>
+<div class="icon-box-map">
+[[File:Hidden Wilds Map Icon 1.png|300px|link=Map:Hidden Wilds (F4)]]
+</div>
+<div class="icon-box-map">
+[[File:Desolate Dunes Map Icon 1.png|300px|link=Map:Desolate Dunes (F5)]]
+</div>
+<div class="icon-box-map">
+[[File:Helmfirth Map Icon 1.png|300px|link=Map:Helmfirth (F6)]]
+</div>
+<div class="icon-box-map">
+[[File:Entoloma Gloomlands Map Icon 1.png|300px|link=Map:Entoloma Gloomlands (F7)]]
+</div>
+<div class="icon-box-map">
+[[File:Blooming Plateau Map Icon 1.png|300px|link=Map:Blooming Plateau (F8)]]
+</div>
+<div class="icon-box-map">
+[[File:Va' Rok Map Icon 1.png|300px|link=Map:Va' Rok (F9)]]
+</div>
+<div class="icon-box-map">
+[[File:Transylvania Map Icon 1.png|300px|link=Map:Transylvania (F10)]]
+</div>
+<div class="icon-box-map">
+[[File:Hypersiddia Map Icon 1.png|300px|link=Map:Hypersiddia (F11)]]
+</div>
+<div class="icon-box-map">
+[[File:Sector-235 Map Icon 1.png|300px|link=Map:Sector-235 (F12)]]
+</div>
+<div class="icon-box-map">
+[[File:??? Map Icon.png|300px|link=]]
+</div></div></div>
+
+</div>
+<div class="mw-collapsible" style="border:1px solid #202020; padding:10px 20px; background:#202020; width:100%; margin:0 auto;">
+<div class="mw-collapsible-toggle" style="float:none; text-align:center; font-weight:bold; cursor:pointer;">
+<h3 style="border-radius:3px; border: 1px solid #FFC500; text-align:center; background-color: rgba(20, 20, 20, 0.25); margin:0;">Rotating Floors</h3>
+</div>
+<div class="mw-collapsible-content" style="margin-top:10px;">
+<div class="icon-main-box-map">
+<div class="icon-box-map">
+[[File:Eternal Garden Icon Map.png|300px|link=Map:Eternal Garden (F12.25)]]
+</div>
+<div class="icon-box-map">
+[[File:Glutton's Lair Map Icon.png|300px|link=Map:Glutton's Lair (F12.5)]]
+</div>
+<div class="icon-box-map">
+[[File:Atlantis Map Icon.png|300px|link=Map:Atlantis (F12.75)]]
+</div>
+</div></div></div>
+
+[[Category:Information]]

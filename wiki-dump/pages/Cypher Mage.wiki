@@ -1,0 +1,27 @@
+{{ItemID}}
+{{Item infobox|name=Cypher Mage|image=<gallery>
+Cypher Mage.png | Icon
+Cypher Mage in game front.png | In-game (Front)
+Cypher Mage in game back.png | In-game (Back)
+</gallery>|type=Armor|rarity=Rare|level=280|def=Clean: 132,260
+Max: 185,164|abilities=* +8% Health Regeneration
+* +8% Stamina Regeneration|obtain=[[Limor the Devourer]]|description=TBA}}
+==Overview==
+'''Cypher Mage''' is a level 280 <span style="color:#117CAE">Rare</span> armor, dropped by [[Limor the Devourer]] in [[Sector-235]]. At base, it has a defense of 132,260. When [[Upgrading|upgraded]] to +15, it provides the player 185,164 defense. In addition, it grants the user a 8% health regeneration buff and a 8% stamina regeneration.
+
+
+The drop rate for this item is 2%.
+
+==Trivia==
+
+
+[[Category:Rare]]
+[[Category:Armor]]
+[[Category:Level 280]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]

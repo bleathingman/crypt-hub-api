@@ -1,0 +1,27 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Bone Picker.png| Icon
+BonePickerInGame.PNG | In-game
+</gallery>
+|type = [[:Category: Rapier | Rapier]]
+|obtain = [[Novice Shop]]
+|level = 5
+|rarity = Common
+|crit = 11%
+|dmg = Clean: 9
+Max: 12
+|cost=[[File:ShopVelIcon.png|20px]] 225
+|description = A long, thin, triangular, white(ish) blade with hollowed out circles as the guard.
+}}
+== Overview ==
+'''Bone Picker '''is a <span style="color:#AEAEAE">Common</span> level 5 rapier, purchasable for 225 Vel at the [[Novice Shop]] in [[Arcadia]]. It has an 11% critical chance and deals 9 damage. When [[Upgrading|upgraded]] to +10, it does 12 damage.
+
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:F1]]
+[[Category:Level 5]]
+[[Category:Novice Shop]]
+[[Category:Rapier]]
+[[Category:Shop Item]]
+[[Category:Weapons]]

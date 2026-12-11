@@ -1,0 +1,29 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image =Mutatedpumpkin.png
+|found = *[[Spooky Hollow (SB2 Event)|Spooky Hollow]]
+*[[Sleepy Hollow]]
+|respawn time = 30s
+|hp = 35 Hits
+|exp = 40
+|drops = *[[Jacko Redeemer]] [[File:Jacko Redeemer.png|20x20px]]
+*[[Hallow's Shield]] [[File:Hallow’s_Shield.png|20x20px]]
+
+|vel = 50 - 76
+|type=Event Mob
+|dmg=4% HP}}
+
+==Overview==
+'''{{PAGENAME}}''' was a mob found in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. When defeated, it granted the player 40 [[experience]] and had a 3% chance to drop [[Jacko Redeemer]] or a 1.5% chance to drop [[Hallow’s Shield|Hallow's Shield]].
+
+== Trivia==
+
+* This mob was an edited [[Gloom Shroom]]. It had a Jack O' Lantern for a head and different coloration.
+*This was one of the first three mobs to actually emit light. The others were the [[Spiritual Hound]] and [[Stone Gargoyle]].
+*If multiple of this mob were attacking at the exact same time, the player could be flung away.
+**The [[Sorcerer]] mob could also do this.
+[[Category:Mobs]]
+[[Category:Event]]
+[[Category:Spooky Hollow]]
+[[Category:Sleepy Hollow]]

@@ -1,0 +1,49 @@
+{{Location infobox
+|description =
+|floor = [[Arcadia]]
+|type = Hidden Corner
+|theme = F1A
+|image = <gallery>
+Common Crystals Trader.png
+</gallery>
+}}
+
+==Overview==
+The '''Common Crystals Trader''' is located in [[Arcadia]]. In an alleyway
+==Trivia==
+
+*It is the only one who sells crystals
+
+==Shop==
+===Crystals===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Cost
+|-
+|[[Upgrade Crystal|Common Crystal]] [[File:Common Upgrade Crystal.png|20px]]
+|[[File:ShopVelIcon.png|20px]] 75
+|-
+|[[Upgrade Crystal|Common Crystal]] [[File:Common Upgrade Crystal.png|20px]]
+|[[File:ShopVelIcon.png|20px]] 75
+|-
+|[[Upgrade Crystal|Common Crystal]] [[File:Common Upgrade Crystal.png|20px]]
+|[[File:ShopVelIcon.png|20px]] 75
+|-
+|[[Upgrade Crystal|Common Crystal]] [[File:Common Upgrade Crystal.png|20px]]
+|[[File:ShopVelIcon.png|20px]] 75
+|-
+|[[Upgrade Crystal|Common Crystal]] [[File:Common Upgrade Crystal.png|20px]]
+|[[File:ShopVelIcon.png|20px]] 75
+|-
+|[[Upgrade Crystal|Common Crystal]] [[File:Common Upgrade Crystal.png|20px]]
+|[[File:ShopVelIcon.png|20px]] 75
+|-
+|[[Upgrade Crystal|Common Crystal]] [[File:Common Upgrade Crystal.png|20px]]
+|[[File:ShopVelIcon.png|20px]] 75
+|}
+
+[[Category:Arcadia]]
+[[Category:Shop]]
+[[Category:F1]]
+[[Category:Common]]
+[[Category:NPC]]

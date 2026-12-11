@@ -1,0 +1,24 @@
+{{ItemID}}
+{{Item infobox|name=Wrathful Tranquility|image=<gallery>
+Wrathful Tranquility.png | Icon
+Снимок экрана 2026-08-23 163413.png | In-game
+</gallery>|type=Spear|rarity=Tribute|level=425|dmg=Clean: 36,400
+Max: 72,800|crit=40%|abilities=*+28% Health Regeneration
+*+50% Stamina Regeneration|
+obtain=[[Corrupted Atheon]]|
+}}
+==Overview==
+'''{{PAGENAME}}''' is a {{Tribute}} level 425 Spear, dropped by [[Corrupted Atheon]] in [[Atheon's Realm]]. It has a 40% critical chance and does 36,400 damage. When upgraded to +20, it does 72,800 damage. In addition, it grants the user a +28% health regeneration buff and +50% stamina regeneration buff 
+
+The drop rate for this item is '''0.05% (1/2000)'''.
+
+
+[[Category:Tribute]]
+[[Category:Items]]
+[[Category:Spear]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Level 425]]

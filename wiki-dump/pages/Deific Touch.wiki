@@ -1,0 +1,30 @@
+{{Contributor item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Deific Touch.png | Icon
+Deific Touch in game.png | In-game
+</gallery>
+|cost=Untradable
+|type=Deific (Scythe)
+|rarity=Tribute
+|level=1
+|dmg=50,000
+|crit=55%
+|abilities=+40% Health and Stamina Regeneration}}
+==Overview==
+<b>{{PAGENAME}}</b> is a {{Tribute}} level 1 Scythe, This weapon can not be dropped as it is a [[Contributors Weapons|Contributors Weapon]] made for, under the pseudonym, "shani776." It has a 55% critical chance and does 50,000 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +40% health and stamina regeneration buff.
+
+
+This weapon was created for "shani776's" contributions to Swordburst 2 game.
+
+==Trivia==
+
+
+[[Category:Greatsword]]
+[[Category:Contibutor]]
+[[Category:Tributes]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Stamina]]

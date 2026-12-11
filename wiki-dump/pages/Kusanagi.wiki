@@ -1,0 +1,54 @@
+{{ItemID}}
+{{Item infobox
+|name = Kusanagi
+|image = 
+<gallery>
+Kusanagi---image.png | Icon
+kusanagiscreenshot.png | In-game
+</gallery>
+|type = Katana
+|rarity = Legendary
+|level = 100
+|dmg = Clean: 1,301
+Max: 2,602
+|crit = 15%
+|abilities = 
++4% Health Regeneration
+|obtain = [[Baal, The Tormentor]]
+|cost=None|description=A long, straight katana with a primarily red and light goldish colour scheme.}}
+
+== Overview: ==
+'''Kusanagi''' is a <span style="color:#970DAA">Legendary</span> level 100 Katana, dropped from [[Baal, The Tormentor]] in [[Transylvania]]. It has a 15% critical chance and does 1,301 damage. When [[Upgrading|upgraded]] to +20, it does 2,602 damage; in addition, it also grants a +4% health regeneration buff.
+
+This is used in crafting [[Brimlash]]. [[File:Brimlash.png|25x25px]]
+
+The drop rate for this item is 0.125%.
+
+== Trivia ==
+* Upon release, this sword only dealt 1022 damage, 2044 when maxed and lacked any regenerative buffs. This was fixed shortly after '''Floor 10'''<nowiki/>'s addition.
+*As of '''July 4th, 2020''' from [[Hypersiddia|Hypersiddia's]] release, '''Kusanagi's''' health regeneration has been nerfed to 5% instead of 10%. This also applied for [[Soulrender]], [[Destiny's Song]], and [[Retribution]].
+** This is similar to the legendary weapons of [[Va' Rok]] during '''Floor 10'''<nowiki/>'s release.
+** This was likely because its regenerative bonus was a direct upgrade to [[Faithkeeper]]'s which had the same bonus but a significant stamina regeneration debuff, something which was quite unbalanced as '''Kusanagi''' also had great reach.
+** In the '''v160''' update, the health regeneration buff was further decreased to 4%.
+* This weapon's color scheme is extremely similar to [[Rupture]]'s.
+**Despite the both of them matching with the red and gold color scheme of [[Grim the Overseer]], neither are obtained from them.
+*This Item has become a highly sought after weapon for players in '''Floor 10''' due to its long length and decent regeneration bonus.
+**'''Kusanagi''' is similar to [[Oblivion]] in appearance, sharing the same hilt design and an almost identical range, with '''Kusanagi''' being a mere half-stud shorter.
+* Players often refer to this item as “Kusa" as a shortened nickname.
+* According to Japanese Mythology, ''Kusanagi'' comes from one of the three swords of the "Imperial Regalia of Japan". It used to be called "Heavenly Sword of Gathering Clouds" (天叢雲剣 or Ame-no-Murakumo-no-Tsurugi''')''' but the name was then changed to "Grass - Cutting Sword (草薙の剣 or Kusanagi-no-Tsurugi).
+* This sword is somewhat of a counterpart to '''Soulrender''', having opposite traits. For example, '''Kusanagi''' is long, has a fairly minor regeneration boost and has a red color scheme, whereas '''Soulrender''' is a medium length, has a greater regeneration boost and has a cold, monochrome color scheme.
+*This sword's model is quite similar to the '''Midnight Excalibur''' from '''Swordburst Online''', though with a different color scheme.
+*The red colored bands that go up the entire length of the blade are present in [[Brimlash]], the weapon that this sword helps create. 
+[[Category:Drop Item]]
+[[Category:F10]]
+[[Category:Katana]]
+[[Category:Legendary]]
+[[Category:Level 100]]
+[[Category:Regeneration]]
+[[Category:Transylvania]]
+[[Category:Weapons]]
+[[Category:Mini-Boss Drop]]
+[[Category:Health]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Items]]

@@ -1,0 +1,20 @@
+{{ItemID}}
+{{Item infobox|name=Freezing Point|image=<gallery>
+Freezing Point.png | Icon
+FreezingPointIng.jpg | In-game
+</gallery>|type=Katana|rarity=Uncommon|level=32|dmg=Clean: 181
+Max: 253|crit=15%|obtain=[[Ice Elemental]]}}
+==Overview==
+'''Freezing Point''' is an <span style="color:#2BAA44">Uncommon</span> level 32 katana, dropped by [[Ice Elemental|Ice Elementals]] in the [[Avalanche Expanse]]. It has a 15% critical chance and deals 181 damage. When [[Upgrading|upgraded]] to +10, it does 253 damage.
+
+The drop rate for this item is 2%.
+==Trivia==
+*This sword is extremely similar in appearance to [[Kinoko Edge]].
+[[Category:Uncommon]]
+[[Category:Katana]]
+[[Category:Level 32]]
+[[Category:F3]]
+[[Category:Avalanche Expanse]]
+[[Category:Drop Item]]
+[[Category:Items]]
+[[Category:Weapons]]

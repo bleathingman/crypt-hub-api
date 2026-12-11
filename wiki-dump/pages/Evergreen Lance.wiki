@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Evergreen Lance.png | Icon
+Evergreen Lance In-game.png | In-game
+</gallery>
+|type = Limited Spear
+|obtain = [[Ghost of the Future]]
+|level = 200
+|rarity = Legendary
+|crit = 21%
+|dmg = 7,616
+|description =
+|cost=None
+|abilities=*+9% Health Regeneration
+*+6% Stamina Regeneration
+}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 200 Spear dropped by [[Ghost of the Future]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has an 21% critical chance and deals 7,616 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +6% stamina and +9% health regeneration buff.
+
+The drop rate for this item is 0.1%.
+
+== Trivia ==
+
+
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Level 200]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Mini-Boss Drop]]
+[[Category:Spear]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Frosty Fields]]

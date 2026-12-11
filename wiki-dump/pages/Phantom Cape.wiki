@@ -1,0 +1,27 @@
+{{ItemID}}
+{{Item infobox
+|name=Phantom Cape
+|type=Cape (Accessory)|rarity=Legendary|level=1
+|obtain=[[Burst Store]]
+|cost = 250 [[File:RobuxIcon.png|15px]]|image=<gallery>
+Phantom Cape.png | Icon
+whitecape.png | In-game
+</gallery>|abilities=+19% Stamina Regeneration}}
+
+==Overview==
+'''Phantom Cape''' is a <span style="color:#970DAA">Legendary</span> level 1 accessory, purchasable for 250 R$ in the [[Burst Store]]. It grants a +19% stamina regeneration buff.
+
+==Trivia==
+* On April 11th, 2021, this cape was buffed due to having not regenerative stats.
+* This is one of the six skinned-mesh cape accessories to be released in '''Version 156'''.
+* This cape was designed to resemble [[Shiny Yellow Cape]] and [[Crimson Field Cape]].
+**The three are all counterparts to one another. For example, '''Phantom Cape''' focuses on stamina regeneration.
+
+[[Category:Robux]]
+[[Category:Legendary]]
+[[Category:Burst Store]]
+[[Category:Accessory]]
+[[Category:Stamina]]
+[[Category:Level 1]]
+[[Category:Regeneration]]
+[[Category:Items]]

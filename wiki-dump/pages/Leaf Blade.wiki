@@ -1,0 +1,36 @@
+{{ItemID}}
+
+{{Item infobox
+|image = <gallery>
+Leaf Blade.png | Icon
+Leaff.jpg | In-game
+</gallery>
+|obtain = *<s>[[Egg Mimic]]</s>
+*[[Treehorse]]
+|type = Katana
+|level = 38
+|rarity = Uncommon
+|crit = 15%
+|dmg = Clean: 260
+Max: 364
+|description = N/A
+}}
+==Overview==
+'''Leaf Blade''' is an Uncommon level 38 Katana dropped by [[Treehorse|Treehorses]]. It has a 15% critical chance and dealt 260 damage. When [[Upgrading|upgraded]] to +10, it does 364 damage.
+
+The drop rate for this item is 2%.  
+
+==Trivia==
+
+*This sword was once renounced as a "scrapped" design before implemented to the [[Egg Realm (SB2 Event)|Easter event]], and now [[Hidden Wilds]].
+*Based on the level, design, and damage, it may have been originally designed for [[Hidden Wilds|F4]].
+* Its blade design shared a resemblance to [[Florance]].
+* This item could also be obtainable by [[Egg Mimic|Egg Mimics]] in the [[Egg Realm (SB2 Event)]].
+
+<br />
+[[Category:Drop Item]]
+[[Category:Katana]]
+[[Category:Level 38]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:Event Item]]

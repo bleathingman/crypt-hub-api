@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name=Azure Chillbreaker
+|image= <gallery>
+Azure Chillbreaker.png | Icon
+AzureChillBreakerING.png | In-game
+</gallery>
+|type=Limited Greatsword
+|rarity=Legendary
+|level=200
+|dmg=7,750
+|crit=12%
+|abilities=+8% Health Regeneration
++8% Stamina Regeneration
+|cost=None
+|obtain=[[Ghost of the Present]]
+|description=
+}}
+==Overview==
+'''Azure Chillbreaker''' is a <span style="color:#970DAA">Legendary</span> level 200 Greatsword dropped by [[Ghost of the Present]] in [[Frosty Fields]] during the 2024 Winter Event. It has an 12% crit chance and does 7,750 damage. This weapon can not be upgraded to do more damage. In addition, it grants a +8% health and +8% stamina regeneration buff.
+
+The drop rate for this item was 0.25%
+==Trivia==
+[[Category:Legendary]]
+[[Category:2HSword]]
+[[Category:Greatsword]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Frosty Fields]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Mini-Boss Drop]]
+[[Category:Items]]
+[[Category:Item]]
+[[Category:Weapons]]

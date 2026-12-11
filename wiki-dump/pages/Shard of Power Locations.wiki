@@ -1,0 +1,38 @@
+*Map
+[[File:F7 main.png|center|thumb|700x600px|]]
+
+*Dungeon Map
+[[File:F7 dungeon.png|center|thumb|700x600px|]]
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left;"
+! style="text-align:center;" |Location
+! style="text-align:center;" |Photo
+|-
+| At bottom of hill near dungeon entrance.
+|[[File:SOP 1.png|thumb|450px]]
+|-
+|On top of hill near spawn by some mushrooms.
+|[[File:SOP 2.png|thumb|450px]]
+|-
+|Next to [[Frogazoid]] area.
+|[[File:SOP 3.png|thumb|450px]]
+|-
+|Next to [[Frogazoid]] and Gold Chest spawn.
+|[[File:Shard of Power 5.png|thumb|450px]]
+|-
+|Next to some mushrooms on the left side (from entrance) of a small dungeon room (a few rooms after entrance).
+|[[File:Shard of Power 4.png|thumb|450px]]
+|-
+|Next to a large mushroom in one of the large dungeon rooms.
+|[[File:Shard of Power 7.png|thumb|450px]]
+|-
+|Behind the teleporter in the boss room.
+|[[File:Shard of Power 6.png|thumb|450px]]
+|}
+
+==More Locations==
+*Under red mushrooms.
+
+[[Category:Information]]
+[[Category:Entoloma Gloomlands]]
+[[Category:Event]]

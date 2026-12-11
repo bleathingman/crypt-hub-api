@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Easterian Cape.png | Icon
+Easterian Cape in game.png | In-game
+</gallery>
+|type = Limited Cape (Accessory)
+|level=1
+|rarity = Rare
+|abilities = 
+* +30% Health Regeneration
+* +30% Stamina Regeneration
+|obtain = [[Egg Hunt (SB2 Event)|Easter Hunt Event]]
+|description =|cost=See [[Market]]}}
+
+==Overview==
+<b>{{FULLPAGENAME}}</b> is a {{Rare}} level 1 accessory, obtained by finishing a hunt the 2nd time during the [[Egg Hunt (SB2 Event)|Egg Hunt event]]. It grants a +30% health and +30% stamina regeneration buff.
+
+==Trivia==
+
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Rare]]
+[[Category:Event]]
+[[Category:Stamina]]
+[[Category:Arcadia]]
+[[Category:Health]]
+[[Category:Level 1]]
+[[Category:Items]]
+[[Category:F1]]

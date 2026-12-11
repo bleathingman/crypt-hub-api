@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Guardian's Icy Fang.png | Icon
+IcyFangGuardyesScythe.png | In-game (Current Animation)
+Guardian's Icy Fang in game.webp | In-game (Old)
+</gallery>
+|type = Limited Scythe
+|obtain = [[Kloff, Marauder of the Frost]]
+|level = 250
+|rarity = Legendary
+|crit = 18%
+|dmg = 11,800
+|description =
+|cost=None
+|abilities=*+16% Health Regeneration
+*+16% Stamina Regeneration
+}}
+
+== Overview ==
+'''Guardian's Icy Fang''' is a <span style="color:#970DAA">Legendary</span> level 250 Scythe dropped by [[Kloff, Marauder of the Frost]] in [[Frosty Fields]] during the 2024 Winter Event. It has an 18% critical chance and deals 11,800 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +16% stamina and health regeneration buff.
+
+The drop rate for this item was 0.2%.
+
+== Trivia ==
+
+
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 250]]
+[[Category:Scythe]]
+[[Category:2HSword]]
+[[Category:Mini-Boss Drop]]
+[[Category:Event Mini-Boss Drop]]

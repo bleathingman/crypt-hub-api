@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item infobox
+|type = Katana
+|obtain = [[Centaurian Defender]]
+|level = 48
+|rarity = Rare
+|crit = 15%
+|dmg = Clean: 389
+Max: 622
+|image = <gallery>
+Fiery Sabre.png| Icon
+Fiery.png| In-game
+</gallery>
+|description=An orange metal katana with a grey, metal handguard, dark grey hilt and some neon orange parts near the handguard. Its blade has a far more significant curve than most other katanas.}}
+
+== Overview ==
+'''Fiery Sabre''' is a <span style="color:#117CAE">Rare</span> level 48 katana, dropped by [[Centaurian Defender]] It has a 15% critical chance and does 389 damage. When [[Upgrading|upgraded]] to +15, it does 622 damage.
+
+The drop rate for this item is 1%
+
+==Trivia==
+*This sword was considered to be the strongest weapon before the [[Helmfirth|Floor 6]]'s addition due to the extreme difficulty in upgrading [[Sand Aerosol]] and '''Fiery Sabre''' having dealt the second most damage in the game after upgrades at the time. Some argued, however, that [[Sunray Buster]] was better because of its superior range.
+*This is the first <span style="color:#117CAE">Rare</span> katana.
+**Although [[Mitsurin Edge]] is obtainable in [[Hidden Wilds|Floor 4]] it was added several years after '''Fiery Sabre''' was introduced.
+*The curved blade on '''Fiery Sabre''' is comparable to the shape of [[Scarlet Katana]] and [[Andalusite Blade]].
+*During Version 5.0, the drop rate of this rare item was 0.2%.
+*Despite being a katana, this sword has 'sabre' in its name, potentially causing confusion with the sabre sub-category of rapiers, the only sword of which being [[Nova Star]].
+*This sword's level has been nerfed down from 50 to 48 during '''Version 180'''.
+*'''Fiery Sabre''' used to drop from [[Sa'jun the Centurian Chieftain]] before being moved to '''Centaurian Defender'''.
+
+[[Category:Desolate Dunes]]
+[[Category:Drop Item]]
+[[Category:F5]]
+[[Category:Katana]]
+[[Category:Level 48]]
+[[Category:Rare]]
+[[Category:Weapons]]
+[[Category:Boss Drop]]
+[[Category:Items]]

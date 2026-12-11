@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Emerald Strike.png | Icon
+Emerald Strike-0.PNG | In-game
+</gallery>
+|type = Greatsword
+|obtain = [[Irath the Lion]]
+|level = 40
+|rarity = Rare
+|crit = 18%
+|dmg = Clean: 315
+Max: 504
+|description = A large greatsword with a silver edge, golden guard, green accents and a large emerald embedded just below the blade.|cost=None}}
+
+== Overview ==
+'''Emerald Strike''' is a <span style="color:#117CAE">Rare</span> level 40 greatsword, dropped from [[Irath the Lion]] in [[Hidden Wilds]]. It has an 18% critical hit chance and deals 315 damage. When [[Upgrading|upgraded]] to +15, it does 504 damage.
+
+The drop rate for this item is 3%.
+
+== Trivia ==
+*This sword looks similar to [[Eterna]] and [[Salvaje]], though this sword has a white outline on the blade instead of a yellow one.
+**'''Emerald Strike'''<nowiki/>'s white outline was unique to it out of the set of the '''Floor 4''' rares until the addition of [[Mitsurin Edge]].
+*This was one of the strongest weapons in the game along with '''Eterna''' and '''Salvaje''' before the addition of [[Desolate Dunes|Floor 5]].
+*This sword looks similar to [[Durendal]], though with a green-based colour scheme instead of blue.
+*This is the first greatsword to be a <span style="color:#117CAE">Rare</span> weapon.
+*This sword looks similar to 'ODer Slayer', a Developer blade, because of the model and the gem in the guard.
+
+[[Category:Drop Item]]
+[[Category:Items]]
+[[Category:F4]]
+[[Category:Greatsword]]
+[[Category:Hidden Wilds]]
+[[Category:Level 40]]
+[[Category:Rare]]
+[[Category:Weapons]]
+[[Category:Boss Drop]]
+[[Category:2HSword]]

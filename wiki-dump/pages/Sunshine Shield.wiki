@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Item infobox
+|type = Accessory (Shield)
+|image = <gallery>
+Sunshine Shield.png | Icon
+RobloxScreenShot20180425 212124122.png | In-game
+</gallery>
+|def = 350
+|level = 35
+|abilities =
+* +1% Health Regeneration
+* +1% Stamina Regeneration
+|rarity = Uncommon
+|obtain = *[[Qerach the Forgotten Golem]]
+|description = A shield carved out of pure white ice. It is adorned with a gold design.}}
+
+== Overview ==
+'''Sunshine Shield''' is an <span style="color:#2BAA44">Uncommon</span> level 35 accessory dropped by [[Qerach The Forgotten Golem|Qerach the Forgotten Golem]] in [[Avalanche Expanse]]. It has 350 defense and grants +1% health and stamina regeneration.
+
+The drop rate for this item is 3%.
+
+==Trivia==
+* Despite the shield being from an ice-themed floor, it is named after sunshine.
+**Even more ironically, one of '''Floor 3'''<nowiki/>'s defining traits is its giant moon, the absolute opposite to the Sun.
+*This shield's color scheme is quite similar to the [[Light Paladin Shield]]'s.
+*This is the only shield to drop from multiple mobs.
+**Additionally, it is the fourth to be dropped from a mini-boss, as it was only dropped by the main boss until some time after the addition of [[Ruby Bulwark]].
+
+[[Category:Accessory]]
+[[Category:Uncommon]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Shields]]
+[[Category:F3]]
+[[Category:Avalanche Expanse]]
+[[Category:Boss Drop]]
+[[Category:Level 35]]
+[[Category:Stamina]]
+[[Category:Mini-Boss Drop]]
+[[Category:Health]]
+[[Category:Items]]

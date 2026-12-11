@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox
+|name=Felthorn
+|image=<gallery>
+Felthorn.png | Icon
+FelthornInGame.png | In-Game
+</gallery>
+|type=Rapier
+|rarity=Uncommon
+|level=220
+|dmg=Clean: 4,375
+Max: 6,125
+|crit=11%
+|obtain=[[Bat]]
+|description=TBA
+|abilities=*+8% Stamina Regeneration}}
+==Overview==
+'''Felthorn''' is an <span style="color:#2BAA44">Uncommon</span> level 220 rapier, dropped by [[Bat]] in [[Sector-235]]. It has a 11% critical chance and does 4,375 damage. When [[Upgrading|upgraded]] to +10, it does 6,125 damage. In addition, it grants the user a +8% stamina regeneration buff.
+
+This is used in crafting [[Ancient Storm]]. [[File:Ancient Storm(updated).png|25x25px]]
+
+The drop rate for this item is 2%.
+==Trivia==
+* This sword's color scheme and design is very similar to [[Council]].
+
+[[Category:Uncommon]]
+[[Category:Rapier]]
+[[Category:Level 220]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Items]]
+[[Category:Weapons]]

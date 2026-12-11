@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Midnight Kin.png | Icon
+MidnightKinFront.png | In-game (Front)
+MidnightKinBack.png | In-game (Back)
+</gallery>
+|type = Armor
+|obtain = <s>[[Headless Horseman]]</s>
+|level = 225
+|rarity = Legendary
+|def = Clean: 74,335
+Max: 104,069
+|description =
+|abilities=
+* 8% Health Regeneration
+* 8% Stamina Regeneration}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 225 armor, dropped by the [[Headless Horseman]] in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. At base, it has a defense of 74,335. When [[Upgrading|upgraded]] to +20, it provides the player 104,069 defense. In addition, it grants the user a +8% health and stamina regeneration buff.
+
+The drop rate for this item is 0.25%.
+
+==Trivia==
+*This is one of the five armors to have fingerless gloves.
+
+[[Category:Armor]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Legendary]]
+[[Category:Spooky Hollow]]
+[[Category:Boss Drop]]
+[[Category:Health]]
+[[Category:Level 225]]
+[[Category:Event Boss Drop]]
+[[Category:Items]]

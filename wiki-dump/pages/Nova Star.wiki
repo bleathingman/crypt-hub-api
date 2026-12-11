@@ -1,0 +1,46 @@
+{{ItemID}}
+{{Item infobox
+|name = Nova Star
+| image = <gallery>
+Nova Star.png | Icon
+novaStarIngame.png | In-game
+</gallery>
+| type = Sabre <small>(Rapier)</small>
+| level = 170
+| rarity = Rare
+| crit = 11%
+| dmg = Clean: 2,720
+Max: 4,352
+| obtain = *[[DJ Reaper]]
+*[[Wa, the Curious]]
+| abilities =
+* +2% Health Regeneration
+* +6% Stamina Regeneration
+| description =
+|cost=}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 170 sabre, dropped by [[DJ Reaper|DJ Reapers]] and [[Wa, the Curious|Wa, the Curious]] in [[Hypersiddia]]. It has an 11% critical chance and does 2,720 damage. When [[Upgrading|upgraded]] to +15, it does 4,352 damage. In addition, it grants the user a +2% health regeneration buff and a +6% stamina regeneration buff.
+
+The drop rate for this item is 1%.
+<br style="clear:both;" />
+
+== Trivia ==
+* This sword's model was created by '''Noodlez'''.
+*Because both '''DJ Reapers''' and '''Meta Figures''' drop this and spawn in large numbers within the boss room, this weapon can be obtained in large quantities fairly easy while grinding the boss in a large group.
+*This is the second sabre in the game, after [[Fiery Sabre]].
+** Oddly, '''Fiery Sabre''' is a katana whereas '''Nova Star''' is under the rapier category, meaning that they are used in very different ways despite both being called sabres.
+***Additionally, '''Fiery Sabre''' is still classed as a katana whereas '''Nova Star''' is uniquely classed as a sabre.
+* This is the second sword under the rapier category to have a very upwards-bent blade, after [[Fleshrender]].
+
+[[Category:Hypersiddia]]
+[[Category:Rare]]
+[[Category:Level 170]]
+[[Category:Rapier]]
+[[Category:Drop Item]]
+[[Category:F11]]
+[[Category:Regeneration]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Sabre]]
+[[Category:Health]]

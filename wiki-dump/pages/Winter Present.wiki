@@ -1,0 +1,28 @@
+{{Unavailable|type=mob}}
+{{Mob_infobox
+|name = Winter Present
+|image = Winter Present.png
+|type = Event Mob
+|respawn time = 1m 35s
+|found = [[Arcadia]]
+|hp = 1 hit
+|exp = 125
+|dmg=0
+|drops = * [[Common Upgrade Crystal]] [[File:Common Upgrade Crystal.png|20px]]
+* [[Uncommon Upgrade Crystal]] [[File:Uncommon Upgrade Crystal.png|20px]]
+* [[Rare Upgrade Crystal]] [[File:Rare Upgrade Crystal.png|20px]]
+* [[Upgrade Protection Scroll]] [[File:Upgrade Protection Scroll.png|20px]]
+* [[Legendary Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20px]]
+|vel = 50-500
+}}
+
+==Overview==
+'''Winter Present''' is a mob found in [[Arcadia|Festive Arcadia]]. When defeated, the player will obtain 125 [[Experience]] and 50-500 [[Vel]]. They had a 50% chance to drop [[Common Upgrade Crystal]], a 20% chance to drop [[Uncommon Upgrade Crystal]], a 5% chance to drop [[Rare Upgrade Crystal]] or [[Upgrade Protection Scroll]] or a 1% [[Legendary Upgrade Crystal]].
+
+==Trivia==
+
+* For some reason this mob wasn't removed along with [[Mega Present]], after the mini event ended.
+[[Category:Event]]
+[[Category:Mob]]
+[[Category:Mobs]]
+[[Category:Event Mob]]

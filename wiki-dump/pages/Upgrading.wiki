@@ -1,0 +1,108 @@
+== Overview ==
+[[File:17548bb7a0be5a08e635ac05818f33bf.png|thumb|right|The upgrade interface|420px]]
+'''Upgrading '''is an important mechanic within Swordburst 2, as it allows the player to upgrade any weapon or armor, boosting the original stat up to an additional 40% for Commons and Uncommons, 60% for Rares, 100% for Legendaries and Tributes, and 150% for Bursts.
+
+The stats of rare and legendary armors do not increase correctly, being boosted up +40% like commons and uncommons rather than the intended 60%, 100% and 150%, unlike weapons of the same rarity.
+
+To upgrade an item, the player must use [[The Forge]] found at [[Arcadia]] and [[Helmfirth]]. To attempt an upgrade, the player must have the [[Upgrade Crystal]] that matches the item's rarity (i.e. Common items use Common Crystals, Uncommon items use Uncommon Crystals, etc.).
+
+For information on obtaining upgrade crystals, see [[Dismantling]] or the [[Crystal Forge]].
+
+== Mechanics ==
+[[File:upgradingdamageinfo.png|thumb|right|Math information of the upgrade damage|320px]]
+A weapon or armor will start out at +0 (Clean) when obtained by farming or purchasing and can be increased by upgrading it. The max stat is +10 for Un/Common, +15 for Rare, +20 for Legendary and tribute, and +25 for Burst.
+
+'''Upgrading''' items increase its damage output (weapons) or defense (armor) by a certain percentage, e.g. (+0 to +1),(4% for below Legendary, 5% for Legendary and Tribute, and 6% for Burst) of the base stat.
+
+This formula will help you calculate the stat of an item at a specific upgrade level (which is always rounded down).
+* For below Legendary weapons (4%):
+** <code>base_stat + (base_stat * 4/100 * upgrade_level)</code>
+* For Legendary and Tribute weapons (5%):
+** <code>base_stat + (base_stat * 5/100 * upgrade_level)</code>
+* For Burst weapons (6%):
+** <code>base_stat + (base_stat * 6/100 * upgrade_level)</code>
+
+
+* For below Rare armors (4%):
+** <code>base_stat + (base_stat * 4/100 * upgrade_level)</code>
+* For Rare armors (2.6667%):
+** <code>base_stat + (base_stat * 2.6667/100 * upgrade_level)</code>
+* For Legendary and Tribute armors (2%):
+** <code>base_stat + (base_stat * 2/100 * upgrade_level)</code>
+* For Burst armors (1.6%):
+** <code>base_stat + (base_stat * 1.6/100 * upgrade_level)</code>
+
+== Downgrading ==
+An item may fail to upgrade, especially at higher levels. The item will instead <b>downgrade</b>, losing an upgrade level (e.g. +10 → +9). You can use an [[Upgrade Protection Scroll]] to prevent downgrades (the Upgrade Protection Scroll will be used even if the upgrade is successful).
+
+The first upgrade of an item will never fail. (100%)
+
+== Success Rates ==
+The following table shows the success rates of upgrading for each level.
+
+<!-- Are these numbers accurate? -->
+{| class="article-table"
+! Upgrade Level !! (Un)Common !! Rare !! Legendary/Tribute !! Burst
+|-
+| +0 → +1 || 100% || 100% || 100% || 100%
+|-
+| +1 → +2 || 96% || 97.3% || 98% || 98.4%
+|-
+| +2 → +3 || 92% || 94.6% || 96% || 96.8%
+|- 
+| +3 → +4 || 88% || 92% || 94% || 95.2%
+|-
+| +4 → +5 || 84% || 89.3% || 92% || 93.6%
+|-
+| +5 → +6 || 80% || 86.6% ||90% || 92%
+|-
+| +6 → +7 || 76% || 84% || 88% || 90.4%
+|-
+| +7 → +8 || 72% || 81.3% || 86% || 88.8%
+|-
+| +8 → +9 || 68% || 78.6% || 84% || 87.2%
+|-
+| +9 → +10 || 64% || 76% || 82% || 85.6%
+|-
+| +10 → +11 || N/A || 73.3% || 80% || 84%
+|-
+| +11 → +12 || N/A || 70.6% || 78% || 82.4%
+|-  
+| +12 → +13 || N/A || 68% || 76% || 80.8%
+|-
+| +13 → +14 || N/A || 65.3% || 74% || 79.2%
+|-
+| +14 → +15 || N/A || 62.6% || 72% || 77.6%
+|-
+| +15 → +16 || N/A || N/A || 70% || 76%
+|-
+| +16 → +17 || N/A || N/A || 68% || 74.4%
+|-
+| +17 → +18 || N/A || N/A || 66% || 72.8%
+|-
+| +18 → +19 || N/A || N/A || 64% || 71.2%
+|-
+| +19 → +20 || N/A || N/A || 62% || 69.6%
+|-
+| +20 → +21 || N/A || N/A || N/A || 68%
+|-
+| +21 → +22 || N/A || N/A || N/A || 66.4%
+|-
+| +22 → +23 || N/A || N/A || N/A || 64.8%
+|-
+| +23 → +24 || N/A || N/A || N/A || 63.1%
+|-
+| +24 → +25 || N/A || N/A || N/A || 62%
+|}
+
+== Trivia ==
+* Originally, the success rates would range from 100% to 10%.
+* As of November 4th, 2017, it became from 80% to 20%, making the success rate higher for high-level upgrades while decreasing the chance for low-level upgrades.
+* As of November 5th, 2017, it was once again changed, this time to 100% to 20%, removing the decreased chance for lower level upgrades.
+* As of November 12th, 2017, the max damage/defense increase was buffed for Rare (40%-->60%) and Legendary items (40%-->100%), making it a 4% increase each level for Common/Uncommon/Rare and 5% for Legendary.
+** Although this buff was shown visually for Rare and Legendary armors during '''upgrading''', their defenses did not surpass +40% due to coding issues. This meant armors such as [[Chaos Platemail]] that were intended to have double their defense at +20 (15,072 defense, in this case) only had x1.4 (10,550). This was made visible at a later date, though they were always lower than intended.
+*When upgrading with an [[Upgrade Protection Scroll]] and failing, the game will tell you '''"Well... Not A Failure"''' in yellow text due to the level staying the exact same.
+**This also happens when upgrading with multiple crystals at a time if the end level is the same as the starting level  ''(meaning you got the same amount of upgrades and downgrades)''.
+[[Category:Information]]
+[[Category:Arcadia]]
+[[Category:Helmfirth]]

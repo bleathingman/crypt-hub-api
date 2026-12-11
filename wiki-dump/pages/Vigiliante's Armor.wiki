@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Vigiliante's Armor.png | Icon
+Vigilante-Front.png | In-Game (Front)
+Vigilante-back.png | In-Game (Back)
+Vigiliante's Armor Ingame.png | Old
+Vigiliante's Armor sbo.png | SBO
+</gallery>
+|type = Armor
+|obtain = [[Advanced Shop]]
+|level = 36
+|rarity = Common
+|def = Clean: 1,470
+Max: 2,058
+|cost=[[File:ShopVelIcon.png|20px]] 13,500
+|description=A very sturdy chainmail worn with a belt around the waist and black leather boots, forged for the more experienced adventurers.}}
+
+== Overview ==
+'''Vigiliante's Armor''' is a <span style="color:#AEAEAE">Common</span> level 36 [[armor]], purchasable for 13,500 Vel at the [[Advanced Shop]] in [[Arcadia]]. At base, it has 1,235 defense. When [[Upgrading|upgraded]] to +10, it provides the player 2,058 defense.
+<br style="clear:both;" />
+
+== Trivia ==
+* This armor's original texture was potentially a reference to the character Lubbock from the anime "Akame ga Kill!!, likely due to its name and the fact that the texture is that character's outfit.
+* One of the re-created items from SBO, it was called '''Vigiliante's Armor'''.
+
+[[Category:Shop Item]]
+[[Category:Armor]]
+[[Category:Level 36]]
+[[Category:Common]]
+[[Category:Advanced Shop]]
+[[Category:Items]]

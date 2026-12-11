@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|type=Longsword
+|image=<gallery>
+Rabbit Trace.webp | Icon
+Rabbit Trace ING.png | In-game
+Rabbit Trace Effect.gif | Effect
+</gallery>
+|level=340
+|abilities=* +24% Health Regeneration
+* +24% Stamina Regeneration
+|rarity=Legendary
+|obtain=[[Killer Bunny]]
+|description=
+|name=Rabbit Trace
+|dmg=Clean: 19,000
+Max: 38,000
+|crit=18%}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:Magenta">Legendary</span> level 340 Longsword, dropped by [[Killer Bunny]] in [[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]. It has a 18% critical chance and deals 19,000 damage. When [[Upgrading|upgraded]] to +20, it deals 38,000 damage. In addition, it grants the user a +24% health regeneration buff and a +24% stamina regeneration buff.
+
+
+The drop rate for this item is 0.25% (1/400).
+
+[[Category:Level 340]]
+[[Category:Mini-Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Longsword]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]
+[[Category:Weapons]]

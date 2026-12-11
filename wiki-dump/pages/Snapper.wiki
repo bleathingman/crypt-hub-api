@@ -1,0 +1,22 @@
+{{Mob infobox
+|found = [[Entoloma Gloomlands]]
+|hp = 24,000
+|dmg = 525
+|respawn time = 30s 
+|exp = 203
+|drops = [[Zircon Buster]] [[File:Zircon Buster.png|20x20px]]
+|vel = 100 - 300
+|image = SNAPPERpng.png
+|description = A deformed turtle, controlled by an unknown disease.|type=Mob}}
+
+== Overview ==
+The '''Snapper '''is a mob located in the [[Entoloma Gloomlands]] dungeon. It has a 2% chance of dropping the [[Zircon Buster]].
+
+== Strategy ==
+* In the rooms where it is located, it is possible to hit it without getting damaged. To do this you must either stay on the mushrooms and find a spot where your sword can hit the '''Snapper'''<nowiki/>'s hitbox or stay on top of the tower-like structures and find a safe spot. This also works with the [[Blightmouth]] due to it also having a tall and big hitbox.
+[[Category:Mobs]]
+[[Category:Entoloma Gloomlands]]
+[[Category:F7]]
+[[Category:Dungeon]]
+[[Category:Reptile]]
+[[Category:Mob]]

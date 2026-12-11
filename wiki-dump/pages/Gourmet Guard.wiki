@@ -1,0 +1,29 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.5|type=item}}
+{{Item infobox|name=Gourmet Guard|image=<gallery>
+Gourmet Guard.png | Icon
+Gourmet Guard in game Front.png | In-game (Front)
+Gourmet Guard in game Back.png | In-game (Back)
+</gallery>|type=Armor|rarity=Rare|level=315|def=Clean: 271,612
+Max: 380,256|abilities=* +12% Health Regeneration
+* +13% Stamina Regeneration|obtain=[[Rapapouillie]]|description=TBA}}
+==Overview==
+'''Gourmet Guard''' is a level 315 <span style="color:#117CAE">Rare</span> armor, dropped by [[Rapapouillie]] in [[Glutton's Lair]]. At base, it has a defense of 271,612. When [[Upgrading|upgraded]] to +15, it provides the player 380,256 defense. In addition, it grants the user a 12% health regeneration buff and a 13% stamina regeneration.
+
+
+The drop rate for this item is 2%.
+
+==Trivia==
+* This item was added to the game on 23/7/2025.
+
+
+[[Category:Rare]]
+[[Category:Armor]]
+[[Category:Level 315]]
+[[Category:Glutton's Lair]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]

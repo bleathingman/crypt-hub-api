@@ -1,0 +1,29 @@
+{{Contributor item}}
+{{Item infobox
+|image = <gallery>
+Plasma Cape.png | Icon
+Plasma Cape in-game.png | In-game
+</gallery>
+|type = Accessory
+|level= 1
+|rarity = Tribute
+|abilities = 
+* 5% Health Regeneration
+* 5% Stamina Regeneration
+|obtain = Unobtainable
+|description =}}
+
+==Overview==
+<b>{{FULLPAGENAME}}</b> is a level 1 <span style="color:#AB8C42">Tribute</span> accessory. This accessory can not be dropped as it is a Contributor Cape made for BGMMasterYTReal. It grants the user a +5% health and stamina regeneration buff.
+
+This item is not obtained through normal means.
+
+==Trivia==
+
+[[Category:Accessory]]
+[[Category:Contributor]]
+[[Category:Regeneration]]
+[[Category:Tributes]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Level 1]]

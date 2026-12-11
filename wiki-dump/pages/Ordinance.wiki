@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Ordinance.png | Icon
+Ordinance Ingame.png | In-game
+</gallery>|type=Rapier|rarity=Burst|level=350|dmg=Clean: 20,245
+Max: 50,612|crit=24%|abilities=*+35% Health Regeneration
+*+35% Stamina Regeneration|obtain=[[Crystal Forge]]|cost = Untradable}}
+==Overview==
+'''Ordinance''' is a level 350 <span style="color:#340001">Burst</span> rapier, crafted in the [[Crystal Forge]]. It has an 24% critical chance and does 20,245 damage. When [[Upgrading|upgraded]] to +25, it does 50,612 damage. In addition, it grants the user a 35% Health Regeneration buff and 35% Stamina Regeneration buff.
+
+To craft, it requires 12 Million [[Vel]] as well as the following non-upgraded items: 
+*Three [[Upgrade Crystal|Burst Upgrade Crystals]]. {{ItemIcon|Burst Upgrade Crystal}}
+*One [[Undying Flame Essence]]. {{ItemIcon|Undying Flame Essence}}
+*One [[Ravoris]]. {{ItemIcon|Ravoris}}
+*One [[Perception]]. {{ItemIcon|Perception}}
+*One [[Laevateinn]]. {{ItemIcon|Laevateinn}}
+
+== Trivia ==
+
+* '''Ordinance''' is the fourth longest rapier in the game, beaten by the [[Bat Wing]].
+* Interestingly, [[Omen]], [[Opposer]], [[Onslaught]], '''Ordinance''' and [[Odyssey]] all share a similar symbol on their design.
+
+[[Category:Rapier]]
+[[Category:Burst]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Crystal Forge]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Level 350]]
+[[Category:Untradable]]
+[[Category:Items]]

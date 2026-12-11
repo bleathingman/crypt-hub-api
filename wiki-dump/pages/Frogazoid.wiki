@@ -1,0 +1,39 @@
+{{Mob infobox
+|image = Screen Shot 2017-12-10 at 4.00.20 PM.png
+|found = [[Entoloma Gloomlands]]
+|hp = 90,000
+|dmg = 550
+|respawn time = 45s
+|exp = 900
+|drops = * [[Ancient Lapis Eclipse]] [[File:Ancient Lapis Eclipse.png|20x20px]]
+* [[Andalusite Blade]] [[File:Andalusite Blade.png|20x20px]]
+* [[Wisp Spear]] [[File:Wisp Spear.png|20x20px]]
+* [[Vengeance Scaled Wraps]] [[File:Vengeance Scaled Wraps.png|20x20px]]
+* [[Balanced Regen Necklace]] [[File:Balanced Regen Necklace.png|20x20px]]
+* [[Voided Embrace Shield]] [[File:Voided Embrace Shield.png|20x20px]]
+|vel = 750 - 1125
+|description = A heavily mutated lizard, residing upon a small piece of land with some water around it.
+|type=Mini-boss}}
+
+== Overview ==
+The '''Frogazoid''' is the mini-boss of the [[Entoloma Gloomlands]]. It has a 3% chance to drop the [[Wisp Spear]], [[Andalusite Blade]], [[Vengeance Scaled Wraps]], [[Balanced Regen Necklace]], a 1% chance to drop [[Ancient Lapis Eclipse]], and a 0.25% chance to drop [[Voided Embrace Shield]].
+
+This mini-boss has 90,000 health split up into three health bars.
+
+To get to Frogazoid from spawn you must continue to walk forward until you eventually reach a cliff. From there and to the left you will see a platform surrounded by water where Frogazoid should spawn. 
+
+[https://www.youtube.com/watch?v=uV4UlcPPM44&t=2227s Frogazoid Location] 
+
+== Trivia ==
+* Attacking the '''Frogazoid'''<nowiki/>'s tail lets you loop this creature easier, just like [[Wattlechin Crocodile|Wattlechin Crocodiles]].
+* This is the first miniboss to have 3 health bars.
+* After the '''Floor 7''' revamp, this miniboss is located to the left of the map, across the raised portion of terrain. It is surrounded by red water.
+* '''Frogazoid''' is a portmanteau of a Frog and either a Creepazoid or Freakazoid because the appearance looks disgusting in a amphibious way.
+* Despite being a miniboss, it has less HP and deals less damage than the [[Dungeon Crusador]], a regular mob from the next floor.
+** Despite this, the '''Frogazoid''' grants more XP on defeat.
+*This miniboss received a damage cap limited to 5400 damage per hit during '''Version 178'''.
+[[Category:F7]]
+[[Category:Mini-Boss]]
+[[Category:Mobs]]
+[[Category:Entoloma Gloomlands]]
+[[Category:Reptile]]

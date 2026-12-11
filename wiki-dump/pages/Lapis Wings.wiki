@@ -1,0 +1,19 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox|name = Lapis Wings|image = <gallery>
+Lapis Wings.png | Icon
+lapFront.png | In-game (Front)
+lapBack.png | In-game (Back)
+</gallery>|type = Accessory (Wings)|rarity = Rare|obtain =[[Burst Store]]|cost =499 [[File:RobuxIcon.png|15px]]
+|level = 1|abilities=+21% Stamina Regeneration}}
+== Overview ==
+'''Lapis Wings''' are a <span style="color:#117CAE">Rare</span> level 1 accessory, was purchasable for 499R$ in the [[Burst Store]]. It grants a +21% stamina regeneration buff.
+== Trivia ==
+*[[Crimson Wings]] are a retextured version of this accessory, serving as a red counterpart.
+**These are both the largest and most expensive accessories in the game.
+[[Category:Burst Store]]
+[[Category:Accessory]]
+[[Category:Rare]]
+[[Category:Robux]]
+[[Category:Level 1]]
+[[Category:Items]]

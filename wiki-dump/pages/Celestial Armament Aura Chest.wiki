@@ -1,0 +1,60 @@
+[[File:Celestial Armament Aura Chest.png|center|thumb]]
+
+{| class="fandom-table" style="text-align:center;"
+!Aura
+!Image
+!In-game Effect
+|-
+{{Aura Gallery
+| title = Oblivion's Edge Aura
+| icon = Oblivion's Edge Aura.png
+| image1 = Oblivion's Edge Aura ING.png
+| image2 = Oblivion's Edge Aura GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Phantom Nebula Aura
+| icon = Phantom Nebula Aura.png
+| image1 = Phantomnebula.png
+| image2 = Phantomnebula.gif
+}}
+|-
+{{Aura Gallery
+| title = Bloodstar Requiem Aura
+| icon = Bloodstar Requiem Aura.png
+| image1 = Bloodstar Requiem Aura ING.png
+| image2 = Bloodstar Requiem Aura GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Dawnbreaker Aura
+| icon = Dawnbreaker Aura.png
+| image1 = Dawnbreaker Aura ING.png
+| image2 = Dawnbreaker Aura GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Frostbound Eternity Aura
+| icon = Frostbound Eternity Aura.png
+| image1 = Frostbound Eternity Aura ING.png
+| image2 = Frostbound Eternity Aura GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Celestial Judgement Aura
+| icon = Celestial Judgement Aura.png
+| image1 = Celestial Judgement Aura ING.png
+| image2 = Celestial Judgement Aura GIF.gif
+}}
+|}
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

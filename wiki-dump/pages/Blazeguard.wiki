@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Blazeguard.png | Icon
+Blazeguardingame.png | In-game
+</gallery>
+|type = Rapier
+|obtain = [[Horned Sailfin Iguana]]
+|level = 62
+|rarity = Uncommon
+|crit = 11%
+|dmg = Clean: 617
+Max: 863
+}}
+
+==Overview==
+'''Blazeguard''' is a level 62 <span style="color:#2BAA44">Uncommon</span> rapier, dropped by [[Horned Sailfin Iguana|Horned Sailfin Iguanas]] in [[Entoloma Gloomlands]]. It has a 11% critical chance and deals 617 damage. When [[Upgrading|upgraded]] to +10, it does 863 damage.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+*'''Blazeguard''' resembles [[Frenzy]], [[Piercing Light]], and [[Salvaje]] with a similarly shaped model.
+**Additionally, the shape of its blade is extremely similar to [[Conqueror]]'s.
+*The color design of this sword is similar to [[Dawnbreaker]].
+
+[[Category:Rapier]]
+[[Category:F7]]
+[[Category:Uncommon]]
+[[Category:Drop Item]]
+[[Category:Entoloma  Gloomlands]]
+[[Category:Level 62]]
+[[Category:Weapons]]
+[[Category:Items]]

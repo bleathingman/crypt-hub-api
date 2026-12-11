@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name={{PAGENAME}}
+|image=
+<gallery>
+Tombo.png | Icon
+Tombo in-game.jpg | In-game
+</gallery>
+|type=Accessory (Shield)
+|rarity=Legendary
+|level=200
+|def=5750
+|abilities =
+* -7% Health Regeneration
+* 15% Stamina Regeneration
+|obtain=[[Count Dracula, Vlad Tepes]]
+}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 200 accessory, dropped by [[Count Dracula, Vlad Tepes]] in [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow]]. It has 5,750 defense and grants a -7% health and 15% stamina regeneration buff.
+
+The drop rate for this item is 0.25%.
+
+== Trivia ==
+*When the [[Frosty Fields|Christmas 2023 Event]] was launched this shield was completely neutered, making its defense drop down to a measly 5,750 and thus making this shield practically useless.
+**Its defense is lower than even [[Boomshock Shield]] and [[Easterian Shield]] which is of the same level.
+
+[[Category:Legendary]]
+[[Category:Accessory]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Shields]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:Spooky Hollow]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Level 200]]
+[[Category:Shield]]
+[[Category:Items]]
+[[Category:Accessories]]

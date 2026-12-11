@@ -1,0 +1,32 @@
+{{Mob infobox
+|found =
+*[[Hidden Wilds]]
+*[[Catacombs]]
+*[[Rotted Guardhouse]]
+|hp = 9,250
+|dmg = 290
+|type = Mob
+|respawn time = 30s
+|exp = 280
+|vel = 100 - 125
+|drops =
+[[Florance]] [[File:Florance.png|20x20px]]
+|image = dungeond.png
+|description = Tall and slim. Has bad back posture and a distinct green particle effect in its head.
+}}
+
+== Overview  ==
+The '''Dungeon Dweller''' is a mob found in the [[Hidden Wilds]]. It has 9,250 HP and spawns every 25 seconds.
+
+When defeated, the player will obtain 280 [[Experience]] and 100 - 125 [[Vel]]. It has a 2% chance of dropping [[Florance]].
+
+== Trivia ==
+* The Dungeon Dweller appears to be a modified [[Birchman]].
+* This is the first mob that has particle effects.
+[[Category:Mobs]]
+[[Category:F4]]
+[[Category:Hidden Wilds]]
+[[Category:Dungeon]]
+[[Category:Catacombs]]
+[[Category:Rotted Guardhouse]]
+[[Category:Mob]]

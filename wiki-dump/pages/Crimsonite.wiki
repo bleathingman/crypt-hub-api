@@ -1,0 +1,28 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name=Crimsonite
+|image=Crimsonite.png
+|type=Mob
+|found=*<s>[[Virhst Woodlands]]</s>
+*<s>[[Ruined Maze]]</s>
+|respawn time=30s
+|hp=250
+|exp=10
+|dmg=30
+|vel = 1-12
+|description=A flaming variant of the draconite.}}
+
+== Overview ==
+'''Crimsonite''' was a mob found in the [[Virhst Woodlands]]. It spawned every 30 seconds.
+<br style="clear:both;" />
+
+== Trivia ==
+
+* This mob was created for the second revamp of the '''Virhst Woodlands''' along with the [[Canyon Knight]] and [[Earthen Crab]].  Oddly, it was randomly removed along '''Canyon Knight.'''
+* This mob was a flaming variant of the [[Draconite]].
+[[Category:Mobs]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Dungeon]]
+[[Category:Ruined Maze]]
+[[Category:Mob]]

@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Autumn Fright.png | Icon
+Autumn Fright ingame.png | In-Game
+</gallery>
+| type = Greatsword
+| level = 225
+| rarity = Legendary
+| crit = 18%
+| dmg = Clean: 4,569
+Max: 9,138
+| obtain = *<s>[[Pumpkin Reaper]]</s>
+*<s>[[The Cucurbita]]</s>
+| abilities =
++17% Health Regeneration
+| description =}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 225 greatsword that was dropped by [[The Cucurbita]] in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. It has an 18% critical chance and does 4,569 damage. When [[Upgrading|upgraded]] to +20, it does 9,138 damage. In addition, it grants the user a +17% health regeneration buff.
+
+The drop rate for this item was 0.25%
+
+== Trivia ==
+
+* Until the addition of '''the Cucurbita''' and removal of [[Pumpkin Reaper|Pumpkin Reapers]], this was the second <span style="color:#970DAA">Legendary</span> weapon to be obtained from a regular mob, the first being [[Rupture]], dropped by [[Grim the Overseer|Undead Servants]].
+* This used to grant the highest health regeneration of any weapon in the game.
+**It has since been surpassed by other weapons added shortly after it, such as [[Meteor Depths]] and dual-[[Void Collider|Void Colliders]] or [[Bloodtome|Bloodtomes]].  
+[[Category:Legendary]]
+[[Category:2HSword]]
+[[Category:Greatsword]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Spooky Hollow]]
+[[Category:Health]]
+[[Category:Boss Drop]]
+[[Category:Level 225]]

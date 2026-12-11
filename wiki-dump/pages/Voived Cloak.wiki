@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Item_infobox
+|name = Voived Cloak
+|image = 
+<gallery>
+F12_Armor2.png | Icon
+Voived Cloak Front.png | In-game (Front)
+Voived Cloak Back.png | In-game (Back)
+</gallery>
+|type = Armor
+|rarity = Uncommon
+|level = 220
+|def = Clean: 67,992
+Max: 95,188
+|abilities = * +6% Health Regeneration
+* +5% Stamina Regeneration
+|obtain = [[Newborn Abomination]]}}
+==Overview==
+'''Voived Cloak''' is an <span style="color:#2BAA44">Uncommon</span> level 220 armor, dropped by [[Newborn Abomination|Newborn Abomination]] in [[Sector-235]]. At base, it has a defense of 67,992. When [[Upgrading|upgraded]] to +10, it provides the player 95,188 defense. In addition, it grants the user +6% health and +5% stamina regeneration.
+
+This is used in crafting [[Phasmatic Cybersuit]]. [[File:Phasmatic Cybersuit.png|25x25px]]
+
+The drop rate for this item is 2%.
+==Trivia==
+[[Category:Uncommon]]
+[[Category:Armor]]
+[[Category:Level 220]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]

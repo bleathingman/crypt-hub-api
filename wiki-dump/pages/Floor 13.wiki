@@ -1,0 +1,86 @@
+<div style="background-color: #524936; border: 1px solid #524936; padding: 10px; margin: 10px 0;">
+<i> Floor 13 has been confirmed. <span style="color: yellow;">'''This page is a placeholder for future contents </span></i>
+</div>
+{{Location infobox
+|image = <gallery>
+Floor 13 sneak peek 1.png | Early Sneak 1
+Floor 13 sneak peek 2.png | Early Sneak 2
+</gallery>
+|floor = 13
+|theme = F13
+|level = 450-1,000
+|type = Inhabited
+|inhabitants = 
+*???
+*???
+*???
+*???
+*???
+*[[File:MinibossIcon.png|20px]] ???
+*[[File:BossIcon.png|20px]] ???
+|description= |name=Floor 13}}
+
+==Overview==
+'''{{PAGENAME}}''' is an upcoming floor in Swordburst 2. This floor might be released in 202? and could be the last floor of the game.
+
+This floor was confirmed days after the release of [[Sector-235|Floor 12]] after it was believed that this would be the last floor of the game.
+
+This floor is confirmed by the developers that part of it's theme will be heaven themed.<br>
+On May 20th, 2026, the first two images of this area were shown (2 years and 9 months since it was announced).
+
+It is likely that players will gain access to this floor by defeating [[Atheon]] in [[Atheon's Realm]] or [[Suspended Unborn]] as the main boss of [[Sector-235|Floor 12]].
+
+==Drops==
+<div style="border: 1px solid #a65e1f; padding: 2px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 5px; clear: both;">
+<b><center>Tributes Drops of this floor.</center></b>
+</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="90" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="7" bordercolor="#a65e1f" bordersize="1" ;="" clear:="" both;"="">
+"???".png|<center><b><big>[To Be Added]</big></b></center>|link=https://swordburst2.fandom.com/wiki/User:PhaseRoom
+</gallery>
+|}
+==Mobs==
+{| class="article-table sortable" style="width:100%; text-align:center;"
+! style="text-align:center;" |Enemy
+! style="text-align:center;" |Respawn Time
+! style="text-align:center;" |Health
+! style="text-align:center;" |Exp
+! style="text-align:center;" |Damage
+! class="unsortable" style="text-align:center;" |Vel
+! class="unsortable" style="text-align:center;" |Drops
+|-
+|???
+|???
+|???
+|???
+|???
+|???
+|???
+|}
+
+==Trivia==
+*The eerie theme of this floor seems to revolve around the notion of 13 being an ominous number.
+*Originally, this map was going to have a dark, science fantasy theme with forested plains, floating islands, scattered towns and caves, but this was scrapped (see "Old Map Gallery" photos below).
+
+==Old Map Gallery==
+{| class="mw-collapsible mw-collapsed article-table"; border="1"; style= text-align: center; color: #ffebee; font-size: 14px; "
+|[[File:Floor 13 Canceled Map 1.png|center|thumb|235x235px]]
+|[[File:Floor 13 Canceled Map 2.png|center|thumb|235x235px]]
+|[[File:Floor 13 Canceled Map 3.png|center|thumb|235x235px]]
+|-
+|[[File:Floor 13 Canceled Map 4.png|center|thumb|235x235px]]
+|[[File:Floor 13 Canceled Map 5.png|center|thumb|235x235px]]
+|[[File:Floor 13 Canceled Map 6.png|center|thumb|235x235px]]
+|-
+|[[File:Floor 13 Canceled Map 7.png|center|thumb|235x235px]]
+|[[File:Floor 13 Canceled Map 8.png|center|thumb|235x235px]]
+|[[File:Floor 13 Canceled Map 9.png|center|thumb|235x235px]]
+|-
+|[[File:Floor 13 Canceled Map 10.png|center|thumb|235x235px]]
+|}
+
+[[Category:Locations]]
+[[Category:Floors]]
+[[Category:F13]]
+[[Category:Information]]

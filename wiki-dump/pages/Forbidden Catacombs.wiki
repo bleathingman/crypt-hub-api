@@ -1,0 +1,82 @@
+{{Unavailable|type=location}}
+{{Location infobox
+|image = 
+<gallery>
+Forbidden Catacombs 2024.png |2024
+Forbidden Catacombs.png |2023
+</gallery>
+|floor = [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow]]
+|level = 21-350
+|type = Inhabited
+|theme = HalloweenEvents
+|inhabitants = 
+*[[Dark Spirit]]
+*[[Abyssal Spider]]
+*[[File:MinibossIcon.png|20px]] <s>[[Rat]]</s> <small>(Scrapped)</small>}}
+==Overview==
+The '''{{PAGENAME}}''' is an area in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. This area is inhabited by [[Dark Spirit]]s and [[Abyssal Spider]]s.
+
+'''Forbidden Catacombs''' is a cave similar to [[Wendigo's Refuge]] but less spacious, with tunnels leading to the area where a discarded mini-boss was located.
+==Trivia==
+*This area was meant to feature the mini-boss Rat, but due to a lack of time—whether for animations or drops—it was discarded and eventually included in the Christmas event later that year.
+
+==Drops==
+===2024===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #6d0600" | Enemy
+! style="text-align:center; background-color: #6d0600" | Respawn Time
+! style="text-align:center; background-color: #6d0600" | Health
+! style="text-align:center; background-color: #6d0600" | Exp
+! style="text-align:center; background-color: #6d0600" | Damage
+! class="unsortable" style="text-align:center; background-color: #6d0600" | Vel
+! class="unsortable" style="text-align:center; background-color: #6d0600" | Drops
+|-
+|[[Dark Spirit]]
+|30s
+|25 Hits
+|1,444 (0.003%)
+|2%
+|25-50
+|{{ItemIcon|Lunar Eclipse}} {{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Cursed Bone}}
+|-
+|[[Abyssal Spider]]
+|30s
+|20 Hits
+|1,444 (0.003%)
+|2%
+|25-50
+|{{ItemIcon|Doomsday Clock}} {{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Cursed Bone}}
+|}
+
+===2023===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #a72c10" | Enemy
+! style="text-align:center; background-color: #a72c10" | Respawn Time
+! style="text-align:center; background-color: #a72c10" | Health
+! style="text-align:center; background-color: #a72c10" | Exp
+! style="text-align:center; background-color: #a72c10" | Damage
+! class="unsortable" style="text-align:center; background-color: #a72c10" | Vel
+! class="unsortable" style="text-align:center; background-color: #a72c10" | Drops
+|-
+|[[Abyssal Spider]]
+|30s
+|20 Hits
+|40
+|3%
+|25-50
+|{{ItemIcon|Doomsday Clock}}
+|-
+|[[Dark Spirit]]
+|30s
+|25 Hits
+|40
+|2%
+|25-50
+|{{ItemIcon|Lunar Eclipse}}
+|}
+
+[[Category:Event]]
+[[Category:Locations]]
+[[Category:Spooky Hollow]]
+[[Category:Level 21]]
+[[Category:Level 350]]

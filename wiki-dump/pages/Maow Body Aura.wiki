@@ -1,0 +1,18 @@
+{{ItemID}}
+{{Item_infobox|name=Maow Body Aura|image=<gallery>
+Maow Body Aura.png | Icon
+MaowBodyAura.gif | In-Game
+MaowBodyAuraBack.gif | In-Game-Back
+MaowPrints.gif | Cat-Paw-Print-Trail
+</gallery>|type=Body Aura|rarity=Legendary|level=0|abilities=+20% Health Regeneration
++20% Stamina Regeneration
++5% Speed Boost
++5% Jump Boost|cost=2,000 [[File:RobuxIcon.png|22px]]|obtain=[[Obtainable Auras (Burst Store)#Bundles_|Burst Store bundles]] ([[Bundles#The Maow Bundle|The Maow Bundle]])|description=Cat ears, paw particles, and a black tail}}
+
+== Overview ==
+'''Maow Body Aura''' is a {{Legendary}} body aura on [[Obtainable Auras (Burst Store)#Bundles_|Obtainable Auras (Burst Store) — Bundles]]. It grants +5% speed and jump boost and +20% health and stamina regeneration. It is only available from [[Bundles#The Maow Bundle|The Maow Bundle]].
+
+'''Maow Body Aura''' aura gives the wearer cat ears and a cat tail. It also leaves cat paw prints while walking.
+
+[[Category:Aura]]
+[[Category:Burst Store]]

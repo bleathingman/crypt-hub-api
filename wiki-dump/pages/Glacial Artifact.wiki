@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name= {{PAGENAME}}
+|rarity = Legendary
+|level = 65
+|dmg = 1,364
+|abilities = *-5% Stamina Regeneration
+*56% Health Regeneration
+|image=<gallery>
+Glacial Artifact.png | Icon
+Glacial Artifact In-Game.png | In-Game
+</gallery>
+|type=Limited Greatsword
+|crit=18%
+|obtain=[[Rat]]
+|description=
+|cost=None
+}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 65 Greatsword that is dropped by [[Rat]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has an 18% critical chance and does 1,364 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a -5% stamina regeneration and +56% health regeneration buff.
+
+The drop rate for this item was 0.4%.
+
+== Trivia ==
+*This weapon was created by [https://www.roblox.com/users/33903799/profile D0nutcrazy].
+*This weapon is one of few that has Built In particle effects.
+*This weapon's design may bare some similarities to [https://bleach.fandom.com/wiki/Ichigo_Kurosaki Ichigo]'s True "Tensa Zangetsu" from [https://bleach.fandom.com/wiki/Bleach_Wiki BLEACH]
+
+[[Category:Greatsword]]
+[[Category:Legendary]]
+[[Category:Level 65]]
+[[Category:Drop Item]]
+[[Category:Event Item]]
+[[Category:Weapons]]
+[[Category:Event]]
+[[Category:Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:2HSword]]
+[[Category:Mini-Boss Drop]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Items]]

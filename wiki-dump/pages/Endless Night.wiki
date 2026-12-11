@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item_infobox|name={{PAGENAME}}
+|image=<gallery>
+Endless Night.png | Icon
+Endless Night In-game.png | In-game
+Endless Night Effect.gif | Effect
+</gallery>
+|type=Umbra (Greatsword)
+|rarity=Tribute
+|level=450
+|dmg=Clean: 39,800 
+Max: 78,600
+|crit=48%
+|abilities=+52% Stamina Regeneration 
++34% Health Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 700,000,000
+|obtain=[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a {{Tribute}} level 450 Greatsword, purchasable for 700,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 48% critical chance and deals 39,000 damage. When [[Upgrading|upgraded]] to +20, it does 78,600 damage. In addition, it grants the user a +34% health regeneration buff and a +52% stamina regeneration buff.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Greatsword]]
+[[Category:Level 440]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

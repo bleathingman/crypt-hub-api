@@ -1,0 +1,178 @@
+{{unavailable|type=location|desc=The [[Loneageedon]] is over.}}
+{{Location infobox
+|image = <gallery>
+Cake.png 
+</gallery>
+|theme = F3L
+|floor = 3 (Special Modification)
+|level = 24 - 50+
+|type = Inhabited
+|inhabitants = 
+*[[Chests|Wood Chest]]
+*[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+* [[Candle Boi]]
+* [[Snowgre]]
+* [[Angry Snowman]]
+* [[Icewhal]]
+* [[Ice Elemental]]
+* [[Snowhorse]]
+* [[Ice Walker]]
+* [[File:MinibossIcon.png|20px]] [[Alpha Icewhal]]
+* [[File:MinibossIcon.png|20px]] [[Qerach The Forgotten Golem]]
+* [[File:BossIcon.png|20px]] [[Ra'thae the Ice King]]
+|description = A frigid realm adorned with trees, snow, ice, lakes, various foes and LONES??}}
+== Overview ==
+The '''Loneageedon''' was a limited-time exclusive Swordburst 2 event map to celebrate lonewolfclasher's birthday in which a new mob [[Candle Boi]] was introduced for a limited time as well as the map being colored in pink alongside the mobs.
+
+This event was released on May 18th, 2025.
+This event ended on May 19th, 2025.
+== Trivia ==
+
+* When joining [[Avalanche Expanse]] during this event, your avatar would be morphed into lonewolfclasher's roblox avatar (See Picture Below)[[File:Loneavatar.png|thumb|center|215x215px]]
+* Walking up towards the cliff infront of spawn you would be able to see a giant avatar of lonewolfclasher waving to the player, next to him you are able to see his avatar's face on the sky  (See Gif Below)[[File:Lonewaving.gif|center|thumb|364x364px]]
+<div style="border: 1px solid #c57eda; padding: 2px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 5px; clear: both;">
+<b><center>Tribute dropped on this floor.</center></b>
+</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="90" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1" bordercolor="#c57eda" bordersize="1" ;="" clear:="" both;"="">
+Frozen Euphoria.png|<center><b><big>[[Frozen Euphoria]]</big></b></center>|link=Frozen Euphoria
+</gallery>
+|}
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c57eda" | Enemy
+! style="text-align:center; background-color: #c57eda" | Respawn Time
+! style="text-align:center; background-color: #c57eda" | Health
+! style="text-align:center; background-color: #c57eda" | Exp
+! style="text-align:center; background-color: #c57eda" | Damage
+! class="unsortable" style="text-align:center; background-color: #c57eda" | Vel
+! class="unsortable" style="text-align:center; background-color: #c57eda" | Drops
+|-
+|[[Candle Boi]]
+|32s
+|5,000
+|200
+|250
+|50 - 100
+| {{ItemIcon|Frozen Euphoria}}
+|-
+|[[Snowgre]]
+|30s
+|1,150
+|80
+|145
+|15 - 30
+| {{ItemIcon|Ethereal Edge}} {{ItemIcon|Rusty Longsword}}{{ItemIcon|Rusty Greatsword}}{{ItemIcon|Rusty Katana}}{{ItemIcon|Rusty Rapier}}{{ItemIcon|Rusty Spear}}
+|-
+|[[Angry Snowman]]
+|30s
+|1,950
+|100
+|185
+|15 - 30
+| {{ItemIcon|Silverlight}} {{ItemIcon|HypoThermic Blade}} {{ItemIcon|White Priest Robe}} {{ItemIcon|Festive Top Hat}}
+|-
+|[[Icewhal]]
+|30s
+|2,400
+|120
+|230
+|25 - 30 
+|{{ItemIcon|Chilling Edge}} {{ItemIcon|Crystal Espada}}
+|-
+|[[Snowhorse]]
+|30s
+|1,500
+|100
+|200 
+|25 - 30
+|{{ItemIcon|Hefty Coat}}
+|-
+|[[Ice Walker]]
+|30s
+|3,200
+|160
+|225 
+|40 - 60
+|{{ItemIcon|Rime}} {{ItemIcon|Frio}}
+|-
+|[[Ice Elemental]]
+|30s 
+|3,650
+|170
+|150
+|40 - 60
+|{{ItemIcon|Deep Freeze}}{{ItemIcon|Freezing Point}}{{ItemIcon|Endeavor}}
+|}
+
+===Chests===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c57eda" | Chests
+! style="text-align:center; background-color: #c57eda" | Respawn Time
+! style="text-align:center; background-color: #c57eda" | Health
+! style="text-align:center; background-color: #c57eda" | Exp
+! class="unsortable" style="text-align:center; background-color: #c57eda" | Vel
+! class="unsortable" style="text-align:center; background-color: #c57eda" | Drops
+|-
+|[[Chests|Wood Chest]]
+|45s
+|1
+|20
+|100 - 150
+| {{ItemIcon|Common Upgrade Crystal}}  {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+|1m 30s
+|1
+|35
+|200 - 375
+| {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c57eda" | Enemy
+! style="text-align:center; background-color: #c57eda" | Respawn Time
+! style="text-align:center; background-color: #c57eda" | Health
+! style="text-align:center; background-color: #c57eda" | Exp
+! style="text-align:center; background-color: #c57eda" | Damage
+! class="unsortable" style="text-align:center; background-color: #c57eda" | Vel
+! class="unsortable" style="text-align:center; background-color: #c57eda" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Alpha Icewhal]]</b>
+|45s
+|10,000
+|250
+|225 
+|225 - 300
+|{{ItemIcon|Star Duster}}{{ItemIcon|Cerberus}}{{ItemIcon|Defender Armor}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Qerach The Forgotten Golem]]</b>
+|45s
+| 20,000
+|300
+|250
+|225 - 375
+|{{ItemIcon|Frost Bite}}{{ItemIcon|Celeste}}{{ItemIcon|Sunshine Shield}}
+|-
+|[[File:BossIcon.png|20px]] <b>[[Ra'thae the Ice King]]</b>
+| 1m 30s
+| 33,000
+|500
+|275
+| 300 - 450
+|{{ItemIcon|Silver Stream}}{{ItemIcon|Lazarus}}{{ItemIcon|Sorrow's Silk Tunic}}
+|}
+
+[[Category:F3]]
+[[Category:Avalanche Expanse]]
+[[Category:Locations]]
+[[Category:Floors]]
+[[Category:Level 10]]
+[[Category:Level 25]]
+[[Category:Level 27]]
+[[Category:Level 29]]
+[[Category:Level 32]]
+[[Category:Level 35]]
+[[Category:Event]]

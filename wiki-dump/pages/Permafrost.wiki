@@ -1,0 +1,61 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name= {{PAGENAME}}
+|rarity = Legendary
+|level = 175
+|dmg = Clean: 2,879
+Max: 5,758
+|abilities = 
++25% Stamina Regeneration 
+|image=<gallery>
+Permafrost.png | Icon
+PermafrostScythe.png | In-game (Current Animation)
+Snowflake Scythe In-game.png | In-Game (Old)
+</gallery>
+|type=Limited Scythe
+|crit=18%
+|obtain=*<s>[[Wintula the Punisher]]</s>
+*<s>[[Withered Wintula]]</s>|description=A jagged ice scythe with a neon white core. It bears a slight resemblance to a snowflake.|cost=None}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 175 scythe that was dropped by [[Wintula the Punisher]] in [[Snowflake Gorge (SB2 Event)|Snowflake Gorge]]. It has an 18% critical chance and does 2,879 damage. When upgraded to +20, it does 5,758 damage. In addition, it grants the user a +25% stamina regeneration buff.
+
+The drop rate for this item was 1.5%.
+
+== Trivia ==
+* This weapon has received the most name changes out of any item in the game, being tied with [[Crystalline]] as both have had a total of three different names thus far.
+* This weapon once granted the highest stamina regeneration buff in the game, being tied with [[Festive Cape]] and (prior to its regeneration boosts being nerfed) [[Meteor Depths]], at 25% each.
+** However, it has since been surpassed by items such as [[Galactic Demolisher]], [[Ame no Habakiri]], [[Ancient Storm]] and [[Pneuma]].
+* As of '''Version 146''', released '''December 31st, 2020''', '''Permafrost''''s stats were increased, having its base damage of 900 increased to 1,600 and its level from 75 to 100.
+**'''Version 158''', released on the '''December 26th''', nerfed it down to 1,372 base damage, though its level remained at 100. This rebalancing update also changed its name to '''Verglas Arc''', prior to this it was called '<nowiki/>'''Snowflake Scythe''''
+***'''Version 180''', released '''March 2nd, 2023''', buffed it again from 1,372 to 1,727 base damage and raised its level requirement to 130.
+****The term "verglas" means a thin sheet of ice and "arc" being a name for a type of sword, re<nowiki/>ferencing its fairly thin and icy appearance. This name was suggested by SB2 discord administrator [https://www.roblox.com/users/35311411/profile Direnias].
+****Then, on '''June 18th 2023''', it was buffed further alongside various other items. Its base dama<nowiki/>ge was raised to 2,879 and its level requirement was increased to 175.
+*This is the 4th scythe added into the game.
+* This is a weapon often collected by players, typically due to its unique appearance, high stamina regeneration buff and limited availability.
+*Similar to [[Bone Reaper]], '''Permafrost''' had a typing error in the inventory, which denoted it as a [[Item Database|Longsword]] rather than a [[Item Database|Greatsword]]. These errors have been fixed.
+**Due to the labelling error, the critical chances for these items were 12% rather than the standard 18%.
+*This is the only scythe that has a straight blade rather than a curved one like every other scythe.
+**It is also the only scythe that is not a single solid blade and is also the only one to have an icon that faces left (all others face right).
+*This weapon does significantly more damage than the other Lvl 100 weapons, likely because it is a limited and now [[:Category:Unobtainable|unobtainable]] item.
+*This had the highest drop chance in the game out of all <span style="color:#970DAA">Legendary</span> items.
+**This was likely to compensate for it being a limited item.
+
+<br />
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:Event Item]]
+[[Category:Weapons]]
+[[Category:Event]]
+[[Category:Boss Drop]]
+[[Category:Scythe]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Snowflake Gorge]]
+[[Category:Level 175]]
+[[Category:Event Boss Drop]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Items]]
+[[Category:2HSword]]
+[[Category:Winter Event 2022]]

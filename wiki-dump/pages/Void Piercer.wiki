@@ -1,0 +1,28 @@
+{{ItemID}}
+{{Item_infobox|name=Void Piercer|image=<gallery>
+Void Piercer.png | Icon
+Void Piercer In-game.png | In-game
+Void Piercer Effect.gif | Effect
+</gallery>|type=Spear|rarity=Legendary|level=250|dmg=Clean: 7,600
+Max: 15,200|crit=24%|abilities=+16% Health Regeneration
++18% Stamina Regeneration|cost=[[File:ShopVelIcon.png|20px]] 100,000,000|obtain=[[Helmfirth Exclusive Shop]]}}
+
+== Overview ==
+'''Void Piercer''' is a {{Legendary}} level 250 spear, purchasable for 100,000,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 24% critical chance and does 7,600 damage. When [[Upgrading|upgraded]] to +20, it does 15,200 damage. In addition, it grants the user a +16% health regeneration buff and +18% stamina regeneration buff.
+
+== Trivia ==
+* This item was added to the [[Helmfirth Exclusive Shop]] on '''October 9th, 2026'''.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Spear]]
+[[Category:Level 250]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

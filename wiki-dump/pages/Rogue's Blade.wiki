@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Rogue's Blade.png | Icon
+Rogue's Blade-0.png | In-game
+KnightBlade.png | SBO
+</gallery>
+|type = Longsword
+|obtain = [[Novice Shop]]
+|level = 5
+|rarity = Common
+|crit = 12%
+|dmg = Clean: 11
+Max: 15
+|cost=[[File:ShopVelIcon.png|20px]] 255
+|description=A primarily bronze-coloured longsword with a purple hilt and handle, primarily manufactured for use by rogues.}}
+== Overview ==
+'''Rogue's Blade''' is a <span style="color:#AEAEAE">Common</span> level 5 longsword, purchasable for 255 Vel at the [[Novice Shop]] in [[Arcadia]]. It has a 12% critical chance and deals 11 damage.  When [[Upgrading|upgraded]] to +10, it does 15 damage.
+
+== Trivia ==
+*'''Rogue's Blade''' is one of the many returning items from ''Swordburst Online. ''In that game, it was called the Knight Blade.
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:F1]]
+[[Category:Level 5]]
+[[Category:Longsword]]
+[[Category:Novice Shop]]
+[[Category:Shop Item]]
+[[Category:Weapons]]
+[[Category:1HSword]]
+[[Category:Items]]

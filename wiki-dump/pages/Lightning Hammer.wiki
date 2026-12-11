@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Lightning Hammer.png | Icon
+LightningHammer.png | In-game
+ZappyHamr.png | Fan Art
+</gallery>
+|type = Hammer <small>(Longsword)</small>
+|rarity = Legendary
+|level = 50
+|dmg = Clean: 420
+Max: 840
+|obtain = [[Sa'jun the Centurian Chieftain]]
+|crit=12%|description=An old, lightning-infused hammer. It lacks a good deal of power as it was presumably intended to be used as a conduit of electrokinetic power rather than the outright source of it.|abilities=+2% Health Regeneration}}
+
+== Overview ==
+<b>Lightning Hammer</b> is a <span style="color:#970DAA">Legendary</span> level 50 hammer, dropped from [[Sa'jun the Centurian Chieftain]] in [[Desolate Dunes]]. It has a 12% critical chance and deals 420 damage. When [[Upgrading|upgraded]] to +20, it does 840 damage. In addition, it grants the user a +2% health regeneration buff.
+
+The drop rate for this item is 0.25%.
+
+== Trivia ==
+* '''Lightning Hammer''' is one of the two hammers wielded by '''Sa'jun the Centurian''', just scaled down.
+**The other hammer is [[Flame Hammer]], a red counterpart to this weapon.
+* This hammer (at least in name) is based on the hammer that appeared in the SAO II anime (Calibur). When the protagonists defeated the King of the Frost Giants, they were given this hammer as a quest reward.
+** That hammer (and, by extension, this one) is based off of Mjölnir, the hammer of Thor.
+* This weapon is tied with '''Flame Hammer''' and [[Gear Axe]] as the second non-sword weapon, being added after [[Cataclysm]].
+*Despite having the same rarity, level requirement and drop source as [[Sand Aerosol]], '''Lightning Hammer''' deals one additional point of damage, (2 extra points of damage when maxed.) presumably to slightly compensate for its poorer range.
+*This weapon was buffed along with others on '''November 28th, 2022'''.
+
+[[Category:Hammer]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Level 50]]
+[[Category:Legendary]]
+[[Category:F5]]
+[[Category:Desolate Dunes]]
+[[Category:Longsword]]
+[[Category:Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]

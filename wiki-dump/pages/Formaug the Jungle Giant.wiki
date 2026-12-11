@@ -1,0 +1,58 @@
+{{Mob infobox
+|name = Formaug the Jungle Giant
+|image = <gallery>
+giant.png | In-game
+Earthgaurdian.jpg | SBO
+</gallery>
+|type = Boss
+|found = *[[Blooming Plateau]]
+*[[Giant's Lair]]
+|respawn time = 1m 30s
+|hp = 375,000
+|dmg = 1,500
+|exp = 2,338
+|vel = 150 - 450
+|drops = * [[Formaug's Demise]] [[File:Formaug's Demise.png|20x20px]]
+* [[Trinity]] [[File:Trinity.png|20x20px]]
+* [[Valikaze]] [[File:Valikaze.png|20x20px]]
+* [[Rosa Expanse]] [[File:Rosa Expanse.png|20x20px]]
+* [[Crystalized Spear]] [[File:Crystalized Spear.png|20x20px]]
+* [[Dragonskull Robe]] [[File:Dragonskull Robe.png|20x20px]]
+* [[Formaug's Necklace]] [[File:Formaug's Necklace.png|20x20px]]
+* [[Guardian Angel]] [[File:Guardian Angel.png|20x20px]]
+* [[Summon Tree]] [[File:Summon Tree.png|20x20px]]
+|description = Glowing with the fumes of nature, this monstrous beast will crush adventurers with his massive ram.
+}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is the boss of the [[Blooming Plateau]], located in the [[Giant's Lair]].
+
+They have a chance to drop [[Formaug's Demise]], [[Trinity]], [[Valikaze]], [[Rosa Expanse]], [[Dragonskull Robe]], [[Formaug's Necklace]], [[Crystalized Spear]], [[Guardian Angel]] and [[Summon Tree]]. Additionally, defeating them grants access to [[Va' Rok]].
+
+== Strategy ==
+Due to the remaster of '''Floor 8''', the boss room has been altered, with the stone paths being removed. Due to this, the only possible ways to farm '''Formaug''' alone are by looping or having strong equipment.
+
+For a team effort, it is recommended for 4-5 people at or above [[Experience|level]] 72 to defeat this boss.
+
+== Trivia ==
+* Prior to the re-revamp of the '''Blooming Plateau''', this boss had a respawn time of 2m, 45s, one of the slowest in the game entirely, only beaten by [[Sa'jun the Centurian Chieftain]].
+*This is the only boss currently in the game to not drop their own weapon in any shape or form ([[Grim the Overseer]] doesn't count as it's using recolored version of [[Bone Reaper]])
+**This has been changed since and '''Formaug''' now drops his own weapon.
+*This is the only boss that dropped 2 skills previously, before [[Mending Spirit]] was moved during '''August 6th, 2024'''.
+*This boss is a remodeled version of its previous self in ''Swordburst Online''.
+*'''Formaug the Jungle Giant''' drops less [[Vel]] than [[Smashroom|Smashroom the Mushroom Behemoth]].
+* The name of this mob during its development was found to be ''Rubin''.
+*Despite having the title ''Jungle Giant'', '''Formaug''' is not located within the [[Hidden Wilds]].
+*'''Formaug the Jungle Giant''' resembles Earth Spirit from ''DOTA 2.''
+* Damage to this boss is limited to 26,250 per hit maximum.
+**This was changed to 22,500 on March 3rd, 2023.
+** As of '''Version 179''', this was changed to 18,750 damage per hit.
+*Guardian Angel was added to this boss's drop pool on August 8th, 2026.
+
+[[Category:Blooming Plateau]]
+[[Category:Boss]]
+[[Category:F8]]
+[[Category:Mobs]]
+[[Category:Giant's Lair]]
+[[Category:Dungeon]]
+[[Category:Mechanical Labyrinth]]

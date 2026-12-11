@@ -1,0 +1,25 @@
+{{ItemID}}
+{{Item_infobox|name=Sa'jun's Helmet|type=Accessory (Helmet)|rarity=Rare|level=50|def=500|abilities=*+3% Stamina Regeneration
+*+4% Health Regeneration|description=A grisly trophy of the felled chieftain|obtain=[[Sa'jun the Centurian Chieftain]]|image=<gallery>
+Sa'jun's Helmet.png | Icon
+Sa'jun'sHelmet.png | In-game
+</gallery>}}
+
+== Overview ==
+'''Sa'jun's Helmet''' is a <span style="color:#117CAE">Rare</span> level 50 accessory. It grants a +3% stamina regeneration and +4% health regeneration buff.  It is dropped by [[Sa'jun the Centurian Chieftain]] in [[Desolate Dunes]].
+
+The drop rate of this item is 3%.
+
+== Trivia ==
+*This is currently the only helmet dropped by a boss.
+
+[[Category:F5]]
+[[Category:Regeneration]]
+[[Category:Accessory]]
+[[Category:Boss Drop]]
+[[Category:Desolate Dunes]]
+[[Category:Drop Item]]
+[[Category:Level 50]]
+[[Category:Rare]]
+[[Category:Stamina]]
+[[Category:Health]]

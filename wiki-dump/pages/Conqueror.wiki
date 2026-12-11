@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Conqueror.png | Icon
+Conqueror-IG.png | In-game
+</gallery>
+| type = Rapier
+|crit = 11%
+|dmg = Clean: 824
+Max: 1,318
+| level = 75
+| rarity = Rare
+|obtain = [[Hippogriff]]
+|cost=None|description=A holy rapier with a white, gold and red color scheme. The flat of the blade has a bright glow.}}
+
+==Overview==
+<b>Conqueror</b> is a <span style="color:#117CAE">Rare</span> level 75 rapier, dropped by the [[Hippogriff]] in [[Blooming Plateau]]. It has an 11% critical chance and does 824 damage. When [[Upgrading|upgraded]] to +15, it does 1,318 damage.
+
+The drop rate for this item is 1.5%
+<br style="clear:both;" />
+
+== Trivia ==
+* During the second revamp of '''Floor 8''', <b>{{PAGENAME}}’s</b> droprate was risen to keep consistency with the other <span style="color:#117CAE">Rare</span>.
+* Despite being a drop from the '''Hippogriff''', it is more common to see than [[Radiance]], likely due to the lack of players farming [[Wingless Hippogriff|Wingless Hippogriffs]].
+* The color scheme of '''Conqueror''' is similar to [[Faithkeeper]].
+**'''Conquero'''<nowiki/>'''r'''<nowiki/>'s blade is near identical to [[Faithkeeper|Faithkeepe]]<nowiki/>[[Faithkeeper|r]]<nowiki/>'s in both color and shape
+***Minor di<nowiki/>f<nowiki/>ferences being that the latter's is far <nowiki/>l<nowiki/>arger and wider as well as the glowing gem inlays being different colors
+[[Category:Rare]]
+[[Category:F8]]
+[[Category:Level 75]]
+[[Category:Rapier]]
+[[Category:Drop Item]]
+[[Category:Blooming Plateau]]
+[[Category:Weapons]]
+[[Category:Mini-Boss Drop]]
+[[Category:Items]]

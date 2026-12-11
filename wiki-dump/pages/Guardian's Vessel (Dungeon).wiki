@@ -1,0 +1,78 @@
+<span style="font-weight:800;font-size:130%;font-style:italic;background:linear-gradient(180deg,#34a20c,#34a20c);-webkit-background-clip:text;color:transparent;text-shadow:0 10 0px rgba(5, 7, 52),0 2px 5px rgb(17, 45, 190), 0 0 2px rgba(0,2,4,5);">Dog</span>
+
+{{unavailable|type=Mini-boss}}
+{{Mob infobox
+|name = Guardian's Vessel
+|image = Guardian's Vessel.png 
+|found = 
+*[[Eternal Domain Dungeon]]
+|hp = 120 Hits (base)
+|exp = 15%
+|vel = 500-750
+|type=Event Mini-boss
+|dmg=0% (Normal Hit)|description=}}
+==Overview==
+'''Guardian's Vessel''' is one of mini-bosses of [[Eternal Domain Dungeon]]. When defeated, it grants the player with 15% Experience and 500-750 Vel.
+
+==Trivia==
+*
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+
+! style="text-align:center;" |Skills
+
+! style="text-align:center;" |Description
+
+|-
+
+|<span style="color:#ffca28">Spirit Squares</span>
+
+
+[[File:Spirit Squares.gif|200x200px]]
+
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> Instantaneous
+*<span style="color:#ffca28">Damage:</span> 11% HP
+*<span style="color:#ffca28">Description:</span> The Guardian's Vessel will rapidly spawn in thin square lines that increase in size. This attack repeats and becomes slightly shifted to hit areas that were previously not hit.
+|-
+
+|<span style="color:#ffca28">Spirit Lines</span>
+
+
+[[File:Spirit Lines.gif|200x200px]]
+
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> 2 seconds
+*<span style="color:#ffca28">Damage:</span> 11% HP
+*<span style="color:#ffca28">Description:</span> The Guardian's Vessel will rapidly spawn in lines that originate from the center, damaging players that are hit.
+|-
+
+|<span style="color:#ffca28">Spirit Circles</span>
+
+
+[[File:Spirit Circle.gif|200x200px]]
+
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> 20 seconds
+*<span style="color:#ffca28">Damage:</span> 26% HP
+*<span style="color:#ffca28">Description:</span> The circles originate near the center and expand outward before returning back to the middle to repeat the attack over again. The circles deal rapid damage to players that they touch.
+*
+|-
+
+|<span style="color:#ffca28">Jade Rain</span>
+
+
+[[File:Spirit Rain.gif|200x200px]]
+
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> 2 seconds
+*<span style="color:#ffca28">Damage:</span> 16% HP
+*<span style="color:#ffca28">Description:</span> The Guardian's Vessel will roar to spawn in a rain of jade stones during the fight, creating medium-sized circles and dealing damage to players.
+|}
+
+
+
+[[Category:Event Mini-boss]]
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Mini-boss]]

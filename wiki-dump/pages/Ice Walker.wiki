@@ -1,0 +1,33 @@
+{{Mob infobox
+|found = * [[Avalanche Expanse]]
+* [[Frozen Tundra]]
+|respawn time = 30s
+|exp = 160
+|vel = 40 - 60
+|drops = 
+*[[Rime]] [[File:Rime.png|20x20px]]
+*[[Frio]] [[File:Frio.png|20x20px]]
+|hp = 3,200
+|dmg = 225
+|image = <gallery>
+icew.png | Original
+BdayIceWalker.png | Loneageedon
+Ice Walker Old.png | SBO
+</gallery>
+|type=Mob}}
+==Overview==
+The '''Ice Walker''' is a mob found in the [[Avalanche Expanse]]. It has 3,200 HP and spawns every 30 seconds.
+
+When defeated, the player will obtain 160 [[Experience]] and 40 - 60 [[Vel]]. It has a 2% chance to drop [[Rime]] or [[Frio]].
+
+== Trivia==
+*The '''Ice Walker''' is a returning mob from ''Swordburst Online'', originally named '''Frozen Guardians'''.
+**The '''Frozen Guardians''' seem to have been heavily influenced by the '''Ice Golems''' from ''Maplestory''.
+* During [[Early Access]], many players believed this mob granted the player with the most [[exp]]erience.
+* The '''Ice Walker''' is a somewhat difficult enemy, dealing a moderate amount of damage while having high HP for its appropriate floor.
+
+[[Category:Mobs]]
+[[Category:Avalanche Expanse]]
+[[Category:Frozen Tundra]]
+[[Category:F3]]
+[[Category:Dungeon]]

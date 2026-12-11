@@ -1,0 +1,21 @@
+{{Mob_infobox
+|name=Larry the Crab
+|image = 
+<gallery>
+Larry the Crab1.png | In-game
+Larry the Crab.png | Render
+</gallery>
+|type=Mob
+|found=[[Atlantis]]
+|hp=2,650,000|exp=29,000|dmg=102,000|vel=17,000-21,000
+|drops=* 
+*[[Oceans Current]] [[File:Oceans Current.png|20x20px]]
+*[[Ocean Blue]] [[File:Ocean Blue.png|20x20px]]}} 
+== Overview ==
+'''Larry the Crab''' is a mob found in the mini-floor [[Atlantis]]. When defeated, it grants the player with 29,000 [[Experience]] and 17,000-21,000 [[Vel]]. They have a 1% chance to drop [[Oceans Current]] and [[Ocean Blue]], and a 0.0025% chance to drop [[Curse Atlantis]].
+
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:Atlantis]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Weeping Scythe.png | Icon
+Weeping Scythe New.png | In-game
+Weeping Scythe in-game.png | Old (Greatsword)
+</gallery>
+| type = FL Limited Scythe
+| rarity = Legendary
+| level = 120
+| dmg = Damage based on level.
++28 per level
+| crit = 16%
+| cost =
+| obtain = [[Eternal Domain Dungeon]]
+| description=|abilities=+15% Stamina Regeneration
++15% Health Regeneration}}
+==Overview==
+{{PAGENAME}} is an <span style="color:#970DAA">Legendary</span> level 120 scythe, dropped by completing the [[Eternal Domain Dungeon]]. It has a 13% critical chance and deals damage based on the player's level (+28 per level). It can not be [[Upgrading|upgraded]]. In addition, it grants the user a +15% Stamina Regeneration and a +15% Health Regeneration buff.
+
+The drop rate of this item is '''1% (1/100)'''.
+==Trivia==
+*This weapon originates from the 11th dungeon "Forsaken Limbo" from '''[https://fabled-legacy-roblox.fandom.com/wiki/Weeping_Scythe Fabled Legacy]'''.
+*This weapon was added to the game on '''September 4th, 2025'''.
+*This weapon was untradeable when it was added to the game. It later became tradeable after the Swordburst 2 x Fabled Legacy collaboration ended on '''September 21st, 2025'''.
+*On December 15th, 2025, Weeping Scythe's class type was changed from Greatsword to Scythe.
+
+[[Category:Legendary]]
+[[Category:Scythe]]
+[[Category:2HSword]]
+[[Category:Level 120]]
+[[Category:Items]]
+[[Category:Regeneration]]
+[[Category:Damage Scaling]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]

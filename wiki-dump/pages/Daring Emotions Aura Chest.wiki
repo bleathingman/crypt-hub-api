@@ -1,0 +1,62 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:DaringEmotionsChest.webp|center|thumb]]
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Tender Desire
+| icon = Tender Desire.png
+| image1 = Screenshot 2025-02-25 022600.png
+| image2 = TenderDesire aura ingame.gif
+}}
+|-
+{{Aura Gallery
+| title = Infatuation Duality
+| icon = Infatuation Duality.png
+| image1 = Aura 1.1.png
+| image2 = Infatuation Duality ingame.gif
+}}
+|-
+{{Aura Gallery
+| title = Choco Delight
+| icon = Choco Delight.png
+| image1 = Screenshot 2025-02-25 022632.png
+| image2 = Choco delight ingame.gif
+}}
+|-
+{{Aura Gallery
+| title = Heart's Accord
+| icon = Heart's Accord.png
+| image1 = Screenshot 2025-02-25 022609.png
+| image2 = HeartsAccord ingame.gif
+}}
+|-
+{{Aura Gallery
+| title = Glittering Essence
+| icon = Glittering Essence.png
+| image1 = Screenshot 2025-02-25 022646.png
+| image2 = Glittering essence ingame.gif
+}}
+|-
+{{Aura Gallery
+| title = Lustful Shimmer
+| icon = Lustful Shimmer.png
+| image1 = Screenshot 2025-02-25 022657.png
+| image2 = Lustful shimmer ingame.gif
+}}
+|}
+
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

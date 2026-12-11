@@ -1,0 +1,44 @@
+{{Mob infobox
+|image =
+<gallery>
+bosss.png | New
+Kobold Lord.png | Old
+Illfang the Kobold Lord SAO.webp | Anime
+</gallery>
+|type = Boss
+|found = * [[Virhst Woodlands]]
+* [[Kobold Quarters]]
+|respawn time = 1m 30s
+|hp = 3,500
+|exp = 170
+|dmg = 60
+|drops =
+* [[Gear Axe]] [[File:Gear Axe.png|20x20px]]
+* [[Advocate]] [[File:Advocate.png|20x20px]]
+* [[Shirubaeiji]] [[File:Shirubaeiji.png|20x20px]]
+* [[Coat of Twilight]] [[File:Coat of Twilight.png|20x20px]]
+* [[Rahjin’s Shield]] [[File:Rahjin’s Shield.png|20x20px]]
+|vel = 75 - 105
+|description = A huge, green, rodent-like kobold wielding a thick-headed stone axe in their right hand and a circular shield in their left. They wear simple, brown-leather attire and a basic steel helmet. Their eyes gleam red.
+}}
+
+==Overview==
+'''Rahjin the Thief King''' is the boss of the [[Virhst Woodlands]]. They have 3,500 HP and spawn every 1 minute and 30 seconds.
+
+When defeated, the player will obtain 170 [[Experience]] and 75 - 105 [[Vel]] and may drop [[Gear Axe]], [[Advocate]], [[Shirubaeiji]], [[Coat of Twilight]], or [[Rahjin’s Shield]]. Additionally, defeating them grants access to [[Redveil Grove]].
+
+==Trivia==
+* As of '''Version 154''', this boss has been limited to take up to 245 damage per hit for all players.
+**As of '''Version 178''', the damage cap of this boss has been limited to 140 per hit.
+*Their previous name was ''Illfang the Kobold Lord'', named after the first boss of the anime ''Sword Art Online'', but was changed due to a copyright issue.  
+**In fact, their original design was borderline identical to the character from the anime, aside from the design of their axe (which was slightly altered) and the lack of a large, sheathed cleaver at their waist.
+*The boss room that contains '''Rahjin the Thief King''' is based on the first boss room of the anime ''Sword Art Online''.
+*'''Rahjin the Thief King''' is the first mob encountered to give their weapon as a drop. Others enemies include the [[Gargoyle Reaper]], the [[Ruined Kobold Lord]], [[Sa'jun the Centurian Chieftain|Sa'jun the Centurian C]]<nowiki/>[[Sa'jun the Centurian Chieftain|hieftain]], [[Shady Villager]][[Shady Villager|s]], [[Da, the Demeanor]], [[Za, the Eldest]] and [[Egnor, the Undead King]].
+**Despite not being the first encountered to drop their weapon, the '''Gargoyle Re'''<nowiki/>'''aper''''s [[Cataclysm]] predates '''Gear Axe''', meaning that '''Rahjin''' was not the first enemy added to drop their weapon on release.
+[[Category:Mobs]]
+[[Category:Boss]]
+[[Category:F1]]
+[[Category:Decaying Maze]]
+[[Category:Virhst Woodlands]]
+[[Category:Dungeon]]
+[[Category:Kobold Quarters]]

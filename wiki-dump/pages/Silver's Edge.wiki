@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Silver's Edge.png | Icon
+1724543378417.jpg | In-game
+</gallery>
+|type=(Limited Longsword)
+|rarity=Uncommon
+|level=24
+|dmg=Clean: 106
+Max: 148
+|crit=4%
+|abilities=*+3% Health Regeneration
+*+3% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 19,500
+|obtain=
+*[[Arcadia Exclusive Shop]]
+*[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#2BAA44">Uncommon</span> level 24 Longsword, purchasable for 19,500 Vel from the [[Arcadia Exclusive Shop]] or [[Helmfirth Exclusive Shop]]. It has a 4% critical chance and does 106 damage. When [[Upgrading|upgraded]] to +10, it does 148 damage. In addition, it grants the user a +3% health regeneration buff and +3% stamina regeneration buff.
+==Trivia==
+*This item was added to the [[Arcadia Exclusive Shop]] on '''August 24th, 2024'''.
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Uncommon]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 24]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

@@ -1,0 +1,576 @@
+
+<big><u>'''''Note: Skills cannot be traded through any means.'''''</u></big>
+
+==All Skills (33 in total)==
+
+*[[File:BlockIcon.png|25px]] <b>[[Block|Blocking]]</b>: reduces the damage you take by 75% for its duration.
+*[[File:SweepingStrikeIcon.png|25px]] '''[[Sweeping Strike]]''': "Send a powerful slash to take out approaching enemies!"
+*[[File:WhirlwindSpinIcon.png|25px]] [[Whirlwind Spin|'''Whirlwind Spin''']]: "Get a slice in on all surrounding enemies!"
+*[[File:DownwardSmashIcon.png|25px]] <b>[[Downward Smash]]</b>: "Shake the earth with a powerful two-handed smash!"
+*[[File:LeapingSlashIcon.png|25px]] <b>[[Leaping Slash]]</b>: "Take to the air and rain pain upon your foes!"
+*[[File:PiercingDashIcon.png|25px]] <b>[[Piercing Dash]]</b>: "Charge forth, knocking down any enemies in your way!"
+*[[File:Infinity Slash.png|25px]] [[Infinity Slash|'''Infinity Slash''']]: "Perform a multi-hit combo that devastates enemies!" <sub><span style="color:#ffd600">(Exclusive)</span></sub>
+*[[File:Summon Pistol.png|25px]] <b>[[Summon Pistol]]</b>: "Fire off a shot from a summoned pistol."
+*[[File:Summon Tree.png|25x25px]] <b>[[Summon Tree]]</b>: "Grow a magic tree!"
+*[[File:Heal.png|25x25px]] <b>[[Heal]]</b>: "Heal yourself in combat!"
+*[[File:Spirit Dash.png|25x25px]] <b>[[Spirit Dash]]</b>: "Propel yourself with spirit energy!"
+*[[File:Cursed Enhancement.png|25x25px]] <b>[[Cursed Enhancement]]</b>: "Summon your inner power, boost your strength beyond limits!"
+* [[File:SwordstormIcon.png|25x25px]] <b>[[Swordstorm Chain]]</b>: "A blade frenzy from within!"
+*[[File:Beam Rush.png|25x25px]] <b>[[Beam Rush]]</b>: "Charge forth, knocking down any enemies in your way!"
+*[[File:MSIcon.png|25x25px]] <b>[[Meteor Shot]]</b>: "Meteors!"
+*[[File:Vampiric Rampage.png|25x25px]] <b>[[Vampiric Rampage]]</b>: "Draw on dark magic and change to a ghastly form!" <sub><span style="color:#ffd600">(Semi-Exclusive)</span></sub>
+*[[File:Everfrost Strike.png|25x25px]] <b>[[Everfrost Strike]]</b>: "Bring fourth a legendary force of pure ice and snow!" <sub><span style="color:#ffd600">(Semi-Exclusive)</span></sub>
+*[[File:Mending Spirit.png|25x25px]] <b>[[Mending Spirit]]</b>: "Summon a friendly spirit bursting with life energy!" 
+*[[File:Shadow Step.png|25x25px]] <b>[[Shadow Step]]</b>: "Reintegrate yourself at a distance!" 
+*[[File:Eggsellent Shield.png|25x25px]] <b>[[Eggsellent Shield]]</b>: "A bit eggy, but it'll keep you safe!" <sub><span style="color:#ffd600">(Semi-Exclusive)</span></sub>
+*[[File:Realm Judgement.png|25x25px]] <b>[[Realm Judgement]]</b>: "Unleash a chain on top of nearby targets." <sub><span style="color:#ffd600">(Exclusive)</span></sub>
+*[[File:Realm Banishment.png|25x25px]] <b>[[Realm Banishment]]</b>: "Release the eternal dragon from a realm beyond, devasting your foes!" <sub><span style="color:#ffd600">(Exclusive)</span></sub>
+*[[File:Spearitual Strike.png|25x25px]] <b>[[Spearitual Strike]]</b>: "Unleash a massive, chaotic version of your current spear."
+*[[File:Water Blast.png|25x25px]] <b>[[Water Blast]]</b>: "Charge up a water blast to shoot nearby targets."
+*[[File:Water Domain.png|25x25px]] <b>[[Water Domain]]</b>: "Charge up a domain overtime. Once charged, release the domain to damage nearby targets."
+*[[File:ReaperFrenzyIconYes.png|25x25px]] <b>[[Reaper Frenzy]]</b>: "Perform a multi-hit combo that devastates enemies!"
+*[[File:Summon Undead.png|25x25px]] <b>[[Summon Undead]]</b>: "Summon 6-7 undead mobs around you."<sub><span style="color:#ffd600">(Exclusive)</span></sub>
+*[[File:Cursed Three Fold Slash.png|25x25px]] <b>[[Cursed Three Fold Slash]]</b>: "Release a combo of 3 cursed slashes."<sub><span style="color:#ffd600">(Exclusive)</span></sub>
+*[[File:Summon Rifle.png|25x25px]] <b>[[Summon Rifle]]</b>: "Fire off a powerful shot from a summoned rifle."
+*[[File:Summon Minigun.png|25x25px]] <b>[[Summon Minigun]]</b>: "Unleash a rapid burst from a summoned minigun."
+*[[File:Summon Void.png|25x25px]] <b>[[Summon Void]]</b>: "Summon a swirling void of dark energy, on contact pulls nearby enemies into its center and trapping them for a few seconds."
+*[[File:Wind Blast.png|25x25px]] <b>[[Wind Blast]]</b>: "Unleash a concentrated wind slash that slices through enemies and knocks them backward."
+*[[File:Arch Lightning.png|25x25px]] <b>[[Arch Lightning]]</b>: "Release devastating lightning from your hands, on contact slowing and breifly stunning the target."
+*[[File:Solstice Echoes.png|25x25px]] <b>[[Solstice Echoes]]</b>: "Call upon Aeron and Sakura, companions from Swordburst's past. Their attacks deal '''20%''' of your weapon damage."<sub><span style="color:#ffd600">(Exclusive)</span></sub>
+
+{| class="article-table" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: left; color: #84DBFF; font-size: 14px;"
+|'''<br><big>Complete information on their respective pages.</big><br>
+Damage skills take the base damage because the critical hit of your sword also comes into play, so sometimes you'll deal double damage.'''
+|}
+{{SkillBox
+|name=[[Block|Blocking]]
+|image=BlockIcon.png
+|image-link=Block
+|summary=Reduces the damage you take by 75% for its duration.
+|requirements=Level 1
+|description=Block
+|cooldown=1s
+|cost=5%
+|color=#C4C266
+}}
+{{SkillBox
+|name=[[Sweeping Strike]]
+|image=SweepingStrikeIcon.png
+|image-link=Sweeping Strike
+|summary="Send a powerful slash to take out approaching enemies!"
+|requirements=Level 21 and [[Item Database#Longswords|Single Wielded Longsword]]
+|description=Send a powerful slash to take out approaching enemies!
+|cooldown=2s
+|cost=35%
+|damage=3×
+|color=#C46666
+}}
+{{SkillBox
+|name=[[Whirlwind Spin]]
+|image=WhirlwindSpinIcon.png
+|image-link=Whirlwind Spin
+|summary="Get a slice in on all surrounding enemies!"
+|requirements=Level 21 and [[Item Database#Longswords|Dual Wielded Longswords]]
+|description=Get a slice in on all surrounding enemies!
+|cooldown=2s
+|cost=35%
+|damage=4×
+|color=#6674C4
+}}
+{{SkillBox
+|name=[[Infinity Slash]]
+|image=Infinity Slash.png
+|image-link=Infinity Slash
+|summary="Perform a multi-hit combo that devastates enemies!"
+|requirements=[[Item Database#Longswords|Dual Wielded Longswords]] and [[Infinity Slash|Drop]]
+|description=Perform a multi-hit combo that devastates enemies!
+|cooldown=5s
+|cost=45%
+|damage=5×
+|exclusive=yes
+|color=#6666C4
+}}
+{{SkillBox
+|name=[[Downward Smash]]
+|image=DownwardSmashIcon.png
+|image-link=Downward Smash
+|summary="Shake the earth with a powerful two-handed smash!"
+|requirements=Level 21 and [[Item Database#Greatswords|Greatsword]]
+|description=Shake the earth with a powerful two-handed smash!
+|cooldown=2s
+|cost=35%
+|damage=2.75×
+|color=#C4AB66
+}}
+{{SkillBox
+|name=[[Leaping Slash]]
+|image=LeapingSlashIcon.png
+|image-link=Leaping Slash
+|summary="Take to the air and rain pain upon your foes!"
+|requirements=Level 21 and [[Item Database#Katana|Katana]]
+|description=Take to the air and rain pain upon your foes!
+|cooldown=2s
+|cost=35%
+|damage=3.3×
+|color=#66A2C4
+}}
+{{SkillBox
+|name=[[Piercing Dash]]
+|image=PiercingDashIcon.png
+|image-link=Piercing Dash
+|summary="Charge forth, knocking down any enemies in your way!"
+|requirements=Level 21 and [[Item Database#Rapiers|Rapier]]
+|description=Charge forth, knocking down any enemies in your way!
+|cooldown=2s
+|cost=35%
+|damage=3.2×
+|color=#66B3C4
+}}
+{{SkillBox
+|name=[[Beam Rush]]
+|image=Beam Rush.png
+|image-link=Beam Rush
+|summary="Charge forth, knocking down any enemies in your way!"
+|requirements=Level 21 and [[Item Database#Spears|Spear]]
+|description=Charge forth, knocking down any enemies in your way!
+|cooldown=2s
+|cost=35%
+|damage=3.3×
+|color=#C46666
+}}
+{{SkillBox
+|name=[[Reaper Frenzy]]
+|image=ReaperFrenzyIconYes.png
+|image-link=Reaper Frenzy
+|summary="Perform a multi-hit combo that devastates enemies!"
+|requirements=Level 21 and [[Item Database#Scythes|Scythe]]
+|description=Perform a multi-hit combo that devastates enemies!
+|cooldown=10s
+|cost=45%
+|damage=1×
+|color=#ABABAB
+}}
+{{SkillBox
+|name=[[Vampiric Rampage]]
+|image=Vampiric Rampage.png
+|image-link=Vampiric Rampage
+|summary="Draw on dark magic and change to a ghastly form!"
+|requirements=[[Count Dracula, Vlad Tepes|Drop]]
+|description=Draw on dark magic and change to a ghastly form!
+|cooldown=8s
+|cost=15%
+|damage=0.25×
+|exclusive=semi
+|color=#C46666
+}}
+{{SkillBox
+|name=[[Everfrost Strike]]
+|image=Everfrost Strike.png
+|image-link=Everfrost Strike
+|summary="Bring fourth a legendary force of pure ice and snow!"
+|requirements=Level 100 and [[Kloff, Marauder of the Frost|Drop]]
+|description=Bring fourth a legendary force of pure ice and snow!
+|cooldown=15s
+|cost=40%
+|damage=3.5×
+|flatdamage=10,000
+|exclusive=semi
+|color=#D4D4D4
+}}
+{{SkillBox
+|name=[[Summon Tree]]
+|image=Summon Tree.png
+|image-link=Summon Tree
+|summary="Grow a magic tree!"
+|requirements=[[Summon Tree|Drop]]
+|description=Grow a magic tree!
+|cooldown=30s
+|cost=45%
+|color=#71C466
+}}
+{{SkillBox
+|name=[[Heal]]
+|image=Heal.png
+|image-link=Heal
+|summary="Heal yourself in combat!"
+|requirements=Level 50
+|description=Heal yourself in combat!
+|cooldown=25s
+|cost=40%
+|color=#BEC466
+}}
+{{SkillBox
+|name=[[Spirit Dash]]
+|image=Spirit Dash.png
+|image-link=Spirit Dash
+|summary="Propel yourself with spirit energy!"
+|requirements=Level 70
+|description=It allows you to move in any direction instantly.
+|cooldown=5s
+|cost=25%
+|color=#66C4C2
+}}
+{{SkillBox
+|name=[[Summon Pistol]]
+|image=Summon Pistol.png
+|image-link=Summon Pistol
+|summary="Fire off a shot from a summoned pistol."
+|requirements=Level 60 and [[Summon Pistol|Drop]]
+|description=Fire off a shot from a summoned pistol.
+|cooldown=4s
+|cost=40%
+|damage=6×
+|flatdamage=35,000
+|color=#C2C466
+}}
+{{SkillBox
+|name=[[Cursed Enhancement]]
+|image=Cursed Enhancement.png
+|image-link=Cursed Enhancement
+|summary="Summon your inner power, boost your strength beyond limits!"
+|requirements=[[Grim the Overseer|Drop]]
+|description=Summon your inner power, boost your strengh beyond limits!
+|cooldown=30s
+|cost=60%
+|color=#C4A666
+}}
+{{SkillBox
+|name=[[Swordstorm Chain]]
+|image=SwordstormIcon.png
+|image-link=Swordstorm Chain
+|summary="A blade frenzy from within!"
+|requirements=Level 175 and [[Suspended Unborn|Drop]]
+|description=A blade frenzy from within!
+|cooldown=20s
+|cost=35%
+|damage=0.5×
+|color=#C46698
+}}
+{{SkillBox
+|name=[[Meteor Shot]]
+|image=MSIcon.png
+|image-link=Meteor Shot
+|summary="Meteors!"
+|requirements=Level 200 and [[Atheon|Drop]]
+|description=Meteors!
+|cooldown=15s
+|cost=35%
+|damage=3.1×
+|flatdamage=55,000
+|color=#C46666
+}}
+{{SkillBox
+|name=[[Mending Spirit]]
+|image=Mending Spirit.png
+|image-link=Mending Spirit
+|summary="Summon a friendly spirit bursting with life energy!"
+|requirements=[[Mending Spirit|Drop]]
+|description=Summon a friendly spirit bursting with life energy!
+|cooldown=20s
+|cost=50%
+|color=#A2C466
+}}
+{{SkillBox
+|name=[[Shadow Step]]
+|image=Shadow Step.png
+|image-link=Shadow Step
+|summary="Reintegrate yourself at a distance!"
+|requirements=[[Dementor|Drop]]
+|description=It allows you to move in any direction instantly.
+|cooldown=0.25s
+|cost=15%
+|color=#5F6160
+}}
+{{SkillBox
+|name=[[Eggsellent Shield]]
+|image=Eggsellent Shield.png
+|image-link=Eggsellent Shield
+|summary="A bit eggy, but it'll keep you safe!"
+|requirements=[[Egg Hunt (SB2_Event)|Reward]]
+|description=A bit eggy, but it'll keep you safe! This shield blocks '''4''' incoming hits. After the egg cracks, it shatters and deals damage to all nearby enemies. This skill will save the amount of hits you have taken, only going on cooldown once broken! THIS WILL SAVE YOU!
+|cooldown=30s
+|cost=0%
+|damage=4×
+|flatdamage=15,000
+|exclusive=Semi-Exclusive
+|color=#666FC4
+}}
+{{SkillBox
+|name=[[Realm Judgement]]
+|image=Realm Judgement.png
+|image-link=Realm Judgement
+|summary="Unleash a chain on top of nearby targets."
+|requirements=[[Shard of Judgement|Drop]]
+|description=Unleash a chain on top nearby targets. If a entity dies, the chain will break to nearby connected targets. Every '''0.5''' seconds, you'll do '''1.25x''' damage of your current weapon equipped or ('''10000''') if none are equipped.
+|cooldown=30s
+|cost=45%
+|damage=1.25×
+|flatdamage=10,000
+|exclusive=Exclusive
+|color=#C1C466
+}}
+{{SkillBox
+|name=[[Realm Banishment]]
+|image=Realm Banishment.png
+|image-link=Realm Banishment
+|summary="Release the eternal dragon from a realm beyond, devasting your foes!"
+|requirements=[[Shard of Banishment|Drop]]
+|description=Release the eternal dragon from a realm beyond, devasting your foes! this ability works on a charge scale from '''10'''% to '''100'''% that automatically charges on trigger, during this state you become consumed by the power making you very vulnerable, therefor if you are hit at all during this state, your charge will be canceled putting you on a cooldown penalty before you can try again, while if you avoid the danger you will unleash great power! Use this ability wisely...
+|cooldown=Varies
+|cost=0%
+|flatdamage=25,000
+|exclusive=Exclusive
+|color=#66C46F
+}}
+{{SkillBox
+|name=[[Spearitual Strike]]
+|image=Spearitual Strike.png
+|image-link=Spearitual Strike
+|summary="Unleash a massive, chaotic version of your current spear."
+|requirements=[[Mortis the Flaming Sear|Drop]]
+|description=Unleash a massive, chaotic version of your current spear. When it strikes the ground, a huge explosion decimates targets, dealing 400% of the damage of your currently equipped weapon, or ('''4000)''' damage if none is equipped.
+|cooldown=40s
+|cost=40%
+|damage=7×
+|flatdamage=40,000
+|color=#C46666
+}}
+{{SkillBox
+|name=[[Water Blast]]
+|image=Water Blast.png
+|image-link=Water Blast
+|summary="Charge up a water blast to shoot nearby targets."
+|requirements=[[Leviathan|Drop]]
+|description=Charge up a water blast to shoot nearby targets doing '''4x''' damage of your current weapon equipped or '''(75000)''' if none are equipped. When a target is hit, they are temporarily stunned.
+|cooldown=30s
+|cost=15%
+|damage=4×
+|flatdamage=75,000
+|color=#6693C4
+}}
+{{SkillBox
+|name=[[Water Domain]]
+|image=Water Domain.png
+|image-link=Water Domain
+|summary="Charge up a domain overtime. Once charged, release the domain to damage nearby targets."
+|requirements=[[Aeganatos, The Sunken Sovereign|Drop]]
+|description=Charge up a domain overtime. Once charged, release the domain to damage nearby targets. Higher charge up does more damage.<br>Applies a small speed de-buff to enemies.
+|cooldown=30s
+|cost=15%
+|damage=3×
+|flatdamage=75,000
+|color=#6693C4
+}}
+{{SkillBox
+|name=[[Summon Undead]]
+|image=Summon Undead.png
+|image-link=Summon Undead
+|summary="Summon 6-7 undead mobs around you."
+|requirements=[[Skeletal Mage|Drop]]
+|description=Summon '''6-7''' undead mobs around you. These mobs will attack nearby entities for you, but at the cost of your stamina. These mobs will do ('''10%''') of your weapons damage, however no added attributes will apply to your damage.
+|cooldown=30s
+|cost=5%?
+|exclusive=Exclusive
+|color=#C466C1
+}}
+{{SkillBox
+|name=[[Cursed Three Fold Slash]]
+|image=Cursed Three Fold Slash.png
+|image-link=Cursed Three Fold Slash
+|summary="Release a combo of 3 cursed slashes."
+|requirements=[[Terror Incarnātus, The Eldritch Unbound|Drop]]
+|description=Release a combo of '''3''' cursed slashes, promising great return if they hit their mark, however this attack demands a sacrifice of life taking far more if  you don't.
+|cooldown=7s
+|cost=40%
+|damage=5.1×
+|range=200
+|exclusive=Exclusive
+|color=#C46666
+}}
+{{SkillBox
+|name=[[Summon Rifle]]
+|image=Summon Rifle.png
+|image-link=Summon Rifle
+|summary="Fire off a powerful shot from a summoned rifle."
+|requirements=Level 60 and [[Ka, the Mischief|Drop]]
+|description=Fire off a powerful shot from a summoned rifle.
+|cooldown=8s
+|cost=45%
+|flatdamage=15,000
+|color=#66A0C4
+}}
+{{SkillBox
+|name=[[Summon Minigun]]
+|image=Summon Minigun.png
+|image-link=Summon Minigun
+|summary="Unleash a rapid burst from a summoned minigun."
+|requirements=Level 60 and [[Da, the Demeanor|Drop]]
+|description=Unleash a rapid burst from a summoned minigun.
+|cooldown=16s
+|cost=50%
+|flatdamage=7,500
+|color=#C46666
+}}
+{{SkillBox
+|name=[[Summon Void]]
+|image=Summon Void.png
+|image-link=Summon Void
+|summary="Summon a swirling void of dark energy, on contact pulls nearby enemies into its center and trapping them for a few seconds."
+|requirements=Level 200 and [[Summon Void|Drop]]
+|description=Summon a swirling void of dark energy, on contact pulls nearby enemies into its center and trapping them for a few seconds.
+|cooldown=30s
+|cost=15%
+|damage=0.12×
+|range=50
+|color=#9D66C4
+}}
+{{SkillBox
+|name=[[Wind Blast]]
+|image=Wind Blast.png
+|image-link=Wind Blast
+|summary="Unleash a concentrated wind slash that slices through enemies and knocks them backward."
+|requirements=Level 100 and [[Wind Blast|Drop]]
+|description=Unleash a concentrated wind slash that slices through enemies and knocks them backward.
+|cooldown=5s
+|cost=15%
+|damage=5.75×
+|range=50
+|color=#66C4BF
+}}
+{{SkillBox
+|name=[[Arch Lightning]]
+|image=Arch Lightning.png
+|image-link=Arch Lightning
+|summary="Release devastating lightning from your hands, on contact slowing and breifly stunning the target."
+|requirements=Level 300
+|description=Release devastating lightning from your hands, on contact slowing and breifly stunning the target.
+|cooldown=12s
+|cost=15%
+|damage=0.23×
+|range=50
+|color=#666EC4
+}}
+{{SkillBox
+|name=[[Solstice Echoes]]
+|image=Solstice Echoes.png
+|image-link=Solstice Echoes
+|summary="Call upon Aeron and Sakura, companions from Swordburst's past. Their attacks deal 20% of your weapon damage."
+|requirements=[https://roblox.fandom.com/wiki/Catalog:Swordburst_Solstice Reward]
+|description=Call upon Aeron and Sakura, companions from Swordburst's past. Their attacks deal '''20%''' of your weapon damage.
+|cooldown=1s
+|cost=15%
+|exclusive=Exclusive
+|color=#C4BB66
+}}
+
+==Skill Catagories==
+<h2>Mobility Skills</h2>
+<b>Mobility Skills</b> are abilities that allow the player to move around quicker. They can also be used to dodge enemy attacks, or reposition yourself during a fight.
+
+<gallery widths="200px" bordercolor="#FFFFFF" bordersize="none" position="center" spacing="small" hideaddbutton="true" navigation="true" columns="4">
+7 Dash Animation.gif|<b>Sprinting</b>|link=
+2 Roll Animation lemon.gif|<b>Rolling</b>|link=
+Spirit Dash In Game.gif|<b>[[Spirit Dash]]</b>|link=
+Km 20240812 360p 12f 20240812 134909.gif|<b>[[Shadow Step]]</b>|link=
+</gallery>
+
+*<b>Sprinting</b> lets you move faster.
+* <b>Rolling</b> lets you move out of the way from enemies or obstacles quickly.
+*<b>Spirit Dash</b> lets you to fly forward.
+*<b>Shadow Step</b> lets you reintegrate yourself at a distance.
+
+<h2>Combat Skill</h2>
+<b>Combat Skills</b> are abilities, many unavailable for use until Level 22, or needed to be unlocked via drops. The majority of these skills are Weapon Skills, which deal additional damage. These skills also have larger hitboxes and grant movement. Skills have a chance to crit depending on your equipped weapon.
+
+<gallery widths="200" bordercolor="#FFFFFF" bordersize="none" position="center" spacing="small" hideaddbutton="true" navigation="true" columns="4">
+File:Sweeping Strike Updated.gif|<b>[[Sweeping Strike]]</b>
+File:Whirlwind Spin Updated.gif|<b>[[Whirlwind Spin]]</b>
+File:Downward Smash Updated.gif|<b>[[Downward Smash]]</b>
+File:Leaping Slash Updated.gif|<b>[[Leaping Slash]]</b>
+File:Piercing Dash Updated.gif|<b>[[Piercing Dash]]</b>
+File:Infinity Slash In-game.gif|<b>[[Infinity Slash]]</b>
+File:BeamRushBetterQuality.gif|<b>[[Beam Rush]]</b>
+File:Spearitual Strike in game.gif|<b>[[Spearitual Strike]]</b>
+File:SummonPistol.gif|<b>[[Summon Pistol]]</b>
+File:Meteor Shot (in Use).gif|<b>[[Meteor Shot]]</b>
+File:Swordstorm Chain (In Use).gif|<b>[[Swordstorm Chain]]</b>
+File:Everfrost StrikeInUse.gif|<b>[[Everfrost Strike]]</b>
+File:Realm JudgementInUse.gif|<b>[[Realm Judgement]]</b>
+File:Realm Banishment Charging.gif|<b>[[Realm Banishment]]</b>
+File:Realm Banishment 10% Power.gif|<b>[[Realm Banishment|Realm Banishment In-use]]</b>
+File:Water Blast ingame.gif|<b>[[Water Blast]]</b>
+File:WaterDomainCharge.gif|<b>[[Water Domain]]</b>
+File:WaterDomainInUse.gif|<b>[[Water Domain|Water Domain In-Use]]</b>
+File:ReaperFrenzy.gif|<b>[[Reaper Frenzy]]<b>
+File:Arisearcadia.gif|<b>[[Summon Undead]]<b>
+File:Better Three Fold Slash.gif|<b>[[Cursed Three Fold Slash]]<b>
+File:Converted.gif|<b>[[Summon Rifle]]<b>
+File:minigunfire-ezgif.com-optimize.gif|<b>[[Summon Minigun]]<b>
+File:YouCut 20261015 142156398-ezgif.com-video-to-gif-converter.gif|<b>[[Solstice Echoes|Solstice Echoes Idle]]<b>
+File:YouCut 20261015 142318048-ezgif.com-optimize.gif|<b>[[Solstice Echoes|Solstice Echoes In-Combat]]<b>
+</gallery>
+
+<h2>Burst Mode </h2>
+'''Burst Mode''' is a passive ability that remains active for the duration of being in combat. As you constantly attack a mob or player, you gain a attack speed increase that ramps up to a upper limit the more you hit that target. ''This buff disappears after you don't deal consistent damage to any mob or player after a certain time.''
+
+In every five hits dealt to any mob or player, it would increase hit-rate speed by about 0.5 hits per second. There are two phases to this active condition:   
+*The first 5 hits will increase the hit-rate from 1.8 hits per second to 2.3 hits per second. The corners of your screen darkens and yellow lightning appear from random swings.
+* The following next 5 hits will increase the Hit-rate from 2.3 hits per second to 3.1 hits per second. This is the max bonus Burst Mode provides at a 1.0 hit-rate net increase total.
+
+The '''Burst Mode''' orange swing effects are client-sided, meaning that only you can see them. Other players can see the increased hit-rate, however.
+<gallery position="center">
+File:BurstMode.gif
+</gallery>
+
+<h2>Buff Skills</h2>
+'''Buff Skills''' are abilities that increase the stats of the player in some way. These skills don't deal any damage, but provide useful effects to the player. <gallery widths="200px" bordercolor="#FFFFFF" bordersize="none" position="center" spacing="small" hideaddbutton="true" navigation="true" columns="4">
+File:Summon tree.gif|[[Summon Tree]]
+File:Heal (In Use).gif|[[Heal]]
+File:1 Block Animation lemon.gif|[[Block]]
+File:Cursed Enhancement.gif|[[Cursed Enhancement]]
+File:Mendingin-use.gif|[[Mending Spirit]]
+</gallery>
+
+<h2>Hybrid Skills</h2>
+'''Hybrid Skills''' are abilities that are considered both '''Combat''' and '''Buff''' skills.
+<gallery widths="200" bordercolor="#FFFFFF" bordersize="none" position="center" spacing="small" hideaddbutton="true" navigation="true">
+File:VampRampInGame.gif|[[Vampiric Rampage]]
+File:Eggsellent Shield Activation.gif|[[Eggsellent Shield]]
+</gallery>
+
+<h2>Passive Skills</h2>
+'''Passive Skills are abilities that the player does not need to activate once equipped. Currently, only one can be used through [[Companions]], and it will provide 1-2 benefits.'''
+<gallery widths="200" bordercolor="#FFFFFF" bordersize="none" position="center" spacing="small" hideaddbutton="true" navigation="true">
+File:Crimson Dragon.gif|Dragon Pals
+File:Hellfire PumpkinGif.gif|Pumpkin
+File:Heartstruck Bear in game GIF.gif|Bear
+File:Egg of Despair Gif.gif| Eggs
+File:Miniatheon.gif|Mini Atheon Nuke
+</gallery>
+
+== Trivia==
+*Prior to a patch, the [[Animation Packs|Berserker Animation Pack]] was bugged and did not correctly speed up with '''Burst Mode'''.
+*From release of '''Version 158''', several skills received new icons during Christmas 2021. Original concepts of this art were done by a [[Developers/Contributors|contributor]] before being recolored for release.
+*The screen shake effect from '''Burst Mode''' can be disabled in the Settings menu. Additionally, you don't actually need to deal damage to a player to activate Burst Mode's effects. If PvP is disabled and you attack them anyway, you still still gain '''Burst Mode'''<nowiki/>'s attack speed bonus.
+*'''Infinity Slash''' is the first and only exclusive skill from a [https://roblox.fandom.com/wiki/Powers ROBLOX event], and it is no longer available by any means.
+*'''Summon Pistol''' was added with [[Hypersiddia|Hypersiddia's]] release, on '''July 4th, 2020''', and is the first skill to be obtained as a drop.
+*On mobile/Xbox, the '''Summon Pistol,''' the '''Summon Tree''' and the '''Cursed Enhancement''' will be available in your skill hotbar once obtained. You may need to join a different server for it to register or switch weapons.
+**Skills now appear as regular drops as of '''August 11th, 2023'''.
+*'''Heal''' was added during the [[Egg Realm (SB2 Event)|Egg Realm]] Easter event, released on '''April 4th, 2021'''.
+*'''Spirit Dash''' was added on '''March 12th, 2023'''.
+*'''Cursed Enhancement''' was added on '''May 10th, 2023'''.
+*As of '''Version 182''' the description for '''Cursed Enhancement''' incorrectly reads ''strengh'' instead of ''strength.''
+*'''Swordstorm Chain''' and '''Meteor Shot''' were added with the release of [[Sector-235|Sector - 235]] on '''July 24th, 2023'''.
+*'''Vampiric Rage''' was added during the [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow (2023)]] event, released on '''October 29th, 2023'''.
+*'''Everfrost Strike''' was added during the [[Frosty Fields]] event, released on '''February 19th, 2024'''.
+*'''Mending Spirit''' was added on '''August 3rd, 2024'''.
+*'''Shadow Step''' was added on '''August 10th, 2024'''.
+*'''Eggsellent Shield''' was added on '''April 30th, 2025'''.
+*'''Realm Judgement''' was added on '''August 17th, 2025'''.
+*'''Realm Banishment''' was added to the game on '''September 4th, 2025'''.
+*'''Spearitual Strike''' was added on '''September 27th, 2025'''.
+*'''Water Domain''' and '''Water Blast''' were added on '''October 19th, 2025'''.
+*'''Reaper Frenzy''', '''Summon Undead''' and '''Cursed Three Fold Slash''' were added on '''December 15th, 2025'''.
+
+[[Category:Information]]
+[[Category:Skills]]

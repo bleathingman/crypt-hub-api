@@ -1,0 +1,36 @@
+{{Mob infobox
+|image = <gallery>
+FrenzyBoarI.png | In-game
+Frenzy Boar SAO.webp | Anime
+</gallery>
+|found = [[Virhst Woodlands]]
+|type = Mob
+|respawn time = 15s
+|exp = 4
+|vel = 1 - 5
+|hp = 50
+|dmg = 10
+ |drops =
+*[[Light Greatsword]] [[File:Light Greatsword.png|20x20px]]
+*[[Light Fields Armor]] [[File:Light Fields Armor.png|20x20px]]
+|description = A blue muscular boar, angered with malice and ready to attack with its horns.
+}}
+==Overview ==
+'''Frenzy Boar''' is a mob found in the [[Virhst Woodlands]]. It has 50 HP and spawns every 15 seconds.
+
+When defeated, the player will obtain 4 [[Experience]] and 1 - 5 [[Vel]]. It has 4% chance to drop [[Light Greatsword]] or [[Light Fields Armor]].
+
+== Trivia==
+*This is the weakest mob in the entire game, serving as an easy way for starting players to get used to combat without having too much trouble.
+* Before being remodeled, '''Frenzy Boars''' used to drop [[Blade of Grass]]. Since then, it had no drops aside from experience and Vel until a minor update in October 2022 which added [[Light Fields Armor]] and [[Light Greatsword]] to its drop table.
+*The mob itself is based on the weakest mob in the anime/manga ''Sword Art Online'', where we see Kirito teasing Klein about struggling to defeat one of the boars.
+*At only 15 seconds, this mob has the quickest respawn time in the game.
+**This is most likely so there is plenty of '''{{PAGENAME}}'''s roaming around for new players.
+*Dealing only 10 damage, it would take 80,165 frenzy boars attacking at the same exact time to kill a max level player in the best armor upgraded to max level, while also wearing the best shields.
+**The amount of [[Experience]] gained from killing all those frenzy boars is about 320,660. This is enough to boost a level 1 player to level 68. 
+***This amount of xp is equivalent to killing [[Saurus, the All-Seeing]] (Floor 11 main boss) 10 times.
+* To reach the maximum level, you would need to kill 16,000,000 of this mob.
+**This is roughly the population of Zimbabwe.
+[[Category:Mobs]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]

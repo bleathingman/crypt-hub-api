@@ -1,0 +1,146 @@
+{{RotatingFloors|floor=12.25|type=floor}}{{Location infobox
+|image = <gallery>
+Blossom Mini-floor Preview.png | Preview 1
+Eternal Garden Floor Icon.png | Preview 2
+Blossom Mini-floor Azeis Arena.png | Azeis Arena
+</gallery>
+|floor = 12.25 (Mini Floor)
+|level = 300-400
+|theme = F12E
+|type = Inhabited
+|inhabitants = 
+*[[Ancient Blossom Knight]]
+*[[Eternal Blossom Knight]]
+*[[File:MinibossIcon.png|20px]] [[Tworz, The Ancient]]
+*[[File:BossIcon.png|20px]] [[Azeis, Spirit of the Blossom]]
+|description=A small, blossoming forest full of cherry trees and pink grass.}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a rotating mini-floor <small>(neither [[Sector-235|floor 12]] nor floor 13)</small> of Swordburst 2. It was called floor 12.5 by most people. It appears to be a small, blossoming cherry tree forest with two mobs, [[Eternal Blossom Knight]] and [[Ancient Blossom Knight]], one mini-boss, [[Tworz, The Ancient]], and one main boss, [[Azeis, Spirit of the Blossom]].
+
+'''Clarification and disambiguation:''' After the release of the second mini floor 12.5 - [[Glutton's Lair]], this floor is now called 12.25 to not get both floors confused (This is only in the Wiki to concisely separate the content; in the game, these two floors are correctly called F12.5, mini-floor, or rotating floor).
+
+Access to this floor is granted to players upon defeating [[Atheon]] in [[Atheon's Realm]].
+
+==Interactive Map==
+<interactive-map name="Eternal Garden (F12.25)" />
+
+==Rotation Data==
+{| class="article-table" border="1" style="background-color:#202020; color:white; width: 100%"
+! Predecessor
+! Floor Release
+! Floor Removal
+! Total Days
+! Successor
+|-
+| None
+| March 31st, 2024
+| August 3rd, 2024
+| 125 Days
+| [[Glutton's Lair]]
+|-
+| [[Glutton's Lair]]
+| December 31st, 2024
+| June 13th, 2025
+| 164 Days
+| [[Glutton's Lair]]
+|-
+|[[Glutton's Lair]]
+|June 13th, 2025
+|January 27th, 2026
+|228 days
+| [[Glutton's Lair]]
+|-
+|[[Glutton's Lair]]
+|April 5th, 2026
+|June 9th, 2026
+| 66 days
+|[[Glutton's Lair]]
+|-
+|[[Glutton's Lair]]
+| September 22nd, 2026
+| -
+| On going
+| -
+|}
+
+==Trivia== 
+*This is one of the only floors with background ambience. To hear it better, toggle the Mute Music option in the settings tab in-game.
+*This floor was originally going to be called "Sakura Blossoms".
+**"Sakura" is the Japanese word for cherry blossom.
+*'''{{PAGENAME}}''', '''Atheon's Realm''' and '''Glutton's Lair''' are the only non-event mini-floors with mobs that can deal damage to the player.
+**They are also the only three mini-floors with mobs that don't have any chests that spawn.
+*On '''May 6th''', the damage of the weapons were buffed, to balance the scaling properly. <small>(Common, Uncommon, Rare)</small>
+**On February 28th, 2025, the amount of Vel obtained from mobs was buffed.
+
+==Drops==
+<div style="border: 1px solid #d797b8; padding: 2px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 5px; clear: both;">
+<b><center>Tribute dropped on this floor.</center></b>
+</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="90" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1" bordercolor="#d797b8" bordersize="1" ;="" clear:="" both;"="">
+Chaos Bringer.png|<center><b><big>[[Chaos Bringer]]</big></b></center>|link=Chaos Bringer
+</gallery>
+|}
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #d797b8" | Enemy
+! style="text-align:center; background-color: #d797b8" | Respawn Time
+! style="text-align:center; background-color: #d797b8" | Health
+! style="text-align:center; background-color: #d797b8" | Exp
+! style="text-align:center; background-color: #d797b8" | Damage
+! class="unsortable" style="text-align:center; background-color: #d797b8" | Vel
+! class="unsortable" style="text-align:center; background-color: #d797b8" | Drops
+|-
+|[[Ancient Blossom Knight]]
+|30s
+|900,000
+|6,000
+|35,000
+|5,000-7,000
+|{{ItemIcon|Petal Slasher}}{{ItemIcon|Sakura Dreams}}{{ItemIcon|Lightbane}}{{ItemIcon|Brownthorn}}{{ItemIcon|Caelum}}
+|-
+|[[Eternal Blossom Knight]]
+|30s
+|1,000,000
+|8,000
+|55,000
+|7,000-9,500
+|{{ItemIcon|Leaf Longsword}}{{ItemIcon|Verun}}{{ItemIcon|Sakura Cleaver}}{{ItemIcon|Shiver}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #d797b8" | Enemy
+! style="text-align:center; background-color: #d797b8" | Respawn Time
+! style="text-align:center; background-color: #d797b8" | Health
+! style="text-align:center; background-color: #d797b8" | Exp
+! style="text-align:center; background-color: #d797b8" | Damage
+! class="unsortable" style="text-align:center; background-color: #d797b8" | Vel
+! class="unsortable" style="text-align:center; background-color: #d797b8" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Tworz, The Ancient]]</b>
+|45s
+|50,000,000
+|35,000
+|150,000
+|20,000-30,000
+|{{ItemIcon|Blossom Slicer}}{{ItemIcon|Elysium}}{{ItemIcon|Blossom Piercer}}{{ItemIcon|Deadlock}}{{ItemIcon|Hippolyta}}{{ItemIcon|Ivory Titan}}
+|-
+|[[File:BossIcon.png|20px]] <b>[[Azeis, Spirit of the Blossom]]</b>
+|1m
+|80,000,000
+|80,000
+|250,000
+|40,000-80,000
+|{{ItemIcon|Sakura's Demise}}{{ItemIcon|Spirit Blossom}}{{ItemIcon|Lord's Warcry}}{{ItemIcon|Sakura's Embrace}}{{ItemIcon|Sakura Paradise}}{{ItemIcon|Abyss Sentinel}}
+|}
+
+[[Category:Locations]]
+[[Category:Eternal Garden]]
+[[Category:Mini-Floor]]
+[[Category:Floors]]
+[[Category:F12.25]]
+[[Category:Rotating Floors]]
+[[Category:Information]]

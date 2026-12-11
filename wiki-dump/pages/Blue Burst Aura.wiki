@@ -1,0 +1,27 @@
+{{NoItem}}
+{{Item infobox
+|image = <gallery>
+Blue Burst Aura.png | Icon
+In-gameBlueBurst.png | In-game Photo
+Blue Burst BA In-game GIF.gif | In-game GIF
+</gallery>
+|type = Accessory
+|obtain = [[Burst Store]]
+* 400R$
+|rarity = Rare
+|description = A blue full body aura that'll make you look like a Super Saiyan Blue from Dragon Ball Super once equipped.
+|level=1}}
+
+==Overview==
+[[Blue Burst Aura]] is a <span style="color:#117CAE">Rare</span> level 1 accessory, purchasable for 400R$ in the [[Burst Store]].
+
+== Trivia ==
+*[[Blue Burst Aura]] is inspired by ''Dragon Ball Super's,'' mai<nowiki/>n character's transformation, "''Super Saiyan Blue" which is also known as "Super Saiyan God Super Saiyan"''
+* This aura is a full-body aura. Not equipable to weapons.
+* If this body aura and [[Orange Burst Aura]] are both equipped to the user, it will merge to show a white burst body aura.
+[[Category:Accessory]]
+[[Category:Rare]]
+[[Category:Burst Store]]
+[[Category:Aura]]
+[[Category:Robux]]
+[[Category:Level 1]]

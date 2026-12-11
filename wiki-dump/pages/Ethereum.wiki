@@ -1,0 +1,29 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Ethereum.png | Icon
+Etheringame.jpg | In-game
+</gallery>
+|type = Longsword
+|obtain = [[Helmfirth Weapon Shop]]
+|level = 55
+|rarity = Common
+|crit = 12%
+|dmg = Clean: 524
+Max: 733
+|cost=[[File:ShopVelIcon.png|20px]] 30,000
+|description=A replica of a fabled warrior's pair of longswords.}}
+
+== Overview ==
+'''Ethereum''' is a <span style="color:#AEAEAE">Common</span> level 55 longsword, purchasable for 30,000 [[Vel]] from the [[Helmfirth Weapon Shop]] in [[Helmfirth]]. It has a 12% critical chance and does 524 damage. When [[Upgrading|upgraded]] to +10, it does 733 damage.
+
+== Trivia ==
+*'''Ethereum''' is often paired with [[Necrobrand Longsword]] or [[Endarkener]] to imitate [https://swordartonline.wikia.com/wiki/Kirigaya_Kazuto Kirito], the protagonist from the [https://en.wikipedia.org/wiki/Sword_Art_Online Sword Art Online] anime. These swords resemble his [https://swordartonline.wikia.com/wiki/Dark_Repulser Dark Repulser] and [https://swordartonline.wikia.com/wiki/Elucidator Elucidator].
+[[Category:Common]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Level 55]]
+[[Category:Longsword]]
+[[Category:Shop Item]]
+[[Category:Weapons]]
+[[Category:1HSword]]

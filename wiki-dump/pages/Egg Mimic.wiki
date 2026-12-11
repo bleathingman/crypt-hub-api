@@ -1,0 +1,49 @@
+{{unavailable|type=Mini-boss}}
+{{Mob infobox
+|name=Egg Mimic
+|type=Event Mob
+|found=*<s>[[Egg Realm (SB2 Event)|Egg Realm 2021]]</s>
+*<s>[[Egg Realm 2025 (SB2 Event)|Egg Realm 2025]]</s>
+*<s>[[Egg Realm 2025 (SB2 Event)|Egg Realm 2025]]</s>
+*[[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]
+|respawn time=45s
+|dmg=6%
+|hp=225 Hits
+|exp=250
+|vel=75 - 350
+|drops=2023/2025/2026
+* [[Redeemer]] [[File:Redeemer.png|20x20px]]
+* [[Sword of Sunday]] [[File:Sword of Sunday.png|20x20px]]
+* [[Iridescent Breeze]] [[File:Iridescent Breeze.png|20x20px]]
+* [[Easters Shock]] [[File:Easters Shock.png|20x20px]]
+* [[Midnight Bunny Helm]] [[File:Midnight Bunny Helm.png|20x20px]]
+* [[Upgrade Crystal]] [[File:Rare Upgrade Crystal.png|20x20px]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+2021
+* [[Leaf Blade]] [[File:Leaf Blade.png|20x20px]]
+* [[Egg Smasher]] [[File:Egg Smasher.png|20x20px]]
+* [[Bloodshard]] [[File:Bloodshard.png|20x20px]]
+* [[Floria’s Gift]] [[File:Floria’s Gift.png|20x20px]]
+* [[Prismatic Apex]] [[File:Prismatic Apex.png|20x20px]]
+* [[Upgrade Crystal]] [[File:Rare Upgrade Crystal.png|20x20px]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+* [[Yellow Cape]] [[File:Yellow Cape.png|20x20px]]
+* [[Pink Cape]] [[File:Pink Cape.png|20x20px]]
+* [[Purple Cape]] [[File:Purple Cape.png|20x20px]]
+|image=[[File:RobloxScreenShot20210404 200800985 (2).png]]|description=A mob disguised as an egg, using a long tongue as its method of attack.}}
+
+==Overview ==
+'''Egg Mimic (2023/2025/2026)''' is a mob/mini-boss found in the [[Egg Realm 2023 (SB2 Event)|Egg Realm 2023]], [[Egg Realm 2025 (SB2 Event)|Egg Realm 2025]] and [[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]. It has 225 hits of HP and spawned every 45 seconds. When defeated, the player would obtain 250 [[Experience]] and 75-350 [[Vel]]. It has a 1.5% chance to drop [[Rare Upgrade Crystal]], [[Sword of Sunday]] or [[Redeemer]], a 0.66% chance to drop [[Easters Shock]],a 2% chance to drop [[Iridescent Breeze]], a 0.1% chance to drop a [[Legendary Upgrade Crystal]] and a 1% chance to drop [[Midnight Bunny Helm]].
+
+'''Egg Mimic (2021)''' was the main boss found in the [[Egg Realm (SB2 Event)|Egg Realm 2021]]. They had 500 hits of HP and spawned every 35 seconds. When defeated, the player would obtain 250 [[Experience]] and 50-500 [[Vel]].
+It had 2% chance to drop a [[Leaf Blade]], a 1.5% chance to drop a [[Upgrade Crystal|Rare Upgrade Crystal]], a 1% chance to drop [[Egg Smasher]], [[Bloodshard]], [[Yellow Cape]], [[Pink Cape]], [[Purple Cape]], a 0.1% chance to drop [[Upgrade Crystal|Legendary Upgrade Crystal]] , a 0.04% chance to drop [[Prismatic Apex]] and a 0.08% chance to drop [[Floria’s Gift]].
+==Trivia== 
+*This mob dropped the highest amount of items in the entire game, tied with [[Sa'jun (Catacombs)]].
+*The unofficial name of the mob refers to what the model was: a mob '''mimicking''' an '''egg'''.
+*Despite eggs being small in comparison, this mob was significantly larger than the average player.
+*This was the only enemy to lack an HP bar or name tag, though this may have been intentional.
+*The name 'Egg Mimic' was simply a name given due to its resemblance to a Chest Mimic from many fantasy games.
+*There were two '''Egg Mimics''' in the '''Egg Realm''', much like how there are two [[Pearl Guardian|Pearl Guardians]] in [[Redveil Grove]].
+**This has since been changed with the '''Redveil Grove''' 3rd revamp of the entire map and it made '''Pearl Guardian''' have only one spawn.
+*The '''Egg Mimic''' has been brought back again in the 2023 Easter Event with new drops.
+*It has once again made a return with one new drop in the 2025 Easter Event.
+
+[[Category:Mobs]]

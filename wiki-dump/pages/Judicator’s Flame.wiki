@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox
+|name=Judicator’s Flame
+|image=<gallery>
+Judicator’s Flame.png | Icon
+Judicator'sFlame.png | In-game
+JudicatorsFlameInGameGif.gif | Effect
+</gallery>
+|type=Dagger (Longsword)
+|rarity=Legendary
+|level=450
+|dmg=Clean: 38,525
+Max: 77,050
+|crit=35%
+|obtain=[[The Between#Reward Chest|Reward Chest]]
+|abilities=+20% Health Regeneration
++38% Stamina Regeneration
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Legendary}} level 450 Longsword, dropped by [[The Between#Reward Chest|Reward Chest]] in [[The Between]]. It has a 35% critical chance and does 38,525 damage. When [[Upgrading|upgraded]] to +20, it does 77,050 damage. In addition, it grants the user a +20% health regeneration buff and +38% stamina regeneration buff.
+
+The drop rate for this item is '''0.4%''' on Normal, '''0.48%''' on Hard, and '''0.6%''' on Elite.
+
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:Level 450]]
+[[Category:Drop Item]]
+[[Category:Drop]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Items]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

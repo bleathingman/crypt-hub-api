@@ -1,0 +1,28 @@
+{{Mob infobox
+|image = Firefly.png
+|found = [[Entoloma Gloomlands]]
+|hp = 12,000
+|dmg = 425
+|respawn time = 30s
+|exp = 131
+|drops =
+*[[Vitreous]][[File:Vitreous.png|20x20px]]
+*[[Hip Firefly Jar]] [[File:Hip Firefly Jar.png|20x20px]]
+|vel = 30 - 135
+|description = A giant firefly with a pair of large, spherical, red eyeballs and a glowing abdomen.
+|type=Mob}}
+
+== Overview ==
+The '''Firefly''' is a mob found in the [[Entoloma Gloomlands]]. This mob has a 2% chance to drop [[Vitreous]] or [[Hip Firefly Jar]]. 
+
+== Trivia ==
+* The nametag and the health bar for this mob frequently do not appear as a glitch.
+** This and the [[Egg Mimic]], which is intentional are the only enemies to not have nametags, granted the '''Firefly''' varies between having and lacking one.
+**This bug has since been fixed for the mob.
+* This mob is hard to escape because it usually moves faster than the player.
+*This mob more closely resembles a real-world hornet than a Firefly due to the appearance of the abdomen.
+[[Category:F7]]
+[[Category:Mobs]]
+[[Category:Entoloma Gloomlands]]
+[[Category:Dungeon]]
+[[Category:Insect]]

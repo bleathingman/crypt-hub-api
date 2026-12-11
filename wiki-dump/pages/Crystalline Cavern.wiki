@@ -1,0 +1,101 @@
+{{unavailable|type=location|desc=The [[Frosty Fields]] is over.}}
+{{Location infobox
+|image = 
+<gallery>
+Crystalline Cavern.png
+</gallery>
+|floor = 
+*[[Frosty Fields 2024]]
+*[[Frosty Fields|Frosty Fields 2023]]
+|level = 32-250<big>+</big>
+|type = Event
+|theme=WinterEvent
+|inhabitants = 
+*[[Gemulite]]
+*[[Crystalite]]
+*[[Icy Imp]]
+*[[File:MinibossIcon.png|20x20px]] [[Kloff, Marauder of the Frost]]
+}}
+==Overview==
+'''{{PAGENAME}}''' is a located of [[Frosty Fields 2024|Frosty Fields]]. This area is inhabited by [[Gemulite|Gemulites]], [[Crystalite|Crystalites]], [[Dark Frost Goblin|Dark Frost Goblins]], [[Icy Imp|Icy Imps]] and [[Kloff, Marauder of the Frost]].
+
+A large cave with two paths: the left path led to the main boss, while the right path took you to a mountain where a mini-boss resided.
+
+==Drops==
+===2024===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #1073c1" | Enemy
+! style="text-align:center; background-color: #1073c1" | Respawn Time
+! style="text-align:center; background-color: #1073c1" | Health
+! style="text-align:center; background-color: #1073c1" | Exp
+! style="text-align:center; background-color: #1073c1" | Damage
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Vel
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Drops
+|-
+|[[Crystalite]] & [[Gemulite]]
+|30s
+|25 Hits
+|60
+|3%
+| 10-40
+| {{ItemIcon|Holiday Serpent's Crescent}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} 
+|-
+|[[Icy Imp]]
+|30s
+|30 Hits
+|80
+|4%
+|10-50
+|{{ItemIcon|Icebreaker}} {{ItemIcon|Peppermint Scythe}} {{ItemIcon|Peppermint Harvester}} {{ItemIcon|Frostbite Javelin}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Kloff, Marauder of the Frost]]'''
+|45s
+|400 Hits
+|400
+|8%
+|4,000-8,000
+|{{ItemIcon|Winter Merchant}} {{ItemIcon|Nutcracker}} {{ItemIcon|Abridged Amethyst}} {{ItemIcon|Atomizer}} {{ItemIcon|Luminous Blade}} {{ItemIcon|Guardian's Icy Fang}} {{ItemIcon|Gift of Everfrost}}
+|}
+
+===2023===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #1073c1" | Enemy
+! style="text-align:center; background-color: #1073c1" | Respawn Time
+! style="text-align:center; background-color: #1073c1" | Health
+! style="text-align:center; background-color: #1073c1" | Exp
+! style="text-align:center; background-color: #1073c1" | Damage
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Vel
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Drops
+|-
+|[[Crystalite]] & [[Gemulite]]
+|30s
+|25 Hits
+|60
+|3%
+| 10-40
+| {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Icy Imp]]
+|30s
+|30 Hits
+|80
+|4%
+|10-50
+|{{ItemIcon|Icebreaker}} {{ItemIcon|Peppermint Scythe}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Kloff, Marauder of the Frost]]'''
+|45s
+|400 Hits
+|400
+|8%
+|250-400
+|{{ItemIcon|Winter Merchant}} {{ItemIcon|Nutcracker}} {{ItemIcon|Abridged Amethyst}} {{ItemIcon|Atomizer}} {{ItemIcon|Gift of Everfrost}}
+|}
+
+==Trivia==
+*For the same reason as with the mini-boss Rat's area, the mini-boss couldn't have a named zone, even though it was located at the top of a mountain.
+[[Category:Locations]]
+[[Category:Frosty Fields]]
+[[Category:Event]]
+[[Category:Level 40]]
+[[Category:Level 200]]

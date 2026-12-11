@@ -1,0 +1,33 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = Decayed Warrior..png
+|found = *[[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow 2024]]
+*[[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow 2023]]
+*[[Mistshroud Glade]]
+*[[Elkwood Wasteland]]
+|respawn time = 30s
+|hp = 30 Hits
+|exp = *40 (2023)
+*1,444 (0.003%) (2024)
+|drops = *[[Excomunicator]] [[File:Excomunicator.png|20x20px]]
+*[[Candy Bags]] [[File:Small Candy Bag.png|20x20px]][[File:Big Candy Bag.png|20x20px]]
+*[[Spooky Craft Items]] [[File:Cursed Bone.png|20x20px]]
+|vel = 50-75
+|type=Event Mob
+|dmg=*4% HP (2023)
+*3% HP (2024)}}
+
+== Overview ==
+The '''{{PAGENAME}}''' is a mob found in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. It has 30 hits of HP and spawns every 30s.
+
+When defeated, it grants the player 1,444 (0.003%) [[Experience]] and 50 - 75 vel. It has a 3% chance to drop [[Excomunicator]], a 1.3% chance to drop [[Cursed Bone]], a 1% chance to drop [[Big Candy Bag]], and a 3% chance to drop [[Small Candy Bag]].
+
+==Trivia== 
+*'''Decayed Warrior''' shares the same model and has similar name with [[Undead Warrior]]
+
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Spooky Hollow]]
+[[Category:Spooky Hollow 2023]]
+[[Category:Spooky Hollow 2024]]

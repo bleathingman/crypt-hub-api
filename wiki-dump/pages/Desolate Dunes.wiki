@@ -1,0 +1,207 @@
+{{Location infobox
+|floor = 5
+|theme = F5
+|level = 40 - 50+
+|type = Inhabited
+|inhabitants = 
+*[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+*[https://swordburst2.fandom.com/wiki/Chests#Gold Gold Chest]
+*[[Girdled Lizard]]
+*[[Angry Cactus]]
+*[[Desert Vulture]]
+*[[Sand Scorpion]]
+*[[Giant Centipede]]
+*[[Green Patrolman]]
+*[[Centaurian Defender]]
+*[[Patrolman Elite]]
+*[[File:MinibossIcon.png|20px]] [[Fire Scorpion]]
+*[[File:BossIcon.png|20px]] [[Sa'jun the Centurian Chieftain]]
+<center>Removed</center>
+* <s>[[Chests|Wood Chest]]</s>
+|image = <gallery>
+Desolates Dunes SB2.png | Preview
+F5 Revamp.png | Preview (Old)
+F5_Thumb.png | Preview (Oldest)
+</gallery>
+|description = Hence the name, this floor is rather lonely, inhabited by a small variety of seemingly normal monsters. Filled with cliffs and sand, players have a hard time finding their way around.}}
+==Overview==
+'''Desolate Dunes''' was released in '''Version 40'''. It is the fifth floor of the game. It has a desert/canyon theme. It is an inhabited floor, consisting of 6 different sub-areas.
+
+*[[Desert Ruins]]
+*[[Oasis Valley]]
+*[[Scorpion's Dwelling]]
+*[[Barren Cave (F5)|Barren Cave]]
+*[[Centaurian Province]]
+*[[Sajun's Palace]]
+
+Players can gain access to this floor by defeating the boss of the [[Hidden Wilds]], [[Irath the Lion]].
+<br style="clear:both;" />
+
+==Interactive Map==
+<interactive-map name="Desolate Dunes (F5)" />
+
+==Trivia==
+*This Floor's design is inspired off Taurarus, the 5th floor from ''SwordBurst Online''.
+*The exterior of the boss dungeon is structured a bit like a sand castle.
+*There was an secret meme on the mini-boss Dungeon. If you looked by the sides corners. You would eventually find it. This was removed along with the mini-boss dungeon in the first remaster of the floor and has not returned with the re-added mini-boss dungeon in the second remaster.
+
+*The dungeon of this floor is extremely useful for [[experience]] grinding, due to the large quantity of mobs and their fast respawn times.
+**Additionally, it can be very useful for [[Upgrade Crystal|crystal]] grinding as the mobs all drop rare items, plus one drops an uncommon item, too.
+
+==Drops==
+<div style="border: 1px solid #566195; padding: 2px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 5px; clear: both;">
+<b><center>Tribute dropped on this floor.</center></b>
+</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="90" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1" bordercolor="#566195" bordersize="1" ;="" clear:="" both;"="">
+Gilded Slash.png|<center><b><big>[[Gilded Slash]]</big></b></center>|link=Gilded Slash
+</gallery>
+|}
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c58f38" | Enemy
+! style="text-align:center; background-color: #c58f38" | Respawn Time
+! style="text-align:center; background-color: #c58f38" | Health
+! style="text-align:center; background-color: #c58f38" | Exp
+! style="text-align:center; background-color: #c58f38" | Damage
+! class="unsortable" style="text-align:center; background-color: #c58f38" | Vel
+! class="unsortable" style="text-align:center; background-color: #c58f38" | Drops
+|-
+|[[Girdled Lizard]]
+|30s
+|6,000
+|135
+|300
+|100 - 150
+| {{ItemIcon|Sandstone Rapier}}
+|-
+|[[Angry Cactus]]
+|30s
+|7,750
+|150
+|365
+|100 - 150
+| {{ItemIcon|Golden Blade}}
+|-
+|[[Desert Vulture]]
+|30s
+|9,250
+|155
+|400
+|100 - 150
+| {{ItemIcon|Aurum Claw}} {{ItemIcon|Paladin Armor}}
+|-
+|[[Giant Centipede]]
+|30s
+|10,000
+|195
+|440
+|150 - 175
+| {{ItemIcon|Rock Claymore}}
+|-
+|[[Sand Scorpion]]
+|30s
+|11,000
+|195
+|430
+|150 - 175
+| {{ItemIcon|Sabaku}} {{ItemIcon|Desert Shroud}}
+|-
+|[[Green Patrolman]]
+|30s
+|10,000
+|205
+|300
+|150 - 175
+| {{ItemIcon|Sandgem Blade}}
+|-
+|[[Patrolman Elite]]
+|30s
+|12,000
+|220
+|430
+|150 - 175
+| {{ItemIcon|Sandstorm}} {{ItemIcon|Ruby Pillar}}
+|-
+|[[Centaurian Defender]]
+|30s
+|20,000
+|300
+|400
+|150 - 200
+| {{ItemIcon|Sunray Buster}} {{ItemIcon|Fiery Sabre}} {{ItemIcon|Sandstone Spear}} {{ItemIcon|Stamina Regen Necklace}}
+|}
+
+===Chests===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c58f38" | Chests
+! style="text-align:center; background-color: #c58f38" | Respawn Time
+! style="text-align:center; background-color: #c58f38" | Health
+! class="unsortable" style="text-align:center; background-color: #c58f38" | Vel
+! class="unsortable" style="text-align:center; background-color: #c58f38" | Drops
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+|1m 30s
+|1
+|150 - 375
+| {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Gold Gold Chest]
+|3m
+|1
+|375 - 1,500
+| {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c58f38" | Enemy
+! style="text-align:center; background-color: #c58f38" | Respawn Time
+! style="text-align:center; background-color: #c58f38" | Health
+! style="text-align:center; background-color: #c58f38" | Exp
+! style="text-align:center; background-color: #c58f38" | Damage
+! class="unsortable" style="text-align:center; background-color: #c58f38" | Vel
+! class="unsortable" style="text-align:center; background-color: #c58f38" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Fire Scorpion]]</b>
+|45s
+|65,000
+|600
+|525
+|675 - 750
+| {{ItemIcon|Desert Storm}} {{ItemIcon|Heremus}}  {{ItemIcon|Necromancer's Cloak}} {{ItemIcon|Golem Shield}} {{ItemIcon|Sun Staff}}
+|-
+|[[File:BossIcon.png|20px]] <b>[[Sa'jun the Centurian Chieftain]]</b>
+|1m 30s
+|125,000
+|1,088
+|750
+|900 - 1125
+| {{ItemIcon|Lightning Hammer}} {{ItemIcon|Flame Hammer}} {{ItemIcon|Sand Aerosol}} {{ItemIcon|Voltbrand}} {{ItemIcon|Solar Flare}} {{ItemIcon|Necromancer's Plate}} {{ItemIcon|Sunscorched}} {{ItemIcon|Sa'jun's Helmet}} {{ItemIcon|Wooden Bulwark Shield}}
+|}
+
+===Chest Removed===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c58f38" | Enemy
+! style="text-align:center; background-color: #c58f38" | Respawn Time
+! style="text-align:center; background-color: #c58f38" | Health
+! class="unsortable" style="text-align:center; background-color: #c58f38" | Vel
+! class="unsortable" style="text-align:center; background-color: #c58f38" | Drops
+|-
+|[[Chests|Wood Chest]]
+|45s
+|1
+|100 - 150
+| {{ItemIcon|Common Upgrade Crystal}}  {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+[[Category:F5]]
+[[Category:Desolate Dunes]]
+[[Category:Locations]]
+[[Category:Floors]]
+[[Category:Level 43]]
+[[Category:Level 44]]
+[[Category:Level 46]]
+[[Category:Level 48]]
+[[Category:Level 50]]

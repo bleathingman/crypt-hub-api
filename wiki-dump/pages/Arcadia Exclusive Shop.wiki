@@ -1,0 +1,586 @@
+{{Unobtainable}}
+{| class="notice" style="border: 1px solid #d10000; border-left: 8px solid #b22020; background: linear-gradient(to right, #2A2A2A, #1F1F1F); width: 100%; margin: 1em 0; padding: 12px; color: #E0FFFF; font-size: 14px;"
+| [[File:Shop111.png|30x30px|right|link=Helmfirth Exclusive Shop]] '''Remember to also visit [[Helmfirth Exclusive Shop]] for more interesting items❗❗'''
+|}
+{{Location infobox
+|floor = 1
+|theme = F1A
+|type = Town/Marketplace
+|image = <gallery>
+ArcadiaM.png | Current
+Shop arcadia.jpeg| Old</gallery>
+}}
+== Overview ==
+The '''Exclusive Shop''' is located in [[Arcadia]]. All equipments per batch update in this shop will be removed after a week, so use your [[Vel]] wisely.  
+__NOTOC__
+{| class="article-table" border="1" style="width: 100%; text-align: center; color: #ffebee; font-size: 14px; clear: both;"
+|colspan="4" style="background-color: #be804b" |<center><span style="color:#fff"><b><big>All Editions</big></b></span></center>
+|- style="background-color:#c48453;"
+|<big>[[#1|First Edition ]]</big> [[File:Reibiku.png|25px]]
+|<big>[[#2|Second Edition]]</big> [[File:Vortix.png|25px]]
+|<big>[[#3|Third Edition]]</big> [[File:Winged Slicer.png|25px]]
+|<big>[[#4|Fourth Edition]]</big> [[File:Mirage Echo.png|25px]]
+|- style="background-color:#c48453;"
+|<big>[[#5|Fifth Edition]]</big> [[File:Sandstorm V2.png|25px]]
+|<big>[[#6|Sixth Edition]]</big> [[File:Doom Albaxross.png|25px]]
+|<big>[[#7|Seventh Edition]]</big> [[File:Volcanic Core.png|25px]]
+|<big>[[#8|Eighth Edition]]</big> [[File:Cataclysmic Bone Sword.png|25px]]
+|- style="background-color:#c48453;"
+|<big>[[#9|Ninth Edition]]</big> [[File:Mauve.png|25px]]
+|}
+<br>
+
+== Shop  <span style="color:#17DC00">''(Currently Obtainable)''</span> ==
+=<mark>No merchant is currently available.</mark>=
+<!--
+Limited store from March '''23''' to March '''30''', 2025. [[File:Exclusive Shop Update 8.png|46x46px]] <span style="color:#0096DC">'''Theme:</span> Anime Style'''
+
+===Longsword===
+
+{| class="sortable article-table" style="width:100%;" border="1"
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+|-
+|[[xx]]
+|?%
+|?
+|400
+|[[File:ShopVelIcon.png|20px]] 400,000,000
+|}
+
+===Greatsword===
+
+{| class="sortable article-table" style="width:100%;" border="1"
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+|-
+|[[]]
+|?%
+|?
+|400
+|[[File:ShopVelIcon.png|20px]] 400,000,000
+|}
+
+===Katana===
+{| class="sortable article-table" style="width:100%;" border="1"
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+|-
+|[[]]
+|?%
+|?
+|400
+|[[File:ShopVelIcon.png|20px]] 400,000,000
+|}
+
+===Rapier===
+{| class="sortable article-table" style="width:100%;" border="1"
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+|-
+|[[]]
+|?%
+|?
+|400
+|[[File:ShopVelIcon.png|20px]] 400,000,000
+|}
+
+===Spear===
+{| class="sortable article-table" style="width:100%;" border="1"
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+|-
+|[[]]
+|?%
+|?
+|400
+|[[File:ShopVelIcon.png|20px]] 400,000,000
+|}
+-->
+
+
+<h2>Old Shop <span style="color:#D00000">''(Currently unobtainable)''</span> </h2>
+
+==<span id="9">Ninth Edition ==
+Limited store from October '''16th''' to November '''17th''' , 2024. [[File:Exclusive Shop Update 7.png|46x46px]] <span style="color:#0096DC">'''Theme:</span> No Theme'''
+{| class="mw-collapsible mw-collapsed article-table" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; style= text-align: center; color: #ffebee; font-size: 14px; " ;
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+!Type
+|-
+|[[Mauve]] {{ItemIcon|Mauve}}
+|8%
+|1,250
+|95
+|[[File:ShopVelIcon.png|20px]] 250,000
+|Longsword
+|-
+|[[Shadow Pierce]] {{ItemIcon|Shadow Pierce}}
+|6%
+|725
+|65
+|[[File:ShopVelIcon.png|20px]] 100,000
+|Katana
+|-
+|[[Bloodstained]] {{ItemIcon|Bloodstained}}
+|4%
+|320
+|40
+|[[File:ShopVelIcon.png|20px]] 50,000
+|Rapier
+|-
+|[[Crimson Lust]] {{ItemIcon|Crimson Lust}}
+|2%
+|80
+|18
+|[[File:ShopVelIcon.png|20px]] 5,000
+|Scythe
+|}
+
+==<span id="8">Eighth Edition ==
+Limited store from October '''6th''' to October '''16th''', 2024. [[File:Exclusive Shop Update 7.png|46x46px]] <span style="color:#0096DC">'''Theme:</span> The Legend of the Bone Sword RPG'''
+
+{| class="mw-collapsible mw-collapsed article-table" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; style= text-align: center; color: #ffebee; font-size: 14px; " ;
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+!Type
+|-
+|[[Cataclysmic Bone Sword]] {{ItemIcon|Cataclysmic Bone Sword}}
+|20%
+|1,400
+|100
+|[[File:ShopVelIcon.png|20px]] 1,000,000
+|Greatsword
+|-
+|[[Dread]] {{ItemIcon|Dread}}
+|14%
+|1,000
+|50
+|[[File:ShopVelIcon.png|20px]] 285,000
+|Greatsword
+|-
+|[[Snowflake Katana]] {{ItemIcon|Snowflake Katana}}
+|10%
+|612
+|60
+|[[File:ShopVelIcon.png|20px]] 100,000
+|Katana
+|-
+|[[Despair]] {{ItemIcon|Despair}}
+|4%
+|100
+|10
+|[[File:ShopVelIcon.png|20px]] 10,000
+|Katana
+|- 
+|[[Coleak Operate]] {{ItemIcon|Coleak Operate}}
+|5%
+|324
+|40
+|[[File:ShopVelIcon.png|20px]] 30,000
+|Spear
+|}
+
+==<span id="7">Seventh Edition ==
+Limited store from September '''7th''' to October '''6th''', 2024. [[File:Exclusive Shop Update 6.png|46x46px]] <span style="color:#0096DC">'''Theme:</span> No Theme'''
+
+{| class="mw-collapsible mw-collapsed article-table" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; style= text-align: center; color: #ffebee; font-size: 14px; " ;
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+!Type
+|-
+|[[Gilded Excalibur]] {{ItemIcon|Gilded Excalibur}}
+|2%
+|26
+|10
+|[[File:ShopVelIcon.png|20px]] 5,000
+|Longsword
+|-
+|[[Universal Oblivion]] {{ItemIcon|Universal Oblivion}}
+|4%
+|105
+|24
+|[[File:ShopVelIcon.png|20px]] 18,000
+|Greatsword
+|-
+|[[Frostmourne]] {{ItemIcon|Frostmourne}}
+|10%
+|1,115
+|80
+|[[File:ShopVelIcon.png|20px]] 55,000
+|Greatsword
+|-
+|[[Frostfang Rapier]] {{ItemIcon|Frostfang Rapier}}
+|8%
+|591
+|60
+|[[File:ShopVelIcon.png|20px]] 40,000
+|Rapier
+|-
+| colspan="6" |<center><span style="color:#44ADFF">----</span></center>
+|-
+!Name
+!Defense
+!Level
+!Cost
+!Type
+|-
+|[[Volcanic Core]] {{ItemIcon|Volcanic Core}}
+|2,362
+|100
+|[[File:ShopVelIcon.png|20px]] 85,000
+|Accessories
+|}
+
+==<span id="6">Sixth Edition ==
+Limited store from August '''24th''' to September '''7th''', 2024. [[File:Exclusive Shop Update 5.png|46x46px]] <span style="color:#0096DC">'''Theme:</span> Cyberpunk'''
+
+{| class="mw-collapsible mw-collapsed article-table" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; style= text-align: center; color: #ffebee; font-size: 14px; " ;
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+!Type
+|-
+|[[Silver's Edge]] {{ItemIcon|Silver's Edge}}
+|14%
+|106
+|24
+|[[File:ShopVelIcon.png|20px]] 15,000
+|Longsword
+|-
+|[[Scarlet Steel]] {{ItemIcon|Scarlet Steel}}
+|10%
+|710
+|65
+|[[File:ShopVelIcon.png|20px]] 400,000
+|Longsword
+|-
+|[[Dark Iris]] {{ItemIcon|Dark Iris}}
+|4%
+|70
+|15
+|[[File:ShopVelIcon.png|20px]] 50,000
+|Greatsword
+|-
+|[[Crimson Catastrophe]] {{ItemIcon|Crimson Catastrophe}}
+|4%
+|31
+|15
+|[[File:ShopVelIcon.png|20px]] 10,000
+|Katana
+|-
+|[[Doom Albaxross]] {{ItemIcon|Doom Albaxross}}
+|20%
+|450
+|50
+|[[File:ShopVelIcon.png|20px]] 700,000
+|Scythe
+|}
+
+==<span id="5">Fifth Edition ==
+Limited store from August '''17th''' to August '''24th''', 2024. [[File:Exclusive Shop Update 5.png|46x46px]] <span style="color:#0096DC">'''Theme:</span> Swordburst Online'''
+
+{| class="mw-collapsible mw-collapsed article-table" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; style= text-align: center; color: #ffebee; font-size: 14px; " ;
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+!Type
+|-
+|[[OG Divine Inferno]] {{ItemIcon|OG Divine Inferno}}
+|4%
+|105
+|24
+|[[File:ShopVelIcon.png|20px]] 5,000
+|Longsword
+|-
+|[[Kensai's Shadow]] {{ItemIcon|Kensai's Shadow}}
+|6%
+|341
+|40
+|[[File:ShopVelIcon.png|20px]] 25,000
+|Longsword
+|-
+|[[Sandstorm V2]] {{ItemIcon|Sandstorm V2}}
+|5%
+|1,200
+|100
+|[[File:ShopVelIcon.png|20px]] 400,000
+|Spear
+|-
+|[[Candy Spear]] {{ItemIcon|Candy Spear}}
+|10%
+|1,112
+|92
+|[[File:ShopVelIcon.png|20px]] 375,000
+|Spear
+|}
+
+==<span id="4">Fourth Edition ==
+Limited store from August '''3th''' to August '''17th''', 2024. [[File:Exclusive Shop Update 4.png|46x46px]] <span style="color:#0096DC">'''Theme:</span> Anime'''
+
+{| class="mw-collapsible mw-collapsed article-table" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; style= text-align: center; color: #ffebee; font-size: 14px; " ;
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+!Type
+|-
+|[[Lovetap]] {{ItemIcon|Lovetap}}
+|15%
+| 450
+|50 
+|[[File:ShopVelIcon.png|20px]] 750,000
+|Longsword
+|-
+|[[Abyssal's Aurora]] {{ItemIcon|Abyssal's Aurora}}
+|15%
+|900
+|75
+|[[File:ShopVelIcon.png|20px]] 400,000
+|Longsword
+|-
+| [[Mirage Echo]] {{ItemIcon|Mirage Echo}}
+|15%
+|1,425
+|100
+|[[File:ShopVelIcon.png|20px]] 750,000
+|Longsword
+|-
+|[[Crimson Conflict]] {{ItemIcon|Crimson Conflict}}
+|12%
+|450
+|50
+|[[File:ShopVelIcon.png|20px]] 150,000
+|Katana
+|-
+|[[Glided Thorn]] {{ItemIcon|Glided Thorn}}
+|5%
+|99
+|20
+|[[File:ShopVelIcon.png|20px]] 5,000
+|Rapier
+|-
+|[[Crimson Havoc]] {{ItemIcon|Crimson Havoc}}
+|5% 
+| 31
+|15 
+|[[File:ShopVelIcon.png|20px]] 1,000
+|Rapier
+|-
+|[[Willow Spear]] {{ItemIcon|Willow Spear}}
+| 6%
+|348
+|35
+|[[File:ShopVelIcon.png|20px]] 15,000 
+|Spear
+|-
+|[[Rose Reaper]] {{ItemIcon|Rose Reaper}}
+|18%
+|325
+|32
+|[[File:ShopVelIcon.png|20px]] 25,000
+|Scythe
+|-
+|[[Chromatic Spirit]] {{ItemIcon|Chromatic Spirit}}
+|9%
+|681
+|65
+|[[File:ShopVelIcon.png|20px]] 150,000
+|Scythe
+|}
+
+==<span id="3">Third Edition ==
+Limited store from July '''21st''' to July '''28th''', 2024. [[File:Exclusive Shop Update 3.png|46x46px]] <span style="color:#0096DC">'''Theme:</span> No Theme'''
+
+{| class="mw-collapsible mw-collapsed article-table" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; style= text-align: center; color: #ffebee; font-size: 14px; " ;
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+!Type
+|-
+|[[Rose Quartz Stinger]] {{ItemIcon|Rose Quartz Stinger}}
+|22% 
+|127
+|20
+|[[File:ShopVelIcon.png|20px]] 10,000
+|Longsword
+|-
+|[[Rose Gold]] {{ItemIcon|Rose Gold}}
+|20%
+|185
+|35
+|[[File:ShopVelIcon.png|20px]] 40,000
+| Rapier
+|-
+|[[Blossem TwinBlade]] {{ItemIcon|Blossem TwinBlade}}
+|27%
+|425
+|40 
+|[[File:ShopVelIcon.png|20px]] 250,000 
+|Spear
+|-
+|[[Winged Slicer]] {{ItemIcon|Winged Slicer}}
+|30%
+|580
+|55
+|[[File:ShopVelIcon.png|20px]] 700,000
+|Scythe
+|}
+
+==<span id="2">Second Edition ==
+Limited store from July '''14th''' to July '''21st''', 2024. [[File:Exclusive Shop Update 2.png|46x46px]] <span style="color:#0096DC">'''Theme:</span> No Theme'''
+
+{| class="mw-collapsible mw-collapsed article-table" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; style= text-align: center; color: #ffebee; font-size: 14px; " ;
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+!Type
+|-
+|[[Kelp Slash]] {{ItemIcon|Kelp Slash}}
+|14%
+|415
+|50
+|[[File:ShopVelIcon.png|20px]] 50,000
+|Longsword
+|-
+|[[Infernal Slasher]] {{ItemIcon|Infernal Slasher}}
+|14%
+|160
+|25
+|[[File:ShopVelIcon.png|20px]] 5,000
+|Longsword
+|-
+|[[Volio]] {{ItemIcon|Volio}}
+|20%
+|370
+|40
+|[[File:ShopVelIcon.png|20px]] 15,000
+|Rapier
+|-
+|[[Vortix]] {{ItemIcon|Vortix}}
+| 23%
+|710
+|65
+|[[File:ShopVelIcon.png|20px]] 250,000
+|Spear
+|}
+
+==<span id="1">First Edition ==
+Limited store from July '''6th''' to July '''14th''', 2024. [[File:Exclusive Shop Update 1.jpg|46x46px]] <span style="color:#0096DC">'''Theme:</span> No Theme'''
+
+{| class="mw-collapsible mw-collapsed article-table" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; style= text-align: center; color: #ffebee; font-size: 14px; " ;
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+!Type
+|-
+|[[Astral Annihilator]] {{ItemIcon|Astral Annihilator}}
+|12%
+| 8,000
+|150
+|[[File:ShopVelIcon.png|20px]] 100,000
+|Longsword
+|-
+|[[Cosmic Burst]] {{ItemIcon|Cosmic Burst}}
+|18%
+|3,800
+|200
+|[[File:ShopVelIcon.png|20px]] 10,000,000
+|Greatsword
+|-
+|[[Reibiku]] {{ItemIcon|Reibiku}}
+|15%
+|12,000
+|300
+|[[File:ShopVelIcon.png|20px]] 70,000,000
+|Greatsword
+|-
+|[[Tempo]] {{ItemIcon|Tempo}}
+|15%
+|1,400
+|100
+|[[File:ShopVelIcon.png|20px]] 500,000
+|Katana
+|-
+| colspan="6" |<center><span style="color:#44ADFF">----</span></center>
+|-
+!Name
+!Defense
+!Level
+!Cost
+!Type
+|-
+|[[Butterfly Shield]] {{ItemIcon|Butterfly Shield}}
+|37,000
+|300
+|[[File:ShopVelIcon.png|20px]] 50,000,000
+|Accessories
+|}
+
+[[Category:Limited Merchant]]
+[[Category:F1]]
+[[Category:Arcadia]]
+[[Category:Shop]]
+[[Category:Market Place]]
+[[Category:Level 10]]
+[[Category:Level 15]]
+[[Category:Level 18]]
+[[Category:Level 20]]
+[[Category:Level 24]]
+[[Category:Level 25]]
+[[Category:Level 32]]
+[[Category:Level 35]]
+[[Category:Level 40]]
+[[Category:Level 50]]
+[[Category:Level 55]]
+[[Category:Level 60]]
+[[Category:Level 65]]
+[[Category:Level 75]]
+[[Category:Level 80]]
+[[Category:Level 92]]
+[[Category:Level 95]]
+[[Category:Level 100]]
+[[Category:Level 150]]
+[[Category:Level 200]]
+[[Category:Level 250]]
+[[Category:Level 300]]
+[[Category:Weapons]]
+[[Category:Common]]
+[[Category:NPC]]
+[[Category:Accessory]]
+[[Category:Locations]]

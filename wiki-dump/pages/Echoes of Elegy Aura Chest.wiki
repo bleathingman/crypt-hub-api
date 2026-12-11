@@ -1,0 +1,62 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Echoes of Elegy Aura Chest.png|center|thumb]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Unformed Void
+| icon = Unformed Void.png
+| image1 = Unformed Void in game.png
+| image2 = Unformed Void in game gif.gif
+}}
+|-
+{{Aura Gallery
+| title = Achromatic Flame
+| icon = Achromatic Flame.png
+| image1 = Achromatic Flame in game.png
+| image2 = Achromatic Flame in game gif.gif
+}}
+|-
+{{Aura Gallery
+| title = Shadow's Light
+| icon = Shadow's Light.png
+| image1 = Shadow's Light in game.png
+| image2 = Shadow's Light in game gif.gif
+}}
+|-
+{{Aura Gallery
+| title = Cheerful Glitter
+| icon = Prismatic Concerto.png
+| image1 = Prismatic Concerto in game.png
+| image2 = Prismatic Concerto in game gif.gif
+}}
+|-
+{{Aura Gallery
+| title = Prismatic Concerto
+| icon = Cheerful Glitter.png
+| image1 = Cheerful Glitter in game.png
+| image2 = Cheerful Glitter in game gif.gif
+}}
+|-
+{{Aura Gallery
+| title = Butterspy Protection
+| icon = Butterspy Protection.png
+| image1 = Butterspy Protection in game.png
+| image2 = Butterspy Protection in game gif.gif
+}}
+|}
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

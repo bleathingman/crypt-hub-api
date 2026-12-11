@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Item infobox
+|type = Longsword
+|obtain = [[Patrolman Elite]]
+|level = 48
+|rarity = Rare
+|dmg = Clean: 389
+Max: 622
+|crit = 12%
+|image = <gallery>
+Sandstorm.png | Icon
+SandstormIG.png | In-game
+</gallery>
+|cost=None|description=A longsword typically kept by the Desolate Dunes' palace guardsmen, intended to replicate the stronger [[Sand Aerosol]].}}
+
+== Overview ==
+'''Sandstorm '''is a <span style="color:#117CAE">Rare</span> level 48 longsword, dropped by [[Patrolman Elite|Patrolmen Elite]] in the [[Desolate Dunes]]. It has a 12% critical chance and deal 389 damage. When [[Upgrading|upgraded]] to +15, it does 622 damage.
+
+The drop rate for this item is 1%.
+<br style="clear:both;" />
+
+== Trivia ==
+*'''Sandstorm''' has the same model as '''Sandduster''', a sword from ''Swordburst Online''.
+*'''Sandstorm''' shares its name with a well-known Spear from ''Swordburst Online''.  In the first game it was an extremely popular item, due to its ability to allow the player to speed glitch.
+*'''Sandstorm''' looks similar to [[Sand Aerosol]], perhaps being a lesser variant of it.
+* Prior to the release of subsequent floors, this sword was one of the best <span style="color:#117CAE">Rare</span> weapons in the game due to its low level requirement compared to other <span style="color:#117CAE">Rare</span> weapons in the floor.
+** This was because, for some time, its level requirement was 43, which was most likely an error as it is as strong as the [[Sunray Buster]].
+* The decoration on the blade above the hilt is similar to the decoration found on [[Salvaje]].
+[[Category:Desolate Dunes]]
+[[Category:Drop Item]]
+[[Category:F5]]
+[[Category:Longsword]]
+[[Category:Rare]]
+[[Category:Weapons]]
+[[Category:1HSword]]
+[[Category:Level 48]]

@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Laevateinn.png | Icon
+Laevateinn ingame.png | In-game
+</gallery>
+| type = Rapier
+| level = 325
+| rarity = Legendary
+| crit = 11%
+| dmg = Clean: 15,621
+Max: 31,242
+| obtain = [[Atheon]]
+| abilities = *+25% Health Regeneration
+*+5% Stamina Regeneration
+| cost = None
+| description =TBA }}
+==Overview==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 325 rapier, dropped by [[Atheon]] in [[Atheon's Realm]]. It has an 12% critical chance and does 15,621 damage. When [[Upgrading|upgraded]] to +20, it does 31,242 damage. In addition, it grants the user a +25% health regeneration buff and +5% stamina regeneration buff.
+
+This is used in crafting [[Ordinance]]. [[File:Ordinance.png|25x25px]]
+
+The drop rate for this item is '''0.4% (1/250)'''.
+*Since it depends on 2 probabilities (the drop chance itself and the chance that the Corrupted Boss does not appear) and taking into account the pity, the drop rate for this item is '''0.239% (1/418)'''.
+==Trivia==
+* Similar to [[Exodus]], [[Judgement]], [[Gungnir]] and [[Rapture]], '''Laevateinn''' emits light when equipped.
+* '''{{PAGENAME}}''''s name could also refer to [https://en.wikipedia.org/wiki/Loki Loki]'s sword from the Norse Mythology which shares the same name. However these 2 swords seem to have no visual similarities.
+** This could also be a reference to [https://en.wikipedia.org/wiki/Touhou_Project Touhou Project]'s [https://en.touhouwiki.net/wiki/Flandre_Scarlet Flandre Scarlet], who owns a crooked clock hand of the same name.
+*Th<nowiki/>is rapier as of '''August 25th, 2023''', along with [[Ancient Storm]], is currently the 2nd longest, dethroning the previous holder, [[Redemption]].
+*Th<nowiki/>is weapon used to have a drop rate of '''0.25% (1/400)'''. This was buffed to the current 0.4% on '''April 12th, 2024'''.
+[[Category:Legendary]]
+[[Category:Rapier]]
+[[Category:Level 325]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:Weapons]]

@@ -1,0 +1,23 @@
+{{Mob infobox
+| image = Fish.png
+| found = *[[Va' Rok]]
+*[[Mount Braith]]
+*[[Roaring Summit]]
+| hp = 55,000
+| dmg = 850
+|respawn time = 30s
+| exp = 221
+|drops = 
+*[[Limbo]] [[File:Limbo.png|20x20px]]
+*[[Hellscape]] [[File:Hellscape.png|20x20px]]
+| vel = 50 - 201
+|type=Mob}}
+==Overview==
+The '''Fishrock Spider''' is a mob found in [[Va' Rok]]. It has a 2% chance to drop [[Limbo]].
+==Trivia ==
+*It vaguely resembles the [[Berserk_Spiderworm|Berserk Spiderworm]] and [[Cave Spiderworm]] mobs from the Heroes Event.
+*Though it is named as a spider, it only has 6 legs.
+[[Category:F9]]
+[[Category:Mobs]]
+[[Category:Va' Rok]]
+[[Category:Spider]]

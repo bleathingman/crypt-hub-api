@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Item_infobox
+|name=Sea Anchored
+|image=<gallery>
+Sea Anchored.png | Icon
+SeaAnchored.png | In-Game
+</gallery>
+|rarity=Uncommon
+|type=Greatsword
+|level=385
+|dmg=Clean: 29,212
+Max: 40,896
+|crit=18%
+|abilities=+13% Health Regeneration
++13% Stamina Regeneration
+|obtain = [[Xenoglow]]}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Uncommon}} level 385 greatsword, dropped by [[Xenoglow]] in [[Atlantis]]. It has a 18% critical chance and deals 29,212 damage. When upgraded to +10, it deals 40,896 damage. In addition, it grants the user a 13% health and stamina regeneration buff.
+
+The drop rate of this item is '''2% (1/50)'''.
+
+== Trivia ==
+* This weapon was added to the game on '''October 20th, 2025'''.
+
+[[Category:Items]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Atlantida]]
+[[Category:Level 385]]
+[[Category:Uncommon]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

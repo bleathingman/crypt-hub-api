@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Durendal.png | Icon
+Durendal-IG.png | ln-game
+</gallery>
+|type = Greatsword
+|obtain = [[Smashroom the Mushroom Behemoth]]
+|level = 65
+|rarity = Legendary
+|crit = 18%
+|dmg = Clean: 682
+Max: 1,364
+|cost=None|description=The greatsword of a legendary paladin who fell in battle. It is kept by the Smashroom because of the shiny blue gem in the middle of the handguard which appeals to its simple mind.|abilities=+3% Health Regeneration
++2% Stamina Regeneration}}
+
+== Overview ==
+'''Durendal''' is a <span style="color:#970DAA">Legendary</span> level 65 greatsword, dropped from [[Smashroom|Smashroom the Mushroom Behemoth]] in the [[Entoloma Gloomlands]]. It has a 18% critical chance and deals 682 damage. When [[Upgrading|upgraded]] to +20, it does 1,364 damage. In addition, it grants the user a +3% health regeneration buff and a +2% stamina regeneration buff.
+
+The drop rate for this item is 0.25%
+
+== Trivia ==
+* This is the first <span style="color:#970DAA">Legendary</span> two-handed weapon.
+** Although [[Dawning Light]] is obtained in an earlier floor, '''Durendal''' significantly predates it.
+*This sword used to have a chance of 0.02% before getting updated
+* This sword is named after the sword of one of the twelve legendary paladins of Charlemagne, Roland, in French literature. The original '''Durendal''' was also sometimes referred to as "Durandal"
+* In the ''Sword Art Online Progressive'' manga and light novel, a reference of the '''Durendal''' was mentioned by a character named Orlando in Volume 3.
+* This weapon is somewhat similar in appearance to [[Emerald Strike]], possibly being based on it. They both have a gem in their crossguards, a coloured flat of their blades and lighter blade-edges.
+* Players often refer to this item as “Duren" or "Dur" as shortened nicknames.
+* This weapon was buffed along with several others to have regen boosts on November 28th, 2022.
+[[Category:Entoloma Gloomlands]]
+[[Category:Drop Item]]
+[[Category:F7]]
+[[Category:Greatsword]]
+[[Category:Legendary]]
+[[Category:Level 65]]
+[[Category:Weapons]]
+[[Category:Boss Drop]]
+[[Category:2HSword]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]

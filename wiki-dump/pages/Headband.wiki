@@ -1,0 +1,30 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Headband.png | Icon
+Headband-IG.png | In-game
+</gallery>
+|type = Accessory
+|rarity = Rare
+|level = 1
+|abilities = 
++10% Health Regeneration
+|obtain = [[Burst Store]]
+|cost = 100 [[File:RobuxIcon.png|15px]]
+}}
+
+==Overview==
+<b>Headband</b> is a <span style="color:#117CAE">Rare</span> level 1 accessory, purchasable for 100R$ in the [[Burst Store]]. It grants the user a +10% health regeneration buff.
+
+==Trivia==
+*Like scarves and capes, the ends of the '''Headband''' dangle as its wearer moves.
+*This is often used in combination with katanas to imitate ninjas.
+*Hair or hats on players characters often cover up the '''Headband''', making it hard to see.
+[[Category:Accessory]]
+[[Category:Rare]]
+[[Category:Burst Store]]
+[[Category:Robux]]
+[[Category:Regeneration]]
+[[Category:Level 1]]
+[[Category:Health]]
+[[Category:Items]]

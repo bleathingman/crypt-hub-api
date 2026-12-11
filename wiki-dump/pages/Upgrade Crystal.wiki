@@ -1,0 +1,136 @@
+== Overview ==
+The '''Upgrade Crystal''' is an item used in [[upgrading]] weaponry and armor, usable in [[Arcadia]] or [[Helmfirth]].
+
+'''Upgrade crystals''' can be obtained by [[dismantling]] armor or weaponry, combining '''Upgrade Crystals''' at the [[Crystal Forge]], defeating most event mobs, and some normal mobs, such as the [[Duality Reaper]], [[Ra, the Enlightener]], [[Wa, the Curious]] and [[Za, the Eldest]].<tabber>Common={{Item infobox
+|name = Common Upgrade Crystal <small>(CCs)</small>
+|image = Common Upgrade Crystal.png|Common
+|type = Material
+|rarity = Common
+|cost = {{MarketPrice#Common Upgrade Crystal}}
+|obtain = * [[Rekindled Unborn]] (100%)
+* [[Common Crystals Trader]]
+* [[Chests]]
+* [[Dismantling]]
+* Trading
+}}
+|-|Uncommon={{Item infobox
+|name = Uncommon Upgrade Crystal <small>(UCs)</small>
+|image = Uncommon Upgrade Crystal.png|Uncommon
+|type = Material
+|rarity = Uncommon
+|obtain = *[[Duality Reaper]] (3%)
+* [[Wa, the Curious]] (3%)
+* [[Chests]]
+* [[Dismantling]]
+* [[Quests]]
+* Trading
+}}
+|-|Rare={{Item infobox
+|name = Rare Upgrade Crystal <small>(RCs)</small>
+|image = Rare Upgrade Crystal.png|Uncommon
+|type = Material
+|rarity = Rare
+|obtain = * [[Crystal Forge]] <small>(5 UCs)</small>
+* [[Da, the Demeanor]] (1.5%)
+* [[Ra, the Enlightener]] (1.5%)
+* [[Ka, the Mischief]] (1.5%)
+* [[Wa, the Curious]] (1.5%)
+* [[Chests]]
+* [[Dismantling]]
+* [[Rapapouillie]] (3%)
+* [[Cheese-Dip Slime]] (4%)
+* [[Jelly Slime]] (4%)
+* [[Burger Mimic]] (5%)
+* [[Meatball Abomination]] (5%)
+* [[Rekindled Unborn]] (50%)
+* [[Quests]]
+* Trading
+}}
+|-|Legendary={{Item infobox
+|name = Legendary Upgrade Crystal <small>(LCs)</small>
+|image = Legendary Upgrade Crystal.png|Uncommon
+|type = Material
+|rarity = Legendary
+|obtain = * [[Crystal Forge]] <small>(5 RCs)</small>
+* [[Chests]]
+* [[Dismantling]] 
+* [[Quests]]
+* Trading
+<h4>Mini-Bosses</h4>
+* [[Baal, The Tormentor]] <small>2.5%</small>
+* [[Ra, the Enlightener]] <small>2.5%</small>
+* [[Ka, the Mischief]] <small>2.5%</small>
+* [[Da, the Demeanor]] <small>2.5%</small>
+* [[Duality Reaper]] <small>2.5%</small>
+* [[Za, the Eldest]] <small>2.5%</small>
+* [[C-618 Uriotol, The Forgotten Hunter]] <small>2.5%</small>
+* [[Radioactive Experiment]] <small>2.5%</small>
+* [[Warlord]] <small>2.5%</small>
+* [[Limor the Devourer]] <small>2.5%</small>
+* [[Tworz, The Ancient]] <small>0.8%</small>
+* [[The Waiter]] <small>2.5%</small>
+<h4>Main Bosses</h4>
+* [[Mortis the Flaming Sear]] <small>5%</small>
+* [[Grim the Overseer]] <small>5%</small>
+* [[Saurus, the All-Seeing]] <small>5%</small>
+* [[Suspended Unborn]] <small>5%</small>
+* [[Azeis, Spirit of the Blossom]] <small>0.8%</small>
+* [[Ramseis, Chef of Souls]] <small>5%</small>
+<h4>Special</h4>
+* [[Atheon]] <small>10%</small>
+<h4>Others</h4>
+* [[Hypersiddia|Floor 11]] <small>(0.8%)</small>
+* [[Sector-235|Floor 12]] <small>(0.8%)</small>
+* [[Rekindled Unborn]] <small>(20%)</small>
+}}
+|-|Tribute={{Item infobox
+|name =Tributes Upgrade Crystal <small>(TCs)</small>
+|image = Tributecrystal.png|Uncommon
+|type = Material
+|rarity = Tribute
+|obtain = * [[Crystal Forge]] <small>(2 LCs)</small>
+* [[Dismantling]]
+* [[Quests]]
+* Trading
+}}
+|-|Burst={{Item infobox
+|name = Burst Upgrade Crystal <small>(BCs)</small>
+|image = Burst Upgrade Crystal.png|Uncommon
+|type = Material
+|rarity = Burst
+|obtain = * [[Crystal Forge]] <small>(5 LCs)</small>
+* [[Quests]]
+}}
+</tabber>
+==Trivia==
+*Prior to a previous update, '''Upgrade Crystals''' of <span style="color:#AEAEAE">Common</span> and <span style="color:#2BAA44">Uncommon</span> [[Rarity|rarities]] provided the same purpose.
+* Players commonly buy <span style="color:#AEAEAE">Common</span> items from the beginner shop in [[Arcadia]] for 100 [[Vel]] and dismantle them right then and there for '''<span style="color:#AEAEAE">Common Upgrade Crystals</span>'''.
+*'''<span style="color:#970DAA">Legendary Upgrade Crystal</span>''' is the easiest <span style="color:#970DAA">Legendary</span> item to obtain. Aside from [[Dismantling]] any <span style="color:#970DAA">Legendary</span> weapons, you can also obtain by combining 5 <span style="color:#117CAE">Rare Upgrade Crystals</span> at [[Helmfirth]], or killing event mobs (such as [[Gemulite]] and [[Crystalite]]).
+*As of Version 182, Crafting <span style="color:#117CAE">Rare Upgrade Crystals</span> From <span style="color:#2BAA44">Uncommon Upgrade Crystals</span> seems to have a UI glitch, The conversion of <span style="color:#2BAA44">Uncommon Upgrade Crystals</span> to <span style="color:#117CAE">Rare Upgrade Crystals</span> is actually, 5 <span style="color:#2BAA44">Uncommon Upgrade Crystals</span> to 1 <span style="color:#117CAE">Rare Upgrade Crystal</span>, Though it says '''10=1'''. The "Combine" button also disappears when you only have 5 <span style="color:#2BAA44">Uncommon Upgrade Crystals</span>.
+**This has since been fixed as of '''Version 183''' from the forge GUI rework.
+
+[[Category:Consumable]]
+[[Category:Items]]
+[[Category:Common]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Legendary]]
+[[Category:Tributes]]
+[[Category:Burst]]
+[[Category:Crystal]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Upgrade]]
+[[Category:F1]]
+[[Category:Arcadia]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Event]]
+[[Category:Snowflake Gorge]]
+[[Category:Egg Realm]]
+[[Category:Glutton's Lair]]
+[[Category:Rotating Floors]]
+[[Category:Egg Realm 2023]]
+[[Category:Quest Item]]

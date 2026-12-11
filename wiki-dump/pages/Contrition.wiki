@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Contrition.png | Icon
+Contrition in-game.png | In-game
+SBO Remorse.png | SBO
+</gallery>
+|type = Greatsword
+|obtain = [[Intermediate Shop]]
+|level = 15
+|rarity = Common
+|crit = 18%
+|dmg = Clean: 38
+Max: 53
+|cost=[[File:ShopVelIcon.png|20px]] 1,400
+|description = An orange-and-white greatsword made to resemble a sunrise.
+}}
+== Overview ==
+'''Contrition '''is a <span style="color:#AEAEAE">Common</span> level 15 greatsword, purchasable for 1,400 Vel at the [[Intermediate Shop]] in [[Arcadia]]. It has an 18% critical chance and deals 38 damage. When [[Upgrading|upgraded]] to +10, it does 53 damage.
+
+== Trivia ==
+*'''Contrition''' is the recreation of ''Remorse'' from ''Swordburst Online.''
+* It has a similar model to [[Elfie Greatsword]], but it has a different color scheme.
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:F1]]
+[[Category:Greatsword]]
+[[Category:Intermediate Shop]]
+[[Category:Level 15]]
+[[Category:Shop Item]]
+[[Category:Weapons]]
+[[Category:2HSword]]

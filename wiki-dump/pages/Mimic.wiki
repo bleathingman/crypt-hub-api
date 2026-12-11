@@ -1,0 +1,31 @@
+{{Unavailable|type=mob}}
+''Not to be confused with the [[Egg Mimic]].''
+{{Mob_infobox
+|name = Mimic
+|image = Mimic.png
+|type = Event Mob
+|found = *[[Virhst Woodlands]]
+*[[Hidden Wilds]]
+*[[Blooming Plateau]]
+|hp = 225 hits
+|exp = 250
+|dmg= 6%
+|drops = [[Gift System|Gift of Mimics]] [[File:Gift of Mimics.png|20x20px]]
+|vel = 75-350
+}}
+
+==Overview==
+'''Mimic''' was a mob found in [[Virhst Woodlands]], [[Hidden Wilds]] and [[Blooming Plateau]], during the 2023 Winter Event. When defeated, the player will obtain 250 [[Experience]] and 75 to 350 [[Vel]]. They had a 0.1% chance to drop [[Gift System|Gift of Mimic]].
+<br style="clear:both;" />
+
+==Trivia==
+
+* It is a pink reskin version of '''Egg Mimic'''.
+* This is the first mob to appear in multiple floors.
+
+*
+
+[[Category:Event]]
+[[Category:Mob]]
+[[Category:Event Mob]]
+[[Category:Mobs]]

@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Bloodsteel Titan.webp | Icon
+Bloodsteel Titan in game (Front).png | In-game (Front)
+Bloodsteel Titan in game (Back).png | In-game (Back)
+</gallery>
+|type = Armor
+|obtain = [[Egg Hunt (SB2 Event)|Egg Hunt]]
+|level = 400
+|rarity = Tribute
+|def = Clean: 534,000
+Max: 747,600
+|description =
+|abilities=
+* +45% Health Regeneration
+* +65% Stamina Regeneration}}
+==Overview==
+'''{{PAGENAME}}''' is a {{Tribute}} level 400 armor, obtained by finishing a hunt the 6th time during the [[Egg Hunt (SB2 Event)|Egg Hunt event]] during the [[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]. At base, it has a defense of 534,000. When [[Upgrading|upgraded]] to +20, it provides the player 747,600 defense. In addition, it grants the user a +45% health regeneration and a +65% stamina regeneration buff.
+<br style="clear:both;" />
+
+==Trivia==
+
+* This armor was added to the game on '''May 5th, 2026'''.
+* This item gives the highest amount of stamina regeneration out of any armor as of '''May 9th, 2026'''.
+
+[[Category:Armor]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Legendary]]
+[[Category:Health]]
+[[Category:Level 400]]
+[[Category:Items]]

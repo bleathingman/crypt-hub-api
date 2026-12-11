@@ -1,0 +1,56 @@
+{{ItemID}}
+{{Item_infobox|name=Celestial Quasar|type=Event Spear|rarity=Tribute|level=1|dmg=Clean: 15,000
+Max: 30,000|crit=20%|obtain='''Special Event'''|abilities=+20% Health Regeneration
++10% Stamina Regeneration|image=<gallery>
+Celestial Quasar.png | Icon
+CelestialQuasar.png | In-game
+QuasarSpearEffect.gif | Effect 
+Sword leak.gif| Render
+Screenshot 2025-08-18 024019.png | Old
+</gallery>|cost=Untradable}}
+
+== Overview ==
+'''Celestial Quasar''' is a level 1 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] spear. It has an 20% critical chance and does 15,000 damage. When upgraded to +20 it does 30,000. In addition, it grants the user a 20% Health and 15% Stamina Regeneration buff.
+
+This weapon was made by [https://www.roblox.com/users/475975042/profile Pyrixl] and [https://www.roblox.com/users/200675481/profile theflamingdragon99]
+
+== Owners ==
+Total Supply: '''11'''
+{| class="sortable mw-collapsible mw-collapsed fandom-table"
+|+Celestial Quasar Owners
+|[https://www.roblox.com/users/647412075/profile Hypergonitex]
+|-
+|[https://www.roblox.com/users/50145362/profile ImaFloofyAlpaca]
+|-
+|[https://www.roblox.com/users/4752147543/profile SodaRichestHabibi]
+|-
+|[https://www.roblox.com/users/79787601/profile Lordtank007]
+|-
+|[https://www.roblox.com/users/1560324163/profile qwiblahh]
+|-
+|[https://www.roblox.com/users/376817661/profile Mustach_Gamming]
+|-
+|[https://www.roblox.com/users/45171578/profile shani776]
+|-
+|[https://www.roblox.com/users/1168704847/profile blazed_skull]
+|-
+|[https://www.roblox.com/users/866283156/profile shedbloof]
+|-
+|[https://www.roblox.com/users/322230166/profile Zyphyriuz]
+|-
+|[https://www.roblox.com/users/274340482/profile Sadis11]
+|}
+
+== Trivia ==
+* Original model was bigger but [https://www.roblox.com/users/309775741/profile YatoFett] decided to scale it down. (Check Old and New to see the difference)
+
+[[Category:Items]]
+[[Category:Tribute]]
+[[Category:Spear]]
+[[Category:Level 1]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

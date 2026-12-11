@@ -1,0 +1,26 @@
+{{Mob_infobox
+|name = {{PAGENAME}}
+|image = B Experiment.png
+|type = Mob
+|found = 
+* [[Sector-235]]
+* [[Marshlands]]
+|respawn time = 30s
+|hp = 100,000
+|dmg = 4,000
+|exp = 600
+|vel = 300-600
+|drops = 
+* [[Bluesteel Edge]] [[File:Bluesteel Edge.png|20x20px]]
+* [[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is an enemy found in [[Sector-235]]. When defeated, it grants the player with 600 [[Experience]] and drop [[Bluesteel Edge]] or [[Legendary Upgrade Crystal]].
+
+== Trivia ==
+
+[[Category:F12]]
+[[Category:Sector-235]]
+[[Category:Mobs]]
+[[Category:Mob]]

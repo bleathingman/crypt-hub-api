@@ -1,0 +1,33 @@
+{{Mob infobox
+|image =
+<gallery>
+Redthorn Tortoise.png| Current
+Redthorn Tortoise AB.png |Ayana's Birthday
+</gallery>
+|type = Mini-boss
+|found = [[Redveil Grove]]
+|respawn time = 45s
+|hp = 3,500
+|exp = 155
+|vel = 50 - 75
+|dmg = 160
+|drops = *[[Autumn Bulk]] [[File:Autumn Bulk.png|20x20px]]
+*[[Redguard Shield]] [[File:Redguard Shield.png|20x20px]]
+|description = Giant maroon and black tortoise with a maroon bush on its back and maroon petals around its head. Its eyes and mouth glow red.
+}}
+
+==Overview==
+The '''Redthorn Tortoise''' is a mini-boss found in [[Redveil Grove]]. It has 3,500 HP and spawns every 45 seconds.
+
+When defeated, the player will obtain 155 [[Experience]] and 50 - 75 [[Vel]]. It has a 3% chance to drop the [[Redguard Shield]] and a 1% chance to drop the [[Autumn Bulk]].
+
+==Trivia==
+
+*The '''Redthorn Tortoise''' mini-boss was added during '''September 20th, 2023'''.
+*It is a stronger variant of the [[Bushback Tortoise]].
+
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:F2]]
+[[Category:Redveil Grove]]
+[[Category:Mini-Boss]]

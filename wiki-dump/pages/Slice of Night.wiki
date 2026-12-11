@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item_infobox|name={{PAGENAME}}
+|image=<gallery>
+Slice of Night.png | Icon
+Slice of Night In-game.png | In-game
+Slice of Night Effect.gif | Effect
+</gallery>
+|type=Greatsword
+|rarity=Legendary
+|level=325
+|dmg=Clean: 17,000
+Max: 34,000
+|crit=42%
+|abilities=+15% Stamina Regeneration 
++35% Health Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 140,000,000
+|obtain=[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a {{Legendary}} level 325 Greatsword, purchasable for 140,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 28% critical chance and deals 17,000 damage. When [[Upgrading|upgraded]] to +20, it does 34,000 damage. In addition, it grants the user a +35% health regeneration buff and a +15% stamina regeneration buff.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Greatsword]]
+[[Category:Level 325]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

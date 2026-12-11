@@ -1,0 +1,449 @@
+==List of Droppable/Non-Robux Auras==
+Auras taken from bosses, quests, events, and Wave Defense.
+
+<!-- Add a card: copy {{{{Drop Aura Galler|title=|icon=|image1=|image2=|drop=|chance=|theme=quest|unobtainable=yes}} into the right tab. Themes: atheon, spirit, quest, halloween, halloween2025, event, gifts, silver, easter, wd. Wave Defense icons: {{Aura Tile|name=|icon=}}. In-game stills: {{Aura Ingame|name=|icon=|ingame=|gif=}}. -->
+<tabber>
+Atheon Realm =
+{{Drop Aura Gallery
+|title = Nightmaric Aberration
+|icon = Nightmaric Aberration Aura.png
+|image1 = Nightmaric Aberration Ingame.png
+|image2 = MedalTVRoblox20260610031032536-trim-1781050297708-ezgif.com-video-to-gif-converter.gif
+|drop = [[Atheon]]
+|chance = 1/1,000
+|theme = atheon
+}}
+{{Drop Aura Gallery
+|title = Vicious Spirit Aura
+|page = Vicious Spirit Aura
+|icon = Vicious Spirit Aura.png
+|image1 = Vicious Spirit Aura In-game.png
+|image2 = Vicious Spirit Aura Effect.gif
+|drop = [[Corrupted Atheon]]
+|chance = 1/500
+|theme = spirit
+}}
+
+|-| Quests =
+{{Drop Aura Gallery
+|title = Aethierian Nova
+|icon = Aethierian Nova Aura.png
+|image1 = ANova.png
+|image2 = ANova.gif
+|drop = [[Quests|Quest]]
+|chance = 100%
+|theme = quest
+|unobtainable = yes
+}}
+{{Drop Aura Gallery
+|title = Hell's Star Aura
+|page = Hell's Star Aura
+|icon = Hell's Star Aura.png
+|image1 = HellstarAuraPicture.png
+|image2 = HellstarAuraGif.gif
+|drop = [[Quests|Quest]]
+|chance = 10%
+|theme = quest
+|unobtainable = yes
+}}
+{{Drop Aura Gallery
+|title = Souls Lament Aura
+|page = Souls Lament Aura
+|icon = Souls Lament Aura.png
+|image1 = SoulsLament.png
+|image2 = SoulsLamentGif.gif
+|drop = [[Quests|Quest]]
+|chance = 15%
+|theme = quest
+|unobtainable = yes
+}}
+{{Drop Aura Gallery
+|title = Azure Voltage
+|icon = Azure Voltage.png
+|image1 = Azure Voltage ING.png
+|image2 = Azure Voltage GIF.gif
+|drop = [[Quests|Quest]]
+|chance = 10%
+|theme = quest
+|unobtainable = yes
+}}
+
+|-| Halloween 2024 =
+{{Drop Aura Gallery
+|title = Wraith's Curse Aura
+|page = Wraith's Curse Aura
+|icon = Wraith's_Curse_Aura.png
+|image1 = Wraith's_curse_aura_in_aura.png
+|image2 = Wraith'sCurseGif.gif
+|drop = [[Candy Bags|Big Candy Bag]]
+|chance = 1/4
+|theme = halloween
+|unobtainable = yes
+}}
+{{Drop Aura Gallery
+|title = Magic Flare Aura
+|page = Magic Flare Aura
+|icon = Magic_Flare_Aura.png
+|image1 = Magic_Flare_Aura_in_game.png
+|image2 = MagicFlareGif.gif
+|drop = [[Spooky Hollow Shop#2024|Hollow Shopkeeper]]
+|chance = [[File:ShopVelIcon.png|20px]] 25,000,000
+|theme = halloween
+|unobtainable = yes
+}}
+{{Drop Aura Gallery
+|title = Toxic Ooze Aura
+|page = Toxic Ooze Aura
+|icon = Toxic Ooze Aura.png
+|image1 = ToxicOozeING.png
+|image2 = ToxicOozeGif.gif
+|drop = [[Candy Bags|Small Candy Bag]]
+|chance = 1/4
+|theme = halloween
+|unobtainable = yes
+}}
+{{Drop Aura Gallery
+|title = Starblitz Aura
+|page = Starblitz Aura
+|icon = StarblitzIconNew.png
+|image1 = Starblitz Aura.png
+|image2 = Starblitz Aura.gif
+|drop = [[Spooky Hollow 2024 (SB2 Event)|Halloween update]]
+|chance = 100%
+|theme = halloween
+|unobtainable = yes
+}}
+{{Drop Aura Gallery
+|title = Scarlet Madness Aura
+|page = Scarlet Madness Aura
+|icon = Scarlet_Madness_Aura.png
+|image1 = ScarletMadnessPicture.png
+|image2 = ScarletMadnessGif.gif
+|drop = [[Terror Incarnate]]
+|chance = 3%
+|theme = halloween
+|unobtainable = yes
+}}
+
+|-| Halloween 2025 =
+{{Drop Aura Gallery
+|title = Specter Encounter Aura
+|page = Specter Encounter Aura
+|icon = Specter Encounter Aura.png
+|image1 = Spectre Encounter ING.png
+|image2 = Spectre Encounter GIF.gif
+|drop = [[Nightmare Candy Bag]]
+|chance = 0.5%
+|theme = halloween2025
+|unobtainable = yes
+}}
+{{Drop Aura Gallery
+|title = Jack-o's Light Aura
+|page = Jack-o's Light Aura
+|icon = Jack-o's Light Aura.png
+|image1 = Jack-o's Light ING.png
+|image2 = Jack-o's Light GIF.gif
+|drop = [[Nightmare Candy Bag]]
+|chance = 1%
+|theme = halloween2025
+|unobtainable = yes
+}}
+{{Drop Aura Gallery
+|title = Fuscia Malice Aura
+|page = Fuscia Malice Aura
+|icon = Fuscia Malice Aura.png
+|image1 = Fuscia Malice ING.png
+|image2 = Fuscia Malice GIF.gif
+|drop = [[Terror Incarnātus, The Eldritch Unbound]]
+|chance = 0.8%
+|theme = halloween2025
+|unobtainable = yes
+}}
+
+|-| Event =
+{{Drop Aura Gallery
+|title = Starscape
+|page = Starscape
+|icon = Starscape.png
+|image1 = Starscape In-game.png
+|image2 = Starscape Slash In-game.gif
+|drop = [[Developers|From Vienyx events]]
+|chance = Win in events hosted in the Official Discord Server
+|theme = event
+|unobtainable = yes
+}}
+{{Drop Aura Gallery
+|title = Plasma Aura
+|page = Plasma Aura
+|icon = Plasma Aura Icon.png
+|image1 = Plasmaauraingame.png
+|image2 = Plasma Aura In-game GIF.gif
+|drop = [[Developers|From BGMMasterYTReal events]]
+|chance = Win in events hosted in the Official Discord Server
+|theme = event
+|unobtainable = yes
+}}
+{{Drop Aura Gallery
+|title = Calamitous Flame Aura
+|page = Calamitous Flame Aura
+|icon = Calamitous Flame Aura.png
+|image1 = Calamitous Flames Aura In-game.png
+|image2 = Calamitous Flames Aura Swing.gif
+|drop = [[Developers|From Ayanakojj events]]
+|chance = Win in events hosted in the Official Discord Server
+|theme = event
+|unobtainable = yes
+}}
+
+|-| Gifts =
+{{Drop Aura Gallery
+|title = Golden Shine Body Aura
+|page = Golden Shine Body Aura
+|icon = Golden Shine Body Aura Fan Art.png
+|image1 = Golden Shine Body Aura.jpg
+|image2 = Golden Shine BA In-game.gif
+|drop = [[Gift System|Gift of Shine]]
+|chance = 20%
+|theme = gifts
+|unobtainable = yes
+| body = yes
+}}
+{{Drop Aura Gallery
+|title = Silver Shine Body Aura
+|page = Silver Shine Body Aura
+|icon = Silver Shine Body Aura Fan Art.png
+|image1 = Silver Shine IG.png
+|image2 = Silver Shine GIF.gif
+|drop = [[Gift System|Gift of Shine]]
+|chance = 80%
+|theme = silver
+|unobtainable = yes
+| body = yes
+}}
+{{Drop Aura Gallery
+|title = Final Spectrum Aura
+|icon = Final Spectrum Aura.png
+|image1 = Final spectrum aura Screenshot.png
+|image2 = Final Spectrum In-game GIF.gif
+|drop = [[Gift System|The Final Gift]]
+|chance = 100%
+|theme = gifts
+|unobtainable = yes
+}}
+
+|-| Easter =
+{{Drop Aura Gallery
+|title = Easterian Flame Body Aura
+|page = Easterian Flame Body Aura
+|icon = Easterian Flame Body Aura.png
+|image1 = Easterian Flame Body Aura in game.png
+|image2 = Easterian Flame Body Aura in game.gif
+|drop = [[Egg Hunt (SB2 Event)|Egg Hunt event]]
+|chance = 4th reset
+|stats = +15% Speed, +25% Health Regeneration, +25% Stamina Regeneration
+|theme = easter
+|unobtainable = yes
+| body = yes
+}}
+{{Drop Aura Gallery
+|title = Eggcellent Burst Body Aura
+|page = Eggcellent Burst Body Aura
+|icon = Eggcellent Burst Body Aura.png
+|image1 = Eggcellent Burst Body Aura in game.png
+|image2 = Eggcellent Burst Body Aura in game GIF.gif
+|drop = [[Killer Bunny]]
+|chance = 0.5%
+|stats = +10% Speed, +15% Health Regeneration, +15% Stamina Regeneration
+|theme = easter
+|unobtainable = yes
+| body = yes
+}}
+
+|-| Wave Defense =
+{{Drop Aura Gallery
+|title = Relentless Surge Aura
+|page = Relentless Surge Aura
+|icon = Relentless Surge Aura.png
+|image1 = Relentless Surge.png
+|image2 = RelentlessSurge_gif.gif
+|drop = [[The Between|Elite Horde Wave]]
+|chance = 1%
+|theme = wd
+}}
+{{Drop Aura Gallery
+|title = Molten Heart Aura
+|page = Molten Heart Aura
+|icon = Molten Heart Aura.png
+|image1 = Molten Heart.webp
+|image2 = Molten Heart Aura GIF.gif
+|drop = [[The Between|Elite Lava wave]]
+|chance = 1%
+|theme = wd
+}}
+{{Drop Aura Gallery
+|title = Null Shroud Aura
+|page = Null Shroud Aura
+|icon = Null Shroud Aura.png
+|image1 = Null Shroud.webp
+|image2 = Null Shroud Aura GIF.gif
+|drop = [[The Between|Elite Blackout wave]]
+|chance = 1%
+|theme = wd
+}}
+{{Drop Aura Gallery
+|title = Chromatic Anomaly Aura
+|page = Chromatic Anomaly Aura
+|icon = Chromatic Anomaly Aura.png
+|image1 = Chromatic Anomaly in-game.webp
+|image2 = Chromatic Anomaly in-game gif.gif
+|drop = [[The Between|Elite Meme wave]]
+|chance = 1%
+|theme = wd
+}}
+{{Drop Aura Gallery
+|title = Wandering Radiance Aura
+|page = Wandering Radiance Aura
+|icon = Wandering Radiance Aura.png
+|image1 = Wandering Radiance in-game.webp
+|image2 = Wandering Radiance in-game gif.gif
+|drop = [[The Between|Elite Wisp wave]]
+|chance = 1%
+|theme = wd
+}}
+{{Drop Aura Gallery
+|title = Stormheart Aura
+|page = Stormheart Aura
+|icon = Stormheart Aura.png
+|image1 = Stormheart in-game.webp
+|image2 = Stormheart in-game gif.gif
+|drop = [[The Between|Elite Tempest wave]]
+|chance = 1%
+|theme = wd
+}}
+{{Drop Aura Gallery
+|title = Fractured Veil Aura
+|page = Fractured Veil Aura
+|icon = Fractured Veil Aura.png
+|image1 = Fractured Veil Aura in-game.png
+|image2 = Fractured Veil Aura GIF.gif
+|drop = [[The Between|Elite Rift wave]]
+|chance = 1%
+|theme = wd
+}}
+{{Drop Aura Gallery
+|title = Redacted Presence Aura
+|page = Redacted Presence Aura
+|icon = Redacted Presence Aura.png
+|image1 = Redacted Presence Aura in-game.png
+|image2 = Redacted Presence Aura GIF.gif
+|drop = [[The Between|Elite Bob wave]]
+|chance = 1%
+|theme = wd
+}}
+===Leaderboard===
+{{Drop Aura Gallery
+|title = Natures Bloom Body Aura
+|page = Natures Bloom Body Aura
+|icon = Natures Bloom Body Aura.png
+|image1 = Natures Bloom Body Aura in-game.webp
+|image2 = Natures Bloom Body Aura in-game.gif
+|drop = Awarded to the top 20 in the Weekly Waves category.
+|chance = 100%
+|theme = wd
+| body = yes
+}}
+{{Drop Aura Gallery
+|title = Natures Bloom Aura
+|page = Natures Bloom Aura
+|icon = Natures Bloom Aura.png
+|image1 = Natures Bloom Aura in-game.webp
+|image2 = Natures Bloom Aura in-game.gif
+|drop = Awarded to the top 20 in the Weekly Waves category.
+|chance = 100%
+|theme = wd
+}}
+{{Drop Aura Gallery
+|title = Cataclysmic Frenzy Body Aura
+|page = Cataclysmic Frenzy Body Aura
+|icon = Cataclysmic Frenzy Body Aura.png
+|image1 = Cataclysmic Frenzy Body Aura in-game.webp
+|image2 = Cataclysmic Frenzy Body Aura in-game.gif
+|drop = Awarded to the top 20 in the Weekly Elite Waves category.
+|chance = 100%
+|theme = wd
+| body = yes
+}}
+{{Drop Aura Gallery
+|title = Cataclysmic Frenzy Aura
+|page = Cataclysmic Frenzy Aura
+|icon = Cataclysmic Frenzy Aura.png
+|image1 = Cataclysmic Frenzy Aura in-game.webp
+|image2 = Cataclysmic Frenzy Aura in-game.gif
+|drop = Awarded to the top 20 in the Weekly Elite Waves category.
+|chance = 100%
+|theme = wd
+}}
+{{Drop Aura Gallery
+|title = Gilded Radiance Body Aura
+|page = Gilded Radiance Body Aura
+|icon = Gilded Radiance Body Aura.png
+|image1 = Gilded Radiance Body Aura in-game.png
+|image2 = Gilded Radiance Body Aura.gif
+|drop = Awarded to the top 50 in the Mob Kills Season 0 category.
+|chance = 100%
+|theme = wd
+| body = yes
+}}
+{{Drop Aura Gallery
+|title = Gilded Radiance Aura
+|page = Gilded Radiance Aura
+|icon = Gilded Radiance Aura.png
+|image1 = Gilded Radiance Aura in-game.png
+|image2 = Gilded Radiance Aura.gif
+|drop = Awarded to the top 50 in the Mob Kills Season 0 category.
+|chance = 100%
+|theme = wd
+}}
+{{Drop Aura Gallery
+|title = Monochrome Shimmer Body Aura
+|page = Monochrome Shimmer Body Aura
+|icon = Monochrome Shimmer Body Aura.png
+|image1 = Monochrome Shimmer Body Aura in-game.png
+|image2 = Monochrome Shimmer BA.gif
+|drop = Awarded to the top 50 in the Boss Kills Season 0 category.
+|chance = 100%
+|theme = wd
+| body = yes
+}}
+{{Drop Aura Gallery
+|title = Monochrome Shimmer Aura
+|page = Monochrome Shimmer Aura
+|icon = Monochrome Shimmer Aura.png
+|image1 = Monochrome Shimmer Aura in-game.png
+|image2 = Monochrome Shimmer Aura.gif
+|drop = Awarded to the top 50 in the Boss Kills Season 0 category.
+|chance = 100%
+|theme = wd
+}}
+{{Drop Aura Gallery
+|title = Sanguine Stormborn Body Aura
+|page = Sanguine Stormborn Body Aura
+|icon = Sanguine Stormborn Body Aura.png
+|image1 = Sanguine Stormborn Body Aura in-game.webp
+|image2 = Sanguine Stormborn Body Aura in-game.gif
+|drop = Awarded to the top 50 in the Elite Waves Season 0 category.
+|chance = 100%
+|theme = wd
+| body = yes
+}}
+{{Drop Aura Gallery
+|title = Sanguine Stormborn Aura
+|page = Sanguine Stormborn Aura
+|icon = Sanguine Stormborn Aura.png
+|image1 = Sanguine Stormborn Aura in-game.webp
+|image2 = Sanguine Stormborn Aura in-game.gif
+|drop = Awarded to the top 50 in the Elite Waves Season 0 category.
+|chance = 100%
+|theme = wd
+}}
+</tabber>

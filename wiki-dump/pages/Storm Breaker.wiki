@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Item infobox
+|type = Greatsword
+|obtain = [[Boneling]]
+|crit = 18%
+|dmg = Clean: 290
+Max: 406
+|level = 40
+|rarity = Uncommon
+|image = <gallery> 
+Storm Breaker.png | Icon
+Storm Breaker ingame.png | In-game
+</gallery>
+|description = A purple and black Greatsword.
+}}
+
+== Overview ==
+'''Storm Breaker''' is an <span style="color:#2BAA44">Uncommon</span> level 40 greatsword, dropped by [[Boneling|Bonelings]] in [[Hidden Wilds]]. It has an 18% critical chance and deals 290 damage. When [[Upgrading|upgraded]] to +10, it does 406 damage.
+
+The drop rate for this item is 2%.
+
+==Trivia== 
+
+*This sword shares its color scheme with [[Frenzy]].
+*This weapon's name is possibly a reference to ''Stormbreaker'', the hammer-axe of Thor in the MARVEL Universe.
+**Although they share the same name, these two weapons share no resemblance to one another whatsoever.
+*Similarly to [[Oathkeeper]], [[Soulrender]], and [[Spectral Lineage]] before '''v170''', '''Storm Breaker's''' inventory icon is inaccurate and displays a different model than the one in-game.
+
+[[Category:Drop Item]]
+[[Category:F4]]
+[[Category:Greatsword]]
+[[Category:Hidden Wilds]]
+[[Category:Level 40]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:2HSword]]

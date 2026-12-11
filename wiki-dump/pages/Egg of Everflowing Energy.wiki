@@ -1,0 +1,19 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name={{PAGENAME}}|type=Accessory (Egg)|rarity=Rare|level=1|obtain=Egg of Everflowing Energy|image=<gallery>
+Egg of Everflowing Energy.png | Icon
+Egg of Everflowing Energy Accessory.png | In-game
+</gallery>|abilities=* +2% Jump Boost}}
+
+== Overview ==
+'''Egg of Everflowing Energy''' is a <span style="color:#117CAE">Rare</span> level 1 accessory that is dropped by the Egg of Everflowing Energy in [[Hypersiddia]]. It grants a 2% Jump Boost buff.
+
+The drop rate for this item depends on the amount of hunts completed by the player
+
+== Trivia ==
+[[Category:Event]]
+[[Category:Rare]]
+[[Category:Level 1]]
+[[Category:Accessory]]
+[[Category:Jump Boost]]
+[[Category:Items]]

@@ -1,0 +1,50 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Primordial Oracle (Sealed).png | Icon
+Primordial Oracle (Sealed) IG.png | In-game
+</gallery>
+|type=Rapier
+|rarity=Legendary
+|level=150
+|dmg=Damage based on level.
++87.5 per level
+|crit=25%
+|abilities=*+20% Stamina Regeneration
+*+20% Health Regeneration
+|cost=None
+|obtain=[[Crystal Forge]]|description=}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 150 '''Rapier''', crafted in the [[Crystal Forge]] in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. It has a 25% Crit chance and does damage based on the player's level and can't be upgraded. In addition, it grants the user a 20% Health and Stamina regeneration buff.
+
+To craft, it requires:
+
+*X250 [[Spooky Craft Items|Cursed Energy]] [[File:Cursed Energy.png|20x20px]]
+*X1 [[Spooky Craft Items|Upper Wings of Primordial Terror]] [[File:Upper Wings of Primordial Terror.png|20x20px]]
+*X2 [[Spooky Craft Items|Lower Wings of Primordial Terror]] [[File:Lower Wings of Primordial Terror.png|20x20px]]
+*X350 [[Spooky Craft Items|Cursed Bone]] [[File:Cursed Bone.png|20x20px]]
+*X666 [[Candies|Crawling Spider Candy]] [[File:Crawling Spider Candy.png|20x20px]]
+*X666 [[Candies|Dreaded Skull Candy]] [[File:Dreaded Skull Candy.png|20x20px]]
+*X666 [[Candies|Ghastly Ghost Candy]] [[File:Ghastly Ghost Candy.png|20x20px]]
+*X666[[Candies|Spooky Eye Candy]] [[File:Spooky Eye Candy.png|20x20px]]
+
+==Trivia==
+
+*This item is used in the crafting of [[Primordial Oracle]]
+*This weapon was adjusted due to it being incredibly powerful, having 56,000 damage at lvl 400 before it was fixed.
+
+[[Category:Rapier]]
+[[Category:Legendary]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Crystal Forge]]
+[[Category:Item]]
+[[Category:Spooky Hollow]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Level 190]]
+[[Category:Untradable]]
+[[Category:Damage Scaling]]

@@ -1,0 +1,60 @@
+{{BodyA}}{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Spring Paws Body Aura Chest.png|center|thumb]]
+
+{| class="fandom-table" style="text-align:center; width:100%;"
+!Aura
+!Gif
+!Image
+|-
+{{Aura Gallery
+|title=White Kitty  Body Aura
+|icon=White Kitty Body Aura.png
+|image1=WhiteCatEars.gif
+|image2="???".png
+}}
+|-
+{{Aura Gallery
+|title=Golden Kitty Body Aura
+|icon=Golden Kitty Body Aura.png
+|image1=BrownCatEars.gif
+|image2="???".png
+}}
+|-
+{{Aura Gallery
+|title=Black Kitty Body Aura
+|icon=Black Kitty Body Aura.png
+|image1=BlackCatEars.gif
+|image2="???".png
+}}
+|-
+{{Aura Gallery
+|title=Wonder Kitty Body Aura
+|icon=Wonder Kitty Body Aura.png
+|image1=RainbowCatEars.gif
+|image2="???".png
+}}
+|-
+{{Aura Gallery
+|title=Tuxedo Kitty Body Aura
+|icon=Tuxedo Kitty Body Aura.png
+|image1=TuxedoCatEars.gif
+|image2="???".png
+}}
+|-
+{{Aura Gallery
+|title=Prismatic Kitty Body Aura
+|icon=Prismatic Kitty Body Aura.png
+|image1=PrismCatEars.gif
+|image2="???".png
+}}
+|}
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

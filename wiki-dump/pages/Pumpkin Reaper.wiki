@@ -1,0 +1,31 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image =Pumpkin2 (2).png
+|found = *<s>[[Spooky Hollow (SB2 Event)|Spooky Hollow]]<s/>
+*<s>[[Sleepy Hollow]]<s/>
+|respawn time = 30s
+|hp =50 Hits 
+|exp =125 
+|drops = [[Autumn Fright]] [[File:Autumn Fright.png|20x20px]]
+|vel =350 - 501 
+|type=Event Mob
+|dmg=3% HP}}
+
+==Overview==
+'''{{PAGENAME}}''' was a mob found in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. When defeated, it had a 0.05% chance to drop [[Autumn Fright]].
+
+It was replaced by [[the Cucurbita]].
+==Trivia== 
+
+*Along with [[Hostile Omen]], this was tied as the fifth variant of the [[Reaper]] to be added to the game, after the regular '''Reaper''', [[Elite Reaper]], [[DJ Reaper]] and [[Hypersiddia|Floor 11]] mini-boss [[Duality Reaper]].
+*This was the second regular mob to drop a legendary weapon, the first being the [[Undead Servant]].
+
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Spooky Hollow]]
+[[Category:Reaper]]
+[[Category:Unavailable]]
+[[Category:Sleepy Hollow]]
+[[Category:Event Mob]]
+[[Category:Mob]]

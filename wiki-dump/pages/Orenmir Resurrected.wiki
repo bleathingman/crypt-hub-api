@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable|desc=This item item is no longer obtainable, it's only available through trading of this item or the [[Gift of Remaster]].}}
+{{Item infobox
+|image = <gallery>
+Orenmir Resurrected.png | Icon
+Orenmir Resurrected In-game.png | In-game
+</gallery>
+|type = Limited Katana
+|obtain = [[Gift System|Gift of Remaster]]
+|level = 85
+|rarity = Legendary
+|crit = 15%
+|dmg = 2,172
+|description = 
+|cost=None
+|abilities=*+5% Health Regeneration
+*+2% Stamina Regeneration
+}}
+
+==Overview==
+'''Orenmir Resurrected''' is a <span style="color:#970DAA">Legendary</span> level 85 Katana that is obtained from the [[Gift System|Gift of Remaster]] during the 2023 Winter Event. It has a 15% critical chance and deals 2,172 damage. This item is not upgradable. In addition it provides the user a +5% health regeneration and +2% stamina regeneration buff.
+
+The drop rate for this item is 0.05% overall (20% chance when getting an [[Orenmir]] drop to also get a [[Gift System|Gift of Remaster]] from [[Mortis the Flaming Sear]]).
+<br style="clear:both;" />
+
+==Trivia==
+* The most notable change of this katana is the handle and the thinner blade compared to '''Orenmir'''.
+
+[[Category:Katana]]
+[[Category:Event]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 85]]
+[[Category:Weapons]]
+[[Category:Legendary]]
+[[Category:Items]]
+[[Category:Event Item]]

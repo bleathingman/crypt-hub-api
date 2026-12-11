@@ -1,0 +1,42 @@
+{{Location_infobox|name = {{PAGENAME}}
+|image = Sector 01 Entrance.png
+|floor = [[Sector-235|F12]]
+|type = Inhabited
+|theme = F12
+|inhabitants = 
+* [[File:MinibossIcon.png|20px]] [[C-618 Uriotol, The Forgotten Hunter]]
+|level=275 - 285}}
+==Overview==
+The '''{{PAGENAME}}''' is an area in [[Sector-235]].
+
+==Location==
+Here's how to get to Sector 01 from the spawn point. Keep right, Move to highway, Then go left you will see an open gate, Then move to left side once you see a fallen watchtower and a highway to the right of you, Move straight to it's direction, Then you will a tiny up hill with broken fence go inside of it, Then you will see big headquarters.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #a65e1f" | Enemy
+! style="text-align:center; background-color: #a65e1f" | Respawn Time
+! style="text-align:center; background-color: #a65e1f" | Health
+! style="text-align:center; background-color: #a65e1f" | Exp
+! style="text-align:center; background-color: #a65e1f" | Damage
+! class="unsortable" style="text-align:center; background-color: #a65e1f" | Vel
+! class="unsortable" style="text-align:center; background-color: #a65e1f" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] '''[[C-618 Uriotol, The Forgotten Hunter]]'''
+|45s
+|4,000,000
+|25,000
+|18,500
+|9,000-12,500
+|{{ItemIcon|Blood's Influence}}{{ItemIcon|Vanquished Tunic}}{{ItemIcon|Chronolyx}}{{ItemIcon|Infernal Sovereign}}{{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Infernal Ore}}
+|}
+
+==Trivia==
+*[[C-618 Uriotol, The Forgotten Hunter]] was planned to have a unique mob guarding him, similar to how there's [[Lion Protector]] guarding [[Irath the Lion]] in [[Hidden Wilds]]. This mob was however scrapped for unknown reasons.
+[[File:ScrappedHunterMinion.png|400px|thumb|Model of scrapped mob]]
+
+[[Category:Locations]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Level 275]]
+[[Category:Level 285]]

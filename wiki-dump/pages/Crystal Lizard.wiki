@@ -1,0 +1,31 @@
+{{Mob_infobox
+|name = {{PAGENAME}}
+|image = Crystal L.png
+|type = Mob
+|found = 
+[[Sector-235]]
+|respawn time = 30s
+|hp = 250,000
+|dmg = 4,500
+|exp = 600
+|vel = 500-1,000
+|drops = 
+*[[Severance]] [[File:Severance.png|20x20px]]
+*[[Mechanized Bloodbane]] [[File:Mechanized Bloodbane.png|20x20px]]
+*[[Hell Curve]] [[File:Hell Curve.png|20x20px]]
+*[[Titanium Sabre]] [[File:Titanium Sabre.png|20x20px]]
+*[[Sunset]] [[File:Sunset.png|20x20px]]
+*[[Falz's Raiment]] [[File:Falz's Raiment.png|20x20px]]
+*[[The Relic]] [[File:The Relic.png|20x20px]]
+*[[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is an enemy found in [[Sector-235]]. When defeated, it grants the player with 600 [[Experience]] and drops [[Falz's Raiment]], [[Titanium Sabre]], [[Severance]], [[Sunset]], [[The Relic]], Mechanized Bloodbane, [[Upgrade Crystal| Legendary Upgrade Crystal]], or [[Hell Curve]].
+
+
+==Trivia==
+
+[[Category:F12]]
+[[Category:Sector-235]]
+[[Category:Mobs]]

@@ -1,0 +1,44 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Blood Terror.png | Icon
+Terroryesscythephaseroom.png | In-game (Current Animation)
+Blood Terror in-game.png | In-game (Old)
+</gallery>
+| type = Scythe
+| level = 250
+| rarity = Legendary
+| crit = 18%
+| dmg = 11,112
+| obtain = [[Headless Horseman]]
+| abilities =
+*  17% Health Regeneration
+*  -5% Stamina Regeneration
+| description =}}
+==Overview==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 250 scythe, dropped by the [[Headless Horseman]]. It has an 18% critical chance and does 11,112 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a 17% health and -5% stamina regeneration buff.
+
+The drop rate for this item is 0.1%.
+<br style="clear:both;" />
+
+==Trivia==
+*This weapon is very powerful compared to the other level 250 [https://swordburst2.fandom.com/wiki/Item_Database#Greatswords_ scythes], which deal only 5,556 base damage. Which is why this item cannot be upgraded, along with the other [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow]] legendaries.
+*<s>For some reason this does more damage than the other lvl 250 weapons from the same event</s>
+**The damage has been changed to have the same damage as other [[Headless Horseman]] drops.
+[[Category:Legendary]]
+[[Category:Scythe]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Spooky Hollow]]
+[[Category:Mini-Boss Drop]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:2HSword]]
+[[Category:Event Boss Drop]]
+[[Category:Items]]
+[[Category:Debuff]]

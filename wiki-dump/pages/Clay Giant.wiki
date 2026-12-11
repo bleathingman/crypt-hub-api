@@ -1,0 +1,39 @@
+{{Mob infobox
+| found = *[[Transylvania]]
+*[[Upper Transylvania]]
+*[[Central Transylvania]]
+*[[Mad Man's Manor]]
+*[[Left Wing]]
+*[[Furnace Room]]
+|drops = *[[Cursed Cleaver]] [[File:Cursed Cleaver.png|20x20px]]
+*[[Blood Diamond]] [[File:Blood Diamond.png|20x20px]]
+|hp = 95,000
+|image = Clay Giant.png
+|respawn time = 30s
+|vel = 25 - 100
+|exp = 337
+|description = A muscular giant made from clay. It has glowing, purple eyes and a strange mask.|dmg=1,000|type=Mob}}
+==Overview==
+The <b>{{PAGENAME}}</b> is a mob found in [[Transylvania]]. It has a 1% chance to drop the [[Cursed Cleaver]] or [[Blood Diamond]].
+
+==Trivia==
+*Following a previous update, the '''Clay Giant''' now has one health bar.
+**This mob was extremely hard to be brought down due to its massive health pool.
+***Prior to being nerfed, its HP was similar to [[Grim the Overseer]]'s
+***On the release of '''Floor 10''', the '''Clay Giant''' also dealt massive amounts of damage, around 2,500 per hit.
+
+*This mob looks similar to the [[Lion Protector]] or [[Qerach The Forgotten Golem]] except with dark and stony coloration and texturing.
+*This mob's model is an edited version of the [[Orc King]]'s.
+* The mask of the '''Clay Giant''' is very similar to that of '''Bane''', a character from '''Batman'''.
+*This mob's stats are almost identical to the [[Reptasaurus]]', though the '''Clay Giant''' deals 100 less damage per hit and moves faster.
+**Despite this, the '''Clay Giant''' is much harder to fight due to their significantly faster attack speed and the aforementioned increased speed.
+***The '''Clay Giant''' also has slightly less HP than the [[Command Falcon]] and deals the same amount of damage.
+[[Category:Mobs]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Eve Citadel]]
+[[Category:Upper Transylvania]]
+[[Category:Central Transylvania]]
+[[Category:Mad Man's Manor]]
+[[Category:Left Wing]]
+[[Category:Furnace Room]]

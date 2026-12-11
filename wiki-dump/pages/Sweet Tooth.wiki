@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item_infobox
+| name= {{PAGENAME}}
+| type= Longsword
+| rarity= Legendary
+| level= 50
+| dmg= 520
+| crit= 15%
+| obtain= [[Gift System 2026|Gift of Haunting]]
+| abilities = *+5% Health Regeneration
+*+10% Stamina Regeneration
+| image = <gallery>
+Sweet Tooth.png | Icon
+Sweet Tooth ING.png | In-game
+</gallery>
+|cost=Untradeable}}
+== Overview ==
+<b>{{PAGENAME}}</b> is a {{Legendary}} level 50 Longsword, obtained from opening the [[Gift System 2026|Gift of Haunting]] during the [[Gift System 2026|2026 Gift Hunt]]. It has an 15% critical chance and does 520 damage. This weapon cannot be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a +5% health regeneration and +10% stamina regeneration buff.
+
+The drop rate for this item is '''100%''' when opening the '''Gift'''.
+
+== Trivia ==
+
+
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 50]]
+[[Category:Items]]
+[[Category:Weapons]]

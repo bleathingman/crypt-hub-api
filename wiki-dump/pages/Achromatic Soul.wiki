@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Item infobox
+|name = Achromatic Soul
+| image = <gallery>
+Achromatic Soul.png | Icon
+achromaticIngame.png | In-game
+</gallery>
+| type = Longsword
+| level = 170
+| rarity = Rare
+| crit = 12%
+| dmg = Clean: 2,720
+Max: 4,352
+| obtain = *[[Shadow Figure]]
+| abilities = +4% Health Regeneration
+| description =
+|cost=}}
+
+== Overview ==
+
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 170 longsword, dropped by [[Shadow Figure|Shadow Figures]] in [[Hypersiddia]]. It has a 12% critical chance and does 2,720 damage. When [[Upgrading|upgraded]] to +15, it does 4,352 damage. In addition, it grants the user a +4% health regeneration buff.
+
+The drop rate for this item is 1%.
+<br style="clear:both;" />
+
+==Trivia ==
+
+* Uniquely, this sword's model seems to be comprised of one singular mesh, much like [[Iridescence]] and [[Voidripper]].
+*The term "Achromatic" means "Without Color" or "No Color", yet '''Achromatic Soul''' is red throughout.
+
+[[Category:Hypersiddia]]
+[[Category:Level 130]]
+[[Category:Rare]]
+[[Category:Longsword]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:F11]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:1HSword]]
+[[Category:Health]]

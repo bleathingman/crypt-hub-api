@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Item infobox
+|name=Cinderbrand
+|image=<gallery>
+Cinderbrand.png | Icon
+Cinderbrand1.PNG | In-game
+</gallery>
+|type=Rapier
+|rarity=Legendary
+|level=100
+|dmg=Clean: 1,335
+Max: 2,670
+|crit=24%
+|obtain=[[The Between#Reward Chest|Reward Chest]]
+|abilities=+8% Health Regeneration
++10% Stamina Regeneration
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Legendary}} level 100 Rapier, dropped by [[The Between#Reward Chest|Reward Chest]] in [[The Between]]. It has a 24% critical chance and does 1,335 damage. When [[Upgrading|upgraded]] to +20, it does 2,670 damage. In addition, it grants the user a +8% health regeneration buff and +10% stamina regeneration buff.
+
+The drop rate for this item is '''2.85%''' on Normal, Hard, and Elite.
+
+[[Category:Legendary]]
+[[Category:Rapier]]
+[[Category:Level 100]]
+[[Category:Drop Item]]
+[[Category:Drop]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Items]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

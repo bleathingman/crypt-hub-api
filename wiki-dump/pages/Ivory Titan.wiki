@@ -1,0 +1,37 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.25|type=item}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Ivory Titan.png | Icon
+Ivory Titan Front.png | In-game (Front)
+Ivory Titan Back.png | In-game (Back)
+</gallery>
+|type = Armor
+|rarity = Legendary
+|level = 350
+|def = Clean: 340,000
+Max: 476,000
+|obtain = [[Tworz, The Ancient]]
+|abilities=
+* +20% Health Regeneration
+* +20% Stamina Regeneration
+|cost=None}}
+==Overview==
+'''{{PAGENAME}}''' is <span style="color:#970DAA">Legendary</span> level 350 armor, dropped by [[Tworz, The Ancient]] in [[Eternal Garden]].  At base, it provides the player with 340,000 defense. When [[Upgrading|upgraded]] to +20, it provides the player with 476,000 defense. In addition, it grants the user +20% health regeneration buff and a +20% stamina regeneration buff.
+
+The drop rate for this item is '''0.125% (1/800)'''.
+==Trivia==
+
+* This item was added to [[Tworz, The Ancient|Tworz, The Ancient's]] drop pool on '''March 26th, 2025'''.
+* This is the only level 350 <span style="color:#970DAA">Legendary</span> armor in the game (as of '''April 19th, 2025''') and the second armor to be level 350, the first being [[Conqueror's Wish]].
+
+[[Category:Legendary]]
+[[Category:Level 350]]
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Eternal Garden]]

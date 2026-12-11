@@ -1,0 +1,29 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = Easter Reaper
+|image =
+<gallery>
+Easter Reaper.png | In-game
+Easter Reaper Death.gif | Death GIF
+</gallery>
+|type = Event Mob
+|found = [[Egg Realm 2023 (SB2 Event)|Egg Realm]]
+|hp = ∞
+|description =
+|dmg=2% HP}}
+
+==Overview==
+The <b>{{PAGENAME}}</b> was a mob of the [[Egg Realm 2023 (SB2 Event)|Egg Realm]].
+
+It had Infinite HP, making it impossible to defeat.
+<br style="clear:both;" />
+
+==Trivia==
+*Even though this mob had unlimited HP, it was in fact killable by pushing it too far from its spawn (see “Death GIF” above).
+*Apparently, this mob was an Anti-AFK measure.
+*There were two <b>Easter Reapers</b> on the map.
+*This mob appeared to be doing the infamous "You know I had to do it to em" pose.
+
+[[Category:Mobs]]
+[[Category:Event]]
+[[Category:Egg Realm 2023]]

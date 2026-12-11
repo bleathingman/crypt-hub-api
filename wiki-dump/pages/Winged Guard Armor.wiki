@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Item infobox
+|type = Armor
+|obtain = [[Borik the BeeKeeper]]
+|level = 24
+|rarity = Uncommon
+|def = Clean: 493
+Max: 690
+|description = A burgundy leather coat, crafted to withstand the many seasons.
+|image = <gallery>
+Winged Guard Armor.png | Icon
+WingedGuard_Front.png | ln-game (Front)
+WingedGuard_Back.png | In-game (Back)
+</gallery>
+}}
+
+== Overview ==
+'''Winged Guard Armor''' is an <span style="color:#2BAA44">Uncommon</span> level 24 armor, dropped by [[Borik the BeeKeeper]] in [[Redveil Tower]]. At base, it has 493 defense. When [[Upgrading|upgraded]] to +10, it provides the player 690 defense.
+
+The drop rate for this item is 6%.
+
+==Trivia==
+*During a certain period of time, there were no recorded drops of this item.
+**After this bug was fixed, players mistook this item as an extremely rare item.
+***This was the same scenario with [[Holy Knight Shield]].
+*This was one of the five armors to have fingerless gloves in 2022.
+**Currently there are more than 10.
+*[[White Priest Robe]] makes this armor obsolete, having more defense than this armor even when clean.
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Uncommon]]
+[[Category:Level 24]]
+[[Category:F2]]
+[[Category:Redveil Grove]]
+[[Category:Boss Drop]]
+[[Category:Items]]

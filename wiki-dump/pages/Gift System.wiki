@@ -1,0 +1,417 @@
+{{Unobtainable|type=Item|desc='''The Gift System''' event has ended. The gift itself and its contents can currently be obtained through trading, except for The Final Gift, Gift of Eternal Fire, and Gift of Contribution.<br> However, the contents of The Final Gift can be traded, except for the 4 Shards, Niflheim, Undying Flame Essence, the Everfrost Strike skill itself, and the title 'Present Overlord.' <br>}}
+
+==Overview==
+
+'''Gift system''' was a new mechanic seen in the '''February 17, 2024''' Update. Similar to [[Festive Gifts]]. These are made up of '''17''' Gifts. <small>(1 of them was unreleased.)</small>
+
+[[File:Gifts.PNG|center|thumb|800x119px|]]
+
+==Description of Gifts==
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left;"
+|<span style="background: linear-gradient(to bottom, #FCFF5E, #2FAEFF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Beginnings</big></span> [[File:Gift of Beginnings.png|32px]]: "Go back to the start to get another mark."
+|-
+|<span style="background: linear-gradient(to bottom, #2FFFFA, #2FAEFF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Trading</big></span> [[File:Gift of Trading.png|32px]]: "Giving to others will always be nice, spread your generosity or lose time."
+|-
+|<span style="background: linear-gradient(to bottom, #A64500, #F6B8FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Mimics</big></span> [[File:Gift of Mimics.png|32px]]: "Be one with bad luck, to open without trust."
+|-
+|<span style="background: linear-gradient(to bottom, #004803, #009806); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Riches</big></span> [[File:Gift of Riches.png|32px]]: "Spend your wealth one at a time, the merchant's embrace will be yours, no mine!"
+|-
+|<span style="background: linear-gradient(to bottom, #49D4FF, #FFFFFF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Snow</big></span> [[File:Gift of Snow.png|32px]]: "Go to which has been destroyed, through the deep layers you'll find the gift of snow that's been froze in time."
+|-
+|<span style="background: linear-gradient(to bottom, #31A9FF, #BB31FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Shards</big></span> [[File:Gift of Shards.png|32px]]: "Collect some shiny and colorful pieces around the floors to merge into something magical."
+|-
+|<span style="background: linear-gradient(to bottom, #E7B5FF, #E568FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Eternal Bloom</big></span> [[File:Gift of Eternal Bloom.png|32px]]: "Found in the blooming fields, full of everlasting life!"
+|-
+|<span style="background: linear-gradient(to bottom, #00731D, #004010); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Luck</big></span> [[File:Gift of Luck.png|32px]]: "Take your chances at farming some mobs. Eventually something will happen..."
+|-
+|<span style="background: linear-gradient(to bottom, #FFD500, #FFD183); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Shine</big></span> [[File:Gift of Shine.png|32px]]: "Shiny items, although some may be rare farming with others can't compare. The light will shine, stay aware!"
+|-
+|<span style="background: linear-gradient(to bottom, #00FF8E, #A400FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of OG</big></span> [[File:Gift of OG.png|32px]]: "Meet some old mobs that drop some old and familiar weapons."
+|-
+|<span style="background: linear-gradient(to bottom, #032C00, #0ECF00); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Remaster</big></span> [[File:Gift of Remaster.png|32px]]: "Get that which has been rewritten, to be gifted upon being found. Maybe some old drops...?"
+|-
+|<span style="background: linear-gradient(to bottom, #BAFF1B, #FF8EEF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Life</big></span> [[File:Gift of Life.png|32px]]: "Just as dark meets light, and death meets life, embrace both sides of the spectrum to be one with it."
+|-
+|<span style="background: linear-gradient(to bottom, #001333, #1C70FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Helmfirth</big></span> [[File:Gift of Helmfirth.png|32px]]: "Collect some wrapped up gifts around a familiar and chilly place."
+|-
+|<span style="background: linear-gradient(to bottom, #8300FF, #FFEF00); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Puzzles</big></span> [[File:Gift of Puzzles.png|32px]]: "Go to the town, to solve which is unfound, your mind be dammed."
+|-
+|<span style="background: linear-gradient(to bottom, #FFFFFF, #BDF0EB); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Everfrost</big></span> [[File:Gift of Everfrost.png|32px]]: "Meet the bringer of Christmas in an icy place, conquer the challenge, and this gift's power will be your embrace!"
+|-
+|<span style="background: linear-gradient(to bottom, #FF0000, #FFFD00); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Eternal Fire</big></span> [[File:Gift of Eternal Fire.png|32px]]: "Conquer the eternal flame and hope for its infinite embrace."
+|-
+|<span style="background: linear-gradient(to bottom, #E700FF, #00FFEB); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>The Final Gift</big></span> [[File:The Final Gift.png|32px]]: "Bring everything together for a huge surprise."
+|-
+|<span style="background: linear-gradient(to bottom, #CDD4FF, #0023FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Gift of Contribution</big></span> [[File:Gift of Contribution.png|32px]]: "A gift for you from the contributors of the game!"
+|}
+
+==Gifts==
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1";text-align:center;"
+! style="text-align:center;" | Gift
+! style="text-align:center;" | Obtaining
+! style="text-align:center;" | Floor
+! style="text-align:center;" | Gift Items
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #FCFF5E, #2FAEFF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Beginnings</span><br>[[File:Gift of Beginnings.png|60px]]</center>
+|Kill any mob in [[Virhst Woodlands]]; 0.5% from normal mobs and 1% from the boss.
+|[[Virhst Woodlands|1]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:Journey's Beginning Icon.png|link=Journey's Beginning
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #2FFFFA, #2FAEFF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Trading</span><br>[[File:Gift of Trading.png|60px]]</center>
+|Trade with different players (20% from a different player; can't re-trade same person).
+|[[Locations|All Floors]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:Umbra.png|link=Umbra
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #A64500, #F6B8FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Mimics</span><br> [[File:Gift of Mimics.png|60px]]</center>
+|[[Mimic]] drop (0.1%). ([[#InfoGiftofMimics|Locations below.]])
+|[[Virhst Woodlands|1]], [[Hidden Wilds|4]], [[Blooming Plateau|8]]
+|<gallery widths="38" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:Dexi.png|link=Dexi
+File:Aristera.png|link=Aristera
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #004803, #009806); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Riches</span><br> [[File:Gift of Riches.png|60px]]</center>
+|Spend 1 Million Vel on a merchant.
+|[[Arcadia|1]], [[Helmfirth|6]], [[Transylvania|10]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:Vel Coin Shield.png|link=Vel Coin Shield
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #49D4FF, #FFFFFF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Snow</span><br>[[File:Gift of Snow.png|60px]]</center>
+|Can be found randomly in Frosty Fields encased in a small cube of ice. ([[#InfoGiftofSnow|More info & picture below.]])
+|[[Frosty Fields]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:Sled Slayer.png|link=Sled Slayer
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #31A9FF, #BB31FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Shards</span><br> [[File:Gift of Shards.png|60px]]</center>
+|Crafted by combining the 4 shards in the [[Crystal Forge]]. ([[#InfoGiftofShards|More info & picture below.]])
+|[[Avalanche Expanse|3]], [[Helmfirth|6]], [[Entoloma Gloomlands|7]], [[Blooming Plateau|8]], [[Va' Rok|9]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:Omniscythe.png|link=Omniscythe
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #E7B5FF, #E568FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Eternal Bloom</span><br>[[File:Gift of Eternal Bloom.png|60px]]</center>
+|Find the purple and white flower in Blooming Plateau. ([[#InfoGiftofEternalBloom|Picture below.]])
+|[[Blooming Plateau|8]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:Eternity.png|link=Eternity
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #00731D, #004010); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Luck</span><br> [[File:Gift of Luck.png|60px]]</center>
+|Drops from all mobs in the game (0.02%).
+|[[Locations|All Floors With Mobs]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:Kaiun Omamori.png|link=Kaiun Omamori
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #FFD500, #FFD183); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Shine</span> <br> [[File:Gift of Shine.png|60px]]</center>
+|Kill a mob that's glowing; easier to get when farming with others. ([[#InfoGiftofShine|Pictures below.]])
+|[[Locations|All Floors With Mobs]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:Silver Shine Body Aura Fan Art.png|link=Silver Shine Body Aura
+File:Golden Shine Body Aura Fan Art.png|link=Golden Shine Body Aura
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #00FF8E, #A400FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of OG</span> <br> [[File:Gift of OG.png|60px]]</center>
+|Drops from [[Cybold]] (0.01%), [[OG Za, the Eldest]] (0.1%) or [[OG Duality Reaper]] (0.1%). ([[#InfoGiftofOG|Locations below.]])
+|[[Hypersiddia|11]]
+|<gallery widths="38" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="2">
+File:OG Toxicity.png|link=OG Toxicity
+File:OG Spectral Lineage.png|link=OG Spectral Lineage
+File:OG Ragnarok.png|link=OG Ragnarok
+File:OG Binary.png|link=OG Binary Encoder
+File:OG Digitalizer.png|link=OG Digitalizer
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #032C00, #0ECF00); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Remaster</span> 
+<br>[[File:Gift of Remaster.png|60px]]</center>
+|Drops from [[Sa'jun the Centurian Chieftain]] (~0.1%; 20% of [[Lightning Hammer]] & [[Flame Hammer]] drops), [[Mortis the Flaming Sear]] (0.05%; 20% of [[Orenmir]] drops) & [[Baal, The Tormentor]] (0.025%; 20% of [[Misery's End]] drops).
+|[[Desolate Dunes|5]], [[Va' Rok|9]], [[Transylvania|10]]
+|<gallery widths="38" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="2">
+File:Storm Bringer.png|link=Storm Bringer
+File:Mjolnir.png|link=Mjolnir
+File:Orenmir Resurrected.png|link=Orenmir Resurrected
+File:Misery's Second Chance.png|link=Misery's Second Chance
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #BAFF1B, #FF8EEF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Life</span> <br> [[File:Gift of Life.png|60px]]</center>
+|Drops from [[Duality Reaper]] (0.25%) in the [[Cybernetic Citadel]].
+|[[Hypersiddia|11]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="2">
+File:Ars Seraph Shield.png|link=Ars Seraph Shield
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #001333, #1C70FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Helmfirth</span> <br>[[File:Gift of Helmfirth.png|60px]]</center>
+|Collect 14 presents scattered around the town within the 10 minute time limit. ([[#InfoGiftofHelm|More info below.]])
+|[[Helmfirth|6]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="2">
+File:Glacier's Gift.png|link=Glacier's Gift
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #8300FF, #FFEF00); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Puzzles</span> <br> [[File:Gift of Puzzles.png|60px]]</center>
+|Canceled Gift.
+<s><mark>Not available yet.</mark> Will be obtained under [[Helmfirth]] from the [[? Symbol (Question Mark)|"?" symbols]]. ([[#InfoGiftofPuzzle|Evidence below.]])</s>
+|[[Helmfirth|6]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="2">
+File:"???".png
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #FFFFFF, #BDF0EB); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Everfrost</span> <br>[[File:Gift of Everfrost.png|60px]]</center>
+|Drops from [[Kloff, Marauder of the Frost]] (0.14%), however, it is guaranteed to drop after 1,000 kills from the pity system.
+|[[Frosty Fields]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="2">
+File:Everfrost Strike.png|link=Everfrost Strike
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #FF0000, #FFFD00); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Eternal Fire</span> <br> [[File:Gift of Eternal Fire.png|60px]]</center>
+|Drops from [[Atheon]] (0.25%) & always drops from Shiny [[Atheon]] with a spawn rate of 1/400.
+|[[Atheon's Realm]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="2">
+File:Infernarch.png|link=Infernarch 
+File:Undying Flame Essence.png|link=Undying Flame Essence
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #E700FF, #00FFEB); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">The Final Gift</span> <br>[[File:The Final Gift.png|60px]]</center>
+|You can obtain from forging all gifts, excluding <span style="background: linear-gradient(to bottom, #FF0000, #FFFD00); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Eternal Fire</span>, and <span style="background: linear-gradient(to bottom, #CDD4FF, #0023FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Contribution.</span> Gives two longswords, a unique aura and a special tag upon opening.
+|[[Helmfirth|6]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="2">
+File:Final Star.png|link=Final Star
+File:Final Spectrum Aura.png|link=Final Spectrum
+File:Cosmetic Tags.png|link=https://swordburst2.fandom.com/wiki/Cosmetic_Tags#11
+</gallery>
+|- style="text-align:left;"
+|<center><span style="background: linear-gradient(to bottom, #CDD4FF, #0023FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Contribution</span> <br>[[File:Gift of Contribution.png|60px]]</center>
+|You can obtain from winning a contributor event.
+|[[Locations|Wherever An Event Is Hosted]]
+|<gallery widths="48" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="2">
+File:Niflheim.png|link=Niflheim
+</gallery>
+|}
+
+==More Information==
+<br>
+<center><span "InfoGiftofShine" style="background: linear-gradient(to bottom, #FFD500, #FFD183); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Shine [[File:Gift of Shine.png|40px]]</span></center>
+
+<gallery widths="200px" bordercolor="#FFFFFF" bordersize="none" position="center" spacing="small" hideaddbutton="true" navigation="true">
+Shiny Mob In-game.png|<b>Shiny [[Glacius Howler]] in [[Frosty Fields]]</b>
+Shiny Undead Berserker.png|<b>Shiny [[Undead Berserker]] in [[Va' Rok]]</b>
+Shiny Atheon.png|<b>Shiny [[Atheon]] in [[Atheon's Realm]]</b>
+Klofff.png|<b>Shiny [[Kloff, Marauder of the Frost|Kloff]] in [[Frosty Fields]]</b>
+Shiny Azeis Spawn GIF.gif|<b>Shiny [[Azeis, Spirit of the Blossom|Azeis]] spawning in [[Eternal Garden]]</b>
+Shiny Gordon Ramsay.jpg|<b>Shiny [[Dummy#Gordon Ramsay|Gordon Ramsay]] in [[Arcadia]]</b>
+Shiny Chest.png|<b>Shiny [[Chests|Chest]] in [[Va' Rok]]</b>
+Shiny Azeis.png|<b>Shiny [[Azeis, Spirit of the Blossom|Azeis]] in [[Eternal Garden]]</b>
+DJ Reaper in Hypersiddia.png|<b>Shiny [[DJ Reaper]] in [[Hypersiddia]]</b>
+</gallery><br>
+
+<center><span id="InfoGiftofEternalBloom" style="background: linear-gradient(to bottom, #E7B5FF, #E568FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Eternal Bloom [[File:Gift of Eternal Bloom.png|40px]]</span></center>
+{| class="article-table"; border="1"; style= text-align: center; color: #ffebee; font-size: 14px; "
+| rowspan="2" |[[File:Eternal Flower In-game.png|center|thumb|490x490px|An Eternal Flower]]
+|- style="font-weight: bold;"
+|[[File:Gift of Eternal Bloom.png|80px|link=Eternal Flower Locations]]
+|[[Eternal Flower Locations]]
+|}
+<br>
+
+<center><span "InfoGiftofHelm" style="background: linear-gradient(to bottom, #001333, #1C70FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Helmfirth [[File:Gift of Helmfirth.png|40px]]</span></center>
+[[File:Helmfirth Presents.png|center|thumb|490x490px|Location of the Presents]]
+<br>
+
+
+
+<center><span id="InfoGiftofSnow" style="background: linear-gradient(to bottom, #49D4FF, #FFFFFF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Snow [[File:Gift of Snow.png|40px]]</span></center>
+{| class="article-table"; border="1"; style= text-align: center; color: #ffebee; font-size: 14px; "
+| rowspan="2" |[[File:Gift of Snow In-game.png|center|thumb|490x490px|A Gift of Snow]]
+|- style="font-weight: bold;"
+|[[File:Gift of Snow.png|80px|link=Gift of Snow Locations]]
+|[[Gift of Snow Locations]]
+|}
+<br>
+
+<center><span id="InfoGiftofMimics" style="background: linear-gradient(to bottom, #A64500, #F6B8FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Mimics [[File:Gift of Mimics.png|40px]]</span></center>
+{| class="article-table"; border="1"; style= text-align: center; color: #ffebee; font-size: 14px; "
+|[[File:Mimic Location F1.png|center|thumb|235x235px|Mimic Location [[Virhst Woodlands|F1]].]]
+|[[File:Mimic Location F4.png|center|thumb|235x235px|Mimic Location [[Hidden Wilds|F4]].]]
+|[[File:Mimic Location F8.png|center|thumb|235x235px|Mimic Location [[Blooming Plateau|F8]].]]
+|}
+<br>
+
+<center><span id="InfoGiftofOG" style="background: linear-gradient(to bottom, #00FF8E, #A400FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of OG [[File:Gift of OG.png|40px]]</span></center>
+{| class="article-table"; border="1"; style= text-align: center; color: #ffebee; font-size: 14px; "
+|[[File:OG Duality Reaper Location.png|center|thumb|352x352px|[[OG Duality Reaper]]  Location.]]
+|[[File:OG Za, the Eldest Location.png|center|thumb|352x352px|[[OG Za, the Eldest]] Location.]]
+|}
+<br>
+
+<center><span id="InfoGiftofShards" style="background: linear-gradient(to bottom, #31A9FF, #BB31FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Shards [[File:Gift of Shards.png|40px]]</span></center>
+{| class="article-table"; border="1"; style= text-align: center; color: #ffebee; font-size: 14px; "
+| rowspan="5" |[[File:SOK 1.png|center|thumb|490x490px|A Shard in the Floor 3 Dungeon.]]
+|- style="font-weight: bold;"
+|[[File:Shard of Knowledge.png|40px|link=Shard of Knowledge Locations]]
+|[[Shard of Knowledge Locations]]
+|- style="font-weight: bold;"
+|[[File:Shard of Power.png|40px|link=Shard of Power Locations]]
+|[[Shard of Power Locations]]
+|- style="font-weight: bold;"
+|[[File:Shard of Endurance.png|40px|link=Shard of Endurance Locations]]
+|[[Shard of Endurance Locations]]
+|- style="font-weight: bold;"
+|[[File:Shard of Wrath.png|40px|link=Shard of Wrath Locations]]
+|[[Shard of Wrath Locations]]
+|}
+
+==Item Properties==
+
+{| class="mw-collapsible mw-collapsed article-table" data-expandtext="Show" data-collapsetext="Hide"; border="1"; style="width: 100%; style= text-align: center; color: #ffebee; font-size: 14px; "
+! style="text-align:center;" | Gift/Shard
+! style="text-align:center;" | Type
+! style="text-align:center;" | Rarity
+! style="text-align:center;" | Tradable
+|-
+|<span style="background: linear-gradient(to bottom, #FCFF5E, #2FAEFF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Beginnings</span> [[File:Gift of Beginnings.png|32px]]
+| rowspan="22" |<div style="font-size:10pt;color:White;">Material</div>
+|<span style="color:#AEAEAE">Common</span>
+|✔
+|-
+|<span style="background: linear-gradient(to bottom, #2FFFFA, #2FAEFF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Trading</span> [[File:Gift of Trading.png|32px]]
+|<span style="color:#2BAA44">Uncommon</span>
+|✔
+|-
+|<span style="background: linear-gradient(to bottom, #A64500, #F6B8FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Mimics</span> [[File:Gift of Mimics.png|32px]]
+| rowspan="3"|<span style="color:#117CAE">Rare</span>
+|✔
+|-
+|<span style="background: linear-gradient(to bottom, #004803, #009806); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Riches</span>  [[File:Gift of Riches.png|32px]]
+|✔
+|-
+|<span style="background: linear-gradient(to bottom, #49D4FF, #FFFFFF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Snow</span>  [[File:Gift of Snow.png|32px]]
+|✔
+|-
+|<span style="background: linear-gradient(to bottom, #31A9FF, #BB31FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Shards</span>  [[File:Gift of Shards.png|32px]]
+|<span style="color:#970DAA">Legendary</span>
+|✔
+|-
+|<span style="background: linear-gradient(to bottom, #E7B5FF, #E568FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Eternal Bloom</span>  [[File:Gift of Eternal Bloom.png|32px]]
+|<span style="color:#117CAE">Rare</span>
+|✔
+|-
+|<span style="background: linear-gradient(to bottom, #00731D, #004010); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Luck</span>  [[File:Gift of Luck.png|32px]]
+| rowspan="5"|<span style="color:#970DAA">Legendary</span>
+|✔
+|-
+|<span style="background: linear-gradient(to bottom, #FFD500, #FFD183); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Shine</span>  [[File:Gift of Shine.png|32px]]
+|✔
+|-
+|<span style="background: linear-gradient(to bottom, #00FF8E, #A400FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of OG</span>  [[File:Gift of OG.png|32px]]
+|✔
+|-
+|<span style="background: linear-gradient(to bottom, #032C00, #0ECF00); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Remaster</span> [[File:Gift of Remaster.png|32px]]
+|✔
+|-
+|<span style="background: linear-gradient(to bottom, #BAFF1B, #FF8EEF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Life</span>  [[File:Gift of Life.png|32px]]
+|✔
+|-
+|<span style="background: linear-gradient(to bottom, #001333, #1C70FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Helmfirth</span>  [[File:Gift of Helmfirth.png|32px]]
+|<span style="color:#117CAE">Rare</span>
+|✔
+|-
+|<span style="background: linear-gradient(to bottom, #8300FF, #FFEF00); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Puzzles</span>  [[File:Gift of Puzzles.png|32px]]
+| rowspan="2" |<span style="color:#AB8C42">Tribute</span>
+|N/A
+|-
+|<span style="background: linear-gradient(to bottom, #FFFFFF, #BDF0EB); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Everfrost</span>  [[File:Gift of Everfrost.png|32px]]
+|✔
+|-
+|<span style="background: linear-gradient(to bottom, #FF0000, #FFFD00); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Eternal Fire</span> [[File:Gift of Eternal Fire.png|32px]]
+|<span style="color:#340001">Burst</span>
+|X
+|-
+|<span style="background: linear-gradient(to bottom, #E700FF, #00FFEB); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">The Final Gift</span>  [[File:The Final Gift.png|32px]]
+| rowspan="2" |<span style="color:#AB8C42">Tribute</span>
+|X
+|-
+|<span style="background: linear-gradient(to bottom, #CDD4FF, #0023FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Contribution</span>  [[File:Gift of Contribution.png|32px]]
+|X
+|-
+|<span style="color:#00FFF3">Shard of Knowledge</span> [[File:Shard of Knowledge.png|32px]]
+| rowspan="4" |<span style="color:#117CAE">Rare</span>
+|X
+|-
+|<span style="color:#D100FF">Shard of Power</span> [[File:Shard of Power.png|32px]]
+|X
+|-
+|<span style="color:#46FF00">Shard of Endurance</span> [[File:Shard of Endurance.png|32px]]
+|X
+|-
+|<span style="color:#FF0000">Shard of Wrath</span> [[File:Shard of Wrath.png|32px]]
+|X
+|}
+
+==Trivia==
+<gallery widths="200px" bordercolor="#FFFFFF" bordersize="none" position="center" spacing="small" hideaddbutton="true" navigation="true">
+Scrapped The Final Gift Icon.png|<b><span style="background: linear-gradient(to bottom, #E700FF, #00FFEB); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">The Final Gift</span> original icon (scrapped)</b>
+Puzzle Without BG.gif|<b>The <span style="background: linear-gradient(to bottom, #8300FF, #FFEF00); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Puzzles</span> full model</b>
+</gallery><br>
+*[[OG Worldslayer]] was added  and removed on '''March 7th, 2024'''.
+**It was '''removed''' since it was bugged and couldn’t drop from <span style="background: linear-gradient(to bottom, #00FF8E, #A400FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">'''Gift of OG'''</span>  and also due to '''copyright issues'''. [[File:OG Worldslayer.png|25px]]
+*<span style="background: linear-gradient(to bottom, #032C00, #0ECF00); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">'''Gift of Remaster'''</span>  do not stack, even if they contain the same item.
+**This has led to the theory that you can not have more than one of the same type of <span style="background: linear-gradient(to bottom, #032C00, #0ECF00); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">'''Gift of Remaster'''</span> in your inventory at once. 
+***For example, if you were to try to get two <span style="background: linear-gradient(to bottom, #032C00, #0ECF00); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">'''Gift of Remaster'''</span> that both contain [[Misery's Second Chance]], the second one would not drop.
+**** These problems have since been fixed.
+*The event ended on '''April 7th, 2024'''.
+**Although you can still get some gifts that were not eliminated.
+***'''Currently cannot be obtained'''
+*For some reason, <span style="background: linear-gradient(to bottom, #00FF8E, #A400FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">'''Gift of OG'''</span> received a a pity of 200 for a guaranteed drop when the mobs that dropped them got removed.
+*On '''April 19th, 2024''', it has been decided that the puzzle gift will no longer be required to obtain the final gift. As a result, the stats for <span style="background: linear-gradient(to bottom, #E700FF, #00FFEB); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">'''The Final Gift'''</span> are being modified, since one of the challenging gifts in the recipe is being eliminated. However, this does not mean that the <span style="background: linear-gradient(to bottom, #8300FF, #FFEF00); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">'''Gift of Puzzles'''</span> will be entirely removed. Instead, it will be included as a permanent secret in '''Swordburst 2''' at a later date.
+**On '''April 21st, 2024''', <span style="background: linear-gradient(to bottom, #E700FF, #00FFEB); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">'''The Final Gift'''</span> was released and can be crafted at the forge. After a few minutes of the update, they decided to add an aura as a compensation for the delay.
+*Due to an error, the compensation aura was not dropped from <span style="background: linear-gradient(to bottom, #E700FF, #00FFEB); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">'''The Final Gift'''</span>.
+** For those who did not receive the aura, they had the opportunity to open a ticket on the Discord server to obtain it. There were '''7''' waves that started on '''April 21st''' and ended on the '''26th''' (Currently if you open a ticket for this reason you will be ignored).
+***Since '''April 24th, 2024''', it was safe to receive the aura of <span style="background: linear-gradient(to bottom, #E700FF, #00FFEB); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">'''The Final Gift'''</span>. <small>(Only on new servers)</small>
+*<span style="background: linear-gradient(to bottom, #E700FF, #00FFEB); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">'''The Final Gift'''</span> and <span style="background: linear-gradient(to bottom, #31A9FF, #BB31FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">'''Gift of Shards'''</span> were supposed to be removed in '''3 weeks''' but it never happened. <small>(The message was sent on '''May 15th, 2024''' and was supposed to be deleted on '''June 5th, 2024''')</small>
+**This was already removed a long time later
+
+* The '''Undying Flame Essence''' that players received from the <span style="background: linear-gradient(to bottom, #FF0000, #FFFD00); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gift of Eternal Fire</span> was able to be traded to other players.
+
+[[Category:Rapier]]
+[[Category:Longsword]]
+[[Category:Greatsword]]
+[[Category:Spear]]
+[[Category:Shields]]
+[[Category:Katana]]
+[[Category:Scythe]]
+[[Category:Accessory]]
+[[Category:Skills]]
+[[Category:Level 1]]
+[[Category:Level 10]]
+[[Category:Level 50]]
+[[Category:Level 75]]
+[[Category:Level 80]]
+[[Category:Level 85]]
+[[Category:Level 100]]
+[[Category:Level 130]]
+[[Category:Level 150]]
+[[Category:Level 200]]
+[[Category:Level 275]]
+[[Category:Level 325]]
+[[Category:Information]]
+[[Category:Frosty Fields]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Event Boss Drop]]
+[[Category:1HSword]]
+[[Category:2HSword]]
+[[Category:Boss Drop]]
+[[Category:Mini-Boss Drop]]
+[[Category:Aura]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Craft Item]]
+[[Category:Pity]]

@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Abysmal Oblivion.png | Icon
+Abysmal_Oblivion_ingame.png | In-game
+Abysmal_Oblivion_effect.gif | Effect
+</gallery>
+| type = FL Limited Greatsword (Hammer)
+| rarity = Legendary
+| level = 200
+| dmg = Damage based on level.
++36 per level
+| crit = 20%
+| cost =
+| obtain = [[Eternal Domain Dungeon]]
+| description=|abilities=+20% Stamina Regeneration
++20% Health Regeneration}}
+
+==Overview==
+{{PAGENAME}} is an <span style="color:#970DAA">Legendary</span> level 200 greatsword, dropped by completing the [[Eternal Domain Dungeon]]. It has a 20% critical chance and deals damage based on the player's level (+36 per level). It can not be [[Upgrading|upgraded]]. In addition, it grants the user a +20% Stamina Regeneration and a +20% Health Regeneration buff.
+
+The drop rate of this item is '''0.1% (1/1,000)'''.
+==Trivia==
+*This weapon was added to the game on '''September 4th, 2025'''.
+*This weapon has a built-in aura. <small>(See effect for details)</small>
+*This weapon originates from the "Primordial's Revenge" (A celebrative event for releasing Ethereal Farlands) Event from [https://fabled-legacy-roblox.fandom.com/wiki/Primordial%27s_Revenge Fabled Legacy].
+*This weapon was untradeable when it was added to the game. It later became tradeable after the Swordburst 2 x Fabled Legacy collaboration ended on '''September 21st, 2025'''.
+
+[[Category:Legendary]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Level 120]]
+[[Category:Items]]
+[[Category:Regeneration]]
+[[Category:Damage Scaling]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]

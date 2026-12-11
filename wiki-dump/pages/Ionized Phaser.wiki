@@ -1,0 +1,46 @@
+{{ItemID}}
+{{Item infobox
+|name = Ionized Phaser
+| image = <gallery>
+Ionized Phaser.png | Icon
+ionizedPhaserIngame.png | In-game
+</gallery>
+| type = Phaseblade
+(Greatsword)
+| level = 185
+| rarity = Rare
+| crit = 18%
+| dmg = Clean: 3,194
+Max: 5,110
+| obtain = *[[Rogue Android]]
+*[[Wa, the Curious]]
+| abilities =
++6% Stamina Regeneration
+| description =
+|cost=}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 185 phaseblade, dropped by [[Rogue Android|Rogue Androids]] and [[Wa, the Curious]] in [[Hypersiddia]]. It has an 18% critical chance and does 3,194 damage. When [[Upgrading|upgraded]] to +15, it does 5,110 damage. In addition, it grants the user a +6% stamina regeneration buff.
+
+The drop rate for this item is 1%.
+
+== Trivia ==
+
+* Despite holding very little resemblance to the [[Energy Blade (Blue)|Blue]] and [[Energy Blade (Purple)|Purple]] Energy Blades, this is also classed as a phaseblade just like them.
+**A more obvious similarity among the phaseblades is being the same color as the mob that drops them, [[Wa, the Curious]] in this case.
+*The shape of the sword is very close to [[Doomslayer]], another greatsword from [[Hypersiddia]].
+**It also shares qualities with [[Faithkeeper]] and [[Durendal]].
+*It also cross-references the Judgement of Shamash from Honkai Impact 3rd, despite being black and white.
+* 
+
+[[Category:Hypersiddia]]
+[[Category:Rare]]
+[[Category:Greatsword]]
+[[Category:Drop Item]]
+[[Category:F11]]
+[[Category:Regeneration]]
+[[Category:Weapons]]
+[[Category:Level 185]]
+[[Category:Stamina]]
+[[Category:Phaseblade]]
+[[Category:2HSword]]

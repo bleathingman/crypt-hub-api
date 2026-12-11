@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|rarity=Rare
+|name={{PAGENAME}}
+|image=<gallery>
+Windshear.png | Icon
+Windshear in game.png | In-game
+Galactic Demolisher Concept Art.png | Concept Art
+</gallery>
+|type=Limited Merchant
+(Limited Greatsword)
+|level=170
+|dmg=Clean: 2,900
+Max: 4,640
+|crit=20%
+|abilities=* +4% Health Regeneration
+* +4% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 1,000,000
+|obtain=*[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 170 Greatsword, purchasable for 1,000,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 20% critical chance and does 2,900 damage. When [[Upgrading|upgraded]] to +15, it does 4,640 damage. In addition, it grants the user a +4% health regeneration buff and +4% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''July 14th, 2024'''.
+*'''Windshear''' is clearly a reskin of [[Galactic Demolisher]].
+**[[Galactic Demolisher]] was designed by [https://www.roblox.com/users/95235908/profile TriZZby (supercarlothetitan)].
+
+[[Category:Rare]]
+[[Category:2HSword]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Greatsword]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Level 170]]
+[[Category:Helmfirth]]
+[[Category:Limited Merchant]]
+[[Category:Items]]

@@ -1,0 +1,28 @@
+{{Unavailable|type=mob}}
+{{Mob infobox|name=Holiday Android|type=Event Mob|found=<s>[[Avalanche Expanse]]</s>|respawn time=1m|hp=15 Hits|exp=100|dmg=5%
+|drops=*[[Upgrade Crystal]] [[File:Uncommon Upgrade Crystal.png|20x20px]] [[File:Rare Upgrade Crystal.png|20x20px]]
+*[[North Star]] [[File:North Star.png|20x20px]]
+|vel=100 - 201|description=A metallic green present box, wrapped with a red bow.|image=<gallery>
+Holiday Android.png
+</gallery>}}
+
+==Overview==
+The '''Holiday Android''' was a mob found in the [[Winter Event 2022 (SB2 Event)|2022 Winter Event]]. It had 15 hits of HP and respawned every minute.
+
+The player would obtain 100 [[experience]] and 100-201 Vel. They had a chance of dropping a [[:Category:Rarities|rare]] or [[:Category:Rarities|uncommon]] [[Upgrade Crystal|Upgrade crystal]] and a 1% chance of dropping [[North Star]].
+
+== Trivia ==
+
+* The '''Holiday Android''' emitted a green glow.
+*This was a reskin of the [[Sentry]], a mob found in [[Hypersiddia|Floor 11]].
+*This mob was supposed to drop "South Star," but it was not added.
+*This mob is tied for the least health of any event mob with [[Black Widow]].
+*The present used for the body of '''Holiday Android''' is the same model used for [[Jolrock the Snow Protecter|Jolrock the Snow Protecter's]] fist.
+
+[[Category:Mobs]]
+[[Category:Event]]
+[[Category:F3]]
+[[Category:Avalanche Expanse]]
+[[Category:Event Mob]]
+[[Category:Mob]]
+[[Category:Winter Event 2022]]

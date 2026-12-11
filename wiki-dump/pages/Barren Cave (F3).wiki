@@ -1,0 +1,42 @@
+<i>Not to be confused with the [[Barren Cave (F5)|Barren Cave in Floor 5]].</i>
+
+{{Location infobox
+|image = 
+<gallery>
+Barren.png | Original
+Barren Cave Lo.png | Loneageedon
+</gallery>
+|floor = F3
+|level = 25
+|theme = F3
+|type = Inhabited
+|inhabitants =
+[[Snowgre]]
+}}
+== Overview==
+The '''Barren Cave '''is an area found in [[Avalanche Expanse]]. It joins the [[Freezing Lake]] to [[Snowman's Peak]]. The cave is a habitat to many [[Snowgre]]s.
+<br style="clear:both;" />
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #566195" | Enemy
+! style="text-align:center; background-color: #566195" | Respawn Time
+! style="text-align:center; background-color: #566195" | Health
+! style="text-align:center; background-color: #566195" | Exp
+! style="text-align:center; background-color: #566195" | Damage
+! class="unsortable" style="text-align:center; background-color: #566195" | Vel
+! class="unsortable" style="text-align:center; background-color: #566195" | Drops
+|-
+|[[Snowgre]]
+|30s
+|1,150
+|80
+|145
+|15 - 30
+| {{ItemIcon|Ethereal Edge}} {{ItemIcon|Rusty Longsword}}{{ItemIcon|Rusty Greatsword}}{{ItemIcon|Rusty Katana}}{{ItemIcon|Rusty Rapier}}{{ItemIcon|Rusty Spear}}
+|}
+
+[[Category:F3]]
+[[Category:Avalanche Expanse]]
+[[Category:Locations]]
+[[Category:Level 25]]

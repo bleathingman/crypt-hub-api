@@ -1,0 +1,48 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.25|type=item}}
+{{Item_infobox
+|name=Sakura's Embrace
+|type=Spear
+|rarity=Legendary
+|level=375
+|dmg=Clean: 22,450
+Maxed: 44,900
+|crit=21%
+|obtain=[[Azeis, Spirit of the Blossom]]
+|image=<gallery>
+Sakura's Embrace.png | Icon
+SakuraEmbrace.png | In-game
+Sakura's Embrace In-game.png | In-game (Old)
+Sakura's Embrace Aura Effect.gif | Aura Effect
+SakuraRender.png | Render
+</gallery>
+|abilities=
+*+20% health regeneration
+*+20% stamina regeneration
+}}
+
+==Overview==
+'''Sakura's Embrace''' is a <span style="color:#970DAA">Legendary</span> level 375 spear dropped by [[Azeis, Spirit of the Blossom]] in [[Eternal Garden]]. It has a 21% critical chance and does 22,450 damage. When upgraded to +20, it does 44,900 damage. In addition, it grants the user a +20% health regeneration and stamina regeneration buffs.
+
+The drop rate for this item is 0.125%.
+
+== Trivia==
+*Like the other weapon drops from [[Azeis, Spirit of the Blossom]], '''{{PAGENAME}}''' also has a unique built-in aura.
+*Upon release, '''{{PAGENAME}}''' did not have a built-in aura unlike the other drops from [[Azeis, Spirit of the Blossom|Azeis]] and the model was flipped upside down.
+**On April 2nd, 2024 the model was rotated to the correct orientation and the built-in aura was added.
+*The creator of '''{{PAGENAME}}''' is [https://www.roblox.com/users/224623638/profile?friendshipSourceType=PlayerSearch MidnightFlameXX]
+
+[[Category:Spear]]
+[[Category:Level 375]]
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Eternal Garden]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Boss Drop]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:F12.25]]

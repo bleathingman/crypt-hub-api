@@ -1,0 +1,52 @@
+{{ItemID}}
+{{Item infobox
+| type = Scythe
+|image = <gallery>
+Cataclysm.png | Icon
+Cata.png | In-game
+Cataclysm1.png | Old (Greatsword)
+Caticism.png | Fanart
+</gallery>
+|dmg = Clean: 1,086
+Max: 2,172
+|crit = 18%
+|abilities =
++10% Stamina Regeneration
+| rarity = Legendary
+| level = 85
+|obtain =[[Gargoyle Reaper]]
+|cost=None|description=A dark maroon scythe with a glowing yellow edge and a glowing red gem.}}
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 85 scythe, dropped from the [[Gargoyle Reaper]]. It has an 18% critical hit chance and does 1,086 damage. When [[Upgrading|upgraded]] to +20, it does 2,172 damage. In addition, it grants the user a +10% stamina regeneration buff.<br>'''{{PAGENAME}}''' is an [[OML]] along with only '''six''' other weapons.
+
+This is used in crafting [[Meteor Depths]]. [[File:Meteor Depths.png|25x25px]]
+
+The drop rate for this item is 0.125%.
+
+==Trivia==
+* This weapon seems to be wielded by the '''Gargoyle Reaper''', though their '''Cataclysm''' is much darker.
+* This is the second non-sword weapon to be added, the first being [[Ruby Edge]].
+**This is because, despite being available from earlier floors, [[Gear Axe]], [[Lightning Hammer]] and [[Flame Hammer]] were added in a patch several months after '''Cataclysm'''<nowiki/>'s addition. [[Breeze]] was also added separately after this.
+*It is the first scythe to be added, [[Misery's End]] and [[Bone Reaper]] are tied for second, [[Permafrost]] b<nowiki/>eing fourth, leaving [[Dark Harvest]] and [[Hallowing Eye]] tied in fifth and [[Meteor Depths]] in seventh.
+* It has a similar appearance to the Fatal Scythe's Weapon in SAO.
+*People often address this weapon as "Cata" as a shortened nickname.
+*Despite its poor range, this weapon is quite popular due to its unique appearance and [[:Category:Scythe|Scythe]] status.
+* When the [[Transylvania|Floor 10]] legendary weapons were buffed on '''December 27th, 2018''', '''Cataclysm''' briefly had 90% stamina regen. This was soon fixed to be 9%.
+*The '''Gargoyle Reaper''' holds a darkened and enlarged version of the '''Cataclysm'''.
+*Before '''Floor 9'''<nowiki/>'s nerf, '''Cataclysm''' had a 13% stamina regen.
+*The red "eye" <nowiki/>formation can also be seen in [[Meteor Depths]], the weapon this one helps to make.
+
+<br />
+[[Category:Drop Item]]
+[[Category:F9]]
+[[Category:Legendary]]
+[[Category:Level 85]]
+[[Category:Regeneration]]
+[[Category:Va' Rok]]
+[[Category:Weapons]]
+[[Category:Scythe]]
+[[Category:Mini-Boss Drop]]
+[[Category:Stamina]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Items]]

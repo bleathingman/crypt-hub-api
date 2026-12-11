@@ -1,0 +1,32 @@
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item infobox|name=Nightmarish Candy|image=<gallery>
+Nightmarish Skull Candy1.png | Nightmarish Skull Candy
+Nightmarish Eye Candy1.png | Nightmarish Eye Candy
+Nightmarish Ghost Candy1.png | Nightmarish Ghost Candy
+Nightmarish Spider Candy1.png | Nightmarish Spider Candy
+</gallery>|type=Material|rarity=Rare|obtain=*[[Watcher (Spooky Hollow)|Watcher]]
+*[[Ghost]]
+*[[Terror Incarnātus, The Eldritch Unbound]]
+*[[Skeletal Mage]]
+*[[Nightmare Candy Bag|Nightmare Candy Bag]] <small>(x17-25)</small>|desc=|description=|cost=}}
+
+== Overview ==
+'''{{PAGENAME}}''' are a <span style="color:#117CAE">Rare</span> material dropped in [[Permafrost Purgatory]], [[Candy Bags]] or [[Quests]]. 
+
+They are used in the [[Permafrost Purgatory| Nightmares Forged]] to craft:
+
+* [[Glacier Key]] [[File:Glacier Key.png|20x20px]]
+* [[Hallow Christmas]] [[File:Hallow Christmas.png|20x20px]]
+* [[Primordial Imprisonment]] [[File:Primordial Imprisonment.png|20x20px]]
+
+All four types of candies are used to create each item.
+
+== Trivia ==
+
+* '''Nightmarish Candies''' are the easiest to obtain, unlike [[Nightmare Craft Items]], which are more limited and available in smaller quantities. As a result, you'll find a big difference between the two in many players' inventories.
+[[Category:Material]]
+[[Category:Items]]
+[[Category:Information]]
+[[Category:Event]]
+[[Category:Craft Item]]
+[[Category:Craft Ingredient]]

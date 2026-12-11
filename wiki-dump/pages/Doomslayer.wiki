@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Item infobox
+|name = Doomslayer
+|image = 
+<gallery>
+Doomslayer.png | Icon
+Screenshot_126.png | In-game
+</gallery>
+|type = Greatsword
+|rarity = Common
+|level = 110
+|dmg = Clean: 1,368
+Max: 1,915
+|crit = 18%
+|obtain = * [[Reaper]]
+* [[Da, the Demeanor]] <small>(formerly)</small>
+|cost=None
+|description=A sword previously used by the Hypersiddian soldiers which failed to eliminate the Reapers from the streets. It is mostly black, aside from a red edge to the blade, red accents and a yellow pattern on the flat of the blade.}}
+==Overview==
+'''Doomslayer''' is an <span style="color:#AEAEAE">Common</span> level 110 greatsword, dropped from [[Reaper|Reapers]] in [[Hypersiddia]]. It has a 18% critical chance and does 1,368 damage. When [[Upgrading|upgraded]] to +10, it does 1,915 damage.
+
+The drop rate for this item is 4%.
+
+==Trivia==
+*'''Doomslayer'''<nowiki/>'s name may be a reference to the Doomslayer character in the game Doom.
+*When [[Upgrading|upgraded]] to +10, it used to do the same damage as a maxed [[Valikaze]].
+*The shape of this sword's blade is similar to [[Ionized Phaser]], [[Faithkeeper]] and [[Durendal]].
+*'''Doomslayer''' before March 1st, 2023 was <span style="color:#2BAA44">Uncommon</span>.
+[[Category:Common]]
+[[Category:Greatsword]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Level 110]]
+[[Category:2HSword]]

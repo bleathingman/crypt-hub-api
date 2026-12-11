@@ -1,0 +1,49 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Netherbloom.png | Icon
+Netherbloomscythephaseroom.png | In-game (Current Animation)
+MustachStinks.gif | Effect
+Phasestinks.gif | Trail
+Netherbloom in-game.jpg | In-game (Old)
+NetherbloomGif.gif | Effect (Old)
+NetherbloomTrail.gif | Trail (Old)
+NetherBloom Render.png | Render
+</gallery>
+|type= Limited HI3 Scythe
+|rarity=Tribute
+|level=440
+|dmg=Clean: 38,000
+Max: 76,000
+|crit=35%
+|abilities=*+50% Health Regeneration
+*+50% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 700,000,000
+|obtain=[[Helmfirth Exclusive Shop]]|description=TBA}}
+== Overview ==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 440 Scythe, purchasable for 700,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]]. It has a 35% critical chance and deals 38,000 damage. When [[Upgrading|upgraded]] to +20, it deals 76,000 damage. In addition, it grants the user a +50% health regeneration buff and a +50% stamina regeneration buff.
+<br style="clear:both;" />
+
+== Trivia ==
+*This weapon was added to the [[Helmfirth Exclusive Shop]] on '''May 22nd, 2025.'''
+*This weapon has an built-in aura. <small>See effect for details</small>
+*This is the most expensive weapon from the '''Helmfirth Exclusive Shop''' by far (as of '''May 22nd, 2025'''), coming in at a price of 700,000,000 [[vel]]. This beats the previous most expensive '''Helmfirth Exclusive Shop''' item: [[Amethyst Demon Blade]], by 300,000,000 '''vel'''.
+*This is the strongest weapon from the '''Helmfirth Exclusive Shop''' (as of '''May 22nd, 2025'''), beating the previous strongest weapon from the shop: '''Amethyst Demon Blade''', by 3,000 damage. But '''Netherbloom''' loses to '''Amethyst Demon Blade''' in regeneration - being 10% less in both health and stamina compared to '''Amethyst Demon Blade'''.
+**Since '''Netherbloom''' also has a 5% lower critical rate compared to '''Amethyst Demon Blade''', its average damage is just 4,600 more at 102,600 compared to '''Amethyst Demon Blade's''' average damage of 98,000.  
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Scythe]]
+[[Category:2HSword]]
+[[Category:Level 400]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

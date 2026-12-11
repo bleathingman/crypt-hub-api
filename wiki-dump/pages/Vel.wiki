@@ -1,0 +1,46 @@
+{{Currency infobox
+|image = <gallery>
+ShopVelIcon.png | Preview
+DropVelIcon.png | In-game
+</gallery>
+|type= Currency 
+|description=The currency used within the game. Its icon is a yellowish-gold circle with a darker rim and a V in the middle.
+|cost=N/A
+|ColorCurrency=Vel
+}}
+
+== Overview ==
+'''Vel''' is the currency of ''Swordburst 2''. It is obtained through defeating [[Mobs/Drops|mobs]] and trading. Likewise, '''Vel''' is used to purchase items from Shops and trade with other players. 
+
+One's '''Vel''' balance can be viewed at the bottom left of the inventory screen. 
+
+The maximum amount of '''Vel''' is currently '''1''' billion (1,000,000,000). 
+
+== Trading Fee ==
+Using '''Vel''' to trade among other players is useful in order to allow an accurate amount of value to trade. However, fees are used to prevent inflation.
+
+10% of the offered '''Vel''' is charged from the sender in the form of a tax. To determine the total '''Vel''' that is removed from the user, multiply the inputted amount by 1.10. (If a user trades 100,000 '''Vel''' to another player, they actually lose 110,000 '''Vel''').
+
+For example, to trade away 600,000 '''vel''', the total amount that one would lose would be 600,000*1.1 which is 660,000,
+
+Note that this fee only applies to trades, not purchasing items from [[Shop Prices|shops]]. The other player does not receive the 10% fee.
+== Trivia ==
+* Before the [https://swordburst2.fandom.com/wiki/Hypersiddia Floor 11] Update on July 4th, 2023, '''Vel''' had no limit in the inventory. This was changed to 10 million, however, it was raised to 100 million in '''Version 174'''. 
+**According to Slevin, the '''Vel''' cap was introduced in order to ensure that "everyone is on the same playing field economy wise." This was not successful whatsoever.
+**Due to the first cap, '''Vel''' was considered worthless by most traders, being more-or-less replaced by [[Upgrade Crystal|upgrade crystals]] and <span style="color:#970DAA">legendary</span> weapons as a currency.
+***Since the increase of the cap and the introduction of hefty '''Vel''' prices for forging <span style="color:#340001">Burst</span> items, the currency has seen some resurgence, however, it is still used much less than regular items as a trading currency. 
+****
+*'''Vel''' was not the original name in mind. In fact, a poll was created to decide the name, created in [https://twitter.com/Abstract_Alex/status/843224293492195328 a developer's Twitter post].
+**Alongside the idea of '''Vel''' were several other options; Gold, Crowns, and Lira.
+**When the poll had ended, the results decided this new currency would be named "Gold." However, AbstractAlex received backlash not long after the results, with statements such as "gold being unoriginal," and "an overused currency."   
+***Due to these complaints, they ultimately decided to name it as '''Vel'''.   
+****The name '''Vel''' has no obvious origin. Some theories claim it originates from "veld," though this is unlikely as that word is defined as "an uncultivated grassland in Southern Africa." Alternatively, it may be a parody of "col" from ''SAO''.
+*****Unlike the change in currency names between Swordburst 2 and Swordburst Online (which takes the name "Col" directly from ''Sword Art Online''), the name '''Vel''' returns in '''Swordburst 3''', as does its icon.
+*The original trading fee was 30% but this was lowered due to heavy criticism from the community.
+**It was in order to prevent further inflations for the Market prices/item prices.
+* On July 6th, 2024, was increased Vel cap to 250,000,000 <small>(100M → 250M)</small>
+** On August 3rd, 2024, was lowered taxes to 10% <small>(15% → 10%)</small>
+*** On August 10th, 2024, was increased Vel cap to 400,000,000 <small>(250M → 400M)</small>
+** On March 26th, 2025, was increased Vel cap to 1,000,000,000 <small>(400M → 1B)</small>
+[[Category:Information]]
+[[Category:Currency]]

@@ -1,0 +1,30 @@
+{{Location infobox
+|image = <gallery>
+Vienyx's Tea Party Helmfirth.png|Preview
+Vienyx's Tea Party Arena.gif|Arena
+Vienyx's Tea Party Bridge to Forge.gif|Bridge to Forge
+Vienyx's Tea Party Forge.png|Forge
+</gallery>
+|theme = F3L
+|floor = 6 (Special Modification)
+|level = 52+
+|type = Town/Marketplace
+|description = A vibrant town covered in a sheet of thick snow and a haze of gold. In this peaceful town, players celebrate Vienyx's birthday, embracing the celebration.}}
+== Overview ==
+'''Vienyx's Tea Day''' was a limited-time exclusive Swordburst 2 event map to celebrate Vienyx's birthday in which the map changing to theme Vienyx.
+
+This event was released on July 30th, 2025.
+== Trivia ==
+
+* When joining [[Helmfirth]] during this event the spawn portal would be gold and above a stand was a sign celebrating Vienyx's Birthday (See Pics Below)
+
+{| class="article-table"; border="1"; style= text-align: center; color: #ffebee; font-size: 14px; "
+|[[File:Gold Helmfirth Spawn.png|left|thumb|364x364px]]
+|[[File:Vienyx's Birthday Sign.png|left|thumb|364x364px]]
+|-
+|[[File:Gold Helmfirth Wall.png|left|thumb|364x364px]]
+|[[File:Vieny's Birthday Sign Behind.png|left|thumb|364x364px]]
+|}
+[[Category:Event]]
+[[Category:Helmfirth]]
+[[Category:F6]]

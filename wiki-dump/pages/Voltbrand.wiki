@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Voltbrand.png | Icon
+Voltbrand in-game.png | In-game
+</gallery>
+|type = Dagger <small>(Longsword)</small>
+|obtain = [[Sa'jun the Centurian Chieftain]]
+|level = 50
+|rarity = Legendary
+|crit = 12%
+|dmg = Clean: 420
+Max: 840
+|description = 
+|abilities=*+5% Health Regeneration
+*+5% Stamina Regeneration}}
+
+==Overview==
+<b>Voltbrand</b> is a level 50 <span style="color:#970DAA">Legendary</span> dagger, dropped from [[Sa'jun the Centurian Chieftain]] in the [[Desolate Dunes]]. It has a 12% critical chance and deals 420 damage. When [[Upgrading|upgraded]] to +20, it does 840 damage.  In addition, it grants the user a +5% health and +5% stamina regeneration buff.
+
+The drop rate for this item is 0.25%.
+
+==Trivia==
+*Despite being classed as a dagger, '''Voltbrand''' is very large, making it far closer to a regular longsword.
+
+[[Category:Level 50]]
+[[Category:F5]]
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:Desolate Dunes]]
+[[Category:Dagger]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Longsword]]
+[[Category:Boss Drop]]
+[[Category:Items]]

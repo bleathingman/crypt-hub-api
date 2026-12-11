@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|type=Shield (Accessory)
+|rarity=Legendary
+|level=250
+|obtain=[https://swordburst2.fandom.com/wiki/Spooky_Hollow_Shop#2024 Hollow Shopkeeper]
+|image=<gallery>
+Crucified Feather.png | Icon
+CrucifiedFeather.png| In-game
+</gallery>
+|abilities=
+*+15% Health Regeneration
+*+15% Stamina Regeneration
+|def=24,000
+|cost=[[File:ShopVelIcon.png|20px]] 70,000,000}}
+
+==Overview==
+'''{{PAGENAME}}''' is a level 250 <span style="color:#970DAA">Legendary</span> Accessory purchasable for 70,000,000 Vel from the [https://swordburst2.fandom.com/wiki/Spooky_Hollow_Shop#2024 Hollow Shopkeeper]. It has 24,000 defense and grants a +15% stamina and health regeneration buffs.
+==Trivia==
+.
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Accessory]]
+[[Category:Level 250]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

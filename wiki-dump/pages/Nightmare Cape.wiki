@@ -1,0 +1,42 @@
+{{ItemID}}
+
+{{Item infobox
+|image = <gallery>
+Nightmare Cape.png | Icon
+Nightmare Cape1.png | In-game
+Nightmare Cape Broken.png | In-game (Broken)
+Screenshot 2024-10-21 124123.png | In-game (Broken2)
+</gallery>
+|type = Contributor Cape (Accessory)
+|level=1
+|rarity = Legendary
+|abilities = 
+* 40% Health Regeneration
+* 40% Stamina Regeneration
+|obtain = [[Rekindled Unborn]]
+|description =|cost=See [[Market]]}}
+
+==Overview==
+<b>{{FULLPAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 1 accessory, dropped by [[Rekindled Unborn]] in [[Undershroud]]. It grants a 40% health and 40% stamina regeneration buff.
+
+The drop rate for this item is 0.05%. (1/2,000)
+
+==Trivia==
+* This accessory has one of the highest health regeneration, sharing the same regeneration buffs as [[Apotheosis]],
+* This cape renders [[Festive Cape]] obsolete due to the massive regeneration boosts it provides whilst being the same level.
+* '''Nightmare Cape''' is a reskin of [[Conflict Cape]].
+**The circle / x symbol on '''Nightmare Cape''' looks very similar to the rapper, Ken Carson’s x man logo.
+**These two capes most likely are reference to a set of two hammers called [[Demon's Conflict]] and [[Demon's Nightmare]], which have the same color scheme and name.
+[[File:Capes.PNG|320x270px|thumb|Models of the '''Nightmare Cape''', [[Plasma Cape]], [[Conflict Cape]], and likely discarded Capes.]]
+
+
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Legendary]]
+[[Category:Boss Drop]]
+[[Category:Stamina]]
+[[Category:Helmfirth]]
+[[Category:Health]]
+[[Category:Level 1]]
+[[Category:Items]]
+[[Category:F6]]

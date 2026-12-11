@@ -1,0 +1,36 @@
+{{Unavailable|type=entity}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = Cursed Visage.png
+|found = *[[Permafrost Purgatory]]
+|respawn time = Random
+|hp = 1 HP
+|exp = 4
+|vel = 1-5
+|type=Event Mob
+|dmg= 10 HP}}
+
+==Overview==
+'''{{PAGENAME}}''' is an entity spawned by [[Terror Incarnātus, The Eldritch Unbound]] in [[Permafrost Purgatory]]. When defeated, the player receives 4 experience and 1-5 vel.
+
+==Trivia== 
+
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Skills
+! style="text-align:center;" |Description
+|-
+|<span style="color:#ffca28">Cursed Release</span>
+[[File:Cursed Release.gif|200px]]
+|
+<span style="color:#ffca28">Cooldown Skill:</span> 15s <br>
+<span style="color:#ffca28">Damage:</span> 100% <br>
+<span style="color:#ffca28">Description:</span> {{PAGENAME}} will explode killing everyone in the arena if not taken out in time.
+|}
+
+
+[[Category:Event]]
+[[Category:Permafrost Purgatory]]
+[[Category:Mob]]
+[[Category:Mobs]]
+[[Category:Event Mob]]

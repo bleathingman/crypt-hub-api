@@ -1,0 +1,126 @@
+== Overview == 
+This page is dedicated to rank every skills in the game based on their overall effectiveness, stamina consumption and if the skill will benefit you upon using it or is there a better replacement. Ranked in order from Left to Right, Best to Worst in each respective category.
+
+'''''Any suggestions feel free to ping @lukiaas.17 in the [https://discord.gg/sb2 Offcial Discord Server] of Swordburst 2'''''
+<tabber>
+Normal Gameplay =
+<div class="list-main-box">
+<div class="tier-abcd">
+
+<!-- TIER A -->
+<div class="tier-line tier-color1">
+<div class="tier-head">Best</div>
+<div class="content-list">
+{{TierListBox|name=Block|icon=BlockIcon.png|desc=Reduce incoming damage by 75%}}
+{{TierListBox|name=Heal|icon=Heal.png|desc=Instantly heal back 30% of the user's HP, just a good healing}}
+{{TierListBox|name=Meteor Shot|icon=MSIcon.png|desc=to be added}}
+{{TierListBox|name=Swordstorm Chain|icon=SwordstormIcon.png|desc=to be added}}
+{{TierListBox|name=Vampiric Rampage|icon=Vampiric Rampage.png|desc=Fast Movement, Multi Hit For Event Mob, Good Life Steal|exclusive=yes}}
+{{TierListBox|name=Cursed Enhancement|icon=Cursed Enhancement.png|desc=The best and only damage buff skill, good for boss killing, 2.5x your normal hit to become 3 hit per swing on Event Mobs}}
+{{TierListBox|name=Everfrost Strike|icon=Everfrost Strike.png|desc=Great crowd control by stunning enemy in place (10seconds), high damage multiplier, big aoe, 15 second cooldown (30s for stunt)|exclusive=yes}}
+{{TierListBox|name=Shadow Step|icon=Shadow Step.png|desc=2nd Best movement skill, let you travel long distances with ease, high stamina consumption, the auto detect object to dodge ruined the skill}}
+{{TierListBox|name=Water Blast|icon=Water Blast.png|desc=Good stunt skill (7 seconds), low stamina comsumption, big aoe}}
+{{TierListBox|name=Realm Judgement|icon=Realm Judgement.png|desc=to be added|exclusive=yes}}
+{{TierListBox|name=Cursed Threefold Slash|icon=Cursed Three Fold Slash.png|desc=to be added|exclusive=yes}}
+</div>
+</div>
+
+<!-- TIER B -->
+<div class="tier-line tier-color2">
+<div class="tier-head">Situational</div>
+<div class="content-list">
+{{TierListBox|name=Realm Banishment|icon=Realm Banishment.png|desc=to be added|exclusive=yes}}
+{{TierListBox|name=Summon Tree|icon=Summon Tree.png|desc=to be added}}
+{{TierListBox|name=Mending Spirit|icon=Mending Spirit.png|desc=to be added}}
+{{TierListBox|name=Eggsellent Shield|icon=Eggsellent Shield.png|desc=to be added|exclusive=yes}}
+{{TierListBox|name=Spirit Dash|icon=Spirit Dash.png|desc=to be added}}
+</div>
+</div>
+
+<!-- TIER C -->
+<div class="tier-line tier-color3">
+<div class="tier-head">Rarely Used</div>
+<div class="content-list">
+{{TierListBox|name=Summon Pistol|icon=Summon Pistol.png|desc=to be added}}
+{{TierListBox|name=Water Domain|icon=Water Domain.png|desc=to be added}}
+{{TierListBox|name=Sweeping Strike|icon=SweepingStrikeIcon.png|desc=to be added}}
+{{TierListBox|name=Whirlwind Spin|icon=WhirlwindSpinIcon.png|desc=to be added}}
+{{TierListBox|name=Downward Smash|icon=DownwardSmashIcon.png|desc=to be added}}
+{{TierListBox|name=Leaping Slash|icon=LeapingSlashIcon.png|desc=to be added}}
+{{TierListBox|name=Piercing Dash|icon=PiercingDashIcon.png|desc=to be added}}
+{{TierListBox|name=Beam Rush|icon=Beam Rush.png|desc=to be added}}
+{{TierListBox|name=Reaper Frenzy|icon=ReaperFrenzyIconYes.png|desc=to be added}}
+</div>
+</div>
+
+<!-- TIER D -->
+<div class="tier-line tier-color4">
+<div class="tier-head">Useless</div>
+<div class="content-list">
+{{TierListBox|name=Spearitual Strike|icon=Spearitual Strike.png|desc=to be added}}
+{{TierListBox|name=Infinity Slash|icon=Infinity Slash.png|desc=to be added|exclusive=yes}}
+</div>
+</div>
+
+</div>
+
+<!-- Data (Base) -->
+<div class="item-data">
+<div class="data-icon"></div>
+<div class="data-title">Select a Skill/Item</div>
+<div class="data-descrip">Click/tap for more information.</div>
+</div>
+
+</div>
+
+|-| Wave Defense = 
+<div class="list-main-box">
+<div class="tier-abcd">
+
+<!-- TIER A -->
+<div class="tier-line tier-color1">
+<div class="tier-head">Best</div>
+<div class="content-list">
+
+</div>
+</div>
+
+<!-- TIER B -->
+<div class="tier-line tier-color2">
+<div class="tier-head">Situational</div>
+<div class="content-list">
+
+</div>
+</div>
+
+<!-- TIER C -->
+<div class="tier-line tier-color3">
+<div class="tier-head">Rarely Used</div>
+<div class="content-list">
+
+</div>
+</div>
+
+<!-- TIER D -->
+<div class="tier-line tier-color4">
+<div class="tier-head">Useless</div>
+<div class="content-list">
+
+</div>
+</div>
+
+</div>
+
+<!-- Data (Base) -->
+<div class="item-data">
+<div class="data-icon"></div>
+<div class="data-title">Select a Skill/Item</div>
+<div class="data-descrip">Click/tap for more information.</div>
+</div>
+
+</div>
+
+</tabber>
+
+== Note == 
+[[File:TimerTL.png|32x32px]] '''- Skill is from past events (Limited Time Skill/Event Skill)'''

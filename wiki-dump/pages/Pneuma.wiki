@@ -1,0 +1,52 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image =<gallery>
+Pneuma.png | Icon
+Pneuma1.png | In-game
+Pneuma small in-game.png | In-game (Small)
+Early_draft_of_Pneuma,_by_Endless_Eternal..png | Early Concept
+</gallery>
+| type = Spear
+| level = 300
+| rarity = Burst
+| crit = 21%
+| dmg = Clean: 9,958
+Max: 24,895
+| obtain = [[Crystal Forge]]
+| abilities = *30% Health Regeneration
+*50% Stamina Regeneration
+| cost = Untradable
+| description =A sacred spear that's reminiscent to an unknown green-haired girl from another universe. It's floating bits tend to surround the blade by their own.}}
+
+== Overview ==
+'''Pneuma''' is a level 300 <span style="color:#340001">Burst</span> spear, crafted in the [[Crystal Forge]]. It has a 21% Critical chance and deals a base damage of 9,958. When [[Upgrading|Upgraded]] to +25, it deals 24,895 damage. In addition, it grants the user a 30% health regeneration buff and a 50% stamina regeneration buff.
+
+To craft, it requires 6 Million [[Vel]] as well as the following non-upgraded items: 
+*Two [[Upgrade Crystal|Burst Upgrade Crystals]]. {{ItemIcon|Burst Upgrade Crystal}}
+* Two [[Disintegrator|Disintegrators]]. {{ItemIcon|Disintegrator}}
+*One [[Techanicality]]. {{ItemIcon|Techanicality}}
+*One [[Dreadnought]]. {{ItemIcon|Dreadnought}}
+*Two [[Villainous Tungsten Trident|Villainous Tungsten Tridents]]. {{ItemIcon|Villainous Tungsten Trident}}
+
+== Trivia ==
+*'''Pneuma''' is designed by [https://www.roblox.com/users/2910590276/profile Endless_Eternal (Kakurikun)] and modelled by [https://www.roblox.com/users/309775741/profile YatoFett].
+*Upon close inspection, the word "Pneuma" can be seen written in Greek ("πνεῦμα‎‎") on both sides of the central blade.
+** Pneuma (πνεῦμα) is an ancient Greek word meaning "breath" or "flowing air." In a religious context, it may also mean "spirit" or "soul". It has various technical meanings for medical writers and philosophers of classical antiquity, particularly in regard to physiology, and is also used in Greek translations of ruach רוח in the Hebrew Bible and the Greek New Testament.
+*This weapon is a reference to the character [https://xenoblade.fandom.com/wiki/Pneuma Pneuma], a significant character from the [https://xenoblade.fandom.com/wiki/Xenoblade_Chronicles_(series)?so=search Xenoblade] Chronicles series.
+*For a brief period of time, the size of '''Pneuma''' was nerfed significantly. This was reverted shortly after on '''August 8th 2023'''. (See "In-game (Small)" photo above for comparison.)
+
+[[Category:Spear]]
+[[Category:Burst]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Crystal Forge]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Level 300]]
+[[Category:Untradable]]
+[[Category:Stamina]]
+[[Category:Items]]

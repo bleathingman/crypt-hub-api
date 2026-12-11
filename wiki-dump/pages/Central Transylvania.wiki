@@ -1,0 +1,69 @@
+{{Location_infobox|theme = F10|image = Central Transylvania .png|type = Inhabited|floor = [[Transylvania|F10]]|level = 88 - 98|inhabitants = * [[Grunt]]
+* [[Clay Giant]]
+* [[Shady Villager]]
+* [[Winged Minion]]
+*[[Guard Hound]]}}
+==Overview==
+'''Central''' '''Transylvania '''is a district inside [[Transylvania]]. It contains various extra courtyards and leads to [[Upper Transylvania]].
+
+==Trivia==
+*This area is very difficult to traverse through unharmed without use of the speed glitch due to the massive hordes of enemies.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #868f9c" | Enemy
+! style="text-align:center; background-color: #868f9c" | Respawn Time
+! style="text-align:center; background-color: #868f9c" | Health
+! style="text-align:center; background-color: #868f9c" | Exp
+! style="text-align:center; background-color: #868f9c" | Damage
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Vel
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Drops
+|-
+|[[Shady Villager]]
+|30s
+|50,000
+|338
+|1,500
+|10 - 35
+|{{ItemIcon|Bone Reaper}} {{ItemIcon|Dark Star}} {{ItemIcon|Angel's Tears}} {{ItemIcon|Killer's Cloak}} {{ItemIcon|Top Hat}}
+|-
+|[[Winged Minion]]
+|30s
+|60,000
+|218
+|825
+|0 - 25 
+|{{ItemIcon|Almace}} {{ItemIcon|Scarlet Veil Blade}} {{ItemIcon|Fleshrender}} 
+|-
+|[[Grunt]]
+|30s
+|70,000
+|233
+|825
+|0 - 35
+|{{ItemIcon|Solaris}} {{ItemIcon|Insomnia}}
+|-
+|[[Guard Hound]]
+|30s
+|82,500
+|248
+|900
+|0 - 15
+|{{ItemIcon|Broken Greatsword}}{{ItemIcon|Vorpal Blade}} {{ItemIcon|Lightbringer}}
+|-
+|[[Clay Giant]]
+|30s
+|95,000
+|337
+|1,000 
+|25 - 100
+|{{ItemIcon|Cursed Cleaver}}{{ItemIcon|Blood Diamond}}
+|}
+
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Locations]]
+[[Category:Level 88]]
+[[Category:Level 92]]
+[[Category:Level 96]]
+[[Category:Level 98]]

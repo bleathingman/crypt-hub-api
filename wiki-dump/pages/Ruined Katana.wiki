@@ -1,0 +1,26 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Ruined Katana.png | Icon
+RuinKatanaInGame.PNG | In-game
+</gallery>
+|type = Katana
+|obtain = [[Earthen Crab]]
+|level = 7
+|rarity = Common
+|crit = 15%
+|dmg = Clean: 15
+Max: 21
+|description = 
+|cost=None}}
+==Overview==
+'''Ruined Katana '''is a <span style="color:#AEAEAE">Common</span> level 7 katana, dropped by [[Earthen Crab|Earthen Crabs]] in the [[Virhst Woodlands]]. It has a 15% critical chance and deals 15 damage. When [[Upgrading|upgraded]] to +10, it does 21 damage.
+
+The drop rate for this item is 4%.
+[[Category:Common]]
+[[Category:Katana]]
+[[Category:Drop Item]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Level 7]]
+[[Category:Weapons]]

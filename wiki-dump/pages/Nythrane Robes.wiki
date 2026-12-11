@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|name=Nythrane Robes
+|image=<gallery>
+Nythrane Robes.png | Icon
+Nythrane Robes in-game.png | In-game (front)
+Nythrane Robes in-game back.png | In-game (back)
+</gallery>
+|type=Armor
+|rarity=Legendary
+|level=300
+|def=Clean: 272,400
+Max: 381,360
+|obtain=[[The Between#Reward Chest|Reward Chest]]
+|abilities=+35% Health Regeneration
++20% Stamina Regeneration
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Legendary}} level 300 armor, dropped by [[The Between#Reward Chest|Reward Chest]] in [[The Between]]. At base, it provides the player with 272,400 defenses, and when [[Upgrading|upgraded]] to +20, it provides the player with 381,360 defense. In addition, it grants the user a +35% health regeneration buff and +20% stamina regeneration buff.
+
+The drop rate for this item is '''0.33%''' on Normal.
+
+[[Category:Legendary]]
+[[Category:Level 300]]
+[[Category:Drop Item]]
+[[Category:Armor]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]
+[[Category:The Between]]
+[[Category:Wave Defense]]

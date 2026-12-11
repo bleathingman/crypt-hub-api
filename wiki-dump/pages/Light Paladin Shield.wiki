@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Light Paladin Shield.png | Icon
+Light Paladin Shield In-game.png | In-game
+</gallery>
+|type = Accessory (Shield)
+|obtain = [[Transylvania Shop]]
+|rarity = Common
+|def = 1,475
+|level = 88
+|abilities = +2% Stamina Regeneration
+|description = A holy shield. When worn on the back it extends from head to toe.
+|name = Light Paladin shield
+|cost=[[File:ShopVelIcon.png|20px]] 75,000}}
+
+== Overview ==
+'''Light Paladin Shield''' is a <span style="color:#AEAEAE">Common</span> level 88 accessory, purchasable for 75,000 [[Vel]] from the [[Transylvania Shop]] in [[Transylvania]]. It has 1,475 defense and grants the user a +2% stamina regeneration buff.
+
+== Trivia ==
+* This shield shares the same defense and model as [[Dark Paladin Shield]] and [[Void Paladin Shield]].
+* When equipped with the '''Void Paladin Shield''', the two usually combine to form a shield divided down the middle, with black and purple on one side and white and gold on the other.
+* This shield has a very similar colour scheme to [[Sunshine Shield]].
+* Due to the white color scheme, it fits well with most white-colored armor such as [[Divine Platemail]], [[Sorrow's Silk Tunic]], or [[White Priest Robe]].
+
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Shop Item]]
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Transylvania Shop]]
+[[Category:Shields]]
+[[Category:Common]]
+[[Category:Level 92]]
+[[Category:Items]]
+[[Category:Shield]]

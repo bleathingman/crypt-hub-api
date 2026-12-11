@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Medic Blade.png | Icon
+Medicbladeingame.PNG | In-Game
+</gallery>
+|type = Longsword
+|obtain = [[Advanced Shop]]
+|level = 36
+|rarity = Common
+|crit = 12%
+|dmg = Clean: 225
+Max: 315
+|cost=[[File:ShopVelIcon.png|20px]] 9,000
+|description = This longsword is clearly made for vanity more than function due to its various gold colours and a small, stained-glass cross in the blade. 
+}}
+== Overview ==
+'''Medic Blade''' is a <span style="color:#AEAEAE">Common</span> level 36 longsword, purchasable for 9,000 [[Vel]] at the [[Advanced Shop]] in [[Arcadia]]. It has a 12% critical chance and deals 225 damage. When [[Upgrading|upgraded]] to +10, it does 315 damage.
+
+== Trivia ==
+*'''Medic Blade''' is one of many swords that were re-created from ''Swordburst Online. ''It was originally called ''Medic's Blade''.
+
+[[Category:Advanced Shop]]
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:F1]]
+[[Category:Level 36]]
+[[Category:Longsword]]
+[[Category:Shop Item]]
+[[Category:Weapons]]
+[[Category:1HSword]]

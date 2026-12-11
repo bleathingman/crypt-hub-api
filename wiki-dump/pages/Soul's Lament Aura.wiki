@@ -1,0 +1,16 @@
+{{NoItem}}
+{{Item infobox
+|name = {{PAGENAME}}
+|type = Accessory
+|obtain = [[Quests]]
+|rarity = Rare
+|level = 1
+|image = <gallery>
+Souls Lament Aura.png | Icon
+SoulsLament.png | In-game
+SoulsLamentGif.gif | In-game GIF
+</gallery>
+}}
+==Overview==
+'''{{PAGENAME}}''' is a Rare level 1 accessory obtained from [[Quests]]
+==Trivia==

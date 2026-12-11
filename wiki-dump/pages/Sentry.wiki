@@ -1,0 +1,31 @@
+{{Mob_infobox
+|name = Sentry
+|image = Sentry.png
+|type = Mob
+|found = 
+* [[Hypersiddia]]
+* [[Sector 05]]
+* [[Cybernetic Citadel]]
+* [[Lair of Deceit]]
+|respawn time = 30s
+|hp = 25,000
+|exp = 133
+|vel = 25 - 100
+|drops = *[[Accel Alpha]] [[File:Accel Alpha.png|20x20px]]
+*[[Accel Zulu]] [[File:Accel Zulu.png|20x20px]]
+*[[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=|dmg=~600}}
+
+==Overview==
+'''Sentry''' is an enemy found in [[Hypersiddia]]. When defeated, it grants the player 133 [[experience]] and may drop [[Accel Alpha]], [[Accel Zulu]] or [[Upgrade Crystal|Legendary Upgrade Crystal]].
+==Trivia==
+* This mob is the weakest in '''Hypersiddia''' and is roughly the size of [[Bamboo Spiderling]].
+**For reference, the '''Sentry''' has slightly more damage and health than the [[Giant Praying Mantis]] from the [[Blooming Plateau]].
+[[Category:F11]]
+[[Category:Mobs]]
+[[Category:Hypersiddia]]
+[[Category:Dungeon]]
+[[Category:Lair of Deceit]]
+[[Category:Sector 05]]
+[[Category:Cybernetic Citadel]]
+[[Category:Mob]]

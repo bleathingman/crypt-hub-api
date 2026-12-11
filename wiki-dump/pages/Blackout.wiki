@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Item infobox
+|name = Blackout
+|image = 
+<gallery>
+Blackout.png | Icon
+Screenshot 129.png | In-game
+</gallery>
+|type = Hammer <small>(Greatsword)</small>
+|rarity = Uncommon
+|level = 120
+|dmg = Clean: 1,586
+Max: 2,220
+|crit = 18%
+|obtain = [[???????]]
+|description = A neon pink hammer with black outlines and handle.
+}}
+==Overview==
+'''Blackout''' is an <span style="color:#2BAA44">Uncommon</span> level 120 hammer, dropped by [[???????]] in [[Hypersiddia]]. It has an 18% critical chance and does 1,586 damage. When [[Upgrading|upgraded]] to +10, it does 2,220 damage.
+
+The drop rate for this item is 2%.
+<br style="clear:both;" />
+
+==Trivia==
+*'''Blackout''' is the first weapon that is an exact replica to both [[Flame Hammer]] and [[Lightning Hammer]] without any additional details other than color, texture, and size.
+**However, this hammer is the first one to be classified as greatsword, as opposed to '''Flame'''/'''Lightning Hammer'''s' longsword type.
+*'''Blackout's''' size is comparable to that of the hammers wielded by [[Sa'jun the Centurian Chieftain]], being around three quarters of their size.
+*This is the first greatsword in the game to have the appearance of a hammer.
+*This has a very similar color scheme to [[Energy Blade (Purple)|Purple Energy Blades]]. It is also similar to the [[Lich Blade]]'s color scheme, though they have different shades of purple.
+[[Category:Greatsword]]
+[[Category:Hammer]]
+[[Category:Drop Item]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:Hypersiddia]]
+[[Category:F11]]
+[[Category:Level 120]]

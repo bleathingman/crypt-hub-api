@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Unobtainable|desc=This item item is no longer obtainable, it's only available through trading of this item or the [[Gift of Beginnings]].}}
+{{Item infobox
+|image = <gallery>
+Journey's Beginning.png | Icon
+Journey's Beginning in game.png | In-game
+</gallery>
+|type = Limited Rapier
+|rarity = Common
+|level = 10
+|dmg = 100
+|crit = 0%
+|obtain = [[Gift System|Gift of Beginnings]]
+|description =
+|abilities =
+}}
+
+== Overview ==
+'''Journey's Beginning''' is a <span style="color:#AEAEAE">Common</span> level 10 rapier that is obtained from the [[Gift System|Gift of Beginnings]] during the 2023 Winter Event. It has a 0% critical chance and deals 100 damage. This item is not upgradable.
+<br style="clear:both;" />
+
+== Trivia ==
+*This weapon has the lowest critical chance in the entire game (0%).
+**This is most likely to compensate it's relatively high damage for a level 10 rapier.
+
+[[Category:Rapier]]
+[[Category:Weapons]]
+[[Category:Common]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Items]]
+[[Category:Level 10]]

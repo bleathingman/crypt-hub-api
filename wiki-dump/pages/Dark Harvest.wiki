@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Dark Harvest.png | Icon
+Darkharvesterscythe.png | In-game (Current Animation)
+DarkHarvest.png | In-game (Old)
+</gallery>
+| type = Scythe
+| level = 21
+| rarity = Common
+| crit = 18%
+| dmg = Clean: 152
+Max: 212
+| obtain = [[Spooky Hollow (SB2 Event)|Spooky Hollow Shop]]
+| abilities =
+| description = 
+|cost=[[File:ShopVelIcon.png|20px]] 3,750}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#AEAEAE">Common</span> level 21 scythe, purchased from the [[Spooky Hollow Shop]] for 3,750 [[Vel|vel]]. It has an 18% critical chance and does 152 damage. When [[Upgrading|upgraded]] to +10, it does 212 damage.
+
+== Trivia ==
+
+* This weapon is wielded by [[Harbinger|Harbingers]]. Despite this, it does not drop from them.
+*Out of the 7 [[:Category:Scythe|Scythe]] weapons to be added, this is the first and only <span style="color:#AEAEAE">Common</span> variant in the game.
+**Additionally it is also the weakest.
+* Along with [[Hallowing Eye]], this is tied as the fifth scythe to be added, [[Cataclysm]] was first, with [[Misery's End]] and [[Bone Reaper]] being tied for second, [[Permafrost]] being added fourth, and [[Meteor Depths]] seventh.
+*When the [[Spooky Hollow (SB2 Event)|Spooky Hollow]] items were un-nerfed, this weapon and all other <span style="color:#AEAEAE">Common</span> items from the event were not included, instead staying at their new low level and stats.
+
+[[Category:Weapons]]
+[[Category:Common]]
+[[Category:Level 21]]
+[[Category:Scythe]]
+[[Category:Shop Item]]
+[[Category:Spooky Hollow]]
+[[Category:Spooky Hollow Shop]]
+[[Category:Event Item]]
+[[Category:Event]]

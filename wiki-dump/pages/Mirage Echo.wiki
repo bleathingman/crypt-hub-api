@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Mirage Echo.png | Icon
+Mirage Echo in game.png | In-game
+</gallery>
+|type=Demon Slayer (Limited Longsword)
+|rarity=Legendary
+|level=100
+|dmg=Clean: 1,450
+Max: 2,900|crit=15%|abilities=*+12% Health Regeneration
+*+12% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 750,000
+|obtain=*[[Arcadia Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 100 Longsword (Dagger), purchasable for 750,000 Vel from the [[Arcadia Exclusive Shop]] in [[Arcadia]]. It has a 15% critical chance and does 1,450 damage. When [[Upgrading|upgraded]] to +20, it does 2,900 damage. In addition, it grants the user a +12% health regeneration buff and +12% stamina regeneration buff.
+
+== Trivia ==
+*This item was added to the [[Arcadia Exclusive Shop]] on '''August 10th, 2024'''.
+
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/Koyoharu_Gotouge Koyoharu Gotouge]|source=[https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba Original Design]|desc=The sword is based on '''Tengen Uzui's''' dual blades. Ufotable is responsible for the visual adaptation in the anime, while the concept and design of the sword come from the original work.|img=[[File:3 Weapon based on.webp|160x180px|right]]}}
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 100]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

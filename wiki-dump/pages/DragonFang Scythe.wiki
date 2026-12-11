@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item_infobox
+|name=DragonFang Scythe
+|type=Scythe
+|rarity=Legendary
+|level=85
+|dmg=Clean: 1,086
+Maxed: 2,172
+|crit=18%
+|obtain=[[Mortis the Flaming Sear]]
+|image=<gallery>
+DragonFang Scythe.png | Icon
+scythedragonfang.png | In-game (Current Animation)
+DragonFang Scythe1.png | In-game (Old)
+</gallery>|abilities=
+*+8% Health Regeneration
+*-2% Stamina Regeneration}}
+==Overview==
+'''DragonFang Scythe''' is a <span style="color:#970DAA">Legendary</span> level 85 scythe dropped by [[Mortis the Flaming Sear]] in [[Va' Rok]]. It has a 18% critical chance and deals 1,086 damage. When upgraded to +20, it does 2,172 damage. In addition, it grants the user a +8% health regeneration buff, but inflicts a -2% stamina regeneration debuff.
+
+The drop rate for this item is 0.25%.
+== Trivia==
+*'''{{PAGENAME}}''' is NOT an [[OML]].
+*Upon release, this weapon was incorrectly set to be <span style="color:#117CAE">Rare</span>. Likewise, [[Violet Shadowreap]] (added in the same update) was incorrectly set to be <span style="color:#970DAA">Legendary</span>. Presumably, their rarities were mixed up. This was fixed shortly after their addition.
+*This is the first <span style="color:#970DAA">Legendary</span> item to be added to '''Va' Rok''' since the addition of the [[Fire Seeker Shield]] shortly after the floor's release.
+*This scythe's stats are similar to [[Hellreaver]]'s, the difference being its less severe stamina regeneration debuff and more health regeneration buff, this is likely because '''Hellreaver''' has longer reach, so to compensate its shorter range, '''DragonFang Scythe''' has better buff.
+
+[[Category:Scythe]]
+[[Category:Legendary]]
+[[Category:Scythe]]
+[[Category:Level 85]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:Weapons]]
+[[Category:F9]]
+[[Category:Va'Rok]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]

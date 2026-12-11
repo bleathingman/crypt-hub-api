@@ -1,0 +1,67 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:April Fools Chest.webp|center|thumb]]
+==Aura List==
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Update Is... Aura
+| icon = Update is...webp
+| image1 = Update Is....png
+| image2 = Update Is....gif
+
+}}
+|-
+{{Aura Gallery
+| title = Clown Pepe Aura
+| icon = Clown Pepe Aura2.webp
+| image1 = Clown Pepe Aura.png
+| image2 = Clown Pepe Aura.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Yato's Paycheck Aura
+| icon = Yato's paycheck.png
+| image1 = Yato's Paycheck Aura.png
+| image2 = Yato's Paycheck Aura.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Trollface Aura
+| icon = Trollface Aura2.webp
+| image1 = Trollface Aura.png
+| image2 = Trollface Aura.gif
+
+
+}}
+|-
+{{Aura Gallery
+| title = Ratfestt Aura
+| icon = Ratfestt Aura.png
+| image1 = Ratfestt Aura in game.png
+| image2 = Ratfestt Aura in game gif.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Chicken Wings Aura
+| icon = Chicken Wings Aura.webp
+| image1 = Chicken Wings Aura in game.png
+| image2 = Chicken Wings Aura in game.gif
+
+}}
+|}
+
+[[Category:Burst Store]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox
+|name = Hyperslicer
+|image = 
+<gallery>
+Hyperslicer.png | Icon
+Hyperslicer In-game.png | In-game
+</gallery>
+|type = Katana
+|rarity = Uncommon
+|level = 120
+|dmg = Clean: 1,586
+Max: 2,220
+|crit = 15%
+|obtain = [[Elite Reaper]]
+|description=A very thick katana primarily composed of black, girder-like formations and a neon green slicing edge.}}
+
+== Overview ==
+'''Hyperslicer''' is an <span style="color:#2BAA44">Uncommon</span> level 120 Katana, dropped by [[Elite Reaper|Elite Reapers]] in [[Hypersiddia]]. It has a 15% critical chance and deals 1,586 damage. When [[Upgrading|upgraded]] to +10, it does 2,220 damage.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+* '''Hyperslicer''' appears to have an extremely thick hilt.
+* As of '''v160''', '''Hyperslicer'''<nowiki/>'s range has been significantly nerfed.
+**Prior to this, '''Hyperslicer''' was one of the longest swords in the game, being only slightly shorter than [[Kusanagi]].
+
+[[Category:Uncommon]]
+[[Category:Katana]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Level 120]]
+[[Category:Items]]

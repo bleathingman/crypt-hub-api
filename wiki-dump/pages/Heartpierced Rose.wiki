@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name=Heartpierced Rose
+|image=<gallery>
+Heartpierced Rose.png | Icon
+Heartpierced Rose in-game.png | In-game
+Heartpierced Rose Side View.png | In-game (Side View)
+</gallery>
+|type=Rapier
+|level=300
+|rarity=Tribute
+|crit=40%
+|dmg=Damage based on level.<br>+88 per level
+|obtain=[[Broken Bearus]]
+|abilities=* 25% Health Regeneration
+* 25% Stamina Regeneration
+|description=}}
+==Overview==
+'''Heartpierced Rose''' is a level 300 {{Tribute}} Rapier dropped by [[Broken Bearus]] in [[Arcadia]]. It has a 40% critical chance and deals +88 damage every player level. This weapon can not be upgraded to do more damage. In addition, it grants the user a +25% health and 25% stamina regeneration buff.
+
+The drop rate for this item is '''0.01%''' (1/10,000).
+== Trivia ==
+
+[[Category:Event]]
+[[Category:Tribute]]
+[[Category:Items]]
+[[Category:Rapier]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Arcadia]]
+[[Category:Level 300]]
+[[Category:Damage Scaling]]

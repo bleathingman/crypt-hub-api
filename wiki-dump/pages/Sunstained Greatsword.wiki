@@ -1,0 +1,28 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery> Sunstained Greatsword.png | Icon
+Prescipice.PNG | In-Game
+</gallery>
+|type = Greatsword
+|obtain = [[Advanced Shop]]
+|level = 43
+|rarity = Common
+|crit = 18%
+|dmg = Clean: 324
+Max: 453
+|cost=[[File:ShopVelIcon.png|20px]] 18,000
+|description = An old greatsword left in sand for years. Surprisingly, its strength was not lost, though its colour is permanently stained.
+}}
+
+== Overview ==
+The '''Sunstained Greatsword''' is a <span style="color:#AEAEAE">Common</span> level 43 greatsword, purchasable for 18,000 [[Vel]] at the [[Advanced Shop]] in [[Arcadia]]. It has an 18% critical chance and does 324 damage. When [[Upgrading|upgraded]] to +10, it does 453 damage.
+[[Category:Advanced Shop]]
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:F1]]
+[[Category:Greatsword]]
+[[Category:Level 43]]
+[[Category:Shop Item]]
+[[Category:Weapons]]
+[[Category:2HSword]]
+[[Category:Items]]

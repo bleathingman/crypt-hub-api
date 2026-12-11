@@ -1,0 +1,32 @@
+
+{{Mob infobox
+|image = Treehorsee.png
+|found = *[[Hidden Wilds]]
+*[[Ivory Wilds]]
+*[[Rotted Ruins]]
+|hp = 3,000
+|respawn time = 30s 
+|exp = 190
+|vel = 50 - 90
+|dmg = 275
+|description = A fairly large seahorse with wings, greenish and brownish color.
+|drops=*[[Leaf Blade]] [[File:Leaf Blade.png|20x20px]]
+*[[Summon Tree]] [[File:Summon Tree.png|20x20px]]
+|type=Mob}}
+==Overview==
+The '''Treehorse '''is a mob that spawns in the [[Hidden Wilds]].
+
+It has a 0.083% chance to drop [[Summon Tree]] and a 2% to drop [[Leaf Blade]].
+== Trivia==
+
+* This mob is very similar to the [[Snowhorse]], though this mob has wings similar to those of a butterfly, in contrast to the '''Snowhorse''' which has none.
+*This mob was removed when '''Hidden Wilds''' underwent a revamp.
+** This mob was later added back into '''Hidden Wilds''' on the 2nd of January, 2022. This means that it was absent for almost two years.
+
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:F4]]
+[[Category:Hidden Wilds]]
+[[Category:Ivory Wilds]]
+[[Category:Rotted Ruins]]
+[[Category:Insect]]

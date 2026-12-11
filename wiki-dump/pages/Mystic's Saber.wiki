@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Mystic's Saber.png | Icon
+Mystic's Saber In-game.png|In-game
+</gallery>
+|type = Limited Longsword
+|obtain = [[Krampus]]
+|level = 300
+|rarity = Legendary
+|crit = 12%
+|dmg = 28,000
+|description =
+|cost=None
+|abilities=*+20% Health Regeneration
+*+20% Stamina Regeneration
+}}
+
+==Overview==
+'''Mystic's Saber''' was a <span style="color:#970DAA">Legendary</span> level 300 Longsword dropped by [[Krampus]] in [[Frosty Fields]] during the 2024 Winter Event. It has a 12% critical chance and deals 28,000 damage. This weapon can not be upgraded to do more damage. In addition it provides the user a +20% health and stamina regeneration buff.
+
+The drop rate for this item is 0.125%.
+
+
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Level 300]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:1HSword]]
+[[Category:Boss Drop]]
+[[Category:Mini-Boss Drop]]
+[[Category:Event Mini-Boss Drop]]

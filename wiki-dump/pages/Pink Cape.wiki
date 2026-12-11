@@ -1,0 +1,29 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name=Pink Cape
+|type=Cape (Accessory)|rarity=Rare|level=1|obtain=[[Egg Mimic]]|image=<gallery>
+Pink Cape.png | Icon 
+pinkcape.png| In-game
+</gallery>|abilities=* 12% Health Regeneration
+* 3% Stamina Regeneration}}
+
+==Overview==
+'''Pink''' '''Cape''' is a <span style="color:#117CAE">Rare</span> level 1 accessory that was dropped by the [[Egg Mimic]] in the [[Egg Realm (SB2 Event)|Egg Realm]]. It grants a 12% health regeneration buff and 3% stamina regeneration buff.
+
+The drop rate for this item was unknown but presumably 1%.
+
+==Trivia==
+
+* On April 11th, 2021, this cape was buffed due to previously not having any regenerative stats.
+*This cape, along with [[Purple Cape]] and [[Yellow Cape]], are the only capes that dropped from a mob.
+*This is one of the six skinned-mesh cape accessories to be released in '''Version 156'''.
+
+[[Category:Rare]]
+[[Category:Event Item]]
+[[Category:Accessory]]
+[[Category:Drop Item]]
+[[Category:Level 1]]
+[[Category:Egg Realm]]
+[[Category:Egg Realm 2021]]
+[[Category:Items]]

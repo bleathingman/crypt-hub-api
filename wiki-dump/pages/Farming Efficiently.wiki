@@ -1,0 +1,133 @@
+<div style="background-color: #3A638C; border: 1px solid #393756; padding: 10px; margin: 10px 0;">
+<i>This page is created solely for informational purposes. All the examples presented below are popular cases that will help you understand how to maximize your farming efficiency. The formulas and data provided here should be adjusted to fit your specific case and farming style.</i>
+</div>
+==Overview==
+Farming can be classified into three direct groups: Vel, Drops, and Experience. Drops includes Upgrade scrolls, weapon/armor drops for crystals, and accessories. Each location has its own number of enemies that you figure into these equations. All farms can be classified into active farms, meaning the player has to constantly kill enemies to be rewarded, or AFK farms, where the player can leave an auto clicker going to reap rewards. It should be noted that the ranking of the farms are not based off entirely the calculated efficiency, as ease of the farms and the amount of time is factored too.
+
+{| class="article-table sortable" style="width:100%; text-align:left;" border="1" ; color:black;
+|Experience
+|Drop
+| Vel
+|-
+|To calculate efficiency for '''Experience''', you need to use the formula:
+|To calculate rough efficiency for '''Drops''', you need to use the formula:
+|To calculate efficiency for '''Vel''', you need to use the formula:
+|-
+| <math>= N ( E \left[\frac{60}{S}\right])</math>
+|<math>= \frac{D_{\text{real}}}{E \times \sum (I_i \times P_i)} \times 100</math>
+|<math>= N ( V \left[\frac{60}{S}\right])</math>
+|-
+|
+*N = Represents the amount of that enemy in the specific area.
+*E =  Represents the experience.
+*S = Represents the spawn time of the enemy<br>
+Experience farming is measured in experience per minute, in which this equation comes in to play.
+|
+*D<small>real</small> = Drops obtained in practice
+*E = Enemies defeated
+*I = Number of items (The ones the boss has, not the ones you got)
+*P = Drop probability<br>
+Due to the lack of a method to calculate this accurately due to RNG, this formula is only used with calculations you have obtained from your farming. The probability varies between 0-100% or more (if it exceeds 100%, it means you obtained more items than expected).
+|
+*N = Represents the amount of enemies.
+*V = Represents the average number of vel the enemy drops.
+*S = Represents the spawn time of the enemy.<br>
+This will give your average Vel per minute.
+|}
+
+Example:
+
+{| class="article-table sortable" style="width:100%; text-align:left;" border="1" ; color:black;
+|Experience EX:
+| Drop EX:
+|Vel EX:
+|-
+|[[Irath the Lion]] has an exp per minute of '''566.66''' EPM.<br>[[Grim the Overseer]] has an exp per minute of '''6880''' EPM.
+| A player farms [[Mortis the Flaming Sear]] by defeating him 100 times and obtaining 10 items (counting all his drops), so their efficiency that day was 45.45%.
+|[[Centaurian Defender|Centaurian Defenders]] will have an average Vel per minute of '''350''' per Centaur.
+|}
+<small>Note: For greater accuracy, add the appearance time and the time it takes to kill it to the variable S.<br>EPM= Experience Per Minute</small>
+
+Each location has a hypothetical rate of farming and a realistic rate of farming, which should both be considered depending on the level of the area and the level of the player.
+
+==The overall places for farming==
+
+The overall places for farming all types of rewards are as followed in order (Regardless of whether the player can be AFK or not):
+
+1. On top of a tree located to the right of the spawn in [[Eternal Garden]].
+
+{| class="article-table sortable" style="width:100%; text-align:left;" border="1"; color:black;
+|Pros
+|Cons
+|-
+|
+* You will be items to obtain common, uncommon, rare items, and a tribute.
+* You will obtain the highest amount of Vel and experience in the game (AFK).
+* You can stay AFK.
+|
+* You need to be high level.
+* You need weapons that can deal 50,000 damage in a short amount of time.
+|}
+
+1. The [[Atheon's Realm]]
+
+{| class="article-table sortable" style="width:100%; text-align:left;" border="1"; color:black;
+|Pros
+|Cons
+|-
+|
+* Boss with the highest rate of legendary drops (0.4) and legendary crystals (10%).
+* The boss gives the highest experience in the game (110,000).
+* Generates a good amount of Vel.
+|
+* You need to be high level.
+* You need to have good weapons.
+* You can’t stay AFK.
+* You need more people.
+* Depending on the people, it can take over 1.5 minutes to kill it.
+|}
+
+==Experience Farms==
+
+The experience farms are:
+
+Realistic values approach the best-case scenario where many players are cooperating.
+<br><small>It will also take a bit more time into account because if you need experience, you obviously won't have the best weapons</small>
+{| class="article-table sortable" style="width:100%; text-align:left;" border="1"; color:black;
+|-
+|1. The [[Atheon's Realm]] with hypothetically 73,333.33 EPM and realistically 41,250 EPM.
+|-
+|2. [[Azeis, Spirit of the Blossom]] with hypothetically 80,000 EPM and realistically 50,526.31 EPM.
+|-
+|3. On top of a tree located to the right of the spawn in [[Eternal Garden]] with hypothetically 44,000 EPM and realistically 37,714.28 EPM. (AFK)
+|-
+|?. [[Sector 01 Entrance]] with hypothetically 33,333.33 EPM and realistically 24,193.54 EPM.
+|}
+==Vel Farms==
+
+The Vel farms are:
+
+Realistic values approach the best-case scenario where many players are cooperating.
+{| class="article-table sortable" style="width:100%; text-align:left;" border="1"; color:black;
+|1. The [[Atheon's Realm]] with a mean Vel per minute of 91,666.66 and and realistically 58,928.57 Vel per minute.
+|-
+|2. On top of a tree located to the right of the spawn in [[Eternal Garden]] with a mean Vel per minute of 45,000 and and realistically 38,571.42 Vel per minute.
+|-
+|3. [[Azeis, Spirit of the Blossom]] with hypothetically 60,000 EPM and realistically 37,894.73 EPM.
+|-
+|?. [[Sector 01 Entrance]] with a mean Vel per minute of 14,333.333 and and realistically 10,750 Vel per minute.
+|}
+
+==Drop Farms==
+
+In this case, there is no 'ideal' place or enemy to farm items — everything will depend on RNG and the rarity you're aiming for, so I'll just provide an example for you to keep in mind:
+
+{| class="article-table sortable" style="width:100%; text-align:left;" border="1"; color:black;
+|-
+|A player farms [[Atheon]] by defeating him 200 times and obtaining 34 items (counting all its drops), resulting in an efficiency of 72.38% that day.
+|-
+|In case the player does not want to count the most common drop (Legendary Crystals), their efficiency would be 4 items in 200 kills, with a percentage of 57.28%.
+|}
+
+
+[[Category:Information]]

@@ -1,0 +1,37 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.5|type=item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Cuisine Slicer.png | Icon
+Cuisine Slicer 2.png | In-game
+</gallery>
+| type = Longsword
+| level = 300
+| rarity = Uncommon
+| crit = 12%
+| dmg = Clean: 7,212
+Max: 10,096
+| obtain = [[Burger Mimic]]
+| description =
+|cost=None|abilities=*+11% Health Regeneration
+*+11% Stamina Regeneration}}
+==Overview==
+'''{{PAGENAME}}''' was a <span style="color:#2BAA44">Uncommon</span> level 300 Longsword, dropped by [[Burger Mimic]] in [[Glutton's Lair]]. It has an 12% critical chance and does 7,212 damage. When [[Upgrading|upgraded]] to +10, it does 10,096 damage. In addition, it grants the user +11% health regeneration and +11% stamina regeneration buffs.
+
+The drop rate for this item is 2%.
+==Trivia==
+
+[[Category:Uncommon]]
+[[Category:Longsword]]
+[[Category:Level 300]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:F12.5]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:Glutton's Lair]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]

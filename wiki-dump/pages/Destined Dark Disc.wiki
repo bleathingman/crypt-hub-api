@@ -1,0 +1,48 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Greendisc.png | Icon
+Destined Dark Disc in-game.png | In-game
+</gallery>
+| type = Disc <small>(Longsword)</small>
+| level = 290
+| rarity = Tribute
+| crit = 75%
+| dmg = Clean: 11,375
+Max: 22,750
+| obtain = [[Sector-235]]
+| abilities =
+*  6% Health Regeneration
+*  12% Stamina Regeneration
+| description =}}
+==Overview==
+<b>{{PAGENAME}}</b> is a level 290 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] disc, dropped from all mobs/chests in [[Sector-235]]. It has an 75% critical chance and deals 11,375 damage. When [[Upgrading|upgraded]] to +20, it deals 22,750 damage. In addition, it grants the user a +6% health regeneration buff and a +12% stamina regeneration buff.
+
+The drop rate for this item is:
+*0.002% (1/50,000) from [[Sector-235|normal mobs]]. [[File:Elite Scav..png|20x20px]]
+*0.003% (1/33,333) from [[Sector-235|4 mini-bosses]]. [[File:MinibossIcon.png|20x20px]][[File:MinibossIcon.png|20x20px]][[File:MinibossIcon.png|20x20px]][[File:MinibossIcon.png|20x20px]]
+*0.006% (1/16,666) from [[Chests|Ancient Chests]]. [[File:AncientC.png|20x20px]]
+*0.008% (1/12,500) from [[Chests|Ancient Wood Chest]]. [[File:AncientWoodenChest.png|20x20px]]
+*0.006% (1/16,666) from [[Suspended Unborn]]. [[File:BossIcon.png|20x20px]]
+*0.006% (1/16,666) from [[Atheon]]. [[File:BossIcon.png|20x20px]]
+
+==Trivia==
+*This weapon, along with its identical counterparts [[Derezzed Dark Disc]], [[Daunted Dark Disc]] and [[Divulged Dark Disc]], has the '''second''' highest critical rate of any weapon in the game, following [[Angel's Grace]].
+*These set of weapons are references to the disc weapons from the [https://en.wikipedia.org/wiki/Tron Tron] series, which were inspired by an Indian weapon called [https://en.wikipedia.org/wiki/Chakram Chakram].
+
+
+[[Category:Level 290]]
+[[Category:Sector-235]]
+[[Category:Tributes]]
+[[Category:Longsword]]
+[[Category:Weapons]]
+[[Category:Level 290]]
+[[Category:F12]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Regeneration]]
+[[Category:1HSword]]
+[[Category:Tribute]]
+[[Category:Mini-Boss Drop]]
+[[Category:Items]]

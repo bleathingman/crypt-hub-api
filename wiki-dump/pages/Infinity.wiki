@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Infinity ico.webp | Icon
+Infinity in game.png | In-game
+</gallery>
+|type=Angelic Theme (Greatsword)
+|rarity=Legendary
+|level=200
+|dmg=Clean: 3.800 
+Max: 7,600
+|crit=21%
+|abilities=+18% Health Regeneration 
++18% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 50,000,000
+|obtain=[[Helmfirth Exclusive Shop]]}}
+
+==Overview==
+'''{{PAGENAME}}''' is a {{Legendary}} level 200 Greatsword, purchasable for 50,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 21% critical chance and deals 3,800 damage. When [[Upgrading|upgraded]] to +20, it does 7,600 damage. In addition, it grants the user a +18% health regeneration buff and stamina regeneration buff.
+
+==Trivia==
+*'''{{PAGENAME}}''' was designed and modeled by [https://www.roblox.com/users/45171578/profile shani776].
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''May 6th, 2026'''.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Level 200]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

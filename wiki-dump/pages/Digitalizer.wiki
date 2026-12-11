@@ -1,0 +1,49 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Digitalizer.png | Icon
+digitalizerIngame.png | In-game
+</gallery>
+| type = Battle Axe <small>(Greatsword)</small>
+| level = 200
+| rarity = Legendary
+| crit = 18%
+| dmg = Clean: 3,662
+Max: 7,324
+| obtain = [[Duality Reaper]]
+| abilities =
+* +9% Health Regeneration
+* +4% Stamina Regeneration
+| description = }}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 200 battle axe, dropped by [[Duality Reaper]] in [[Hypersiddia]]. It has an 18% critical chance and does 3,662 damage. When [[Upgrading|upgraded]] to +20, it does 7,324 damage. In addition, it grants the user +9% health regeneration and +4% stamina regeneration buffs.
+
+This is used in crafting [[Dark Null]]. [[File:Dark Null.png|25x25px]]
+
+The drop rate for this item is 0.125%.
+
+== Trivia ==
+
+* '''Digitalizer''', unlike many other non-sword weapons (such as [[Cataclysm]] and [[Ragnarok]]), has decent range, whereas others typically have short reach due to their proportions or where on the shaft they are held.
+* Unlike other axes, '''Digitalizer''' seems to have two single-sided heads floating around the top of a singular shaft.
+* This is the second two-handed axe to be added to the game, after '''Ragnarok'''.
+** The color schemes of the two are similar to the '''Duality Reaper'''<nowiki/>'s green and pink color scheme.
+* '''Digitalizer''' is also the fourth axe to be added overall, after [[Gear Axe]], [[Endbringer]] and the aforementioned '''Ragnarok'''.
+* User '''[https://www.roblox.com/users/355394961/profile?friendshipSourceType=PlayerSearch TheSupremeBappo]''' popularized the nickname '''Femrock''' for '''Digitalizer'''.
+[[Category:Drop Item]]
+[[Category:Items]]
+[[Category:Legendary]]
+[[Category:Greatsword]]
+[[Category:Hypersiddia]]
+[[Category:Axe]]
+[[Category:F11]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Level 200]]

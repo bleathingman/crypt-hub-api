@@ -1,0 +1,62 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Gracious Domain Chest.png|center|thumb]]
+==Aura List==
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Serenity Realm
+| icon = Serenity Realm.png
+| image1 = SerenityING.png
+| image2 = Serenity Realm GIF1.gif
+}}
+|-
+{{Aura Gallery
+| title = Draconic Emblem
+| icon = Draconic Emblem.png
+| image1 = DraconicING.png
+| image2 = Draconic Emblem GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Fragmented Jewels
+| icon = Fragmented Jewels.png
+| image1 = FragmentedING.png
+| image2 = Fragmented Jewels GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Healing Domain
+| icon = Healing Domain.png
+| image1 = HealingING.png
+| image2 = Healing Domain GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Occulted Fireflies
+| icon = Occulted Fireflies.png
+| image1 = OccultedING.png
+| image2 = Occulted Fireflies GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Flaring Skylights
+| icon = Flaring Skylights.png
+| image1 = FlaringING.png
+| image2 = Flaring Skylights GIF.gif
+}}
+|}
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

@@ -1,0 +1,31 @@
+{{Mob infobox
+| found = *[[Va' Rok]]
+*[[Mount Misery]]
+*[[Mount Braith]]
+*[[Roaring Summit]]
+|drops =
+* [[Oculus]] [[File:Oculus.png|20x20px]]
+* [[Shatterthorn]] [[File:Shatterthorn.png|20x20px]]
+* [[Slayer's Plate]] [[File:Slayer's Plate.png|20x20px]]
+|exp = 225
+|respawn time = 30s
+|image = entt.png
+|hp = 135,000
+|dmg = 1,650
+|vel = 100 - 302|description = A large, mutated, tree-like giant, covered in writhing wood from the waist down. Branches extend from his arms.|type=Mob}}
+
+==Overview==
+The '''Ent '''is a mob found in [[Va' Rok]]. It drops [[Oculus]], [[Shatterthorn]], and the [[Slayer's Plate]].
+
+==Strategy==
+There is an '''Ent '''that spawns near two trees in a corner to the left of the entrance to '''Va' Rok''''s dungeon tower. Climb one of the trees and attack the '''Ent '''from there. The '''Ent '''is extremely tall, giving you the advantage to attack it. Since its hitbox doesn't reach its head, you can safely kill it without taking any damage. 
+
+==Trivia==
+*The '''Ent''' used to be the tallest mob in the game, but was beaten by the [[???????]] in [[Hypersiddia]].
+*The '''Ent''' derives its name (and its appearance, to an extent) from the Ents in the ''Lord of the Rings: Two Towers''.
+**It could also be a reference to the Redead from the game series ''Legend of Zelda'' due to its physique and color scheme being very similar to it.
+*By standing on its shoulder and attacking its head, you will not take any damage from the '''Ent.'''
+* Although it outdamages [[Mortis the Flaming Sear|Mortis The Flaming Sear]] per hit, the '''Ent''' has a much slower rate of attack, meaning over an extended period of time, it will deal less damage than them.
+[[Category:F9]]
+[[Category:Mobs]]
+[[Category:Va' Rok]]

@@ -1,0 +1,29 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Boneplated Shield.png | Icon
+BoneplateIng.png | In-game
+</gallery>|type=Accessory (Shield)|rarity=Uncommon|level=160|def=3,250|abilities=*+4% Health Regeneration
+*-2% Stamina Regeneration|obtain=<s>[[Cursed Skeleton]]</s>}}
+
+== Overview ==
+'''{{PAGENAME}}''' is an <span style="color:#2BAA44">Uncommon</span> level 160 accessory, dropped from [[Cursed Skeleton|Cursed Skeletons]] in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. It has 3,250 defense and grants a +4% health regeneration buff, though it inflicts a -2% stamina regeneration debuff.
+
+The drop rate for this item is 3%.
+
+== Trivia ==
+
+* The design is comprised of many bones and a skull with glowing red eyes, very appropriate considering the mob that drops it.
+*For a few months, the level requirements of accessories obtained in [[Spooky Hollow (SB2 Event)|Spooky Hollow]] did not function correctly which allowed players of any level to equip these high level shields.
+
+[[Category:Accessory]]
+[[Category:Shields]]
+[[Category:Uncommon]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Spooky Hollow]]
+[[Category:Health]]
+[[Category:Debuff]]
+[[Category:Level 160]]

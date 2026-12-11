@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Chilling Edge.png | Icon
+Chilling_Edge_Ingame.png | In-game
+</gallery>
+|type = [[:Category: Katana | Katana]]
+|obtain = [[Icewhal]]
+|level = 29
+|rarity = Common
+|crit = 15%
+|dmg = Clean: 136
+Max: 190
+|description=A regular metal katana coated in ice. Its hilt and handguard are both black.}}
+
+== Overview ==
+'''Chilling Edge''' is a <span style="color:#AEAEAE">Common</span> level 29 katana, dropped by [[Icewhal|Icewhals]] in [[Avalanche Expanse]]. It has 15% critical chance and does 136 damage, and when [[Upgrading|upgraded]] to +10, it does 190 damage.
+
+The drop rate for this item is 4%.
+
+== Trivia ==
+* This sword is a recolored version of [[Fire Loom Blade]].
+*In the '''v158''' rebalancing update, this weapon's name was corrected to be "Chilling '''E'''dge". Originally, the E was not capitalised.
+**'''Icewhals''', however, were not updated to drop the capitalised '''Chilling Edge''' until '''v170''' on August 14th, 2022. This caused the sword to stop dropping altogether temporarily.
+
+[[Category:Avalanche Expanse]]
+[[Category:Common]]
+[[Category:Drop Item]]
+[[Category:F3]]
+[[Category:Level 29]]
+[[Category:Katana]]
+[[Category:Weapons]]
+[[Category:Items]]

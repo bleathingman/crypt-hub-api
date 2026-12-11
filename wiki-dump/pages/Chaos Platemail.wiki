@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Item infobox
+|type = Armor
+|image = <gallery>
+Chaos Platemail.png | Icon
+CPM Front.png | In-game (Front)
+CPM Back.png | In-game (Back)
+</gallery>
+|def = Clean: 8,976
+Max: 12,566
+|abilities =
++8% Health Regeneration
+|rarity = Legendary
+|level = 85
+|obtain = [[Mortis the Flaming Sear]]
+|description=Forged from lava and the darkest, most durable metal found in the burning hellscape that is Va'rok, this nigh-impenetrable armor strikes fear in the hearts of all that see it.}}
+
+== Overview ==
+'''Chaos Platemail''' is a <span style="color:#970DAA">Legendary</span> level 85 armor, dropped by [[Mortis the Flaming Sear]] in [[Va' Rok]]. At base, it has a 8,976 defense. When [[Upgrading|upgraded]] to +20, it provides the player 12,566 defense. In addition, it grants the user a +8% health regeneration buff.
+
+The drop chance for this item is 0.25%.
+
+== Trivia ==
+* This armor was initially unobtainable prior to an update that fixed the drop rates of items from '''Va' Rok'''.
+* This armor resembles Heathcliff's armor from Sword Art Online.
+* This armor's bright red coloration makes it match well with almost all '''Floor 9''' <span style="color:#970DAA">Legendary</span> weapons and various other red weapons and accessories.
+*This is one of the few armors to have fingerless gloves.
+
+[[Category:Legendary]]
+[[Category:Level 85]]
+[[Category:Drop Item]]
+[[Category:Armor]]
+[[Category:F9]]
+[[Category:Va' Rok]]
+[[Category:Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]

@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Shadow's Edge.png | Icon
+Shadow's EdgeIG.png | In-game
+</gallery>
+|level = 72
+|dmg = Clean: 779
+Max: 1,246
+|crit = 15%
+|type = Katana
+|rarity = Rare
+|obtain = [[Dungeon Crusader]]
+|description=A katana resembling a red lightsabre with a black hilt, white handguard, white pommel and neon pink portions in both.}}
+== Overview ==
+<b>Shadow's Edge</b> is a <span style="color:#117CAE">Rare</span> level 72 katana, dropped by [[Dungeon Crusader|Dungeon Crusaders]] in [[Blooming Plateau]]. It has a 15% critical chance and does 779 damage. When [[Upgrading|upgraded]] to +15, it does 1,246 damage.
+
+The drop rate for this item is 1%.
+<br style="clear:both;" />
+
+== Trivia ==
+*'''Shadow's Edge''' has a similar guard to [[Fiery Sabre]], being lightly colored in comparison.
+* The name of this katana is similar to [[Shadowfang]].
+** Despite this, the two have little resemblance.
+*The name of this sword may be a hint at the dark and red theme of the next floor [[Va' Rok]].
+*The color scheme may be an inverted design of [[Radiance]].
+[[Category:Blooming Plateau]]
+[[Category:Drop Item]]
+[[Category:F8]]
+[[Category:Katana]]
+[[Category:Level 72]]
+[[Category:Rare]]
+[[Category:Weapons]]

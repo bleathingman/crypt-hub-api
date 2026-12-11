@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Chromatic Spirit.png  | Icon
+SouleaterScythe.png | In-game (Current Animation)
+Chromatic spirit.png| In-game (Old)
+</gallery>
+|rarity=Rare|type= Soul Eater (Limited Scythe)
+|cost=[[File:ShopVelIcon.png|20px]] 150,000
+|dmg=Clean: 681
+Max: 1,089
+|level=65
+|crit=9%
+|obtain=*[[Arcadia Exclusive Shop]]
+|abilities=* +6% Health Regeneration
+* +6% Stamina Regeneration}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 65 Scythe, purchasable for 150,000 Vel from the [[Arcadia Exclusive Shop]] in [[Arcadia]]. It has a 9% critical chance and does 681 damage. When [[Upgrading|upgraded]] to +15, it does 1,089 damage. In addition, it grants the user a +6% health regeneration buff and stamina regeneration buff.
+==Trivia==
+
+*This item was added to the [[Arcadia Exclusive Shop]] on '''August 10th, 2024'''.
+
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/Atsushi_Ohkubo Atsushi Ohkubo]|source=[https://en.wikipedia.org/wiki/Soul_Eater Original Design]|desc= This weapon is based on Maka Albarn's weapon. Bones is responsible for the visual adaptation in the anime, while the concept and design of the scythe come from the original work.|img=[[File:5 Weapon based on.PNG|240x200px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Rare]]
+[[Category:Scythe]]
+[[Category:2HSword]]
+[[Category:Level 65]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

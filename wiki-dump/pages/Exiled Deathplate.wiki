@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+F12_Armor8.png | Icon
+Exiled deathplate ingame.png | In-game (Front)
+Exiled deathplate back.png | In-game (Back)
+</gallery>
+|type = Armor
+|rarity = Legendary
+|level = 285
+|def = Clean: 171,894
+Max: 240,651
+|obtain = [[Suspended Unborn]]
+|abilities=
+* +15% Health Regeneration
+* +5% Stamina Regeneration
+|desc=|cost=None}}
+== Overview ==
+'''{{PAGENAME}}''' is <span style="color:#970DAA">Legendary</span> level 285 armor, dropped by [[Suspended Unborn]] in [[Sector - 235]].  At base, it provides the player with 171,894 defenses, and when [[Upgrading|upgraded]] to +20, it provides the player with 240,651 defense. In addition, it grants the user +15% health and +5% stamina regeneration.
+
+This is used in crafting [[Conqueror's Wish]]. [[File:Conqueror's Wish.png|25x25px]]
+
+The drop rate for this item is 0.25%.
+
+== Trivia ==
+* This armor shares a similar name to [[Deathplate]] and their textures are somewhat similar, so it is possible that this armor is a reference to that one.
+* This armor is also used in the game Rogue Lineage, where it's called "Dark Sigil Armor" which belongs to this [https://rogue-lineage.fandom.com/wiki/Wraith_Knight class/spec]. This is because the creator, [https://www.roblox.com/users/266280/profile Blotnik], lets people use their clothing designs for free.
+
+[[Category:Level 285]]
+[[Category:Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Armor]]
+[[Category:Legendary]]
+[[Category:F12]]
+[[Category:Sector-235]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Items]]

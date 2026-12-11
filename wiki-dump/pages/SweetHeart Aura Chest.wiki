@@ -1,0 +1,66 @@
+[[File:SweetHeart Aura Chest.png|center|thumb]]
+==Aura List==
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Roselight Heart Aura
+| icon = Roselight Heart Aura.webp
+| image1 = Roselight Heart Aura ING.png
+| image2 = Roselight Heart Aura GIF.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Cupid's Whisper Aura
+| icon = Cupid's Whisper Aura.webp
+| image1 = Cupid's Whisper Aura ING.png
+| image2 = Cupid's Whisper Aura GIF.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Sealed Affection Aura
+| icon = Sealed Affection Aura.webp
+| image1 = Sealed Affection Aura ING.png
+| image2 = Sealed Affection Aura GIF.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Crimson Devotion Aura
+| icon = Crimson Devotion Aura.webp
+| image1 = Crimson Devotion Aura ING.png
+| image2 = Crimson Devotion Aura GIF.gif
+
+
+}}
+|-
+{{Aura Gallery
+| title = Velvet Truffle Aura
+| icon = Velvet Truffle Aura.webp
+| image1 = Velvet Truffle Aura ING.png
+| image2 = Velvet Truffle Aura GIF.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Everbloom Grace Aura
+| icon = Everbloom Grace Aura.webp
+| image1 = Everbloom Grace Aura ING.png
+| image2 = Everbloom Grace Aura GIF.gif
+
+}}
+|}
+
+[[Category:Burst Store]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

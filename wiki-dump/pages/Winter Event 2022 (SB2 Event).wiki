@@ -1,0 +1,133 @@
+{{DISPLAYTITLE:Winter Event (2022)}}
+{{unavailable|type=location|desc=The [[Winter Event 2022 (SB2 Event)|Winter Event 2022]] is over.}}
+{{Location_infobox
+|name = Winter Event 2022
+|type = Event
+|theme=WinterEvent
+|image = 
+<gallery>
+Freezing Lake (Winter Event 2022).png | Preview
+Boss Cave.jpg | Boss Cave
+</gallery>
+|floor=Was accessible in [[Avalanche Expanse|Floor 3]]
+|level= 25-135
+|inhabitants =
+* [[Evergreen Sentinel]]
+* [[Crystalite]]
+* [[Gemulite]]
+* [[Icy Imp]]
+* [[Holiday Android]]
+* [[Angry Snowman]]
+* [[File:MinibossIcon.png|20px]] [[Withered Wintula]]
+* [[File:BossIcon.png|20px]] [[Jolrock the Snow Protecter]]
+}}
+==Overview==
+The '''Winter Event'''  took place in [[Freezing Lake]], an area within [[Avalanche Expanse]]. 
+
+This event was released on December 24th, 2022, and ended on February 21st, 2023.
+
+==Trivia==
+*This was the '''fourth''' event implemented by the '''SB2 development''' team, after [[Snowflake Gorge]], [[Egg Realm (SB2 Event)|Egg Realm]], and the [[Spooky Hollow (SB2 Event)|Spooky Hollow 2022]].
+**The second winter event that '''Swordburst 2''' had.
+*This event was not planned because it would further delay the progression of [[Sector-235|F12]], but due to player suggestions, it was eventually added.
+**It is also the first event that doesn't have its own map, by the development team.
+*The second event that had a mini-boss; the first was [[Spooky Hollow (SB2 Event)|Spooky Hollow 2022]] (which had 5 in total).
+*This event brought back all the mobs and drops from [[Snowflake Gorge (SB2 Event)|Snowflake Gorge]], along with new drops. 
+**Something similar happened in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow 2024]], where some drops from 2023 returned.
+**The only boss not included was [[Wintula the Punisher]], though [[Withered Wintula]] is a reskin of it.
+*The [[Angry Snowman]] was defeated with normal damage, not damage per hit, because it was already in [[Freezing Lake]] and was a mob native to that area.
+
+==Drops==
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #1073c1" | Enemy
+! style="text-align:center; background-color: #1073c1" | Respawn Time
+! style="text-align:center; background-color: #1073c1" | Health
+! style="text-align:center; background-color: #1073c1" | Exp
+! style="text-align:center; background-color: #1073c1" | Damage
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Vel
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Drops
+|-
+|[[Evergreen Sentinel]]
+|25s
+| 35 Hits
+|70
+|4%
+|10 - 100
+|{{ItemIcon|Icebreaker}} {{ItemIcon|Green Crafter's Outfit}} {{ItemIcon|Summon Tree}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[[Crystalite]]
+|25s 
+|25 Hits
+|60
+|3%
+|10 - 40
+|{{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Gemulite]]
+|25s 
+|25 Hits
+|60
+|3%
+|10 - 40
+|{{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Icy Imp]]
+|30s
+|30 Hits 
+|80
+|4%
+|10 - 45
+|{{ItemIcon|Crystalline}}
+|-
+|[[Holiday Android]]
+|60s
+|15 Hits
+|100
+|5%
+|100 - 221
+|{{ItemIcon|North Star}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Uncommon Upgrade Crystal}}
+|-
+|[[Angry Snowman]]
+|25s
+|1,950 HP
+|50
+|185
+|10 - 91
+|{{ItemIcon|Silverlight}} {{ItemIcon|White Priest Robe}} {{ItemIcon|Festive Top Hat}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #1073c1" | Enemy
+! style="text-align:center; background-color: #1073c1" | Respawn Time
+! style="text-align:center; background-color: #1073c1" | Health
+! style="text-align:center; background-color: #1073c1" | Exp
+! style="text-align:center; background-color: #1073c1" | Damage
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Vel
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] [[Withered Wintula|'''Withered Wintula''']]
+|45s
+|500 Hits
+|250
+|7%
+| 50 - 501
+|{{ItemIcon|Permafrost}} {{ItemIcon|Frost Dragon Scythe}} {{ItemIcon|Peppermint Slasher}} {{ItemIcon|Frozen Edge}}
+|-
+|[[File:BossIcon.png|20px]] [[Jolrock the Snow Protecter|'''Jolrock the Snow Protecter''']]
+|45s
+|250 Hits
+|250
+|10%
+|201 - 500 
+|{{ItemIcon|Advent Crusher}} {{ItemIcon|Winter's Conquest}} {{ItemIcon|Rising North}} {{ItemIcon|Snowflake Shield}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+[[Category:Event]]
+[[Category:F3]]
+[[Category:Level 25]]
+[[Category:Level 135]]
+[[Category:Winter Event 2022]]
+[[Category:Avalanche Expanse]]
+[[Category:Locations]]

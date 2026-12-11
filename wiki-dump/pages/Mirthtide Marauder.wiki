@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item_infobox
+|name=Mirthtide Marauder
+|image=<gallery>
+MirthtideMarauder.png | Icon
+MithFront.png | In-game (Front)
+MithBack.png | In-game (Back)
+</gallery>
+|type=Armor
+|rarity=Uncommon
+|level=385
+|def=Clean: 327,451
+Max: 458,431
+|abilities=+23% Health Regeneration
++23% Stamina Regeneration
+|obtain=[[Cryptic Coelacanth]]}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Uncommon}} level 385 Armor, dropped by [[Cryptic Coelacanth]] in [[Atlantis]]. At base, it provides the player with 327,451 defense, and when upgraded to +10, it provides the player with 458,431 defense. In addition, it grants the user a 23% health and stamina regeneration buff.
+
+The drop rate of this item is '''2% (1/50)'''.
+
+== Trivia ==
+* This armour was added to the game on '''October 20th, 2025'''.
+
+[[Category:Uncommon]]
+[[Category:Level 385]]
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Atlantida]]

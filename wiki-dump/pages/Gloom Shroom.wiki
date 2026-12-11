@@ -1,0 +1,25 @@
+{{Mob infobox
+|image =Gloomshroomgoodimg.png
+|found = [[Entoloma Gloomlands]]
+|hp = 17,500
+|dmg = 475
+|respawn time = 30s
+|exp = 143
+|drops = *[[GloomShroom Blade]] [[File:GloomShroom Blade.png|20x20px]]
+*[[Hanging Firefly Jar]] [[File:Hanging Firefly Jar.png|20x20px]]
+*[[Sporeguard]] [[File:Sporeguard.png|20x20px]]
+|vel = 35 - 150
+|description = This mob has the appearance of a mushroom.|type=Mob}}
+
+== Overview ==
+
+The '''Gloom Shroom''' is a mob found in the [[Entoloma Gloomlands]]. It has the appearance of a mushroom and has a 2% chance of dropping the [[GloomShroom Blade]], [[Hanging Firefly Jar]] or [[Sporeguard]].
+<br style="clear:both;" />
+
+== Trivia ==
+* Its name might be a reference to [http://plantsvszombies.wikia.com/wiki/Gloom-shroom Plants VS. Zombies], a fuming plant that shoots out poison out of the squeezer.
+[[Category:F7]]
+[[Category:Mobs]]
+[[Category:Entoloma Gloomlands]]
+[[Category:Dungeon]]
+[[Category:Mob]]

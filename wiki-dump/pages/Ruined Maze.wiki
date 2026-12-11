@@ -1,0 +1,50 @@
+{{Location infobox|name=Ruined Maze|image=<gallery>
+RuinedMazeEntrance.png | Entrance
+ruinedMazeInterior.png | Interior
+ruinedMazeMap.png | Map
+</gallery>
+|theme = F1|floor=[[Virhst Woodlands|F1]]|level=7-15|type=Inhabited|inhabitants=*[[Ruined Kobold Knight]]
+*<s>[[Crimsonite]]</s>
+*[[File:MinibossIcon.png|20px]] [[Ruined Kobold Lord]]|description=A small maze that seems fairly overgrown and flooded. It appears quite ruined.}}
+== Overview ==
+The '''Ruined Maze''' is an area located within [[Virhst Woodlands]]. It is found at the top of the huge wall behind the spawn point.
+
+==Trivia==
+*This area is a replica of the original [[Decaying Maze]]'s second part, with one corridor leading into it and a new miniboss room at the end.
+***This area was added with the second revamp of the '''Virhst Woodlands''' on August 18th, 2022.
+*The doors to the '''Ruined Maze''' are the same as those leading to the boss arena in [[Snowflake Gorge (SB2 Event)|Snowflake Gorge]], only rescaled and recolored.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #193819" | Enemy
+! style="text-align:center; background-color: #193819" | Respawn Time
+! style="text-align:center; background-color: #193819" | Health
+! style="text-align:center; background-color: #193819" | Exp
+! style="text-align:center; background-color: #193819" | Damage
+! class="unsortable" style="text-align:center; background-color: #193819" | Vel
+! class="unsortable" style="text-align:center; background-color: #193819" | Drops
+|-
+|[[Ruined Kobold Knight]]
+|30s
+|450
+|30
+|58
+|10 - 20
+| {{ItemIcon|Ruined Greatsword}} {{ItemIcon|Kobold Spear}} {{ItemIcon|Ruined Kobold Helmet}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Ruined Kobold Lord]]</b>
+|45s
+|2,500
+|100
+|69
+|45 - 60
+| {{ItemIcon|Ruin Blade}} {{ItemIcon|Lumiere}}
+|}
+
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Locations]]
+[[Category:Dungeon]]
+[[Category:Level 7]]
+[[Category:Level 12]]
+[[Category:Level 15]]

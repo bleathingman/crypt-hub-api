@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Ruined Greatsword.png | Icon
+RuinedGreatswordIng.png | In-game
+</gallery>
+|type = Greatsword
+|obtain = [[Ruined Kobold Knight]]
+|level = 7
+|rarity = Common
+|crit = 18%
+|dmg = Clean: 15
+Max: 21
+|description = 
+|cost=None}}
+==Overview==
+'''Ruined Greatsword '''is a <span style="color:#AEAEAE">Common</span> level 7 greatsword, dropped by [[Ruined Kobold Knight|Ruined Kobold Knights]] in the [[Virhst Woodlands]]. It has an 18% critical chance and deals 15 damage. When [[Upgrading|upgraded]] to +10, it does 21 damage.
+
+The drop rate for this item is 4%.
+<br style="clear:both;" />
+
+==Trivia==
+
+* '''Ruined Greatsword''' somewhat resembles [[Ruin Blade]].
+[[Category:Common]]
+[[Category:Greatsword]]
+[[Category:Drop Item]]
+[[Category:Level 7]]
+[[Category:Virhst Woodlands]]
+[[Category:F1]]
+[[Category:2HSword]]
+[[Category:Weapons]]

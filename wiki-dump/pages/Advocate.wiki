@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Advocate.png | Icon
+Advocate-2.png | In-game
+SAOBJustifier.jpg | SBO
+</gallery>
+|type = Greatsword
+|obtain = [[Rahjin the Thief King]]
+|level = 12
+|rarity = Uncommon
+|crit = 18%
+|dmg = Clean: 25
+Max: 35
+|description = A greatsword with a red handle and a plain white blade. Uses the same model as the Justifier in Swordburst Online.
+|cost=None}}
+
+== Overview ==
+'''Advocate '''is an <span style="color:#2BAA44">uncommon</span> level 12 greatsword, dropped by [[Rahjin the Thief King]] in the [[Virhst Woodlands]]. It has an 18% critical chance and deals 25 damage. When [[Upgrading|upgraded]] to +10, it does 35 damage.
+
+The drop rate for this item is 6%.
+
+== Trivia ==
+*'''Advocate''' is one of many swords that originate from the original game, Swordburst Online, previously named '''Justifier'''.<nowiki/>
+**'''Advocate''' also returns in '''Swordburst 3'''.
+*'''Advocate''' was the only greatsword to drop in the '''Virhst Woodlands''' for f<nowiki/>ive years until the addition of the [[Ruined Kobold Lord]] and [[Ruin Blade]].
+*'''Advocate''' was the first <span style="color:#AEAEAE">common</span> boss drop, the second being [[Wood Mask]].
+**However, as of January 13th, 2023, this sword's rarity was changed, as was its level and damage.
+*'''Advocate''' is mostly useless as it is difficult to obtain for those who would genuinely use it and is matched or outclassed by weapons such as [[Darkheart]] and [[Spirit of Suma]].
+
+
+[[Category:Common]]
+[[Category:Drop Item]]
+[[Category:F1]]
+[[Category:Greatsword]]
+[[Category:Level 9]]
+[[Category:Virhst Woodlands]]
+[[Category:Weapons]]
+[[Category:2HSword]]
+[[Category:Boss Drop]]
+[[Category:Items]]

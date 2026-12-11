@@ -1,0 +1,121 @@
+{{Location infobox
+|floor = 1
+|type = Town/Marketplace
+|theme = F1A
+|image = Advancedshop pulllemons.PNG}}
+
+== Overview ==
+The '''Advanced Shop''' is located in [[Arcadia]]. In this building, an NPC will sell the player certain items for [[Vel]], offering both weaponry and armor.    
+
+<h2>Shop</h2>
+
+=== Longswords ===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+|-
+|[[Medic Blade]] [[File:Medic Blade.png|20px]]
+|12%
+|225
+|36
+|[[File:ShopVelIcon.png|20px]] 9,000
+|-
+|[[Royal Blade]] [[File:Royal Blade.png|20px]]
+|12%
+|324
+|43
+|[[File:ShopVelIcon.png|20px]] 18,000
+|}
+
+=== Greatswords ===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+|-
+|[[Lionheart]] [[File:Lionheart.png|20px]]
+|18%
+|225
+|36
+|[[File:ShopVelIcon.png|20px]] 9,000
+|-
+|[[Sunstained Greatsword]] [[File:Sunstained Greatsword.png|20px]]
+|18% 
+|324
+|43
+|[[File:ShopVelIcon.png|20px]] 18,000
+|}
+
+=== Katanas ===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+|-
+|[[Klinge]] [[File:Klinge.png|20px]]                  
+|15%
+|225
+|36
+|[[File:ShopVelIcon.png|20px]] 9,000
+|-
+|[[Precipice Edge]] [[File:Precipice Edge.png|20px]]
+|15%
+|324
+|43
+|[[File:ShopVelIcon.png|20px]] 18,000
+|}
+
+=== Rapiers ===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+|-
+|[[Peacekeeper]] [[File:Peacekeeper.png|20px]]                
+|11%
+|225
+|36
+|[[File:ShopVelIcon.png|20px]] 9,000
+|-
+|[[Desert Needle]] [[File:Desert Needle.png|20px]]
+|11%
+|324
+|43
+|[[File:ShopVelIcon.png|20px]] 18,000
+|}
+
+=== Armor ===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Defense
+!Level
+!Cost
+|-
+|[[Vigiliante's Armor]] [[File:Vigiliante's Armor.png|20x20px]]
+|1,470
+|36
+|[[File:ShopVelIcon.png|20px]] 13,500
+|-
+|[[Knight's Platemail]] [[File:Knight's Platemail.png|20x20px]]
+|1,968
+|43
+|[[File:ShopVelIcon.png|20px]] 27,000
+|}
+[[Category:Arcadia]]
+[[Category:F1]]
+[[Category:Shop]]
+[[Category:Advanced Shop]]
+[[Category:Market Place]]
+[[Category:Level 36]]
+[[Category:Level 43]]
+[[Category:Common]]
+[[Category:NPC]]

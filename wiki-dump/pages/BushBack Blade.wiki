@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+BushBack Blade.png| Icon
+bushbackbladed.png | In-game
+</gallery>
+|obtain = [[Intermediate Shop]]
+|level= 15
+|rarity = Common
+|type= Katana
+|crit = 15%
+|dmg = Clean: 38
+Max: 53
+|cost=[[File:ShopVelIcon.png|20px]] 1,250
+|description=A serrated katana with a brown blade. The guard is black and has an orange pinstripe wrapping around the rim.
+}}
+
+== Overview ==
+'''BushBack Blade''' is a <span style="color:#AEAEAE">Common</span> level 15 katana, purchasable for 1,250 Vel at the [[Intermediate Shop]] in [[Arcadia]]. It has a 15% critical chance and deals 38 damage. When [[Upgrading|upgraded]] to +10, it does 53 damage.
+
+==Trivia==
+*Although it shares the term 'bushback' with the [[Bushback Tortoise]], the two seem to be completely unrelated to one another.
+*This weapon's hilt and guard are reminiscent of [[Fire Loom Blade]].
+*Its edge is similar to the [[Sandgem Blade]] and [[Estranged Blade]].
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:Intermediate Shop]]
+[[Category:Katana]]
+[[Category:Level 15]]
+[[Category:Shop Item]]
+[[Category:Weapons]]

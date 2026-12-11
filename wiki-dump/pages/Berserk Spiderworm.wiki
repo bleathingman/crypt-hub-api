@@ -1,0 +1,27 @@
+
+{{Unavailable|type=mob|desc=The [[w:c:Roblox:Roblox Heroes (2018)|Roblox Heroes event]] is over.}}
+{{Mob infobox
+|image = bersek spiderworm.png
+|exp = 1
+|respawn time = 180s
+|vel = 0
+|hp = 60 Hits
+|found = [[Goblin Hideout]]
+|dmg=4% HP|type=Event Mini-boss}}
+
+== Overview ==
+The '''Beserk Spiderworm''' was a miniboss in a Roblox event, found in the [[Goblin Hideout]]. It had no recorded drops.
+
+== Trivia ==
+* The '''Beserk Spiderworm''' spawned after the [[Orc King]] was defeated, released from a cage after defeat. It went after the player when they attempted to exit the boss room.
+*This mob is a stronger version of the [[Cave Spiderworm]].
+*This mob's appearance was similar to the [https://swordburst2.fandom.com/wiki/Fishrock_Spider Fishrock Spider] from Va'Rok, implying it could have been an inspiration.
+[[Category:Mobs]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Goblin Hideout]]
+[[Category:Event]]
+[[Category:Event Mini-Boss]]
+[[Category:Mini-Boss]]
+[[Category:Mob]]
+[[Category:Event Mob]]

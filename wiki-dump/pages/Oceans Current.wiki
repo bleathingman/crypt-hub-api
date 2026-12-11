@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item_infobox
+|image = <gallery>
+Oceans Current.png | Icon
+Oceans Current In game.png | In-game
+</gallery>
+|type=Katana
+|rarity=Rare
+|level=405
+|dmg=Clean: 31,215
+Max: 49,944
+|crit=15%
+|abilities=* 16% Health Regeneration 
+* 16% Stamina Regeneration
+|obtain=[[Larry the Crab]]|cost=Untradeable}}
+
+== Overview ==
+'''Oceans Current''' is a {{Rare}} level 405 Katana, dropped by [[Larry the Crab]] in [[Atlantis]]. It has a critical chance of 15% and a base damage of 31,215 and when upgraded to +15, it deals 49,944 damage. In addition, it grants the user +16% health and stamina regeneration buffs.
+
+The drop rate of this item is '''1% (1/100)'''.
+
+[[Category:Items]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Katana]]
+[[Category:Atlantis]]
+[[Category:Level 405]]
+[[Category:Common]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

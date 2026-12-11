@@ -1,0 +1,933 @@
+==List of Miscellaneous==
+Note: Many of the items are in the "Material" category, but for organizational purposes, they will be classified differently.
+<tabber>
+Standard Materials =
+{{Miscellaneous Gallery
+| title = [[Refined Remnant]]
+| icon = Refined Remnant.png
+| rarity = Burst
+| category = Material
+| obtain = [[Remnants Merchant]] ([[File:Floor Remnants.png|20px]] 750,000)
+| type = Miscellaneous
+| desc = Refined Remnant is a '''Burst''' material used in the [[Wave Defense Forge]] in [[Helmfirth]] to craft the Sentinel's Embrace and Corrupted Tier 3 '''Burst''' items.
+}}
+{{Miscellaneous Gallery
+| title = [[Ancient Data Chip]]
+| icon = Ancient Data Chip.png
+| rarity = Legendary
+| category = Material
+| obtain = [[Ra, the Enlightener]], [[Ka, the Mischief]], [[Da, the Demeanor]]
+| chance = 0.5%
+| type = Miscellaneous
+| desc = Ancient Data Chip is a '''Legendary''' material used in the [[Wave Defense Forge]] in [[Helmfirth]] to craft the Sentinel's Embrace and Corrupted Tier 3 '''Burst''' items.
+}}
+{{Miscellaneous Gallery
+| title = [[Infernal Ore]]
+| icon = Infernal Ore.png
+| rarity = Legendary
+| category = Material
+| obtain = [[C-618 Uriotol, The Forgotten Hunter]]
+| chance = 0.5%
+| type = Miscellaneous
+| desc = Infernal Ore is a '''Legendary''' material used in the [[Wave Defense Forge]] in [[Helmfirth]] to craft the Sentinel's Embrace and Corrupted Tier 3 '''Burst''' items.
+}}
+{{Miscellaneous Gallery
+| title = [[Radiated Ore]]
+| icon = Radiated Ore.png
+| rarity = Legendary
+| category = Material
+| obtain = [[Limor the Devourer]]
+| chance = 0.5%
+| type = Miscellaneous
+| desc = Radiated Ore is a '''Legendary''' material used in the [[Wave Defense Forge]] in [[Helmfirth]] to craft the Sentinel's Embrace and Corrupted Tier 3 '''Burst''' items.
+}}
+{{Miscellaneous Gallery
+| title = [[Nuclear Ore]]
+| icon = Nuclear Ore.png
+| rarity = Legendary
+| category = Material
+| obtain = [[Warlord]]
+| chance = 0.5%
+| type = Miscellaneous
+| desc = Nuclear Ore is a '''Legendary''' material used in the [[Wave Defense Forge]] in [[Helmfirth]] to craft the Sentinel's Embrace and Corrupted Tier 3 '''Burst''' items.
+}}
+{{Miscellaneous Gallery
+| title = [[Experimental Ore]]
+| icon = Experimental Ore.png
+| rarity = Legendary
+| category = Material
+| obtain = [[Radioactive Experiment]]
+| chance = 0.5%
+| type = Miscellaneous
+| desc = Experimental Ore is a '''Legendary''' material used in the [[Wave Defense Forge]] in [[Helmfirth]] to craft the Sentinel's Embrace and Corrupted Tier 3 '''Burst''' items.
+}}
+{{Miscellaneous Gallery
+| title = [[Elite Shard]]
+| icon = Elite Shard.png
+| rarity = Burst
+| category = Material
+| obtain = [[The Between]]
+| chance = 2% (Pity:3) Beat Elite mode, 1% Clear wave 75 in Elite mode
+| type = Miscellaneous
+| desc = Elite Shard is a '''Burst''' material used in the [[Wave Defense Forge]] in [[Helmfirth]] to craft the Sentinel's Embrace and Corrupted Tier 3 '''Burst''' items.
+}}
+{{Miscellaneous Gallery
+| title = [[Rare Shard]]
+| icon = Rare Shard.png
+| rarity = Legendary
+| category = Material
+| obtain = [[The Between]]
+| chance = 100 Beat Hard mode, 33 % Clear wave 75 in Hard mode
+| type = Miscellaneous
+| desc = Rare Shard is a '''Legendary''' material used in the [[Wave Defense Forge]] in [[Helmfirth]] to craft the Sentinel's Embrace and Corrupted Tier 3 '''Burst''' items.
+}}
+{{Miscellaneous Gallery
+| title = [[Normal Shard]]
+| icon = Normal Shard.png
+| rarity = Rare
+| category = Material
+| obtain = [[The Between]]
+| chance = 100 Beat Normal mode, 33 % Clear wave 75 in Normal mode
+| type = Miscellaneous
+| desc = Normal Shard is a '''Rare''' material used in the [[Wave Defense Forge]] in [[Helmfirth]] to craft the Sentinel's Embrace and Corrupted Tier 3 '''Burst''' items.
+}}
+{{Miscellaneous Gallery
+| title = [[Vel Crystal]]
+| icon = Vel Crystal.png
+| rarity = Legendary
+| category = Material
+| obtain = [[Remnants Merchant]] ([[File:Floor Remnants.png|20px]] 80,000), Reward for reaching a certain position on the leaderboard
+| type = Miscellaneous
+| desc = Vel Crystal is a Legendary item. When used, it will give you 1,000,000 [[Vel]].
+}}
+{{Miscellaneous Gallery
+| title = [[Corrupted Flame]]
+| icon = Corrupted Flame.png
+| rarity = Burst
+| category = Material
+| obtain = [[Corrupted Atheon]]
+| chance = 1% (Pity:50)
+| type = Miscellaneous
+| desc = Corrupted Flame is a '''Burst''' material used in the [[Wave Defense Forge]] in [[Helmfirth]] to craft the Sentinel's Embrace and Corrupted Tier 3 '''Burst''' items.
+}}
+{{Miscellaneous Gallery
+| title = [[Boost Tokens|10m Boost Token]]
+| icon = 10m Boost Token.png
+| rarity = Rare
+| category = Material
+| obtain = [[Remnants Merchant]] ([[File:Floor Remnants.png|20px]] 150,000)
+| type = Miscellaneous
+| desc = +10 minutes of 3x boost.
+}}
+{{Miscellaneous Gallery
+| title = [[Boost Tokens|30m Boost Token]]
+| icon = 30m Boost Token.png
+| rarity = Legendary
+| category = Material
+| obtain = [[Bundles]]
+| type = Miscellaneous
+| desc = +30 minutes of 3x boost.
+}}
+{{Miscellaneous Gallery
+| title = [[Boost Tokens|1h Boost Token]]
+| icon = 1h Boost Token.png
+| rarity = Tribute
+| category = Material
+| obtain = [[Bundles]]
+| type = Miscellaneous
+| desc = +60 minutes of 3x boost.
+}}
+{{Miscellaneous Gallery
+| title = [[Boost Tokens|Wave Skip Token]]
+| icon = Wave Skip Token.png
+| rarity = Legendary
+| category = Material
+| obtain = [[Remnants Merchant]] ([[File:Floor Remnants.png|20px]] 45,000)
+| type = Miscellaneous
+| desc = Skips a regular wave.
+}}
+{{Miscellaneous Gallery
+| title = [[Blessing Removal Stone]]
+| icon = Blessing Removal Stone.png
+| rarity = Legendary
+| category = Material
+| obtain = [[Remnants Merchant]] ([[File:Floor Remnants.png|20px]] 20,000)
+| type = Miscellaneous
+| desc = This is a one use item and will remove the blessing from the players currently equipped item.
+}}
+{{Miscellaneous Gallery
+| title = [[Shadow Shard]]
+| icon = Shadow Shard.png
+| rarity = Tribute
+| category = Material
+| obtain = [[Quests]]
+| chance = 35%
+| type = Miscellaneous
+| desc = When used, the crystal summons [[Dementor]].
+}}
+{{Miscellaneous Gallery
+| title = [[Undying Flame Essence|Undying Flame Essence]]
+| icon = Undying Flame Essence.png
+| rarity = Burst
+| category = Crafting Material
+| obtain = [[Atheon]] or [[Quests]]
+| chance = 0.25%
+| type = Miscellaneous
+| desc = Undying Flame Essence is a '''Burst''' material used in the [[Crystal Forge]] in [[Helmfirth]] to craft the Tier 3 '''Burst''' items: [[Omen]] [[File:Omen.png|25x25px]], [[Opposer]] [[File:Opposer.png|25x25px]], [[Onslaught]] [[File:Onslaught.png|25x25px]], [[Ordinance]] [[File:Ordinance.png|25x25px]], [[Odyssey]] [[File:Odyssey.png|25x25px]], [[Conqueror's Wish]] [[File:Conqueror's Wish.png|25x25px]], [[Svalinn]] [[File:Svalinn.png|25x25px]].
+}}
+{{Miscellaneous Gallery 
+| title = [[Resurrection Crystal]]
+| icon = Resurrection Crystal.png
+| rarity = Rare
+| category = Material 
+| obtain =[[Burst Store]], [[Quests]], [[Rekindled Unborn]]
+| type = Miscellaneous
+| desc = When used after death, the player will respawn with 50% of their maximum health and full stamina.
+}}
+{{Miscellaneous Gallery 
+| title = [[Upgrade Protection Scroll]]
+| icon = Upgrade Protection Scroll.png
+| rarity = Rare
+| category = Material 
+| obtain =[[Chests]], [[Quests]], [[Rekindled Unborn]]
+| type = Miscellaneous
+| desc = '''Protection Scroll''' is used to prevent the item from losing a level when failing but will not guarantee to raise the level in [[The Forge]].
+}}
+{{Miscellaneous Gallery 
+| title = [[Upgrade Crystal|Common Upgrade Crystal]]
+| icon = Common Upgrade Crystal.png
+| rarity = Common
+| category = Material 
+| obtain = [[Upgrade Crystal|Varies]]
+| type = Miscellaneous
+| desc = '''Common Crystal''' is an item used to [[upgrading|upgrade]] Common rarity items in [[The Forge]].
+}}
+{{Miscellaneous Gallery 
+| title = [[Upgrade Crystal|Uncommon Upgrade Crystal]]
+| icon = Uncommon Upgrade Crystal.png
+| rarity = Uncommon
+| category = Material 
+| obtain = [[Upgrade_Crystal#Uncommon|Varies]]
+| type = Miscellaneous
+| desc = '''Uncommon Crystal''' is an item used to [[upgrading|upgrade]] Uncommon rarity items in [[The Forge]].
+}}
+{{Miscellaneous Gallery 
+| title = [[Upgrade Crystal|Rare Upgrade Crystal]]
+| icon = Rare Upgrade Crystal.png
+| rarity = Rare
+| category = Material 
+| obtain = [[Upgrade Crystal#Rare|Varies]]
+| type = Miscellaneous
+| desc = '''Rare Crystal''' is an item used to [[upgrading|upgrade]] Rare rarity items in [[The Forge]].
+}}
+{{Miscellaneous Gallery 
+| title = [[Upgrade Crystal|Legendary Upgrade Crystal]]
+| icon = Legendary Upgrade Crystal.png
+| rarity = Legendary
+| category = Material 
+| obtain = [[Upgrade Crystal#Legendary|Varies]]
+| type = Miscellaneous
+| desc = '''Legendary Crystal''' is an item used to [[upgrading|upgrade]] Legendary rarity items in [[The Forge]].
+}}
+{{Miscellaneous Gallery 
+| title = [[Upgrade Crystal|Tribute Upgrade Crystal]]
+| icon = Tributecrystal.png
+| rarity = Tribute
+| category = Material 
+| obtain = [[Upgrade Crystal#Tribute|Varies]]
+| type = Miscellaneous
+| desc = '''Tribute Crystal''' is an item used to [[upgrading|upgrade]] Tribute rarity items in [[The Forge]].
+}}
+{{Miscellaneous Gallery 
+| title = [[Upgrade Crystal|Burst Upgrade Crystal]]
+| icon = Burst Upgrade Crystal.png
+| rarity = Burst
+| category = Material 
+| obtain = [[Upgrade Crystal#Burst|Varies]]
+| type = Miscellaneous
+| desc = '''Burst Crystal''' is an item used to [[upgrading|upgrade]] Burst rarity items in [[The Forge]].
+}}
+
+|-| Halloween 2024 = 
+{{Miscellaneous Gallery 
+| title = [[Candy Bags|Small Candy Bag]]
+| icon = Small Candy Bag.png
+| rarity = Uncommon
+| category = Others
+| obtain = [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]] (All Mobs), [[Quests]], [[Locations|All Floors With Mobs]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = Once you open the candy bag, the chance of getting '''Treat''' is 65%, while '''Trick''' has a 35% chance.
+}}
+{{Miscellaneous Gallery 
+| title = [[Candy Bags|Big Candy Bag]]
+| icon = Big Candy Bag.png
+| rarity = Rare
+| category = Others
+| obtain = [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]], [[Quests]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = Once you open the candy bag, the chance of getting '''Treat''' is 75%, while '''Trick''' has a 25% chance.
+}}
+{{Miscellaneous Gallery 
+| title = [[Candies|Spooky Eye Candy]]
+| icon = Spooky Eye Candy.png
+| rarity = Rare
+| category = Crafting Material
+| obtain = [[Candies|Varies]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = They are used in the [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow Forge]] to craft exclusive items.
+}}
+{{Miscellaneous Gallery 
+| title = [[Candies|Dreaded Skull Candy]]
+| icon = Dreaded Skull Candy.png
+| rarity = Rare
+| category = Crafting Material
+| obtain = [[Candies|Varies]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = They are used in the [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow Forge]] to craft exclusive items.
+}}
+{{Miscellaneous Gallery 
+| title = [[Candies|Ghastly Ghost Candy]]
+| icon = Ghastly Ghost Candy.png
+| rarity = Rare
+| category = Crafting Material
+| obtain = [[Candies|Varies]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = They are used in the [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow Forge]] to craft exclusive items.
+}}
+{{Miscellaneous Gallery 
+| title = [[Candies|Crawling Spider Candy]]
+| icon = Crawling Spider Candy.png
+| rarity = Rare
+| category = Crafting Material
+| obtain = [[Candies|Varies]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = They are used in the [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow Forge]] to craft exclusive items.
+}}
+{{Miscellaneous Gallery 
+| title = [[Spooky Craft Items|Cursed Bone]]
+| icon = Cursed Bone.png
+| rarity = Uncommon
+| category = Crafting Material
+| obtain = [[Spooky Craft Items|Varies]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = They are used in the [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow Forge]] to craft exclusive items.
+}}
+{{Miscellaneous Gallery 
+| title = [[Spooky Craft Items|Cursed Energy]]
+| icon = Cursed Energy.png
+| rarity = Uncommon
+| category = Crafting Material
+| obtain = [[Spooky Craft Items|Varies]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = They are used in the [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow Forge]] to craft exclusive items.
+}}
+{{Miscellaneous Gallery 
+| title = [[Spooky Craft Items|Lower Wings of Primordial Terror]]
+| icon = Lower Wings of Primordial Terror.png
+| rarity = Rare
+| category = Crafting Material
+| obtain = [[Spooky Craft Items|Varies]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = They are used in the [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow Forge]] to craft exclusive items.
+}}
+{{Miscellaneous Gallery 
+| title = [[Spooky Craft Items|Upper Wings of Primordial Terror]]
+| icon = Upper Wings of Primordial Terror.png
+| rarity = Rare
+| category = Crafting Material
+| obtain = [[Spooky Craft Items|Varies]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = They are used in the [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow Forge]] to craft exclusive items.
+}}
+{{Miscellaneous Gallery 
+| title = [[Spooky Craft Items|Nightmare Fuel]]
+| icon = Nightmare Fuel.png
+| rarity = Legendary
+| category = Crafting Material
+| obtain = [[Spooky Craft Items|Varies]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = They are used in the [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow Forge]] to craft exclusive items.
+}}
+{{Miscellaneous Gallery 
+| title = [[Spooky Craft Items|Maiden's Tears]]
+| icon = Maiden's Tears.png
+| rarity = Legendary
+| category = Crafting Material
+| obtain = [[Spooky Craft Items|Varies]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = They are used in the [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow Forge]] to craft exclusive items.
+}}
+{{Miscellaneous Gallery 
+| title = [[Spooky Craft Items|Primordial Core of Terror]]
+| icon = Primordial Core of Terror.png
+| rarity = Legendary
+| category = Crafting Material
+| obtain = [[Spooky Craft Items|Varies]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = They are used in the [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow Forge]] to craft exclusive items.
+}}
+
+|-| Halloween 2025 = 
+{{Miscellaneous Gallery 
+| title = [[Nightmare Candy Bag]]
+| icon = Nightmare Candy Bag.png
+| rarity = Rare
+| category = Others
+| obtain = [[Permafrost Purgatory]], [[Quests]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = When opening a bag, the game decides which outcome you'll get. The probabilities for this vary between the two candy bags. If the game selects Treat, you'll have a small chance of receiving an item. However, if Trick is chosen, you'll get mostly useless items or a jumpscare.
+}}
+{{Miscellaneous Gallery 
+| title = [[Nightmarish Candies|Nightmarish Skull Candy]]
+| icon = Nightmarish Skull Candy1.png
+| rarity = Rare
+| category = Crafting Material
+| obtain = [[Nightmarish Candies|Varies]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = They are used in the [[Permafrost Purgatory|Nightmares Forged]] to craft exclusive items.
+}}
+{{Miscellaneous Gallery 
+| title = [[Nightmarish Candies|Nightmarish Eye Candy]]
+| icon = Nightmarish Eye Candy1.png
+| rarity = Rare
+| category = Crafting Material
+| obtain = [[Nightmarish Candies|Varies]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = They are used in the [[Permafrost Purgatory|Nightmares Forged]] to craft exclusive items.
+}}
+{{Miscellaneous Gallery 
+| title = [[Nightmarish Candies|Nightmarish Ghost Candy]]
+| icon = Nightmarish Ghost Candy1.png
+| rarity = Rare
+| category = Crafting Material
+| obtain = [[Nightmarish Candies|Varies]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = They are used in the [[Permafrost Purgatory|Nightmares Forged]] to craft exclusive items.
+}}
+{{Miscellaneous Gallery 
+| title = [[Nightmarish Candies|Nightmarish Spider Candy]]
+| icon = Nightmarish Spider Candy1.png
+| rarity = Rare
+| category = Crafting Material
+| obtain = [[Nightmarish Candies|Varies]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = They are used in the [[Permafrost Purgatory|Nightmares Forged]] to craft exclusive items.
+}}
+{{Miscellaneous Gallery 
+| title = [[Nightmare Craft Items|Dark Energy]]
+| icon = Dark Energy.png
+| rarity = Uncommon
+| category = Crafting Material
+| obtain = [[Nightmare Craft Items|Varies]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = They are used in the [[Permafrost Purgatory|Nightmares Forged]] to craft exclusive items.
+}}
+{{Miscellaneous Gallery 
+| title = [[Nightmare Craft Items|Nightmarish Lower Wings of Terror]]
+| icon = Nightmarish Lower Wings.png
+| rarity = Rare
+| category = Crafting Material
+| obtain = [[Nightmare Craft Items|Varies]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = They are used in the [[Permafrost Purgatory|Nightmares Forged]] to craft exclusive items.
+}}
+{{Miscellaneous Gallery 
+| title = [[Nightmare Craft Items|Nightmarish Upper Wings of Terror]]
+| icon = Nightmarish Upper Wings.png
+| rarity = Rare
+| category = Crafting Material
+| obtain = [[Nightmare Craft Items|Varies]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = They are used in the [[Permafrost Purgatory|Nightmares Forged]] to craft exclusive items.
+}}
+{{Miscellaneous Gallery 
+| title = [[Nightmare Craft Items|Primordial Nightmare Core]]
+| icon = Primordial Nightmare Core.png
+| rarity = Legendary
+| category = Crafting Material
+| obtain = [[Nightmare Craft Items|Varies]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = They are used in the [[Permafrost Purgatory|Nightmares Forged]] to craft exclusive items.
+}}
+
+|-| Gifts =
+{{Miscellaneous Gallery 
+| title = [[Gift System|Gift of Beginnings]]
+| icon = Gift of Beginnings.png
+| rarity = Common
+| category = Gift
+| obtain = Kill any mob in [[Virhst Woodlands]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System|Gift of Trading]]
+| icon = Gift of Trading.png
+| rarity = Uncommon
+| category = Gift
+| obtain = Trade
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System|Gift of Mimics]]
+| icon = Gift of Mimics.png
+| rarity = Rare
+| category = Gift
+| obtain = [[Mimic]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System|Gift of Riches]]
+| icon = Gift of Riches.png
+| rarity = Rare
+| category = Gift
+| obtain = Spend 1 Million Vel on a merchant
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System|Gift of Snow]]
+| icon = Gift of Snow.png
+| rarity = Rare
+| category = Gift
+| obtain = Can be found randomly in [[Frosty Fields]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System|Gift of Shards]]
+| icon = Gift of Shards.png
+| rarity = Legendary
+| category = Gift
+| obtain = [[Crystal Forge]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System|Gift of Eternal Bloom]]
+| icon = Gift of Eternal Bloom.png
+| rarity = Rare
+| category = Gift
+| obtain = Find the purple and white flower in [[Blooming Plateau|F8]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System|Gift of Luck]]
+| icon = Gift of Luck.png
+| rarity = Legendary
+| category = Gift
+| obtain = From all mobs
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System|Gift of Shine]]
+| icon = Gift of Shine.png
+| rarity = Legendary
+| category = Gift
+| obtain = From a Shine Mob
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System|Gift of OG]]
+| icon = Gift of OG.png
+| rarity = Legendary
+| category = Gift
+| obtain = [[Cybold]], [[OG Za, the Eldest]], [[OG Duality Reaper]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System|Gift of Remaster]]
+| icon = Gift of Remaster.png
+| rarity = Legendary
+| category = Gift
+| obtain = [[Mortis the Flaming Sear]], [[Baal, The Tormentor]], [[Sa'jun the Centurian Chieftain]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System|Gift of Life]]
+| icon = Gift of Life.png
+| rarity = Legendary
+| category = Gift
+| obtain = [[Duality Reaper]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System|Gift of Helmfirth]]
+| icon = Gift of Helmfirth.png
+| rarity = Rare
+| category = Gift
+| obtain = [[Helmfirth]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System|Gift of Puzzles]]
+| icon = Gift of Puzzles.png
+| rarity = Tribute
+| category = Gift
+| obtain = lol
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = Don't mess with the Gift of Puzzle fans, there are like 5 of them and they still think it's going to be added.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System|Gift of Everfrost]]
+| icon = Gift of Everfrost.png
+| rarity = Tribute
+| category = Gift
+| obtain = [[Kloff, Marauder of the Frost]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System|Gift of Eternal Fire]]
+| icon = Gift of Eternal Fire.png
+| rarity = Burst
+| category = Gift
+| obtain = [[Atheon]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System|The Final Gift]]
+| icon = The Final Gift.png
+| rarity = Tribute
+| category = Gift
+| obtain = [[Crystal Forge]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System|Gift of Contribution]]
+| icon = Gift of Contribution.png
+| rarity = Tribute
+| category = Gift
+| obtain = From a Developer
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System 2026|Gift of Community]]
+| icon = Gift of Community.png
+| rarity = Rare
+| category = Gift
+| obtain = [[Community Present]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System 2026|Gift of Curiosity Color]]
+| icon = Gift of Curiosity Color.png
+| rarity = Rare
+| category = Gift
+| obtain = [[Wa, the Curious]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System 2026|Gift of Fractures]]
+| icon = Gift of Fractures.png
+| rarity = Legendary
+| category = Gift
+| obtain = [[Crystal Forge]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System 2026|Gift of Giving]]
+| icon = Gift of Giving.png
+| rarity = Legendary
+| category = Gift
+| obtain = Give out Gifts in F6
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System 2026|Gift of Glitches]]
+| icon = Gift of Glitches.png
+| rarity = Legendary
+| category = Gift
+| obtain = Find "Glitches" in F11
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System 2026|Gift of Hauntings]]
+| icon = Gift of Haunting.png
+| rarity = Legendary
+| category = Gift
+| obtain = [[Permafrost Purgatory]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System 2026|Gift of Hidden Gems]]
+| icon = Gift of Hidden Gems.png
+| rarity = Uncommon
+| category = Gift
+| obtain = [[Common Crystals Trader]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System 2026|Gift of Lost Archives]]
+| icon = Gift of Lost Archives.png
+| rarity = Rare
+| category = Gift
+| obtain = Craft at the Altar
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System 2026|Gift of Meadows]]
+| icon = Gift of Meadows.png
+| rarity = Legendary
+| category = Gift
+| obtain = Find Rosebushes in F10
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System 2026|Gift of Rats]]
+| icon = Gift of Rats.png
+| rarity = Rare
+| category = Gift
+| obtain = [[King of Rats]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System 2026|Gift of Shade]]
+| icon = Gift of Shade.png
+| rarity = Rare
+| category = Gift
+| obtain = Find levers in F10
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System 2026|Gift of Sorrowful Solace]]
+| icon = Gift of Sorrowful Solace.png
+| rarity = Legendary
+| category = Gift
+| obtain = Find Snowflakes in F3
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System 2026|Gift of the Seeker]]
+| icon = Gift of the Seeker.png
+| rarity = Legendary
+| category = Gift
+| obtain = Find Symbols in F2
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System 2026|Gift of Unluck]]
+| icon = Gift of Unluck.png
+| rarity = Rare
+| category = Gift
+| obtain = Reset your avatar
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System 2026|The Parting Gift]]
+| icon = The Parting Gift.png
+| rarity = Tribute
+| category = Gift
+| obtain = [[Crystal Forge]]
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System 2026|Gift of Recognition]]
+| icon = Gift of Recognition.png
+| rarity = Legendary
+| category = Gift
+| obtain = Join a Developer
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = The gifts contain exclusive items when opened.
+}}
+
+|-| Hunts Misc = 
+{{Miscellaneous Gallery 
+| title = [[Gift System|Shard of Knowledge]]
+| icon = Shard of Knowledge.png
+| rarity = Rare
+| category = Crafting Material
+| obtain = Floor 3
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = This item allows you to craft a Gift.
+}} 
+{{Miscellaneous Gallery 
+| title = [[Gift System|Shard of Power]]
+| icon = Shard of Power.png
+| rarity = Rare
+| category = Crafting Material
+| obtain = Floor 7
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = This item allows you to craft a Gift.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System|Shard of Endurance]]
+| icon = Shard of Endurance.png
+| rarity = Rare
+| category = Crafting Material
+| obtain = Floor 8
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = This item allows you to craft a Gift.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System|Shard of Wrath]]
+| icon = Shard of Wrath.png
+| rarity = Rare
+| category = Crafting Material
+| obtain = Floor 9
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = This item allows you to craft a Gift.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System 2026|Fractured Shard]]
+| icon = Fractured Shard.png
+| rarity = Rare
+| category = Crafting Material
+| obtain = Dropped by any Mob
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = This item allows you to craft a Gift.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System 2026|Unborn Lether]]
+| icon = Unborn Lether.png
+| rarity = Legendary
+| category = Crafting Material
+| obtain = Dropped by any Mob
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = This item allows you to craft a Gift.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System 2026|Warlord Mask]]
+| icon = Warlord Mask.png
+| rarity = Legendary
+| category = Crafting Material
+| obtain = Dropped by any Mob
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = This item allows you to craft a Gift.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System 2026|Limor Sludge]]
+| icon = Limor Sludge.png
+| rarity = Legendary
+| category = Crafting Material
+| obtain = Dropped by any Mob
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = This item allows you to craft a Gift.
+}}
+{{Miscellaneous Gallery 
+| title = [[Gift System 2026|Hunter Core]]
+| icon = Hunter Core.png
+| rarity = Legendary
+| category = Crafting Material
+| obtain = Dropped by any Mob
+| state = Unobtainable 
+| type = Miscellaneous
+| desc = This item allows you to craft a Gift.
+}}
+
+|-| Others =  
+
+{{Miscellaneous Gallery
+| title = [[Shard of Banishment]]
+| icon = Crystal of Banishment.png
+| rarity = Tribute
+| category = Material
+| obtain = [[Eternal Domain Dungeon]]
+| state = Unobtainable 
+| chance = 0.02%
+| type = Miscellaneous
+| desc = When used, it will give you the [[Realm Banishment]] skill. If you already have the skill, using it will give you 300,000 [[Vel]] instead.
+}}
+{{Miscellaneous Gallery
+| title = [[Shard of Judgement]]
+| icon = Shard of Judgement.png
+| rarity = Tribute
+| category = Material
+| obtain = [[Eternal Domain Dungeon]]
+| state = Unobtainable 
+| chance = 35%
+| type = Miscellaneous
+| desc = When used, it will give you the [[Realm Judgement]] skill. If you already have the skill, using the shard again will give you 150,000 [[Vel]] instead.
+}}
+</tabber>

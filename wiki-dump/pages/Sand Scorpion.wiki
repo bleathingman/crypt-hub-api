@@ -1,0 +1,34 @@
+{{Mob infobox
+|image = <gallery>
+Scorpion.png | Original
+Scorpionv2.png | Catacombs
+</gallery>
+|found = [[Desolate Dunes]]
+*[[Scorpion's Dwelling]]
+*[[Oasis Valley]]
+*<s>[[Catacombs (Powers Event)]]</s>
+|respawn time = 30s
+|hp = 11,000
+|dmg = 430
+|exp = 195
+|drops =
+* [[Sabaku]] [[File:Sabaku.png|20x20px]]
+* [[Desert Shroud]] [[File:Desert Shroud.png|20x20px]]
+|vel = 150 - 175
+|description = Adapted to its environment, the '''Sand Scorpion''' dons a sandy coat of exterior bone and a pair of crimson eyes.
+|type=Mob}}
+
+== Overview ==
+The '''Sand Scorpion''' is a mob found in the [[Desolate Dunes]]. It has 11,000 HP and respawns every 30 seconds.
+
+When defeated, the player will obtain 195 [[Experience]] and 150 - 175 [[Vel]]. It has a 2% chance to drop [[Sabaku]] or [[Desert Shroud]].
+
+== Trivia ==
+
+* This mob appears to be a smaller version of the [[Fire Scorpion]], possibly a weaker species or a juvenile of the same species.
+
+[[Category:Mobs]]
+[[Category:F5]]
+[[Category:Desolate Dunes]]
+[[Category:Event Catacombs]]
+[[Category:Insect]]

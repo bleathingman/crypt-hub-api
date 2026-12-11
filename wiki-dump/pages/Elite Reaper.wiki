@@ -1,0 +1,40 @@
+{{Mob_infobox
+|name = Elite Reaper
+|image = Elitereaper.png
+|type = Mob
+|found = 
+*[[Hypersiddia]]
+*[[Memorial]]
+*[[Cybernetic Citadel]]
+*[[HighwayIntersection]]
+*[[Malware Gateway]]
+*[[Lower Streets]]
+*[[Lair of Deceit]]
+|respawn time = 30s
+|hp = 140,000
+|exp = 575
+|vel = 100 - 475
+|drops = 
+*[[Zaber Blade]] [[File:Zaber Blade.png|20x20px]]
+*[[Hyperslicer]] [[File:Hyperslicer.png|20x20px]]
+*[[Upgrade Crystal|Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=|dmg=~2225}}
+
+==Overview==
+The '''Elite Reaper''' is an enemy found in [[Hypersiddia]]. When defeated, it grants the player 575 [[Experience]] and has a chance to drop [[Hyperslicer]], [[Zaber Blade]] and a [[Upgrade Crystal|Legendary Upgrade Crystal]].
+
+==Trivia==
+
+*This is one of five reapers, the others being the regular [[Reaper]], [[DJ Reaper]], [[Pumpkin Reaper]] and [[Duality Reaper]].
+
+[[Category:F11]]
+[[Category:Mobs]]
+[[Category:Hypersiddia]]
+[[Category:Dungeon]]
+[[Category:Lair of Deceit]]
+[[Category:HighwayIntersection]]
+[[Category:Memorial]]
+[[Category:Cybernetic Citadel]]
+[[Category:Malware Gateway]]
+[[Category:Lower Streets]]
+[[Category:Reaper]]

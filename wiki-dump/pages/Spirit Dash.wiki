@@ -1,0 +1,23 @@
+{{Ability_infobox
+|image=<gallery>
+Spirit Dash.png | Icon
+Spirit Dash In Game.gif | In-use
+</gallery>
+|type=Mobility
+|obtain=Level 70
+|effect=Float forwards for a short duration.
+|cost= 25%
+|description=Propel yourself with spirit energy!
+|cooldown=5s}}
+
+==Overview==
+'''Spirit Dash''' is a [[Skills|skill]] obtained by reaching Level 70.
+
+Quickly float foreword and change direction anytime 
+==Trivia==
+*From release of Version 179, Spirit Dash was added, released on '''March 12th, 2023'''.
+*While functionally similar to [[Piercing Dash]], this skill travels farther for cheaper, and you are able to change direction throughout the duration of the skill.
+**Unlike '''Piercing Dash''', which is '''Rapier''' exclusive skill, '''Spirit Dash''' is Universal, though it doesn't deal damage.
+
+[[Category:Skills]]
+[[Category:Level 70]]

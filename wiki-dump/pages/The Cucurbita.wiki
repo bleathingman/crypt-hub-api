@@ -1,0 +1,33 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = The Cucurbita.png
+|found = *[[Spooky Hollow (SB2 Event)|Spooky Hollow]]
+*[[Sleepy Hollow]]
+|respawn time = 45s
+|hp = 250 Hits
+|exp = 200
+|drops = [[Autumn Fright]] [[File:Autumn Fright.png|20x20px]]
+|vel = 101 - 301
+|type=Event Mini-boss
+|dmg=7% HP|description=The high lord of all pumpkins. Cower if you dare, fleshlings!}}
+
+== Overview ==
+'''{{PAGENAME}}''' was a mini-boss found in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. They had 250 hits of HP and spawned every 45 seconds.
+
+When defeated, the player would obtain 200 [[experience]] and 101 - 301 Vel. They had a 0.25% chance to drop [[Autumn Fright]].
+
+== Trivia ==
+
+* ''"Cucurbita"'' is Latin name for ''"Gourd",'' and Pumpkin is a type of Gourd.
+*This mob replaced the [[Pumpkin Reaper|Pumpkin Reapers]] a month into the [[Spooky Hollow (SB2 Event)|Spooky Hollow]] event.
+*Very rarely, a player could respawn inside this mob if it was in the right position and the nearby [[Respawn Anchor]] was obstructed.
+**The game was usually able to correct for this by spawning the player either higher up or farther away from the '''Respawn Anchor'''.
+
+[[Category:Event]]
+[[Category:Spooky Hollow]]
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:Sleepy Hollow]]
+[[Category:Event Mini-Boss]]
+[[Category:Mini-Boss]]

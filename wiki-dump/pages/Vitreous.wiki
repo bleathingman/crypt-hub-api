@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|type = Rapier
+|obtain = [[Firefly]]
+|level = 59
+|image = 
+<gallery>
+Vitreous.png | Icon
+Vitreous-IG.png | In-game
+</gallery>
+|rarity = Uncommon
+|crit = 11%
+|dmg = Clean: 584
+Max: 817
+|description = A dark-blue rapier, molded by natural processes occurring within the core of a mushroom.
+}}
+
+==Overview==
+'''Vitreous''' is an <span style="color:#2BAA44">Uncommon</span> level 59 rapier, dropped by [[Firefly|Fireflies]] in [[Entoloma Gloomlands]]. It has an 11% critical chance and does 584 damage. When [[Upgrading|upgraded]] to +10, it does 817 damage.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+* The word ''vitreous'' means "to contain glass."
+* This sword has a near-identical color scheme to [[Azurite Longsword]].
+[[Category:Rapier]]
+[[Category:Level 59]]
+[[Category:Weapons]]
+[[Category:F7]]
+[[Category:Drop Item]]
+[[Category:Entoloma Gloomlands]]
+[[Category:Uncommon]]

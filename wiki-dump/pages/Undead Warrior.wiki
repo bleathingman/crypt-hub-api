@@ -1,0 +1,32 @@
+{{Mob infobox
+|image = Undeadw.png
+|found = *[[Va' Rok]] 
+*[[Mount Braith]]
+*[[Twilight Cathedral]]
+*[[Burning Abyss]]
+|hp = 77,000
+|dmg = 1,150
+|respawn time = 30s
+|exp = 255
+|drops = *[[Chaos Blade]] [[File:Chaos Blade.png|20x20px]]
+*[[Reikoro]] [[File:Reikoro.png|20x20px]]
+*[[Holy Knight Armor]] [[File:Holy Knight Armor.png|20x20px]]
+|vel = 100 - 201
+|type=Mob|description=The skeletal remains of a slain warrior, brought back to life through unknown means. It still wears some armor to protect certain parts of its body, as well as 2 swords, which it used to battle back in its mortal days.}}
+
+==Overview==
+The '''Undead Warrior''' is a mob that can be seen in [[Burning Abyss]] and [[Twilight Cathedral]]. This mob has a 1% chance to drop [[Reikoro]], [[Chaos Blade]], or [[Holy Knight Armor]].
+==Trivia== 
+*This was the first non-boss enemy to drop three different rare items.
+* The '''Undead Warrior''' is a lesser variant of the [[Undead Berserker]].
+*It is best not to leave an unattended one you have dealt damage to as they have been seen to regenerate very quickly.
+*This is the first [[:Category:Skeleton|Skeleton]] type mob.
+*This mob appears to wield a pair of Roman Gladius type swords.
+**"Gladius" is the Latin word for sword.
+[[Category:F9]]
+[[Category:Mobs]]
+[[Category:Va' Rok]]
+[[Category:Dungeon]]
+[[Category:Twilight Cathedral]]
+[[Category:Burning Abyss]]
+[[Category:Skeleton]]

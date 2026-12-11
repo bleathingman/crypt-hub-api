@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Chaos Blade.png | Icon
+ChaosEdgeInGame.png | In-game
+</gallery>
+|type = Longsword
+|obtain = [[Undead Warrior]]
+|level = 80
+|rarity = Rare
+|crit = 12%
+|dmg = Clean: 938
+Max: 1,500
+|description=While this weapon was forged, shards of Chaos Platemail fell into the mixing vat of metal, giving this weapon its power.}}
+== Overview ==
+'''Chaos Blade '''is a <span style="color:#117CAE">Rare</span> level 80 longsword, dropped by [[Undead Warrior|Undead Warriors]] in [[Va' Rok]]. It has a 12% critical chance and deals 938 damage. When [[Upgrading|upgraded]] to +15, it does 1,500 damage.
+
+The drop chance for this item is 1%.
+
+== Trivia ==
+*'''Chaos Blade''' has an identical cross-guard to that of [[Scarlet Katana]].
+
+*<nowiki/>This sword may be a reference to the God of War Blades of Chaos or ''Dark Souls''<nowiki/>' Chaos<nowiki/> Blade. 
+
+* This sword shares its prefix with [[Chaos Platemail]], potentially providing some link lore-wise.
+*The shape of this sword is unique, having small, jagged spikes on the '''entirety''' its two blades.
+*This weapon has its level swapped with [[Divine Inferno]], while retaining its damage.
+*'''Chaos Blade''' is very similar to [[Oculus]] in design.
+** While not having as strong of a resemblance, similarities are present in [[Ashrune Blade]], [[Ravenmourne]], and [[Andalusite Blade]] as well.
+
+[[Category:Drop Item]]
+[[Category:F9]]
+[[Category:Level 80]]
+[[Category:Longsword]]
+[[Category:Rare]]
+[[Category:Weapons]]
+[[Category:Va' Rok]]
+[[Category:1HSword]]
+[[Category:Items]]

@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Frostbound Doomblade.png | Icon
+Frostbound Doomblade in game.png | In-game
+</gallery>
+|type = Limited Greatsword
+|obtain = [[Rat]]
+|level = 100
+|rarity = Legendary
+|crit = 18%
+|dmg = 2,700
+|description =
+|cost=None
+|abilities=*+15% Health Regeneration
+*+15% Stamina Regeneration
+}}
+
+== Overview ==
+'''Frostbound Doomblade''' is a <span style="color:#970DAA">Legendary</span> level 100 Greatsword dropped by [[Rat]] in [[Frosty Fields]] during the 2024 Winter Event. It has an 18% critical chance and deals 2,700 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +15% stamina and health regeneration buff.
+
+The drop rate for this item was 0.4%.
+
+{{OriginalExternalCredits|creator=[https://sfw.furaffinity.net/user/yuhanoone/#tip Yuhanoone]|source=[https://sfw.furaffinity.net/view/56052232/ Original Design]|desc=The designer of this weapon was [https://sfw.furaffinity.net/user/yuhanoone/#tip Yuhanoone].|img=[[File:Original design 40.png|200x140px|right]]}}
+
+
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 250]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Mini-Boss Drop]]
+[[Category:Event Mini-Boss Drop]]

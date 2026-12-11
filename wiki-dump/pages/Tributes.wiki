@@ -1,0 +1,1956 @@
+{| class="article-table" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: left; color: #202020; font-size: 14px;"
+|colspan="2" style="background-color: #202020" |<center><span style="color:#ffffff"><b>Contents (Click)</b></span></center>
+|- span style="background: linear-gradient(to bottom, #FF0000, #FF6800); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"
+|[[#1|1. Main Floors]]
+|
+*[[#1.35|1.1. Virhst Woodlands]]
+*[[#1.1|1.1.2. Arcadia]]
+*[[#1.2|1.2. Avalanche Expanse]]
+*[[#1.25|1.3. Hidden Wilds]]
+*[[#1.55|1.4. Desolate Dunes]]
+*[[#1.3|1.5. Helmfirth/Undershroud]]
+*[[#1.4|1.6. Entoloma Gloomlands]]
+*[[#1.5|1.7. Blooming Plateau]]
+*[[#1.6|1.8. Va' Rok]]
+*[[#1.7|1.9. Transylvania]]
+*[[#1.8|1.10. Hypersiddia]]
+*[[#1.9|1.11. Sector-235]]
+*[[#1.45|1.11.2. Atheon's Realm]]
+|- span style="background: linear-gradient(to bottom, #FF0000, #FF6800); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"
+|[[#2|2. Mini Floors]]
+|
+*[[#2.1|2.1. Eternal Garden]]
+*[[#2.2|2.2. Glutton's Lair]]
+*[[#2.3|2.3. Atlantis]]
+|- span style="background: linear-gradient(to bottom, #FF0000, #FF6800); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"
+|[[#3|3. Events]]
+|
+*[[#3.1|3.1. Frosty Fields]]
+*[[#3.2|3.2. Spooky Hollow]]
+*[[#3.3|3.3. Crystal Forge]]
+*[[#3.4|3.4. Special Events]]
+*[[#3.5|3.5. Egg Realm]]
+*[[#3.6|3.6. Swordburst 2 x Fabled Legacy Collaboration]]
+*[[#3.7|3.7. Permafrost Purgatory]]
+|- span style="background: linear-gradient(to bottom, #FF0000, #FF6800); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"
+|[[#4|4. Others]]
+|
+*[[#4.1|4.1. Open Gifts]]
+*[[#4.2|4.2. Miscellaneous]]
+*[[#4.3|4.3. Burst Store]]
+*[[#1.65|4.4. The Between]]
+*[[#1.75|4.4.2. Leaderboars]]
+|}
+
+==Overview==
+
+<span style="color:#ab8c42">'''Tribute'''</span> is a rarity in the game Swordburst 2, which all had a very low drop rate and are dropped by all mobs (Excluding boss) and chests. Tributes are usually based on [[Contributors Weapons]]. Currently, tributes not only commemorate the contributors of the game but can also honor series, games, etc. (Although this is not always the case). Additionally, obtaining some tributes depends on defeating bosses or purchasing them from exclusive stores (mostly, these tributes are time-limited).
+
+This page has recorded '''185''' tributes, of which:
+
+{| class="article-table" border="1" style="background-color:#FFF68C; color:black"
+|'''90''' can be obtained [[File:Galaxia.png|25px]]
+|'''14''' are only available through special events [[File:Broken Wish (Weapon) Icon Temporary.png|25px]]
+|'''81''' cannot be obtained [[File:Guardian's Divine Harbinger.png|25px]]
+|}
+
+<br><h2 span id="1" style="padding:2.5px; text-align:center; -moz-border-radius:8px; background-color: rgba(100, 42, 42, 0.8); "><center>'''Main Floors'''</center></h2>
+
+The floors that have these weapons are:
+
+==<span id="1.35">[[Virhst Woodlands]]<span>==
+'''Virhst Woodlands''' is the 1st floor in Swordburst 2.
+
+===Virhst Woodlands===
+{| class="article-table" border="1" style="background-color:#3C83A2; color:black; width: 100%"
+|These items are/were given as a drop
+|}
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+! style="text-align:center;" |Obtained
+|-
+|[[File:Tasteful Vengeance.png|25px]] [[Tasteful Vengeance]]
+|1
+|1%
+|1
+|CHICKEN (Greatsword)
+|[[The Evil Chicken]]
+|-
+|[[File:Banananana.png|25px]] [[Banananana]]
+|320
+|40%
+|Varies
+|Longsword
+|[[Gorilla Berserker]]
+|-
+|[[File:Blade Of The Canopy.png|25px]] [[Blade Of The Canopy]]
+|80
+|35%
+|Varies
+|Katana
+|[[Gorilla Berserker]]
+|}
+
+==<span id="1.1">[[Arcadia]]<span>==
+'''Arcadia''' is the 1st floor in Swordburst 2.
+
+===Weapons===
+{| class="article-table" border="1" style="background-color:#3C83A2; color:black; width: 100%"
+|'''100%''' from '''Dummies'''.
+|'''7.5%''' from [[Mega Present]].
+|'''0.01%, 0.065% & 0.006%''' from [[Broken Bearus]] '''mini-boss'''. [[File:MinibossIcon.png|20px]]
+|}
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+! style="text-align:center;" |Obtained
+|-
+|[[File:Rainbow_Rusty_Rapier.png|25px]] [[Rainbow Rusty Rapier]]
+|10
+|33%
+|42 
+|Dedication... (Rapier)
+|[[Dummy#Iris Dominus Dummy|Iris Dominus Dummy]]
+|-
+|[[File:Spoon Powa.png|25px]] [[Spoon Powa]]
+|69
+|36%
+|123
+|Limited Greatsword
+|[[Dummy#Gordon Ramsay|Gordon Ramsay]]
+|-
+|[[File:Proclamation.png|25px]] [[Proclamation]]
+|25
+|25%
+|2,025
+|Limited Spear
+|[[Mega Present]] 2025
+|-
+|[[File:Liberation.png|25px]] [[Liberation]]
+|26
+|26%
+|2,026
+|Limited Katana
+|[[Mega Present]] 2026
+|-
+|[[File:Cupid's Heartbreak.png|25px]] [[Cupid's Heartbreak]]
+|275
+|35%
+|Varies
+|Limited Scythe
+|[[Broken Bearus]]
+|-
+|[[File:Heartpierced Rose.png|25px]] [[Heartpierced Rose]]
+|300
+|40%
+|Varies
+|Limited Rapier
+|[[Broken Bearus]]
+|}
+
+===Companion===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Obtained
+|-
+|[[File:Heartstruck Bear.png|25px]] [[Heartstruck Bear]]
+|0
+|[[Broken Bearus]]
+|}
+
+==<span id="1.2">[[Avalanche Expanse]]</span>==
+'''Avalanche Expanse''' is the 3rd floor in Swordburst 2.
+
+{| class="article-table" border="1" style="background-color:#3C83A2; color:black"
+|'''0.004%''' from '''normal mobs'''.
+|'''0.004%''' from '''Wood''' and '''Iron''' Chests. [[File:Wooden Chest.png|20px]] [[File:Silver Chest.png|20px]]
+|'''0.01%''' from [[Qerach the Forgotten Golem]] '''mini-boss'''. [[File:MinibossIcon.png|20px]]
+|}
+<small>(The [[Alpha Icewhal]] mini-boss does count as a normal mob).</small>
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" | Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+|-
+|[[File:Frozen Euphoria.png|25px]] [[Frozen Euphoria]]
+|50
+|20% 
+|1,000
+|Scythe
+|}
+
+==<span id="1.25">[[Hidden Wilds]]</span>==
+'''Hidden Wilds''' is the 4th floor in Swordburst 2.
+
+{| class="article-table" border="1" style="background-color:#3C83A2; color:black; width: 100%"
+|'''0.0067%''' from '''Wood''' Chest. [[File:Wooden Chest.png|20px]]
+|}
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" | Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+|-
+|[[File:"No Icon".png|25px]] [[The Log]]
+|60
+|20%
+|Varies
+|Greatsword
+|}
+
+==<span id="1.55">[[Desolate Dunes]]</span>==
+'''Desolate Dunes''' is the 5th floor in Swordburst 2.
+
+{| class="article-table" border="1" style="background-color:#3C83A2; color:black"
+|'''0.004%''' from '''normal mobs'''.
+|'''0.01%''' from [[Sand Scorpion]] '''mini-boss'''. [[File:MinibossIcon.png|20px]]
+|}
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+|-
+|[[File:Gilded Slash.png|25px]] [[Gilded Slash]]
+|65
+|20%
+|1,500
+|Scythe
+|}
+
+==<span id="1.3">[[Helmfirth]]/[[Undershroud]]</span>==
+'''Helmfirth''' is the 6th floor in Swordburst 2.
+
+===Weapons===
+{| class="article-table" border="1" style="background-color:#3C83A2; color:black; width: 100%"
+|'''Purchased''' from the '''exclusive store''' for [[Vel]].
+|}
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" | Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+|-
+|[[File:Reibiku.png|25px]] [[Reibiku]]
+|300
+|15%
+|12,000
+|Limited Greatsword
+|-
+|[[File:Nightfall Havester.png|25px]] [[Nightfall Harvester]]
+|250
+|25%
+|7,200
+|Limited Merchant
+|-
+|[[File:Yokai Rephaser.png|25px]] [[Yokai Rephaser]]
+|400
+|35%
+|25,000
+|Limited Merchant
+|-
+|[[File:Guardian's Divine Harbinger.png|25px]] [[Guardian's Divine Harbinger]]
+|420
+|30%
+|35,000
+|Limited Merchant
+|-
+|[[File:Night's Nexus.png|25px]] [[Night's Nexus]]
+|400
+|37%
+|27,000
+|Limited Merchant
+|-
+|[[File:Devil's Ember.png|25px]] [[Devil's Ember]]
+|400
+|20%
+|25,000
+|Limited Merchant
+|-
+|[[File:Silent Finale.png|25px]] [[Silent Finale]]
+|200
+|40%
+|4,425
+|Limited Merchant
+|-
+|[[File:Dimensional Core.png|25px]] [[Dimensional Core]]
+|400
+|35%
+|30,000
+|Limited Merchant
+|-
+|[[File:Molten Maelstrom.png|25px]] [[Molten Maelstrom]]
+|270
+|40%
+|9,460
+|Limited Merchant
+|-
+|[[File:Hailstorm.png|25px]] [[Hailstorm]]
+|340
+|30%
+|21,000
+|Limited Merchant
+|-
+|[[File:Interstellar Snowflake Katana.png|25px]] [[Interstellar Snowflake Katana]]
+|405
+|40%
+|32,000
+|Limited Merchant
+|-
+|[[File:Astral Crescent.png|25px]] [[Astral Crescent]]
+|400
+|40%
+|30,000
+|Limited Merchant
+|-
+|[[File:Yami no Õzora.png|25px]] [[Yami no Õzora]]
+|350
+|40%
+|23,500
+|Limited Merchant
+|-
+|[[File:Amethyst Demon Blade.png|25px]] [[Amethyst Demon Blade]]
+|420
+|40%
+|35,000
+|Limited Merchant
+|-
+|[[File:Netherbloom.png|25px]] [[Netherbloom]]
+|440
+|35%
+|38,000
+|Limited Merchant
+|-
+|[[File:Crecent Silver.png|25px]] [[Crecent Silver]]
+|405
+|40%
+|32,000
+|Limited Merchant
+|-
+|[[File:The Destroyer.png|25x25px]] [[The Destroyer]]
+|440
+|38%
+|37,000
+|Limited Merchant
+|-
+|[[File:Petaled Spiral.png|25x25px]] [[Petaled Spiral]]
+|420
+|30%
+|35,000
+|Limited Merchant
+|-
+|[[File:Silent Grace.png|25x25px]] [[Silent Grace]]
+|405
+|25%
+|32,000
+|Limited Merchant
+|-
+|[[File:Heart of Catastrophe.png|25x25px]] [[Heart of Catastrophe]]
+|435
+|31%
+|36,500
+|Limited Merchant
+|-
+|[[File:Twilight's Dawn.png|25x25px]] [[Twilight's Dawn]]
+|410
+|27%
+|33,250
+|Limited Merchant
+|-
+|[[File:Dream Nail.png|25x25px]] [[Dream Nail]]
+|405
+|35%
+|31,500
+|Limited Merchant
+|-
+|[[File:Seraphim's Light.png|25x25px]] [[Seraphim's Light]]
+|435
+|40%
+|34,000
+|Limited Merchant
+|-
+|[[File:Tundra Point.png|25x25px]] [[Tundra Point]]
+|440
+|52%
+|39,000
+|Limited Merchant
+|-
+|[[File:Crystalized Parasol.png|25x25px]] [[Crystalized Parasol]]
+|415
+|40%
+|33,918
+|Limited Merchant
+|-
+|[[File:Permaspire.png|25x25px]] [[Permaspire]]
+|450
+|50%
+|43,250
+|Limited Merchant
+|-
+|[[File:Ruler's Demise.png|25x25px]] [[Ruler's Demise]]
+|450
+|55%
+|43,250
+|Limited Merchant
+|-
+|[[File:Divine Judgement.png|25x25px]] [[Divine Judgement]]
+|440
+|51%
+|40,000
+|Limited Merchant
+|-
+|[[File:Godslayer's Fury.png|25x25px]] [[Godslayer's Fury]]
+|445
+|45%
+|41,250
+|Limited Merchant
+|-
+|[[File:Endless Night.png|25x25px]] [[Endless Night]]
+|450
+|48%
+|39,800
+|Limited Merchant
+|-
+|[[File:Abyssal Rebellion.png|25x25px]] [[Abyssal Rebellion]]
+|440
+|38%
+|32,450
+|Limited Merchant
+|}
+
+===Accessory===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Stats
+! style="text-align:center;" |Type
+|-
+|[[File:Butterfly Shield.png|25px]] [[Butterfly Shield]]
+|300
+|37,000 Defense, +25% Health, +25% Stamina
+|Shield
+|-
+|[[File:Ascendant Insignia.png|25px]] [[Ascendant Insignia]]
+|425
+|160,000 Defense, +45% Health, +45% Stamina
+|Insignia
+|-
+|[[File:Ecliptic Void Shield.png|25px]] [[Ecliptic Void Shield]]
+|375
+|127,500 Defense, +18% Health, +60% Stamina
+|Shield
+|}
+
+{| class="article-table" border="1" style="background-color:#3C83A2; color:black; width: 100%"
+|'''0.002%, 0.003% or 0.065%''' from [[Rekindled Unborn]] '''global-boss'''. [[File:BossIcon.png|20px]]
+|}
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" | Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+|-
+|[[File:Demon's Fang.png|25px]] [[Demon's Fang]]
+|450
+|35%
+|90,000
+|Limited Scythe
+|-
+|[[File:Yato's Calamity F6.png|25px]] [[Yato's Calamity (Helmfirth)|Yato's Calamity]]
+|450
+|35%
+|90,000
+|Limited Greatsword
+|-
+|[[File:Enchanted Falls.png|25px]] [[Enchanted Falls]]
+|450
+|35%
+|90,000
+|Limited Scythe
+|-
+|[[File:Shirokuro.png|25px]] [[Shirokuro]]
+|300
+|30%
+|14,500
+|Limited Katana
+|-
+|[[File:Dragons Soul.png|25px]] [[Dragons Soul]]
+|420
+|35%
+|70,000
+|Limited Hammer
+|-
+|[[File:Rei Rei.png|25px]] [[Rei Rei]]
+|450
+|40%
+|85,000
+|Limited Longsword
+|-
+|[[File:Dragons Sight.png|25px]] [[Dragons Sight]]
+|450
+|45%
+|41,500
+|Katana
+|}
+
+===Armor===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Defense
+! style="text-align:center;" |Type
+|-
+|[[File:Obsidian Titan.png|25px]] [[Obsidian Titan]]
+|425
+|669,645
+|Rekindled Exclusive (Armor)
+|}
+
+==<span id="1.4">[[Entoloma Gloomlands]]</span>==
+'''Entoloma Gloomlands''' is the 7th floor in Swordburst 2.
+
+{| class="article-table" border="1" style="background-color:#3C83A2; color:black"
+|'''0.003%''' from '''normal mobs'''.
+|'''0.003%''' from '''Iron''' and '''Gold''' Chests. [[File:Silver Chest.png|20px]] [[File:Golden Chest.png|20px]]
+|'''0.007%''' from [[Frogazoid]] '''mini-boss'''. [[File:MinibossIcon.png|20px]]
+|}
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" | Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+|-
+|[[File:Ashfall.png|25px]] [[Ashfall]]
+|125
+|36%
+|2,500
+|Scythe
+|}
+
+
+==<span id="1.5">[[Blooming Plateau]]</span>==
+'''Blooming Plateau''' is the 8th floor in Swordburst 2.
+
+===Weapons===
+{| class="article-table" border="1" style="background-color:#3C83A2; color:black"
+|'''0.003%''' from '''normal mobs'''.
+|'''0.006%''' from '''Iron''' Chests. [[File:Silver Chest.png|20px]]
+|'''0.008%''' from '''Gold''' Chests.[[File:Golden Chest.png|20px]]
+|'''0.006%''' from [[Wingless Hippogriff]] and [[Hippogriff]] '''"mini-bosses"'''. [[File:MinibossIcon.png|20px]]
+|}
+<small>A error where [[Wingless Hippogriff]] is considered a mini boss.</small>
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+|-
+|[[File:Azure Star.png|25px]] [[Azure Starlight]]
+|175
+|45% 
+|3,500
+|Katana
+|-
+|[[File:Blitzvollmond Icon.png|25px]]  [[Blitzvollmond]]
+|175
+|63%
+|3,500
+|Spear
+|}
+
+{| class="article-table" border="1" style="background-color:#3C83A2; color:black; width: 100%"
+|'''0.01%''' from '''Gold Chest''' [[File:Golden Chest.png|20px]] and [[Hippogriff]] '''mini-boss'''. [[File:MinibossIcon.png|20px]]
+|}
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level 
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+|-
+|[[File:Moonless Sky.png|25px]] [[Moonless Sky]]
+|75
+|30%
+|10,500
+|BL (Katana)
+|-
+|[[File:Rhitta.png|25px]] [[Life's Privilege]]
+|75
+|11%
+|2,500
+|Battle Axe (Greatsword)
+|-
+|[[File:Ryu.png|25px]] [[Ryu]]
+|75
+|40%
+|2,500
+|(SDS) (Longsword)
+|}
+
+===Accessory===
+{| class="article-table" border="1" style="background-color:#3C83A2; color:black; width: 100%"
+|'''0.04%''' from [[Formaug the Jungle Giant]] [[File:BossIcon.png|20px]]
+|}
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Stats
+! style="text-align:center;" |Type
+|-
+|[[File:Guardian Angel.png|25px]] [[Guardian Angel]]
+|80
+|6,000 Defense, +30% Health, +15% Stamina
+|Accessory
+|}
+
+==<span id="1.6">[[Va' Rok]]</span>==
+'''Va' Rok''' is the 9th floor in Swordburst 2.
+
+{| class="article-table" border="1" style="background-color:#3C83A2; color:black"
+|'''0.0025%''' from '''normal mobs'''.
+|'''0.006%''' from '''Iron''' Chests. [[File:Silver Chest.png|20px]]
+|'''0.008%''' from '''Gold''' Chests.[[File:Golden Chest.png|20px]]
+|'''0.005%''' from [[Polyserpant]] and [[Gargoyle Reaper]] '''mini-bosses'''. [[File:MinibossIcon.png|20px]]
+|}
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level 
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+|-
+|[[File:SaishuenI.png|25px]] [[Saishuen]]
+|200 
+|45%
+|4,375
+|Katana
+|-
+|[[File:Sentient Nexus.png|25px]] [[Sentient Nexus]]
+|200
+|54%
+|4,375
+|Greatsword
+|}
+
+
+==<span id="1.7">[[Transylvania]]</span>==
+'''Transylvania''' is the 10th floor in Swordburst 2.
+
+{| class="article-table" border="1" style="background-color:#3C83A2; color:black"
+|'''0.0025%''' from '''normal mobs'''.
+|'''0.006%''' from '''Iron''' Chests. [[File:Silver Chest.png|20px]]
+|'''0.008%''' from '''Gold''' Chests.[[File:Golden Chest.png|20px]]
+|'''0.004%''' from [[Baal, The Tormentor]] '''mini-boss'''. [[File:MinibossIcon.png|20px]]
+|}
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+|-
+|[[File:Plasmafang.png|25px]] [[Plasma Fang]]
+| 225
+|54%
+|5,250 
+|Scythe
+|-
+|[[File:Demon'sDarkness.png|25px]] [[Demon's Darkness]]
+| 225
+|54%
+|5,250
+|Hammer (Greatsword) 
+|-
+|[[File:Darkflame.png|25px]] [[DarkFlame]]
+|225
+|36%
+|5,250
+|Longsword 
+|}
+
+
+==<span id="1.8">[[Hypersiddia]]</span>==
+'''Hypersiddia''' is the 11th floor in Swordburst 2.
+
+{| class="article-table" border="1" style="background-color:#3C83A2; color:black"
+|'''0.0025%''' from '''normal mobs'''.
+|'''0.003%''' from [[Wa, the Curious]] '''secret mob'''.
+|'''0.006%''' from '''Diamond''' Chests. [[File:Diamondchest.png|20px]]
+|'''0.008%''' from '''Neon''' Chest.[[File:Neon Chest.png|20px]]
+|'''0.004%''' from '''mini-bosses'''. [[File:MinibossIcon.png|20px]]
+|}
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute 
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+|-
+|[[File:Gold Sacred Piercer.png|25px]] [[Golden Sacred Piercer]]
+|250
+|33%
+|6,125
+|Rapier
+|-
+|[[File:Pink Sacred Piercer.png|25px]] [[Pink Sacred Piercer]]
+|250
+|33%
+|6,125
+|Rapier
+|-
+|[[File:Purple Sacred Piercer.png|25px]] [[Purple Sacred Piercer]]
+|250
+|33% 
+|6,125
+|Rapier
+|-
+|[[File:Galaxia.png|25px]] [[Galaxia]]
+|250
+|36%
+|6,125
+|Longsword
+|}
+
+{| class="article-table" border="1" style="background-color:#3C83A2; color:black"
+|'''0.006%''' from [[Saurus, the All-Seeing]]. [[File:BossIcon.png|20px]]
+|}
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute 
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+|-
+|[[File:Angelic Rebellion.png|25px]] [[Angelic Rebellion]]
+|280
+|36%
+|10,800
+|Longsword
+|}
+
+==<span id="1.9">[[Sector-235]]</span>==
+'''Sector-235''' is the 12th floor in Swordburst 2.
+
+{| class="article-table" border="1" style="background-color:#3C83A2; color:black"
+|'''0.002%''' from '''normal mobs'''.
+|'''0.006%''' from '''Ancient''' Chests. [[File:AncientC.png|20px]]
+|'''0.008%''' from '''Ancient Wood''' Chest.[[File:AncientWoodenChest.png|20px]]
+|'''0.003%''' from '''mini-bosses'''. [[File:MinibossIcon.png|20px]]
+|'''0.006%''' from [[Suspended Unborn]] and [[Atheon]] '''bosses'''. [[File:BossIcon.png|20px]]
+|}
+
+===Armor===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Defense
+! style="text-align:center;" |Type
+|-
+|[[File:Black_Crafter's_Outfit.png|25px]] [[Black Crafter's Outfit]]
+|275
+|167,597 
+|Attire (Armor)
+|}
+
+===Weapons===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+|-
+|[[File:Derezzed_Dark_Disk.png|25px]] [[Derezzed Dark Disc]]
+|290
+|75%
+|11,375
+|Disc (Longsword)
+|-
+|[[File:Destined_Dark_Disc.png|25px]] [[Destined Dark Disc]]
+|290
+|75%
+|11,375
+|Disc (Longsword)
+|-
+|[[File:Daunted_Dark_Disc.png|25px]] [[Daunted Dark Disc]]
+|290
+|75%
+|11,375
+|Disc (Longsword)
+|-
+|[[File:Divulged_Dark_Disc.png|25px]] [[Divulged Dark Disc|Divulged Dark Disc]]
+|290
+|75%
+|11,375
+|Disc (Longsword)
+|-
+|[[File:Punisher.png|25px]] [[Punisher]]
+|300
+|50%
+|12,500
+|Spear
+|-
+|[[File:Demons Light.png|25px]] [[Demon's Light]]
+|280
+|40%
+|10,750
+|Hammer (Greatsword)
+|}
+
+{| class="article-table" border="1" style="background-color:#3C83A2; color:black"
+|'''0.006%''' from '''mini-bosses'''. [[File:MinibossIcon.png|20px]]
+|}
+<small>These Tributes are only obtainable from the '''minibosses'''</small>
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Stats
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+|-
+|[[File:Infernal Sovereign.png|25px]] [[Infernal Sovereign]]
+|300
+|60%
+|12,000
+|Spear
+|-
+|[[File:Nuclear Sovereign.png|25px]] [[Nuclear Sovereign]]
+|300
+|60%
+|12,000
+|Spear
+|-
+|[[File:Radioactive Sovereign.png|25px]] [[Radioactive Sovereign]]
+|300
+|75%
+|12,000
+|Spear
+|-
+|[[File:Experimental Sovereign.png|25px]] [[Experimental Sovereign]]
+|300
+|100%
+|12,000
+|Spear
+|}
+
+{| class="article-table" border="1" style="background-color:#3C83A2; color:black; width: 100%"
+|'''0.001%''' from '''Ancient Wood''' Chest.<small> [[File:AncientWoodenChest.png|20px]]</small>'''
+|}
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+|-
+|[[File:Stick.png|25px]] [[Stick]]
+|50
+|30%
+|Random
+|Longsword
+|}
+
+==<span id="1.45">[[Atheon's Realm]]</span>==
+'''Atheon's Realm''' is the 12th floor in Swordburst 2.
+
+{| class="article-table" border="1" style="background-color:#3C83A2; color:black"
+|Only obtained by killing a [[Corrupted Atheon]] (Except for '''Mini Atheon''').
+|}
+
+===Armor===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Defense
+! style="text-align:center;" |Type
+|-
+|[[File:Vestments Corrupted Armor.png|25px]] [[Vestments Corrupted Armor]]
+|400
+|527,500
+|Armor
+|}
+
+===Weapons===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+|-
+|[[File:Death Sealer.png|25px]] [[Death Sealer]]
+|350
+|38%
+|24,725
+|Scythe
+|-
+|[[File:Hollow Curse.png|25px]] [[Hollow Curse]]
+|415
+|40%
+|34,000
+|Greatsword
+|-
+|[[File:Nova Radiance.png|25px]] [[Nova Radiance]]
+|400
+|40%
+|30,125
+|Greatsword
+|-
+|[[File:Everblade.png|25px]] [[Everblade]]
+|375
+|48%
+|29,450
+|Greatsword
+|-
+|[[File:Wrathful Tranquility.png|25px]] [[Wrathful Tranquility]]
+|425
+|40%
+|36,400
+|Spear
+|}
+
+===Accessory===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Stats
+! style="text-align:center;" |Type
+|-
+|[[File:Corrupted Wings.png|25px]] [[Corrupted Wings]]
+|400
+|172,000 Defense, +50% Health, +35% Stamina
+|Accessory
+|}
+
+===Companion===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Stats
+|-
+|[[File:Mini Atheon.png|25px]] [[Mini Atheon]]
+|0
+|25% Jump Boost, 20% Speed Boost, Passive Damage
+|}
+
+<br><h2 span id="2" style="padding:2.5px; text-align:center; -moz-border-radius:8px; background-color: rgba(100, 42, 42, 0.8); "><center>'''Mini Floors'''</center></h2>
+
+==<span id="2.1">[[Eternal Garden]]</span>==
+'''Eternal Garden''' is the 12.25 mini-floor in Swordburst 2.
+
+{| class="article-table" border="1" style="background-color:#3C83A2; color:black"
+|'''0.0034%''' from '''[[Eternal Blossom Knight]]<small> (normal mob)</small>'''.
+|'''0.003%''' from '''[[Ancient Blossom Knight]]<small> (normal mob)</small>'''.
+|'''0.0067%''' from '''[[Tworz, The Ancient Tree]]<small> mini-boss</small>'''. [[File:MinibossIcon.png|20px]]
+|}
+===Accessory===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Stats
+! style="text-align:center;" |Type
+|-
+|[[File:Chaos Bringer.png|25px]] [[Chaos Bringer]]
+|400
+|200,000 Defense, +25% Health, +25% Stamina
+|Shield
+|}
+
+===Armor===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Defense
+! style="text-align:center;" |Type
+|-
+|[[File:Abyss Sentinel.png|25px]] [[Abyss Sentinel]]
+|415
+|589,286
+|Exclusive Blossom (Armor)
+|}
+
+===Weapon===
+{| class="article-table" border="1" style="background-color:#3C83A2; color:black; width: 100%"
+|'''0.004%''' from  [[Azeis, Spirit of the Blossom]].<small>boss</small>'''. [[File:BossIcon.png|20px]]
+|}
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+|-
+|[[File:Spirit Blossom.png|25px]] [[Spirit Blossom]]
+|410
+|30%
+|35,000
+|Blossom (Longsword)
+|}
+
+==<span id="2.2">[[Glutton's Lair]]</span>==
+'''Glutton's Lair''' is the 12.50 mini-floor in Swordburst 2.
+
+{| class="article-table" border="1" style="background-color:#3C83A2; color:black; width: 100%"
+|'''0.004%''' from '''[[Ramseis, Chef of Souls]]<small> boss</small>''' [[File:BossIcon.png|20px]]. It is guaranteed to drop after 7,500 kills.
+|}
+===Armor===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Defense
+! style="text-align:center;" |Type
+|-
+|[[File:Desenorator.png|25px]] [[Desenorator]]
+|410
+|535,715 
+|Exclusive Armor
+|}
+
+==<span id="2.3">[[Atlantis]]</span>==
+
+===Weapons===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+! style="text-align:center;" |Obtained
+|-
+|[[File:Curse Atlantis.png|25px]] [[Curse Atlantis]]
+|445
+|35%
+|38,000
+|Curse of Atlantis (Greatsword)
+|[[Tributes|Multiple Drop]]
+|-
+|[[File:Oceans Melody.png|25px]] [[Oceans Melody]]
+|450
+|40%
+|40,000
+|Greatsword
+|[[Kraken|Kraken]]
+|-
+|[[File:Sea Splitter.png|25px]] [[Sea Splitter]]
+|450
+|45%
+|55,000
+|Heart of Atlantis (Spear)
+|[[Aeganatos, The Sunken Sovereign]]
+|-
+|[[File:Fallen Water.png|25px]] [[Fallen Water]]
+|450
+|45%
+|40,000
+|Sin of Atlantis (Katana)
+|[[Aeganatos, The Sunken Sovereign]]
+|-
+|[[File:Kings Current.png|25px]] [[Kings Current]]
+|450
+|45%
+|44,000
+|Pride of Atlantis (Longsword)
+|[[Leviathan]]
+|}
+===Armor===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Defense
+! style="text-align:center;" |Type
+! style="text-align:center;" |Obtained
+|-
+|[[File:Bloodsail Marauder.png|25px]] [[Bloodsail Marauder]]
+|450
+|715,000
+|Exclusive Armor
+|[[Aeganatos, The Sunken Sovereign]]
+|}
+
+<br><h2 span id="3" style="padding:2.5px; text-align:center; -moz-border-radius:8px; background-color: rgba(100, 42, 42, 0.8); "><center>'''Events'''</center></h2>
+
+==<span id="3.1">[[Frosty Fields]]</span>==
+
+===Weapons===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+! style="text-align:center;" |Obtained
+|-
+|[[File:Krampus's Catastrophe.png|25px]] [[Krampus's Catastrophe]]
+|340
+|36%
+|Damage based on level
+|Limited Greatsword
+|[[Krampus]]
+|-
+|[[File:Fractured Falls.png|25px]] [[Fractured Falls]]
+|345
+|24%
+|Damage based on level.
+|Limited Scythe (Longsword)
+|[[Vyroth, The Frostflame]]
+|-
+|[[File:Frostbite Reaper.png|25px]] [[Frostbite Reaper]]
+|340
+|35%
+|48,000
+|Limited Longsword
+|[[Ghost of the Future]]
+|-
+|[[File:Mechanic Edge.png|25px]] [[Mechanic Edge]]
+|410
+|42%
+|34,710
+|Limited Longsword
+|[[Frosty Fields Exclusive Shop]]
+|-
+|[[File:Divine Gladiator.png|25px]] [[Divine Gladiator]]
+|400
+|36%
+|27,450
+|Limited Greatsword
+|[[Frosty Fields Exclusive Shop]]
+|-
+|[[File:Crimson Blaze.png|25px]] [[Crimson Blaze]]
+|400
+|42%
+|28,700
+|Limited Katana
+|[[Frosty Fields Exclusive Shop]]
+|}
+
+===Gift===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Type
+! style="text-align:center;" |Obtained
+|-
+|[[File:Gift of Everfrost.png|25px]] [[Gift System|Gift of Everfrost]]
+|Material <small>(Gift)</small>
+|[[Kloff, Marauder of the Frost]]
+|}
+
+==<span id="3.2">'''Spooky Hollow'''</span>==
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+! style="text-align:center;" |Obtained
+|-
+|[[File:Heavy Death-Metal.png|25px]] [[Heavy Death-Metal]]
+|400
+|35%
+|30,000
+|Limited Greatsword
+|[https://swordburst2.fandom.com/wiki/Spooky_Hollow_Shop#2024 Hollow Shopkeeper]
+|}
+
+==<span id="3.3">[[Crystal Forge]]</span>==
+
+===Weapons===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+|-
+|[[File:Primordial Oracle.png|25px]] [[Primordial Oracle]]
+|415
+|50%
+|Damage scales with level
+|Limited Rapier
+|-
+|[[File:Maiden's Weep.png|25px]] [[Maiden's Weep]]
+|300
+|35%
+|Damage scales with level
+|Limited Spear
+|-
+|[[File:Primordial Nightmare.png|25px]] [[Primordial Nightmare]]
+|300
+|20%
+|Damage scales with level
+|Limited Greatsword
+|}
+
+===Gift===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Type
+! style="text-align:center;" |Obtained
+|-
+|[[File:The Final Gift.png|25px]] [[Gift System|The Final Gift]]
+|Material <small>(Gift)</small>
+|[[Crystal Forge]]
+|-
+|[[File:The Parting Gift.png|25px]] [[Gift System 2026|The Parting Gift]]
+|Material <small>(Gift)</small>
+|[[Crystal Forge]]
+|}
+
+===Companion===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Obtained
+|-
+|[[File:Hellfire Pumpkin.png|25px]] [[Hellfire Pumpkin]]
+|0
+|[[Crystal Forge]]
+|}
+
+==<span id="3.4">Special Events</span>==
+
+===Weapons===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+! style="text-align:center;" |Obtained
+|-
+|[[File:Hero's Triumph.png|25px]] [[Hero's Triumph]]
+|1
+|8%
+|1,000
+|Longsword
+|Event
+|-
+|[[File:Broken Promise Whiteoutline (2H).png|25px]] [[Broken Promise]]
+|1
+|8%
+|1,000
+|Greatsword
+|Event
+|-
+|[[File:LiminalIcon.png|25px]] [[Liminal Scythe]]
+|1
+|18%
+|3,000
+|Scythe
+|[[Backrooms Event (April Fools 2023)]]
+|-
+|[[File:Cosmic Fragment.png|25px]] [[Cosmic Fragment]]
+|1
+|18%
+|15,000
+|Greataxe (Greatsword)
+|Event Winner
+|-
+|[[File:Broken Wish (Weapon) Icon Temporary.png|25px]] [[Cosmos Annihilation]]
+|1
+|15%
+|1,000
+|Limited Katana
+|Win BGM's Broken Wish or Cosmos Annihilation event.
+|-
+|[[File:Hero's Guardian New Icon.png|25px]] [[Hero's Guardian (Weapon)]]
+|1
+|11%
+|1,000
+|Limited Rapier
+|Win BGM's Hero's Guardian event.
+|-
+|[[File:Celestial Quasar.png|25px]] [[Celestial Quasar]]
+|1
+|20%
+|15,000
+|Spear
+|Event Winner
+|-
+|[[File:Corrupted Sky.jpg|25px]] [[Corrupted Sky]]
+|400
+|30%
+|30,000
+|Longsword
+|Win one of Ayanakojj's exclusive events.
+|-
+|[[File:"???".png|25px]] [[Rakkii]]
+|1
+|25%
+|35,000
+|Katana
+|Win the speedrun event in the dungeon.
+|}
+
+===Gift===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Type
+! style="text-align:center;" |Obtained
+|-
+|[[File:Gift of Contribution.png|25px]] [[Gift System|Gift of Contribution]]
+|Material <small>(Gift)</small>
+|Event
+|}
+
+===Auras===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Obtained
+|-
+|[[File:Plasma Aura Icon.png|25px]] [[Plasma Aura]]
+|0
+|<s>Participate in a small event during BGMMaster's birthday.</s>
+|-
+|[[File:Starscape.png|25px]] [[Starscape]]
+|0
+|<s>Participate in a small event during Vienyx's birthday.</s>
+|-
+|[[File:Calamitous Flame Aura.png|25px]] [[Calamitous Flame Aura]]
+|0
+|<s>Participate in a small Giveaway event during Ayana's birthday.</s>
+|}
+
+==<span id="3.5">'''Egg Realm'''</span>==
+
+===Weapon===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+|-
+|[[File:Bunny's Bane.png|25px]] [[Bunny's Bane]]
+|400
+|35%
+|Damage scales with level
+|Limited Greatsword
+|-
+|[[File:Reaping Spring.png|25px]] [[Reaping Spring]]
+|300
+|32%
+|Damage scales with level
+|Limited Scythe
+|}
+
+===Armor===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Defense
+! style="text-align:center;" |Type
+! style="text-align:center;" |Obtained
+|-
+|[[File:Easterian Attire.png|25px]] [[Easterian Attire]]
+|325
+|325,000
+|Exclusive Armor
+|[[Killer Bunny]]
+|}
+
+==<span id="3.6">'''SB2 x Fabled Legacy Collaboration'''</span>==
+
+===Weapon===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+|-
+|[[File:Bunny Bonker.png|25px]] [[Bunny Bonker]]
+|250
+|25%
+|Damage scales with level
+|Limited FL Hammer
+|-
+|[[File:Emberlith.png|25px]] [[Emberlith]]
+|310
+|28%
+|Damage scales with level
+|Limited FL Longsword
+|-
+|[[File:Demoncull.png|25px]] [[Demoncull]]
+|410
+|35%
+|72,000
+|Limited FL Spear
+|-
+|[[File:Ancient Godpiercer.png|25px]] [[Ancient Godpiercer]]
+|450
+|40%
+|100,000
+|Limited FL Greatsword
+|}
+
+===Material===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Type
+! style="text-align:center;" |Obtained
+|-
+|[[File:Crystal of Banishment.png|25px]] [[Shard of Banishment]]
+|Material
+|[[Eternal Domain Dungeon]]
+|-
+|[[File:Shard of Judgement.png|25px]] [[Shard of Judgement]]
+|Material
+|[[Eternal Domain Dungeon]]
+|}
+
+==<span id="3.7">'''Permafrost Purgatory'''</span>==
+
+===Weapon===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+|-
+|[[File:Soul Frost.png|25px]] [[Soul Frost]]
+|450
+|38%
+|Varies
+|Limited Scythe
+|-
+|[[File:Crimson Talon.png|25px]] [[Crimson Talon]]
+|415
+|35%
+|Varies
+|Limited Spear
+|-
+|[[File:Glacier Key.png|25px]] [[Glacier Key]]
+|425
+|45%
+|Varies
+|Limited Greatsword
+|-
+|[[File:Primordial Imprisonment.png|25px]] [[Primordial Imprisonment]]
+|450
+|55%
+|Varies
+|Limited Katana
+|}
+
+===Armor===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Defense
+! style="text-align:center;" |Type
+|-
+|[[File:Nightveil Revenant.png|25px]] [[Nightveil Revenant]]
+|400
+|529,500
+|Armor
+|-
+|[[File:Hallow Christmas.png|25px]] [[Hallow Christmas]]
+|425
+|627,000
+|Armor
+|}
+
+<br><h2 span id="4" style="padding:2.5px; text-align:center; -moz-border-radius:8px; background-color: rgba(100, 42, 42, 0.8); "><center>'''Others'''</center></h2>
+
+==<span id="4.1">Open Gifts</span>==
+
+===Weapons===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+! style="text-align:center;" |Obtained
+|-
+|[[File:Final Star.png|25px]] [[Final Star]]
+|1
+|25%
+|<small>Varies depending on the level</small>
+|Longsword
+|[[Gift System|The Final Gift]]
+|-
+|[[File:Niflheim.png|25px]] [[Niflheim]]
+|50
+|20%
+|<small>Varies depending on the level</small>
+|Limited Scythe from Contributors
+|[[Gift System|Gift of Contribution]]
+|-
+|[[File:Glacial Insight.png|25px]] [[Glacial Insight]]
+|1
+|60%
+|<small>Varies depending on the level</small>
+|Spear
+|[[Gift System 2026|The Parting Gift]]
+|-
+|[[File:Twin Flash.png|25px]] [[Twin Flash]]
+|1
+|10%
+|<small>Varies depending on the level</small>
+|Rapier
+|[[Gift System 2026|Gift of Recognition]]
+|-
+|[[File:Frost Slayer.png|25px]] [[Frost Slayer]]
+|30
+|10%
+|1,500
+|Katana
+|[[Gift System 2026|Gift of Sorrowful Solace]]
+|-
+|[[File:Cold Harvest.png|25px]] [[Cold Harvest]]
+|250
+|30%
+|20,000
+|Scythe
+|[[Gift System 2026|Gift of Glitches]]
+|}
+
+==<span id="4.2">Miscellaneous</span>==
+
+===Weapons===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+! style="text-align:center;" |Obtained
+|-
+|[[File:Angel's Grace.png|25px]] [[Angel's Grace]]
+|1
+|80%
+|Damage scales with 110% of your strongest weapon
+|Angel's Grace 1 in a million
+|All Floors With Mobs
+|-
+|[[File:Akuma No Itami.png|25px]] [[Akuma no Itami]]
+|1
+|20%
+|Damage scales with level
+|Free Sword
+|joining the game
+|-
+|[[File:Nevalis.png|25px]] [[Nevalis]]
+|1
+|5%
+|Damage scales with level
+|Limited Competition
+|joining the game
+|-
+|[[File:Kaego.png|25px]] [[Kaego]]
+|1
+|25%
+|Damage scales with level
+|Limited Competition
+|[[Codes|Limited Code]]
+|-
+|[[File:Bunny Dagger.png|25px]] [[Bunny Dagger]]
+|415
+|40%
+|Damage scales with level
+|Bunny Tribute
+|[[Egg Hunt (SB2 Event)|Completing Egg Hunt]]
+|-
+|[[File:Star Brewed Tea.png|25px]] [[Star Brewed Tea]]
+| -1
+| (10¹⁰−1)%
+| 0
+| Brew With The Stars
+| [https://www.roblox.com/users/478848349/profile Vienyx]
+|}
+
+===Armor===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Defense
+! style="text-align:center;" |Type
+! style="text-align:center;" |Obtained
+|-
+|[[File:Bloodsteel Titan.png|25px]] [[Bloodsteel Titan]]
+|400
+|534,000
+|Exclusive Armor
+|[[Egg Hunt (SB2 Event)|Completing Egg Hunt]]
+|}
+
+===Gift/Material===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Type
+! style="text-align:center;" |Obtained
+|-
+|[[File:Gift of Puzzles.png|25px]] [[Gift System|Gift of Puzzles]]
+|Material <small>(Gift)</small>
+|Currently unobtainable
+|-
+|[[File:Shadow Shard.png|25px]] [[Shadow Shard]]
+|Material <small>(Crystal)</small>
+|[[Quests]]
+|}
+
+===Companion===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Stats
+! style="text-align:center;" |Obtained
+|-
+|[[File:Glorp.png|25px]] [[Glorp]]
+|0
+|40% Jumpboost, 3 second stun passive
+| [https://www.roblox.com/users/1801714748/profile BGMDev]
+|-
+|[[File:Pink Kitty.png|25px]] [[Pink Kitty]]
+|0
+| +20% Jump boost, +10% Speed boost
+| [https://www.roblox.com/users/24059009/profile nam1chu]
+|}
+
+==<span id="4.3">Burst Store</span>==
+
+===Companion===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Obtained
+|-
+|[[File:THING.png|25px]] [[Kitsune Pals|THING]]
+|0
+|[[Burst Store|Kitsune Pals]]
+|-
+|[[File:Mini Maxwell.png|25px]] [[Mini Maxwell]]
+|0
+| [[Burst Store|Bundle]]
+|}
+
+===Gift/Material===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Type
+! style="text-align:center;" |Obtained
+|-
+|[[File:1h Boost Token.png|25px]] [[Boost Tokens|1h Boost Token]]
+|Material <small>(Token)</small>
+| [[Burst Store|Bundle]]
+|}
+
+==<span id="1.65">The Between</span>==
+
+===Weapons===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Crit
+! style="text-align:center;" |Damage
+! style="text-align:center;" |Type
+|-
+|[[File:Sentinel's Bane.png|25px]] [[Sentinel's Bane]]
+|485
+|40%
+|72,436
+|Greatsword
+|-
+|[[File:Bob’s Edge.png|25px]] [[Bob’s Edge]]
+|450
+|36%
+|45,000
+|Longsword
+|-
+|[[File:Wispfang.png|25px]] [[Wispfang]]
+|300
+|36%
+|14,600
+|Katana
+|-
+|[[File:Palebrand.png|25px]] [[Palebrand]]
+|465
+|50%
+|63,852
+|Rapier
+|-
+|[[File:Funeral Crescent.png|25px]] [[Funeral Crescent]]
+|460
+|40%
+|58,720
+|Scythe
+|-
+|[[File:Verdict Brand.png|25px]] [[Verdict Brand]]
+|480
+|35%
+|69,000
+|Rapier
+|-
+|[[File:Astral Breach.png|25px]] [[Astral Breach]]
+|400
+|14%
+|31,000
+|Rapier
+|-
+|[[File:Nightwatch Reaper.png|25px]] [[Nightwatch Reaper]]
+|200
+|40%
+|4,450
+|Scythe
+|-
+|[[File:Stormpiercer.png|25px]] [[Stormpiercer]]
+|350
+|36%
+|23,600
+|Rapier
+|}
+
+===Armor===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Defense
+! style="text-align:center;" |Type
+|-
+|[[File:Nythrane Chainmail.png|25px]] [[Nythrane Chainmail]]
+|450
+|700,000
+|Armor
+|}
+
+==<span id="1.75">Leaderboard</span>==
+
+===Auras===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Tribute
+! style="text-align:center;" |Level
+! style="text-align:center;" |Obtained
+|-
+|[[File:Gilded Radiance Aura.png|25px]] [[Obtainable Auras (Mobs / Quests)|Gilded Radiance Aura]]
+|0
+|Ranks 1–50 in Mob Kills Season 0
+|-
+|[[File:Gilded Radiance Body Aura.png|25px]] [[Obtainable Auras (Mobs / Quests)|Gilded Radiance Body Aura]]
+|0
+|Ranks 1–50 in Mob Kills Season 0
+|-
+|[[File:Monochrome Shimmer Aura.png|25px]] [[Obtainable Auras (Mobs / Quests)|Monochrome Shimmer Aura]]
+|0
+|Ranks 1–50 in Boss Kills Season 0
+|-
+|[[File:Monochrome Shimmer Body Aura.png|25px]] [[Obtainable Auras (Mobs / Quests)|Monochrome Shimmer Body Aura]]
+|0
+|Ranks 1–50 in Boss Kills Season 0
+|-
+|[[File:Sanguine Stormborn Aura.png|25px]] [[Obtainable Auras (Mobs / Quests)|Sanguine Stormborn Aura]]
+|0
+|Ranks 1–50 in Elite Waves Season 0
+|-
+|[[File:Sanguine Stormborn Body Aura.png|25px]] [[Obtainable Auras (Mobs / Quests)|Sanguine Stormborn Body Aura]]
+|0
+|Ranks 1–50 in Elite Waves Season 0
+|-
+|[[File:Natures Bloom Aura.png|25px]] [[Obtainable Auras (Mobs / Quests)|Natures Bloom Aura]]
+|0
+|Ranks 1–20 in Weekly Waves
+|-
+|[[File:Natures Bloom Body Aura.png|25px]] [[Obtainable Auras (Mobs / Quests)|Natures Bloom Body Aura]]
+|0
+|Ranks 1–20 in Weekly Waves
+|-
+|[[File:Cataclysmic Frenzy Aura.png|25px]] [[Obtainable Auras (Mobs / Quests)|Cataclysmic Frenzy Aura]]
+|0
+|Ranks 1–20 in Weekly Elite Waves
+|-
+|[[File:Cataclysmic Frenzy Body Aura.png|25px]] [[Obtainable Auras (Mobs / Quests)|Cataclysmic Frenzy Body Aura]]
+|0
+|Ranks 1–20 in Weekly Elite Waves
+|}
+
+<tabber>
+Trivia=       
+
+*All <span style="color:#ab8c42">Tributes</span> have a higher critical chance than what is normal for their weapon type, usually 3x their normal critical chance. 
+**They were also all legendary.
+***As of Version 183, all tributes now have their own tribute rarity
+*Tributes were removed from the drop table of every main boss on 12/25/2023.
+**This excludes [[Suspended Unborn]] for some reason.
+*[[Niflheim]] currently no player has it by decision of the contributors.
+**On April 2nd, 2024, those who worked on the winter event will be able to give the Contribution Gift again.
+*On April 11th, 2024, all tributes received a new drop rate. <small>(Floors 3,7,8,9,10,11)</small>
+*[[Broken Wish]] was replaced by [[Cosmos Annihilation]], just as [[Hero's Guardian (Shield)]] was replaced by [[Hero's Guardian (Weapon)]].
+*[[Plasma Aura]] was added in February as a collaborator's aura, but it will soon become a reward for 10 players.
+
+|-| Release Dates =
+
+*On '''November 27th, 2022''', the first four tributes were added in [[Hypersiddia]] ({{ItemIcon|Golden Sacred Piercer}},{{ItemIcon|Pink Sacred Piercer}},{{ItemIcon|Purple Sacred Piercer}},{{ItemIcon|Galaxia}}).
+*On '''February 23th, 2023''', one tribute was added in [[Va' Rok]] ({{ItemIcon|Saishuen}}).
+*On '''March 12th, 2023''', two tributes were added in [[Transylvania]] ({{ItemIcon|Demon's Shadow}},{{ItemIcon|Plasma Fang}}).
+*On '''April 10th, 2023''', one tribute was added in [[Blooming Plateau]] ({{ItemIcon|Azure Star}}).
+*On '''May 9th, 2023''', one tribute was added in [[Va' Rok]] and [[Transylvania]] ({{ItemIcon|Sentient Nexus}},{{ItemIcon|Darkflame}}).
+*On '''July 24th, 2023''', five tributes were added in [[Sector-235]] ({{ItemIcon|Black Crafter's Outfit}},{{ItemIcon|Derezzed Dark Disk}},{{ItemIcon|Destined Dark Disk}},{{ItemIcon|Daunted Dark Disk}}, {{ItemIcon|Divulged Dark Disk}} ).
+*On '''August 9th, 2023''', one tribute was added as an event reward ({{ItemIcon|Liminal Scythe|image=LiminalIcon.png}}).
+*On '''August 14th, 2023''', one tribute was added in [[Sector-235]] ({{ItemIcon|Stick}}).
+*On '''August 27th, 2023''', one tribute was added in [[Blooming Plateau]] ({{ItemIcon|Blitzvollmond}}).
+*On '''Septenber 3rd, 2023''', one tribute was added in [[Arcadia]] ({{ItemIcon|Rainbow Rusty Rapier}} ).
+*On '''September 8th, 2023''', one tribute was added in [[Entoloma Gloomlands]] ({{ItemIcon|Ashfall}}).
+*On '''September 19th, 2023''', one tribute was added as an event reward ({{ItemIcon|Hero's Triumph}}).
+*On '''November 22nd, 2023''', one tribute was added in [[Blooming Plateau]] ({{ItemIcon|Life's Privilege|image=Rhitta.png}}).
+*On '''November 23th, 2023''', one tribute was added as an event reward ({{ItemIcon|Broken Promise}}).
+*On '''December 4th, 2023''', one tribute was added in [[Avalanche Expanse]] ({{ItemIcon|Frozen Euphoria}}).
+*On '''December 11th, 2023''', one tribute was added in [[Blooming Plateau]] ({{ItemIcon|Ryu}}).
+*On '''December 24th, 2023''', two tributes were added in [[Frosty Fields]] ({{ItemIcon|Krampus's Catastrophe}},{{ItemIcon|Fractured Falls}}).
+*On '''December 25th, 2023''', one tribute was added as a gift ({{ItemIcon|Niflheim}}).
+*On '''January 12th, 2024''', two tributes were added as an event rewards ({{ItemIcon|Hero's Guardian (Shield)|image=Hero's Guardian Icon.png}},{{ItemIcon|Broken Wish|image=Broken Wish Icon.png}}).
+*On '''February 2nd, 2024''', one tribute was added to the game and will soon be a gift for 10 players ({{ItemIcon|Plasma Aura|image=Plasma Aura Icon.png}}).
+*On '''February 15th, 2024''', one tribute was added in to all floors with mobs ({{ItemIcon|Angel's Grace}}).
+*On '''February 18th, 2024''', one tribute was added in [[Frosty Fields]] ({{ItemIcon|Gift of Everfrost}}).
+*On '''March 3rd, 2024''', one tribute was added as an event rewards ({{ItemIcon|Cosmic Fragment}}).
+*On '''April 1st, 2024''', one tribute was added in [[Eternal Garden]] and [[Arcadia]] ({{ItemIcon|Spirit Blossom}},{{ItemIcon|Spoon Powa}})
+*On '''April 2nd, 2024''', one tribute was added as an event reward ({{ItemIcon|Gift of Contribution}}).
+*On '''April 21st, 2024''', one tribute was added in a gift, [[Eternal Garden]] and The Final Gift could be forged in [[Crystal Forge]] ({{ItemIcon|The Final Gift}},{{ItemIcon|Final Star}},{{ItemIcon|Chaos Bringer}}).
+*On '''May 24th, 2024''', two tributes were removed and replaced ({{ItemIcon|Hero's Guardian (Weapon)|image=Hero's Guardian New Icon.png}},{{ItemIcon|Cosmos Annihilation|image=Broken Wish (Weapon) Icon Temporary.png}}).
+*On '''July 6th, 2024''', two tributes were added in [[Arcadia]] and [[Helmfirth]] ({{ItemIcon|Butterfly Shield}},{{ItemIcon|Reibiku}}).
+*On '''July 14th, 2024''', one tribute was added in [[Helmfirth]] and [[Sector-235]] ({{ItemIcon|Nightfall Havester}},{{ItemIcon|Punisher}}).
+*On '''July 21st, 2024''', one tribute was added in [[Helmfirth]] and [[Sector-235]] ({{ItemIcon|Yokai Rephaser}},{{ItemIcon|Demons Light}}).
+*On '''August 3rd, 2024''', two tributes were added in [[Helmfirth]] ({{ItemIcon|Guardian's Divine Harbinger}},{{ItemIcon|Night's Nexus}}).
+*On '''August 10th, 2024''', two tributes were added in [[Helmfirth]] and one tribute was added in [[Glutton's Lair]] ({{ItemIcon|Devil's Ember}},{{ItemIcon|Shadow Shard}},{{ItemIcon|Desenorator}}).
+*On '''August 17th, 2024''', one tribute was added in [[Helmfirth]] and a free sword ({{ItemIcon|Silent Finale}},{{ItemIcon|Akuma No Itami}}).
+*On '''August 24th, 2024''', two tributes were added in [[Helmfirth]] ({{ItemIcon|Dimensional Core}},{{ItemIcon|Molten Maelstrom}}).
+*On '''October 6th, 2024''', five tributes were added in [[Helmfirth]] ({{ItemIcon|Interstellar Snowflake Katana}},{{ItemIcon|Hailstorm}},{{ItemIcon|Demon's Fang}},{{ItemIcon|Yato's Calamity F6}},{{ItemIcon|Enchanted Falls}}).
+*On '''November 16th, 2024''', four tributes were added in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]] ({{ItemIcon|Hellfire Pumpkin}},{{ItemIcon|Primordial Oracle}},{{ItemIcon|Maiden's Weep}},{{ItemIcon|Primordial Nightmare}},{{ItemIcon|Heavy Death-Metal}}).
+*On '''December 31st, 2024''', one tribute was added in [[Frosty Fields]] ({{ItemIcon|Frostbite Reaper}}).
+*On '''January 2nd, 2025''', one tribute was added in [[Arcadia]] ({{ItemIcon|Proclamation}}).
+*On '''January 6th, 2025''', three tributes were added in [[Frosty Fields]] ({{ItemIcon|Mechanic Edge}},{{ItemIcon|Divine Gladiator}},{{ItemIcon|Crimson Blaze}}).
+*On '''February 24th, 2025''', two tributes were added in [[Helmfirth]] and one in [[Arcadia]] and [[Eternal Garden]] ({{ItemIcon|Shirokuro}},{{ItemIcon|Cupid's Heartbreak}},{{ItemIcon|Obsidian Titan}},{{ItemIcon|Abyss Sentinel}}).
+*On '''March 26th, 2025''', three tributes were added in [[Helmfirth]] and one in [[Arcadia]] ({{ItemIcon|Astral Crescent}},{{ItemIcon|Yami no Õzora}},{{ItemIcon|Amethyst Demon Blade}},{{ItemIcon|Heartstruck Bear}}).
+*On '''April 29th, 2025''', one tribute was added in [[Egg Realm 2025 (SB2 Event)|Egg Realm]] ({{ItemIcon|Reaping Spring}}).
+*On '''May 22nd, 2025''', one tribute was added in [[Helmfirth]] and a compensation sword ({{ItemIcon|Nevalis}},{{ItemIcon|Netherbloom}}).
+*On '''May 31st, 2025''', one tribute was added in [[Helmfirth]] ({{ItemIcon|Crecent Silver}}).
+*On '''June 13th, 2025''', two tributes were added in [[Undershroud]] ({{ItemIcon|Dragons Soul}},{{ItemIcon|Rei Rei}}).
+*On '''July 7th, 2025''', three tribute were added in [[Helmfirth]] ({{ItemIcon|Silent Grace}},{{ItemIcon|The Destroyer}},{{ItemIcon|Petaled Spiral}}).
+*On '''July 30th, 2025''', one tribute was made obtainable and was given out to 24 players to commemorate Vienyx's birthday ({{ItemIcon|Starscape}})
+*On '''August 14th, 2025''', one tribute was added as an event reward ({{ItemIcon|Celestial Quasar}}).
+*On '''August 16th, 2025''', one tribute was added in [[Eternal Domain]] ({{ItemIcon|Bunny Bonker}}).
+*On '''August 24th, 2025''', one tribute was added as an event reward ({{ItemIcon|The Log}}).
+*On '''September 4th, 2025''', five tributes were added in [[Eternal Domain Dungeon]]. ({{ItemIcon|Ancient Godpiercer}},{{ItemIcon|Demoncull}},{{ItemIcon|Emberlith}},{{ItemIcon|Crystal of Banishment}},{{ItemIcon|Shard of Judgement}}).
+*On '''September 21th, 2025''', five tributes were added in [[Helmfirth]] ({{ItemIcon|Heart of Catastrophe}},{{ItemIcon|Twilight's Dawn}},{{ItemIcon|Dream Nail}},{{ItemIcon|Seraphim's Light}}).
+*On '''September 28th, 2025''', One tribute was added in [[Blooming Plateau]] ({{ItemIcon|Moonless Sky}}).
+*On '''October 16th, 2025''', One tribute was added as an event reward ({{ItemIcon|Corrupted Sky}}).
+*On '''October 19th, 2025''', Six tributes were added in [[Atlantis]] ({{ItemIcon|Kings Current}},{{ItemIcon|Oceans Melody}},{{ItemIcon|Fallen Water}},{{ItemIcon|Bloodsail Marauder}},{{ItemIcon|Curse Atlantis}},{{ItemIcon|Sea Splitter}}).
+*On '''December 15th, 2025''', Seven tributes were added in [[Permafrost Purgatory]] and a compensation katana ({{ItemIcon|Kaego}},{{ItemIcon|Soul Frost}},{{ItemIcon|Crimson Talon}},{{ItemIcon|Glacier Key}},{{ItemIcon|Primordial Imprisonment}},{{ItemIcon|Nightveil Revenant}},{{ItemIcon|Hallow Christmas}}).
+*On '''January 7th, 2026''', One tribute was added in [[Arcadia]] ({{ItemIcon|Liberation}}).
+*On '''January 27th, 2026''', Four tributes were added from opened gifts, The Parting Gift could be forged in [[Crystal Forge]] and a bonus item from a companion chest ({{ItemIcon|The Parting Gift}},{{ItemIcon|Glacial Insight}},{{ItemIcon|Cold Harvest}},{{ItemIcon|Frost Slayer}},{{ItemIcon|Twin Flash}},{{ItemIcon|Kitsune Pals|image=THING.png}}).
+*On '''March 8th, 2026''', Three tributes were added in [[Helmfirth]] and one in [[Arcadia]] ({{ItemIcon|Tundra Point}},{{ItemIcon|Crystalized Parasol}},{{ItemIcon|Permaspire}},{{ItemIcon|Heartpierced Rose}}).
+*On '''March 26th, 2026''', One tribute was added as an event reward ({{ItemIcon|Rakkii}}).
+*On '''March 31st, 2026''', One tribute was added in [[Virhst Woodlands]] ({{ItemIcon|Tasteful Vengeance}}).
+*On '''April 12th, 2026''', One tribute was added in [[Egg Realm 2026 (SB2 Event)|Egg Realm]] and one as a reward for completing the egg hunt  ({{ItemIcon|Bunny's Bane}},{{ItemIcon|Bunny Dagger}}).
+*On '''May 5th, 2026''', Four tributes were added in [[Helmfirth]], one in [[Egg Realm 2026 (SB2 Event)|Egg Realm]] and one as a reward for completing the egg hunt ({{ItemIcon|Godslayer's Fury}},{{ItemIcon|Divine Judgement}},{{ItemIcon|Ruler's Demise}},{{ItemIcon|Ascendant Insignia}},{{ItemIcon|Easterian Attire}},{{ItemIcon|Bloodsteel Titan}}).
+*On '''May 26th, 2026''', Three tributes were added in [[Atheon's Realm]] ({{ItemIcon|Death Sealer}},{{ItemIcon|Hollow Curse}},{{ItemIcon|Vestments Corrupted Armor}}).
+*On '''May 31st, 2026''', Two tributes were added in [[Atheon's Realm]] and one in [[Helmfirth]] ({{ItemIcon|Mini Atheon}},{{ItemIcon|Corrupted Wings}},{{ItemIcon|Ecliptic Void Shield}}).
+*On '''June 9th, 2026''', Two tributes were added in [[Virhst Woodlands]] and two in [[Atheon's Realm]] ({{ItemIcon|Blade Of The Canopy}},{{ItemIcon|Banananana}},{{ItemIcon|Nova Radiance}},{{ItemIcon|Everblade}}).
+*On '''July 30th, 2026''', One tribute was added as an event reward ({{ItemIcon|Star Brewed Tea}}).
+*On '''August 8th, 2026''', One tribute was added in [[Blooming Plateau]], one in [[Hypersiddia]] and one in [[Atheon's Realm]] ({{ItemIcon|Guardian Angel}},{{ItemIcon|Angelic Rebellion}},{{ItemIcon|Wrathful Tranquility}}).
+*On '''August 5th, 2026''', One tribute was added as an event reward ({{ItemIcon|Glorp}}).
+*On '''August 31st, 2026''', One tribute was added in [[Undershroud]], Four were added in [[Sector-235]] and One in [[Desolate Dunes]]. ({{ItemIcon|Dragons Sight}},{{ItemIcon|Infernal Sovereign}},{{ItemIcon|Nuclear Sovereign}},{{ItemIcon|Radioactive Sovereign}},{{ItemIcon|Experimental Sovereign}},{{ItemIcon|Gilded Slash}}).
+*On '''Semptember 15th, 2026''', One tribute was given as an event reward ({{ItemIcon|Calamitous Flame Aura}}).
+*On '''Semptember 18th, 2026''', One tribute was added as an event reward ({{ItemIcon|Pink Kitty}}).
+*On '''October 9th, 2026''', Two tributes was added in [[Helmfirth]] ({{ItemIcon|Endless Night}},{{ItemIcon|Abyssal Rebellion}}).
+*On '''October 13th, 2026''', Two tributes was added in the [[Burst Store]], ten in [[Leaderboards]] and ten in [[The Between]] ({{ItemIcon|1h Boost Token}},{{ItemIcon|Mini Maxwell}},{{ItemIcon|Gilded Radiance Aura}},{{ItemIcon|Gilded Radiance Body Aura}},{{ItemIcon|Monochrome Shimmer Aura}},{{ItemIcon|Monochrome Shimmer Body Aura}},{{ItemIcon|Sanguine Stormborn Aura}},{{ItemIcon|Sanguine Stormborn Body Aura}},{{ItemIcon|Natures Bloom Aura}},{{ItemIcon|Natures Bloom Body Aura}},{{ItemIcon|Cataclysmic Frenzy Aura}},{{ItemIcon|Cataclysmic Frenzy Body Aura}},{{ItemIcon|Nythrane Chainmail}},{{ItemIcon|Sentinel's Bane}},{{ItemIcon|Bob’s Edge}},{{ItemIcon|Wispfang}},{{ItemIcon|Palebrand}},{{ItemIcon|Funeral Crescent}},{{ItemIcon|Verdict Brand}},{{ItemIcon|Astral Breach}},{{ItemIcon|Nightwatch Reaper}},{{ItemIcon|Stormpiercer}}).
+
+|-| Origin of the tributes =
+
+*[[Frozen Euphoria]] tribute was inspired by a design from the creator [https://www.cgtrader.com/designers/pardus3d pardus3d].
+*[[Ashfall]] tribute was inspired by [[Ashened]].
+*[[Azure Starlight]] tribute was inspired by [[Starlight]].
+*[[Sentient Nexus]] tribute was inspired by [[Code.error]].
+*[[Plasma Fang]] tribute was inspired by [[Venom's Fang]].
+*[[Demon's Darkness]] and [[Demon's Light]] tribute were inspired by [[Anti-Conflict]] and [[Demon's Nightmare]].
+*[[DarkFlame]] tribute was inspired by [[Equinox fragment]]. 
+*[[Galaxia]] tribute was inspired by [https://kirby.fandom.com/wiki/Galaxia Kirby].
+*[[Black Crafter's Outfit]] tribute was inspired by [[Crafter's Outfit]].
+*[[Derezzed Dark Disc]], [[Destined Dark Disc]], [[Daunted Dark Disc]] and [[Divulged Dark Disc]] tribute were inspired by [https://tron.fandom.com/wiki/Identity_Disc Tron].
+*[[Chaos Bringer]] tribute was inspired by [https://borderlands.fandom.com/wiki/Rough_Rider_(Borderlands_3) Borderlands 3].
+*[[Rainbow Rusty Rapier]] tribute was inspired by [[Rusty Rapier]].
+*[[Life's Privilege]] tribute was inspired by [https://nanatsu-no-taizai.fandom.com/wiki/Rhitta Rhitta].
+*[[Ryu]] tribute was inspired by [https://nanatsu-no-taizai.fandom.com/wiki/Dragon_Handle Dragon Handle].
+*[[Fractured Falls]] and [[Abyssal Falls]] tribute were inspired by [[Glacier Falls]]. 
+*[[Final Star]] tribute was inspired by [https://typemoon.fandom.com/wiki/Excalibur_Proto Excalibur Proto]. 
+*[[Hero's Guardian (Weapon)]] tribute was inspired by [[Hero's Triumph]] and [[Broken Promise]].
+*When [[Reibiku]] tribute was launched, its description read [https://www.roblox.com/users/115428845/profile Caff]'s tribute.
+*[[Guardian's Divine Harbinger]] tribute was inspired by [https://godeater.fandom.com/wiki/God_Arc God Eater].  
+*[[Night's Nexus]] tribute was inspired by [https://berserk.fandom.com/wiki/Dragon_Slayer#:~:text=At%20fifteen%2C%20Guts%20uses%20an,trying%20to%20lift%20the%20weapon. Dragon Slayer].
+*[[Akuma no Itami]] tribute was inspired by [https://devilmaycry.fandom.com/wiki/Rebellion Rebellion].
+*[[Devil's Ember]] tribute was inspired by [https://solo-leveling.fandom.com/wiki/Kamish%27s_Wrath Kamish's Wrath].
+*[[Silent Finale]] tribute was inspired by [https://saob.fandom.com/wiki/Silent_Finale Silent Finale (SBO)].
+*[[Hailstorm]] tribute was inspired by [https://www.roblox.com/games/428375933/The-Legend-of-The-Bone-Sword-RPG The Legend of the Bone Sword RPG].
+*[[Demon's Fang]] tribute was inspired by [[Venom's Fang]], which in turn was inspired by [https://blackrockshooter.fandom.com/wiki/Dead_Master_(TV_Anime_Character) Dead Master].
+*[[Yato's Calamity (Helmfirth)]] tribute was inspired by [[Yato's Calamity]], which in turn was inspired by [https://x.com/shi_b_a/highlights @shi_b_a (芝)].
+*[[Bunny Bonker]] tribute was a cosmetic item from Easter 2024 loot crate in [https://www.roblox.com/games/11872917490/SB2-Fabled-Legacy-RPG Fabled Legacy].
+</tabber>
+
+[[Category:Information]]
+[[Category:Floors]]
+[[Category:Locations]]
+[[Category:Tributes]]
+[[Category:Arcadia]]
+[[Category:Avalanche Expanse]]
+[[Category:Entoloma Gloomlands]]
+[[Category:Blooming Plateau]]
+[[Category:Va' Rok]]
+[[Category:Transylvania]]
+[[Category:Hypersiddia]]
+[[Category:Helmfirth]]
+[[Category:Sector-235]]
+[[Category:Eternal Garden]]
+[[Category:Frosty Fields]]
+[[Category:Spooky Hollow]]
+[[Category:Spooky Hollow 2024]]
+[[Category:Event]]
+[[Category:Glutton's Lair]]
+[[Category:Atlantis]]
+[[Category:F1]]
+[[Category:F3]]
+[[Category:F6]]
+[[Category:F7]]
+[[Category:F8]]
+[[Category:F9]]
+[[Category:F10]]
+[[Category:F11]]
+[[Category:F12]]
+[[Category:F12.25]]
+[[Category:F12.5]]
+[[Category:F12.75]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+__NOTOC__

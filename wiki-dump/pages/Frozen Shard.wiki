@@ -1,0 +1,29 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Frozen Shard.png | Icon
+Frozen Shard in game.png | In-game
+</Gallery>
+|level = 60
+|dmg = Clean: 612
+Max: 856
+|crit = 21% 
+|type = Spear
+|rarity = Common
+|cost=[[File:ShopVelIcon.png|20px]] 35,000
+|obtain= [[Helmfirth Weapon Shop]]
+|description=}}
+
+== Overview ==
+<b>Frozen Shard</b> is a <span style="color:#AEAEAE">Common</span> level 60 spear, purchasable for 35,000 [[Vel]] from the [[Helmfirth Weapon Shop]] in  [[Helmfirth]]. It has a 21% critical chance and does 612 damage. When [[Upgrading|upgraded]] to +10, it does 856 damage.
+
+== Trivia ==
+*'''Frozen Shard''' was added to the [[Helmfirth Weapon Shop]] on '''March 26th, 2025'''.
+
+[[Category:Common]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Spear]]
+[[Category:Level 60]]
+[[Category:Shop Item]]
+[[Category:Weapons]]

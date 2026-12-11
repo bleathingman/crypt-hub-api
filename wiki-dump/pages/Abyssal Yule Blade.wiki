@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Abyssal Yule Blade.png| Icon
+Abyssal Yule Blade in game.png |In-game
+</gallery>
+|type = Limited Longsword
+|obtain = [[Icy Snowman]]
+|level = 50
+|rarity = Uncommon
+|crit = 12%
+|dmg =  740
+|description =
+|cost=None
+|abilities=*3% Health Regeneration
+*12% Stamina Regeneration
+}}
+
+== Overview ==
+'''Abyssal Yule Blade''' is an <span style="color:#2BAA44">Uncommon</span> level 50 Longsword dropped by [[Frostgre]] in [[Frosty Fields]] during the 2024 Winter Event. It has a 12% critical chance and deals 740 Damage. This weapon can not be upgraded to do more damage. In addition it provides the user a +3% health regeneration and a +12% stamina regeneration buff.
+
+The drop rate for this item was 3%.
+
+== Trivia ==
+
+[[Category:Uncommon]]
+[[Category:Longsword]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Level 50]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:1HSword]]

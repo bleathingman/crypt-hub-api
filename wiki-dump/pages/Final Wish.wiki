@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Item infobox
+|name = Final wish
+|image = <gallery>
+Final Wish.png | Icon
+Final_wish.png | In-game
+Last_Wish.JPG | SBO
+</gallery>
+|type = Longsword
+|rarity = Uncommon
+|level = 72
+|dmg = Clean: 759
+Max: 1,062
+|crit = 12%
+|obtain = [[Leaf Rhino]]
+|description = The Final Wish has a dark green and pink color scheme. The blade appears to be jagged and the glowing part appears to be the cross guard of the Midnight Gleam Blade.
+}}
+
+== Overview ==
+'''Final Wish''' is an <span style="color:#2BAA44">Uncommon</span> level 72 longsword, dropped from [[Leaf Rhino]] in [[Blooming Plateau]]. It has a 12% critical chance and does 759 damage. When [[Upgrading|upgraded]] to +10, it does 1,062 damage.
+
+The drop rate of this item is 2% 
+== Trivia ==
+*'''Final Wish''' is one of the many items that have been recreated from ''Swordburst Online''. In the first game, it was called Last Wish and had a similar style. It was a fairly popular weapon, and sought after as such.
+
+*The blade's edge resembles a Cactus.
+
+*This sword resembles [https://swordburst2.fandom.com/wiki/Sand_Aerosol Sand Aerosol].
+
+* Despite being an <span style="color:#2BAA44">Uncommon</span> item, it had the drop rate of a rare item similarly to [[Coffin]].
+*Final Wish was once dropped by [[Formaug the Jungle Giant]].
+[[Category:Blooming Plateau]]
+[[Category:Drop Item]]
+[[Category:F8]]
+[[Category:Level 72]]
+[[Category:Longsword]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:Boss Drop]]
+[[Category:1HSword]]

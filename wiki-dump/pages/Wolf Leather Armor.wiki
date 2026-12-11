@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Wolf Leather Armor.png| Icon
+WolfLeather Front.png | In-game (Front)
+WolfLeather Back.png | In-game (Back)
+WolfLeatherarmor.png | SBO
+</gallery>
+|type = Armor
+|obtain = [[Wolf]]
+|level = 7
+|rarity = Common
+|def = Clean: 51
+Max: 71
+|cost=None|description=An outfit that consists of a grey shirt, pants, and boots, covered by pieces of high-quality wolf leather.}}
+
+== Overview ==
+'''Wolf Leather Armor''' is an <span style="color:#AEAEAE">Common</span> level 7 armor, dropped by [[Wolf|Wolves]] in the [[Virhst Woodlands]]. At base, it has 51 defense. When [[Upgrading|upgraded]] to +10, it has 71 defense.
+
+The drop rate for this item is 4%
+
+== Trivia ==
+* This armor is a returning item from ''Swordburst Online, ''originally called "''Samurai's Platemail''."
+* Prior to '''v160''', this armor had the title of "Leather Armor".
+*On January 13th, 2023, this armor received a rarity and level change.
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Common]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Level 7]]
+[[Category:Items]]

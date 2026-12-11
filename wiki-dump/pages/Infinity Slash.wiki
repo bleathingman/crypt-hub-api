@@ -1,0 +1,44 @@
+{{Unavailable|type=Ability|desc=This Skill is currently <b>not obtainable</b> in game via normal means of farming.}}
+{{Ability_infobox
+|image=<gallery>
+Infinity Slash.png | Model
+Infinity Slash In-game.gif | In-use
+</gallery>
+|type=Offensive
+|obtain= [[Sa'jun (Catacombs)]]
+|damage=
+<div style="text-align:left;">700%
+<small>
+*500%  (First Hit) 
+*100%  (Second Hit) 
+*100% (Third Hit)
+</small></div>
+|cost=45%
+|description=Perform a multi-hit combo that devastates enemies!
+|cooldown=5s}}
+
+==Overview==
+The '''Infinity Slash''' is Dual-Wielding [[Skills|sword skill]] obtained by completing the [[Catacombs (Powers Event)|Catacombs]] ROBLOX  Powers event.<br />
+
+When used, it does a total of 700% of your equipped weapon's base damage.
+
+==Trivia==
+
+*[[Infinity Slash]] is the first and only exclusive skill from a ROBLOX event. It is no longer obtainable in any way. 
+** [[Summon Tree]] used to be an exclusive event drop from [[Evergreen Sentinel]], however it was later added as a drop to [[Birchman]], [[Treehorse]] and [[Formaug the Jungle Giant]].
+*Drawbacks to this ability are immobility, high stamina reduction (45%), and close-medium range.
+*This could be a reference to '''Kirito's''', a protagonist of '''Sword Art Online''', Starburst Stream.
+*The swords wielded by the character in this skill's thumbnail are shaped quite similarly to [[Anduril]].
+* Using '''{{PAGENAME}}''', while using dual [[Spirit Blossom]], having an active [[Cursed Enhancement]] boost and landing a critical hit, would deal 70,000 <small>(Base damage)</small> * 2 <small>(Critical hit)</small> * 2.5 <small>(Cursed Enhancement)</small> * 5 <small>(Infinity Slash Initial Hit)</small> = 1,750,000 damage.
+
+====== This is enough damage to in theory kill [[Mortis the Flaming Sear]] and [[Grim the Overseer]] in 1 hit. However this is not possible due to the damage cap on bosses. ======
+* Using '''{{PAGENAME}}''', while using dual [https://swordburst2.fandom.com/wiki/Angel's_Grace Angel Grace] having an active [[Cursed Enhancement]] boost and landing a critical hit, would deal 145,000 <small>(Base damage)</small> * 2 <small>(Critical hit)</small> * 2.5 <small>(Cursed Enhancement)</small> * 5 <small>(Infinity Slash Initial Hit)</small> = 3.625,000 damage.
+[[File:TextInfinitySlash.png|240x180px|thumb|Text from obtaining the Infinity Slash]]
+
+[[Category:Skills]]
+[[Category:Unavailable]]
+[[Category:Event Catacombs]]
+[[Category:Event]]
+[[Category:Longsword]]
+[[Category:Unobtainable]]
+[[Category:Event Skill]]

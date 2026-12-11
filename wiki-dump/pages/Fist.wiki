@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+TheFistIcon.png | Icon
+FistInGame.png | In-game
+FistInAura.png | With Aura
+</gallery>
+|type = Fist <small>(Longsword)</small>
+|obtain = [[Smashroom the Mushroom Behemoth]]
+|level = 65
+|rarity = Legendary
+|crit = 25%
+|dmg = Clean: 888
+Max: 1,776
+|description= Invisible artifact that drastically increases the power in one's fists. For when swords dont cut it for you.
+|abilities=
+* 5% Health Regeneration
+* 5% Stamina Regeneration}}
+==Overview==
+'''Fist''' is a <span style="color:#970DAA">Legendary</span> level 65 weapon, dropped by [[Smashroom|Smashroom the Mushroom Behemoth]] in the [[Entoloma Gloomlands]]. It has a 25% critical chance and does 888 damage. When [[Upgrading|upgraded]] to +20, it does 1,776 damage. In addition, it grants the user a 5% health and stamina regeneration buff.
+
+The drop rate for this item is 0.25%.
+
+==Trivia==
+*Despite not being a [[Tributes|<span style="color:#AB8C42">Tribute</span>]], '''Fist''' has an abnormal critical rate. This is similar to the [[Frost Dragon Scythe]].
+**This is likely to compensate for its very poor range. (as you're literally using your hands)
+*Despite being Level 65, it does significantly more damage than Durendal, another <span style="color:#970DAA">Legendary</span> of the same level.
+**'''Fist'''<nowiki/>'s damage is much closer to [[Formaug's Demise]], [[Divine Kaleido]], [[Valikaze]] and [[Rosa Expanse]].
+**Like its critical chance, this is likely to compensate for its range.
+*
+[[Category:Legendary]]
+[[Category:Level 65]]
+[[Category:Weapons]]
+[[Category:Longsword]]
+[[Category:Entoloma Gloomlands]]
+[[Category:F7]]
+[[Category:Boss Drop]]
+[[Category:Items]]

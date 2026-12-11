@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Data Shard Icon In-game.png | Icon
+Data Shard In-game.png | In-game
+</gallery>
+|type=Spear
+|rarity=Legendary
+|level=135
+|dmg=Clean: 1,735
+Max: 3,470
+|crit=21%
+|abilities=*+4% Health Regeneration
+*+5% Stamina Regeneration
+|cost=No price found
+|obtain=[[Ka, the Mischief]]|description=TBA}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 135 Spear, dropped from [[Ka, the Mischief]] in [[Hypersiddia]]. It has a 21% critical chance and does 1,735 damage. When [[Upgrading|upgraded]] to +20, it does 3,470 damage. In addition, it grants the user a +4% health regeneration buff and +5% stamina regeneration buff.
+
+The drop rate for this item is 0.125% (1/800).
+
+== Trivia ==
+
+* This item was added to [[Ka, the Mischief|Ka, the Mischief's]] drop pool on '''March 26th, 2025'''.
+* '''Sleepy_Nesko''' was the creator of the original design.
+** Later, '''Fluffy_Cyber126''' would redesign it, and that final version would be the one that made it into the game.
+[[Category:Legendary]]
+[[Category:Level 135]]
+[[Category:Hypersiddia]]
+[[Category:F11]]
+[[Category:Spear]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Items]]

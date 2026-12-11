@@ -1,0 +1,41 @@
+{{Unobtainable}}
+{{ItemID}}
+{{Item infobox
+|name=Mecha Javelin
+|image=<gallery>
+Mecha Javelin.png | Icon
+1723370320914.jpg | In-game
+</gallery>
+|type=Spear (Mecha Limited Spear)
+|rarity=Rare
+|level=200
+|dmg=
+Clean: 3,900
+Max: 6,240
+|crit=18%
+|abilities=
+*+9% Health Regeneration
+*+9% Stamina regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 16.000.000
+|obtain=[[Helmfirth Exclusive Shop]]}}
+
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 200 Spear, purchasable for 16,000,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 18% critical chance and does 3,900 damage. When [[Upgrading|upgraded]] to +15, it does 6,240 damage. In addition, it grants the user a +9% health regeneration buff and +9% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on the '''August 3rd, 2024'''.
+
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/Yoshikazu_Yasuhiko Yoshikazu Yasuhiko]|source=[https://en.wikipedia.org/wiki/Gundam Original Design]|desc=The RX-0 Full Armor Unicorn Gundam Plan B is a mecha from the series 'Mobile Suit Gundam: Unicorn.' The design of this mecha, including its axe and shield, is by Yasuhiko Yoshikazu, a well-known mecha designer and animation director in the Gundam franchise and Sunrise team, which is responsible for the production of the anime, is in charge of the visual adaptation.|img=[[File:HBJ.png|260x240px|right]]}}
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Rare]]
+[[Category:Spear]]
+[[Category:Level 200]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

@@ -1,0 +1,39 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.25|type=item}}
+{{Item infobox
+|image = <gallery>
+Shiver.png | Icon
+Shiver In-game.png | In-game
+Rapier1.png | Render
+</gallery>
+|type = Rapier
+|obtain = [[Eternal Blossom Knight]]
+|level = 325
+|rarity = Uncommon
+|crit = 11%
+|dmg = Clean: 10,640
+Max: 14,896
+|abilities=*12% Health regeneration
+*12% Stamina regeneration
+}}
+==Overview==
+'''{{PAGENAME}}''' is a level 325 <span style="color:#2BAA44">Uncommon</span> rapier dropped by the [[Eternal Blossom Knight]] in [[Eternal Garden]]. It does 10,640 damage and has an 11% critical chance. When [[Upgrading|upgraded]] to +10, it does 14,896 damage. In addition, it grants the user a +12% health and stamina regeneration buff.
+
+The drop rate for this item is 3%.
+
+==Trivia==
+*'''{{PAGENAME}}''' was created by [https://www.roblox.com/users/224623638/profile?friendshipSourceType=PlayerSearch MidnightFlameXX]
+
+[[Category:Rapier]]
+[[Category:Items]]
+[[Category:Drop Item]]
+[[Category:Eternal Garden]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 325]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:F12.25]]

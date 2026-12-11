@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Lycophyte Claymore.png | Icon
+LycophyteClaymoreInGame.PNG | In-game
+</gallery>
+|type = Greatsword
+|obtain = [[Forest Wanderer]]
+|level = 72
+|rarity = Uncommon
+|crit = 18%
+|dmg = Clean: 759
+Max: 1,062
+|description=A holographic blade somehow full of lycophytes. It doesn't make much sense but that's just how it is.}}
+
+==Overview==
+<b>Lycophyte Claymore</b> is an <span style="color:#2BAA44">Uncommon</span> level 72 greatsword, dropped by [[Forest Wanderer|Forest Wanderers]] in [[Blooming Plateau]]. It has an 18% critical chance and does 759 damage. When [[Upgrading|upgraded]] to +10, it does 1,062 damage.
+
+The drop rate for this item is 2%
+
+== Trivia ==
+*'''Lycophyte Claymore''' is the second greatsword that has "Claymore" in its name, the first being [[Rock Claymore]].
+* It's similar to [[Jade Blade]] but the outer filler is neon-green.
+*This sword's glowing green blade is very similar in shape to [[Contrition]] and [[Elfie Greatsword]].
+* Lycophyte Claymore has a similar design to [[Hellreaver]], though it is green, smaller, less jagged and doesn't seem to have any metal parts.
+** Another sword that shares similarities to '''Hellreaver''' is [[Rigormortis]].
+[[Category:Blooming Plateau]]
+[[Category:Drop Item]]
+[[Category:F8]]
+[[Category:Level 72]]
+[[Category:Greatsword]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:2HSword]]
+[[Category:Items]]

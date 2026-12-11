@@ -1,0 +1,53 @@
+{{Location_infobox|name = {{PAGENAME}}
+|image = <gallery>
+Atheon's Realm New.png | Current
+Atheon's Realm.png | Old
+</gallery>
+|floor = [[Sector-235|F12]]
+|type = Inhabited
+|theme = F12A
+|inhabitants = 
+* [[File:BossIcon.png|20px]] [[Atheon]]
+* [[File:BossIcon.png|20px]] [[Corrupted Atheon]]
+|level=325|description=A large arena within a volcano where it's ruler, [[Atheon]], resides within.}}
+== Overview ==
+'''{{PAGENAME}}''' is a sub-floor of '''Floor 12'''. The other being [[Sector-235]]. '''{{PAGENAME}}''' can be accessed through a gate behind [[Suspended Unborn]].
+<br style="clear:both;" />
+
+==Drops==
+===Special Boss===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #b33b00" | Enemy
+! style="text-align:center; background-color: #b33b00" | Respawn Time
+! style="text-align:center; background-color: #b33b00" | Health
+! style="text-align:center; background-color: #b33b00" | Exp
+! style="text-align:center; background-color: #b33b00" | Damage
+! class="unsortable" style="text-align:center; background-color: #b33b00" | Vel
+! class="unsortable" style="text-align:center; background-color: #b33b00" | Drops
+|-
+|[[File:BossIcon.png|20px]] '''[[Atheon]]'''
+|1m 30s
+|95,000,000
+|110,000
+|85,000
+|75,000-200,000
+|{{ItemIcon|Rapture}}{{ItemIcon|Exodus}}{{ItemIcon|Judgement}}{{ItemIcon|Laevateinn}}{{ItemIcon|Gungnir}} {{ItemIcon|Infernum Loricam}}{{ItemIcon|Holy Ember}}{{ItemIcon|Geryon}}{{ItemIcon|Nightmaric Aberration Aura}}{{ItemIcon|Mini Atheon}}{{ItemIcon|Undying Flame Essence}}{{ItemIcon|Meteor Shot}}{{ItemIcon|Legendary Upgrade Crystal}}{{ItemIcon|Cosmetic Tags}}
+|-
+|[[File:BossIcon.png|20px]] '''[[Corrupted Atheon]]'''
+|33% chance of appearing instead of Atheon
+|190,000,000
+|220,000
+|148,750
+|150,000-400,000
+|{{ItemIcon|Devil's Apocalypse}}{{ItemIcon|Kraydus}}{{ItemIcon|Hollow Curse}}{{ItemIcon|Devastation}}{{ItemIcon|Death Sealer}}{{ItemIcon|Nova Radiance}}{{ItemIcon|Everblade}}{{ItemIcon|Vicious Spirit Aura}}{{ItemIcon|Cinder Plated Armor}}{{ItemIcon|Infernal Flame Armor}}{{ItemIcon|Vestments Corrupted Armor}} {{ItemIcon|Wrathful Tranquility}} {{ItemIcon|Corrupted Wings}} {{ItemIcon|Corrupted Flame}}
+|}
+
+==Trivia==
+
+*'''{{PAGENAME}}''' is currently one of the three boss rooms to have no mobs except for the boss in it, the other being [[Chamber of the Unknown Lifeform]] and [[Undershroud#Overview|Undershroud]].
+
+[[Category:Locations]]
+[[Category:F12]]
+[[Category:Boss Floor]]
+[[Category:Level 325]]
+[[Category:Mini-Floor]]

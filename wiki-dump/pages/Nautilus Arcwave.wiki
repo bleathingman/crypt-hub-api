@@ -1,0 +1,20 @@
+{{Mob_infobox
+|name=Nautilus Arcwave
+|image=dddddddddddsaaaaa.png
+|type=Mob
+|found=[[Atlantis]]
+|hp=1,500,000
+|exp=18,000
+|dmg=94,000
+|vel=11,000-12,750
+|drops=
+*[[Abyssal Pressure]] [[File:Abyssal Pressure.png|20x20px]]
+*[[Glacial Waveguard]] [[File:GlacialWaveguard.png|20x20px]]}}
+== Overview ==
+'''{{PAGENAME}}''' is a mob found in the mini-floor [[Atlantis]]. When defeated, it grants the player with 18,000 [[Experience]] and 10,000-12,750 [[Vel]]. They have a 1% chance to drop [[Abyssal Pressure]] and [[Glacial Waveguard]], and a 0.0025% chance to drop [[Curse Atlantis]].
+
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:Atlantis]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

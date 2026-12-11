@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Anduril.png | Icon
+AndurilHold.png | In-game
+</gallery>
+|type = Longsword
+|obtain = [[Wattlechin Crocodile]]
+|level = 38
+|rarity = Uncommon
+|crit = 12%
+|dmg = Clean: 260
+Max: 364
+|description =A purple bladed sword, with a black handle guard and darker handle. The main blade has an hourglass shape. }}
+
+== Overview ==
+'''Anduril''' is an <span style="color:#2BAA44">Uncommon</span> level 38 longsword, dropped from [[Wattlechin Crocodile|Wattlechin Crocodiles]] in [[Hidden Wilds]]. It has a 12% critical chance and deals 260 damage. When [[Upgrading|upgraded]] to +10, it does 364 damage.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+*'''Anduril'''<nowiki/>'s n<nowiki/>ame derives from Aragorn's broken and re-mended sword from the movie series ''The Lord of the Rings''.
+*The shape o<nowiki/>f this sword's blade is very similar to [[Heremus]]', just thicker.
+[[Category:Drop Item]]
+[[Category:F4]]
+[[Category:Hidden Wilds]]
+[[Category:Level 38]]
+[[Category:Longsword]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:1HSword]]
+[[Category:Items]]

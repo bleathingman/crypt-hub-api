@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|type = Limited Longsword (Axe)
+|obtain = [[Alpha Killer Bunny]]
+|level = 300
+|rarity = Legendary
+|crit = 12%
+|dmg = Clean: 11,425
+Max: 22,850
+|image = <gallery>
+Pastel Edge.png | Icon
+Pastel-Edge.png | In-game
+Pastel-Edge-2.png | In-game (Dual)
+</gallery>
+|description =  |cost=No price found|abilities=+20% Health Regeneration
++20% Stamina Regeneration}}
+==Overview==
+'''Pastel Edge''' is a <span style="color:#970DAA">Legendary</span> level 300 longsword, dropped by [[Alpha Killer Bunny]] in the [[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]. It has an 12% critical chance and deals 11,425 damage. When [[Upgrading|upgraded]] to +20, it does 22,850 damage. In addition, it grants the user a +20% health regeneration and +20% stamina regeneration buff.
+
+The drop rate for this item is '''0.2% (1/500)'''.
+==Trivia==
+
+[[Category:Longsword]]
+[[Category:Weapons]]
+[[Category:Level 300]]
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:Egg Realm]]
+[[Category:Event]]
+[[Category:1HSword]]
+[[Category:Boss Drop]]
+[[Category:Items]]

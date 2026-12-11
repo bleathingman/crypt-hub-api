@@ -1,0 +1,36 @@
+{{ItemID}}
+
+{{Item infobox
+|type=Battle Axe <small>(Greatsword)</small>
+|rarity=Legendary
+|level=40
+|dmg=Clean: 315
+Maxed: 630
+|crit=18%|abilities=* 1% Health Regeneration
+* 1% Stamina Regeneration|obtain=[[Irath The Lion]]|image=<gallery>
+Dawning Light.png| Icon
+DawningLight.png| In-game
+</gallery>}}
+
+==Overview==
+'''Dawning Light''' is a <span style="color:#970DAA">Legendary</span> level 40 battle axe, dropped from [[Irath the Lion]] in [[Hidden Wilds]]. It has an 18% critical hit chance and deals 315 damage. When [[Upgrading|upgraded]] to +20, it does 630 damage. 
+
+The drop rate for this item is 0.25%.
+
+==Trivia==
+
+*This is the same axe that '''Irath the Lion''' wields.
+**It also resembles [[Hallow's Remnant]] and the original model of [[Ragnarok]]. This is because those two weapons both re-use the model of '''Irath'''<nowiki/>'s axe.
+
+[[Category:Legendary]]
+[[Category:Greatsword]]
+[[Category:Axe]]
+[[Category:F4]]
+[[Category:Hidden Wilds]]
+[[Category:Boss Drop]]
+[[Category:Level 40]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]
+[[Category:Weapons]]

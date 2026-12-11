@@ -1,0 +1,22 @@
+{{Contributor item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Exitium Regis Temp Icon.png | Icon
+Exitium Regis In-game.png | In-game
+</gallery>
+|cost=Untradable
+|type=Regis (Longsword)
+|rarity=Tribute
+|level=1
+|dmg=50,000
+|crit=30%
+|abilities=+40% Health and Stamina Regeneration
+}}
+==Overview==
+<b>{{PAGENAME}}</b> is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 1 Longsword. This weapon can not be dropped as it is a [[Contributors Weapons|Contributor Weapon]] made for [https://www.roblox.com/users/155428194/profile o13ENo]. It has a 30% critical chance and does 50,000 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +40% health and stamina regeneration buff.
+
+This weapon was created for '''o13ENo''''s contributions to Swordburst 2 game.
+
+==Trivia==
+[[Category:Weapons]]

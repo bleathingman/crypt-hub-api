@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Necrobrand Longsword.png | Icon
+NecrobrandLongsword.png | In-game
+</gallery>
+|type = Longsword
+|obtain = [[Helmfirth Weapon Shop]]
+|level = 52
+|rarity = Common
+|crit = 12%
+|dmg = Clean: 445
+Max: 623
+|cost=[[File:ShopVelIcon.png|20px]] 23,750
+|description=A replica of one of a fabled warrior's pair of longswords.}}
+
+== Overview ==
+'''Necrobrand Longsword''' is a <span style="color:#AEAEAE">Common</span> level 52 longsword, purchasable for 23,750 [[Vel]] at the [[Helmfirth Weapon Shop]] in [[Helmfirth]]. It has a 12% critical chance and deals 445 damage. When [[Upgrading|upgraded]] to +10, it does 623 damage.
+
+== Trivia ==
+*'''Necrobrand Longsword''' was added in '''Version 57'''  on '''November 28th, 2017'''.
+* The '''Necrobrand Longsword''' is frequently paired with [[Ethereum]] to cosplay as the character [https://swordartonline.wikia.com/wiki/Kirigaya_Kazuto Kirito] from the anime [https://en.wikipedia.org/wiki/Sword_Art_Online Sword Art Online]. [[Endarkener]] is often used in place of this sword, too.
+* The '''Necroband Longsword''' is similar to the [https://swordartonline.wikia.com/wiki/Night_Sky_Sword Night Sky Sword] which is used by Kirito in the 4th Arc [https://swordartonline.wikia.com/wiki/Alicization_Arc Sword Art Online: Alicization], crafted using the materials grown from the demon tree [https://swordartonline.wikia.com/wiki/Eugeo Eugeo] had destroyed using the [https://swordartonline.wikia.com/wiki/Blue_Rose_Sword Blue Rose Sword]
+* Despite being a common-tier shop item, it outdamages a +15 [[Sandstorm]] by one damage.
+[[Category:Common]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Level 52]]
+[[Category:Longsword]]
+[[Category:Shop Item]]
+[[Category:Weapons]]
+[[Category:1HSword]]

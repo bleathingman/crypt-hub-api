@@ -1,0 +1,47 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Hallow Christmas.png | Icon
+HallowchristmasFront.png | In-game (Front)
+Screenshot 2025-12-28 002757.png | In-game (Back)
+</gallery>
+|type = Armor
+|rarity = Tribute
+|level = 425
+|def = Clean: 627,000
+Max: 877,800
+|obtain = [[Crystal Forge|Nightmares Forged]]
+|abilities=
+* +55% Health Regeneration
+* +55% Stamina Regeneration
+|desc=
+|cost=Untradeable}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a level 425 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Armor crafted in [[Crystal Forge|Nightmares Forged]] in [[Permafrost Purgatory]]. At base, it provides the player with 627,000 defense, and when [[Upgrading|upgraded]] to +20, it provides the player with 877,800 defense. In addition, it grants the user +55% health and +55% stamina regeneration, making this the armor with the highest regeneration on both stamina and health.
+
+To craft this item you need:
+*800x [[Nightmarish Candies|Nightmarish Eye Candy]] [[File:Nightmarish Eye Candy1.png|20x20px]]
+*800x [[Nightmarish Candies|Nightmarish Ghost Candy]] [[File:Nightmarish Ghost Candy1.png|20x20px]]
+*800x [[Nightmarish Candies|Nightmarish Skull Candy]] [[File:Nightmarish Skull Candy1.png|20x20px]]
+*800x [[Nightmarish Candies|Nightmarish Spider Candy]] [[File:Nightmarish Spider Candy1.png|20x20px]]
+*40x [[Nightmare Craft Items|Dark Energy]] [[File:Dark Energy.png|20x20px]]
+*2x [[Nightmare Craft Items|Nightmarish Lower Wings]] [[File:Nightmarish Lower Wings.png|20x20px]]
+*2x [[Nightmare Craft Items|Nightmarish Upper Wings]] [[File:Nightmarish Upper Wings.png|20x20px]]
+<br style="clear:both;" />
+
+== Trivia ==
+*On the early days of the event the armor used to give 6% stamina and health regeneration only.
+*This armor gives the most stamina regeneration out of any armor in the game.
+**Combining {{PAGENAME}} with dual [[Apotheosis]] or [[Nightmare Cape]] and dual [[Galactic Demolisher]] or [[King's Current]] gives the player 236% health and stamina regeneration. The highest stamina regeneration a player can obtain without having [[Angel's Grace]].
+***For some reason, the game will show '''+235%''', ignoring '''1%'''. However, regardless of the build, it will always subtract that '''1%''' because of the '''Hallow Christmas''' armor.
+[[Category:Armor]]
+[[Category:Tribute]]
+[[Category:Level 425]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Regeneration]]
+[[Category:Crafting]]
+[[Category:Event]]

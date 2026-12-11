@@ -1,0 +1,123 @@
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+==Functionality==
+'''Candy Bags''' work thanks to a new mechanic called '''Trick or Treat''', where, when opening a bag, the game decides which outcome you'll get. The probabilities for this vary between the two candy bags. If the game selects '''Treat''', you'll have a small chance of receiving an item. However, if '''Trick''' is chosen, you'll get mostly useless items or a screamer. The probabilities for these outcomes are as follows:
+
+<tabber>
+Small Candy Bag=
+{{Item infobox 
+|name = Small Candy Bag
+|image = <gallery>
+Small Candy Bag.png | Icon
+Candypouch smdddddddddddd.png | Original Intended Design
+</gallery>
+|type = Material
+|rarity = Uncommon
+|obtain = *[[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]] (All Mobs)
+*[[Quests]]
+*[[Locations|All Floors With Mobs]]
+|desc=
+|description=
+|cost=}}
+
+==Overview==
+'''Small Candy Bag''' is a <span style="color:#2BAA44">Uncommon</span> material dropped in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]] or [[Locations|All Floors With Mobs]].
+
+It has a 3% drop chance from all the mobs in the game.
+
+Once you open the candy bag, the chance of getting '''Treat''' is 65%, while '''Trick''' has a 35% chance.
+
+If you get '''Treat,''' the chance of receiving an item is (The first probability is for the item itself, while the second is the actual probability, as it depends on two factors for it to drop.):
+*0.25% (0.1625%) [[Toxic Ooze Aura]] [[File:Toxic Ooze Aura.png|20x20px]]
+*1% (0.65%) [[Black Omen]] [[File:Black Omen.png|20x20px]]
+*1% (0.65%) [[Death Gale]] [[File:Death Gale.png|20x20px]]
+*1% (0.65%) [[Death Grim]] [[File:Death Grim.png|20x20px]]
+*0.5% (0.325%) [[Spooky Craft Items|Cursed Bone]] (x50) [[File:Cursed Bone.png|20x20px]]
+*0.33% (0.2145%) [[Spooky Craft Items|Cursed Energy]] (x50) [[File:Cursed Energy.png|20x20px]]
+*65% (42.25%) [[Candies]] (5-11) [[File:Spooky Eye Candy.png|20x20px]][[File:Dreaded Skull Candy.png|20x20px]][[File:Ghastly Ghost Candy.png|20x20px]][[File:Crawling Spider Candy.png|20x20px]]
+
+On the other hand, if you get '''Trick''', you'll receive:
+
+*50% (32.5%) Makes your head big. 
+*35% (22.75%) Gives 1 [[Vel]]
+*25% (16.25%) Picks One of the 9 jumpscares. 
+*25% (16.25%) Gives 100 [[Common Upgrade Crystal]]s.
+*5% (3.25%)  Makes your character skinny. 
+*<s>1% (0.65%) Spawns [[Tremor]] which will chase the nearest player until the player who spawns him dies or he despawns <small>(Despawns automatically after a min)</small>.</s>
+
+|-|Big Candy Bag=
+
+{{Item infobox
+|name = Big Candy Bag
+|image = Big Candy Bag.png
+|type = Material
+|rarity = Rare 
+|obtain = *[[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]
+*[[Quests]]
+|desc=
+|description=
+|cost=}}
+
+==Overview==
+'''Big Candy Bag''' is a <span style="color:#117CAE">Rare</span> material dropped in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]].
+
+It has a 1% drop chance from all the mobs in '''Spooky Hollow'''.
+
+Once you open the candy bag, the chance of getting '''Treat''' is 75%, while '''Trick''' has a 25% chance.
+
+If you get '''Treat,''' the chance of receiving an item is (The first probability is for the item itself, while the second is the actual probability, as it depends on two factors for it to drop.):
+*0.25% (0.1875%) [[Wraith's Curse Aura]] [[File:Wraith's Curse Aura.png|20x20px]]
+*1% (0.75%) [[Ravaged Guilt]] [[File:Ravaged Guilt.png|20x20px]]
+*1% (0.75%) [[Darkash]] [[File:Darkash.png|20x20px]]
+*0.66% (0.495%) [[Spooky Craft Items|Cursed Bone]] (x100) [[File:Cursed Bone.png|20x20px]]
+*0.44% (0.33%) [[Spooky Craft Items|Cursed Energy]] (x100) [[File:Cursed Energy.png|20x20px]]
+*65% (48.75%) [[Candies]] (13-18) [[File:Spooky Eye Candy.png|20x20px]][[File:Dreaded Skull Candy.png|20x20px]][[File:Ghastly Ghost Candy.png|20x20px]][[File:Crawling Spider Candy.png|20x20px]]
+
+On the other hand, if you get '''Trick''', you'll receive:
+
+*50% (12.5%) Makes your head big. 
+*35% (8.75%) Gives 1 [[Vel]]
+*25% (6.25%) Picks One of the 9 jumpscares. 
+*25% (6.25%) Gives 100 [[Common Upgrade Crystal]]s.
+*5% (1.25%) Makes your character skinny. 
+*<s>1% (0.25%) Spawns [[Tremor]] which will chase the nearest player until the player who spawns him dies or he despawns <small>(Despawns automatically after a min)</small>.</s>
+</tabber>
+==Trivia==
+
+==Jumpscares==
+
+{| class="article-table" border="1" style="background-color:#202020; color:white"
+! Jumpscare
+! Sound effect
+|-
+|[[File:BGM Jumpscare.png|100px]]
+| [[File:BGM jumpscare.mp3|thumb]]
+|-
+|[[File:Max Jumpscare.PNG|100px]]
+| [[File:Jumpscare Maximum.mp3|thumb]]
+|-
+|[[File:Lebon Jumpscare.png|100px]]
+| [[File:I wonder if he wants to sniff me.mp3|thumb]]
+|-
+|[[File:Lone Jumpscare.png|100px]]
+| [[File:Just breathing noises.mp3|thumb]]
+|-
+|[[File:Atomic Jumpscare.png|100px]]
+| [[File:Atomic Jumpscare sound.mp3|thumb]]
+|-
+|[[File:Vieny Jumpscare.png|100px]]
+| [[File:Vieny Jumpscare sound.mp3|thumb]]
+|-
+|[[File:CursedOne Jumpscare.png|100px]]
+| [[File:The scariest jumpscare among them.mp3|thumb]]
+|-
+|[[File:Tremor Jumpscare.png|100px]]
+| [[File:Grief Horror map - Jumpscare.mp3|thumb]]
+|-
+|[[File:Yato Jumpscare.png|100px]]
+| [[File:Crunching noises.mp3|thumb]]
+|}
+
+[[Category:Rare]]
+[[Category:Consumable]]
+[[Category:Items]]
+[[Category:Spooky Hollow]]

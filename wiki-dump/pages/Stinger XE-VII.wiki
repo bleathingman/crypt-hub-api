@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Stinger XE-VII Icon.png | Icon
+Stinger XE-VII ingame image.png | In-game
+</gallery>
+Stinger_XE-VII_ingame_image.png
+| type = Longsword
+| level = 250
+| rarity = Rare
+| crit = 12%
+| dmg = Clean: 5,556
+Max: 8,889
+| obtain = [[Radio Slug]]
+| description =???
+| abilities =
+* 5% Stamina Regeneration
+* 3% Health Regeneration
+|cost=None}}
+== Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 250 Longsword, dropped by [[Radio Slug]] in [[Sector-235]]. It has a 15% critical chance and does 5,556 damage. When [[Upgrading|upgraded]] to +15, it does 8,889 damage. In addition, it grants the user a 3% health regeneration and 5% stamina regeneration buff.
+
+This is used in crafting [[Galactic Demolisher]]. [[File:Galactic Demolisher.png|25x25px]]
+
+The drop rate for this item is 1%.
+
+==Trivia==
+*Despite the item type being a Longsword, this weapon takes the appearance of a dagger.
+*This was the fourth dagger to be added into the game.
+
+[[Category:Rare]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 250]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Weapons]]

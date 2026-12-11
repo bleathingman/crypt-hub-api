@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name=Demon Pride|type=Greatsword (Axe)|rarity=Legendary|dmg=Damage based on level.
++109 per level|abilities=* 20% Health Regeneration
+* 25% Stamina Regeneration|obtain=[[Skeletal Mage]]|level=350|image=<gallery>
+Demon Pride.png | Icon
+Demon Pride Front.png | In-game (Front)
+DemonPrideBack.png | In-game (Back)
+</gallery>|crit=28%|description=|cost=[[Market]]}}
+
+== Overview ==
+'''Demon Pride''' is a <span style="color:#970DAA">legendary</span> level 350 greatsword, dropped by [[Skeletal Mage]] in [[Permafrost Purgatory]]. It has a 28% Critical Chance. It's not upgradable. In addition, it grants the user a 20% Health regeneration and a +25% Stamina regeneration buff.
+
+The drop rate for this item is 0.5%
+
+== Trivia ==
+* This weapon was added to the game on '''December 15th, 2025'''.
+* Despite being in Greatsword category, it is classified as "Limited Scythe".
+*On '''March 8th, 2026''', the drop rate of this item changed from '''0.25%''' to '''0.5%'''.
+
+[[Category:Event]]
+[[Category:Legendary]]
+[[Category:Items]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Permafrost Purgatory]]
+[[Category:Level 350]]
+[[Category:Damage Scaling]]

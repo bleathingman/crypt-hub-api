@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Item infobox
+|type = Rapier
+|image = <gallery>
+Requiem.png | Icon
+Requiem-IG.png | In-game
+</gallery>
+|dmg = Clean: 1,086
+Max: 2,172
+|crit = 11%
+|abilities =
++6% Stamina Regeneration
+|rarity = Legendary
+|level = 85
+|obtain = [[Mortis the Flaming Sear]]
+|cost=None}}
+
+== Overview ==
+'''Requiem''' is a <span style="color:#970DAA">Legendary</span> level 85 rapier, dropped by [[Mortis the Flaming Sear]] in [[Va' Rok]]. It has an 11% critical chance and deals 1,086 damage. When [[Upgrading|upgraded]] to +20, it does 2,172 damage. In addition, it grants the user a +6% stamina regeneration buff.<br>'''{{PAGENAME}}''' is an [[OML]] along with only '''six''' other weapons.
+
+This is used in crafting [[Redemption]]. [[File:Redemption.png|25x25px]]
+
+The drop rate for this item is 0.25%.
+
+== Trivia ==
+* This is the first <span style="color:#970DAA">Legendary</span> rapier in the game.
+* The word <i>requiem</i> is defined as "a mass for the repose of the souls of the dead", which aligns with the theme of '''Va' Rok'''.
+* Unlike the other weapons within '''Va' Rok''' (and the floor itself), '''Requiem''' is much less grim in appearance due to its bright white and pastel yellow color scheme.
+** This sword's color palette matches more with [[Divine Platemail]] than [[Chaos Platemail]].
+* Many players refer to the name of this as "'''Req''' as a shortened nickname.
+* Before [[Va' Rok|Floor 9's]] nerf, '''Requiem''' had a 9% stamina regen.
+*This weapon is used in the crafting of [[Redemption]], in which its core blade design seems to roughly be a pair of '''Requiem''' fused together.
+[[Category:Weapons]]
+[[Category:Rapier]]
+[[Category:F9]]
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:Level 85]]
+[[Category:Va' Rok]]
+[[Category:Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Items]]

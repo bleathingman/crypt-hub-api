@@ -1,0 +1,44 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Crafter's Outfit.png | Icon
+Crafter_Front.png | In-game (Front)
+Crafter Back.png | In-game (Back)
+</gallery>
+|type = Attire <small>(Armor)</small>
+|rarity = Common
+|level = 15
+|def = Clean: 175
+Max: 245
+|obtain = <s>[[Item Crystal]]</s> <small>(formerly)</small>
+|description=An outfit that consists of a brown vest that is worn over a white shirt, black pants, and brown shoes. While worthless in combat, it is valued highly among collectors.|abilities=*+4% Stamina Regeneration
+*+6% Health Regeneration}}
+
+== Overview ==
+<b>Crafter's Outfit</b> is <span style="color:#AEAEAE">Common</span> level 15 attire, which used to drop from the [[Item Crystal]] in [[Virhst Woodlands]]. At base, it provides 175 defense. When [[Upgrading|upgraded]] to +10 it provides the player 245 defense, as well as a [[Cosmetic Tags|Cosmetic Tag]], if you collect this attire and its four [[Item Database|counterparts]].
+
+==Trivia==
+*This armor was originally <span style="color:#117CAE">Rare</span>, though its rarity was lowered to <span style="color:#AEAEAE">Common</span>.
+*This armor's texture was originally created by [https://www.roblox.com/users/266280/profile Blotnik].
+*'''Crafter's Outfit''' was first introduced in [[Early Access]].
+* It is generally believed that '''Crafter's Outfit''' became unobtainable due to excessive player-killing over who was grinding the '''Item Crystal'''.
+**This was also likely the reason for the later removal of the '''Item Crystal''' in [[Avalanche Expanse|Floor 3]] which caused the [[Whal Leather Cloak]] to become unobtainable.
+*This is both the 1st attire and crafters variant to be added to the game.
+*This armor originally came from the game ''Swordburst Online''. In that game, it was only obtainable through purchasing the [[w:c:SAOB:(Tailor) Starter Pack|(Tailor) Starter Pack]] or trading.
+*'''Crafters Outfit's''' defense is identical to that of '''Whal Leather Cloak''', presumably because they both serve the purpose of vanity items.
+*This item is often used as a trading outfit or a vanity item.
+*While having lost some of its glory due to its colored variants being added, <s> it has regained some of said glory by being used in the making of [[Red Crafter's Outfit]].</s>
+*As of the 2023 Easter Event, '''Crafter's Outfit''' defense was buffed to 175 defense.
+
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Virhst Woodlands]]
+[[Category:F1]]
+[[Category:Attire]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Common]]
+[[Category:Level 15]]
+[[Category:Health]]
+[[Category:Crafter's]]

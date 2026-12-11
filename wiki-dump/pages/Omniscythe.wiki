@@ -1,0 +1,47 @@
+{{ItemID}}
+{{Unobtainable|desc=This item item is no longer obtainable, it's only available through trading of this item or the [[Gift of Shards]].}}
+{{Item infobox
+|name= {{PAGENAME}}
+|rarity = Legendary
+|level = 275
+|dmg = Clean & Max: 18,800
+|abilities = *-2% Stamina Regeneration
+*18% Health Regeneration
+|image=<gallery>
+Omniscythe.png | Icon
+Omniscytheyesphaseroom.gif | In-game (Effect + Animation)
+Omniscythe Temp Model.png | In-game (Old Animation)
+Omniscythe In-game Temporary GIF.gif | In-game GIF (Old)
+Omniscythe In-game Temporary.png | In-game (Old)
+Omniscythe Temp In-game GIF.gif | In-game GIF (Old)
+Omniscythe Temporary Model.png | Render (Old)
+Omniscythe In-game.webp | In-game (Oldest)
+Omniscythe In-game GIF.gif | In-game GIF (Oldest)
+</gallery>
+|type=Limited Scythe
+|crit=18%
+|obtain= [[Gift System|Gift of Shards]]
+|description=
+|cost=None
+}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 275 Scythe that is obtained from the [[Gift System|Gift of Shards]] during the 2023 Winter Event. It has an 18% critical chance and does 18,800 damage. This item is not upgradable. In addition, it grants the user a -2% stamina regeneration and 18% health regeneration buff.
+
+== Trivia ==
+*This weapon is highly unique due to its color-changing model.
+*This weapon cannot be deleted by choosing the “Delete” option in your inventory.
+**[[Ruby Edge]] was the first weapon to have no delete option.
+*On May 3rd, 2024, this weapon's model was updated with different textures and twice the color change speed (see "In-game GIF (Old/Oldest)" above for comparison).
+*A temporary model has been implemented while a new one is being developed to prevent lag/FPS drops (see "In-game"/"Render" above).
+**This is already fixed.
+
+[[Category:Legendary]]
+[[Category:Level 275]]
+[[Category:Event Item]]
+[[Category:Weapons]]
+[[Category:Event]]
+[[Category:Scythe]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]

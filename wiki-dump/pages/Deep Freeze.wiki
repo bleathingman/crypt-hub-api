@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Deep Freeze.png | Icon
+DeepFreezeInGame.PNG | In-game
+</gallery>
+|type = Longsword
+|rarity = Uncommon
+|level = 32
+|dmg = Clean: 181
+Max: 253
+|crit = 12%
+|obtain = [[Ice Elemental]]
+|description = This sword has the same exact design as the Cyclone Blade but it has a cooler-colored palette to match the cold icy floor.
+}}
+
+== Overview ==
+'''Deep Freeze''' is an <span style="color:#2BAA44">Uncommon</span> level 32 longsword, dropped by [[Ice Elemental]]s in [[Avalanche Expanse]]. It has a 12% critical chance, and deals 181 damage. When upgraded to +10, it does 253 damage.
+
+The drop rate for this item is 2%.
+<br style="clear:both;" />
+
+== Trivia ==
+*'''Deep Freeze''' has a similar design to [[Blade of Grass]] and has the same colors as [[Chilling Edge]].
+* This sword has the same model as [[Cyclone Blade]].
+* Deep Freeze was once a Common.
+[[Category:Avalanche Expanse]]
+[[Category:Drop Item]]
+[[Category:F3]]
+[[Category:Longsword]]
+[[Category:Weapons]]
+[[Category:Uncommon]]
+[[Category:Level 32]]
+[[Category:1HSword]]
+[[Category:Items]]

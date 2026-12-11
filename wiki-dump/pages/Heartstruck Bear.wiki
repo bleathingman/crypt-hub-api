@@ -1,0 +1,40 @@
+{{NoItem}}
+{{Unobtainable}}
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Heartstruck Bear.png | Icon
+Heartstruck Bear in game.png | In-game
+HB RF.png | Real Color
+Heartstruck Bear in game 2.png | In-game 2
+Heartstruck Bear in game GIF.gif | In-game GIF
+Pity HB.png | Pity
+</gallery>|type=Companion|rarity=Tribute|level=
+|abilities=
+*+20% Walkspeed
+*Attack Block (It blocks one attack every 10-25 seconds.)
+|cost=None
+|obtain=[[Broken Bearus]]
+|description=Sometime this bear gets really angry and blocks a whole hit of damage!?}}
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 0 ''[[Companions|Companion]]'', dropped by [[Broken Bearus]] in [[Arcadia]] during the 2025 Valentines Event. It grants the user an +20% Walkspeed and Attack Block.
+
+The drop rate for this item is '''0.006%''' (1/16,666). However, it is guaranteed to drop after '''5,000''' kills from the pity system.
+
+===Operation of Block:===
+'''Heartstruck Bear''' skill blocks 100% of the damage from either a normal attack or a boss skill. After activation, the player must wait between a minimum of 10 seconds and up to 25 seconds (based on tests) before the ability can be used again. The type of attack does not matter—once the skill is triggered (indicated by a heart effect on the player), the cooldown must be waited out if the player wants to block another boss attack.
+<br style="clear:both;" />
+
+==Trivia==
+*'''Heartstruck Bear''' for some reason changes color in [[Eternal Garden]] to match the boss's color instead of its dark variant. (see photo above)
+*'''Heartstruck Bear''' is the first item to have an official in-game description.
+*The hint for this new companion came on '''February 14th, 2025''', when [[Broken Bearus]] was shown with its movement animation and another image where it was seen sitting (the idle animation of '''Heartstruck Bear'''), something most assumed was just a way to showcase the design differently. It was later added as a new companion drop from [[Broken Bearus]] on '''March 26th, 2025'''.
+**Originally, the new companion was expected to be a mini-[[Atheon]], since on '''January 28th, 2025''', [[Developers|Ayana]] mentioned that one would be added as a new companion alongside the upcoming drops for that date.
+***In '''May 31st, 2026''', [[Mini Atheon]] is added to the game.
+
+[[Category:Tribute]]
+[[Category:Item]]
+[[Category:Arcadia]]
+[[Category:Weapons]]
+[[Category:Level 0]]
+[[Category:Untradable]]
+[[Category:Companions]]
+[[Category:Pity]]

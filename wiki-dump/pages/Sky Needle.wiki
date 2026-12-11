@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item_infobox
+| name= {{PAGENAME}}
+| type= Rapier
+| rarity= Legendary
+| level= 250
+| dmg= 520
+| crit= 15%
+| obtain= [[Gift System 2026|Gift of Fractures]]
+| abilities = *+4% Health Regeneration
+*+10% Stamina Regeneration
+| image = <gallery>
+Sky Needle.png | Icon
+Sky Needle ING.png | In-game
+</gallery>
+|cost=Untradeable}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a {{Legendary}} level 250 Rapier, obtained from opening the [[Gift System 2026|Gift of Fractures]] during the [[Gift System 2026|2026 Gift Hunt]]. It has an 15% critical chance and does 520 damage. This weapon cannot be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a +4% health regeneration and +10% stamina regeneration buff.
+
+The drop rate for this item is '''100%''' when opening the '''Gift'''.
+
+== Trivia ==
+*'''{{PAGENAME}}''' has extremely low damage despite being level 250.
+**If compared with other legendaries of the same level, its damage seems to be a mistake due to a missing 0.
+
+[[Category:Legendary]]
+[[Category:Rapier]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 250]]
+[[Category:Items]]
+[[Category:Weapons]]

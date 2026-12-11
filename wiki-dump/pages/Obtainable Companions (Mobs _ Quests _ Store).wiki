@@ -1,0 +1,107 @@
+==List of Droppable/Non-Robux/Bundles/Store Companions==
+
+<tabber>
+Atheon Realm =
+{| class="fandom-table" style="text-align:center; width: 100%"
+! Companion
+! In-game Image
+! In-game Gif
+|- <span id="1"></div>
+{{Pets Gallery
+| title = Mini Atheon
+| icon = Mini Atheon.png
+| image1 = Mini Atheon Equipped.png
+| image2 = Miniatheon.gif
+| obtain = [[Atheon]]
+| chance = 1/5,000
+| stats = +20% Speed Boost, +25% Jump Boost 
+| skill = Every 10 seconds, Atheon does a nuke dealing 200% your current equipped weapon's damage.
+}}
+|}
+
+|-| Valentine's Day = 
+{| class="fandom-table" style="text-align:center; width: 100%"
+! Companion
+! In-game Image
+! In-game Gif
+|-
+{{Pets Gallery
+| title = Heartstruck Bear
+| icon = Heartstruck Bear.png
+| image1 = Heartstruck Bear in game.png 
+| image2 = Heartstruck Bear in game GIF.gif
+| obtain = [[Broken Bearus]]
+| chance = 1/16,666
+| stats = +20% Speed Boost
+| skill = Attack Block (It blocks one attack every 10-25 seconds).
+| unobtainable = yes
+}}
+|}
+
+|-| Events = 
+{| class="fandom-table" style="text-align:center; width: 100%"
+! Companion
+! In-game Image
+! In-game Gif
+|-
+{{Pets Gallery
+| title = Glorp
+| icon = Glorp.png
+| image1 = GlorpING.png
+| image2 = Glorp Abducting Skill.gif
+| obtain = [[Developers|From BGM]]
+| chance = 100%
+| stats = +40% Jump Boost
+| skill = Stuns enemies for 3 seconds with a cooldown of 5 seconds.
+| unobtainable = yes
+}}
+|-
+{{Pets Gallery
+| title = Pink Kitty
+| icon = Pink Kitty.png
+| image1 = Pink Cat do something .gif
+| image2 = Pink Kitty closed up.gif
+| obtain = [[Developers|From Nam1chu]]
+| chance = 100%
+| stats = +10% Speed Boost, +20% Jump Boost
+| unobtainable = yes
+}}
+|}
+
+|-| Forge = 
+{| class="fandom-table" style="text-align:center; width: 100%"
+! Companion
+! In-game Image
+! In-game Gif
+|-
+{{Pets Gallery
+| title = Hellfire Pumpkin
+| icon = Hellfire Pumpkin.png
+| image1 = Hellfire Pumpkin-IG.PNG
+| image2 = Hellfire PumpkinGif.gif
+| obtain = [[Crystal Forge]]
+| chance = 100%
+| stats = +20% Jump Boost
+| skill = Lifesteal (Healing for 40% of the equipped weapon)
+| unobtainable = yes
+}}
+|}
+
+|-| Bundle/Store = 
+{| class="fandom-table" style="text-align:center; width: 100%"
+! Companion
+! In-game Image
+! In-game Gif
+|-
+{{Pets Gallery
+| title = Mini Maxwell
+| icon = Mini Maxwell.png
+| image1 = Mini Maxwell In-Game.png.png
+| image2 = "???".png
+| obtain = [[Bundles]]
+| chance = 100%
+| stats = +20% Speed Boost, +40% Jump Boost
+| unobtainable = yes
+}}
+|}
+</tabber>

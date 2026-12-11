@@ -1,0 +1,44 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Arctic Ignition.png | Icon
+Arctic Ignition in-game.png |In-game
+</gallery>
+|type = Limited Greatsword <small>(Axe)</small>
+|obtain = [[Vyroth, The Frostflame]]
+|level = 290
+|rarity = Legendary
+|crit = 18%
+|dmg = 22,750
+|description =
+|cost=None
+|abilities=*10% Health Regeneration
+*10% Stamina Regeneration
+}}
+
+== Overview ==
+'''Arctic Ignition''' is a <span style="color:#970DAA">Legendary</span> level 290 Greatsword (Axe) dropped by [[Vyroth, The Frostflame]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has an 18% critical chance and deals 22,750 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +10% stamina and health regeneration buff.
+
+The drop rate for this item was 0.2%.
+
+== Trivia ==
+
+* This is the first <span style="color:#970DAA">Legendary</span> axe in the game that is from an event.
+* The axe head has a somewhat similar shape as [[Ragnarok]]'s.
+
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Boss Drop]]
+[[Category:Axe]]
+[[Category:Level 290]]
+[[Category:Event Boss Drop]]

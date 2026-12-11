@@ -1,0 +1,75 @@
+[[File:Contributor Plushies ICON.png|center|thumb]]
+==Plushie List==
+{| class="fandom-table" style="text-align:center;">
+!Plushie
+!Idle
+!Walking
+|-
+{{Pets Gallery
+| title = Lebond Plushie
+| icon = Lebond PLUSHIE.png
+| image1 = Lebond GIF.gif
+| image2 = Lebond Walking.gif
+| stats = +10% Speed Boost, +10% Jump Boost 
+}}
+|-
+{{Pets Gallery
+| title = Reizo Plushie
+| icon = Reizo PLUSHIE.png
+| image1 = Reizo GIF.gif
+| image2 = Reizo Walking.gif
+| stats = +10% Speed Boost, +10% Jump Boost 
+}}
+|-
+{{Pets Gallery
+| title = Lone Plushie
+| icon = Lone PLUSHIE.png
+| image1 = Lone GIF.gif
+| image2 = Lone Walking.gif
+| stats = +10% Speed Boost, +10% Jump Boost 
+}}
+|-
+{{Pets Gallery
+| title = Vieny Plushie
+| icon = Vieny PLUSHIE.png
+| image1 = Vieny GIF.gif
+| image2 = Vieny Walking.gif
+| stats = +10% Speed Boost, +10% Jump Boost 
+}}
+|-
+{{Pets Gallery
+| title = Yato Plushie
+| icon = Yato PLUSHIE.png
+| image1 = Yato GIF.gif
+| image2 = Yato Walking.gif
+| stats = +10% Speed Boost, +10% Jump Boost 
+}}
+|-
+{{Pets Gallery
+| title = BGM Plushie
+| icon = BGM PLUSHIE.png
+| image1 = BGM GIF.gif
+| image2 = BGM Walking.gif
+| stats = +10% Speed Boost, +10% Jump Boost 
+}}
+|-
+{{Pets Gallery
+| title = Axio Plushie
+| icon = Axio PLUSHIE.png
+| image1 = Axio GIF.gif
+| image2 = Axio Walking.gif
+| stats = +10% Speed Boost, +10% Jump Boost 
+}}
+|}
+==Trivia==
+*These plushies started as a simple joke from the developers until [https://www.roblox.com/users/478848349/profile Vieny] asked the community if they want it to be actually added.
+
+
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]

@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item infobox
+|image = <gallery>
+Blood Sabre.png | Icon
+Blood Sabre ING.png | In-game
+Blood Sabre GIF.gif | Effect
+</gallery>
+|type = Katana
+|obtain = [[Gift System 2026|Gift of Rats]]
+|level = 400
+|rarity = Legendary
+|crit = 24%
+|dmg = 58,000
+|description = 
+|abilities= *+6% Health Regeneration
+*+35% Stamina Regeneration
+|cost=Untradeable
+}}
+== Overview ==
+<b>{{PAGENAME}}</b> is a {{Legendary}} level 400 Katana, obtained from opening the [[Gift System 2026|Gift of Rats]] during the [[Gift System 2026|2026 Gift Hunt]]. It has an 24% critical chance and does 58,000 damage. This weapon cannot be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a +6% health regeneration and +35% stamina regeneration buff.
+
+The drop rate for this item is '''100%''' when opening the '''Gift'''.
+
+==Trivia==
+
+[[Category:Level 400]]
+[[Category:Legendary]]
+[[Category:Katana]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]

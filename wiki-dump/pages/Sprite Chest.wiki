@@ -1,0 +1,60 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:SpriteChest-1-.png|centre|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Inner Workings
+| icon = Innerworkings.png
+| image1 = Inner.png
+| image2 = Inner Workings GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Pollen
+| icon = Pollen.png
+| image1 = Pollens.png
+| image2 = Pollen GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Cross
+| icon = Cross.png
+| image1 = Crosss.png
+| image2 = Cross GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = 1up
+| icon = 1-Up.png
+| image1 = 1ups.png
+| image2 = 1up GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Ghastly
+| icon = Ghastly.png
+| image1 = Gastly.png
+| image2 = Ghastly GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Angelic
+| icon = Angelic.png
+| image1 = Angekl.png
+| image2 = Angelic GIF.gif
+}}
+|}
+
+[[Category:Chest]]
+[[Category:Aura]]
+[[Category:Burst Store]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Accessory]]
+[[Category:Accessories]]
+[[Category:Items]]
+[[Category:Robux]]

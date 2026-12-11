@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox
+|type = Accessory (Shield)
+|image = <gallery>
+Righteous_Shield.png | Icon
+right.png | In-game
+</gallery>
+|def = 875
+|level = 65
+|abilities =
+* +2% Health Regeneration
+* +2% Stamina Regeneration
+|rarity = Rare
+|obtain = [[Smashroom the Mushroom Behemoth]]
+|description=A shield with a beautiful blue, white and yellow color scheme that emanates righteousness.}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 65 accessory, dropped by [[Smashroom|Smashroom the Mushroom Behemoth]]. It has 875 defense and grants +2% health and stamina Regeneration.
+
+This item has a 3% drop chance.
+== Trivia ==
+*<b>{{PAGENAME}}</b> is the first rare shield added to the game.
+
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Rare]]
+[[Category:Shields]]
+[[Category:Drop Item]]
+[[Category:F7]]
+[[Category:Entoloma Gloomlands]]
+[[Category:Boss Drop]]
+[[Category:Level 65]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]

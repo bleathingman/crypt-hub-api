@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Divine Ruin.png | Icon
+Divine Ruin ING.png | In-game
+Divine Ruin Effects.gif | Effect
+</gallery>
+|type= Limited Light Dark Sword (Longsword)
+|rarity=Legendary
+|level=375
+|dmg=Clean: 22,450
+Max: 44,900
+|crit=28%
+|abilities=*+32% Health Regeneration
+*+20% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 175,000,000
+|obtain=[[Helmfirth Exclusive Shop]]|description=TBA}}
+
+== Overview ==
+'''Divine Ruin''' is a <span style="color:#970DAA">Legendary</span> level 375 Longsword, purchasable for 175,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]]. It has a 28% critical chance and does 22,450 damage. When [[Upgrading|upgraded]] to +20, it does 44,900 damage. In addition, it grants the user a +32% health regeneration buff and +20% stamina regeneration buff.
+
+
+== Trivia ==
+*This weapon was added to the [[Helmfirth Exclusive Shop]] on '''September 21st, 2025''' but was later removed due to unknown reasons. It was re-added on '''September 23rd, 2025.'''
+*This weapon has an built-in aura. (<small>See effect for details)</small>
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:Level 375]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item_infobox
+|name=Seabed Blade
+|image=<gallery>
+Seabed Blade.png | Icon
+SeaBed.png | In-Game
+</gallery>
+|rarity=Uncommon
+|type=Greatsword
+|obtain=[[Cobalt Darkray]]
+|level=390
+|dmg=Clean: 29,912
+Max: 41,876
+|crit=18%
+|abilities=+13% Health Regeneration
++13% Stamina Regeneration}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Uncommon}} level 390 greatsword, dropped by [[Cobalt Darkray]] in [[Atlantis]]. It has a 18% critical chance and deals 29,912 damage. When upgraded to +10, it deals 41,876 damage. In addition, it grants the user a 13% health and stamina regeneration buff.
+
+The drop rate of this item is '''2% (1/50)'''.
+
+== Trivia ==
+* This weapon was added to the game on '''October 20th, 2025'''.
+
+
+[[Category:Atlantis]]
+[[Category:Drop Item]]
+[[Category:Uncommon]]
+[[Category:Greatsword]]
+[[Category:Weapons]]
+[[Category:Level 390]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]
+[[Category:Boss Drop]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

@@ -1,0 +1,27 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Desert Needle.png | Icon
+Desertneedle_ingfix.PNG | In-Game
+</gallery>
+|type = Rapier
+|obtain = [[Advanced Shop]]
+|level = 43
+|rarity = Common
+|crit = 11%
+|dmg = Clean: 324
+Max: 453
+|cost=[[File:ShopVelIcon.png|20px]] 18,000
+}}
+
+== Overview ==
+'''Desert Needle''' is a <span style="color:#AEAEAE">Common</span> level 43 rapier, purchasable for 18,000 [[Vel]] at the [[Advanced Shop]] in [[Arcadia]]. It has an 11% critical chance and deals 324 damage. When [[Upgrading|upgraded]] to +10, it does 453 damage.
+
+== Trivia ==
+* Despite being a shop item, the design and name are more suitable for an item from the [[Desolate Dunes]] than in the '''Advanced Shop'''.
+[[Category:Weapons]]
+[[Category:Shop Item]]
+[[Category:Advanced Shop]]
+[[Category:Common]]
+[[Category:Rapier]]
+[[Category:Level 43]]

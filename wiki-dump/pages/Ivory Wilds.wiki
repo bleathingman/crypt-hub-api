@@ -1,0 +1,46 @@
+{{Location infobox
+|image = IvoryWilds.png
+|theme = F4
+|floor = [[Hidden Wilds|F4]]
+|level = 38
+|type = Inhabited
+|inhabitants = *[[Wattlechin Crocodile]]
+*[[Treehorse]]
+}}
+== Overview ==
+'''The Ivory Wilds''' is an area in the [[Hidden Wilds]]. It is in between [[The Ever Reaching Tropics]] and [[Paradise Cove]]. It generally just consists of various trees and a dark brown path. It is a considerably small area with only two different mobs that spawn in it, the [[Wattlechin Crocodile]] and the [[Treehorse]].
+
+==Trivia==
+*Prior to the remaster of '''Floor 4''', this area had a log bridge that led to '''The''' '''Ever-Reaching Tropics'''. This bridge was moved to much later in the path.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #459329" | Enemy
+! style="text-align:center; background-color: #459329" | Respawn Time
+! style="text-align:center; background-color: #459329" | Health
+! style="text-align:center; background-color: #459329" | Exp
+! style="text-align:center; background-color: #459329" | Damage
+! class="unsortable" style="text-align:center; background-color: #459329" | Vel
+! class="unsortable" style="text-align:center; background-color: #459329" | Drops
+|-
+|[[Wattlechin Crocodile]]
+|30s
+|2,650
+|180
+|235
+|50 - 90
+|{{ItemIcon|Anduril}} {{ItemIcon|Pirate's Coat}}
+|-
+|[[Treehorse]]
+|30s
+| 3,000
+|190
+|275
+| 50 - 90
+|{{ItemIcon|Leaf Blade}} {{ItemIcon|Summon Tree}}
+|}
+
+[[Category:F4]]
+[[Category:Locations]]
+[[Category:Hidden Wilds]]
+[[Category:Level 38]]

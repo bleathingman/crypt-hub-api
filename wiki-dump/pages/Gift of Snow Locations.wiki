@@ -1,0 +1,33 @@
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left;"
+! style="text-align:center;" | Location
+! style="text-align:center;" | Photo
+|-
+|In the cave with [[Rat]] mini-boss.
+|[[File:Gift of Snow 1.png|thumb|450px]]
+|-
+|By the pathway to [[Rat]] mini-boss, off to the right next to a tree.
+|[[File:Gift of Snow 2.png|thumb|450px]]
+|-
+|Next to the tree on the right of the cave entrance that leads to [[Vyroth, The Frostflame]] & [[Kloff, Marauder of the Frost]].
+|[[File:Gift of Snow 3.png|thumb|450px]]
+|-
+|Close to a tree immediately to the left of spawn.
+|[[File:Gift of Snow 4.png|thumb|450px]]
+|-
+|Behind a tree to the left of the path on the way to [[Krampus]], at the base of the hill.
+|[[File:Gift of Snow 5.webp|thumb|450px]]
+|-
+|Beside [[Vyroth, The Frostflame]]. Left side of its lair.
+|[[File:Gift of Snow 6.jpg|thumb|450px]]
+|-
+|Behind [[Krampus's Manor]] next to a tree.
+|[[File:Gift of Snow 7.png|thumb|450px]]
+|}
+
+==More Locations==
+*Near the center of the three-way crossroad.
+*
+
+[[Category:Information]]
+[[Category:Event]]
+[[Category:Frosty Fields]]

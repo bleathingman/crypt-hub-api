@@ -1,0 +1,296 @@
+{{DISPLAYTITLE:Spooky Hollow (2022)}}
+{{unavailable|type=location|desc=The [[Spooky Hollow (SB2 Event)|Spooky Hollow 2022]] is over.}}
+{{Location_infobox
+|name = Spooky Hollow
+|type = Event
+|theme = HalloweenEvents
+|image = Spookyhollowbanner.PNG
+|floor=[[Redveil Grove|Floor 2]] (Accessed from)
+|level= 21 - 225
+|inhabitants =
+*[https://swordburst2.fandom.com/wiki/Chests#Candy Candy Chest]
+*[https://swordburst2.fandom.com/wiki/Chests#Halloween Halloween Chest]
+*[[Spooky Hollow Shop|Spooky Hollow Shopkeeper]] (NPC)
+*[[Ololoogooogolgolgog]] (NPC)
+* [[Black Widow]]
+* [[Bloodshard Spider]]
+* [[Spiritual Hound]]
+* [[Hostile Omen]]
+* [[Harbinger]]
+* [[Mutated Pumpkin]]
+* [[Stone Gargoyle]]
+* [[Cursed Skeleton]]
+* [[Werewolf]]
+* [[Mud Brute]]
+* [[Sorcerer]]
+* [[Elkwood Giant]]
+* [[File:MinibossIcon.png|20px]] [[Alpha Werewolf]]
+* [[File:MinibossIcon.png|20px]] [[The Cucurbita]]
+* [[File:MinibossIcon.png|20px]] [[Bulswick, the Elkwood Behemoth]]
+* [[File:MinibossIcon.png|20px]] [[Egnor, the Undead King]]
+* [[File:MinibossIcon.png|20px]] [[Magnor, the Necromancer]]
+* [[File:BossIcon.png|20px]] [[Headless Horseman]]
+<center>Removed<Center>
+* <s>[[Pumpkin Reaper]]</s>
+|description=A sinister hollow surrounded by large hills and rock formations.}}
+== Overview ==
+'''Spooky Hollow''' was a limited-time exclusive '''Swordburst 2''' event map accessible by entering the pumpkin portal in [[Redveil Grove]] next to the spawn pad.It consisted of 4 sub-areas.
+
+* [[Sleepy Hollow]]
+* [[Elkwood Wilderness]]
+* [[Royal Burial]]
+* [[Saint Inn]]
+
+This event was released on October 30th, 2022.<br>
+This event ended on December 10th, 2022
+
+==Trivia==
+*This is the third event implemented by the SB2 development team.
+** This was the fourth '''Swordburst 2''' seasonal event, after the [[Gorrock the Grove Protector|Thanksgiving event]], [[Snowflake Gorge (SB2 Event)|Snowflake Gorge]] and the [[Egg Realm (SB2 Event)|Egg Realm]].
+**Like other events, enemies took a set amount of hits to defeat and dealt a fixed percentage of players' health bars, meaning all players are equal in power.
+***Because of this, it was recommended to use accessories with high regeneration boosts rather than defense. It was also possible to 'heal' by switching from a stronger armor to a weaker one.
+*The Halloween event was inspired by a novel called "The Legend of Sleepy Hollow" by Washing Irving 
+**Confusingly, the event's name was "'''Spooky Hollow'''", with the location or region name that appeared in the map being "'''Sleepy Hollow'''"
+**The most significant piece of inspiration came from the novel's "[[Headless Horseman]]," which was the primary boss of the event.
+* This is the first event to have every item outpower the legendary items of the highest main floor.
+**Although the '''Egg Realm''' did have an item that outdamaged the strongest legendaries prior to it ([[Prismatic Apex]]), literally every single item dropped in '''Spooky Hollow''' was more powerful than the legendary items of '''Floor 11''', prior to a series of buffs to '''Floor 11'''<nowiki/>'s buffs and nerfs to most of the '''Spooky Hollow''' item drops.
+***The items from this event also have some of the highest regeneration buffs of any event.
+
+* This event's map resembles a mixture of '''Redveil Grove''' and [[Transylvania]], containing many elements of the latter and the Autumnal style of the former.
+* This is the first event map to contain a shop.
+*Because this map used the updated 2022 Roblox materials, many weapons and accessories looked different than they did in other floors.
+*The [[Spooky Hollow Shop]]'s keeper seems to be the same type of creature as the [[Transylvania Shop]]'s keeper.
+**In '''Spooky Hollow''' it can talk, whereas in '''Transylvania''', the shopkeeper does not.
+*This items from this event were severely nerfed in '''Version 173'''.  
+**These nerfs were reverted in '''Version 174''' with the exception of common items, which still remain at level 21.
+*The [[Pumpkin Reaper]] was removed a month into the event, and replaced by [[the Cucurbita]], a miniboss.
+*Every miniboss in this event is a stronger version of the mobs that surround it.
+**Nearly every miniboss drops the same xp and vel, also dealing the same damage and have the same health.
+*Every mob has its own unique (and usually thematic) drops, with no overlap.
+
+==Drops==
+<h3 style="clear:both;">'''Mobs'''</h3>
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c32903" | Enemy
+! style="text-align:center; background-color: #c32903" | Respawn Time
+! style="text-align:center; background-color: #c32903" | Health
+! style="text-align:center; background-color: #c32903" | Exp
+! style="text-align:center; background-color: #c32903" | Damage
+! class="unsortable" style="text-align:center; background-color: #c32903" | Vel
+! class="unsortable" style="text-align:center; background-color: #c32903" | Drops
+|-
+|[[Black Widow]]
+|30s
+|15 Hits
+|30
+|3%
+|5 - 50
+| {{ItemIcon|Fangtooth}}
+|-
+|[[Bloodshard Spider]]
+|30s
+|30 Hits
+|40
+|4%
+|25 - 50
+| {{ItemIcon|Nightcleave}}
+|-
+|[[Spiritual Hound]]
+|30s
+|30 Hits
+|40
+|4%
+|25 - 50
+| {{ItemIcon|Phantom Shard}}
+|-
+|[[Hostile Omen]]
+|30s
+|35 Hits
+|40
+|4%
+|50 - 75
+| {{ItemIcon|Hallow Merchant}}
+|-
+|[[Harbinger]]
+|30s
+|35 Hits
+|40
+|4%
+|50 - 75
+| {{ItemIcon|Moonlight Catalyst}}
+|-
+|[[Mutated Pumpkin]]
+|30s
+|35 Hits
+|40
+|4%
+|50 - 76
+| {{ItemIcon|Jacko Redeemer}} {{ItemIcon|Hallow’s_Shield}}
+|-
+|[[Cursed Skeleton]]
+|30s
+|35 Hits
+|40
+|4%
+|50 - 75
+| {{ItemIcon|Undead Ranger}} {{ItemIcon|Boneplated Shield}}
+|-
+|[[Mud Brute]]
+|30s
+|40 Hits
+|75
+|5%
+|50 - 100
+| {{ItemIcon|Nightfall}} {{ItemIcon|Noir Cloak}}
+|-
+|[[Stone Gargoyle]]
+|30s
+|40 Hits
+|75
+|5%
+|50 - 100
+| {{ItemIcon|Dismay}}
+|-
+|[[Elkwood Giant]]
+|30s
+|50 Hits
+|100
+|5%
+|50 - 150
+| {{ItemIcon|Sawtooth Blade}}
+|-
+|[[Sorcerer]]
+|30s
+|50 Hits
+|100
+|5%
+|50 - 150
+| {{ItemIcon|Enchanted Whisp}}
+|-
+|[[Werewolf]]
+|45s
+|25 Hits
+|200
+|7%
+|100 - 300
+| {{ItemIcon|Legendary Upgrade Crystal}}
+|}
+
+===Chests===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c32903" | Chests
+! style="text-align:center; background-color: #c32903" | Respawn Time
+! style="text-align:center; background-color: #c32903" | Health
+! style="text-align:center; background-color: #c32903" | Exp
+! class="unsortable" style="text-align:center; background-color: #c32903" | Vel
+! class="unsortable" style="text-align:center; background-color: #c32903" | Drops
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Candy Candy Chest]
+|1m 30s
+|1
+|200
+|1 - 10,000
+| {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Halloween Halloween Chest]
+|1m
+|1
+|150
+|200 - 1,000
+| -
+|}
+
+<h3 style="clear:both;">'''Bosses'''</h3>
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c32903" | Enemy
+! style="text-align:center; background-color: #c32903" | Respawn Time
+! style="text-align:center; background-color: #c32903" | Health
+! style="text-align:center; background-color: #c32903" | Exp
+! style="text-align:center; background-color: #c32903" | Damage
+! class="unsortable" style="text-align:center; background-color: #c32903" | Vel
+! class="unsortable" style="text-align:center; background-color: #c32903" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] [[Alpha Werewolf]]
+|50s
+|100 Hits
+|200
+|15%
+|100 - 300
+| {{ItemIcon|Bloodtome}}
+|-
+|[[File:MinibossIcon.png|20px]] [[The Cucurbita]]
+|45s
+|250 Hits
+|200
+|7%
+|101 - 301
+| {{ItemIcon|Autumn Fright}}
+|-
+|[[File:MinibossIcon.png|20px]] [[Bulswick, the Elkwood Behemoth]]
+|45s
+|250 Hits
+|200
+|7%
+|100 - 300
+| {{ItemIcon|Elkwood Behemoth}} {{ItemIcon|Night’s Blossom}}
+|-
+|[[File:MinibossIcon.png|20px]] [[Egnor, the Undead King]]
+|45s
+|250 Hits
+|200
+|7%
+|100 - 300
+| {{ItemIcon|Hallow’s Remnant}} {{ItemIcon|Plutonic Visage}} {{ItemIcon|Death Spike}}
+|-
+|[[File:MinibossIcon.png|20px]] [[Magnor, the Necromancer]]
+|45s
+|250 Hits
+|200
+|7%
+|100 - 300
+| {{ItemIcon|Rendering Spirit}}
+|-
+|[[File:BossIcon.png|20px]] <b>[[Headless Horseman]]</b>
+|60s
+|600 Hits
+|500
+|10%
+|500 - 1,002
+| {{ItemIcon|Hallowing Eye}} {{ItemIcon|Vampiric Curse}} {{ItemIcon|Midnight Kin}}{{ItemIcon|Spirit Shield}}
+|}
+
+===Mob Removed===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c32903" | Enemy
+! style="text-align:center; background-color: #c32903" | Respawn Time
+! style="text-align:center; background-color: #c32903" | Health
+! style="text-align:center; background-color: #c32903" | Exp
+! style="text-align:center; background-color: #c32903" | Damage
+! class="unsortable" style="text-align:center; background-color: #c32903" | Vel
+! class="unsortable" style="text-align:center; background-color: #c32903" | Drops
+|-
+|<s>[[Pumpkin Reaper]]</s>
+|30s
+|50 Hits
+|125
+|3%
+|350 - 501
+|{{ItemIcon|Autumn Fright}}
+|}
+
+[[Category:Event]]
+[[Category:F2]]
+[[Category:Redveil Grove]]
+[[Category:Spooky Hollow]]
+[[Category:Level 21]]
+[[Category:Level 200]]
+[[Category:Scythe]]
+[[Category:Axe]]
+[[Category:Level 160]]
+[[Category:Level 180]]
+[[Category:The Forge]]
+[[Category:Crystal Forge]]
+[[Category:Shop]]
+[[Category:Locations]]
+[[Category:Respawn Anchor]]
+[[Category:Unavailable]]

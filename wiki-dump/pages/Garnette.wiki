@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+21Nov Old F3-3.png | Icon
+Garnette in-game.png | In-game
+</gallery>
+|type = Greatsword
+|obtain = [[Pearl Guardian]]
+|level = 24
+|rarity = Uncommon
+|crit = 18%
+|dmg = Clean: 95
+Max: 133
+|description = A light yellow textured blade with intricate maroon designs over the weapon. The grip has the same colors as the blade.
+|cost = }}
+
+==Overview==
+'''Garnette''' is an <span style="color:#2BAA44">Uncommon</span> Level 24 Greatsword, dropped by the [[Pearl Guardian]] in [[Redveil Grove]]. it has an 18% critical chance and does 93 damage. When [[Upgrading|upgraded]] to +10, it does 133 damage.
+
+The drop rate of this item is 3%.
+
+== Trivia ==
+* '''Garnette'''<nowiki/>'s orig<nowiki/>inal drop chance was 0.5%, the lowest of any <span style="color:#2BAA44">Uncommon</span> item.
+*As it is a mini<nowiki/>boss drop and it has a unique design, '''Garnette''' is often collected.
+* <nowiki/>The rubies encrusted on '''Garnette'''<nowiki/>'s handle appear to be similar to a semicircle.
+*<nowiki/>'''Garnette''' is the first <span style="color:#2BAA44">Uncommon</span> g<nowiki/>reatsword.
+*In terms of shape, this weapon is incredibly similar to [[Emerald Strike]].
+
+[[Category:Drop Item]]
+[[Category:Items]]
+[[Category:F2]]
+[[Category:Greatsword]]
+[[Category:Level 24]]
+[[Category:Redveil Grove]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:Mini-Boss Drop]]
+[[Category:2HSword]]

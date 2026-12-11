@@ -1,0 +1,31 @@
+{{Ability_infobox
+|image=<gallery>
+Summon Rifle.png | Icon
+Summon Rifle High Detail.png | High detail
+Summon Rifle Neon.png | Neon
+converted.gif | In-use
+</gallery>
+|type=Offensive
+|obtain=[[Ka, the Mischief]]
+|damage= 100% x 8 <small>(800% total)</small>
+<small>(15,000 base)</small>
+
+|cost=45%
+|description=Fire a shot from a summoned rifle.
+|cooldown=8s|effect=}}
+
+==Overview==
+'''{{PAGENAME}}''' is a skill dropped by [[Ka, the Mischief]] in [[Hypersiddia]]. When used, it deals 100% of damage from the user's equipped weapon eight times in three seconds in a splash range <small>(800% total)</small>, consuming 45% of the stamina bar and having a eight second cooldown. If the user does not have a weapon equipped or their weapon does not exceed 15,000 damage after a 100% multiplier, the skill will deal 15,000 damage per shot instead <small>(120,000 total)</small>.
+
+The drop rate for this item is '''0.105% (1/952)'''.
+
+'''This cannot be traded.'''
+
+==Trivia==
+
+* This skill was added to the game on '''October 13th, 2026'''.
+* The user is unable to attack with their weapon or use any other skill while the rifle is firing.
+
+[[Category:Skills]]
+[[Category:Information]]
+[[Category:F11]]

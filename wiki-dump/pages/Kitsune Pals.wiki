@@ -1,0 +1,76 @@
+[[File:Kitsune Pals.png|center|thumb]]
+==Kitsune List==
+{| class="fandom-table" style="text-align:center;">
+!Kitsunes
+!Neutral
+!Aggressive
+|-
+{{Pets Gallery
+| title = Nature Kitsune
+| icon = Nature Kitsune.png
+| image1 = Nature Kitsune Neutral.gif
+| image2 = Nature Kitsune Aggressive.gif
+| stats = +5% Speed Boost, +4% Jump Boost 
+}}
+|-
+{{Pets Gallery
+| title = Lightning Kitsune
+| icon = Lightning Kitsune.png
+| image1 = Lightning Kitsune Neutral.gif
+| image2 = Lightning Kitsune Aggressive.gif
+| stats = +8% Speed Boost, +5% Jump Boost 
+}}
+|-
+{{Pets Gallery
+| title = Sakura Kitsune
+| icon = Sakura Kitsune.png
+| image1 = Sakura Kitsune Neutral.gif
+| image2 = Sakura Kitsune Aggressive.gif
+| stats = +12% Speed Boost, +6% Jump Boost 
+}}
+|-
+{{Pets Gallery
+| title = Light Kitsune
+| icon = Light Kitsune.png
+| image1 = Light Kitsune Neutral.gif
+| image2 = Light Kitsune Aggressive.gif
+| stats = +15% Speed Boost, +10% Jump Boost 
+}}
+|-
+{{Pets Gallery
+| title = Snow Kitsune
+| icon = Snow Kitsune.png
+| image1 = Snow Kitsune Neutral.gif
+| image2 = Snow Kitsune Aggressive.gif
+| stats = +16% Speed Boost, +10% Jump Boost 
+}}
+|-
+{{Pets Gallery
+| title = Crimson Kitsune
+| icon = Crimson Kitsune.png
+| image1 = Crimson Kitsune Neutral.gif
+| image2 = Crimson Kitsune Aggressive.gif
+| stats = +21% Speed Boost, +12% Jump Boost 
+}}
+|-
+{{Pets Gallery
+| title = THING
+| icon = THING.png
+| image1 = THING Neutral.gif
+| image2 = THING Aggressive.gif
+| stats = +35% Speed Boost, +20% Jump Boost 
+}}
+|}
+
+== Trivia ==
+*This is the first purchasable companion set to have a tribute companion as a 0.5% chance drop along with any kitsune pull a player do.
+
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Tributes]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]

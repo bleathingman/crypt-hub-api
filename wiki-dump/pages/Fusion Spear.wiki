@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|name=Fusion Spear
+|image=<gallery>
+Fusion Spear.png | Icon
+Image 2023-08-10 142021144.png | In game
+</gallery>
+|type=Spear
+|rarity=Uncommon
+|level=220
+|dmg=Clean: 4,025
+Max: 5,635
+|crit=21%
+|abilities=*+3% Health regeneration
+*+8% Stamina regeneration
+|cost=None
+|obtain=[[Bat]]
+|description=?}}
+==Overview==
+'''Fusion Spear''' is an <span style="color:#2BAA44">Uncommon</span> level 220 Spear, dropped by [[Bat]] in [[Sector-235]]. It has a 21% critical chance and does 4,025 damage. When [[Upgrading|upgraded]] to +10, it does 5,635 damage. In addition, it grants the user a +3% health and +8% stamina regeneration buff.
+
+The drop rate for this item is 2%.
+
+==Trivia==
+* This does less damage than the other level 220 weapons despite having the same requirement.
+* It has been nerfed during '''August 12th, 2023'''.
+
+[[Category:Spear]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Level 220]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Uncommon]]
+[[Category:Items]]
+[[Category:Weapons]]

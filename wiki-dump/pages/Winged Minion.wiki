@@ -1,0 +1,48 @@
+
+{{Mob infobox
+|image = Winged_minion.png
+|found = *[[Transylvania]]
+*[[Forgotten Wash]] 
+*[[Old Transylvania]]
+*[[Upper Transylvania]] 
+*[[Central Transylvania]] 
+*[[Mad Man's Manor]]
+*[[Eve Citadel]]
+*[[Main Hall]]
+*[[Furnace Room]]
+*[[Chamber 001]]
+*[[Library]]
+*[[Left Wing]]
+|respawn time = 30s
+|hp = 60,000
+|dmg=800
+|exp = 218
+|vel = 0 - 25
+|drops = * [[Almace]] [[File:Almace.png|20x20px]]
+* [[Scarlet Veil Blade]] [[File:Scarlet Veil Blade.png|20x20px]]
+* [[Fleshrender]] [[File:Fleshrender.png|20x20px]]
+|type=Mob|description=A winged variant of the basic Minions that inhabit Transylvania. Its skin is an orangish-red color. It sports a pair of wings and, because of this, an engorged ego.}}
+
+==Overview==
+The <b>{{PAGENAME}}</b> is a mob in [[Transylvania]].
+
+It has a 2% chance to drop [[Almace]] or [[Fleshrender]] and a 1% chance to drop the [[Scarlet Veil Blade]].
+
+==Trivia==
+*The '''Winged Minion''' is a slightly stronger variant of the [[Minion]], having red skin and wings.
+*This mob vaguely resembles a smaller version of the [[Gargoyle Reaper]].
+[[Category:Mobs]]
+[[Category:Transylvania]]
+[[Category:F10]]
+[[Category:Dungeon]]
+[[Category:Eve Citadel]]
+[[Category:Main Hall]]
+[[Category:Furnace Room]]
+[[Category:Chamber 001]]
+[[Category:Library]]
+[[Category:Left Wing]]
+[[Category:Forgotten Wash]]
+[[Category:Old Transylvania]]
+[[Category:Upper Transylvania]]
+[[Category:Central Transylvania]]
+[[Category:Mad Man's Manor]]

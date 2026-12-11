@@ -1,0 +1,66 @@
+[[File:Winter's Symphony Aura Chest.png|center|thumb]]
+==Aura List==
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Radiant Celebration Aura
+| icon = Radiant Celebration Aura.png
+| image1 = Radiant Celebration Aura ING.png
+| image2 = Radiant Celebration Aura GIF.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Dreamspark Canopy Aura
+| icon = Dreamspark Canopy Aura.png
+| image1 = Dreamspark Canopy Aura ING.png
+| image2 = Dreamspark Canopy Aura GIF.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Liberation Aura
+| icon = Liberation Aura.png
+| image1 = Liberation Aura ING.png
+| image2 = Liberation Aura GIF.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Polar Vortex Aura
+| icon = Polar Vortex Aura.png
+| image1 = Polar Vortex Aura ING.png
+| image2 = Polar Vortex Aura GIF.gif
+
+
+}}
+|-
+{{Aura Gallery
+| title = Marbled Void Aura
+| icon = Marbled Void Aura.png
+| image1 = Marbled Void Aura ING.png
+| image2 = Marbled Void Aura GIF.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Ice Monarch Aura
+| icon = Ice Monarch Aura.png
+| image1 = Ice Monarch Aura ING.png
+| image2 = Ice Monarch Aura GIF.gif
+
+}}
+|}
+
+[[Category:Burst Store]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

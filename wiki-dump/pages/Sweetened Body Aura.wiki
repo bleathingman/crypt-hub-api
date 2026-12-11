@@ -1,0 +1,29 @@
+{{NoItem}}
+{{Unobtainable}}
+{{Item infobox
+|type = Body Aura
+|obtain = [[Burst Store]]
+|rarity = Rare
+|level = 1
+|image = <gallery>
+Sweetened Body Aura.png | Icon
+Sweetened Body Aura In-game.png | In-game
+Sweetened BA In-game Gif.gif | GIF
+Sweetened Body Aura In-game Bugged.png | In-game (Bugged)
+</gallery>
+|cost=<s><div style="color:#AB8C42;">400 [[File:RobuxIcon.png|15px]]</div></s>
+|description = Emanate sweet energy!}}
+
+==Overview==
+'''Sweetened Body Aura''' is a rare level 1 accessory, was purchasable for 400R$ in the [[Burst Store]].
+
+==Trivia==
+* 
+
+[[Category:Accessory]]
+[[Category:Rare]]
+[[Category:Burst Store]]
+[[Category:Robux]]
+[[Category:Level 1]]
+[[Category:Aura]]
+[[Category:Items]]

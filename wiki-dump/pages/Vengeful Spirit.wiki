@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Vengeful Spirit.png | Icon
+Vengeful Spirit in-game.png | In-game
+</gallery>
+| type = Longsword
+| level = 85
+| rarity = Rare
+| crit = 12%
+| dmg = 2,000
+| obtain = [[Crumbling Gargoyle]]
+| abilities =
+* 5% Health Regeneration
+* 5% Stamina Regeneration
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 85 Longsword that is dropped by [[Crumbling Gargoyle]] in [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow]]. It has a 12% critical chance and does 2,000 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +5% health and stamina regeneration buff.
+
+The drop rate for this item is 1%.
+<br style="clear:both;" />
+
+==Trivia==
+*This sword is a variant of [[Devouring Spirit]].
+*It and '''Devouring Spirit''' are likely related to [[Rendering Spirit]].
+*This weapon is very powerful compared to the other level 85 [https://swordburst2.fandom.com/wiki/Item_Database#Longswords_ longswords], which deal only 1,086 base damage.
+
+[[Category:Longsword]]
+[[Category:Event Item]]
+[[Category:Rare]]
+[[Category:Event]]
+[[Category:Drop Item]]
+[[Category:1HSword]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Spooky Hollow]]
+[[Category:Weapons]]
+[[Category:Health]]
+[[Category:Level 85]]
+[[Category:Items]]

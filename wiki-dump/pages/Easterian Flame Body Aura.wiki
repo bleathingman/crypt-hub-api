@@ -1,0 +1,31 @@
+{{NoItem}}
+{{Unobtainable}}
+{{Item infobox
+|type = Body Aura
+|obtain = [[Egg Hunt (SB2 Event)|Egg Hunt 2026]]
+|cost = None
+|rarity = Legendary
+|level = 1
+|image = <gallery>
+Easterian Flame Body Aura.png | Icon
+Easterian Flame Body Aura in game.png | In-game Photo
+Easterian Flame Body Aura in game.gif | In-game (Gif)
+</gallery>
+|description=
+|abilities=
+*+15% Speed Boost
+*+25% Health Regeneration
+*+25% Stamina Regeneration}}
+
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 0 accessory, obtained by finishing a hunt the 4th time during the [[Egg Hunt (SB2 Event)|Egg Hunt event]]. during the 2026 Easter Event. In addition, it grants the user a +25% health regeneration buff, a +25% stamina regeneration buff and a +15% speed boost.
+
+==Trivia==
+
+[[Category:Items]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Accessory]]
+[[Category:Legendary]]
+[[Category:Level 0]]
+[[Category:Aura]]

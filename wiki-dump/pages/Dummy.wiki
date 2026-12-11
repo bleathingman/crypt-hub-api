@@ -1,0 +1,99 @@
+==Overview==
+'''Dummies''' are a type of "[[:Category:Mobs|mob]]" found in [[Arcadia]]. They are primarily used for testing attacks.<tabber>
+|-|Dummy={{Mob infobox
+|image = <gallery>
+Dummy.png
+</gallery>
+|type = Mob
+|found =[[Arcadia]]
+|respawn time = 5-10s (random)
+|vel = 0 - 1
+|hp = 75
+|description =
+}}
+
+'''Dummy''' is a dummy found in '''Arcadia''', in front of the [[Novice Shop]].
+
+When defeated, the player will obtain 0 - 1 [[Vel]].
+
+|-|Statue={{Mob infobox
+|image = <gallery>
+Statue.png
+</gallery>
+|type = Mob
+|found =[[Arcadia]]
+|respawn time = 5-10s (random)
+|vel = 0 - 1
+|hp = 250
+|description =
+}}
+
+'''Statue''' is a dummy found in '''Arcadia''', in front of the [[Intermediate Shop]].
+
+When defeated, the player will obtain 0 - 1 [[Vel]].
+
+|-|Platemail={{Mob_infobox
+|image= <gallery>
+Platemail Dummy.png
+</gallery>
+|name=Platemail
+|drops =
+|type= Mob
+|found=[[Arcadia]]
+|respawn time=5-10s (random)
+|hp= 600
+|vel=0 - 1
+}}
+
+'''Platemail''' is a dummy found in '''Arcadia''', in front of the [[Advanced Shop]]
+
+When defeated, the player will obtain 0 - 1 [[Vel]].
+
+|-|Iris Dominus Dummy={{Mob_infobox
+|image= <gallery>
+Iris Dominus Dummy.png
+</gallery>
+|name=Iris Dominus Dummy
+|type=Mob
+|found=[[Arcadia]]
+|hp=99,999,999,999
+|exp= N/A
+|drops=[[Rainbow Rusty Rapier]] [[File:Rainbow Rusty Rapier.png|20x20px]]
+|vel= 1-2
+}}
+
+'''Iris Dominus Dummy''' is a dummy found in '''Arcadia''', after crossing the bridge and taking a right.
+
+When defeated, the player will obtain 1 - 2 [[Vel]] and [[Rainbow Rusty Rapier]].
+
+|-|Gordon Ramsay=
+{{Unavailable|type=mob}}
+{{Mob_infobox
+|image= <gallery>
+Gordon Ramsay.png
+</gallery>
+|name=Gordon Ramsay
+|type=Event Mob
+|found=[[Arcadia]]
+|hp=99,999,999,999
+|exp= N/A
+|drops=[[Spoon Powa]] [[File:Spoon Powa.png|20x20px]]
+|vel= 10,000-15,000
+}}
+
+'''Gordon Ramsay''' is a dummy found in '''Arcadia''' in the open training area within the forest.
+
+When defeated, the player will obtain 10,000 - 15,000 [[Vel]] and [[Spoon Powa]].
+
+</tabber>
+==Trivia== 
+*Similarly to [[chests]], '''dummies''' do not attempt to attack players. 
+**Unlike '''chests''', however, '''dummies''' (aside from the '''Iris Dominus Dummy''') have no aggro AI whatsoever, meaning that they rapidly regenerate HP.
+***The aggro AI in '''chests''' can be seen with the '''Neon Chest''' and the '''Ancient Wood Chest''', which turns to face nearby players.
+*Originally, [[Rainbow Rusty Rapier]] was dropped by '''Platemails''', however, it was moved to the '''Iris Dominus Dummy''' on September 8th, 2023. This was likely to make large groups of high-level grinders less prominent in '''Arcadia'''.
+*Using a maxed [[Guardian's Divine Harbinger]] alongside [[Cursed Enhancement]], [[Swordstorm Chain]] and [[Meteor Shot]] for the maximum possible DPS, it would take about 102.4 hours (9217 rotations with CE + SSC + Meteor and 9216 rotations of normal attacks during CE cooldown) to kill a '''Iris Dominus Dummy''' with no other players. 
+**Using a [[Steel Rapier]] without any skills to get the lowest possible DPS, it would take over 200 years of 24/7 attacking to kill a '''Iris Dominus Dummy''' with no other players.
+*In case you defeat 2 or 3 of the group at the same time, they will share the same '''respawn time'''.
+
+[[Category:F1]]
+[[Category:Arcadia]]

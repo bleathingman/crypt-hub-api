@@ -1,0 +1,46 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|type=Limited Longsword
+|rarity=Uncommon
+|level=1
+|dmg=Clean: 105
+Max: 147
+|abilities=
+*+1% Health Regeneration 
+*+1% Stamina Regeneration 
+|crit=12%
+|obtain=<s>[[Icy Imp]]</s>
+|image=<gallery>
+Crystalline.png | Icon
+CrystallineIng.png | In-Game
+Old-crystalline.png | In-Game (Original)
+</gallery>|description=An exceedingly large sword somehow light enough to be wielded with one hand. It is primarily light-blue with two neon sky-blue gempieces and a cream-coloured hilt.|cost=None}}
+
+== Overview ==
+'''{{PAGENAME}}''' is an <span style="color:#2BAA44">Uncommon</span> level 1 longsword that was dropped by [[Icy Imp|Icy Imps]] in [[Snowflake Gorge (SB2 Event)|Snowflake Gorge]]. It has a 12% critical chance and deals 105 damage. When [[Upgrading|upgraded]] to +10, it does 147 damage. In addition, it grants the user a +1% health and stamina regeneration buff.
+
+The drop rate for this item was 2%.
+
+==Trivia==
+*This weapon is tied with [[Permafrost]] for having the most name changes of any item in the game, being renamed twice.  Its first name was 'Collective Bluster' unt<nowiki/>il '''Version 1'''<nowiki/>'''58''' when it was renamed to ''''Algid'''<nowiki/> '''Cutter'<nowiki/>''' and then again to ''''Crystalline''''.
+*In servers '''Version 146''' and up, the weapon is no longer a [[Item Database|greatsword]] and has been fixed to be a [[Item Database|longsword]].
+*This is the only uncommon weapon from [[Snowflake Gorge (SB2 Event)|Snowflake Gorge]].
+*'''{{PAGENAME}}''' was once the longest '''longsword''' in the game, narrowly beating [[King's Legacy]]. Its range was reduced along with [[Icebreaker]]'s at an unclear point in time, though, making '''King's Legacy''' the longest again.
+**For the brief period of time when it was a '''greatsword''', this weapon out-ranged [[Oblivion]] and almost out-ranged [[Worldslayer]], making it the weapon with the second longest reach in the game at the time.
+*Previously, this weapon had its model recolored.  Some parts from it were pink — such as the glowing part in the handguard and the pommel — now those parts are a light blue.
+
+[[Category:Weapons]]
+[[Category:Longsword]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Uncommon]]
+[[Category:Drop Item]]
+[[Category:Level 1]]
+[[Category:Stamina]]
+[[Category:Regeneration]]
+[[Category:Snowflake Gorge]]
+[[Category:1HSword]]
+[[Category:Health]]
+[[Category:Winter Event 2022]]

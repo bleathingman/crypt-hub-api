@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Solar Beam.png | Icon
+Solar Beam in-game.png | In-game
+</gallery>
+|type = Katana
+|rarity = Common
+|level = 110
+|dmg = Clean: 1,368
+Max: 1,915
+|crit = 15%
+|obtain = [[Reaper]]
+|description = 
+|cost=None}}
+== Overview ==
+'''Solar Beam''' is a <span style="color:#AEAEAE">Common</span> level 110 katana, dropped by [[Reaper|Reapers]] in [[Hypersiddia]]. It has a 15% critical chance and deals 1,368 damage. When [[Upgrading|upgraded]] to +10, it does 1,915 damage.
+
+The drop rate for this item is 4%.
+
+== Trivia ==
+* The blade of this weapon is that of a [https://en.wikipedia.org/wiki/Machete machete].
+
+[[Category:Drop Item]]
+[[Category:Katana]]
+[[Category:Common]]
+[[Category:Weapons]]
+[[Category:Hypersiddia]]
+[[Category:F11]]
+[[Category:Level 110]]
+[[Category:1HSword]]

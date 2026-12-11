@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Night’s Blossom.png | Icon
+NightsBlossomingame.png | In-game
+Day's Bloom.png | Fan Art
+</gallery>
+| type = Katana
+| level = 225
+| rarity = Legendary
+| crit = 15%
+| dmg = Clean: 4,569
+Max: 9,138
+| obtain = <s>[[Bulswick, the Elkwood Behemoth]]</s>
+| abilities =
+* +11% Health Regeneration
+* +9% Stamina Regeneration
+| description =}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 225 katana that was dropped by [[Bulswick, the Elkwood Behemoth]]. It has a 15% critical chance and does 4,569 damage. When [[Upgrading|upgraded]] to +20, it does 9,138 damage. In addition, it grants the user a +11% health regeneration buff and a +9% stamina regeneration buff.
+
+The drop rate for this item is 0.25%
+
+== Trivia ==
+
+* This is the only sword from [[Spooky Hollow (SB2 Event)|Spooky Hollow]] to deviate from its drop source's color scheme, being purple rather than green. It does, however, share the same wooden texture and tree-like style as them.
+*Originally, '''Night's Blossom''' granted +12% health regeneration and +8% stamina regeneration. It was nerfed down to grant +8% health regeneration and +6% stamina, until another buff that more-or-less reverted this nerf, although with 1% less health regeneration and 1% more stamina regeneration.
+
+[[Category:Legendary]]
+[[Category:Mini-Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Katana]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Spooky Hollow]]
+[[Category:Health]]
+[[Category:Level 225]]
+[[Category:Event Mini-Boss Drop]]

@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Hanging Jack O'Lantern.png | Icon
+Hanging Jack O'Lantern (front) in-game.jpg | In-game (Front)
+Hanging Jack O'Lantern (back) in-game.jpg | In-game (Back)
+
+</gallery>
+|type = Accessory (Lantern)
+|obtain = [[Spooky Hollow Shop]] <small>2023 & 2024</small>
+|rarity = Common
+|abilities =
+*+12% Health Regeneration
+*+6% Stamina Regeneration
+|description = TBA
+|cost=[[File:ShopVelIcon.png|20px]] 500
+|level=1
+}}
+
+==Overview==
+'''{{PAGENAME}}''' is an <span style="color:#AEAEAE">Common</span> level 1 accessory, bought at [[Spooky Hollow Shop#2024|Spooky Hollow Shop]] in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]] for 500 [[Vel|vel]]. It grants the user a +12% health regeneration and +6% stamina regeneration buff.
+
+==Trivia==
+
+*It has identical regeneration stats to the [[Hanging Lantern]].
+
+[[Category:Spooky Hollow]]
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Common]]
+[[Category:Level 1]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Shop Item]]
+[[Category:Event Item]]
+[[Category:Spooky Hollow Shop]]
+[[Category:Event]]

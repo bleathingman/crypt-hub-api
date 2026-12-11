@@ -1,0 +1,60 @@
+{{Mob_infobox
+|name = {{PAGENAME}}
+|image = zaz.png
+|type = Mini-boss
+|found = 
+*[[Hypersiddia]]
+*[[Cybernetic Citadel]]
+|respawn time = 45s
+|hp = 2,500,000
+|exp = 6,000
+|vel = 375 - 1,875
+|drops = 
+* [[Virulence]] [[File:Virulence.png|20x20px]]
+* [[Azureveil Strikeblade]] [[File:Azureveil Strikeblade.png|20x20px]]
+* [[Toxicity]] [[File:Toxicity.png|20x20px]]
+* [[Terminus]] [[File:Terminus.png|20x20px]]
+* [[Binary Encoder]] [[File:Binary Encoder.png|20x20px]]
+* [[Astral Scholar's]] [[File:Astral Scholar's.png|20x20px]]
+* [[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=The eldest of the siblings, choosing to remain in their dimension rather than going to wreak havoc in Hypersiddia with the others. His torso is purple and his limbs are green, his green halo is almost identical to Ka's, except that the arrows change color when they dislodge, depending on what sword he'll use to punish those who dare enter his domain.|dmg=3500}}
+
+== Overview==
+'''{{PAGENAME}}''' is a mini-boss in [[Hypersiddia]]. When defeated, they grant the player with 6,000 [[Experience]] and can drop [[Virulence]], [[Azureveil Strikeblade]], [[Toxicity]], [[Terminus]], [[Binary Encoder]], [[Astral Scholar's]], and/or a [[Upgrade Crystal|Legendary Upgrade Crystal]].
+
+==Strategy==
+<u>'''Option 1:'''</u>
+
+It is recommended to fight '''Za, the Eldest''' with five to six people at around level 100, preferably with [[Summon Tree]].
+
+<u>'''Option 2:'''</u>
+
+This strategy is similar to [[Grim the Overseer]], one can lead '''Za''' towards the entrance. If you were to touch the boundaries near the pathways, and swiftly move to the left or right, you'll be able to walk away. Due to their model, '''Za''' will now be stuck. By using a long-range weapon, such as [[Oblivion]] or [[Kusanagi]], you'll be able to hit '''Za''' without taking damage.
+
+==Trivia==
+*Given their title, <b>Za</b> is an older variant or sibling of the main miniboss trio ([[Ra, the Enlightener|Ra]], [[Ka, the Mischief|Ka]], and [[Da, the Demeanor|Da]]) and [[Wa, the Curious|Wa]].  
+**This links in with '''Ra''' being translated to '"The Sons of the Four Constellations; to blood and gold."' in some older Chinese scripts. The sons would be '''Ra''', '''Ka''', '''Da''' and, of course, '''Za'''.
+**'''Za''' is also larger and stronger than the other three, further signifying their older age.
+*'''Za''' seems to use several weapons that float around them as means of attack. These weapons are '''Terminus''' and recolored versions of '''Toxicity''', '''Binary''' '''Encoder''' and '''Virulence'''.
+**The '''Binary Encoder''' on his back is the previous old model instead of being updated to the new one.
+***This makes '''Za''' the fifth enemy to drop the weapon they wield on defeat, the others being [[Rahjin the Thief King]], the [[Ruined Kobold Lord]], [[Sa'jun the Centurian Chieftain]], the [[Gargoyle Reaper]], [[Shady Villager|Shady Villagers]], [[Da, the Demeanor]], [[Duality Reaper]] [[Egnor, the Undead King]], [[Krampus]], [[Azeis, Spirit of the Blossom]], [[Ramseis, Chef of Souls]].
+*'''Za''''s Arena has 5 thrones for the other siblings, [[Ra]], [[Ka]], [[Da]], and [[Wa]].
+**'''Za''''s throne is bigger than the others, fitting for the eldest sibling. 
+**The Trio's thrones are the same sizes and next to eachother.
+**'''Wa''''s throne is tiny as she's the youngest sibling.
+* Summon Pistol was removed from '''Za, the Eldest's''' drop table on '''October 13th, 2026'''.
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Location
+! style="text-align:center;" |Description
+|-
+|[[File:ZaPortal.png|200x200px]]
+|The teleport that takes you to '''Za, the Eldest''' in the [[Cybernetic Citadel]].
+|}
+
+[[Category:Mobs]]
+[[Category:Mini-Boss]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Cybernetic Citadel]]
+[[Category:Seer]]

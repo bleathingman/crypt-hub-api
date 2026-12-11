@@ -1,0 +1,24 @@
+{{ItemID}}
+{{Item_infobox
+|name = Blue Cat Ears
+|image =
+<gallery>
+Blue Cat Ears.png | Icon
+SB2 Blue Cat Ears Head phones.png| In-game (Front)
+blueCatBack.png| In-game (Back)
+</gallery>
+|type = Accessory
+|cost = 199 [[File:RobuxIcon.png|15px]]
+|rarity = Rare|obtain = [[Burst Store]]
+|level = 1}}
+
+== Overview ==
+The '''Blue Cat Ears''' are a <span style="color:#117CAE">Rare</span> level 1 accessory, purchasable for 199R$ in the [[Burst Store]].
+
+== Trivia ==
+* This is the first pair of headphones to be added in the game as an accessory.
+[[Category:Burst Store]]
+[[Category:Rare]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Level 1]]

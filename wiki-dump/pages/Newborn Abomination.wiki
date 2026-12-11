@@ -1,0 +1,30 @@
+{{Mob_infobox
+|name = {{PAGENAME}}
+|image = Newborn.png
+|type = Mob
+|found = 
+[[Sector-235]]
+|respawn time = 30s
+|hp = 630,000
+|dmg = 8,566
+|exp = 1,200
+|vel = 1,000-1,500
+|drops = 
+* [[Sentinel]] [[File:Sentinel.png|20x20px]]
+* [[Ringmaster]] [[File:Ringmaster.png|20x20px]]
+* [[Revolutionizer]] [[File:Revolutionizer.png|20x20px]]
+* [[DG-59]] [[File:DG-59.png|20x20px]]
+* [[Voived Cloak]] [[File:Voived Cloak.png|20x20px]]
+* [[Astra Guidant]] [[File:Astra Guidant.png|20x20px]]
+* [[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is an enemy found in [[Sector-235]]. When defeated, it grants the player with 1,200 [[Experience]] and drops [[DG-59]], [[Voived Cloak]], [[Sentinel]], [[Revolutionizer]], [[Astra Guidant]], or [[Ringmaster]].
+
+
+==Trivia==
+
+[[Category:F12]]
+[[Category:Sector-235]]
+[[Category:Mobs]]

@@ -1,0 +1,32 @@
+{{Ability_infobox
+|image=<gallery>
+Spearitual Strike.png | Icon
+Spearitual Strike in game.gif | In-use
+Spearitual Strike pity.png | Pity
+</gallery>
+|name=Spearitual Strike
+|type=Offensive
+|obtain=[[Mortis the Flaming Sear]]
+|damage=700%
+|cooldown=40 seconds
+|cost=40%
+|description=Unleash a massive, chaotic version of your current spear. When it strikes the ground, a huge explosion decimates targets, dealing 700% of the damage of your currently equipped weapon, or (4000) damage if none is equipped.}}
+
+== Overview ==
+'''Spearitual Strike''' is a spear [[Skills|skill]] dropped by [https://swordburst2.fandom.com/wiki/Mortis_the_Flaming_Sear Mortis the Flaming Sear]
+
+The drop rate for this item is '''0.1% (1/1000).''' However, it is guaranteed to drop after '''500''' kills due to a unique pity system.
+
+'''As it is a skill, this cannot be traded.'''
+
+== Trivia ==
+* This skill was added on '''September 27th, 2025.'''
+* The drop rate was '''0.5% (1/200)''' when this was first release ''',''' but it quickly got change since it was set to a wrong droprate.
+* The skill will launch a Giant version of whatever Spear you have equipped 
+* You must have spear weapon type equipped to use the skill. If you don't have a spear weapon equip, you won't see the skill in your Skill Tab.
+* After more than 6 years, Spearitual Strike is the second skill that can only be used by a single class type (excluding default skills).
+** The first one was [[Infinity Slash]].
+* As of '''December 25th, 2025''', '''Spearitual Strike''' was buffed to a 7x damage multiplier. 
+** In the game description it says '''400%''' because they forgot to change it after the buff.
+
+[[Category:Skills]]

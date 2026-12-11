@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Villainous Tungsten Trident Icon.png | Icon
+VTTIngameIcon.png | In-game
+</gallery>
+| type = Spear
+| level = 230
+| rarity = Rare
+| crit = 21%
+| dmg = Clean: 4,763
+Max: 7,620
+| obtain = [[Elite Scav]]
+| abilities = *+9% Health Regeneration
+*+9% Stamina Regeneration
+| cost = None
+| description =TBA }}
+==Overview==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 230 Spear, dropped by [[Elite Scav]] in [[Sector-235]]. It has a 21% critical chance and does 4,763 damage. When [[Upgrading|upgraded]] to +15, it does 7,620 damage. In addition, it grants the user a +9% health regeneration and stamina buff.
+
+This is used in crafting [[Pneuma]]. [[File:Pneuma.png|25x25px]]
+
+The drop rate for this item is 1%.
+
+==Trivia==
+* This is one of the first spears to take the appearance of a trident.
+* This spear has the longest name for any weapon currently.
+* This spear was inspired by the trident of the Green Goblin from Spider-Man 1.
+[[Category:Rare]]
+[[Category:Level 230]]
+[[Category:Spear]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]
+[[Category:Weapons]]

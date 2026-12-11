@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|type = Armor
+|obtain = [[Ruin Kobold Knight]]
+|level = 11
+|rarity = Uncommon
+|def = Clean: 104
+Max: 146
+|description = A torn shroud, threaded with the silk of a certain spider.
+|image = <gallery>
+Decaying Shroud.png | Icon
+DecayShroud_Front.png | ln-game (Front)
+DecayShroud_Back.png | In-game (Back)
+</gallery>
+|cost=None}}
+== Overview ==
+'''Decaying Shroud''' is an <span style="color:#2BAA44">Uncommon</span> level 11 armor, dropped by [[Ruin Kobold Knight|Ruin Kobold Knights]] in the [[Decaying Maze]] located in the [[Virhst Woodlands]]. At base, it has 104 defense. When [[Upgrading|upgraded]] to +10, it provides the player 146 defense.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+*'''Decaying Shroud''' is a returning item from ''Swordburst Online.''
+** It was previously called the ''Harbinger Armor''.
+*'''Decaying Shroud''' heavily resembles the clothing that Sasuke Uchiha wears in ''The Last: Naruto the Movie.''
+
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Uncommon]]
+[[Category:Level 11]]
+[[Category:Virhst Woodlands]]
+[[Category:F1]]

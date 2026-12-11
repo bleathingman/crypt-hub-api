@@ -1,0 +1,96 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Liminal Scythe Outline.png | Icon
+LiminalScythePhaseRoom.png | In-game (Current Scythe Animation)
+Liminal Scythe new in-game.png | In-game (2H Animation)
+Liminal_In_Game.png | In-game (Old)
+LiminalScytheEarly.png | Early Model
+Liminal Scythe 2.0 in-game.webp | 2.0 In-game
+</gallery>
+| type = Scythe
+| level = 1
+| rarity = Tribute
+| crit = 18%
+| dmg = Clean: 3,000
+Max: 6,000
+| obtain = [[Backrooms Event (April Fools 2023)|Get 1st place in a SB2 Backrooms Live Event]]
+| abilities =
+*  1% Health Regeneration
+*  1% Stamina Regeneration
+| description =|cost=Untradeable}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a level 1 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] scythe, obtained by getting 1st place in a [[Backrooms Event (April Fools 2023)|SB2 Backrooms Live Event]]. It has an 18% critical chance and does 3,000 damage. When upgraded to +20, it does 6,000 damage. In addition, it grants the user a +1% health and stamina regeneration buff, as well as a [[Cosmetic Tags|Cosmetic Tag]].
+
+This item is not obtained through normal means.
+
+=='''Liminal Event / Legitimate Copies'''==
+'''Total Known Supply: 18?'''
+{| class="sortable mw-collapsible mw-collapsed fandom-table"
+|+Liminal Scythe Owners/Winners
+|[https://www.roblox.com/users/200675481/profile theflamingdragon99]
+|-
+|[https://www.roblox.com/users/45171578/profile shani776]
+|-
+|[https://www.roblox.com/users/33903799/profile D0nutcrazy]
+|-
+|[https://www.roblox.com/users/1142294478/profile CrimsonCrucifixion]
+|-
+|[https://www.roblox.com/users/121766217/profile Mittskies]
+|-
+|[https://www.roblox.com/users/535558931/profile Myrados2018]
+|-
+|[https://www.roblox.com/users/378655040/profile doodles_beejr]
+|-
+|[https://www.roblox.com/users/161577703/profile axioql]
+|-
+|[https://www.roblox.com/users/15416466/profile Letsgofast]
+|-
+|[https://www.roblox.com/users/19620871/profile Shikkei]
+|-
+|[https://www.roblox.com/users/4752147543/profile SodaRichestHabibi]
+|-
+|[https://www.roblox.com/users/23562654/profile Yoshibrawler5]
+|}
+
+== Liminal Special Copies ==
+{| class="sortable mw-collapsible mw-collapsed fandom-table"
+|+Liminal Scythe Special Owners 
+|[https://www.roblox.com/users/360470140/profile Lonewolfclasher]
+|-
+|[https://www.roblox.com/users/1801714748/profile BGMDev]
+|-
+|[https://www.roblox.com/users/478848349/profile Vienyx]
+|-
+|[https://www.roblox.com/users/101291900/profile sulierbean3]
+|-
+|[https://www.roblox.com/users/80692318/profile jeloflyy]
+|-
+|[https://www.roblox.com/users/475975042/profile Pyrixl]
+|}
+==Trivia==
+
+* This weapon's model was changed on Dec. 1st, 2023.
+* This weapon used to deal 15,000 damage clean and 30,000 damage max but was nerfed on Nov. 14th, 2023.
+* This weapon is given only to those who are worthy.
+* Despite lacking power, it is highly sought after by collectors.
+* This prize was first introduced in the Backrooms Part 3.
+* While the winners of the events hold this item, the hosts of the Backrooms Events do as well, such as '''sulierbean3''', '''BGMMasterYTReal''' and '''YatoFett'''.
+* This is often referred to as the "Banana Scythe."
+* The design of the '''Liminal Scythe''' was teased by '''YatoFett''' some time before its addition. It lacked the wallpaper texture on its blade and resembled some sort of remaster of [[Misery's End]].
+* There was previously a separate Liminal Scythe titled "Liminal Scythe 2.0", but it was later removed because it was taken from a free model; only minor changes were made to it (the handle was changed and the scythe was recolored from red to yellow).
+
+[[Category:Tributes]]
+[[Category:Scythe]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 1]]
+[[Category:Unobtainable]]
+[[Category:Event Item]]
+[[Category:Backrooms]]
+[[Category:F-1]]
+[[Category:2HSword]]

@@ -1,0 +1,20 @@
+{{Mob_infobox
+|name=Xenoglow
+|image=PhaseRoomGlow.png
+|type=Mob
+|found=[[Atlantis]]
+|hp=1,500,000
+|exp=9,000
+|dmg=68,000
+|vel=8,500-9,500
+|drops=
+*[[Forgotten Waters]] [[File:Blackwake Raider.png|20x20px]]
+*[[Sea Anchored]] [[File:Sea Anchored.png|20x20px]]}}
+== Overview ==
+'''{{PAGENAME}}''' is a mob found in the mini-floor [[Atlantis]]. When defeated, it grants the player with 9,000 [[Experience]] and 8,500-9,500 [[Vel]]. They have a 4% chance to drop [[Forgotten Waters]], 2% chance to drop [[Sea Anchored]] and a 0.0025% chance to drop [[Curse Atlantis]].
+
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:Atlantis]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

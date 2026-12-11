@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Steel Longsword.png | Icon
+Steel Longsword-0.png | In-game
+Steel_Longsword_fanart.png | Fan Art
+</gallery>
+|type = [[:Category:Longsword|Longsword]]
+|obtain = [[Novice Shop]]
+|level = 1
+|rarity = Common
+|crit = 12%
+|dmg = Clean: 5
+Max: 7|cost=[[File:ShopVelIcon.png|20px]] 100
+|description = A sturdy longsword, forged for novice adventurers. 
+}}
+== Overview ==
+'''Steel Longsword''' is a <span style="color:#AEAEAE">Common</span> level 1 longsword, purchasable for 100 [[Vel]] at the [[Novice Shop]] in [[Arcadia]]. It has a 12% critical chance and deals 5 damage. When [[Upgrading|upgraded]] to +10, it does 7 damage.
+
+== Trivia ==
+*'''Steel Longsword '''is one of the four starting weapons that players may receive when starting the game.
+** The other starter weapons are [[Steel Katana]], [[Steel Rapier|Rapier]], and [[Steel Greatsword|Greatsword]].
+* This item is often bought to be dismantled for [[Upgrade Crystal|Common Upgrade Crystals]], due to its low price, rarity, and it's position at the top of the [[Novice Shop]] in [[Arcadia]]. 
+
+== Upgrade Values ==
+
+{| class="article-table" style="width: 59.8%;"
+|-
+! Clean !! +1 !! +2 !! +3 !! +4 !! +5 !! +6 !! +7 !! +8 !! +9 !! +10
+|-
+| 5 || 5.2 || 5.4 || 5.6 || 5.8 || 6 || 6.2 || 6.4 || 6.6 || 6.8 || 7
+|}
+
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:Novice Shop]]
+[[Category:Shop Item]]
+[[Category:Longsword]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:1HSword]]

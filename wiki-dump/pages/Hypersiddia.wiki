@@ -1,0 +1,333 @@
+{{Location infobox
+|image = Floor11.png
+|floor = 11
+|theme = F11
+|level = 110+
+|type = Inhabited
+|inhabitants = 
+*[https://swordburst2.fandom.com/wiki/Chests#Diamond Diamond Chest]
+*[https://swordburst2.fandom.com/wiki/Chests#Neon Neon Chest]
+* [[Reaper]]
+* [[Elite Reaper]]
+* [[DJ Reaper]]
+* [[Soul Eater]]
+* [[Shadow Figure]]
+* [[Meta Figure]]
+* [[???????]]
+* [[Rogue Android]]
+* [[Command Falcon]]
+* [[Armageddon Eagle]]
+* [[Sentry]]
+* [[Watcher]]
+* [[Wa, the Curious|Wa, the Curious]] '''(Secret Mob)'''
+* [[File:MinibossIcon.png|20px]] [[Ra, the Enlightener|Ra, the Enlightener]] 
+* [[File:MinibossIcon.png|20px]] [[Ka, the Mischief|Ka, the Mischief]]  
+* [[File:MinibossIcon.png|20px]] [[Da, the Demeanor|Da, the Demeanor]]
+* [[File:MinibossIcon.png|20px]] [[Za, the Eldest]] 
+* [[File:MinibossIcon.png|20px]] [[Duality Reaper]]
+* [[File:BossIcon.png|20px]] [[Saurus, the All-Seeing]] 
+<center>Removed</center>
+* <s>[[Cybold]]</s>
+* <s>[[File:MinibossIcon.png|20px]] [[OG Za, the Eldest]]</s>
+* <s>[[File:MinibossIcon.png|20px]] [[OG Duality Reaper]]</s>
+|description = A towering, highly advanced Cyberpunk city full to the brim with a multitude of mighty enemies and equally mighty loot.
+|name=}}
+
+==Overview==
+'''Hypersiddia''' is the 11th floor of <i>Swordburst 2</i>. It is an inhabited floor, consisting of 11 different sub-areas:
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 40%; text-align: left; font-size: 15px;"
+|-
+| [[Mall]]
+| [[Disco Ballroom]]
+|-
+| [[Lower Streets]]
+| [[HighwayIntersection]]
+|-
+| [[Sector 05]]
+| [[Miniboss Arena]]
+|-
+| [[IndustrialComplex]]
+| [[Lair of Deceit]]
+|-
+| [[Memorial]]
+| [[Cybernetic Citadel]]
+|-
+| [[Malware Gateway]]
+|}
+
+Players can get to this floor by defeating the boss [[Grim the Overseer]] in [[Transylvania]].
+
+==Interactive Map==
+<interactive-map name="Hypersiddia (F11)" />
+
+== Trivia==
+* This floor was first released on the 4th of July, 2020, making it the most recent floor map to be released at the time.
+**The Dungeon Release was later added on 28th July 2022, roughly 2 years and 2 weeks.
+*This floor has a [[Memorial]] area near spawn in the back.
+*Due to the floor's structure being mostly meshes, there are many areas without collisions. This makes various out-of-bound spots visible.
+*This is currently the largest floor by area, even in comparison to [[Va' Rok]].
+** Unlike other floors, many of '''Hypersiddia'''<nowiki/>'s areas are stacked vertically upon one another, much like how real life cities grow upwards as well as outwards to maximise all space used.
+*This is the first floor to have a sci-fi cyberpunk theme; other floors have either natural or general fictional settings.
+*This is the second floor to feature a secret room, after the [[Item Crystal]] room in [[Avalanche Expanse]] (Third if you count the [[Leapers]] room in the [[Virhst Woodlands]]).
+*This is the first floor to have multiple legendary armor drops.
+**Once the Dungeon Update was released, this floor have the largest number of legendary items by far compared to any others.
+*This is the first floor to lack a dungeon and boss upon its release.
+*This is one of the few floors where '''Legendary Upgrade Crystals''' drop from every mob, 2nd being [[Sector-235|Sector - 235]].
+
+==Drops==
+<div style="border: 1px solid #0482a9; padding: 2px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 5px; clear: both;">
+<b><center>Tributes dropped on this floor.</center></b>
+</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="90" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4" bordercolor="#0482a9" bordersize="1" ;="" clear:="" both;"="">
+Golden Sacred Piercer.png|<center><b><big>[[Golden Sacred Piercer]]</big></b></center>|link=Golden Sacred Piercer
+Pink Sacred Piercer.png|<center><b><big>[[Pink Sacred Piercer]]</big></b></center>|link=Pink Sacred Piercer
+Purple Sacred Piercer.png|<center><b><big>[[Purple Sacred Piercer]]</big></b></center>|link=Purple Sacred Piercer
+Galaxia.png|<center><b><big>[[Galaxia]]</big></b></center>|link=Galaxia
+</gallery>
+|}
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #0482a9" | Enemy
+! style="text-align:center; background-color: #0482a9" | Respawn Time
+! style="text-align:center; background-color: #0482a9" | Health
+! style="text-align:center; background-color: #0482a9" | Exp
+! style="text-align:center; background-color: #0482a9" | Damage
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Vel
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Drops
+|-
+|[[Reaper]]
+|30s
+|70,000
+|450
+|1,225
+|75 - 200
+| {{ItemIcon|Z Striker}} {{ItemIcon|Doomslayer}} {{ItemIcon|Solar Beam}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Elite Reaper]]
+|30s
+|140,000
+|575
+|2,250
+|100 - 475
+| {{ItemIcon|Zaber Blade}} {{ItemIcon|Hyperslicer}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Sentry]]
+|30s
+|25,000
+|300
+|600
+|25 - 100
+| {{ItemIcon|Accel Alpha}} {{ItemIcon|Accel Zulu}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Watcher]]
+|30s
+|125,000
+|550
+|1,800
+|75 - 300
+| {{ItemIcon|X Striker}} {{ItemIcon|Guardian's Guard}} {{ItemIcon|Blade of Glass}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Soul Eater]]
+|30s
+|90,500
+|475
+|1,375
+|75 - 255
+| {{ItemIcon|Cybertana}} {{ItemIcon|Energy Blade (Blue)}} {{ItemIcon|Cybermilitary}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Command Falcon]]
+|30s
+|101,250
+|500
+|1,500
+|75 - 250
+| {{ItemIcon|God Module}} {{ItemIcon|Portalripper}} {{ItemIcon|Y Striker}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Armageddon Eagle]]
+|30s
+|168,750
+|600
+|2,450
+|100 - 500
+| {{ItemIcon|Energy Blade (Purple)}} {{ItemIcon|Violet Shadowreap}} {{ItemIcon|Lich Blade}}  {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Shadow Figure]]
+|30s
+|235,750
+|850
+|1,875
+|100 - 600
+| {{ItemIcon|Achromatic Soul}} {{ItemIcon|Shadow Cleaver}}  {{ItemIcon|Scarlet Lance}}  {{ItemIcon|ShadowNinja Robe}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Meta Figure]]
+|30s
+|375,000
+|1,250
+|3,000
+|101 - 1,001
+| {{ItemIcon|Iridescence}} {{ItemIcon|Contrivance}} {{ItemIcon|Software Defender}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[???????]]
+|30s
+|297,500
+|1,100
+|5,250
+|150 - 750
+| {{ItemIcon|Blackout}} {{ItemIcon|Voidripper}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Rogue Android]]
+|30s
+|329,500
+|1,125
+|2,625
+|150 - 750
+| {{ItemIcon|King's Legacy}} {{ItemIcon|Ionized Phaser}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[DJ Reaper]]
+|30s
+|210,000
+|900
+|3,000
+|100 - 600
+|{{ItemIcon|Alaric}}{{ItemIcon|Nova Star}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Wa, the Curious]]
+|30s
+|812,500
+|1,750
+|2,250
+|150 - 1,500
+|{{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} 
+|}
+
+===Chests===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #0482a9" | Chests
+! style="text-align:center; background-color: #0482a9" | Respawn Time
+! style="text-align:center; background-color: #0482a9" | Health
+! style="text-align:center; background-color: #0482a9" | Exp
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Vel
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Drops
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Diamond Diamond Chest]
+|1m 30s
+|1
+|950
+|750 - 2,250
+| {{ItemIcon|Rare Upgrade Crystal}}  {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Neon Neon Chest]
+|3m
+|1,250,000
+|12,500
+|2,250 - 5,250
+| {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #0482a9" | Enemy
+! style="text-align:center; background-color: #0482a9" | Respawn Time
+! style="text-align:center; background-color: #0482a9" | Health
+! style="text-align:center; background-color: #0482a9" | Exp
+! style="text-align:center; background-color: #0482a9" | Damage
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Vel
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Duality Reaper]]'''
+|45s
+|2,000,000
+|5,500
+|3,000
+|375 - 1,875
+|{{ItemIcon|Ragnarok}}{{ItemIcon|Nyarus Pendelum}}{{ItemIcon|Digitalizer}}{{ItemIcon|Photon Scythe}}{{ItemIcon|Rosepoint}}{{ItemIcon|Midnight's Embrace}}{{ItemIcon|Azured Bastion Shield}} {{ItemIcon|Uncommon Upgrade Crystal}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Za, the Eldest]]'''
+|45s
+|2,500,000
+|6,000
+|3,500
+|375 - 1,875
+|{{ItemIcon|Azureveil Strikeblade}}{{ItemIcon|Virulence}}{{ItemIcon|Toxicity}}{{ItemIcon|Terminus}}{{ItemIcon|Binary Encoder}}{{ItemIcon|Astral Scholar's}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Ra, the Enlightener]]</b>
+|45s
+|1,375,000
+|3,000
+|2,475
+|375 - 1,875
+|{{ItemIcon|Endless Light}}{{ItemIcon|Azure Strike}}{{ItemIcon|Quantum Circuit}}{{ItemIcon|Rare Upgrade Crystal}}{{ItemIcon|Legendary Upgrade Crystal}}{{ItemIcon|Ancient Data Chip}} {{ItemIcon|Summon Pistol}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Ka, the Mischief]]</b>
+|45s
+|1,750,000
+|3,500
+|3,000
+|375 - 1,875
+|{{ItemIcon|Oathkeeper}}{{ItemIcon|Data Shard}}{{ItemIcon|Cultist Robes of Light}}{{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Ancient Data Chip}} {{ItemIcon|Summon Rifle}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Da, the Demeanor]]</b>
+|45s
+|2,125,000
+|4,000
+|2,625
+|375 - 1,850
+|{{ItemIcon|Worldslayer}}{{ItemIcon|Cultist Robes of Evil}} {{ItemIcon|Ruby Bulwark}}{{ItemIcon|Rare Upgrade Crystal}}{{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Ancient Data Chip}} {{ItemIcon|Summon Minigun}}
+|-
+|[[File:BossIcon.png|20px]] '''[[Saurus, the All-Seeing]]'''
+|1m 30s
+|4,500,000
+|32,000
+|4,250
+|1,125 - 2,626
+| {{ItemIcon|Solstice}}{{ItemIcon|Spectral Lineage}}{{ItemIcon|Kurenai}}{{ItemIcon|Harvester}}{{ItemIcon|Techanicality}} {{ItemIcon|Retrograde Cloak}}{{ItemIcon|Boomshock Shield}} {{ItemIcon|Angelic Rebellion}} {{ItemIcon|Legendary Upgrade Crystal}}
+|}
+
+===Mobs Removed===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #0482a9" | Enemy
+! style="text-align:center; background-color: #0482a9" | Respawn Time
+! style="text-align:center; background-color: #0482a9" | Health
+! style="text-align:center; background-color: #0482a9" | Exp
+! style="text-align:center; background-color: #0482a9" | Damage
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Vel
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Drops
+|-
+|<s>[[Cybold]]</s>
+|30s
+|25 Hits
+|Percentage XP 
+|6%
+|250 - 101
+|{{ItemIcon|Gift of OG}}
+|-
+|[[File:MinibossIcon.png|20px]]<s>'''[[OG Za, the Eldest]]'''</s>
+|1m 30s
+|175 Hits
+|Percentage XP
+|15,000
+|500 - 1,250
+|{{ItemIcon|Gift of OG}}
+|-
+|[[File:MinibossIcon.png|20px]] <s>'''[[OG Duality Reaper]]'''</s>
+|1m 30s
+|225 Hits
+|Percentage XP
+|11%
+|500 - 1,250
+|{{ItemIcon|Gift of OG}}
+|}
+[[Category:Floors]]
+[[Category:Locations]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Level 110]]
+[[Category:Level 120]]
+[[Category:Level 135]]
+[[Category:Level 150]]
+[[Category:Level 155]]
+[[Category:Level 185]]
+[[Category:Level 200]]
+[[Category:Tributes]]

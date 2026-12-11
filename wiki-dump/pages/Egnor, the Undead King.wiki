@@ -1,0 +1,33 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image =Undeadking.png
+|found = *[[Spooky Hollow (SB2 Event)|Spooky Hollow]]
+*[[Royal Burial]]
+|respawn time = 45s
+|hp = 250 Hits
+|exp = 200
+|drops = *[[Hallow's Remnant]] [[File:Hallow’s_Remnant.png|20x20px]]
+*[[Plutonic Visage]] [[File:Plutonic Visage.png|20x20px]]
+*[[Death Spike]] [[File:Death Spike.png|20x20px]]
+|vel = 100 - 300
+|type=Event Mini-boss
+|dmg=7% HP|description=As the name suggest, this colossal skeleton was once a king, and now has been brought back to life, presumably by the Nercomancer that dwells not far from his burial.}}
+
+== Overview ==
+'''{{PAGENAME}}''' was a mini-boss found in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. They had 250 hits of HP and spawned every 45 seconds.
+
+When defeated, the player would obtain 200 [[experience]] and 100-301 Vel. They had a 1.5% chance to drop [[Hallow's Remnant]] and a 0.25% chance to drop [[Death Spike]] or [[Plutonic Visage]].
+
+==Trivia==
+
+* This mob was an edited version of the [[Undead Berserker|Undead berserker]] and [[Undead Servant|Undead servant]], being recolored, significantly larger, wearing a crown and dual-wielding a pair of [[Hallow's Remnant|Hallow's Remnants]].
+*This is one of several mobs encountered to give their weapon as a drop.
+[[Category:Spooky Hollow]]
+[[Category:Mobs]]
+[[Category:Event]]
+[[Category:Royal Burial]]
+[[Category:Skeleton]]
+[[Category:Event Mini-Boss]]
+[[Category:Mini-Boss]]
+[[Category:Mob]]

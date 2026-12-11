@@ -1,0 +1,544 @@
+{{Mob infobox
+| image = <gallery>
+Cosmetic Tags.png
+</gallery>
+| found =
+*Play [[Early Access]].
+*[[Gift System|The Final Gift]] or [[Gift System 2026|The Parting Gift]].
+*[[Easter Egg System|Obtain All Eggs]].
+*[[Tributes|Drops]].
+*'''Meet [https://swordburst2.fandom.com/wiki/Developers#Contributors Lone], [https://swordburst2.fandom.com/wiki/Developers#Contributors Vieny], [https://swordburst2.fandom.com/wiki/Developers#Contributors BGM] or [https://swordburst2.fandom.com/wiki/Developers#Contributors Yato]'''.
+*Defeat [[Atheon]] '''1,000''' times.
+*Defeat Enemies (150,001 & 1,000,000).
+*Reach Max Cap Vel (1,000,000,000).
+*Be a '''Helper''', '''Tester''', '''Contributor''', '''Content Creator''', '''Collaborator''' or '''Developer'''.
+| description = Tags to decorate your nickname.
+}}
+
+==Overview==
+'''Cosmetic Tags''' in '''Swordburst 2''' are aesthetic tags that let players customize their avatars. These tags show up above the player’s name in the game and during interactions. Even though they were added several years after the game’s release, they can now be earned by completing certain tasks and can be equipped or not.
+
+==Quick Access==
+As there are more and more tags, I decided to create a box to help you find the tag you're looking for more quickly. By clicking on the tag you need, you will be taken to its acquisition method and gallery. (In mobile versions, there are times when it doesn't work, so it's recommended to refresh the page or use the 'Desktop Site' option in your browser.)
+
+The available Cosmetic Tags are:
+
+{| class="mw-collapsible article-table" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; color: #ffebee; font-size: 14px;"
+|colspan="5" style="background-color: #d3a039" |<center><span style="color:#000"><b>All the Tags in the Menu</b></span></center>
+|-
+|<span class="ct-card" data-title-color="blessed-by-the-gods"><span class="ct-name-label"><big>[[#1|[Blessed By The Gods] ]]</big></span></span>
+|<span class="ct-card" data-title-color="burst-blacksmith"><span class="ct-name-label"><big>[[#2|[Burst Blacksmith] ]]</big></span></span>
+|<span class="ct-card" data-title-color="community-staff"><span class="ct-name-label"><big>[[#31|[Community Staff] ]]</big></span></span>
+|<span class="ct-card" data-title-color="content-creator"><span class="ct-name-label"><big>[[#3.10|[Content Creator] ]]</big></span></span>
+|-
+|<span class="ct-card" data-title-color="contributor"><span class="ct-name-label"><big>[[#3.25|[Contributor] ]]</big></span></span>
+|<span class="ct-card" data-title-color="blossom-s-solstice"><span class="ct-name-label"><big>[[#29|[Blossom's Solstice] ]][[File:Lonesicon.png|20x20px]]</big></span></span>
+|<span class="ct-card" data-title-color="creature-of-the-backrooms"><span class="ct-name-label"><big>[[#4|[Creature of the Backrooms] ]]</big></span></span>
+|<span class="ct-card" data-title-color="cursed-one"><span class="ct-name-label"><big>[[#5|[Cursed One] ]]</big></span></span>
+|-
+|<span class="ct-card" data-title-color="conqueror-of-hell"><span class="ct-name-label"><big>[[#6|[Conqueror of Hell] ]]</big></span></span>
+|<span class="ct-card" data-title-color="calamity"><span class="ct-name-label"><big>[[#22|[Calamity] ]]</big></span></span>
+|<span class="ct-card" data-title-color="collaborator"><span class="ct-name-label"><big>[[#26|[Collaborator] ]]</big></span></span>
+|<span class="ct-card" data-title-color="file-hammer5-png-20x20px"><span class="ct-name-label"><big>[[File:Hammer5.png|20x20px]][[#3.50|[Dev] ]]</big></span></span>
+|-
+|<span class="ct-card" data-title-color="dark-night"><span class="ct-name-label"><big>[[#20|[Dark Night] ]]</big></span></span>
+|<span class="ct-card" data-title-color="early-access"><span class="ct-name-label"><big>[[#7|[Early Access] ]]</big></span></span>
+|<span class="ct-card" data-title-color="executioner"><span class="ct-name-label"><big>[[#8|[Executioner] ]]</big></span></span>
+|<span class="ct-card" data-title-color="easter-overlord"><span class="ct-name-label"><big>[[#23|[Easter Overlord] ]]</big></span></span>
+|-
+|<span class="ct-card" data-title-color="fashionable"><span class="ct-name-label"><big>[[#9|[Fashionable] ]]</big></span></span>
+|<span class="ct-card" data-title-color="fallen-from-grace"><span class="ct-name-label"><big>[[#18|[Fallen from Grace] ]]</big></span></span>
+|<span class="ct-card" data-title-color="gift-seeker"><span class="ct-name-label"><big>[[#28|[Gift Seeker] ]]</big></span></span>
+|<span class="ct-card" data-title-color="helper"><span class="ct-name-label"><big>[[#3.75|[Helper] ]]</big></span></span>
+|-
+|<span class="ct-card" data-title-color="maximum"><span class="ct-name-label"><big>[[#10|[Maximum] ]]</big></span></span>
+|<span class="ct-card" data-title-color="oracle"><span class="ct-name-label"><big>[[#21|[Oracle] ]]</big></span></span>
+|<span class="ct-card" data-title-color="present-overlord"><span class="ct-name-label"><big>[[#11|[Present Overlord] ]]</big></span></span>
+|<span class="ct-card" data-title-color="pride-of-the-sun"><span class="ct-name-label"><big>[[#12|[Pride of The Sun] ]]</big></span></span>
+|-
+|<span class="ct-card" data-title-color="plasma-warrior"><span class="ct-name-label"><big>[[#17|[Plasma Warrior] ]]</big></span></span>
+|<span class="ct-card" data-title-color="plasmatic"><span class="ct-name-label"><big>[[#27|[Plasmatic] ]][[File:BGMIcon2.png|20x20px]]</big></span></span>
+|<span class="ct-card" data-title-color="reaper"><span class="ct-name-label"><big>[[#13|[Reaper] ]]</big></span></span>
+|<span class="ct-card" data-title-color="rich"><span class="ct-name-label"><big>[[#14|[Rich] ]]</big></span></span>
+|-
+|<span class="ct-card" data-title-color="rat"><span class="ct-name-label"><big>[[#25|[Rat] ]]</big></span></span>
+|<span class="ct-card" data-title-color="spirit-samurai"><span class="ct-name-label"><big>[[#15|[Spirit Samurai] ]]</big></span></span>
+|<span class="ct-card" data-title-color="spooky"><span class="ct-name-label"><big>[[#19|[Spooky] ]]</big></span></span>
+|<span class="ct-card" data-title-color="starfallen"><span class="ct-name-label"><big>[[#24|[Starfallen ]🌟 ]]</big></span></span>
+|-
+|<span class="ct-card" data-title-color="spring-hunter"><span class="ct-name-label"><big>[[#30|[Spring Hunter] ]]</big></span></span>
+|<span class="ct-card" data-title-color="tester"><span class="ct-name-label"><big>[[#3.60|[Tester] ]]</big></span></span>
+|<span class="ct-card" data-title-color="winter-demon"><span class="ct-name-label"><big>[[#16|[Winter Demon] ]]</big></span></span>
+|}
+
+==Titles/Tags==
+<div style="background:#1e1e1e;border:2px solid #FF0000 ;border-radius:16px;padding:22px;height:310px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260">
+File:Community Staff Wiki.gif|'''Wiki Editor.'''
+File:Wiki Editor Cosmetic Tag In-Chat.gif|'''Wiki Editor in chat.'''
+File:Discord Staff Color.gif|'''Discord Staff.'''
+File:Community Staff Mod.gif|'''In-game Staff.'''
+File:CSM Chat.png|'''In-game Staff in chat.'''
+</gallery>
+</div>
+<span class="ct-card" data-title-color="community-staff" id="31"><span class="ct-name-label"><big>[Community Staff]</big></span></span><br>Community Staff is a unique tag which changes color depending on the staff role of those who have it, given to those who are either: 
+*Wiki Editors [Red and White] 
+*Game Staff [Black and Blue]
+*Discord Staff [Purple and White]
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #FF69B4 ;border-radius:16px;padding:22px;height:340px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+Maximum.png|<b>Equipped on avatar.</b>
+Maximum chat.png|<b>Maximum tag in chat.</b>
+</gallery>
+</div>
+<span class="ct-card" data-title-color="maximum" id="10"><span class="ct-name-label"><big>[Maximum]</big></span></span><br>· (Unobtainable)<p style="text-align:justify;">To obtain this tag, the player had to meet [https://swordburst2.fandom.com/wiki/Developers#Meta_Maxim_ Max] (one of the former co-creators of the game) within the game. This tag commemorated a special occasion: meeting the only co-creator who continued developing the game, allowing players to keep receiving updates thanks to his development team, but after his retirement, this tag can no longer be obtained.</p>
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #e6c071;border-radius:16px;padding:22px;height:270px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+Starfallen tag in game.png|<b>Equipped on avatar.</b>
+Starfallen in chat.gif|<b>Starfallen  🌟 tag in chat.</b>
+</gallery>
+</div>
+<span class="ct-card" data-title-color="starfallen" id="24"><span class="ct-name-label"><big>[Starfallen]🌟</big></span></span><p style="text-align:justify;">To obtain this cosmetic tag, you’ll need to meet [https://swordburst2.fandom.com/wiki/Developers Vieny] (one of the game’s lead contributors) in-game.</p>
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #706844;border-radius:16px;padding:22px;height:270px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+File:Ratt.png|<b>Equipped on avatar.</b>
+File:Rat title obtained and chat.png|'''Rat tag Obtained + In Chat.'''
+</gallery>
+</div>
+<span class="ct-card" data-title-color="rat" id="25"><span class="ct-name-label"><big>[Rat]</big></span></span><p style="text-align:justify;">To obtain this cosmetic tag, you’ll need to meet [https://swordburst2.fandom.com/wiki/Developers Ayana] (The game’s lead contributors) in-game.</p>
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #0ffc07;border-radius:16px;padding:22px;height:270px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+File:Plasmatic Tag in game.gif|<b>Equipped on avatar.</b>
+File:Plasmatic Tag in chat.gif|'''Plasmatic tag in Chat.''' 
+</gallery>
+</div>
+<span class="ct-card" data-title-color="plasmatic" id="27"><span class="ct-name-label"><big>[Plasmatic][[File:BGMIcon2.png|20x20px]]</big></span></span><p style="text-align:justify;">To obtain this cosmetic tag, you’ll need to meet [https://swordburst2.fandom.com/wiki/Developers BGMMaster] (one of the game’s lead contributors) in-game.</p>
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #99FDFF;border-radius:16px;padding:22px;height:270px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+File:Blossom's Solstice Ingame.gif|<b>Equipped on avatar.</b>
+File:Blossom's Solstice in-chat.gif|'''Blossom's Solstice tag in Chat.''' 
+</gallery>
+</div>
+<span class="ct-card" data-title-color="blossom-s-solstice" id="29"><span class="ct-name-label"><big>[Blossom's Solstice][[File:Lonesicon.png|20x20px]]</big></span></span><p style="text-align:justify;">To obtain this cosmetic tag, you’ll need to meet [https://swordburst2.fandom.com/wiki/Developers#Contributors Lonewolfclasher] (one of the game’s lead contributors) in-game.</p>
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #FFE396;border-radius:16px;padding:22px;height:280px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+RichTag.webp|<b>Equipped on avatar.</b>
+File:Rich.png|<b>Rich tag in chat.</b>
+</gallery>
+</div>
+<span class="ct-card" data-title-color="rich" id="14"><span class="ct-name-label"><big>[Rich]</big></span></span><p style="text-align:justify;">To obtain this title, the player needs accumulate the maximum amount of Vel in the game (1,000,000,000).</p>
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #591E73;border-radius:16px;padding:22px;height:280px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+File:ExecutionerTitle2.webp|<b>Equipped on avatar.</b>
+File:ExecutionerTitle.webp|<b>Executioner Tag in Chat.</b>
+</gallery>
+</div>
+<span class="ct-card" data-title-color="executioner" id="8"><span class="ct-name-label"><big>[Executioner]</big></span></span><p style="text-align:justify;">To obtain this title, the player needs defeat 150,001 enemies throughout the game.</p>
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #FFC21B;border-radius:16px;padding:22px;height:280px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+ReaperTitleING.png|<b>Equipped on avatar.</b>
+Cos in chat.png|<b>Reaper Tag in Chat.</b>
+File:ObtainingReaperTitle.png|<b>Obtaining Reaper Tag in Chat.</b>
+</gallery>
+</div>
+<span class="ct-card" data-title-color="reaper" id="13"><span class="ct-name-label"><big>[Reaper]</big></span></span><p style="text-align:justify;">To obtain this title, the player needs defeat 1,000,000 enemies.</p>
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #FF0000;border-radius:16px;padding:22px;height:280px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+Conqueror of Hell.png|<b>Equipped on avatar.</b>
+Conqueror of Hell Chat.png|<b>Atheon tag in chat.</b>
+</gallery>
+</div>
+<span class="ct-card" data-title-color="conqueror-of-hell" id="6"><span class="ct-name-label"><big>[Conqueror of Hell]</big></span></span><p style="text-align:justify;">To obtain this title, the player needs defeat the special boss [[Atheon]] 1,000 times. This achievement demonstrates dedication and patience, as '''Atheon''' is the second boss with the second highest health in the game, and it also has a damage limit.</p>
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #2C007C;border-radius:16px;padding:22px;height:100%;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+Item Collector Tags Menu.png|<b>Weapon collector tags in old menu.</b>
+Item Collector Tag Drops.png|<b>Weapon collector tag drops in chat.</b>
+</gallery>
+</div><span id="00000" style="background: linear-gradient(to right, #D9D9D9, #E83C3C 80%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Weapon/Attire tags</big></span><p style="text-align:justify;"> Some cosmetic tags were added to the game on the 7th of September, to signify and distinguish certain players owning particular weapons. These tags are "tradable", in the sense that you can obtain them by owning a weapon, and if that weapon is tradable the tag comes with it. Weapons with tags are as follows:</p>
+<br><br>
+<div style="background:#1e1e1e;border:2px solid #2C007C;border-radius:16px;padding:22px;height:270px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+Cursed One Avatar GIF.gif|<b>Equipped on avatar.</b>
+Cursed One Chat GIF.gif|<b>Ryu tag in chat.</b>
+</gallery>
+</div>
+<span class="ct-card" data-title-color="cursed-one" id="5"><span class="ct-name-label"><big>[Cursed One]</big></span></span><br>· (Unobtainable)<p style="text-align:justify;">To obtain this title, the player needed a [[Ryu]].</p>
+[[File:Ryu.png|85px|center|border|link=Ryu]]
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #FF4500;border-radius:16px;padding:22px;height:270px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+Pride of the Sun Avatar.png|<b>Equipped on avatar.</b>
+Pride of the Sun Chat.png|<b>Life’s Privilege tag in chat.</b>
+</gallery>
+</div>
+<span class="ct-card" data-title-color="pride-of-the-sun" id="12"><span class="ct-name-label"><big>[Pride of the Sun]</big></span></span><br>· (Unobtainable)<p style="text-align:justify;">To obtain this title, the player needed a [[Life's Privilege]].</p>
+[[File:Rhitta.png|85px|center|border|link=Life's Privilege]]
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #FFDC00;border-radius:16px;padding:22px;height:270px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+File:Blessed by the gods equipped.png|<b>Equipped on avatar.</b>
+File:Blessed by the gods.png|<b>Angel's Grace tag in chat.</b>
+File:BBTGTag.png|'''Obtaining Blessed by the Gods Tag in Chat.'''
+</gallery>
+</div>
+<span class="ct-card" data-title-color="blessed-by-the-gods" id="1"><span class="ct-name-label"><big>[Blessed by the Gods]</big></span></span><p style="text-align:justify;">To obtain this title, the player needs a [[Angel's Grace]].</p>
+[[File:Angel's Grace.png|85px|center|border|link=Angel's Grace]]
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #FFFDB8;border-radius:16px;padding:22px;height:270px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+Creature of the Backrooms Avatar.png|<b>Equipped on avatar.</b>
+Creature of the backrooms.png|<b>Liminal Scythe tag in chat.</b>
+</gallery>
+</div>
+<span class="ct-card" data-title-color="creature-of-the-backrooms" id="4"><span class="ct-name-label"><big>[Creature of the Backrooms]</big></span></span><p style="text-align:justify;">To obtain this title, the player needs a [[Liminal Scythe]].</p>
+[[File:Liminal Scythe Outline.png|85px|center|border|link=Liminal Scythe]]
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #FF75FF;border-radius:16px;padding:22px;height:270px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+Spirit Samurai Avatar.png|<b>Equipped on avatar.</b>
+Spirit Samurai Chat.png|<b>Spirit Blossom tag in chat.</b>
+</gallery>
+</div>
+<span class="ct-card" data-title-color="spirit-samurai" id="15"><span class="ct-name-label"><big>[Spirit Samurai]</big></span></span><p style="text-align:justify;">To obtain this title, the player needs a [[Spirit Blossom]].</p>
+[[File:Spirit Blossom.png|85px|center|border|link=Spirit Blossom]]
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #E17B00;border-radius:16px;padding:22px;height:360px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+Burst Blacksmith.png|<b>Equipped on avatar.</b>
+Burst Blacksmith Chat.png|<b>Burst collector tag in chat.</b>
+</gallery>
+</div>
+<span class="ct-card" data-title-color="burst-blacksmith" id="2"><span class="ct-name-label"><big>[Burst Blacksmith]</big></span></span><p style="text-align:justify;">To obtain this title, the player needs all [[Crystal Forge|Bursts]] (Except [[Red Crafter's Outfit]]).</p>
+<gallery widths="42" orientation="square" spacing="small" position="left" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="7"; border:2px solid #fff>
+Omen.png|link=Omen
+Opposer.png|link=Opposer
+Onslaught.png|link=Onslaught
+Ordinance.png|link=Ordinance
+Odyssey.png|link=Odyssey
+Conqueror's Wish.png|link=Conqueror's Wish
+Svalinn.png|link=Svalinn
+Galactic Demolisher.png|link=Galactic Demolisher
+Dark Null.png|link=Dark Null
+Ame no Habakiri.png|link=Ame no Habakiri
+Ancient Storm.png|link=Ancient Storm
+Pneuma.png|link=Pneuma
+Phasmatic Cybersuit.png|link=Phasmatic Cybersuit
+Apotheosis.png|link=Apotheosis
+Void Collider.png|link=Void Collider
+Meteor Depths.png|link=
+Brimlash.png|link=Brimlash
+Redemption.png|link=Redemption
+Negative Suit.png|link=Negative Suit
+Positive Shield.png|link=Positive Shield
+</gallery>
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #CFFDFF ;border-radius:16px;padding:22px;height:270px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+File:Winter Demon Tag Player.webp|<b>Equipped on avatar.</b>
+Winter Demon Chat.png|<b>Winter Demon tag in chat.</b>
+</gallery>
+</div>
+<span class="ct-card" data-title-color="winter-demon" id="16"><span class="ct-name-label"><big>[Winter Demon]</big></span></span><p style="text-align:justify;">To obtain this title, the player needs a [[Fractured Falls]].</p>
+[[File:Fractured Falls.png|85px|center|border|link=Fractured Falls]]
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #F9CC53;border-radius:16px;padding:22px;height:270px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+Fashionabletitle.webp|<b>Equipped on avatar.</b>
+Fashionable Tag Chat.png|<b>Fashionable tag in chat.</b>
+</gallery>
+</div>
+<span class="ct-card" data-title-color="fashionable" id="9"><span class="ct-name-label"><big>[Fashionable]</big></span></span><p style="text-align:justify;">To obtain this title, the player needs all Crafter's Outfits.</p>
+<gallery widths="62" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="5"; border:2px solid #fff>
+Crafter's Outfit.png|link=Crafter's Outfit
+GreenCrafterIcon.png|link=Green Crafter's Outfit
+Purple Crafter’s Outfit.png|link=Purple Crafter’s Outfit
+Black Crafter's Outfit.png|link=Black Crafter's Outfit
+Red Crafter's Outfit.png|link=Red Crafter's Outfit
+</gallery>
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #005300 ;border-radius:16px;padding:22px;height:270px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+File:New plasma title.gif|'''Equipped on Avatar.'''
+File:New plasma gif.gif|<b>Plasma Warrior tag in chat.</b>
+File:Plasma Warriortitle.gif|'''Old Plasma Warrior Equipped on Avatar.'''
+File:Plasma Warrior Tag Chat.gif|'''Old Plasma Warrior tag in chat.'''
+</gallery>
+</div>
+<span class="ct-card" data-title-color="plasma-warrior" id="17"><span class="ct-name-label"><big>[Plasma Warrior]</big></span></span><p style="text-align:justify;">To obtain this title, the player needs a [[Demon's Fang]].</p>
+[[File:DMFRemodel2yesBGMCOOL.png|85px|center|border|link=Demon's Fang]]
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #febfff ;border-radius:16px;padding:22px;height:270px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+File:NewFFG.gif|'''New Fallen from Grace Equipped on Avatar.'''
+File:NEWFallenFromGraceTag.gif|'''New Fallen from tag Grace in chat.'''
+File:FallenFromGraceTag.png|'''Old Fallen from Grace Equipped on avatar.'''
+File:FallenFromGraceInChat.png|'''Old Fallen From Grace tag in chat.'''
+</gallery>
+</div>
+<span class="ct-card" data-title-color="fallen-from-grace" id="18"><span class="ct-name-label"><big>[Fallen from Grace]</big></span></span><p style="text-align:justify;">To obtain this title, the player needs a [[Enchanted Falls]].</p>
+[[File:Enchanted Falls.png|110px|center|border|link=Enchanted Falls]]
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #ff6300;border-radius:16px;padding:22px;height:270px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+File:SpookyTag.png|'''Equipped on avatar.'''
+File:SpookyTagInChat.png|'''Spooky tag in chat.'''
+</gallery>
+</div>
+<span class="ct-card" data-title-color="spooky" id="19"><span class="ct-name-label"><big>[Spooky]</big></span></span><p style="text-align:justify;">To obtain this title, the player needs a [[Hellfire Pumpkin]].</p>
+[[File:Hellfire Pumpkin.png|85px|center|border|link=Hellfire Pumpkin]]
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #8a0000;border-radius:16px;padding:22px;height:324px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+File:DarkNightTag.png|'''Equipped on avatar.'''
+File:DarkNightTagInChat.png|'''Dark Night in chat.'''
+</gallery>
+</div>
+<span class="ct-card" data-title-color="dark-night" id="20"><span class="ct-name-label"><big>[Dark Night]</big></span></span><p style="text-align:justify;">To obtain this title, the player needs a [[Primordial Oracle]], [[Primordial Nightmare]], [[Maiden's Weep]], and [[Hellfire Pumpkin]].</p>
+<gallery widths="76" orientation="square" spacing="small" position="left" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4"; border:2px solid #fff>
+Primordial Oracle.png|link=Primordial Oracle
+Primordial Nightmare.png|link=Primordial Nightmare
+Maiden's Weep.png|link=Maiden's Weep
+Hellfire Pumpkin.png|link=Hellfire Pumpkin
+</gallery>
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #8a0000;border-radius:16px;padding:22px;height:270px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+File:New oracle.png|'''Equipped on Avatar.'''
+File:New oracle chat.png|'''Oracle in Chat.'''
+File:OracleTag.png|'''Old Oracle Equipped on Avatar.'''
+File:OracleTagInChat.png|'''Old Oracle Tag in chat.'''
+</gallery>
+</div>
+<span class="ct-card" data-title-color="oracle" id="21"><span class="ct-name-label"><big>[Oracle]</big></span></span><br><p style="text-align:justify;">To obtain this title, the player needs a [[Primordial Oracle]].</p>
+[[File:Primordial Oracle.png|85px|center|border|link=Primordial Oracle]]
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #cf3a37 ;border-radius:16px;padding:22px;height:270px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+File:CalamityEquipped.gif|'''Equipped on avatar.'''
+File:Calamity tag chat.gif|'''Calamity tag in chat.'''
+</gallery>
+</div>
+<span class="ct-card" data-title-color="calamity" id="22"><span class="ct-name-label"><big>[Calamity]</big></span></span><p style="text-align:justify;">To obtain this title, the player needs a [[Yato's Calamity (Helmfirth)|Yato's Calamity]].</p>
+[[File:Yato's Calamity.png|85px|center|border|link=Yato's Calamity]]
+</div>
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #2cffe5;border-radius:16px;padding:22px;height:270px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+File:Easter overlord equipped.gif|'''Equipped on avatar.'''
+File:Easter overlord in chat.gif|'''Easter Overlord tag in chat.'''
+</gallery>
+</div>
+<span class="ct-card" data-title-color="easter-overlord" id="23"><span class="ct-name-label"><big>[Easter Overlord]</big></span></span><br>· (Unobtainable)<p style="text-align:justify;">To obtain this title, the player needed obtain all 22 eggs from the [[Easter Egg System|Egg Hunt (2025)]].</p>
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #94f68a;border-radius:16px;padding:22px;height:270px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260">
+File:Spring Hunter Tag.png|'''Equipped on Avatar.'''
+</gallery>
+</div>
+<span class="ct-card" data-title-color="spring-hunter" id="30"><span class="ct-name-label"><big>[Spring Hunter]</big></span></span><br><p style="text-align:justify;">To obtain this title, the player needed obtain all 20 eggs from the [[Easter Egg System|Egg Hunt (2026)]].</p>
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #C30000;border-radius:16px;padding:22px;height:340px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+File:Early Access Tag Avatar.png|<b>Early Access tag on avatar.</b>
+File:Cosmetic Tag Early Access.png|<b>Obtaining the Early Access tag.</b>
+File:Cosmetic Tag Early Access Menu.png|<b>Early Access tag in old menu.</b>
+File:Early Access Tag Chat.png|<b>Early Access tag in chat.</b>
+File:Old EA in Chat.webp|'''Old EA Tag in Chat.'''
+File:Old EA Tag .png|'''Old EA Tag Equipped on Avatar.'''
+</gallery>
+</div>
+<span class="ct-card" data-title-color="early-access" id="7"><span class="ct-name-label"><big>[Early Access]</big></span></span><br>· (Unobtainable)<p style="text-align:justify;">To obtain this title, the player needed to participate in the game's Early Access phase. The Early Access Tag serves as a symbol of recognition for those who experienced the game during its initial development. It highlights the players who joined the beta before the official release. Beyond acknowledging their support, this tag adds a sense of exclusivity for those who missed out.</p>
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #1BB8F3;border-radius:16px;padding:22px;height:325px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+File:Present overlord equip.png|'''Equipped on avatar.'''
+Cosmetic Tag Present Overlord.png|<b>Obtaining the '''Cosmetic Tags'''</b>
+File:Cosmetic tag menu.png|'''Cosmetic tag menu (New)'''
+</gallery>
+</div>
+<span class="ct-card" data-title-color="present-overlord" id="11"><span class="ct-name-label"><big>[Present Overlord]</big></span></span><br>· (Unobtainable)<p style="text-align:justify;">To obtain this title, the player needed to collect 14 of the 17 event gifts and crafting [[Gift System|The Final Gift]]. Getting it during a special in-game event made it highly valuable, as it showed your participation in an exclusive, limited-time event. It allowed players to showcase their involvement and achievements in the game.</p>
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #4DAAE8;border-radius:16px;padding:22px;height:300px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+File:Gift Seeker.png|'''Equipped on Avatar.'''
+File:GiftSeeker.png|'''Gift Seeker in Chat.'''
+</gallery>
+</div>
+<span class="ct-card" data-title-color="gift-seeker" id="28"><span class="ct-name-label"><big>[Gift Seeker]</big></span></span><p style="text-align:justify;">To obtain this title, the player needs to collect 14 of the 16 event gifts and crafting [[Gift System 2026|The Parting Gift]].</p>
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #0D67A6;border-radius:16px;padding:22px;height:100%;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<span id="00000" style="background: linear-gradient(to right, #E465FF, #9DB7FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Staff Cosmetic Tags</big></span><p style="text-align:justify;">This type of cosmetic tag cannot be obtained in-game. These tags are reserved exclusively for those who contribute to the development of the game or also for being a collaborator or contributor. This encourages an environment of respect and collaboration among players, while also making it clear who to contact for help with the game.<br>
+Some developers have two tags equipped: the common one (shown above the inventory) and the custom one (which changes the name and is placed to the left of it).
+The staff cosmetic tags are the following:<p>
+
+<div style="background:#1e1e1e;border:2px solid #0D67A6;border-radius:16px;padding:22px;height:270px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+File:Collaborator Cosmetic Tag in game 2.png|'''Collaborator  Equipped on avatar.'''
+File:Collaborator Cosmetic Tag in game.png|'''Collaborator Equipped on avatar.'''
+File:CCTM.png|'''Collaborator tag in cosmetic menu'''
+File:CCTR.png|'''<b>Obtaining the Collaborator tag.</b>'''
+File:CCTC.png|'''Collaborator tag in chat'''
+</gallery>
+</div>
+<span class="ct-card" data-title-color="collaborator" id="26"><span class="ct-name-label"><big>[Collaborator]</big></span></span>This cosmetic tag was given during the [https://swordburst2.fandom.com/wiki/Eternal_Domain_Dungeon Fable Legacy x Swordburst 2] Collab, only for the people of Fable Legacy. (Previously, when this cosmic tag was released, it was accidentally given to all players)
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #0D67A6;border-radius:16px;padding:22px;height:270px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+File:Contributor title equipped.png|'''Contributor Equipped on avatar.'''
+File:Contributor title in menu.png|'''Contributor tag in cosmetic menu (New)'''
+</gallery>
+</div>
+<span class="ct-card" data-title-color="contributor" id="3.25"><span class="ct-name-label"><big>[Contributor]</big></span></span><p style="text-align:justify;">Title given to people who contribute asests, design, VFX, SFX, etc. For the game in longer term.</p>
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #0D67A6;border-radius:16px;padding:22px;height:340px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+File:NewDevTagAnimated.gif |''' New Dev Title Equipped on avatar (Vieny)'''
+File:Ezgif.com-video-to-gif-converter (44).gif | '''New Dev Title In Chat (Vieny)'''
+File:CCT3.png | Dev Title equipped on Avatar (BGMDev)
+File:BGMDevtitleinchat.png | Dev title in chat (BGMDev)
+File:DevTag.png | Dev title in chat (Ayana)
+File: Default Dev Tag.png |'''Default Tag Without Customization'''
+File:Cosmetic Tags Lead C.png|'''Old Dev Title Equipped on avatar.'''
+File:Dev and CC Cosmetic Tags.png|'''Old Dev Cosmetic tag menu'''
+</gallery>
+</div>
+<span class="ct-card" data-title-color="file-hammer5-png-20x20px" id="3.50"><span class="ct-name-label"><big>[[File:Hammer5.png|20x20px]][Dev]</big></span></span><p style="text-align:justify;">Only 3 people have this title. '''[https://www.roblox.com/users/309775741/profile Yato]''', '''[https://www.roblox.com/users/478848349/profile Vieny]''', '''[https://www.roblox.com/users/1801714748/profile BGM]'''. Depending on who you meet in game (and if they have the title equipped), each one is unique to their color.
+*<span class="ct-card" data-title-color="file-hammer5-png-20x20px"><span class="ct-name-label">[[File:Hammer5.png|20x20px]][Dev]</span></span>
+*<span class="ct-card" data-title-color="file-hammer5-png-20x20px"><span class="ct-name-label">[[File:Hammer5.png|20x20px]][Dev]</span></span>
+*<span class="ct-card" data-title-color="file-hammer5-png-20x20px"><span class="ct-name-label">[[File:Hammer5.png|20x20px]][Dev]</span></span></p>
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #0D67A6;border-radius:16px;padding:22px;height:270px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+File:Helper equipped on avatar0.png|'''Helper Equipped on avatar.'''
+File:Helper in menu.png|'''Helper tag in cosmetic menu (New)'''
+</gallery>
+</div>
+<span class="ct-card" data-title-color="helper" id="3.75"><span class="ct-name-label"><big>[Helper]</big></span></span><p style="text-align:justify;">Given to those that dedicate their time and effort into helping the game with assest model and design.</p>
+</div>
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #731AAB;border-radius:16px;padding:22px;height:100%;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<span id="0000" style="background: linear-gradient(to right, #9C00BC, #86279A); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>External Contributors</big></span><p style="text-align:justify;">Other types of tags that support the game's development include the Content Creator tag, which promotes the game through YouTube videos, and the Tester tag, which is given to those who test future updates before they are released. These tags are relatively attainable for players.<br>
+External Contributors cosmetic tags are as follows:<p>
+
+<div style="background:#1e1e1e;border:2px solid #731AAB;border-radius:16px;padding:22px;height:270px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+File:Tester equip.png|'''Tester Equipped on avatar.'''
+File:Tester.png|'''Obtaining tester tag in game'''
+</gallery>
+</div>
+<span class="ct-card" data-title-color="tester" id="3.60"><span class="ct-name-label"><big>[Tester]</big></span></span>
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #731AAB;border-radius:16px;padding:22px;height:340px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+File:NEWCC2.gif|'''New Content Creator Tag equipped on Avatar.'''
+File:NEWCC.gif|'''New Content Creator Tag in chat'''
+File:CC1Equipped.png|'''Old Content Creator Equipped on avatar.'''
+File:CC1.png|'''Content Creator cosmetic tag menu (New).'''
+File:CCObtained.png|'''Obtaining content creator tag in game.'''
+</gallery>
+</div>
+<span class="ct-card" data-title-color="content-creator" id="3.10"><span class="ct-name-label"><big>[Content Creator]</big></span></span><p style="text-align:justify;">Given to those that dedicate and make video about the Swordburst 2. To apply to have the title in-game, you need to apply through the official '''discord server''' requirement are at least 400 Subscriber, total of 1500 views, have more than 2 video about Swordburst 2 (video must be at least some effort and should'nt be simple short form video).</p>
+</div>
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #F54927;border-radius:16px;padding:22px;height:270px;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+File:CCT5.png|'''Aura Creator Equipped on avatar.'''
+File:CCT3.png|'''[[File:Hammer5.png|20x20px]] Scripter Equipped on avatar.'''
+File:CCT1.png|'''Overseer Equipped on avatar.'''
+</gallery>
+</div>
+<span id="00000" style="background: linear-gradient(to right, #FFDA33, #EC3523); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Custom Cosmetic Tags</big></span><p style="text-align:justify;">Custom tags are a unique type of tag that only devs/contributors have, allowing them to change or modify their name as well as add a new title next to it. It will not appear in the inventory, as it is added directly in the studio.</p>
+</div>
+
+==Trivia==
+* In '''October 2023''', '''Cosmetic Tags''' were released.
+**Interestingly, the <span class="ct-card" data-title-color="early-access"><span class="ct-name-label">[Early Access]</span></span> Cosmetic Tag wasn’t added until years after the beta, during the Halloween 2023 event.
+* Despite the name, you do not gain the title <span class="ct-card" data-title-color="maximum"><span class="ct-name-label">[Maximum]</span></span> by reaching the max level or something related to having a stat maxed out. 
+**It's simply a play on words referring to [https://swordburst2.fandom.com/wiki/Developers#Meta_Maxim_ Max].
+* <span class="ct-card" data-title-color="cursed-one"><span class="ct-name-label">[Cursed One]</span></span> and <span class="ct-card" data-title-color="pride-of-the-sun"><span class="ct-name-label">[Pride of The Sun]</span></span> are the only ones that are currently UNOBTAINABLE because the contributors decided to nerf them, add a chance for the mini boss to drop the item, and make them easier to obtain (in terms of RNG).
+*<span class="ct-card" data-title-color="early-access"><span class="ct-name-label">[Early Access]</span></span> was previously simply called <span class="ct-card" data-title-color="ea" id="7"><span class="ct-name-label">[EA]</span></span>, but this only lasted a few months before it was changed to the full name. 
+*<span class="ct-card" data-title-color="early-access"><span class="ct-name-label">[Early Access]</span></span> was the first cosmetic tag added to the game, followed by the introduction of the cosmetic tags menu and later the implementation of <span class="ct-card" data-title-color="present-overlord"><span class="ct-name-label">[Present Overlord]</span></span> as a new cosmetic tag. Over time, cosmetic tags began to become more varied.
+
+[[Category:Information]]

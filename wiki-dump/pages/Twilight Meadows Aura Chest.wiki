@@ -1,0 +1,62 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Twilight Meadows Aura Chest.png|center|thumb]]
+{| class="fandom-table" style="text-align:center; width:100%;"
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Amethyst Shards
+| icon = Amethyst Shards.png
+| image1 = Amethyst Shards in game.png
+| image2 = Amethyst Shards GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Dark Swarm
+| icon = Dark Swarm.png
+| image1 = Dark Swarm in game.png
+| image2 = Dark Swarm GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Shiny
+| icon = Shiny.png
+| image1 = Shiny in game.png
+| image2 = Shiny GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Pixie Dust
+| icon = Pixie Dust.png
+| image1 = Pixie Dust in game.png
+| image2 = Pixie Dust GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Glamourous Stars
+| icon = Glamourous Stars.png
+| image1 = Glamourous Stars in game.png
+| image2 = Glamourous Stars GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Gale Flames
+| icon = Gale Flames.png
+| image1 = Gale Flames in game.png
+| image2 = Gale Flames GIF.gif
+}}
+|}
+
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

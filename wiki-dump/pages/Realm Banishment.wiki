@@ -1,0 +1,55 @@
+{{Unavailable|type=Ability|desc=This Skill is currently <b>not obtainable</b> in game via normal means of farming.}}
+{{Ability_infobox
+|image=<gallery>
+Realm Banishment.png | Icon
+Realm Banishment Charging.gif | Charging In-Game
+Realm Banishment 10% Power.gif | 10% Power In-Game
+Realm Banishment 50% Power.gif | 50% Power In-Game
+Realm Banishment 100% Power.gif | 100% Power In-Game
+</gallery>
+|type=AOE Damage
+|obtain=[[Shard of Banishment]]
+|damage=
+<div style="text-align:center;">
+(Dragon Dmg) + 98% x (Amount of Lightning Hits)
+
+</div>
+|cost=Varies depend on % charged
+|description=Release the eternal dragon from a realm beyond, devastating your foes!
+
+
+This ability works on a charge scale from 10% to 100% that automatically charges on trigger.
+
+During this state you become consumed by the power making you very vulnerable, therefor if you are hit at all during this state, your charge will be canceled putting you on a cooldown penalty before you can try again, while if you avoid the danger you will unleash great power!
+
+Use this ability wisely..
+|cooldown=30 seconds after used
+20 seconds if get hit while charge}}
+
+==Overview==
+'''{{PAGENAME}}''' is a universal [[Skills|skill]] obtained from using [[Shard of Banishment]], which can be dropped from completing [[Eternal Domain Dungeon]].
+
+'''Calculate The Damage: (note that we don't know how much damage the final dragon hit does at each % charged, only at max charge)'''
+
+Final Dragon Damage is '''765%''' at max charge. Each Lightning Hit is 98% - Thus give us
+
+(At 100% Charge) : 765% + 98% x (Amount Of Lightning Hits) = Skill total damage output 
+
+If you use the skill without equipping any weapon, each Lightning Hit deals 5000 damage, and the Final Dragon deals 25000 damage, regardless of how much you charged. 
+
+'''Your charge will be cancelled if you get hit mid charge.'''
+
+'''As it is a skill, this cannot be traded.'''
+
+==Trivia==
+
+* This skill was added to the game on '''September 4th, 2025'''.
+* On '''September 12th, 2025''', this skill was adjusted. Lightning now hits middle of the circle but lowered the dmg but the final dragon strike dmg has been buffed
+
+*
+
+[[Category:Drop Item]]
+[[Category:Skills]]
+[[Category:Boss Drop]]
+[[Category:Dungeon]]
+[[Category:Pity]]

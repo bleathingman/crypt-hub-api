@@ -1,0 +1,44 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+EasterShield.png| Icon
+Eater Shield.png| In-game
+</gallery>
+|type = Accessory (Shield)
+|rarity = Legendary
+|level = 200
+|def = 12,750
+|obtain = [[Killer Bunny]]
+|abilities=
+*+4% Health Regeneration
+*+2% Stamina Regeneration
+|desc=}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 200 accessory, dropped by [[Killer Bunny]] in [[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]. It has 12,750 defense and grants a +2% Stamina Regeneration and +4% Health Regeneration buff.
+
+The drop rate for this item is 0.1%.
+
+==Trivia==
+
+* This shield is designed by Endless_Eternal (Kakurikun), surprisingly it took around a short 45 minutes to make.
+* The '''Easterian Shield''', is a most commonly used alternative to [[Boneplated Shield]] due to it having essentially better stats.
+**This was before the shield had it's defense and level changed from level 150 to 200.
+*The shield has been buffed in Version 182.
+**It was further buffed during '''November 25th, 2023'''.
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Mini-Boss Drop]]
+[[Category:Legendary]]
+[[Category:Shields]]
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Drop Item]]
+[[Category:Egg Realm 2023]]
+[[Category:Level 150]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Items]]
+[[Category:Egg Realm]]

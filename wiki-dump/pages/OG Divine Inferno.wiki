@@ -1,0 +1,39 @@
+{{ItemID}}
+''"Not to be confused with the Level 82 Longsword from Va' Rok, see '''[[Divine Inferno]]'''."''
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+OG Divine Inferno.png | Icon
+OG Divine Inferno Zerphs.png | In-game
+</gallery>
+|type=(Limited Longsword)
+|rarity=Uncommon
+|level=24
+|dmg=Clean: 105
+Max: 147
+|crit=4%
+|abilities=*+3% Health Regeneration
+*+3% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 10,000
+|obtain=[[Arcadia Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#2BAA44">Uncommon</span> level 24 Longsword, purchasable for 10,000 Vel from the [[Arcadia Exclusive Shop]] in [[Arcadia]]. It has a 4% critical chance and does 105 damage. When [[Upgrading|upgraded]] to +10, it does  147 damage. In addition, it grants the user a +3% health regeneration buff and +3% stamina regeneration buff.
+<br style="clear:both;" />
+
+==Trivia==
+*This item was added to the [[Arcadia Exclusive Shop]] on '''August 17th, 2024'''.
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 24]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

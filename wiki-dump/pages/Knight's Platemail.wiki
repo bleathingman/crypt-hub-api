@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Knight's Platemail.png | Icon
+KNP(front).PNG | In-Game (Front)
+KnP(back.PNG | In-Game (Back)
+</gallery>
+|type = Armor
+|obtain = [[Advanced Shop]]
+|level = 43
+|rarity = Common
+|def = Clean: 1,968
+Max: 2,755
+|cost=[[File:ShopVelIcon.png|20px]] 27,000
+|description = The armor resembles armor that would've been used back in the medieval ages by knights. It has chain mail and metal plates.}}
+
+== Overview ==
+'''Knight's Platemail''' is a <span style="color:#AEAEAE">Common</span> level 43 armor, purchasable for 27,000 Vel at the [[Advanced Shop]] in [[Arcadia]]. At base, it has 1,968 defense. When [[Upgrading|upgraded]] to +10, it provides the player 2,755 defense.
+
+
+==Trivia==
+*The [[Goblin Hideout]] NPC wears this armor.
+*This armor is treasured by intermediate players due to the armor reaching over 2,000 defense after upgrading.
+
+[[Category:Armor]]
+[[Category:Shop Item]]
+[[Category:Advanced Shop]]
+[[Category:Level 42]]
+[[Category:Common]]
+[[Category:Arcadia]]
+[[Category:Items]]

@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Death Grim.png | Icon
+DeathGrim.png | In-game
+</gallery>
+|type = Longsword
+|rarity = Rare
+|level = 200
+|dmg = Level Based<br>+80 per level
+|crit = 5%
+|abilities = *+5% Stamina Regeneration
+*+5% Health Regeneration
+|obtain =[[Candy Bags|Small Candy Bag]]
+}}
+
+== Overview ==
+'''Death Grim''' is a <span style="color:#117CAE">Rare</span> level 200 longsword, dropped by [[Candy Bags|Small Candy Bag]] in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. It has a 5% critical chance. in addition, it grants a +5% health and stamina regeneration buff.
+
+The drop rate for this item itself is 1%, but since it depends on two factors, the actual rate is 0.65%.
+== Trivia ==
+
+[[Category:Spooky Hollow]]
+[[Category:Drop Item]]
+[[Category:Halloween]]
+[[Category:Longsword]]
+[[Category:Regeneration]]
+[[Category:Rare]]
+[[Category:Level 200]]
+[[Category:Weapons]]
+[[Category:1h]]
+[[Category:Damage Scaling]]

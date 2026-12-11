@@ -1,0 +1,39 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.25|type=item}}
+{{Item infobox
+|image = <gallery>
+Elysium.png | Icon
+Elysium In Game.png | In-game
+ElysiumRender.png | Original Render
+</gallery>
+|type = Dagger <small>(Longsword)</small>
+|obtain = [[Tworz, The Ancient]]
+|level = 325
+|rarity = Uncommon
+|crit = 12%
+|dmg = Clean: 10,640
+Max: 14,896
+|abilities=*12% Health regeneration
+*12% Stamina regeneration
+}}
+==Overview==
+'''{{PAGENAME}}''' is a level 325 <span style="color:#2BAA44">Uncommon</span> Dagger (Longsword) dropped by the [[Tworz, The Ancient]] in [[Eternal Garden]]. It does 10,640 damage and has an 12% critical chance. When [[Upgrading|upgraded]] to +10, it does 14,896 damage. In addition, it grants the user a 12% health regeneration and stamina regeneration buffs.
+
+The drop rate for this item is 2%.
+
+==Trivia==
+*Originally, Elysium had a eye in the middle of dagger, but it got removed.
+*The creator of '''{{PAGENAME}}''' is [https://www.roblox.com/users/224623638/profile?friendshipSourceType=PlayerSearch MidnightFlameXX]
+
+[[Category:Items]]
+[[Category:Drop Item]]
+[[Category:Eternal Garden]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Mini-Boss Drop]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:F12.25]]

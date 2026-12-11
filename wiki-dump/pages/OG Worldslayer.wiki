@@ -1,0 +1,46 @@
+{{Unavailable|type=item}}
+{{Item infobox
+|name = OG Worldslayer
+|image = <gallery>
+OG Worldslayer.png | Icon
+World Slayer Ingame.png | In-game
+OG Worldslayer Render.png | Render
+</gallery>
+|type = Katana
+|rarity = Legendary
+|level = 150
+|dmg = 4,336
+|abilities =
++6% Stamina Regeneration
+|crit = 15%
+|obtain = <s>[[Gift System|Gift of OG]]</s> <small>(formerly)</small>
+|description =
+|cost=None}}
+
+== Overview==
+'''Worldslayer''' was a <span style="color:#970DAA">Legendary</span> level 150 Katana, which was supposed to drop from the [[Gift System|Gift of OG]] during the 2023 Winter Event but couldn't due to a bug. It had a 15% critical chance and dealt 4,336 damage. In addition, it granted the user a +6% stamina regeneration buff.
+
+The drop rate for this item was supposed to be '''16.66%''' when opening the Gift.
+<br style="clear:both;" />
+
+==Trivia==
+*'''OG Worldslayer''' was added on '''March 5th, 2024'''.
+**This weapon was removed on '''March 7th, 2024''' due to copyright issues, making it the shortest-lived item in '''Swordburst 2''' history.
+***Since it was bugged and couldn’t drop from [[Gift System|Gift of OG]], this is the only item in Swordburst 2 history to be removed before being fully added to the game.
+**Although the same thing happened with the '''Gift of Puzzle''', which could only be viewed in the forge but was never added.
+*Despite being called the original '''Worldslayer''', it uses a modified version of the katana instead, this is apparently due to copyright problems.
+
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/Blade_%26_Soul Team Bloodlust]|source=[https://blade-and-soul-archive.fandom.com/wiki/Twilight%27s_Edge Original Design]|desc=This weapon belongs to the game '''Blade and Soul''', released on June 30, 2012.|img=[[File:Original design 24.png|200x140px|right]]}}
+
+[[Category:Unobtainable]]
+[[Category:Katana]]
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Hypersiddia]]
+[[Category:F11]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Event Item]]
+[[Category:Items]]
+[[Category:Level 150]]

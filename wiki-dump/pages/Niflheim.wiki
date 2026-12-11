@@ -1,0 +1,104 @@
+{{ItemID}}
+{{Item_infobox
+|name=Niflheim
+|type=Limited Scythe from Contributors
+|rarity=Tribute
+|level=50
+|dmg=Damage based on level.
++110 per level
+|crit=20%
+|abilities=*15% Health Regeneration
+*15% Stamina Regeneration
+|image=<gallery>
+Niflheim.png | Icon
+Gift of Contribution.png | Icon (Gift)
+niflheimhastagsb2scytheyesphaseroom.png | In-game (Current Animation)
+Christmas Gift Ingame.png | In-game (Old)
+Christmas Gift R.png | Model
+</gallery>
+|obtain= [[Gift System|Gift of Contribution]]|cost=Untradable}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 50 Scythe that is obtained from the [[Gift System|Gift of Contribution]]. It has a 20% critical chance and does damage based on the player's level. In addition, it grants the user a +15% health and stamina regeneration buff.
+==Owners==
+Total Known Supply: '''41'''
+{| class="sortable mw-collapsible mw-collapsed fandom-table"
+|+Niflheim Owners
+|[https://www.roblox.com/users/528108978/profile ashahepic]
+|[https://www.roblox.com/users/348661847/profile xysteild]
+|[https://www.roblox.com/users/4752147543/profile SodaRichestHabibi]
+|[https://www.roblox.com/users/33903799/profile D0nutcrazy]
+|-
+|[https://www.roblox.com/users/1801714748/profile BGMDev]
+|[https://www.roblox.com/users/1790422890/profile buriaaIs]
+|[https://www.roblox.com/users/200675481/profile theflamingdragon99]
+|[https://www.roblox.com/users/101291900/profile sulierbean3]
+|-
+|[https://www.roblox.com/users/45171578/profile shani776]
+|[https://www.roblox.com/users/161577703/profile axioql]
+|[https://www.roblox.com/users/1142294478/profile CrimsonCrucifixion]
+|[https://www.roblox.com/users/692974190/profile Bound2Sleep]
+|-
+|[https://www.roblox.com/users/92239132/profile ObscuredGhost]
+|[https://www.roblox.com/users/19620871/profile Shikkei]
+|[https://www.roblox.com/users/2706469168/profile Aeri_el]
+|[https://www.roblox.com/users/154492742/profile abyan_farma]
+|-
+|[https://www.roblox.com/users/62930629/profile riniyue]
+|[https://www.roblox.com/users/105008790/profile NickB926]
+|[https://www.roblox.com/users/269544024/profile V10Shadow]
+|[https://www.roblox.com/users/1969482225/profile agvinst]
+|-
+|[https://www.roblox.com/users/80692318/profile jeloflyy]
+|[https://www.roblox.com/users/1666720713/profile teeniesthiro]
+|[https://www.roblox.com/users/35660366/profile mizuteaa]
+|[https://www.roblox.com/users/96408931/profile Wazukyaan]
+|-
+|[https://www.roblox.com/users/126715039/profile defaultian]
+|[https://www.roblox.com/users/1217740651/profile Soupyh7]
+|[https://www.roblox.com/users/156528809/profile Zqilly]
+|[https://www.roblox.com/users/116515560/profile snysuu]
+|-
+|[https://www.roblox.com/users/503584270/profile ve_xxd]
+|[https://www.roblox.com/users/274340482/profile Sadis11]
+|[https://www.roblox.com/users/2230577191/profile xerszn]
+|[https://www.roblox.com/users/235993504/profile The_HandSomeBilly]
+|-
+|[https://www.roblox.com/users/47779393/profile Chzoss]
+|[https://www.roblox.com/users/475975042/profile Pyrixl]
+|[https://www.roblox.com/users/1845646262/profile roblox_user_1845646262]
+|[https://www.roblox.com/users/376817661/profile Mustach_gamming]
+|-
+|[https://www.roblox.com/users/1168704847/profile Blazed_skull]
+|[https://www.roblox.com/users/2748518143/profile m7vki]
+|[https://www.roblox.com/users/1493479912/profile therugrat13hs]
+|[https://www.roblox.com/users/322230166/profile Zyphyriuz]
+|-
+|[https://www.roblox.com/users/1560324163/profile qwiblahh]
+|
+|
+|
+|}
+If you own [[Niflheim]] but don't appear here, ''send a direct message to '''@pyrix_'''on Discord,'' one of us will add you into the list.
+
+== Trivia ==
+*Upon release, the icon of this weapon was accidentally set as the [[Avalanche Expanse|Floor 3]] [[Tributes|Tribute]], [[Frozen Euphoria]].
+*This item was handed out by contributors for Christmas of 2023. Only 2 could be given out by each contributor.
+**Due to complaints from some players claiming that this scythe was only given to friends of the contributors, it was decided days later to remove them from their inventories.
+*On April 2nd, 2024, those who worked on the [[Frosty Fields]] event gave out the [[Gift System|Gift of Contribution]] again.
+**To avoid more controversy they decided to award some more out through events organized on the official Discord server.
+
+[[Category:Items]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:2HSword]]
+[[Category:Scythe]]
+[[Category:Tribute]]
+[[Category:Tributes]]
+[[Category:Level 50]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Unobtainable]]
+[[Category:Damage Scaling]]
+[[Category:Weapons]]

@@ -1,0 +1,21 @@
+{{Mob infobox
+|image =Clam.png
+|found = [[Entoloma Gloomlands]]
+|hp = 15,000
+|dmg = 435
+|respawn time = 30s
+|exp = 135
+|drops = *[[Amethyst Greatsword]][[File:Amethyst Greatsword.png|20x20px]]
+*[[Titan's Guard]] [[File:Titan's Guard.png|20x20px]]
+|vel = 35 - 145
+|description = A patch of grass with a variety of colored mushrooms growing, with the body in the shape of a clam.|type=Mob}}
+== Overview ==
+The '''Shroom Back Clam''' is a mob, found in the [[Entoloma Gloomlands]]. It has a 2% chance to drop the [[Amethyst Greatsword]] or [[Titan's Guard]].
+
+== Trivia ==
+
+* The '''Titans Guard''' used to be common and purchasable from [[Helmfirth Armor Shop]].
+
+[[Category:F7]]
+[[Category:Mobs]]
+[[Category:Entoloma Gloomlands]]

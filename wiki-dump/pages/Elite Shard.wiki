@@ -1,0 +1,45 @@
+{{NoItem}}
+{{Item_infobox
+|name=Elite Shard
+|image=<gallery>
+Elite Shard.png | Icon
+The Between Elite completion reward chest drops.png | Elite Completion Reward Chest Drops
+</gallery>
+|type=Material
+|rarity=Burst
+|level=|cost=Untradeable
+|obtain=[[The Between#Reward Chest|Reward Chest]]
+}}
+== Overview ==
+'''Elite Shard''' is a {{Burst}} crafting material from the [[The Between#Reward Chest|Reward Chest]] in [[The Between]] on Elite difficulty.
+
+This item is specifically used to craft the following items:
+
+* [[Sentence of Order]]{{ItemIcon|image=Sentence of Order.png}}
+* [[Rubricatus's Crimson Aegis]]{{ItemIcon|image=Rubricatus's Crimson Aegis.png}}
+* [[Corrupted Omen]]{{ItemIcon|image=Corrupted Omen.png}}
+* [[Corrupted Opposer]]{{ItemIcon|image=Corrupted Opposer.png}}
+* [[Corrupted Onslaught]]{{ItemIcon|image=Corrupted Onslaught.png}}
+* [[Corrupted Ordinance]]{{ItemIcon|image=Corrupted Ordinance.png}}
+* [[Corrupted Odyssey]]{{ItemIcon|image=Corrupted Odyssey.png}}
+* [[Corrupted Conqueror's Wish]]{{ItemIcon|image=Corrupted Conqueror's Wish.png}}
+* [[Corrupted Svalinn]]{{ItemIcon|image=Corrupted Svalinn.png}}
+The drop rate of this item is '''2% (1/50)''' from the '''Reward Chest''' that appears after defeating [[Rubricatus, The Sentinel of Order]] in '''The Between''' on Elite difficulty, and it is guaranteed after '''3 Rubricatus chests''' due to a pity system. It also has a '''1% (1/100)''' chance to drop from the Nythrane Reward Chest on Elite, which has no pity.
+
+== Trivia ==
+* This material was added to the game on '''October 13th, 2026'''.
+
+[[Category:Material]]
+[[Category:Level 0]]
+[[Category:Drop Item]]
+[[Category:Drop]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Items]]
+[[Category:Burst]]
+[[Category:Consumable]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Pity]]

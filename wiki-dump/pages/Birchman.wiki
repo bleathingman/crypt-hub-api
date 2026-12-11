@@ -1,0 +1,31 @@
+{{Mob infobox
+|type = Mob
+|image = Birchmann.png
+|found = *[[Hidden Wilds]]
+*[[The Ever Reaching Tropics]]
+*[[Rotted Ruins]]
+|hp = 4,500
+|dmg = 275
+|respawn time = 30s 
+|exp = 200
+|drops =
+*[[Elfie Greatsword]] [[File:Elfie Greatsword.png|20x20px]]
+*[[Summon Tree]] [[File:Summon Tree.png|20x20px]]
+|vel = 75 - 100
+}}
+
+== Overview ==
+The '''Birchman''' is a mob found in the [[Hidden Wilds]]. 
+
+It has a 2% chance to drop the [[Elfie Greatsword]] and a 0.083% chance to drop [[Summon Tree]].
+
+== Trivia==
+* This mob is similar to the [[Dungeon Dweller]], though its posture and coloration are quite different.
+* This mob has a large amount of HP compared to other mobs of the floor, however, it deals low damage.
+*The appearance of this mob is relatively similar to that of an alien model from Ben 10, [https://ben10.fandom.com/wiki/Upgrade_(Classic) Upgrade].
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:F4]]
+[[Category:Hidden Wilds]]
+[[Category:The Ever Reaching Tropics]]
+[[Category:Rotted Ruins]]

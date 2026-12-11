@@ -1,0 +1,62 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Polarized Chest.png|centre|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Sunflare
+| icon = Sunflare.png
+| image1 = Sunflare ingame.png
+| image2 = Sunflare GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Azure Sky
+| icon = Azure Sky.png
+| image1 = AzureSky.png
+| image2 = Azure Sky GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Shimmering Light
+| icon = Dim Lights.png
+| image1 = Shimmering Light ingame.png
+| image2 = Shimmering Light GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Cosmical
+| icon = Cosmical.png
+| image1 = Cosmical ingame.png
+| image2 = Cosmical GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Aetheral Cage
+| icon = Aetheral Cage.png
+| image1 = Aetheral Cage ingame.png
+| image2 = Aetheral Cage GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Flow
+| icon = Flow.png
+| image1 = Flow ingame.png
+| image2 = Flow GIF1.gif
+}}
+|}
+
+[[Category:Chest]]
+[[Category:Aura]]
+[[Category:Burst Store]]
+[[Category:Common]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Legendary]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]

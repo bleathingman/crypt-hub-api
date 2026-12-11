@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Rose Reaper.png | Icon
+yoshirosereaperyes.png | In-game (Current Animation)
+RoseReaperIngame.jpeg | In-Game (Old)
+</gallery>
+|type=Dragon Ball Super (Limited Scythe)
+|rarity=Rare
+|level=32
+|dmg=Clean: 325
+Max: 520|crit= 18%|abilities=
+*+3% Stamina Regeneration
+*+3% Health Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 25,000
+|obtain=*[[Arcadia Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 32 Scythe, purchasable for 25,000 Vel from the [[Arcadia Exclusive Shop]] in [[Arcadia]]. It has a 18% critical chance and does 325 damage. When [[Upgrading|upgraded]] to +15, it does 520 damage. In addition, it grants the user a +3% stamina regeneration buff and +4% healt regeneration.
+==Trivia==
+*This item was added to the [[Arcadia Exclusive Shop]] on '''August 3rd, 2024'''.
+
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/Akira_Toriyama Akira Toriyama]|source=[https://en.wikipedia.org/wiki/Dragon_Ball Original Design]|desc='Goku Black', a version of a Supreme Kai named, “Zamasu” that stole Goku’s Body to enact the Zero Mortals Plan.  Toei Animation is responsible for the visual adaptation in the anime, while the concept and design of the weapon come from Akira Toriyama's original work.|img=[[File:4 Weapon based on.png|240x200px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Rare]]
+[[Category:Scythe]]
+[[Category:2HSword]]
+[[Category:Level 32]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

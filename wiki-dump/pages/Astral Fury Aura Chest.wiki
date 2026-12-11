@@ -1,0 +1,66 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+
+[[File:Astral Fury Chest.webp|centre|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Polychrome Dimension
+| icon = Polychrome Dimension.png
+| image1 = Yes1.png
+| image2 = Polychrome_Dimension1.gif
+}}
+|-
+{{Aura Gallery
+| title = Cosmic flow
+| icon = Cosmic Flow.png
+| image1 = Yes2s.png
+| image2 = Cosmic_Flow1.gif
+}}
+|-
+{{Aura Gallery
+| title = Starfury
+| icon = Starfury.png
+| image1 = Furyuwu.png
+| image2 = Starfury1.gif
+}}
+|-
+{{Aura Gallery
+| title = Astral Speckle
+| icon = Astral Speckle.png
+| image1 = Yellowthing.png
+| image2 = Astral_Speckle1.gif
+}}
+|-
+{{Aura Gallery
+| title = Energetic Nebula
+| icon = Energetic Nebula.png
+| image1 = Blueicething.png
+| image2 = Energetic_Nebula1.gif
+}}
+|-
+{{Aura Gallery
+| title = Heated Nebula
+| icon = Heated Nebula.png
+| image1 = Yellowpinkandpurple.png
+| image2 = Heated_Nebula1.gif
+}}
+|}
+==Trivia==
+
+*This chest has never had an icon in the store.
+*Old aura from 2018-2019
+
+[[Category:Aura]]
+[[Category:Chest]]
+[[Category:Burst Store]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Legendary]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Accessories]]
+[[Category:Items]]

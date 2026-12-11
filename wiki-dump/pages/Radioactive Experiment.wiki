@@ -1,0 +1,38 @@
+{{Mob_infobox
+|name = {{PAGENAME}}
+|image = Radioactive.png
+|type = Mini-boss
+|found = 
+* [[Sector-235]]
+* [[Marshlands]]
+|respawn time = 1m 30s
+|hp = 7,000,000
+|dmg = 21,313
+|exp = 25,000
+|vel = 5,500 - 6,750
+|drops = 
+* [[Starcutter]] [[File:Starcutter.png|20x20px]]
+* [[Xilphas]] [[File:Xilphas.png|20x20px]]
+* [[Darken Scholar]] [[File:Darken Scholar.png|20x20px]]
+* [[Experimental Sovereign]] [[File:Experimental Sovereign.png|20x20px]]
+* [[Experimental Ore]] [[File:Experimental Ore.png|20x20px]]
+* [[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is an mini-boss found in [[Sector-235]]. When defeated, it grants the player with 25,000 [[Experience]] and can drop [[Starcutter]], [[Xilphas]], [[Experimental Ore]] or[[Upgrade Crystal| Legendary Upgrade Crystal]].
+<br style="clear:both;" />
+
+==Trivia==
+*'''Radioactive Experiment''' is sometimes nicknamed "Gru"
+*Out of all the mini-bosses in [[Sector-235]], this one doesn't have a cheese spot, making solo farming it nigh impossible, unless you are using high level gear.
+*This mini-boss has the respawn time of a boss despite being a mini-boss.
+*This mob is notorious for having extremely large hitbox, allowing it to hit the player from above while the player is unable to damage it.
+*During '''November 25th, 2023''', '''Radioactive Experiment's''' xp was buffed from 12,500 to 16,700.
+**This was further increased to 25,000 xp during '''May 17th, 2024'''.
+
+
+[[Category:F12]]
+[[Category:Sector-235]]
+[[Category:Mobs]]
+[[Category:Mini-Boss]]

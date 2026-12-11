@@ -1,0 +1,44 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.25|type=item}}
+{{Item_infobox
+|name=Deadlock
+|type=Spear
+|rarity=Rare
+|level=350
+|dmg=Clean: 11,915 
+Maxed: 19,064
+|crit=21%
+|obtain=[[Tworz, The Ancient]]
+|image=<gallery>
+Deadlock.png | Icon
+Deadlock In-game.png | In-game
+DeadRender.png | Render
+</gallery>
+|abilities=
+*+16% health regeneration
+*+16% stamina regeneration
+}}
+
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 350 Spear dropped by [[Tworz, The Ancient]] in [[Eternal Garden]]. It has a 21% critical chance and does 11,915  damage. When upgraded to +15, it does 19,064 damage. In addition, it grants the user a +16% health regeneration and stamina regeneration buffs.
+
+The drop rate for this item is 1%.
+
+==Trivia==
+*The creator of '''{{PAGENAME}}''' is [https://www.roblox.com/users/224623638/profile?friendshipSourceType=PlayerSearch MidnightFlameXX]
+
+[[Category:Items]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Spear]]
+[[Category:2HSword]]
+[[Category:Eternal Garden]]
+[[Category:Level 350]]
+[[Category:Rare]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Mini-Boss Drop]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:F12.25]]

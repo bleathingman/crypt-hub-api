@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Terminus.png | Icon
+TerminusInGame.PNG | In-game
+</gallery>
+| type = Katana
+| level = 200
+| rarity = Legendary
+| crit = 15%
+| dmg = Clean: 3,662
+Max: 7,324
+| obtain = [[Za, the Eldest]]
+| abilities =
++6% Health Regeneration
+| description = }}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 200 katana, dropped by [[Za, the Eldest]] in [[Hypersiddia]]. It has a 15% critical chance and does 3,662 damage. When [[Upgrading|upgraded]] to +20, it does 7,324 damage. In addition, it grants the user a +6% health regeneration buff.
+
+This is used in crafting [[Brimlash]]. [[File:Brimlash.png|25x25px]]
+
+The drop rate for this item is 0.125%.
+<br style="clear:both;" />
+
+== Trivia ==
+* This sword was created by [https://www.roblox.com/users/260530001 Justplaintheo]
+**Credit to them can be found in the [[Memorial]] area of '''Hypersiddia'''.
+* '''Za, the Eldest wields''' a larger version of this sword.
+*Like [[Retrograde Platemail]], despite being a level 200 item, this sword is used in the crafting of '''Brimlash''', a Tier 1 <span style="color:#340001">Burst</span> weapon.
+
+[[Category:Legendary]]
+[[Category:Katana]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Mini-Boss Drop]]
+[[Category:Weapons]]
+[[Category:Health]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Level 200]]
+[[Category:Items]]

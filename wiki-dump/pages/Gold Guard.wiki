@@ -1,0 +1,24 @@
+{{ItemID}}
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Gold Guard.png | Icon
+GoldGuardIngame.png | In-game
+</gallery>|type=Greatsword|rarity=Rare|level=25|def=|obtain=[[Gift System 2026|Gift of the Seeker]]|abilities=* +5% Health Regeneration
+* +20% Stamina Regeneration|desc=|description=|cost=None|dmg=387|crit=6%}}
+== Overview ==
+<b>{{PAGENAME}}</b> is a {{Rare}} level 25 Greatsword, obtained from opening the [[Gift System 2026|Gift of the Seeker]] during the [[Gift System 2026|2026 Gift Hunt]]. It has an 6% critical chance and does 387 damage. This weapon cannot be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a +5% health regeneration and +20% stamina regeneration buff.
+
+The drop rate for this item is '''100%''' when opening the '''Gift'''.
+
+== Trivia ==
+[[Category:Level 25]]
+[[Category:2HSword]]
+[[Category:Greatsword]]
+[[Category:Rare]]
+[[Category:Items]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Weapons]]

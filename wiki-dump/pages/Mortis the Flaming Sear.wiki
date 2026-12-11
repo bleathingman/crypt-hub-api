@@ -1,0 +1,68 @@
+{{Mob infobox
+|image = mortiss.png
+|type = Boss
+|found = [[Lair of Doom]]
+|respawn time = 1m 30s
+|hp = 800,000
+|exp = 8,922
+|drops = 
+*  [[Spearitual Strike]] [[File:Spearitual Strike.png|20x20px]] (skill)
+* [[Life's Limit]] [[File:Life's Limit.png|20x20px]]
+* [[Hellreaver]] [[File:Hellreaver.png|20x20px]]
+* [[DragonFang Scythe]] [[File:DragonFang Scythe.png|20x20px]]
+* [[Orenmir]] [[File:Orenmir.png|20x20px]]
+* [[Requiem]] [[File:Requiem.png|20x20px]]
+* [[Hellscape Twinblade]] [[File:Hellscape Twinblade.png|20x20px]]
+* [[Chaos Platemail]] [[File:Chaos Platemail.png|20x20px]]
+* [[Demon Shield]] [[File:Demon Shield.png|20x20px]]
+* [[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|vel = 300 - 1200
+|description = An once honored defender of [[Va' Rok]], '''Mortis the Flaming Sear''' resides in his domain, corrupted by his hellish environment.
+|name=Mortis the Flaming Sear|dmg=1,500}}
+
+== Overview==
+'''Mortis the Flaming Sear''' is the boss of [[Va' Rok]]. It has 800,000 HP and respawns every minute and 30 seconds.
+
+When defeated, the player will obtain 8,922 [[Experience]] and 300 - 1,200 [[Vel]]. Players also have a chance to obtain [[Life's Limit]], [[Hellreaver]], [[DragonFang Scythe|Dragonfang Scythe]], [[Orenmir]], [[Requiem]], [[Hellscape Twinblade]], [[Chaos Platemail]], [[Demon Shield]], [[Spearitual Strike]] or a [[Upgrade Crystal|Legendary Upgrade Crystal]]. Additionally, defeating them grants access to [[Transylvania]].
+
+
+==Strategy==
+<u>'''Option 1:'''</u>
+
+In order to defeat this boss, it is recommended to have a team of at least 3 players above Level 65.
+
+Lure the [[Undead Berserker|Undead Berserkers]] to the entrance of the room to prevent them from returning. Afterward, take turns dealing damage to the boss, switching users when one's HP and Stamina runs out.
+
+(Luring '''Undead Berserkers''' away no longer works as the boss room and the mobs AI were changed.)
+
+<u>'''Option 2:'''</u>
+
+[[Looping]] Rank: Medium - Hard
+
+Similar to the [[Rotling]], circle around the boss with a sufficiently-ranged weapon and moderate-high damage. However, since the corridor of the boss room is small, this makes this boss difficult to outrun.
+
+(The last part is no longer true as the corridor of the boss room was changed to be much bigger)
+
+<u>'''Option 3:'''</u>
+
+You can run around a pillar of the room and trap him against them to give yourself time to recover before continuing to strike, this strategy may take time but it will work provided you can avoid the '''Undead Berserkers''' around the room while you perform it.
+
+==Trivia==
+* This is the first boss to have 5 HP bars.
+*"Mortis" is the Latin word for "death".
+*'''Mortis the Flaming Sear '''resembles the ''Shadow Fiend'' in Dota 2.
+*In the '''Version 87''' Update, the [[Horns]] were removed from this mob's drop table.
+*This boss was the first mob to drop two shields until the [[Fire Seeker Shield]] was moved to the [[Polyserpant]].
+*In the '''Version 91''' Update, '''Mortis the Flaming Sear'''<nowiki/>'s HP was lowered to 800,000 from 1.46M health.
+* The definition of "sear" is to be dried and withered.
+*'''Mortis''' has similar issues to both [[Grim the Overseer]] and [[Baal, The Tormentor]]. Players can jump to where Mortis's head is and can damage Mortis without taking damage, but it is extremely difficult due to its height and hitbox, the '''Undead Berserkers''' in the room could assist you better in climbing up.
+*'''Mortis''' is one of the most re-used enemies in the entire game, being the obvious basis for six different mobs - [[Ra, the Enlightener|Ra]], [[Da, the Demeanor|Da]], [[Ka, the Mischief|Ka]], [[Za, the Eldest|Za]], [[OG Za, the Eldest|OG Za]] and [[Wa, the Curious|Wa]], as well as being used in others, such as the arms and head of the [[???????]].
+*As of '''Version 179''', this boss received a cap limited to a maximum of 48,000 damage per hit.
+*During '''November 25th, 2023''' this boss has received an xp buff from 2,788 to 8,922 and a '''Legendary Upgrade Crystal''' in the drop table.
+
+[[Category:Boss]]
+[[Category:Mobs]]
+[[Category:F9]]
+[[Category:Va' Rok]]
+[[Category:Lair of Doom]]
+[[Category:Dungeon]]

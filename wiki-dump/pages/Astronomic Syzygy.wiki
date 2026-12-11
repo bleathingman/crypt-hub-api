@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Astronomic Syzygy.png | Icon
+Astronomic Syzygy in-game.png | In-game
+Astronomic Syzygy effect.gif| Effect
+</gallery>
+|type= Limited Light Dark Sword <small>(Spear)</small>
+|rarity=Legendary
+|level=375
+|dmg=Clean: 24,500
+Max: 49,000
+|crit=18%
+|abilities=+20% Health Regeneration
++30% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 175,000,000
+|obtain=[[Helmfirth Exclusive Shop]]|description=TBA}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a {{Legendary}} level 375 spear, purchasable for 175,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]]. It has a 18% critical chance and deals 24,500 damage. When [[Upgrading|upgraded]] to +20, it deals 49,000 damage. In addition, it grants the user a +20% health regeneration buff and a +30% stamina regeneration buff.
+
+== Trivia ==
+*This weapon was added to the [[Helmfirth Exclusive Shop]] on '''September 21st, 2025.'''
+*This weapon has an built-in aura. (<small>See effect for details)</small>  
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Spear]]
+[[Category:2HSword]]
+[[Category:Level 375]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

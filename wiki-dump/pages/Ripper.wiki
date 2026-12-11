@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Ripper.png | Icon
+Ripperr.png | In-game
+</gallery>
+|obtain = [[Intermediate Shop]]
+|level= 21
+|rarity = Common
+|type = Greatsword
+|crit = 18%
+|dmg = Clean: 76
+Max: 106
+|cost=[[File:ShopVelIcon.png|20px]] 2,250
+|description=A single-edged greatsword with a grimy, orangish, beige blade. At its base is an orange, triangular portion with a black border. It has a fairly small guard with a round decoration in the middle. Its hilt is bright orange with some black bands.
+}}
+
+== Overview ==
+'''Ripper''' is a <span style="color:#AEAEAE">Common</span> level 21 greatsword, purchasable for 2,250 [[Vel]] at the [[Intermediate Shop]] in [[Arcadia]]. It has an 18% critical chance and does 76 damage. When [[Upgrading|upgraded]] to +10, it does 106 damage.  
+
+== Trivia ==
+*This sword is a part of the Roblox Swordburst toy set, along with [[Divine Inferno]], an [[Upgrade Crystal|upgrade crystal]], [[Coal Miner Clothes|Coal Miner's Clothes]] and what seems to be the [[Dire Wolf]]. The toy iteration of the '''Ripper''' has a different color scheme, however.
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:F1]]
+[[Category:Greatsword]]
+[[Category:Intermediate Shop]]
+[[Category:Level 21]]
+[[Category:Shop Item]]
+[[Category:Weapons]]
+[[Category:2HSword]]

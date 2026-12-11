@@ -1,0 +1,45 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.25|type=item}}
+{{Item_infobox
+|name=Blossom Slicer
+|type=Katana 
+|rarity=Legendary
+|level=375
+|dmg=Clean: 22,450
+Maxed: 44,900
+|crit=15%
+|obtain=[[Tworz, The Ancient]]
+|image=<gallery>
+Blossom Slicer.png | Icon
+HS'HYPERSLICER' in-game.png | In-game
+</gallery>
+|abilities=
+*+20% health regeneration
+*+20% stamina regeneration
+}}
+
+==Overview==
+''' Blossom Slicer '''is a <span style="color:#970DAA">Legendary</span> level 375 katana dropped by [[Tworz, The Ancient Tree|Tworz, The Ancient]] in [[Eternal Garden]]. It has a 15% critical chance and does 22,450 damage. When upgraded to +20, it does 44,900 damage. In addition, it grants the user a +20% health and stamina regeneration buff.
+
+The drop rate for this item is 0.125%.
+
+==Trivia==
+
+*For some reason this katana previously required level 376 instead of 375, this could be due to an oversight on the item.
+
+*This weapon was originally named '''<nowiki/>'HS'HYPERSLICER'''' 
+
+[[Category:Mini-Boss Drop]]
+[[Category:Legendary]]
+[[Category:Katana]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]
+[[Category:Drop Item]]
+[[Category:Eternal Garden]]
+[[Category:Level 375]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:F12.25]]
+[[Category:Weapons]]

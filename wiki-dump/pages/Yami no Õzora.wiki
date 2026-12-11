@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Yami no Õzora.png | Icon
+YamiNoOzoraING.png | In-game
+Yami no Õzora Render.png | Render
+</gallery>
+|type= SL Limited Greatsword
+|rarity=Tribute
+|level=350
+|dmg=Clean: 23,500
+Max: 47,000
+|crit=40%
+|abilities=*+45% Health Regeneration
+*+45% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 180,000,000
+|obtain=[[Helmfirth Exclusive Shop]]|description=TBA}}
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 350 Greatsword, purchasable for 180,000,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a 40% critical chance and does 23,500 damage. When [[Upgrading|upgraded]] to +20, it does 47,000 damage. In addition, it grants the user a +45% health regeneration buff and +45% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''March 26th, 2025'''.
+
+{{OriginalExternalCredits|creator='''Chugong'''|source=[https://solo-leveling-arise.fandom.com/wiki/Demon_King%27s_Longsword Original Design]|desc=The Demon King's Longsword was created by Chugong for its original version in the Solo Leveling web novel, with Kakao Games responsible for the game design and visual adaptation for Solo Leveling: Arise.|img=[[File:Original design 38.webp|150x150px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Level 350]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

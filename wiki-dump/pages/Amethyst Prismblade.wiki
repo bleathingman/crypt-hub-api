@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Amethyst Prismblade.png | Icon
+Amethyst Prismblade in game.png | In-game
+</gallery>
+|type=Spear
+|rarity=Legendary
+|level=70
+|dmg=Clean: 775
+Max: 1,550
+|crit=21%
+|abilities=*+3% Health Regeneration
+*+3% Stamina Regeneration
+|cost=No price found
+|obtain=[[Hippogriff]]|description=TBA}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 70 Spear, dropped from [[Hippogriff]] in [[Blooming Plateau]]. It has a 21% critical chance and does 775 damage. When [[Upgrading|upgraded]] to +20, it does 1,550 damage. In addition, it grants the user a +3% health regeneration buff and +3% stamina regeneration buff.
+
+The drop rate for this item is 0.125%.
+
+== Trivia ==
+*'''{{PAGENAME}}''' was released on '''March 26th, 2025''' due to the lack of spears in the intermediate floors.
+
+[[Category:Legendary]]
+[[Category:Level 70]]
+[[Category:Blooming Plateau]]
+[[Category:F8]]
+[[Category:Spear]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Items]]

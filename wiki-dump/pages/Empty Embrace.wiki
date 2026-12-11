@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name=Empty Embrace
+|image=<gallery>
+Empty Embrace.png| Icon
+EmptyEmbrace.png| In-game
+EmptyEmbraceAura.gif| In-game (Effect)
+</gallery>
+|type=Limited Katana
+|rarity=Legendary
+|level=200
+|dmg=Level Based
++40 per level
+|crit=15%
+|abilities=+10% Health Regeneration
++10% Stamina Regeneration
+|obtain=[[Broken Bearus]]}}
+
+== Overview ==
+'''Empty Embrace''' is a <span style="color:#970DAA">Legendary</span> level 200 Katana dropped by [[Broken Bearus]] in [[Arcadia]] during the 2025 Valentines Event. It has a 15% Crit chance and does damage based on the player's level. This weapon can not be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a 10% health and stamina regeneration buff.
+
+The drop rate for this item is 0.1%.
+
+[[Category:Level 200]]
+[[Category:Boss Drop]]
+[[Category:Drop Item]]
+[[Category: Katana]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]
+[[Category:Damage Scaling]]
+[[Category:Weapons]]

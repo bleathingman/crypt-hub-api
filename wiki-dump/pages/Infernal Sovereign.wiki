@@ -1,0 +1,30 @@
+{{ItemID}}
+{{Item infobox
+|name={{PAGENAME}}
+|type=Spear
+|rarity=Tribute
+|level=300
+|dmg=Clean: 12,500
+Max: 25,000
+|crit=60%
+|abilities=*+70% Health Regeneration
+|obtain=[[C-618 Uriotol, The Forgotten Hunter]]
+|image = <gallery>
+Infernal Sovereign.png | Icon
+Infernal Sovereign ING.png | In-game
+</gallery>
+}}
+==Overview==
+'''{{PAGENAME}}''' is a {{Tribute}} level 300 Spear, dropped by [[C-618 Uriotol, The Forgotten Hunter]] in [[Sector-235]]. It has a 60% critical chance and does 12,000 damage. When upgraded to +20, it does 24,000 damage. In addition, it grants the user a 70% buff to Health Regeneration.
+
+The drop rate for this item is '''1/16,000'''.
+
+
+[[Category:Items]]
+[[Category:Tribute]]
+[[Category:Spear]]
+[[Category:Level 300]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

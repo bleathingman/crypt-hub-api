@@ -1,0 +1,42 @@
+{{NoItem}}
+{{Item_infobox
+|name=Normal Shard
+|image=Normal Shard.png
+|type=Material
+|rarity=Rare
+|level=
+|obtain=[[The Between#Reward Chest|Reward Chest]]
+}}
+
+== Overview ==
+'''Normal Shard''' is a crafting material from the [[The Between#Reward Chest|Reward Chest]] in [[The Between]] on Normal difficulty.
+
+It is '''guaranteed (100%)''' from the Reward Chest that appears after defeating [[Rubricatus, The Sentinel of Order]], and has a '''33%''' chance to drop from the Nythrane Reward Chest.
+
+This item is specifically used to craft
+
+* [[Sentence of Order]]{{ItemIcon|image=Sentence of Order.png}}
+* [[Rubricatus's Crimson Aegis]]{{ItemIcon|image=Rubricatus's Crimson Aegis.png}}
+* [[Corrupted Omen]]{{ItemIcon|image=Corrupted Omen.png}}
+* [[Corrupted Opposer]]{{ItemIcon|image=Corrupted Opposer.png}}
+* [[Corrupted Onslaught]]{{ItemIcon|image=Corrupted Onslaught.png}}
+* [[Corrupted Ordinance]]{{ItemIcon|Corrupted Ordinance|image=Corrupted Ordinance.png}}
+* [[Corrupted Odyssey]]{{ItemIcon|image=Corrupted Odyssey.png}}
+* [[Corrupted Conqueror's Wish]]{{ItemIcon|image=Corrupted Conqueror's Wish.png}}
+* [[Corrupted Svalinn]]{{ItemIcon|image=Corrupted Svalinn.png}}
+
+
+[[Category:Material]]
+[[Category:Level 0]]
+[[Category:Drop Item]]
+[[Category:Drop]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Items]]
+[[Category:Rare]]
+[[Category:Consumable]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Pity]]

@@ -1,0 +1,53 @@
+{{ItemID}}
+
+{{Item infobox
+|name = Vermillion Glory
+| image = <gallery>
+Vermillion Glory.png | Icon (Current)
+Vermilionfinal-ingame.png | In-game (Current)
+Vermillion Glory GIF.gif | Effect (Current)
+finalvermilionrender.png | Render (Remodeled)
+Vermillion Glory Old 2.png | Icon (Temp)
+Vermillion in game 2.png | In-game (Temp)
+Vermillion in game gif.gif | Effect (Temp)
+Vermillion Glory (Old).png |Icon  (Old)
+VermillionGlory1.png |In-game  (Old)
+Vermillion Glory Render 1.png| Render (Old)
+Vermillion Glory Render 2.png| Render 2 (Old)
+Vermillion Glory HP Bug.gif | HP Bug  (Old)
+PhoenixHandle.webp | Phoenix Handle (Old) </gallery> | type = Limited Longsword | level = 400 | rarity = Legendary | crit = 30% |dmg=Clean: 25,000
+Max: 50,000 | obtain = [[Rekindled Unborn]] | abilities =
+*32% Health Regeneration
+*32% Stamina Regeneration
+| description =}}
+==Overview== 
+
+<b>Vermillion Glory</b> is a level 400 <span style="color:#970DAA">Legendary</span> Longsword dropped by [[Rekindled Unborn]] in [[Undershroud]]. It has a 30% critical chance and deals 25,000 damage. When [[Upgrading|upgraded]] to +20, it deals 50,000 damage. In addition, it grants the user a +32% health regeneration buff and a +32% stamina regeneration buff. 
+
+The drop rate for this weapon is '''0.04% (1/2,000)'''. 
+
+==Trivia== 
+*This weapon's blade of the icon in-game goes past outside it for some reason (first version).
+**The icon of the final version now fits the frame correctly
+*This item was added to [[Rekindled Unborn|Rekindled Unborn's]] drop pool on '''October 14th, 2024'''.
+*Upon release, this weapon had the wrong icon and its model was invisible. 
+**It also caused the player's HP to decrease drastically while using it. (See GIF above.)
+*This sword has potentially more average damage than a legendary of the same level called [[Sakura Paradise]], despite having a higher drop rate than it, '''Vermillion Glory''' performs better due to it's 30% crit and being a longsword. 
+**It has lower range and drop rate to compensate it's high crit and regeneration boosts, this sword rivals even [[Yokai Rephaser]] in performance due to having 64% on both with dual wielding, although it has lower crit than the katana.
+*If you look close enough, the handle of this sword resembles a Phoenix (first version).
+*Due to DMCA (Digital Millennium Copyright Act) regarding the design of Vermillion Glory. Whose original design was made by [https://sfw.furaffinity.net/user/yuhanoone/#tip Yuhanoone]. It was replaced with a "temporary" one on June 11th, 2025.
+**The current temporary weapon model of Vermillion Glory is designed by Kakurikun (Endless_Eternal), modelled by ReizoTheDev.
+***As of '''September 25th, 2025.'''  Vermillion Glory got it's final remodel.
+
+[[Category:Legendary]]
+[[Category:Items]] 
+[[Category:Longsword]] 
+[[Category:1HSword]] 
+[[Category:Weapons]]
+[[Category:Stamina]] 
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Helmfirth]]
+[[Category:F6]] 
+[[Category:Level 400]]

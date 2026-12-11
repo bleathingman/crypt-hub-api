@@ -1,0 +1,41 @@
+{{ItemID}}
+{{DISPLAYTITLE:Flame Hammer}}
+{{Item infobox
+|image = <gallery>
+Flame Hammer.png | Icon
+FlameHammer.png | In-game
+FlamHamr.png | Fan Art
+</gallery>
+|type = Hammer <small>(Longsword)</small>
+|rarity = Legendary
+|level = 50
+|dmg = Clean: 420
+Max: 840
+|crit = 12%
+|obtain = [[Sa'jun the Centurian Chieftain]]
+|abilities=+2% Stamina Regeneration}}
+
+== Overview ==
+<b>Flame Hammer</b> is a <span style="color:#970DAA">Legendary</span> level 50 hammer, dropped by the [[Desolate Dunes|Floor 5]] boss, [[Sa'jun the Centurian Chieftain]]. It has a 12% critical chance and has a base damage of 420. When [[Upgrading|upgraded]] to +20, it deals 840 damage. In addition, it grants the user a +2% stamina regeneration buff.
+
+The drop rate for this item is 0.25%.
+
+== Trivia ==
+* '''Flame Hammer''' is one of the two hammers wielded by '''Sa'jun the Centurian''', just scaled down.
+**The other hammer is [[Lightning Hammer]], a yellow counterpart to this weapon.
+* This weapon is tied with '''Lightning Hammer''' and [[Gear Axe]] as the second non-sword weapon, being added after [[Cataclysm]].
+*Despite having the same rarity, level requirement and drop source as [[Sand Aerosol]], '''Flame Hammer''' deals one additional point of damage, presumably to slightly compensate for its poorer range.
+*This weapon was buffed along with others on '''November 28th, 2022'''.
+
+[[Category:Hammer]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Level 50]]
+[[Category:Legendary]]
+[[Category:F5]]
+[[Category:Desolate Dunes]]
+[[Category:Longsword]]
+[[Category:Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Items]]

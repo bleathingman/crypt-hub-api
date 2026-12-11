@@ -1,0 +1,60 @@
+{{ItemID}}
+
+{{Item infobox
+|name = Purple Crafter's Outfit
+|image = <gallery>
+Purple Crafter’s Outfit.png | Icon
+Purplecrafters_frnt.jpg | In-game (Front)
+PurpleC_back.jpg  | In-game (Back)
+</gallery>
+|type = Attire <small>(Armor)</small>
+|rarity = Legendary
+|level = 75
+|def = Clean: 5,647
+Max: 7,905
+|obtain = *<s>[[Chests|Neon Chest]]</s> <small>(formerly)</small>
+*[[Rekindled Unborn]]
+|abilities=
+* 20% Health Regeneration
+* 20% Stamina Regeneration
+|cost=None|description=A purple variant of the coveted Crafter's Outfit. Despite its poor performance in combat, it is highly valued.}}
+
+== Overview ==
+The '''{{PAGENAME}}''' is <span style="color:#970DAA">Legendary</span> level 75 attire, dropped by [[Rekindled Unborn]] in [[Undershroud]]. At base, it has a defense of 5,647. When [[Upgrading|upgraded]] to +20, it provides the player 7,905 defense. In addition, it grants the user 20% Health Regeneration and 20% Stamina Regeneration, as well as a [[Cosmetic Tags|Cosmetic Tag]], if you collect this attire and its four [[Item Database|counterparts]].
+
+This is used in crafting [[Red Crafter's Outfit]]. [[File:Red Crafter's Outfit.png|25x25px]]
+
+The drop rate for this item is 0.2%.
+
+== Trivia ==
+* This armor was made unobtainable on August 31st, 2022.
+**On October 6th, 2024 it would return as a drop from [[Rekindled Unborn]] with the same drop rate.
+***It probably returned due to complaints from some players requesting the removal of this item as a requirement to obtain a [[Cosmetic Tags|Cosmetic Tag]], specifically the [[Red Crafter's Outfit]] for the achievement of collecting all the <span style="color:#340001">Bursts</span>, prompting contributors to add this item as a second chance.
+*This armour is an edited version of [[Crafter's Outfit]].
+**This recolor was done by [https://www.roblox.com/users/66126618/profile EndlessTriad], with the original '''Crafter's Outfit''' texture being by [https://www.roblox.com/users/266280/profile Blotnik].
+*Prior to the addition of Floor 12, this attire was used in conjunction with [[Permafrost]] and two [[Festive Cape|Festive Capes]] to obtaining the maximum possible amount of stamina regeneration at the time - 95%.
+**Nowadays, the maximum possible stamina regeneration is 100%. This is because of the cap on regeneration, which is +100% - double the regular amount.
+***The cap was raised further to +200% for both regenerations during '''December 10th, 2023''', which means the new maximum possible stamina regeneration is 200%.
+*This was the 3rd best armor for health regeneration, tied with the old regeneration of [[Phasmatic Cybersuit]] and surpassed by [[Infernum Loricam]] and '''Red Crafter's Outfit'''.
+*This item once had one of the lowest drop rates in the game prior to the introduction of tributes, being 0.025%
+**In '''v170''', this was buffed to 0.04%. Then, later, it was increased again to 0.2%.
+*This is the third piece of armor to be created with the sole purpose of use as a vanity item, after '''[[Crafter's Outfit]]''' and [[Whal Leather Cloak]].
+**This is arguable for the original '''[[Crafter's Outfit]]''', however, as it was originally easily obtainable by new players and was stronger than the [[Novice Armor|Novice Amor]].
+*This was one of two unobtainable items used to create '''Red Crafter's Outfit'''. Originally, [[Crafter's Outfit]] was required too, however, it was removed from the recipe during the Tier 2 and 3 <span style="color:#340001">Bursts</span> release.
+*This is the second '''Crafter's Outfit''' variant to be added to the game.
+**It is also the first to drop from a chest.
+*Like most other '''Crafter's Outfit''' variants, '''Purple Crafter's Outfit'''<nowiki/>'s color matches its rarity.
+**The exception to this is [[Black Crafter's Outfit]].
+*As of the 2023 Easter Event, '''Purple Crafter's Outfit''' defense was buffed to 5,647 defense.
+[[Category:Hypersiddia]]
+[[Category:Level 75]]
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:F11]]
+[[Category:Stamina]]
+[[Category:Unavailable]]
+[[Category:Attire]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Legendary]]
+[[Category:Crafter's]]

@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name=Permaspire
+|image=<gallery>
+Permaspire.webp | Icon
+Permaspire in-game.png | In-game
+Permaspire in-game GIF.gif | In-game GIF
+</gallery>
+|type=Limited Frozen Wonders Collection (Rapier)
+|rarity=Tribute
+|level=450
+|dmg=Clean: 43,250
+Max: 86,500
+|crit=50%
+|cost=[[File:ShopVelIcon.png|20px]] 900,000,000
+|obtain=[[Helmfirth Exclusive Shop]]
+|abilities=+60% Health Regeneration
++60% Stamina Regeneration}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Tribute}} level 450, purchasable for 900,000,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 50% critical chance and does 43,250 damage. When [[Upgrading|upgraded]] to +20, it does 86,500 damage. In addition, it grants the user a +60% health regeneration buff and stamina regeneration buff.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Rapier]]
+[[Category:Level 450]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

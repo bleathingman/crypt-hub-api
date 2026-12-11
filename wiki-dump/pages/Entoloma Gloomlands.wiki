@@ -1,0 +1,180 @@
+{{Location infobox
+|image = <gallery>
+Снимок экрана 2026-10-14 231904.png | Preview
+Entoloma Gloomlands 2023.png | Preview (Old)
+F7 Revamp.png | Preview (Old)
+F7 Thumb.png | Preview (Oldest)
+</gallery>
+|floor = 7
+|theme = F7
+|level = 55 - 65+
+|type = Inhabited
+|inhabitants =
+*[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+*[https://swordburst2.fandom.com/wiki/Chests#Gold Gold Chest]
+* [[Jelly Wisp]]
+* [[Firefly]]
+* [[Shroom Back Clam]]
+* [[Gloom Shroom]]
+* [[Horned Sailfin Iguana]]
+* [[Blightmouth]]
+* [[Snapper]]
+* [[File:MinibossIcon.png|20px]] [[Frogazoid]]
+* [[File:BossIcon.png|20px]] [[Smashroom the Mushroom Behemoth]]
+|description = A dank, purple marshland with gigantic fungi scattered everywhere. It is primarily inhabited by sentient mushrooms and other odd creatures.
+}}
+
+== Overview ==
+The '''Entoloma Gloomlands''' are the 7th Floor, released in '''Version 60'''. They are a gloomy, purple, mushroom-filled swamp.
+
+In order to unlock this floor, you must beat [[Sa'jun the Centurian Chieftain]] in [[Desolate Dunes]].
+
+==Interactive Map==
+<interactive-map name="Entoloma Gloomlands (F7)" />
+
+== Trivia ==
+* This is currently one of six floors to have all mobs animated. The others are [[Virhst Woodlands]], [[Blooming Plateau]], [[Va' Rok]], [[Transylvania]], and [[Hypersiddia]].
+* [[Avalanche Expanse|Floor 3]] was originally planned to have the same theme as '''Floor 7''', though this was scrapped and remained unused until this floor's release.
+* ''Entoloma'' is a [[Wikipedia:Entoloma|family of mushrooms]], hence this floor's name.
+* This is the first floor to have fully-animated mobs upon release.
+* When this floor was initially released, there was a bug that stopped any mobs from spawning.
+* The weapons from this floor's boss always had colored trails when swung, even before the update that gave all swords this trait.
+* As of '''Version''' '''91''', the developers have edited the terrain inside the boss room to avoid AFK farming.
+**Despite this, the [https://swordburst2.fandom.com/wiki/Smashroom_the_Mushroom_Behemoth?so=search|'''Smashroom'''] can still be lured over to a mushroom next to the wall and become stuck, allowing players to defeat it fairly easily.
+*This floor is very popular for XP grinding because of the large amounts of mobs in different areas and their fast respawn rates.
+*Nearly every sword on this floor shares very similar color palettes with other swords.
+*This map has been remastered in '''May 24th, 2023'''. 
+*This map has been remastered in octember '''14th, 2026'''.
+
+==Drops==
+<div style="border: 1px solid #5b0164; padding: 2px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 5px; clear: both;">
+<b><center>Tribute dropped on this floor.</center></b>
+</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="90" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1" bordercolor="#5b0164" bordersize="1" ;="" clear:="" both;"="">
+Ashfall.png|<center><b><big>[[Ashfall]]</big></b></center>|link=Ashfall
+</gallery>
+|}
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #5b0164" | Enemy
+! style="text-align:center; background-color: #5b0164" | Respawn Time
+! style="text-align:center; background-color: #5b0164" | Health
+! style="text-align:center; background-color: #5b0164" | Exp
+! style="text-align:center; background-color: #5b0164" | Damage
+! class="unsortable" style="text-align:center; background-color: #5b0164" | Vel
+! class="unsortable" style="text-align:center; background-color: #5b0164" | Drops
+|-
+|[[Jelly Wisp]]
+|30s
+|10,000
+|128
+|400
+|30 - 120
+| {{ItemIcon|Kinoko Edge}}
+|-
+|[[Firefly]]
+|30s
+|12,000
+|131
+|425
+|30 - 135
+| {{ItemIcon|Vitreous}} {{ItemIcon|Hip Firefly Jar}}
+|-
+|[[Shroom Back Clam]]
+|30s
+|15,000
+|135
+|435
+|35 - 145
+| {{ItemIcon|Amethyst Greatsword}} {{ItemIcon|Titan's Guard}}
+|-
+|[[Gloom Shroom]]
+|30s
+|17,500
+|143
+|475
+|35 - 150
+| {{ItemIcon|GloomShroom Blade}}{{ItemIcon|Sporeguard}}{{ItemIcon|Hanging Firefly Jar}}
+|-
+|[[Horned Sailfin Iguana]]
+|30s
+|19,000
+|158
+|515
+|30 - 150
+| {{ItemIcon|Blazeguard}} 
+|-
+|[[Blightmouth]]
+|30s
+|21,000
+|170
+|525
+|30 - 135
+| {{ItemIcon|Dawnbreaker}}
+|-
+|[[Snapper]]
+|30s
+|24,000
+|203
+|525
+|100 - 300
+| {{ItemIcon|Zircon Buster}}
+|}
+
+===Chests===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #5b0164" | Chests
+! style="text-align:center; background-color: #5b0164" | Respawn Time
+! style="text-align:center; background-color: #5b0164" | Health
+! class="unsortable" style="text-align:center; background-color: #5b0164" | Vel
+! class="unsortable" style="text-align:center; background-color: #5b0164" | Drops
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+|1m 30s
+|1
+|150 - 375
+| {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Gold Gold Chest]
+|3m
+|1
+|375 - 1,500
+| {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #5b0164" | Enemy
+! style="text-align:center; background-color: #5b0164" | Respawn Time
+! style="text-align:center; background-color: #5b0164" | Health
+! style="text-align:center; background-color: #5b0164" | Exp
+! style="text-align:center; background-color: #5b0164" | Damage
+! class="unsortable" style="text-align:center; background-color: #5b0164" | Vel
+! class="unsortable" style="text-align:center; background-color: #5b0164" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Frogazoid]]</b>
+|45s
+|90,000
+|900
+|550
+|750 - 1,125
+| {{ItemIcon|Ancient Lapis Eclipse}} {{ItemIcon|Andalusite Blade}} {{ItemIcon|Vengeance Scaled Wraps}} {{ItemIcon|Wisp Spear}} {{ItemIcon|Balanced Regeneration Necklace}} {{ItemIcon|Voided Embrace Shield}}
+|-
+|[[File:BossIcon.png|20px]] <b>[[Smashroom the Mushroom Behemoth]]</b>
+|1m 30s
+|162,500
+|1,838
+|650
+|1,050 - 1,200
+| {{ItemIcon|Azurite Longsword}} {{ItemIcon|Durendal}} {{ItemIcon|Fist}} {{ItemIcon|Scarlet Katana}} {{ItemIcon|Venom Etcher}} {{ItemIcon|Arcana Robe}} {{ItemIcon|Sapphire Platemail}} {{ItemIcon|Righteous Shield}} {{ItemIcon|Gilden Reach}}
+|}
+[[Category:F7]]
+[[Category:Entoloma Gloomlands]]
+[[Category:Locations]]
+[[Category:Floors]]
+[[Category:Level 59]]
+[[Category:Level 62]]
+[[Category:Level 65]]
+.

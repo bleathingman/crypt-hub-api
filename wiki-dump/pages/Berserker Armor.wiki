@@ -1,0 +1,29 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Berserker Armor.png| Icon 
+Berserker_Front.png| In-game (Front)
+Berserker_Back.png | In-game (Back)
+</gallery>
+|type = [[:Category:Armor|Armor]]
+|obtain = [[Intermediate Shop]]
+|level = 21
+|rarity = Common
+|def = Clean: 339
+Max: 474
+|cost = 2,750 Vel
+|description = A long tan coat over a light yellow shirt and black pants.
+}}
+== Overview ==
+'''Berserker Armor''' is a common level 21 [[armor]], purchasable for 2,750 Vel from the [[Intermediate Shop]] in [[Arcadia]]. At base, it has 339 defense. When [[Upgrading|upgraded]] to +10, it provides the player 474 defense.
+
+== Trivia ==
+* The texture and the name of the armor were reused from Swordburst Online.
+*This armor shares the same template as [[Defender Armor]], but with a different color palate.
+
+[[Category:Armor]]
+[[Category:Common]]
+[[Category:Shop Item]]
+[[Category:Level 20]]
+[[Category:Intermediate Shop]]
+[[Category:Shop]]

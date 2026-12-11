@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Festive Scarf.png | Icon
+FestiveScarfingame.png | Ingame
+</gallery>
+| rarity = Rare
+|type = Accessory (Scarf)
+|abilities =
++18% Health Regeneration
+|obtain = [[Festive Gifts]]
+|description = A silk scarf woven by elves. Its surface whispers with the winter cold.
+|level=1}}
+<h2>Overview</h2>
+'''Festive Scarf''' is a <span style="color:#117CAE">Rare</span> level 1 accessory, previously obtainable by purchasing the [[Festive Gifts|Big Festive Gift]] for 500 R$ in the [[Burst Store]]. It grants a +18% health regeneration buff.
+
+== Trivia ==
+* This accessory was part of the 2017 Christmas Event.
+* On April 11th, 2021, this scarf was buffed, meaning that it was no longer made obsolete by the easier-to-obtain [[Black Scarf]].
+*When it was released, the animated part of the scarf would induce drag and stop the wearer from jumping as high. This has been fixed.
+*[[Festive Cape]] and '''Festive Scarf''' were the first accessories to be added in the game.
+
+[[Category:Accessory]]
+[[Category:Rare]]
+[[Category:Regeneration]]
+[[Category:Event Item]]
+[[Category:Burst Store]]
+[[Category:Robux]]
+[[Category:Scarf]]
+[[Category:Level 1]]
+[[Category:Health]]

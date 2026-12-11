@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name=Crimson Talon
+|image=<gallery>
+Crimson Talon.png | Icon
+Crimson Talon ING.png | In-game
+We gvbedrfghbedrft bnedrft bndrftg nrftgdrftg b.png | Pity
+</gallery>
+|type=Limited Spear
+|level=415
+|rarity=Tribute
+|crit=35%
+|dmg=Damage based on level.
++161 per level
+|obtainment=[[Terror Incarnātus, The Eldritch Unbound]]
+|abilities=* 50% Health Regeneration
+* 38% Stamina Regeneration
+|description=}}
+==Overview==
+'''Crimson Talon''' is a level 415 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Spear dropped by [[Terror Incarnātus, The Eldritch Unbound]] in [[Permafrost Purgatory]]. It has a 35% critical chance and scales by +161 damage every player level. This weapon can not be upgraded to do more damage. In addition, it grants the user a +40% health and 35% stamina regeneration buff.
+
+The drop rate for this item is 0.025% (1/2,000). However, it is guaranteed to drop after 270 kills from the pity system.
+
+==Trivia==
+*On '''March 8th, 2026''', the drop rate of this item changed from '''0.025%''' to '''0.05%'''.
+[[Category:Event]]
+[[Category:Tribute]]
+[[Category:Items]]
+[[Category:Spear]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Permafrost Purgatory]]
+[[Category:Level 415]]
+[[Category:Damage Scaling]]
+[[Category:Pity]]

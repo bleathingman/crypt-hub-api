@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|type = Rapier
+|obtain = [[Treeray]]
+|level = 38
+|rarity = Uncommon
+|crit = 11%
+|dmg = Clean: 260
+Max: 364
+|image = <gallery>
+Elfie Rapier.png | Icon
+Pvd89WyDRb6gN3HQ5NifIw.png | In-game
+</gallery>
+}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is an <span style="color:#2BAA44">Uncommon</span> level 38 rapier, dropped by [[Treeray|Treerays]] in the [[Hidden Wilds]]. It has an 11% critical chance and deals 260 damage. When [[Upgrading|upgraded]] to +10, it does 364 damage. 
+
+The drop rate for this item is 2%.
+
+== Trivia  ==
+
+* The weapon's model is shared with [[Frenzy]], however, it lacks a handguard.
+*This rapier is part of the '''Elfie Set''', which also includes the [[Elfie Greatsword]], [[Elfie Blade]] and [[Leaf Blade]].
+
+[[Category:Rapier]]
+[[Category:F4]]
+[[Category:Weapons]]
+[[Category:Uncommon]]
+[[Category:Drop Item]]
+[[Category:Level 38]]
+[[Category:Hidden Wilds]]

@@ -1,0 +1,43 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.25|type=item}}
+{{Item_infobox
+|name=Sakura Cleaver
+|type=Katana
+|rarity=Rare
+|level=350
+|dmg=Clean: 11,915 
+Maxed: 19,064
+|crit=15%
+|obtain=[[Eternal Blossom Knight]]
+|image=<gallery>
+Sakura Cleaver.png | Icon
+SC Shadow Cleaver In-game.png | In-game
+</gallery>
+|abilities=
+*+16% health regeneration
+*+16% stamina regeneration
+}}
+
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 350 Katana dropped by [[Eternal Blossom Knight]] in [[Eternal Garden]]. It has a 15% critical chance and does 11,915 damage. When upgraded to +15, it does 19,064 damage. In addition, it grants the user a +16% health regeneration and stamina regeneration buffs.
+
+The drop rate for this item is 1%.
+
+==Trivia==
+*This used to be the longest sword in the game that is obtainable by all players, being slightly longer than [[Sakura Paradise]].
+**It was shrank down on April 2nd, 2024.
+*This weapon was originally called '''<nowiki/>'SC Shadow Cleaver'''' 
+
+[[Category:Items]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Katana]]
+[[Category:Eternal Garden]]
+[[Category:Level 350]]
+[[Category:Rare]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:F12.25]]

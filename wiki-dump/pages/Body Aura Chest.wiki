@@ -1,0 +1,60 @@
+{{BodyA}}{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:BodyAuraChest.png|centre|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center; width:100%;"
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Orange Body Aura
+| icon = Orange Body Aura.png
+| image1 = In-gameOrangeBodyAura.png
+| image2 = Orange BA In-game Gif.gif
+}}
+|-
+{{Aura Gallery
+| title = Blue Body Aura
+| icon = Blue Body Aura.png
+| image1 = bluebodylemon.PNG
+| image2 = Blue BA In-game Gif.gif
+}}
+|-
+{{Aura Gallery
+| title = Green Body Aura
+| icon = Green Body Aura.png
+| image1 = greenbodylemon.PNG
+| image2 = Green BA In-game Gif.gif
+}}
+|-
+{{Aura Gallery
+| title = Purple Body Aura
+| icon = Purple Body Aura.png
+| image1 = In-gamePurpleBody.png
+| image2 = Purple BA In-game Gif.gif
+}}
+|-
+{{Aura Gallery
+| title = Red Body Aura
+| icon = Red Body Aura.png
+| image1 = redbodylemon.PNG
+| image2 = Red BA In-game Gif.gif
+}}
+|-
+{{Aura Gallery
+| title = Bat Body Aura
+| icon = Bat Body Aura.png
+| image1 = Badbodylemon.PNG
+| image2 =Bat BA In-game Gif.gif
+}}
+|}
+[[Category:Accessory]]
+[[Category:Aura]]
+[[Category:Chest]]
+[[Category:Burst Store]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Legendary]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]

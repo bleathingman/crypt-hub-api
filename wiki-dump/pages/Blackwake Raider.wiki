@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Blackwake Raider.png | Icon
+BlackwakeRaiderfront.png| In-game (Front)
+BlackwakeRaiderback.png| In-game (Back)
+</gallery> 
+|type=Armor
+|rarity=Common
+|level=370
+|def=Clean: 295,829
+Max: 414,160
+|abilities=+18% Health Regeneration
++18% Stamina Regeneration
+|obtain=[[Plasma Slug]]}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Common}} level 370 Armor, dropped by [[Plasma Slug]] in [[Atlantis]]. At base, it provides the player with 295,829 defense, and when upgraded to +10, it provides the player with 414,160 defense. In addition, it grants the user +18% health and stamina regeneration buffs
+
+The drop rate of this item is '''4% (1/25)'''.
+
+== Trivia ==
+* This armour was added to the game on '''October 20th, 2025'''.
+
+
+[[Category:Common]]
+[[Category:Level 370]]
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Atlantida]]

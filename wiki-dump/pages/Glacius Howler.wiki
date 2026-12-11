@@ -1,0 +1,25 @@
+{{unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = Glacius Howler.png
+|found = 
+*[[Frosty Fields 2024]]
+*[[Frosty Fields|Frosty Fields 2023]]
+|respawn time = 30s
+|hp = 25 Hits
+|exp = 50
+|vel = 25-30
+|type=Event Mob
+|dmg=8%|drops=*[[Shimo]] [[File:Shimo.png|20x20px]]
+*[[Winterbane]] [[File:Winterbane.png|20x20px]]
+*[[Crystal Cleaver]] [[File:Crystal Cleaver.png|20x20px]]}}
+==Overview==
+The '''Glacius Howler '''is a mob found in [[Frosty Fields 2024|Frosty Fields]]. It has a 3% chance to drop [[Shimo]], 2% chance to drop [[Winterbane]] or [[Crystal Cleaver]].
+
+
+
+==Trivia==
+
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Frosty Fields]]

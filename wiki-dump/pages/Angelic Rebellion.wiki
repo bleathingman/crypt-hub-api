@@ -1,0 +1,24 @@
+{{ItemID}}
+{{Item infobox|name=Angelic Rebellion|type=1H Longsword|rarity=Tribute|level=280|dmg=Clean: 10,800
+Max: 21,600|crit=36%|abilities=*+25%Health & Stamina Regeneration
+|obtain=[[Saurus, the All-Seeing]]
+|image = <gallery>
+Angelic Rebellion.png | Icon
+Angelic Rebelion In-game.png | In-game
+Angelic Rebelion Effect.gif | Built-in Aura
+</gallery>}}
+==Overview==
+'''{{PAGENAME}}''' is a {{Tribute}} level 280 Longsword, dropped by [[Saurus, the All-Seeing]] in [[Hypersiddia]]. It has a 36% critical chance and does 10,800 damage. When upgraded to +20, it does 21,600 damage. In addition, it grants the user a 25% buff to both Stamina and Health Regeneration
+
+The drop rate for this item is '''0.006% (1/16,666)'''.
+
+[[Category:Tribute]]
+[[Category:Items]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Level 280]]

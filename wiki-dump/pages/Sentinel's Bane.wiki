@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Item infobox
+|name=Sentinel's Bane
+|image=<gallery>
+Sentinel's Bane.png | Icon
+Sentinel's Bane + In-game.png | In-game
+Sentinels Bane Effect In-game.gif | In-game effect
+</gallery>
+|type=Greatsword
+|rarity=Tribute
+|level=485
+|dmg=Clean: 72,436
+Max: 144,872
+|crit=40%
+|obtain=[[The Between#Reward Chest|Reward Chest]]
+|abilities=+65% Health Regeneration
++65% Stamina Regeneration
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Tribute}} level 485 Greatsword, dropped by [[The Between#Reward Chest|Reward Chest]] in [[The Between]] after defeating [[Rubricatus, The Sentinel of Order]]. It has a 40% critical chance and deals 72,436 damage. When [[Upgrading|upgraded]] to +20, it deals 144,872 damage. In addition, it grants the user a +65% health regeneration buff and +65% stamina regeneration buff.
+
+The drop rate for this item is '''0.02%''' '''(1/5,000)''' on Normal difficulty, '''0.024%''' '''(1/4,166)''' on Hard difficulty, and '''0.03%''' '''(1/3,333)''' on Elite difficulty.
+
+== Trivia ==
+
+* This weapon was added to the game on '''October 13th, 2026'''.
+* This weapon is the strongest upgradeable weapon as of '''October 14th, 2026'''.
+** This beat the previous strongest upgradeable weapon - [[Sea Splitter]] by 17,436 damage.
+
+[[Category:Tribute]]
+[[Category:Greatsword]]
+[[Category:Level 485]]
+[[Category:Drop Item]]
+[[Category:Drop]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Items]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

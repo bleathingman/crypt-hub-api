@@ -1,0 +1,46 @@
+{{Mob infobox
+| image = <gallery>
+hip.png | Front
+HippoCrop.png | Side
+Griffin.jpg | SBO
+</gallery>
+| description = A Hippogriff is a half-eagle (front) and half-horse (back).
+|drops = *[[Conqueror]] [[File:Conqueror.png|20x20px]]
+*[[Holy Knight Shield]] [[File:Holy Knight Shield.png|20x20px]]
+*[[Cobalt Titan]] [[File:Cobalt Titan.png|20x20px]]
+* [[Mending Spirit]] [[File:Mending Spirit.png|20x20px]]
+* [[Ryu]] [[File:Ryu.png|20x20px]]
+* [[Life's Privilege]] [[File:Rhitta.png|20x20px]]
+* [[Amethyst Prismblade]] [[File:Amethyst Prismblade.png|20x20px]]
+| found = [[Blooming Plateau]]
+| hp = 275,000
+| dmg = 1,350
+|respawn time = 45s  
+| exp = 600
+| vel = 150 - 450
+|type=Mini-boss}}
+
+==Overview==
+The '''Hippogriff''' is the mini-boss of [[Blooming Plateau]].
+<nowiki> </nowiki>It resembles a griffin and can be found in its nest which is located in
+<nowiki> </nowiki>an area that you get to via a teleporter. There are also many [[Sky Raven]]s flying around in the area. It has 2 health bars. 
+
+The '''Hippogriff''' has a 1.5% chance to drop [[Conqueror]], 6% chance to drop [[Holy Knight Shield]], 0.25% chance to drop [[Cobalt Titan]], 0.1% chance to drop the [[Mending Spirit]], 0.125% chance to drop [[Amethyst Prismblade]], and a 0.01% chance to drop for [[Ryu]]/[[Life's Privilege]]
+
+== Trivia ==
+* The Hippogriff is a remodeled Mini-boss from ''Swordburst Online''. The original was called "[https://saob.fandom.com/wiki/Griffin Griffin]" and was popular to kill to obtain the [https://saob.fandom.com/wiki/Aquaplate_Armor Aquaplate Armor] which has since been introduced into this game as [https://swordburst2.fandom.com/wiki/Deathplate_Armor Deathplate Armor].
+* The '''Hippogriff''' is a mythical creature born when a Griffin procreates with a horse.
+** The '''Hippogriff''' also made its appearance in the movie, "Harry Potter and the Prisoner of Azkaban" and appears in other movies of the Harry Potter series, popularising it further.
+*<span>Its name originates from a portmanteau of the Greek word Hippos (Horse) and the Italian word Grif (Griffin).</span>
+*Rumors were spread that the '''Hippogriff''' had more health than [[Formaug the Jungle Giant]], the main boss. This is no longer true, as the actual boss HP's been buffed significantly.
+**Additionally, the '''Hippogriff'''<nowiki/>'s HP was nerfed significantly in with the re-revamp of '''Floor 8''' on '''July 28th, 2022''', from 375,000 to 275,000, whereas the main boss' HP was reduced from 400,000 to 375,000.
+*The '''Hippogriff''' attacks using its legs and you'll only take damage when its lower body (Usually below his wings) is face to face with you. This makes the Hippogriff easy to trap and kill.
+*This was the first miniboss to drop a shield, the second being [[Da, the Demeanor]].
+*The '''Hippogriff''' is similar to a mob that appears in the movie '''Sword Art Online the Movie: Ordinal Scale''<nowiki/>'.
+*This miniboss received a damage cap limited to 19,250 per hit during '''Version 178'''.
+**It was changed again to be limited to 13,750 damage per hit in '''Version 179'''.
+*'''Cobalt Titan''' was added to '''Hippogriff's''' drop pool on '''July 7th, 2025'''.
+[[Category:F8]]
+[[Category:Mini-Boss]]
+[[Category:Mobs]]
+[[Category:Blooming Plateau]]

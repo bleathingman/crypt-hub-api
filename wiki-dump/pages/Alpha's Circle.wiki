@@ -1,0 +1,61 @@
+{{Location infobox
+|image = <gallery>
+Alpha's Circle 2.png | Original
+Alpha's Circle Lo.png |Loneageedon
+circle.png | Old
+</gallery>
+|theme = F3
+|floor = [[Avalanche Expanse|F3]]
+|level = 28 - 35
+|type = Mini-Boss Arena
+|inhabitants = 
+*[[Angry Snowman]]
+*[[Icewhal]]
+* [[File:MinibossIcon.png|20px]] [[Alpha Icewhal]]}}
+== Overview ==
+The '''Alpha's Circle''' is a location within the [[Avalanche Expanse]]. It is the mini-boss arena of the [[Alpha Icewhal]]. Its path is guarded by many [[Angry Snowman|Angry Snowmen]] and [[Icewhal]]. The''' Alpha's Circle '''can be accessible by taking the left path at the freezing lake.
+
+==Trivia==
+*During Early Access, this area was a dungeon and had its own music, though this was later removed.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #566195" | Enemy
+! style="text-align:center; background-color: #566195" | Respawn Time
+! style="text-align:center; background-color: #566195" | Health
+! style="text-align:center; background-color: #566195" | Exp
+! style="text-align:center; background-color: #566195" | Damage
+! class="unsortable" style="text-align:center; background-color: #566195" | Vel
+! class="unsortable" style="text-align:center; background-color: #566195" | Drops
+|-
+|[[Angry Snowman]]
+|30s
+|1,950
+|100
+|185
+|15 - 30
+| {{ItemIcon|Silverlight}} {{ItemIcon|HypoThermic Blade}} {{ItemIcon|White Priest Robe}} {{ItemIcon|Festive Top Hat}}
+|-
+|[[Icewhal]]
+|30s
+|2,400
+|120
+|230
+|25 - 30 
+|{{ItemIcon|Chilling Edge}} {{ItemIcon|Crystal Espada}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Alpha Icewhal]]</b>
+|45s
+|10,000
+|250
+|225 
+|225 - 300
+|{{ItemIcon|Star Duster}}{{ItemIcon|Cerberus}}{{ItemIcon|Defender Armor}}
+|}
+
+[[Category:Avalanche Expanse]]
+[[Category:F3]]
+[[Category:Locations]]
+[[Category:Level 28]]
+[[Category:Level 29]]
+[[Category:Level 35]]

@@ -1,0 +1,262 @@
+<h2>'''Lead Developers'''</h2>
+<div style="display: flex; overflow-x: auto; gap: 15px; padding: 10px 0; width: 100%;">
+
+<!-- 1 -->
+<div style="border: 2px solid #000000; width: 31%; min-width: 250px; text-align: center; background-color: rgba(194, 0, 0, 0.2); padding: 1px; border-radius: 8px; box-sizing: border-box;">
+
+<div style="width: 100%; text-align: left; font-weight: bold; border-bottom: 2px solid #000; padding-bottom: 5px;">
+<span style="color: #FFB900;"><center>Ayanakojj</center></span>
+</div>
+
+[[File:Ayanakojj icon.png|120px]]    
+<div style="display: flex; justify-content: space-between; margin-top: 10px; background-color: rgba(30, 50, 77, 0.2); padding: 10px; border-radius: 8px;">
+
+<div style="width: 50%; text-align: left; font-weight: bold;">
+<span style="color: white;">Status:</span><br><span style="color: #00FF07;">Active</span>
+</div>         
+
+<div style="width: 60%; text-align: left; font-weight: bold;">
+<span style="color: white;">Role:</span><br>● Head Dev<br>● Mob & Weapon Modeler<br>● Map Builder
+<br>
+</div>
+</div>
+</div> 
+<!-- 2 -->
+<div style="border: 2px solid #000000; width: 31%; min-width: 250px; text-align: center; background-color: rgba(188, 194, 0, 0.2); padding: 1px; border-radius: 8px; box-sizing: border-box;">
+
+<div style="width: 100%; text-align: left; font-weight: bold; border-bottom: 2px solid #000; padding-bottom: 5px;">
+<span style="color: #FFB900;"><center>Vienyx</center></span>
+</div>
+
+[[File:Vienyx icon.png|120px]]    
+<div style="display: flex; justify-content: space-between; margin-top: 10px; background-color: rgba(30, 50, 77, 0.2); padding: 10px; border-radius: 8px;">
+
+<div style="width: 50%; text-align: left; font-weight: bold;">
+<span style="color: white;">Status:</span><br><span style="color: #00FF07;">Active</span>
+</div>         
+
+<div style="width: 60%; text-align: left; font-weight: bold;">
+<span style="color: white;">Role:</span><br>● Lead Scripter<br>● Aura Creator
+<br>
+</div>
+</div>
+</div> 
+<!-- 3 -->
+<div style="border: 2px solid #000000; width: 31%; min-width: 250px; text-align: center; background-color: rgba(0, 194, 4, 0.2); padding: 1px; border-radius: 8px; box-sizing: border-box;">
+
+<div style="width: 100%; text-align: left; font-weight: bold; border-bottom: 2px solid #000; padding-bottom: 5px;">
+<span style="color: #FFB900;"><center>BGMDev (@BGM)</center></span>
+</div>
+
+[[File:BGMIcon.png|120px]]    
+<div style="display: flex; justify-content: space-between; margin-top: 10px; background-color: rgba(30, 50, 77, 0.2); padding: 10px; border-radius: 8px;">
+
+<div style="width: 50%; text-align: left; font-weight: bold;">
+<span style="color: white;">Status:</span><br><span style="color: #00FF07;">Active</span>
+</div>         
+
+<div style="width: 60%; text-align: left; font-weight: bold;">
+<span style="color: white;">Role:</span><br>●  Scripter<br>● Generalist
+<br>
+</div>
+</div>
+</div> 
+<br>
+</div>
+<br/>
+
+<h2>'''Contributors'''</h2>
+<div style="display: flex; overflow-x: auto; gap: 15px; padding: 10px 0; width: 100%;">
+
+<!-- 1 -->
+<div style="border: 2px solid #000000; width: 31%; min-width: 250px; text-align: center; background-color: rgba(0, 194, 188, 0.2); padding: 1px; border-radius: 8px; box-sizing: border-box;">
+
+<div style="width: 100%; text-align: left; font-weight: bold; border-bottom: 2px solid #000; padding-bottom: 5px;">
+<span style="color: #FFB900;"><center>lonewolfclasher</center></span>
+</div>
+
+[[File:lonewolfclasher icon.png|120px]]    
+<div style="display: flex; justify-content: space-between; margin-top: 10px; background-color: rgba(30, 50, 77, 0.2); padding: 10px; border-radius: 8px;">
+
+<div style="width: 50%; text-align: left; font-weight: bold;">
+<span style="color: white;">Status:</span><br><span style="color: #00FF07;">Active</span>
+</div>         
+
+<div style="width: 60%; text-align: left; font-weight: bold;">
+<span style="color: white;">Role:</span><br>● Balancer<br>● Weapon Modeler
+<br>
+</div>
+</div>
+</div>
+<!-- 2 -->
+<div style="border: 2px solid #000000; width: 31%; min-width: 250px; text-align: center; background-color: rgba(250, 250, 250, 0.2); padding: 1px; border-radius: 8px; box-sizing: border-box;">
+
+<div style="width: 100%; text-align: left; font-weight: bold; border-bottom: 2px solid #000; padding-bottom: 5px;">
+<span style="color: #FFB900;"><center>ReizoTheDev</center></span>
+</div>
+
+[[File:ReizoTheDev icon.png|120px]]    
+<div style="display: flex; justify-content: space-between; margin-top: 10px; background-color: rgba(30, 50, 77, 0.2); padding: 10px; border-radius: 8px;">
+
+<div style="width: 50%; text-align: left; font-weight: bold;">
+<span style="color: white;">Status:</span><br><span style="color: #00FF07;">Active</span>
+</div>         
+
+<div style="width: 60%; text-align: left; font-weight: bold;">
+<span style="color: white;">Role:</span><br>● Weapon Modeler
+<br>
+</div>
+</div>
+</div> 
+<!-- 3 -->
+<div style="border: 2px solid #000000; width: 31%; min-width: 250px; text-align: center; background-color: rgba(76, 0, 194, 0.2); padding: 1px; border-radius: 8px; box-sizing: border-box;">
+
+<div style="width: 100%; text-align: left; font-weight: bold; border-bottom: 2px solid #000; padding-bottom: 5px;">
+<span style="color: #FFB900;"><center>axioql</center></span>
+</div>
+
+[[File:axioql icon.png|120px]]    
+<div style="display: flex; justify-content: space-between; margin-top: 10px; background-color: rgba(30, 50, 77, 0.2); padding: 10px; border-radius: 8px;">
+
+<div style="width: 50%; text-align: left; font-weight: bold;">
+<span style="color: white;">Status:</span><br><span style="color: #00FF07;">Active</span>
+</div>         
+
+<div style="width: 60%; text-align: left; font-weight: bold;">
+<span style="color: white;">Role:</span><br>● Aura Creator
+<br>
+</div>
+</div>
+</div> 
+<!-- 4 -->
+<div style="border: 2px solid #000000; width: 31%; min-width: 250px; text-align: center; background-color: rgba(138, 21, 116, 0.2); padding: 1px; border-radius: 8px; box-sizing: border-box;">
+
+<div style="width: 100%; text-align: left; font-weight: bold; border-bottom: 2px solid #000; padding-bottom: 5px;">
+<span style="color: #FFB900;"><center>nam1chu</center></span>
+</div>
+
+[[File:Nam1chu Icon.webp|120px]]    
+<div style="display: flex; justify-content: space-between; margin-top: 10px; background-color: rgba(30, 50, 77, 0.2); padding: 10px; border-radius: 8px;">
+
+<div style="width: 50%; text-align: left; font-weight: bold;">
+<span style="color: white;">Status:</span><br><span style="color: #00FF07;">Active</span>
+</div>         
+
+<div style="width: 60%; text-align: left; font-weight: bold;">
+<span style="color: white;">Role:</span><br>● Scripter
+<br>
+</div>
+</div>
+</div> 
+<!-- 5 -->
+<div style="border: 2px solid #000000; width: 31%; min-width: 250px; text-align: center; background-color: rgba(92, 92, 92, 0.2); padding: 1px; border-radius: 8px; box-sizing: border-box;">
+
+<div style="width: 100%; text-align: left; font-weight: bold; border-bottom: 2px solid #000; padding-bottom: 5px;">
+<span style="color: #FFB900;"><center>Rynzlir</center></span>
+</div>
+
+[[File:Rynzlir icon.png|120px]]    
+<div style="display: flex; justify-content: space-between; margin-top: 10px; background-color: rgba(30, 50, 77, 0.2); padding: 10px; border-radius: 8px;">
+
+<div style="width: 50%; text-align: left; font-weight: bold;">
+<span style="color: white;">Status:</span><br><span style="color: #FFA200;">Semi-active</span>
+</div>         
+
+<div style="width: 60%; text-align: left; font-weight: bold;">
+<span style="color: white;">Role:</span><br>● 3D Artist<br>● Mob sculptor<br>● Weapon sculptor
+<br>
+</div>
+</div>
+</div> 
+<!-- 6 -->
+<div style="border: 2px solid #000000; width: 31%; min-width: 250px; text-align: center; background-color: rgba(179, 179, 179, 0.2); padding: 1px; border-radius: 8px; box-sizing: border-box;">
+
+<div style="width: 100%; text-align: left; font-weight: bold; border-bottom: 2px solid #000; padding-bottom: 5px;">
+<span style="color: #FFB900;"><center>sulierbean3</center></span>
+</div>
+
+[[File:sulierbean3 icon.png|120px]]    
+<div style="display: flex; justify-content: space-between; margin-top: 10px; background-color: rgba(30, 50, 77, 0.2); padding: 10px; border-radius: 8px;">
+
+<div style="width: 50%; text-align: left; font-weight: bold;">
+<span style="color: white;">Status:</span><br><span style="color: #FFA200;">Semi-active</span>
+</div>         
+
+<div style="width: 60%; text-align: left; font-weight: bold;">
+<span style="color: white;">Role:</span><br>● Map Builder
+<br>
+</div>
+</div>
+</div> 
+</div>
+
+
+<h2>'''Founding Developers'''</h2>
+<tabber>
+AbstractAlex =
+{{DevInfoPage
+|name = AbstractAlex
+|image = AbstractAlex Icon.png
+|devrole = Head Developer
+* Scripter
+|stat = <div style="font-size:12pt;color:Red;">Retired</div>
+|acc =
+* [https://www.roblox.com/users/4402987/profile Roblox] [[File:Roblox Icon (White).png|15px]]
+* [https://twitter.com/abstract_alex Twitter] [[File:Twitter Logo.png|15px]]
+}}
+<h2>Overview</h2>
+'''AbstractAlex''' is a developer in Roblox. He is the owner of Swordburst Online, '''Swordburst 2''', and [https://www.roblox.com/games/2727067538/World-Zero?refPageId=376f8b65-f8a4-4da6-8b18-6dcabe064d9f World//Zero].
+
+As of currently, he has <span style="color:Red;">'''retired'''</span> from Swordburst 2 and is working in contribution with RedManta for '''World//Zero'''.
+
+|-| Meta_Maxim =
+{{DevInfoPage
+|name = Meta_Maxim
+|image = BlockyMax Icon.png
+|devrole = Developer
+* Scripter
+|stat = <div style="font-size:12pt;color:Red;">Retired</div>
+|acc =
+* [https://www.roblox.com/users/13444058/profile Roblox] [[File:Roblox Icon (White).png|15px]]
+}}
+<h2>Overview</h2>
+'''Meta_Maxim''' is a developer in Roblox. He is the scripter of '''Swordburst 2'''.
+
+As of currently, he has <span style="color:Red;">'''retired'''</span> from Swordburst 2.
+
+Max’s retirement occurred on September 10th, 2025.
+|-| OKevinO =
+{{DevInfoPage
+|name = OKevinO
+|image = OKevinO Icon.png
+|devrole = Developer
+* Animator
+* Mob Designer
+|stat = <div style="font-size:12pt;color:Red;">Retired</div>
+|acc =
+* [https://www.roblox.com/users/7858636/profile Roblox] [[File:Roblox Icon (White).png|15px]]
+}}
+<h2>Overview</h2>
+'''OKevinO''' is a developer in Roblox. He is the animator and mob designer of '''Swordburst 2''' and [https://www.roblox.com/games/2727067538/World-Zero?refPageId=376f8b65-f8a4-4da6-8b18-6dcabe064d9f World//Zero].
+
+As of currently, he has <span style="color:Red;">'''retired'''</span> from Swordburst 2 and is working in contribution with RedManta for World//Zero.
+
+|-| SIevin =
+{{DevInfoPage
+|name = SIevin
+|image = SIevin Icon.png
+|devrole = Developer
+* Gear Modeller
+* Map Developer
+* Armor Designer
+* Build Team Leader
+|stat = <div style="font-size:12pt;color:Red;">Retired</div>
+||acc =
+* [https://www.roblox.com/users/76999375/profile Roblox] [[File:Roblox Icon (White).png|15px]]
+}}
+<h2>Overview</h2>
+'''SIevin''' is a developer in Roblox. He is the weapon/armor designer and map developer for '''Swordburst 2''' and [https://www.roblox.com/games/2727067538/World-Zero?refPageId=376f8b65-f8a4-4da6-8b18-6dcabe064d9f World//Zero].
+
+As of currently, he has <span style="color:Red;">'''retired'''</span> from Swordburst 2.
+
+</tabber>

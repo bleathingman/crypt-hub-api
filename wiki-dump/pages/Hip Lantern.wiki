@@ -1,0 +1,26 @@
+{{ItemID}}
+{{Item_infobox|name=Hip Lantern|type=Accessory (Lantern)|rarity=Common|level=88|abilities=*+6% Health Regeneration
+*+12% Stamina Regeneration||cost=[[File:ShopVelIcon.png|20px]] 62,500|obtain=[[Transylvania Shop]]|description=Small lantern hung around the hip. Its comforting, albeit dim light increases regenerative capabilities.|image= <gallery>
+Hip Lantern.png | Icon
+Hip Lanturn in game.png ‎ | In-game
+</gallery>}}
+
+== Overview ==
+The '''Hip Lantern''' is a <span style="color:#AEAEAE">Common</span> level 88 accessory that can be purchesed at the [[Transylvania Shop]] for 62,500 [[Vel]]. When equipped, it gives a 6% Health regeneration buff and a 12% Stamina regeneration buff.
+
+== Trivia ==
+
+* The stats are the inverse of [[Hanging Lantern]], which is also available for the same price in the '''Transylvania Shop'''.
+**The actual lantern box also shares the same design.
+*The model of this item clips almost entirely with old blocky avatars.
+**It is unknown if this scales in size for different sized avatars.
+
+[[Category:Accessory]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Common]]
+[[Category:Transylvania Shop]]
+[[Category:Transylvania]]
+[[Category:Level 92]]
+[[Category:Shop Item]]
+[[Category:Regeneration]]

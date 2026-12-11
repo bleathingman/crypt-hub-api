@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Cinder Crust.png | Icon
+Cinder Crust Front ING.png | In-game (Front)
+Cinder Crust Back ING.png | In-game (Back)
+</gallery>
+|type = Armor
+|obtain = [[Gift System 2026|Gift of Meadows]]
+|level = 75
+|rarity = Legendary
+|def = 15,000
+|description =
+|abilities= * +8% Stamina Regeneration
+* +8% Health Regeneration
+|cost = Untradeable
+}}
+== Overview ==
+<b>{{PAGENAME}}</b> is a {{Legendary}} level 75 Armor, obtained from opening the [[Gift System 2026|Gift of Meadows]] during the [[Gift System 2026|2026 Gift Hunt]]. It has a defense of 15,000. This armor cannot be [[Upgrading|upgraded]] to more defense. In addition, it grants the user a +8% health regeneration and +8% stamina regeneration buff.
+
+The drop rate for this item is '''100%''' when opening the '''Gift'''.
+
+== Trivia ==
+
+
+[[Category:Legendary]]
+[[Category:Armor]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 75]]
+[[Category:Items]]

@@ -1,0 +1,60 @@
+{{Ability_infobox
+|image=<gallery>
+Summon Tree.png | Icon
+TreeModel.png | Model
+Summon tree.gif | In-use
+</gallery>
+|type=Supportive
+|obtain=*<s>[[Evergreen Sentinel]]</s>
+*[[Birchman]]
+*[[Treehorse]]
+*[[Formaug the Jungle Giant]]
+|effect=Regenerate 6% stamina per second.
+|cost=45%
+|description=Grow a magic tree!
+|cooldown=30s|duration=21s}}
+
+==Overview==
+'''Summon Tree''' is a skill dropped by the [[Birchman]] and [[Treehorse]] with a 0.083% chance and by [[Formaug the Jungle Giant]] with a 0.25% chance.
+
+The skill regenerates +6% stamina every second, in exchange for roughly 45% of your stamina.
+
+'''As it is a skill, this cannot be traded.'''
+
+==Trivia==
+
+*As of '''Version 149''', '''Summon Tree''' was buffed to provide 6%-per-second stamina regeneration and a 25-30 stud range. 
+**Players under the regeneration effect will pulse with a foggy blue aura
+**Despite only having a 25-30 stud range horizontally, the vertical range is infinite.
+*This is the second skill that has been added to the game that can be obtained via drop, and it is the second skill that is limited.
+**The origin behind this skill was from users [https://www.roblox.com/users/122816829/profile vikk0] and [https://www.roblox.com/users/918971121/profile hedurive], who had gotten '''Blocky_Max'''<nowiki/>'s and [https://www.roblox.com/users/309775741/profile YatoFett]'s attention to add it in.
+* Trees models are stackable, which makes escaping [[Locations|floors]] possible with enough people.
+*This is the first '''Boost Skill''' in the game only obtainable by drop.
+* Since '''Summon Tree''' is a drop based by as a Skill, players have to manually check their [[skills]] tab (in Inventory) to see if they achieved it due to there being no notification.
+**This is no longer the case as skills appear as regular drops as of '''August 11th, 2023'''.
+* Summon Tree was re-added as a drop in the [[Hidden Wilds]] on January 2nd, 2022
+**Prior to this it was a limited drop from the '''Evergreen Sentinel''' in [[Snowflake Gorge (SB2 Event)|Snowflake Gorge]]
+** It was later added as a drop from '''Formaug the Jungle Giant''' with the re-revamp of the [[Blooming Plateau]] on July 28th, 2022.
+* In terms of raw drop chance this was the rarest in the game, being 0.01% rarer than [[Summon Pistol]] before the second drop rate change and having the same drop chance as [[Prismatic Apex]] when it was obtainable.
+**This only accounts for its drop chance from the '''Treehorse''' - its 0.01% chance from the '''Birchman''' was the lowest in the game before it got buffed.
+* This skill's description was changed in a previous update, replacing the word 'Erect' with 'Grow', presumably to avoid a double-entendre.
+*It is possible to stack the buff simultaneously by having multiple people use it as long as the trees are far enough away from each other.
+*Many different versions of the tree exist, it is chosen randomly when used. 
+**Despite being different visually, each tree has the same stats.
+*When used, the tree model will spawn a few studs in front of the player on the highest available surface (both solid and non-solid).
+
+
+
+<br />
+[[Category:Skills]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:F4]]
+[[Category:Hidden Wilds]]
+[[Category:F8]]
+[[Category:Blooming Plateau]]
+[[Category:Snowflake Gorge]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Event Skill]]
+[[Category:Winter Event 2022]]

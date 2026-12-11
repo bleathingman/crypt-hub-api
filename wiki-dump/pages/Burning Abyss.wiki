@@ -1,0 +1,78 @@
+{{Location infobox
+|image = Burning Abyss.png
+|floor = [[Va' Rok|F9]]
+|level = 78 - 82
+|type = Inhabited
+|theme = F9
+|inhabitants = *[[Enraged Lingerer]]
+*[[Undead Berserker]]
+*[[Undead Warrior]]
+*[[Reptasaurus]]}}
+== Overview ==
+The '''Burning Abyss''' is a location in [[Va' Rok]]. It is a large, open ocean of lava with paths of magmatic rock and a chain bridge. It leads into the [[Twilight Cathedral]] and, afterwards, the [[Lair of Doom]].
+<br style="clear:both;" />
+
+==Location==
+After passing the dungeon door, you will first encounter [[Undead Warrior|Undead Warriors]], [[Reptasaurus|Reptasauruses]], and [[Enraged Lingerer|Enraged Lingerers]]. There is a path with several holes in the ground that can be fallen into, resulting in the victim falling out of the map and dying.
+
+Then, the player will then arrive at a chain connecting the first aisle to the next.  This chain can be easily fallen off of, again resulting in whoever falls off falling out of the map and dying. The '''Enraged Lingerers''' can often push players off of the sides.
+
+When making to the second isle, the player will encounter more '''Undead Warriors''' and some [[Undead Berserker|Undead Berserkers]], grouped together in several clusters. After passing the mobs, there should be an entrance to the left to the '''Twilight Cathedral''', the next part of the dungeon.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #d3461f" | Enemy
+! style="text-align:center; background-color: #d3461f" | Respawn Time
+! style="text-align:center; background-color: #d3461f" | Health
+! style="text-align:center; background-color: #d3461f" | Exp
+! style="text-align:center; background-color: #d3461f" | Damage
+! class="unsortable" style="text-align:center; background-color: #d3461f" | Vel
+! class="unsortable" style="text-align:center; background-color: #d3461f" | Drops
+|-
+|[[Enraged Lingerer]]
+|30s
+|65,000
+|230
+|950
+|50 - 150
+|{{ItemIcon|Dragon's Bane}} {{ItemIcon|Ashrune Blade}} {{ItemIcon|Limbo}}{{ItemIcon|Hellscape}}
+|-
+|[[Undead Warrior]]
+|30s
+|77,000
+|255
+|1,150
+|100 - 200
+|{{ItemIcon|Chaos Blade}} {{ItemIcon|Reikoro}} {{ItemIcon|Holy Knight Armor}}
+|-
+|[[Reptasaurus]]
+|30s
+|90,000
+|264
+|1,100
+|50 - 250
+|{{ItemIcon|Shadowfang}}{{ItemIcon|Molten Piercer}}
+|-
+|[[Undead Berserker]]
+|30s
+|135,000
+|281
+|1,500
+|100 - 200
+|{{ItemIcon|Divine Inferno}}{{ItemIcon|recidivist}}{{ItemIcon|Ashrune Shield}} 
+|}
+
+==Trivia==
+*Rather than burning them. falling into the lava just causes players to fall out of the map and die.
+*This is one of the few areas in the game that involve parkour or obby skill. One of them being the [[Furnace Room]] in [[Transylvania]].
+*The chains have been removed from the map as of '''Version 182'''.
+
+
+
+[[Category:F9]]
+[[Category:Locations]]
+[[Category:Dungeon]]
+[[Category:Va' Rok]]
+[[Category:Level 78]]
+[[Category:level 80]]
+[[Category:Level 82]]

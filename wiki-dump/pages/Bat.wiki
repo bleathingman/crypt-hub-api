@@ -1,0 +1,34 @@
+{{Mob_infobox
+|name = {{PAGENAME}}
+|image = Bat..png
+|type = Mob
+|found = 
+* [[Sector-235]]
+* [[Domain of the Undoer]]
+* [[Marshlands]]
+|respawn time = 30s
+|hp = 840,000
+|dmg = 7,500
+|exp = 1,800
+|vel = 1,500-2,000
+|drops = 
+*[[Rejuvenator]] [[File:Rejuvenator.png|20x20px]]
+*[[Sokashi]] [[File:Sokashi.png|20x20px]]
+*[[Felthorn]] [[File:Felthorn.png|20x20px]]
+*[[Fusion Spear]] [[File:Fusion Spear.png|20x20px]]
+*[[Solem Mantle]] [[File:Solem Mantle.png|20x20px]]
+*[[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=}}
+==Overview==
+<b>{{PAGENAME}}</b> is an enemy found in [[Sector-235]]. When defeated, it grants the player with 1,800 [[Experience]] and drops, [[Solem Mantle]], [[Fusion Spear]], [[Sokashi]], [[Rejuvenator]], or [[Felthorn]].
+
+==Trivia==
+*Despite the name, the only part of this enemy that resembles a bat is the wings.
+*When this mob first came out it accidentally was able to drop [[Exodus]].
+*This mob has no collision unlike other mobs, this may due to the '''Bat''' being able to glitch you through the floor.
+**The other 2 being the mini-bosses, [[Krampus]] and [[Enraged Wendigo]].
+
+[[Category:F12]]
+[[Category:Sector-235]]
+[[Category:Mobs]]
+[[Category:Mob]]

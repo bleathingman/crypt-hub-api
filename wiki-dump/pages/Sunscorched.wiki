@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Sunscorched.png | Icon
+Sunscorchedfront.PNG | In-game (Front)
+Sunscorchedback.PNG| In-game (Back)
+</gallery>
+|type = Armor
+|rarity = Legendary
+|level = 50
+|def = Clean: 4,472
+Max: 6,260
+|obtain = [[Sa'jun the Centurian Chieftain]]
+|abilities=
+* +2% Health Regeneration
+* +2% Stamina Regeneration
+|cost=None|description=Golden armor that absorbs light from it's sun-damaged platemail, fueled with regenerative power by it's deadly rays.}}
+==Overview==
+'''{{PAGENAME}}''' is <span style="color:#970DAA">Legendary</span> level 50 armor, dropped by [[Sa'jun the Centurian Chieftain]] in [[Desolate Dunes]].  At base, it provides the player with 4,472 defense. When [[Upgrading|upgraded]] to +20, it provides the player with 6,260 defense. In addition, it grants the user +2% health regeneration buff and a +2% stamina regeneration buff.
+
+The drop rate for this item is '''1% (1/100)'''.
+
+== Trivia ==
+
+* This item was added to '''Sa'jun the Centurian Chieftain's''' drop pool on '''July 7th, 2025'''.
+* This armor was added to give more armor options for the intermediate floors.
+* This armor's drop rate is the highest of any legendary armor in the game, tied with [[Quantum Circuit]].
+*
+[[Category:Legendary]]
+[[Category:Armor]]
+[[Category:Drop item]]
+[[Category:Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 50]]
+[[Category:F5]]
+[[Category:Desolate Dunes]]

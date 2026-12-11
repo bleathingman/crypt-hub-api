@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = Black Omen
+| image = <gallery>
+Black Omen.png | Icon
+Black_Omen_in_game.png | In-game
+</gallery>
+| type = Katana
+| level = 200
+| rarity = Rare
+| crit = 5%
+|dmg= Level Based<br>+80 per level
+| obtain =[[Candy Bags|Small Candy Bag]]
+| abilities =
+* 5% Health Regeneration
+* 5% Stamina Regeneration
+| description =}}
+==Overview==
+<b>Black Omen</b> is a level 200 <span style="color:#117CAE">Rare</span> Katana dropped by [[Candy Bags|Small Candy Bag]] in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. It has a 5% critical chance. In addition, it grants the user a +5% health and stamina regeneration buff.
+
+The drop rate for this item itself is 1%, but since it depends on two factors, the actual rate is 0.65%.
+
+==Trivia==
+
+[[Category:Katana]]
+[[Category:Items]]
+[[Category:Rapier]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Spooky Hollow]]
+[[Category:Level 190]]
+[[Category:Damage Scaling]]

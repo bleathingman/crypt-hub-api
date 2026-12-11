@@ -1,0 +1,556 @@
+<div class="tag-intro-box"> <div class="tag-intro-img">[[File:Cosmetic Tags.png|50x50px]]</div> <div class="tag-intro-overlay"></div> <div class="tag-intro-content"><div class="tag-intro-title">Cosmetic Tags</div> <div class="tag-intro-sub">"Tags to decorate your nickname."</div> <div class="tag-intro-divider"></div> <div class="tag-intro-description">How am I supposed to spend almost 49 hours just to get a title called Conqueror of Hell!?</div> </div> <div class="tag-intro-overview"> <div class="tag-intro-overview-title">Overview</div> <div class="tag-intro-overview-text">'''Cosmetic Tags''' in '''Swordburst 2''' are aesthetic tags that let players customize their avatars. These tags show up above the player’s name in the game and during interactions. Even though they were added several years after the game’s release, they can now be earned by completing certain tasks and can be equipped or not.</div></div></div>
+
+{| class="article-table tag-ed" border="1"
+|-
+|colspan="4" class="tag-section" |<span style="color:#fff"><b>All the Tags in the Menu</b></span>
+|-
+|{{TagIndex|Ascended|ascended|37}}
+|{{TagIndex|Blessed By The Gods|blessed-by-the-gods|1}}
+|{{TagIndex|Burst Blacksmith|burst-blacksmith|2}}
+|{{TagIndex|Berserker|berserker|34}}
+|-
+|{{TagIndex|Blossom's Solstice|blossoms-solstice|29}}
+|{{TagIndex|Community Staff|community-red|31}}
+|{{TagIndex|Content Creator|content-creator|3.10}}
+|{{TagIndex|Contributor|contributor|3.25}}
+|-
+|{{TagIndex|Creature of the Backrooms|creature-of-the-backrooms|4}}
+|{{TagIndex|Cursed One|cursed-one|5}}
+|{{TagIndex|Conqueror of Hell|conqueror-of-hell|6}}
+|{{TagIndex|Calamity|calamity|22}}
+|-
+|{{TagIndex|Collaborator|collaborator|26}}
+|{{TagIndex|Champion|champion|36}}
+|{{TagIndex|Dev|dev-gold|3.50}}
+|{{TagIndex|Dark Night|dark-night|20}}
+|-
+|{{TagIndex|Early Access|early-access|7}}
+|{{TagIndex|Executioner|executioner|8}}
+|{{TagIndex|Easter Overlord|easter-overlord|23}}
+|{{TagIndex|Fashionable|fashionable|9}}
+|-
+|{{TagIndex|Fallen from Grace|fallen-from-grace|18}}
+|{{TagIndex|Gift Seeker|gift-seeker|28}}
+|{{TagIndex|Helper|helper|3.75}}
+|{{TagIndex|Idol Star|idol-star|40}}
+|-
+|{{TagIndex|Maximum|maximum|10}}
+|{{TagIndex|Meow|meow|39}}
+|{{TagIndex|Natures Grace|natures-grace|33}}
+|{{TagIndex|Oracle|oracle|21}}
+|-
+|{{TagIndex|Present Overlord|present-overlord|11}}
+|{{TagIndex|Pride of The Sun|pride-of-the-sun|12}}
+|{{TagIndex|Plasma Warrior|plasma-warrior|17}}
+|{{TagIndex|Plasmatic|plasmatic|27}}
+|-
+|{{TagIndex|Reaper|reaper|13}}
+|{{TagIndex|Rich|rich|14}}
+|{{TagIndex|Rat|rat|25}}
+|{{TagIndex|Spirit Samurai|spirit-samurai|15}}
+|-
+|{{TagIndex|Spooky|spooky|19}}
+|{{TagIndex|Starfallen|starfallen|24}}
+|{{TagIndex|Spring Hunter|spring-hunter|30}}
+|{{TagIndex|Solstice|solstice|32}}
+|-
+|{{TagIndex|Seraphim|seraphim|35}}
+|{{TagIndex|Tester|tester|3.60}}
+|{{TagIndex|Twin Star|twin-star|38}}
+|{{TagIndex|Winter Demon|winter-demon|16}}
+|}
+==Titles/Tags==
+<span id="31"></span>
+{{Cosmetic Tags Box
+|name=Community Staff
+|obtain=Community Staff is a unique tag which changes color depending on the staff role of those who have it, given to those who are either:
+* Wiki Editors [Red and White]
+* Game Staff [Black and Blue]
+* Discord Staff [Purple and White]
+|color1=red
+|titlecolor1=community-red
+|variant1image=Community Staff Wiki.gif
+|color2=purple
+|titlecolor2=community-purple
+|variant2image=Discord Staff Color.gif
+|color3=blue
+|titlecolor3=community-blue
+|variant3image=Community Staff Mod.gif
+|image1=Community Staff Wiki.gif
+|image1variant=1
+|image2=Wiki Editor Cosmetic Tag In-Chat.gif
+|image3=Discord Staff Color.gif
+|image3variant=2
+|image4=Community Staff Mod.gif
+|image4variant=3
+|image5=CSM Chat.png
+}}
+<span id="10"></span>
+{{Cosmetic Tags Box
+|name=Maximum
+|status=UNOBTAINABLE
+|obtain=To obtain this tag, the player had to meet [https://swordburst2.fandom.com/wiki/Developers#Meta_Maxim_ Max] (one of the former co-creators of the game) within the game. This tag commemorated a special occasion: meeting the only co-creator who continued developing the game, allowing players to keep receiving updates thanks to his development team, but after his retirement, this tag can no longer be obtained.
+|color1=purple
+|titlecolor1=maximum
+|effect=
+|image1=Maximum.png
+|image2=Maximum chat.png
+}}
+<span id="24"></span>
+{{Cosmetic Tags Box
+|name=Starfallen
+|obtain=To obtain this cosmetic tag, you’ll need to meet [https://swordburst2.fandom.com/wiki/Developers Vieny] (one of the game’s lead contributors) in-game.
+|titlecolor1=starfallen
+|color1=gold
+|effect=starfallen
+|image1=StarfallenTitle.gif
+|image2=Starfallen in chat.gif
+}}
+<span id="25"></span>
+{{Cosmetic Tags Box
+|name=Rat
+|titlecolor1=rat
+|obtain=To obtain this cosmetic tag, you’ll need to meet [https://swordburst2.fandom.com/wiki/Developers Ayana] (one of the game’s lead contributors) in-game.
+|color1=gray
+|image1=RatTitle.gif
+|image2=Rat title obtained and chat.png
+}}
+<span id="27"></span>
+{{Cosmetic Tags Box
+|name=Plasmatic
+|titlecolor1=plasmatic
+|obtain=To obtain this cosmetic tag, you’ll need to meet [https://swordburst2.fandom.com/wiki/Developers BGMMaster] (one of the game’s lead contributors) in-game.
+|color1=green
+|image1=Plasmatic Tag in game.gif
+|image2=Plasmatic Tag in chat.gif
+}}
+<span id="29"></span>
+{{Cosmetic Tags Box
+|name=Blossom's Solstice
+|titlecolor1=blossoms-solstice
+|obtain=To obtain this cosmetic tag, you’ll need to meet [https://swordburst2.fandom.com/wiki/Developers#Contributors Lonewolfclasher] (one of the game’s lead contributors) in-game.
+|color1=pink
+|image1=Blossom'sSolsticeTitle.gif
+|image2=Blossom's Solstice Ingame.gif
+|image3=Blossom's Solstice in-chat.gif}}
+<span id="14"></span>
+{{Cosmetic Tags Box
+|name=Rich
+|titlecolor1=rich
+|obtain=To obtain this title, the player needs accumulate the maximum amount of Vel in the game (1,000,000,000).
+|color1=gold
+|image1=RichTag.webp
+|image2=Rich.png
+}}
+<span id="8"></span>
+{{Cosmetic Tags Box
+|name=Executioner
+|titlecolor1=executioner
+|obtain=To obtain this title, the player needs defeat 150,001 enemies.
+|color1=purple
+|image1=ExecutionerTitle2.webp
+|image2=ExecutionerTitle.webp
+}}
+<span id="13"></span>
+{{Cosmetic Tags Box
+|name=Reaper
+|titlecolor1=reaper
+|obtain=To obtain this title, the player needs defeat 1,000,000 enemies.
+|color1=gold
+|image1=ReaperTitleING.png
+|image2=Cos in chat.png
+|image3=ObtainingReaperTitle.png
+}}
+<span id="6"></span>
+{{Cosmetic Tags Box
+|name=Conqueror of Hell
+|titlecolor1=conqueror-of-hell
+|obtain=To obtain this title, the player needs defeat the special boss [[Atheon]] 1,000 times. This achievement demonstrates dedication and patience.
+|color1=orange
+|image1=Conqueror of Hell.png
+|image2=Conqueror of Hell Chat.png
+}}
+<div style="background:#1e1e1e;border:2px solid #2C007C;border-radius:16px;padding:22px;height:100%;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<div style="float:right; width:420px;">
+<gallery mode="slideshow" widths="260px">
+Item Collector Tags Menu.png|<b>Weapon collector tags in old menu.</b>
+Item Collector Tag Drops.png|<b>Weapon collector tag drops in chat.</b>
+</gallery>
+</div><span id="00000" style="background: linear-gradient(to right, #D9D9D9, #E83C3C 80%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Weapon/Attire tags</big></span><p style="text-align:justify;"> Some cosmetic tags were added to the game on the 7th of September, to signify and distinguish certain players owning particular weapons. These tags are "tradable", in the sense that you can obtain them by owning a weapon, and if that weapon is tradable the tag comes with it. Weapons with tags are as follows:</p>
+<br><br>
+<span id="5"></span>
+{{Cosmetic Tags Box
+|name=Cursed One
+|status=UNOBTAINABLE
+|titlecolor1=cursed-one
+|obtain=To obtain this title, the player needed a [[Ryu]]. {{TagsBox|item=Ryu|image=Ryu.png}}
+|color1=purple
+|image1=Cursed One Avatar GIF.gif
+|image2=Cursed One Chat GIF.gif
+}}
+<span id="12"></span>
+{{Cosmetic Tags Box
+|name=Pride of the Sun
+|status=UNOBTAINABLE
+|titlecolor1=pride-of-the-sun
+|obtain=To obtain this title, the player needed a [[Life's Privilege]]. {{TagsBox|item=Life's Privilege|image=Rhitta.png}}
+|color1=orange
+|image1=Pride of the Sun Avatar.png
+|image2=Pride of the Sun Chat.png
+}}
+<span id="1"></span>
+{{Cosmetic Tags Box
+|name=Blessed by the Gods
+|titlecolor1=blessed-by-the-gods
+|obtain=To obtain this title, the player needs a [[Angel's Grace]]. {{TagsBox|item=Angel's Grace|image=Angel's Grace.png}}
+|color1=gold
+|image1=Blessed by the gods equipped.png
+|image2=Blessed by the gods.png
+|image3=BBTGTag.png
+}}
+<span id="4"></span>
+{{Cosmetic Tags Box
+|name=Creature of the Backrooms
+|titlecolor1=creature-of-the-backrooms
+|obtain=To obtain this title, the player needs a [[Liminal Scythe]]. {{TagsBox|item=Liminal Scythe|image=Liminal Scythe Outline.png}}
+|color1=gray
+|image1=Creature of the Backrooms Avatar.png
+|image2=Creature of the backrooms.png
+}}
+<span id="15"></span>
+{{Cosmetic Tags Box
+|name=Spirit Samurai
+|titlecolor1=spirit-samurai
+|obtain=To obtain this title, the player needs a [[Spirit Blossom]]. {{TagsBox|item=Spirit Blossom|image=Spirit Blossom.png}}
+|color1=pink
+|image1=Spirit Samurai Avatar.png
+|image2=Spirit Samurai Chat.png
+}}
+<span id="2"></span>
+{{Cosmetic Tags Box
+|name=Burst Blacksmith
+|titlecolor1=burst-blacksmith
+|obtain=To obtain this title, the player needs all [[Crystal Forge|Bursts]] (Except [[Red Crafter's Outfit]]). {{TagsBox|item=Omen|image=Omen.png}} {{TagsBox|item=Opposer|image=Opposer.png}} {{TagsBox|item=Onslaught|image=Onslaught.png}} {{TagsBox|item=Ordinance|image=Ordinance.png}} {{TagsBox|item=Odyssey|image=Odyssey.png}} {{TagsBox|item=Conqueror's Wish|image=Conqueror's Wish.png}} {{TagsBox|item=Svalinn|image=Svalinn.png}} {{TagsBox|item=Galactic Demolisher|image=Galactic Demolisher.png}} {{TagsBox|item=Dark Null|image=Dark Null.png}} {{TagsBox|item=Ame no Habakiri|image=Ame no Habakiri.png}} {{TagsBox|item=Ancient Storm|image=Ancient Storm.png}} {{TagsBox|item=Pneuma|image=Pneuma.png}} {{TagsBox|item=Phasmatic Cybersuit|image=Phasmatic Cybersuit.png}} {{TagsBox|item=Apotheosis|image=Apotheosis.png}} {{TagsBox|item=Void Collider|image=Void Collider.png}} {{TagsBox|item=Meteor Depths|image=Meteor Depths.png|link=}} {{TagsBox|item=Brimlash|image=Brimlash.png}} {{TagsBox|item=Redemption|image=Redemption.png}} {{TagsBox|item=Negative Suit|image=Negative Suit.png}} {{TagsBox|item=Positive Shield|image=Positive Shield.png}}
+|color1=red
+|image1=Burst Blacksmith.png
+|image2=Burst Blacksmith Chat.png
+}}
+<span id="16"></span>
+{{Cosmetic Tags Box
+|name=Winter Demon
+|titlecolor1=winter-demon
+|obtain=To obtain this title, the player needs a [[Fractured Falls]]. {{TagsBox|item=Fractured Falls|image=Fractured Falls.png}}
+|color1=blue
+|image1=Winter Demon Tag Player.webp
+|image2=Winter Demon Chat.png
+}}
+<span id="9"></span>
+{{Cosmetic Tags Box
+|name=Fashionable
+|titlecolor1=fashionable
+|obtain=To obtain this title, the player needs all Crafter's Outfits. {{TagsBox|item=Crafter's Outfit|image=Crafter's Outfit.png}} {{TagsBox|item=Green Crafter's Outfit|image=GreenCrafterIcon.png}} {{TagsBox|item=Purple Crafter’s Outfit|image=Purple Crafter’s Outfit.png}} {{TagsBox|item=Black Crafter's Outfit|image=Black Crafter's Outfit.png}} {{TagsBox|item=Red Crafter's Outfit|image=Red Crafter's Outfit.png}}
+|color1=gold
+|image1=Fashionabletitle.webp
+|image2=Fashionable Tag Chat.png
+}}
+<span id="17"></span>
+{{Cosmetic Tags Box
+|name=Plasma Warrior
+|titlecolor1=plasma-warrior
+|obtain=To obtain this title, the player needs a [[Demon's Fang]]. {{TagsBox|item=Demon's Fang|image=DMFRemodel2yesBGMCOOL.png}}
+|color1=green
+|image1=New plasma title.gif
+|image2=New plasma gif.gif
+|image3=Plasma Warriortitle.gif
+|image4=Plasma Warrior Tag Chat.gif
+}}
+<span id="18"></span>
+{{Cosmetic Tags Box
+|name=Fallen from Grace
+|titlecolor1=fallen-from-grace
+|obtain=To obtain this title, the player needs a [[Enchanted Falls]]. {{TagsBox|item=Enchanted Falls|image=Enchanted Falls.png}}
+|color1=pink
+|image1=NewFFG.gif
+|image2=NEWFallenFromGraceTag.gif
+|image3=FallenFromGraceTag.png
+|image4=FallenFromGraceInChat.png
+}}
+<span id="19"></span>
+{{Cosmetic Tags Box
+|name=Spooky
+|titlecolor1=spooky
+|obtain=To obtain this title, the player needs a [[Hellfire Pumpkin]]. {{TagsBox|item=Hellfire Pumpkin|image=Hellfire Pumpkin.png}}
+|color1=orange
+|image1=SpookyTag.png
+|image2=SpookyTagInChat.png
+}}
+<span id="20"></span>
+{{Cosmetic Tags Box
+|name=Dark Night
+|titlecolor1=dark-night
+|obtain=To obtain this title, the player needs a [[Primordial Oracle]], [[Primordial Nightmare]], [[Maiden's Weep]], and [[Hellfire Pumpkin]]. {{TagsBox|item=Primordial Oracle|image=Primordial Oracle.png}} {{TagsBox|item=Primordial Nightmare|image=Primordial Nightmare.png}} {{TagsBox|item=Maiden's Weep|image=Maiden's Weep.png}} {{TagsBox|item=Hellfire Pumpkin|image=Hellfire Pumpkin.png}}
+|color1=purple
+|image1=DarkNightTag.png
+|image2=DarkNightTagInChat.png
+}}
+<span id="21"></span>
+{{Cosmetic Tags Box
+|name=Oracle
+|titlecolor1=oracle
+|obtain=To obtain this title, the player needs a [[Primordial Oracle]]. {{TagsBox|item=Primordial Oracle|image=Primordial Oracle.png}}
+|color1=red
+|image1=New oracle.png
+|image2=New oracle chat.png
+|image3=OracleTag.png
+|image4=OracleTagInChat.png
+}}
+<span id="22"></span>
+{{Cosmetic Tags Box
+|name=Calamity
+|titlecolor1=calamity
+|obtain=To obtain this title, the player needs a [[Yato's Calamity]]. {{TagsBox|item=Yato's Calamity|image=Yato's Calamity.png}}
+|color1=red
+|image1=CalamityTitle.gif
+|image2=Calamity tag chat.gif
+}}
+</div>
+<span id="23"></span>
+{{Cosmetic Tags Box
+|name=Easter Overlord
+|status=UNOBTAINABLE
+|titlecolor1=easter-overlord
+|obtain=To obtain this title, the player needed obtain all 22 eggs from the [[Easter Egg System|Egg Hunt (2025)]].
+|color1=blue
+|image1=Easter overlord equipped.gif
+|image2=Easter overlord in chat.gif
+}}
+<span id="30"></span>
+{{Cosmetic Tags Box
+|name=Spring Hunter
+|status=UNOBTAINABLE
+|titlecolor1=spring-hunter
+|obtain=To obtain this title, the player needed obtain all 20 eggs from the [[Easter Egg System|Egg Hunt (2026)]].
+|color1=green
+|image1=Spring Hunter Tag.png
+}}
+<span id="7"></span>
+{{Cosmetic Tags Box
+|name=Early Access
+|status=UNOBTAINABLE
+|titlecolor1=early-access
+|obtain=To obtain this title, the player needed to participate in the game's Early Access phase. The Early Access Tag serves as a symbol of recognition for those who experienced the game during its initial development. It highlights the players who joined the beta before the official release. Beyond acknowledging their support, this tag adds a sense of exclusivity for those who missed out.
+|color1=red
+|image1=Early Access Tag Avatar.png
+|image2=Cosmetic Tag Early Access.png
+|image3=Cosmetic Tag Early Access Menu.png
+|image4=Early Access Tag Chat.png
+|image5=Old EA in Chat.webp
+|image6=Old EA Tag .png
+}}
+<span id="11"></span>
+{{Cosmetic Tags Box
+|name=Present Overlord
+|status=UNOBTAINABLE
+|titlecolor1=present-overlord
+|obtain=To obtain this title, the player needed to collect 14 of the 17 event gifts and crafting [[Gift System|The Final Gift]]. Getting it during a special in-game event made it highly valuable, as it showed your participation in an exclusive, limited-time event. It allowed players to showcase their involvement and achievements in the game.
+|color1=blue
+|image1=Present overlord equip.png
+|image2=Cosmetic Tag Present Overlord.png
+|image3=Cosmetic tag menu.png
+}}
+<span id="28"></span>
+{{Cosmetic Tags Box
+|name=Gift Seeker
+|status=UNOBTAINABLE
+|titlecolor1=gift-seeker
+|obtain=To obtain this title, the player needs to collect 14 of the 16 event gifts and crafting [[Gift System 2026|The Parting Gift]].
+|color1=blue
+|image1=Gift Seeker.png
+|image2=GiftSeeker.png
+}}
+<span id="32"></span>
+{{Cosmetic Tags Box
+|name=Solstice
+|titlecolor1=solstice
+|obtain=It is awarded to players who have the [https://www.roblox.com/es/catalog/1178169863/Swordburst-Solstice Solstice sword] in their Roblox inventory, obtained by redeeming the code from the [[Swordburst Online#1|Swordburst Online Game Pack]] (a set of toys that included a code).
+|color1=gold
+|image1=SolsticeTitle.gif
+}}
+
+<div style="background:#1e1e1e;border:2px solid #AB1A4D;border-radius:16px;padding:22px;height:100%;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<span id="0000" style="background: linear-gradient(to right, #AB1A4D, #CF1958); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Leaderboard</big></span><p style="text-align:justify;">Awarded to players who have reached the top in various categories:<p><span id="33"></span>
+{{Cosmetic Tags Box
+|name=Natures Grace
+|titlecolor1=natures-grace
+|obtain=Awarded to the top 20 in the Weekly Waves category.
+|color1=blue
+|image1=Natures Grace Title In-game.gif
+|image2=Natures Grace Title Close Upgif.gif
+}}
+<span id="34"></span>
+{{Cosmetic Tags Box
+|name=Berserker
+|titlecolor1=berserker
+|obtain=Awarded to the top 20 in the Weekly Elite Waves category.
+|color1=purple
+|image1=BerserkerTitle.gif
+|image2="???".png
+}}
+<span id="35"></span>
+{{Cosmetic Tags Box
+|name=Seraphim
+|titlecolor1=seraphim
+|obtain=Awarded to the top 50 in the Mob Kills Season 0 category.
+|color1=gold
+|image1=SeraphimTitle.gif
+|image2=Obtenciondetitulosb2seraphine.png
+}}
+<span id="36"></span>
+{{Cosmetic Tags Box
+|name=Champion
+|titlecolor1=champion
+|obtain=Awarded to the top 50 in the Boss Kills Season 0 category.
+|color1=gray
+|image1=ChampionTitle.gif
+|image2=ChampionChat.gif
+}}
+<span id="37"></span>
+{{Cosmetic Tags Box
+|name=Ascended
+|titlecolor1=ascended
+|obtain=Awarded to the top 50 in the Elite Waves Season 0 category.
+|color1=red
+|image1=AscendedTitle.gif
+|image2="???".png
+}}
+
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #AB1A4D;border-radius:16px;padding:22px;height:100%;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<span id="0000" style="background: linear-gradient(to right, #AB1A4D, #CF1958); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Bundle Title</big></span><p style="text-align:justify;">Obtained from purchasing limited-time bundles:<p><span id="38"></span>
+{{Cosmetic Tags Box
+|name=Twin Star
+|titlecolor1=twin-star
+|obtain=Granted upon purchasing the [[Bundles|Twin Tail Star Bundle]] in the [[Burst Store]]
+|color1=red
+|image1=TwinStarTitle.gif
+|image2="???".png
+}}
+<span id="39"></span>
+{{Cosmetic Tags Box
+|name=Meow
+|titlecolor1=meow
+|obtain=Granted upon purchasing [[Bundles|The Maow Bundle]] in the [[Burst Store]]
+|color1=gray
+|image1=MaowTitle.png
+|image2=MeowChat.gif
+}}
+<span id="40"></span>
+{{Cosmetic Tags Box
+|name=Idol Star
+|status=UNOBTAINABLE
+|titlecolor1=idol-star
+|obtain=Granted upon purchasing the [[Bundles|Idol Star Bundle]] in the [[Burst Store]]
+|color1=blue
+|image1=IdolStarTitle.gif
+|image2="???".png
+}}
+
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #0D67A6;border-radius:16px;padding:22px;height:100%;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<span id="00000" style="background: linear-gradient(to right, #E465FF, #9DB7FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>Staff Cosmetic Tags</big></span><p style="text-align:justify;">This type of cosmetic tag cannot be obtained in-game. These tags are reserved exclusively for those who contribute to the development of the game or also for being a collaborator or contributor. This encourages an environment of respect and collaboration among players, while also making it clear who to contact for help with the game.<br>
+Some developers have two tags equipped: the common one (shown above the inventory) and the custom one (which changes the name and is placed to the left of it).
+The staff cosmetic tags are the following:<p><span id="26"></span>
+{{Cosmetic Tags Box
+|name=Collaborator
+|titlecolor1=collaborator
+|obtain=This cosmetic tag was given during the [https://swordburst2.fandom.com/wiki/Eternal_Domain_Dungeon Fable Legacy x Swordburst 2] Collab, only for the people of Fable Legacy. (Previously, when this cosmic tag was released, it was accidentally given to all players)
+|color1=purple
+|image1=Collaborator Cosmetic Tag in game 2.png
+|image2=Collaborator Cosmetic Tag in game.png
+|image3=CCTM.png
+|image4=CCTR.png
+|image5=CCTC.png
+}}
+<span id="3.25"></span>
+{{Cosmetic Tags Box
+|name=Contributor
+|titlecolor1=contributor
+|obtain=Title given to people who contribute asests, design, VFX, SFX, etc. For the game in longer term.
+|color1=blue
+|image1=ContributorTitle.png
+|image2=Contributor title equipped.png
+|image3=Contributor title in menu.png}}
+<span id="3.50"></span>
+{{Cosmetic Tags Box
+|name=Dev
+|obtain=Only 3 people have this title. '''[https://www.roblox.com/users/309775741/profile Yato]''', '''[https://www.roblox.com/users/478848349/profile Vieny]''', '''[https://www.roblox.com/users/1801714748/profile BGM]'''. Depending on who you meet in game (and if they have the title equipped), each one is unique to their color.
+|color1=gold
+|titlecolor1=dev-gold
+|variant1image=NewDevTagAnimated.gif
+|color2=green
+|titlecolor2=dev-green
+|variant2image=CCT3.png
+|color3=blue
+|titlecolor3=dev-blue
+|variant3image=DevTag.png
+|image1=NewDevTagAnimated.gif
+|image1variant=1
+|image2=Ezgif.com-video-to-gif-converter (44).gif
+|image3=CCT3.png
+|image3variant=2
+|image4=BGMDevtitleinchat.png
+|image5=DevTag.png
+|image5variant=3
+|image6=Default Dev Tag.png
+|image7=Cosmetic Tags Lead C.png
+|image8=Dev and CC Cosmetic Tags.png
+}}
+<span id="3.75"></span>
+{{Cosmetic Tags Box
+|name=Helper
+|titlecolor1=helper
+|obtain=Given to those that dedicate their time and effort into helping the game with assest model and design.
+|color1=gray
+|image1=Helper New Tag.png
+|image2=Helper equipped on avatar0.png
+|image3=Helper in menu.png
+}}
+</div>
+
+<div style="background:#1e1e1e;border:2px solid #731AAB;border-radius:16px;padding:22px;height:100%;width:100%;margin:20px auto;boxshadow:0 0 15px rgba(0,0,0,0.6);color:#ffffff;">
+<span id="0000" style="background: linear-gradient(to right, #9C00BC, #86279A); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><big>External Contributors</big></span><p style="text-align:justify;">Other types of tags that support the game's development include the Content Creator tag, which promotes the game through YouTube videos, and the Tester tag, which is given to those who test future updates before they are released. These tags are relatively attainable for players.<br>
+External Contributors cosmetic tags are as follows:<p><span id="3.60"></span>
+{{Cosmetic Tags Box
+|name=Tester
+|titlecolor1=tester
+|obtain=Tester title is given to those who test future updates before they are released.
+|color1=purple
+|image1=TesterTitle.gif
+|image2=Tester.png
+|image3=Tester equip.png}}
+<span id="3.10"></span>
+{{Cosmetic Tags Box
+|name=Content Creator
+|titlecolor1=content-creator
+|obtain=Given to those that dedicate and make video about the Swordburst 2. To apply to have the title in-game, you need to apply through the official '''discord server''' requirement are at least 400 Subscriber, total of 1500 views, have more than 2 video about Swordburst 2 (video must be at least some effort and should'nt be simple short form video).
+|color1=purple
+|image1=NEWCC2.gif
+|image2=NEWCC.gif
+|image3=CC1Equipped.png
+|image4=CC1.png
+|image5=CCObtained.png
+}}
+</div>
+<span id="0000"></span>
+{{Cosmetic Tags Box
+|name=Custom Cosmetic Tags
+|titlecolor1=custom
+|obtain=Custom tags are a unique type of tag that only devs/contributors have, allowing them to change or modify their name as well as add a new title next to it. It will not appear in the inventory, as it is added directly in the studio.
+|color1=purple
+|image1=CCT5.png
+|image2=CCT3.png
+|image3=CCT1.png
+}}
+[[Category:Information]]__NOTOC__

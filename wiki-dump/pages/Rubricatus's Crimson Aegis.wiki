@@ -1,0 +1,53 @@
+{{ItemID}}
+{{Item infobox
+|name=Rubricatus's Crimson Aegis
+|image=<gallery>
+Rubricatus’s Crimson Aegis.png | Icon
+Rubricatus Front.png | Front
+Rubricatus Rear.png | Rear
+</gallery>
+|type=Armor
+|rarity=Tribute
+|level=500
+|def=Clean: 768,000
+Max: 1,075,200
+|obtain=[[Wave Defense Forge]]
+|abilities=60% Health Regeneration
+40% Stamina Regeneration
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Tribute}} level 500 armor, from the [[Wave Defense Forge]]. At base, it provides the player with 768,000 defenses, and when [[Upgrading|upgraded]] to +20, it provides the player with 1,075,200 defense. In addition, it grants the user a 60% health regeneration buff and 40% stamina regeneration buff.
+
+To craft, it requires 75 Million [[Vel]] as well as the following items:
+
+* 1 [[Refined Remnant]] {{ItemIcon|Refined Remnant}}
+* 6 [[Elite Shard]] {{ItemIcon|Elite Shard}}
+* 25 [[Rare Shard]] {{ItemIcon|Rare Shard}}
+* 3 [[Radiated Ore]] {{ItemIcon|Radiated Ore}}
+* 3 [[Nuclear Ore]] {{ItemIcon|Nuclear Ore}}
+* 3 [[Infernal Ore]] {{ItemIcon|Infernal Ore}}
+* 3 [[Experimental Ore]] {{ItemIcon|Experimental Ore}}
+* 4 [[Ancient Data Chip]] {{ItemIcon|Ancient Data Chip}}
+* 30 [[Normal Shard]] {{ItemIcon|Normal Shard}}
+<br style="clear:both;" />
+
+== Trivia ==
+
+* This armor was added to the game on '''October 13th, 2026'''.
+
+[[Category:Tribute]]
+[[Category:Level 500]]
+[[Category:Drop Item]]
+[[Category:Armor]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Wave Defense Forge]]
+[[Category:Item]]
+[[Category:F6]]
+[[Category:Helmfirth]]

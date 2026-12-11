@@ -1,0 +1,26 @@
+{{ItemID}}
+{{Item_infobox|name=Nyarus Pendelum|type=Greatsword|rarity=Legendary|level=175|dmg=Clean: 2,879
+Maxed: 5,758|crit=18%|obtain=[[Duality Reaper]]|image=<gallery>
+Nyarus Pendelum.png | Icon
+Nyarus Pendulum ingame.png | In-game
+</gallery>|abilities=*+3% Health Regeneration
+*+5% Stamina Regeneration}}
+==Overview==
+Nyarus Pendelum is a <span style="color:#970DAA">Legendary</span> level 175 greatsword dropped by the [[Duality Reaper]] in [[Hypersiddia]]. It has an 18% critical chance and deals 2,879 damage. When upgraded to +20, it does 5,758 damage. In addition, it grants the user a +3% health regeneration buff and a +5% stamina regeneration buff.
+
+The drop rate for this item is 0.125%.
+==Trivia==
+* Despite being 25 levels lower, this weapon did more damage than the Level 200 <span style="color:#970DAA">Legendary</span> weapons, rendering them obsolete. This was likely an oversight, though it is unclear if it will be fixed.
+**This weapon was also stronger than the [[Tributes|<span style="color:#AB8C42">Tribute</span>]] of its level, [[Azure Starlight]] and [[Blitzvollmond]].
+**This has since been corrected to it's current damage.
+* The name "Nyaru" could be a sort of tribute to a game admin, Direnias, who is also known in game as Nyaru.
+[[Category:Hypersiddia]]
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:Greatsword]]
+[[Category:Level 175]]
+[[Category:Regeneration]]
+[[Category:Weapons]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:2HSword]]

@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Midnight Fury.png | Icon
+Midnight Fury2.png | In-game
+</gallery>
+|type = Limited Longsword
+|obtain = [[Vyroth, The Frostflame]]
+|level = 290
+|rarity = Legendary
+|crit = 12%
+|dmg = 23,250
+|description =
+|cost=None
+|abilities=*+20% Health Regeneration
+*+20% Stamina Regeneration
+}}
+==Overview==
+'''Midnight Fury''' is a <span style="color:#970DAA">Legendary</span> level 290 Longsword dropped by [[Vyroth, The Frostflame]] in [[Frosty Fields]] during the 2024 Winter Event. It has an 12% critical chance and deals 23,250 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +20% stamina and health regeneration buff.
+
+The drop rate for this item was 0.25%.
+==Trivia==
+
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 290]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Mini-Boss Drop]]
+[[Category:Event Mini-Boss Drop]]

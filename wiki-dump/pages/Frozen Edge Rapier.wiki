@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|type=Limited Rapier
+|rarity=Uncommon
+|level=27
+|dmg=Clean: 238
+Max: 333
+|abilities=
+*+2% Stamina Regeneration 
+|crit=11%
+|obtain=<s>[[Withered Wintula]]</s>
+|image=<gallery>
+FrozenRapier.png | Icon
+FrozenEdgeRapierIngame.PNG | In-Game
+</gallery>|description=A simple blade from a simpler time.|cost=None}}
+
+== Overview ==
+'''{{PAGENAME}}''' is an <span style="color:#2BAA44">Uncommon</span> level 27 rapier, dropped from [[Withered Wintula]] in the [[Avalanche Expanse]] during the 2022 Winter Event. It has an 11% critical chance and deals 238 damage. When [[Upgrading|upgraded]] to +10, it does 333 damage; Additionally, when equipped, it provides 2% Stamina Regeneration.
+
+The drop rate for this item is 2%.
+
+[[Category:Level 27]]
+[[Category:Rapier]]
+[[Category:Uncommon]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:F3]]
+[[Category:Avalanche Expanse]]
+[[Category:Items]]
+[[Category:Winter Event 2022]]
+[[Category:Weapons]]

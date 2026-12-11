@@ -1,0 +1,46 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Kurenai.png | Icon
+Kurenai1.png | In-game
+KurenaiArt.png | Concept art
+Murasama.png | Icon (Murasama)
+Mura.png | In-game (Murasama)
+</gallery>
+| type = Katana
+| level = 200
+| rarity = Legendary
+| crit = 15%
+| dmg = Clean: 3,662
+Max: 7,324
+| obtain = [[Saurus, the All-Seeing]]
+| abilities = +11% Health Regeneration.
+| description =A katana powered by its wielders' own blood, converting it into a red glowing blade with sharpness unrivaled. It increases its users' regenerative capabilities.
+|cost=None}}
+
+== Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 200 katana, dropped by [[Saurus, the All-Seeing]] in [[Hypersiddia]]. It has a 15% critical chance and does 3,662 damage. When [[Upgrading|upgraded]] to +20, it does 7,324 damage. In addition, it grants the user a +11% health regeneration buff.
+
+This is used in crafting [https://swordburst2.fandom.com/wiki/Ame_no_Habakiri Ame no Habakiri]. [[File:Ame no Habakiri.png|25x25px]]
+
+The drop rate for this item is 0.25%.
+
+==Trivia==
+* '''Kurenai''' was modelled by [https://www.roblox.com/users/408231278/profile Yamikoza].
+* On May 21st, 2023, '''Kurenai''' was added, completely replacing the sword "'''Murasama'''" to avoid copyright issues with '''Konami'''. This is because it was named and modelled after the sword of the same name from ''Metal Gear Rising: Revengeance''.
+** '''Murasama''' was modelled by [https://www.roblox.com/users/113343104/profile oNoodlez].
+*'''Kurenai (紅/クレナイ)''' in Japanese means "Red", same implies to both Traditional and Modern Chinese (紅/红, hóng), which perfectly describes the sword's look in a single word.
+[[Category:Boss Drop]]
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:Hypersiddia]]
+[[Category:Katana]]
+[[Category:F11]]
+[[Category:Regeneration]]
+[[Category:Weapons]]
+[[Category:Health]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Level 200]]
+[[Category:Items]]

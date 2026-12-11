@@ -1,0 +1,102 @@
+{{Location_infobox|theme = F11|name = Miniboss Arena|image = Miniboss Arena.png|floor = [[Hypersiddia|F11]]|level = 120 - 185|type = Miniboss Arena
+|inhabitants = 
+* [[Shadow Figure]]
+* [[Rogue Android]]
+* [[Command Falcon]]
+* [[Soul Eater]]
+* [[File:MinibossIcon.png|20px]] [[Ra, the Enlightener]]
+* [[File:MinibossIcon.png|20px]] [[Ka, the Mischief]]
+* [[File:MinibossIcon.png|20px]] [[Da, the Demeanor]]
+}}
+==Overview==
+The '''Miniboss Arena''' is an area in [[Hypersiddia]].<br>
+To reach this area, read the '<nowiki/>'''Hypersiddia'''' section of the '[[Locations]]' page.<br>
+The '''Miniboss Arena''' contains three minibosses - [[Ra, the Enlightener|Ra]], [[Da, the Demeanor|Da]], and [[Ka, the Mischief|Ka]].
+<br style="clear:both;" />
+
+==Strategy==
+To successfully lure only one miniboss to fight, the three minibosses have their own 'area of boundaries' in which they can only function in that area. Otherwise, they will go back to their area and regenerate health.<br>
+This can be used for attacking one miniboss without interacting with the other two. If you look at the front of the arena by the bridge, you can pinpoint their boundaries by these points below:
+*'''Ra'''<nowiki/>'s boundary is to the upmost side of the arena, therefore you can attack it up to the farthest side of the area.
+*'''Da'''<nowiki/>'s boundary is to the leftmost side of the arena, therefore you can attack it up to the leftmost edge.
+*'''Ka'''<nowiki/>'s boundary is to the rightmost side of the arena, therefore you can attack it up to the rightmost edge, where the dungeon's entrance is.
+These directions are based on the direction faced when initially entering the arena from the entrance. <br>
+Another option is to bring a [[Command Falcon]] with you and use it to jump on one of the minibosses' heads. By staying on top of the head you will not take any damage from them, though [[Rogue Android|Rogue Androids]] may still attack you.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #0482a9" | Enemy
+! style="text-align:center; background-color: #0482a9" | Respawn Time
+! style="text-align:center; background-color: #0482a9" | Health
+! style="text-align:center; background-color: #0482a9" | Exp
+! style="text-align:center; background-color: #0482a9" | Damage
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Vel
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Drops
+|-
+|[[Soul Eater]]
+|30s
+|90,500
+|475
+|1,375
+|75 - 255
+| {{ItemIcon|Cybertana}} {{ItemIcon|Energy Blade (Blue)}} {{ItemIcon|Cybermilitary}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Command Falcon]]
+|30s
+|101,250
+|500
+|1,500
+|75 - 250
+| {{ItemIcon|God Module}} {{ItemIcon|Portalripper}} {{ItemIcon|Y Striker}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Shadow Figure]]
+|30s
+|235,750
+|850
+|1,875
+|100 - 600
+| {{ItemIcon|Achromatic Soul}} {{ItemIcon|Shadow Cleaver}}  {{ItemIcon|Scarlet Lance}}  {{ItemIcon|ShadowNinja Robe}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Rogue Android]]
+|30s
+|329,500
+|1,125
+|2,625
+|150 - 750
+| {{ItemIcon|King's Legacy}} {{ItemIcon|Ionized Phaser}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Ra, the Enlightener]]</b>
+|45s
+|1,375,000
+|3,000
+|2,475
+|375 - 1,875
+|{{ItemIcon|Endless Light}}{{ItemIcon|Azure Strike}}{{ItemIcon|Quantum Circuit}}{{ItemIcon|Rare Upgrade Crystal}}{{ItemIcon|Legendary Upgrade Crystal}}{{ItemIcon|Ancient Data Chip}} {{ItemIcon|Summon Pistol}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Ka, the Mischief]]</b>
+|45s
+|1,750,000
+|3,500
+|3,000
+|375 - 1,875
+|{{ItemIcon|Oathkeeper}}{{ItemIcon|Data Shard}}{{ItemIcon|Cultist Robes of Light}}{{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Ancient Data Chip}} {{ItemIcon|Summon Rifle}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Da, the Demeanor]]</b>
+|45s
+|2,125,000
+|4,000
+|2,625
+|375 - 1,850
+|{{ItemIcon|Worldslayer}}{{ItemIcon|Cultist Robes of Evil}} {{ItemIcon|Ruby Bulwark}}{{ItemIcon|Rare Upgrade Crystal}}{{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Ancient Data Chip}} {{ItemIcon|Summon Minigun}}
+|}
+
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Locations]]
+[[Category:Level 120]]
+[[Category:Level 135]]
+[[Category:Level 145]]
+[[Category:Level 150]]
+[[Category:Level 155]]
+[[Category:Level 170]]
+[[Category:Level 185]]

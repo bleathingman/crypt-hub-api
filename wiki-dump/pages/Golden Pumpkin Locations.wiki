@@ -1,0 +1,48 @@
+{{Unavailable|type=Location}}
+==Overview==
+Finding a '''Golden Pumpkin''' is part of a daily [[Quests|quest]] in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow (2024)]], where you need to find a golden pumpkin somewhere around the [[Locations|map]].
+
+<center>'''Golden Pumpkin'''</center>
+[[File:Golden Pumpkin.png|center|thumb|350x350px]]
+
+Here is a list of some possible locations of said pumpkin:
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%" ;text-align:center;
+! style="text-align:center; background-color: #DE911B; color: #000000;" |Location
+! style="text-align:center; background-color: #DE911B; color: #000000;" |Photo
+|-
+|<center>'''Next to Hollow Shopkeeper at Spawn'''</center>
+|[[File:Gpumpkin.png|center|thumb|340x340px]]
+
+|-
+|<center>'''Behind the hole leading to Facility 01-A'''</center>
+|[[File:Facility 01A pumpkin location.png|center|thumb|300px]]
+
+|-
+|<center>'''On the stairs on the way to Dracula'''</center>
+|[[File:Golden Pumpkin 3.png|center|thumb|300px]]
+
+|-
+|<center>'''On the big hill on your way to Dracula'''</center>
+|[[File:Roblox VR Screenshot 2024.11.21 - 10.45.15.59.png|center|thumb|340x340px]]
+|-
+|<center>'''Entrance to''' '''[https://swordburst2.fandom.com/wiki/Saint_Inn#2024 Saint Inn]'''</center>
+|[[File:Golden Pumpkin4.png|center|thumb|340x340px]]
+|-
+|<center>'''In the cave closest to spawn'''</center>
+|[[File:Golden Pumpkin3.png|center|thumb|340x340px]]
+|-
+|<center>'''In front of the Giant Haunted Tree'''</center>
+|[[File:Roblox VR Screenshot 2024.11.21 - 11.18.02.43.png|center|thumb|340x340px]]
+|-
+|<center>'''To the right, before the stairs leading to Dracula's territory'''</center>
+|[[File:Golden Pumpkin 8.png|center|thumb|340x340px]]
+|-
+|<center>'''Near Blue Spawn Point (near Wendigo)'''</center>
+|[[File:Wendigo pumpkin zoomed 1.png|center|thumb|300px]]
+|-
+|<center>'''Red Spawn Point at entrance of''' [[Mistshroud Glade|'''Mistshroud Glade''']]</center>
+|[[File:Golden Pumpkin2.png|center|thumb|340x340px]]
+|}
+[[Category:Event]]
+[[Category:Information]]

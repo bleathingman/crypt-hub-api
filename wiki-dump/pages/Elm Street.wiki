@@ -1,0 +1,41 @@
+{{Location_infobox|name = Elm Street|image = Elm Street.png|floor = [[Transylvania|F10]]|type = Inhabited|level = 88 - 96|inhabitants = * [[Grunt]]
+*[[Shady Villager]]|theme = F10}}
+==Overview==
+'''Elm Street '''is an area in [[Transylvania]], inhabited by [[Grunt|Grunts]] and [[Shady Villager|Shady Villagers]].
+
+==Trivia==
+*This location is based on Elm Street from the slasher film ''Nightmare on Elm Street''. Even the Mansion has a similar design to the mansion in this movie.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #868f9c" | Enemy
+! style="text-align:center; background-color: #868f9c" | Respawn Time
+! style="text-align:center; background-color: #868f9c" | Health
+! style="text-align:center; background-color: #868f9c" | Exp
+! style="text-align:center; background-color: #868f9c" | Damage
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Vel
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Drops
+|-
+|[[Shady Villager]]
+|30s
+|50,000
+|338
+|1,500
+|10 - 35
+|{{ItemIcon|Bone Reaper}} {{ItemIcon|Dark Star}} {{ItemIcon|Angel's Tears}} {{ItemIcon|Killer's Cloak}} {{ItemIcon|Top Hat}}
+|-
+|[[Grunt]]
+|30s
+|70,000
+|233
+|825
+|0 - 35
+|{{ItemIcon|Solaris}} {{ItemIcon|Insomnia}}
+|}
+
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Locations]]
+[[Category:Level 88]]
+[[Category:Level 92]]
+[[Category:Level 96]]

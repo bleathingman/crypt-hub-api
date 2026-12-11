@@ -1,0 +1,40 @@
+{{Location infobox
+|image = 
+<gallery>
+D07104e3290a4aeb21f1c1c075eab798.png | Original
+Snowman's Peak Lo.png | Loneageedon
+</gallery>
+|floor = [[Avalanche Expanse|F3]]
+|level = 28 - 29
+|type = Inhabited
+|theme = F3
+|inhabitants =
+[[Angry Snowman]]
+}}
+== Overview ==
+'''Snowman's Peak''' is an area in [[Avalanche Expanse]]. It is accessed by moving through the [[Barren Cave]]. This area is inhabited by many [[Angry Snowman|Angry Snowmen]] that block the way to the bridge leading to the [[Frozen Tundra]].
+
+==Mobs==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #566195" | Enemy
+! style="text-align:center; background-color: #566195" | Respawn Time
+! style="text-align:center; background-color: #566195" | Health
+! style="text-align:center; background-color: #566195" | Exp
+! style="text-align:center; background-color: #566195" | Damage
+! class="unsortable" style="text-align:center; background-color: #566195" | Vel
+! class="unsortable" style="text-align:center; background-color: #566195" | Drops
+|-
+|[[Angry Snowman]]
+|30s
+|1,950
+|100
+|185
+|15 - 30
+| {{ItemIcon|Silverlight}} {{ItemIcon|HypoThermic Blade}} {{ItemIcon|White Priest Robe}} {{ItemIcon|Festive Top Hat}}
+|}
+
+[[Category:F3]]
+[[Category:Avalanche Expanse]]
+[[Category:Locations]]
+[[Category:Level 28]]
+[[Category:Level 29]]

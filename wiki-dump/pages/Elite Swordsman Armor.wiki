@@ -1,0 +1,25 @@
+{{ItemID}}
+{{Item infobox
+|type = Armor
+|obtain = [[Helmfirth Armor Shop]]
+|level = 52
+|rarity = Common
+|def = Clean: 3,300
+Max: 4,620
+|cost=[[File:ShopVelIcon.png|20px]] 33,750
+|image = <gallery>
+Elite Swordsman Armor.png | Icon
+Elite_swordsmanig.PNG | In-game (Front)
+Elite swordsmanigback.PNG | In-game (Back)
+</gallery>
+|description=Unusually sturdy iron armor covered by cloth, intended to be worn by those who have mastered the art of the sword.}}
+
+== Overview ==
+'''Elite Swordsman Armor''' is a <span style="color:#AEAEAE">Common</span> level 52 armor, purchasable for 33,750 [[Vel]] from the [[Helmfirth Armor Shop|Armor Shop]] in [[Helmfirth]]. At base, it has a defense of 3,300. When [[Upgrading|upgraded]] to +10, it provides the player 4,620 defense.
+[[Category:Armor]]
+[[Category:Level 53]]
+[[Category:Common]]
+[[Category:Shop Item]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Items]]

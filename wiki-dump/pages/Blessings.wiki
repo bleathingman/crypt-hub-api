@@ -1,0 +1,669 @@
+== Overview ==
+'''Blessings''' are random rolls applied to '''weapons only''' at the [[Upgrade Sanctuary]] altar, using [[Catalyst Runes]]. Each roll can be a '''Blessing''' or a '''Curse'''. Open '''Rates''' in the blessings menu to see the full list (same layout as below).
+
+When a blessing is applied, each stat rolls between its minimum and maximum. '''Blessing potential''' on the weapon shifts rolls toward the top or bottom of that range.
+
+<div style="border:1px solid #7ec8ff;border-radius:10px;padding:12px 16px;margin:12px 0;background:rgba(40,53,137,0.25);">
+'''Quick facts'''
+* '''26''' outcomes (13 blessings, 13 curses)
+* Weapons only — not armor or accessories.
+</div>
+
+== How to get blessings ==
+# Obtain [[Catalyst Runes]].
+# Equip a '''{{Legendary}}''' or higher weapon in your main hand.
+# Use the [[Upgrade Sanctuary]] shrine → '''Hold up your weapon to the shrine...'''
+# Spend '''1 Catalyst Rune''' per roll.
+
+
+{| class="article-table sortable" style="max-width:520px;"
+! ID !! Name
+|-
+| 1
+| '''Blessing of the Sentinel'''
+|-
+| 2
+| '''Blessing of the Executioner'''
+|-
+| 3
+| '''Blessing of Bloodlust'''
+|-
+| 4
+| '''Blessing of Haste'''
+|-
+| 5
+| '''Blessing of Flourishing'''
+|-
+| 6
+| '''Curse of Glass'''
+|-
+| 7
+| '''Curse of Spellbound'''
+|-
+| 8
+| '''Curse of Greed'''
+|-
+| 9
+| '''Curse of Stamina'''
+|-
+| 10
+| '''Curse of Desperation'''
+|-
+| 11
+| '''Blessing of the Slayer'''
+|-
+| 12
+| '''Curse of Arcane Sacrifice'''
+|-
+| 13
+| '''Blessing of the Assassin'''
+|-
+| 14
+| '''Blessing of the Scholar'''
+|-
+| 15
+| '''Blessing of the Reaper'''
+|-
+| 16
+| '''Blessing of Fortune'''
+|-
+| 17
+| '''Blessing of Untold Riches'''
+|-
+| 18
+| '''Curse of Sloth'''
+|-
+| 19
+| '''Curse of Forbidden Magic'''
+|-
+| 20
+| '''Blessing of Stamina'''
+|-
+| 21
+| '''Blessing of Overwhelming Precision'''
+|-
+| 22
+| '''Curse of Weight'''
+|-
+| 23
+| '''Curse of Crit'''
+|-
+| 24
+| '''Curse of Bloodfrenzy'''
+|-
+| 25
+| '''Curse of the Unstable'''
+|-
+| 26
+| '''Curse of the Colossus'''
+|}
+
+== Blessing pool ==
+<tabber>
+Index=
+<div style="max-width:720px;margin:0 auto;">
+<div id="Blessing_of_Bloodlust" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ff3131 0%, #ff8479 100%);box-shadow:0 0 16px #ff3131, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ff3131,#ff8479);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of Bloodlust</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Health Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(+10% to +20%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Lifesteal</span> <span style="color:#9aa0a6;font-size:0.92em;">(+1% to +2%)</span></div></div>
+
+</div>
+</div>
+<div id="Blessing_of_Flourishing" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ffcdec 0%, #e5cfff 100%);box-shadow:0 0 16px #ffcdec, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ffcdec,#e5cfff);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of Flourishing</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Health Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(+15% to +25%)</span></div></div>
+
+</div>
+</div>
+<div id="Blessing_of_Fortune" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ffb12b 0%, #ffaa7f 100%);box-shadow:0 0 16px #ffb12b, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ffb12b,#ffaa7f);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of Fortune</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Mob VEL</span> <span style="color:#9aa0a6;font-size:0.92em;">(+10% to +15%)</span></div></div>
+<div style="margin-top:8px;font-size:0.88em;color:#8a8a8a;line-height:1.4;">Only applies to mobs</div>
+</div>
+</div>
+<div id="Blessing_of_Haste" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #aaffff 0%, #fff0b5 100%);box-shadow:0 0 16px #aaffff, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#aaffff,#fff0b5);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of Haste</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Skill Reduction</span> <span style="color:#9aa0a6;font-size:0.92em;">(+5% to +10%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Speed</span> <span style="color:#9aa0a6;font-size:0.92em;">(+5% to +10%)</span></div></div>
+<div style="margin-top:8px;font-size:0.88em;color:#8a8a8a;line-height:1.4;">Affects how fast a skill can be used</div>
+</div>
+</div>
+<div id="Blessing_of_Overwhelming_Precision" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ff5500 0%, #5555ff 100%);box-shadow:0 0 16px #ff5500, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ff5500,#5555ff);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of Overwhelming Precision</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Crit</span> <span style="color:#9aa0a6;font-size:0.92em;">(+5% to +10%)</span></div></div>
+
+</div>
+</div>
+<div id="Blessing_of_Stamina" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #00aaff 0%, #8383ff 100%);box-shadow:0 0 16px #00aaff, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#00aaff,#8383ff);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of Stamina</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Stamina Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(+6% to +15%)</span></div></div>
+
+</div>
+</div>
+<div id="Blessing_of_Untold_Riches" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ffb12b 0%, #fff947 100%);box-shadow:0 0 16px #ffb12b, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ffb12b,#fff947);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of Untold Riches</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Boss VEL</span> <span style="color:#9aa0a6;font-size:0.92em;">(+4% to +8%)</span></div></div>
+<div style="margin-top:8px;font-size:0.88em;color:#8a8a8a;line-height:1.4;">Only applies to bosses</div>
+</div>
+</div>
+<div id="Blessing_of_the_Assassin" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ffffff 0%, #ff0000 100%);box-shadow:0 0 16px #ffffff, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ffffff,#ff0000);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of the Assassin</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Speed</span> <span style="color:#9aa0a6;font-size:0.92em;">(+10% to +20%)</span></div></div>
+
+</div>
+</div>
+<div id="Blessing_of_the_Executioner" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ff0000 0%, #550000 100%);box-shadow:0 0 16px #ff0000, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ff0000,#550000);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of the Executioner</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Crit Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+7.5% to +15%)</span></div></div>
+
+</div>
+</div>
+<div id="Blessing_of_the_Reaper" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #000000 0%, #ff0000 100%);box-shadow:0 0 16px #000000, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#000000,#ff0000);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of the Reaper</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Mob Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+6% to +12%)</span></div></div>
+<div style="margin-top:8px;font-size:0.88em;color:#8a8a8a;line-height:1.4;">Only applies to mobs</div>
+</div>
+</div>
+<div id="Blessing_of_the_Scholar" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ffff00 0%, #55ff7f 100%);box-shadow:0 0 16px #ffff00, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ffff00,#55ff7f);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of the Scholar</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Skill Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+2% to +5%)</span></div></div>
+
+</div>
+</div>
+<div id="Blessing_of_the_Sentinel" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ff4c34 0%, #fff09b 100%);box-shadow:0 0 16px #ff4c34, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ff4c34,#fff09b);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of the Sentinel</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Max Health</span> <span style="color:#9aa0a6;font-size:0.92em;">(+2.5% to +5%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Speed</span> <span style="color:#9aa0a6;font-size:0.92em;">(+3% to +6%)</span></div></div>
+
+</div>
+</div>
+<div id="Blessing_of_the_Slayer" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ffb53e 0%, #ffdac1 100%);box-shadow:0 0 16px #ffb53e, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ffb53e,#ffdac1);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of the Slayer</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Boss Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+3% to +6%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Crit</span> <span style="color:#9aa0a6;font-size:0.92em;">(+2% to +4%)</span></div></div>
+<div style="margin-top:8px;font-size:0.88em;color:#8a8a8a;line-height:1.4;">Only applies to bosses</div>
+</div>
+</div>
+<div id="Curse_of_Arcane_Sacrifice" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #0055ff 0%, #aa00ff 100%);box-shadow:0 0 16px #0055ff, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#0055ff,#aa00ff);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of Arcane Sacrifice</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(−30% to −20%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Skill Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+12% to +18%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Skill Reduction</span> <span style="color:#9aa0a6;font-size:0.92em;">(+10% to +20%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Stamina Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(+15% to +25%)</span></div></div>
+<div style="margin-top:8px;font-size:0.88em;color:#8a8a8a;line-height:1.4;">Affects how fast a skill can be used</div>
+</div>
+</div>
+<div id="Curse_of_Bloodfrenzy" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #aa007f 0%, #55557f 100%);box-shadow:0 0 16px #aa007f, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#aa007f,#55557f);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of Bloodfrenzy</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Crit</span> <span style="color:#9aa0a6;font-size:0.92em;">(+5% to +10%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+15% to +25%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Max Health</span> <span style="color:#9aa0a6;font-size:0.92em;">(−6% to −3%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Skill Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(−50% to −40%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Skill Reduction</span> <span style="color:#9aa0a6;font-size:0.92em;">(−20% to −10%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Speed</span> <span style="color:#9aa0a6;font-size:0.92em;">(+10% to +25%)</span></div></div>
+<div style="margin-top:8px;font-size:0.88em;color:#8a8a8a;line-height:1.4;">Affects how fast a skill can be used</div>
+</div>
+</div>
+<div id="Curse_of_Crit" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #bc231e 0%, #aa5e57 100%);box-shadow:0 0 16px #bc231e, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#bc231e,#aa5e57);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of Crit</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Crit</span> <span style="color:#9aa0a6;font-size:0.92em;">(−15% to −10%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+10% to +15%)</span></div></div>
+
+</div>
+</div>
+<div id="Curse_of_Desperation" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #aa007f 0%, #aaaaff 100%);box-shadow:0 0 16px #aa007f, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#aa007f,#aaaaff);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of Desperation</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Fragile Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+12% to +18%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Health Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(−20% to −10%)</span></div></div>
+<div style="margin-top:8px;font-size:0.88em;color:#8a8a8a;line-height:1.4;">Only applies under half health</div>
+</div>
+</div>
+<div id="Curse_of_Forbidden_Magic" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #aa00ff 0%, #55007f 100%);box-shadow:0 0 16px #aa00ff, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#aa00ff,#55007f);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of Forbidden Magic</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Health Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(−40% to −20%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Skill Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+2% to +5%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Skill Reduction</span> <span style="color:#9aa0a6;font-size:0.92em;">(+8% to +15%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Stamina Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(−40% to −20%)</span></div></div>
+<div style="margin-top:8px;font-size:0.88em;color:#8a8a8a;line-height:1.4;">Affects how fast a skill can be used</div>
+</div>
+</div>
+<div id="Curse_of_Glass" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ffffff 0%, #aaaaff 100%);box-shadow:0 0 16px #ffffff, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ffffff,#aaaaff);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of Glass</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+5% to +10%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Max Health</span> <span style="color:#9aa0a6;font-size:0.92em;">(−20% to −10%)</span></div></div>
+
+</div>
+</div>
+<div id="Curse_of_Greed" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ffe065 0%, #ffe5bc 100%);box-shadow:0 0 16px #ffe065, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ffe065,#ffe5bc);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of Greed</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Health Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(−5% to −2.5%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Lifesteal</span> <span style="color:#9aa0a6;font-size:0.92em;">(+2% to +5%)</span></div></div>
+
+</div>
+</div>
+<div id="Curse_of_Sloth" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #7e7e7e 0%, #00aaff 100%);box-shadow:0 0 16px #7e7e7e, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#7e7e7e,#00aaff);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of Sloth</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Crit</span> <span style="color:#9aa0a6;font-size:0.92em;">(+2% to +5%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+4% to +6%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Speed</span> <span style="color:#9aa0a6;font-size:0.92em;">(−30% to −20%)</span></div></div>
+
+</div>
+</div>
+<div id="Curse_of_Spellbound" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #aa00ff 0%, #9cccff 100%);box-shadow:0 0 16px #aa00ff, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#aa00ff,#9cccff);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of Spellbound</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Max Health</span> <span style="color:#9aa0a6;font-size:0.92em;">(−10% to −5%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Skill Reduction</span> <span style="color:#9aa0a6;font-size:0.92em;">(+4% to +10%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Stamina Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(+2% to +10%)</span></div></div>
+<div style="margin-top:8px;font-size:0.88em;color:#8a8a8a;line-height:1.4;">Affects how fast a skill can be used</div>
+</div>
+</div>
+<div id="Curse_of_Stamina" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #aaffff 0%, #55ff7f 100%);box-shadow:0 0 16px #aaffff, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#aaffff,#55ff7f);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of Stamina</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Health Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(−60% to −20%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Stamina Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(+15% to +40%)</span></div></div>
+
+</div>
+</div>
+<div id="Curse_of_Weight" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #00557f 0%, #55aa7f 100%);box-shadow:0 0 16px #00557f, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#00557f,#55aa7f);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of Weight</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+1% to +3%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Skill Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+8% to +12%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Speed</span> <span style="color:#9aa0a6;font-size:0.92em;">(−25% to −10%)</span></div></div>
+
+</div>
+</div>
+<div id="Curse_of_the_Colossus" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ffaa00 0%, #5555ff 100%);box-shadow:0 0 16px #ffaa00, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ffaa00,#5555ff);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of the Colossus</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Health Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(+10% to +25%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Max Health</span> <span style="color:#9aa0a6;font-size:0.92em;">(+10% to +20%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Speed</span> <span style="color:#9aa0a6;font-size:0.92em;">(−40% to −30%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Stamina Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(−40% to −20%)</span></div></div>
+
+</div>
+</div>
+<div id="Curse_of_the_Unstable" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #00aa7f 0%, #ff557f 100%);box-shadow:0 0 16px #00aa7f, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#00aa7f,#ff557f);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of the Unstable</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Deadly Infliction</span> <span style="color:#9aa0a6;font-size:0.92em;">(+6% to +10%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Health Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(−50% to −30%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Max Health</span> <span style="color:#9aa0a6;font-size:0.92em;">(−10% to −5%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Skill Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+12% to +25%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Skill Reduction</span> <span style="color:#9aa0a6;font-size:0.92em;">(+8% to +15%)</span></div></div>
+<div style="margin-top:8px;font-size:0.88em;color:#8a8a8a;line-height:1.4;">Affects how fast a skill can be used<br>On skill activation, take percentage damage</div>
+</div>
+</div>
+</div>
+
+|-| Blessings=
+<div style="max-width:720px;margin:0 auto;">
+<div id="Blessing_of_Bloodlust" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ff3131 0%, #ff8479 100%);box-shadow:0 0 16px #ff3131, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ff3131,#ff8479);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of Bloodlust</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Health Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(+10% to +20%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Lifesteal</span> <span style="color:#9aa0a6;font-size:0.92em;">(+1% to +2%)</span></div></div>
+
+</div>
+</div>
+<div id="Blessing_of_Flourishing" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ffcdec 0%, #e5cfff 100%);box-shadow:0 0 16px #ffcdec, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ffcdec,#e5cfff);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of Flourishing</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Health Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(+15% to +25%)</span></div></div>
+
+</div>
+</div>
+<div id="Blessing_of_Fortune" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ffb12b 0%, #ffaa7f 100%);box-shadow:0 0 16px #ffb12b, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ffb12b,#ffaa7f);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of Fortune</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Mob VEL</span> <span style="color:#9aa0a6;font-size:0.92em;">(+10% to +15%)</span></div></div>
+<div style="margin-top:8px;font-size:0.88em;color:#8a8a8a;line-height:1.4;">Only applies to mobs</div>
+</div>
+</div>
+<div id="Blessing_of_Haste" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #aaffff 0%, #fff0b5 100%);box-shadow:0 0 16px #aaffff, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#aaffff,#fff0b5);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of Haste</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Skill Reduction</span> <span style="color:#9aa0a6;font-size:0.92em;">(+5% to +10%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Speed</span> <span style="color:#9aa0a6;font-size:0.92em;">(+5% to +10%)</span></div></div>
+<div style="margin-top:8px;font-size:0.88em;color:#8a8a8a;line-height:1.4;">Affects how fast a skill can be used</div>
+</div>
+</div>
+<div id="Blessing_of_Overwhelming_Precision" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ff5500 0%, #5555ff 100%);box-shadow:0 0 16px #ff5500, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ff5500,#5555ff);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of Overwhelming Precision</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Crit</span> <span style="color:#9aa0a6;font-size:0.92em;">(+5% to +10%)</span></div></div>
+
+</div>
+</div>
+<div id="Blessing_of_Stamina" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #00aaff 0%, #8383ff 100%);box-shadow:0 0 16px #00aaff, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#00aaff,#8383ff);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of Stamina</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Stamina Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(+6% to +15%)</span></div></div>
+
+</div>
+</div>
+<div id="Blessing_of_Untold_Riches" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ffb12b 0%, #fff947 100%);box-shadow:0 0 16px #ffb12b, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ffb12b,#fff947);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of Untold Riches</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Boss VEL</span> <span style="color:#9aa0a6;font-size:0.92em;">(+4% to +8%)</span></div></div>
+<div style="margin-top:8px;font-size:0.88em;color:#8a8a8a;line-height:1.4;">Only applies to bosses</div>
+</div>
+</div>
+<div id="Blessing_of_the_Assassin" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ffffff 0%, #ff0000 100%);box-shadow:0 0 16px #ffffff, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ffffff,#ff0000);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of the Assassin</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Speed</span> <span style="color:#9aa0a6;font-size:0.92em;">(+10% to +20%)</span></div></div>
+
+</div>
+</div>
+<div id="Blessing_of_the_Executioner" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ff0000 0%, #550000 100%);box-shadow:0 0 16px #ff0000, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ff0000,#550000);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of the Executioner</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Crit Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+7.5% to +15%)</span></div></div>
+
+</div>
+</div>
+<div id="Blessing_of_the_Reaper" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #000000 0%, #ff0000 100%);box-shadow:0 0 16px #000000, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#000000,#ff0000);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of the Reaper</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Mob Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+6% to +12%)</span></div></div>
+<div style="margin-top:8px;font-size:0.88em;color:#8a8a8a;line-height:1.4;">Only applies to mobs</div>
+</div>
+</div>
+<div id="Blessing_of_the_Scholar" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ffff00 0%, #55ff7f 100%);box-shadow:0 0 16px #ffff00, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ffff00,#55ff7f);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of the Scholar</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Skill Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+2% to +5%)</span></div></div>
+
+</div>
+</div>
+<div id="Blessing_of_the_Sentinel" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ff4c34 0%, #fff09b 100%);box-shadow:0 0 16px #ff4c34, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ff4c34,#fff09b);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of the Sentinel</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Max Health</span> <span style="color:#9aa0a6;font-size:0.92em;">(+2.5% to +5%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Speed</span> <span style="color:#9aa0a6;font-size:0.92em;">(+3% to +6%)</span></div></div>
+
+</div>
+</div>
+<div id="Blessing_of_the_Slayer" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ffb53e 0%, #ffdac1 100%);box-shadow:0 0 16px #ffb53e, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ffb53e,#ffdac1);-webkit-background-clip:text;background-clip:text;color:transparent;">Blessing of the Slayer</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Boss Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+3% to +6%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Crit</span> <span style="color:#9aa0a6;font-size:0.92em;">(+2% to +4%)</span></div></div>
+<div style="margin-top:8px;font-size:0.88em;color:#8a8a8a;line-height:1.4;">Only applies to bosses</div>
+</div>
+</div>
+</div>
+
+|-| Curses=
+<div style="max-width:720px;margin:0 auto;">
+<div id="Curse_of_Arcane_Sacrifice" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #0055ff 0%, #aa00ff 100%);box-shadow:0 0 16px #0055ff, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#0055ff,#aa00ff);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of Arcane Sacrifice</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(−30% to −20%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Skill Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+12% to +18%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Skill Reduction</span> <span style="color:#9aa0a6;font-size:0.92em;">(+10% to +20%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Stamina Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(+15% to +25%)</span></div></div>
+<div style="margin-top:8px;font-size:0.88em;color:#8a8a8a;line-height:1.4;">Affects how fast a skill can be used</div>
+</div>
+</div>
+<div id="Curse_of_Bloodfrenzy" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #aa007f 0%, #55557f 100%);box-shadow:0 0 16px #aa007f, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#aa007f,#55557f);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of Bloodfrenzy</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Crit</span> <span style="color:#9aa0a6;font-size:0.92em;">(+5% to +10%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+15% to +25%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Max Health</span> <span style="color:#9aa0a6;font-size:0.92em;">(−6% to −3%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Skill Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(−50% to −40%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Skill Reduction</span> <span style="color:#9aa0a6;font-size:0.92em;">(−20% to −10%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Speed</span> <span style="color:#9aa0a6;font-size:0.92em;">(+10% to +25%)</span></div></div>
+<div style="margin-top:8px;font-size:0.88em;color:#8a8a8a;line-height:1.4;">Affects how fast a skill can be used</div>
+</div>
+</div>
+<div id="Curse_of_Crit" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #bc231e 0%, #aa5e57 100%);box-shadow:0 0 16px #bc231e, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#bc231e,#aa5e57);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of Crit</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Crit</span> <span style="color:#9aa0a6;font-size:0.92em;">(−15% to −10%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+10% to +15%)</span></div></div>
+
+</div>
+</div>
+<div id="Curse_of_Desperation" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #aa007f 0%, #aaaaff 100%);box-shadow:0 0 16px #aa007f, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#aa007f,#aaaaff);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of Desperation</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Fragile Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+12% to +18%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Health Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(−20% to −10%)</span></div></div>
+<div style="margin-top:8px;font-size:0.88em;color:#8a8a8a;line-height:1.4;">Only applies under half health</div>
+</div>
+</div>
+<div id="Curse_of_Forbidden_Magic" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #aa00ff 0%, #55007f 100%);box-shadow:0 0 16px #aa00ff, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#aa00ff,#55007f);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of Forbidden Magic</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Health Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(−40% to −20%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Skill Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+2% to +5%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Skill Reduction</span> <span style="color:#9aa0a6;font-size:0.92em;">(+8% to +15%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Stamina Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(−40% to −20%)</span></div></div>
+<div style="margin-top:8px;font-size:0.88em;color:#8a8a8a;line-height:1.4;">Affects how fast a skill can be used</div>
+</div>
+</div>
+<div id="Curse_of_Glass" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ffffff 0%, #aaaaff 100%);box-shadow:0 0 16px #ffffff, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ffffff,#aaaaff);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of Glass</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+5% to +10%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Max Health</span> <span style="color:#9aa0a6;font-size:0.92em;">(−20% to −10%)</span></div></div>
+
+</div>
+</div>
+<div id="Curse_of_Greed" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ffe065 0%, #ffe5bc 100%);box-shadow:0 0 16px #ffe065, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ffe065,#ffe5bc);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of Greed</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Health Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(−5% to −2.5%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Lifesteal</span> <span style="color:#9aa0a6;font-size:0.92em;">(+2% to +5%)</span></div></div>
+
+</div>
+</div>
+<div id="Curse_of_Sloth" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #7e7e7e 0%, #00aaff 100%);box-shadow:0 0 16px #7e7e7e, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#7e7e7e,#00aaff);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of Sloth</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Crit</span> <span style="color:#9aa0a6;font-size:0.92em;">(+2% to +5%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+4% to +6%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Speed</span> <span style="color:#9aa0a6;font-size:0.92em;">(−30% to −20%)</span></div></div>
+
+</div>
+</div>
+<div id="Curse_of_Spellbound" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #aa00ff 0%, #9cccff 100%);box-shadow:0 0 16px #aa00ff, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#aa00ff,#9cccff);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of Spellbound</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Max Health</span> <span style="color:#9aa0a6;font-size:0.92em;">(−10% to −5%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Skill Reduction</span> <span style="color:#9aa0a6;font-size:0.92em;">(+4% to +10%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Stamina Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(+2% to +10%)</span></div></div>
+<div style="margin-top:8px;font-size:0.88em;color:#8a8a8a;line-height:1.4;">Affects how fast a skill can be used</div>
+</div>
+</div>
+<div id="Curse_of_Stamina" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #aaffff 0%, #55ff7f 100%);box-shadow:0 0 16px #aaffff, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#aaffff,#55ff7f);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of Stamina</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Health Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(−60% to −20%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Stamina Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(+15% to +40%)</span></div></div>
+
+</div>
+</div>
+<div id="Curse_of_Weight" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #00557f 0%, #55aa7f 100%);box-shadow:0 0 16px #00557f, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#00557f,#55aa7f);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of Weight</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+1% to +3%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Skill Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+8% to +12%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Speed</span> <span style="color:#9aa0a6;font-size:0.92em;">(−25% to −10%)</span></div></div>
+
+</div>
+</div>
+<div id="Curse_of_the_Colossus" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #ffaa00 0%, #5555ff 100%);box-shadow:0 0 16px #ffaa00, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#ffaa00,#5555ff);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of the Colossus</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Health Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(+10% to +25%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Max Health</span> <span style="color:#9aa0a6;font-size:0.92em;">(+10% to +20%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Speed</span> <span style="color:#9aa0a6;font-size:0.92em;">(−40% to −30%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Stamina Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(−40% to −20%)</span></div></div>
+
+</div>
+</div>
+<div id="Curse_of_the_Unstable" style="display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin:12px 0;border-radius:14px;background:linear-gradient(135deg,#0c0c10 0%,#121018 100%);border:1px solid rgba(255,255,255,0.07);box-shadow:0 0 24px rgba(0,0,0,0.45);">
+<div style="flex-shrink:0;width:54px;height:54px;"><div style="width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 28% 22%, rgba(255,255,255,0.42) 0%, transparent 42%), radial-gradient(circle at 38% 32%, #00aa7f 0%, #ff557f 100%);box-shadow:0 0 16px #00aa7f, inset 0 -4px 10px rgba(0,0,0,0.45);"></div></div>
+<div style="flex:1;min-width:0;">
+<div style="font-size:1.2em;font-weight:800;letter-spacing:0.01em;background:linear-gradient(90deg,#00aa7f,#ff557f);-webkit-background-clip:text;background-clip:text;color:transparent;">Curse of the Unstable</div>
+<div style="margin-top:8px;"><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Deadly Infliction</span> <span style="color:#9aa0a6;font-size:0.92em;">(+6% to +10%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Health Regeneration</span> <span style="color:#9aa0a6;font-size:0.92em;">(−50% to −30%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#ff5c5c;font-size:1.05em;">●</span> <span style="color:#ff5c5c;font-weight:600;">Max Health</span> <span style="color:#9aa0a6;font-size:0.92em;">(−10% to −5%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Skill Damage</span> <span style="color:#9aa0a6;font-size:0.92em;">(+12% to +25%)</span></div><div style="margin:4px 0;line-height:1.35;"><span style="color:#5dff9a;font-size:1.05em;">●</span> <span style="color:#5dff9a;font-weight:600;">Skill Reduction</span> <span style="color:#9aa0a6;font-size:0.92em;">(+8% to +15%)</span></div></div>
+<div style="margin-top:8px;font-size:0.88em;color:#8a8a8a;line-height:1.4;">Affects how fast a skill can be used<br>On skill activation, take percentage damage</div>
+</div>
+</div>
+</div>
+
+|-| Data tables=
+{| class="article-table sortable" style="width:100%;"
+! Type !! Name !! Effects (min → max roll)
+|-
+| Blessing
+| '''Blessing of the Sentinel'''
+| * +2.5% to +5% Max Health<br>* +3% to +6% Speed
+|-
+| Blessing
+| '''Blessing of the Executioner'''
+| * +7.5% to +15% Crit Damage
+|-
+| Blessing
+| '''Blessing of Bloodlust'''
+| * +1% to +2% Lifesteal<br>* +10% to +20% Health Regeneration
+|-
+| Blessing
+| '''Blessing of Haste'''
+| * +5% to +10% Skill Use Speed<br>* +5% to +10% Speed
+|-
+| Blessing
+| '''Blessing of Flourishing'''
+| * +15% to +25% Health Regeneration
+|-
+| Curse
+| '''Curse of Glass'''
+| * +5% to +10% Damage<br>* −20% to −10% Max Health
+|-
+| Curse
+| '''Curse of Spellbound'''
+| * +4% to +10% Skill Use Speed<br>* −10% to −5% Max Health<br>* +2% to +10% Stamina Regeneration
+|-
+| Curse
+| '''Curse of Greed'''
+| * +2% to +5% Lifesteal<br>* −5% to −2.5% Health Regeneration
+|-
+| Curse
+| '''Curse of Stamina'''
+| * −60% to −20% Health Regeneration<br>* +15% to +40% Stamina Regeneration
+|-
+| Curse
+| '''Curse of Desperation'''
+| * +12% to +18% Fragile Damage<br>* −20% to −10% Health Regeneration
+|-
+| Blessing
+| '''Blessing of the Slayer'''
+| * +3% to +6% Boss Damage<br>* +2% to +4% Crit Chance
+|-
+| Curse
+| '''Curse of Arcane Sacrifice'''
+| * +12% to +18% Skill Damage<br>* +10% to +20% Skill Use Speed<br>* +15% to +25% Stamina Regeneration<br>* −30% to −20% Damage
+|-
+| Blessing
+| '''Blessing of the Assassin'''
+| * +10% to +20% Speed
+|-
+| Blessing
+| '''Blessing of the Scholar'''
+| * +2% to +5% Skill Damage
+|-
+| Blessing
+| '''Blessing of the Reaper'''
+| * +6% to +12% Mob Damage
+|-
+| Blessing
+| '''Blessing of Fortune'''
+| * +10% to +15% Mob VEL
+|-
+| Blessing
+| '''Blessing of Untold Riches'''
+| * +4% to +8% Boss VEL
+|-
+| Curse
+| '''Curse of Sloth'''
+| * +4% to +6% Damage<br>* +2% to +5% Crit Chance<br>* −30% to −20% Speed
+|-
+| Curse
+| '''Curse of Forbidden Magic'''
+| * +8% to +15% Skill Use Speed<br>* +2% to +5% Skill Damage<br>* −40% to −20% Health Regeneration<br>* −40% to −20% Stamina Regeneration
+|-
+| Blessing
+| '''Blessing of Stamina'''
+| * +6% to +15% Stamina Regeneration
+|-
+| Blessing
+| '''Blessing of Overwhelming Precision'''
+| * +5% to +10% Crit Chance
+|-
+| Curse
+| '''Curse of Weight'''
+| * +8% to +12% Skill Damage<br>* +1% to +3% Damage<br>* −25% to −10% Speed
+|-
+| Curse
+| '''Curse of Crit'''
+| * −15% to −10% Crit Chance<br>* +10% to +15% Damage
+|-
+| Curse
+| '''Curse of Bloodfrenzy'''
+| * +15% to +25% Damage<br>* +10% to +25% Speed<br>* −6% to −3% Max Health<br>* −50% to −40% Skill Damage<br>* −20% to −10% Skill Use Speed<br>* +5% to +10% Crit Chance
+|-
+| Curse
+| '''Curse of the Unstable'''
+| * −10% to −5% Max Health<br>* +12% to +25% Skill Damage<br>* +8% to +15% Skill Use Speed<br>* −50% to −30% Health Regeneration<br>* +6% to +10% Deadly Infliction
+|-
+| Curse
+| '''Curse of the Colossus'''
+| * +10% to +20% Max Health<br>* −40% to −30% Speed<br>* −40% to −20% Stamina Regeneration<br>* +10% to +25% Health Regeneration
+|}
+
+</tabber>
+
+== Special stats ==
+{| class="article-table"
+! Stat !! What it does
+|-
+| '''Fragile Damage''' || Bonus damage only while you are '''below half health'''.
+|-
+| '''Mob Damage''' || Bonus damage against '''mobs''' only (not bosses).
+|-
+| '''Boss Damage''' || Bonus damage against '''bosses''' only.
+|-
+| '''Mob VEL''' || Bonus [[Vel]] from '''mobs''' only (not bosses).
+|-
+| '''Boss VEL''' || Bonus [[Vel]] from '''bosses''' only (not mobs).
+|-
+| '''Deadly Infliction''' || When you '''activate a skill''', you take a percentage of your health as damage.
+|-
+| '''Skill Use Speed''' || Changes how quickly skills can be used again (higher is faster).
+|}
+
+== See also ==
+* [[Catalyst Runes]]
+* [[Upgrade Sanctuary]]
+* [[The Between]]
+* [[Blessing Removal Stone]]
+
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Mechanics]]

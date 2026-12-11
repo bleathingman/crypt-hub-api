@@ -1,0 +1,39 @@
+{{Unavailable|type=Ability|desc=This Skill is currently <b>not obtainable</b> in game via normal means of farming. Only available through the [[Gift of Everfrost]]. <small>(That is negotiable)</small>}}
+{{Ability_infobox
+|image=<gallery>
+Everfrost Strike.png | Icon
+Everfrost StrikeInUse.gif | In-use
+</gallery>
+|type=Offensive
+Debuff
+|obtain= *[[Gift System|Gift of Everfrost]] 
+|damage= 350%
+<small>(10,000 base)</small>
+|cost=40%
+|description=Bring fourth a legendary force of pure ice and snow!
+|cooldown=15s|effect=Freeze mobs for 10 seconds, causing them unable to attack, move, or use abilities}}
+==Overview==
+'''{{PAGENAME}}''' is a universal skill obtained from [[Gift System|Gift of Everfrost]]. When used, it deals 3.5x, or 350% the damage of your equipped sword to all mobs in a splash range, consuming 45% of the stamina bar and having a fifteen-second cooldown, it freezes mobs for 10 seconds.
+
+The chances of getting '''Everfrost Strike''' from opening a '''Gift of Everfrost''' is '''100%'''. But the drop rate for the gift is '''0.14% (1/714)''', but is guaranteed to drop after getting '''1,000 kills''' due to a unique pity system.
+
+'''As it is a skill, this cannot be traded.''' However, '''Gift of Everfrost''' is tradeable.
+==Trivia==
+
+*This skill is unique in which it is obtained from unboxing a gift, instead of the traditional way of being dropped from a mob.
+**This technically makes it the first ever and possibly the only tradeable skill in the game.
+*This is the first debuff type of skill added in the game, that can freeze multiple mobs, though it won't stop their attacks but will keep them in place.
+**It is unknown if intentional.
+***As of '''November 17th, 2024''' it now fully stops them from attacking.
+* The freezing effect only applies every 30 seconds, this is probably for balancing purposes, as it is a global cooldown.
+*This is the second event skill to have pity after [[Vampiric Rampage]].
+*When timed correctly, you can make bosses skip an ability cycle. Since the freeze lasts about 10 seconds, if you freeze a boss (like [[Kloff, Marauder of the Frost|Kloff]] or [[Atheon]]) just before they use an ability, they will not be able to do it, and will go through another 20/30 second cooldown before using an ability again.
+** This feature makes this skill potentially the most valuable to have for any fight in the game.
+*When hitting a player with PvP enabled (the caster will also need to have PvP enabled), their movement speed will be slowed down significantly and will be unable to use any skills for 8 seconds.
+
+[[Category:Skills]]
+[[Category:Boss Drop]]
+[[Category:Frosty Fields]]
+[[Category:Event]]
+[[Category:Event Skill]]
+[[Category:Event Mini-Boss Drop]]

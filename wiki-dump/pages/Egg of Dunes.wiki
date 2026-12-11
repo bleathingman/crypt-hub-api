@@ -1,0 +1,19 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name={{PAGENAME}}|type=Accessory (Egg)|rarity=Rare|level=1|obtain=Egg of Dunes|image=<gallery>
+Egg of Dunes.png | Icon
+Egg of Dunes Accessory.png | In-game
+</gallery>|abilities=* +2% Jump Boost}}
+
+== Overview ==
+'''Egg of Dunes''' is a <span style="color:#117CAE">Rare</span> level 1 accessory that was dropped by the Egg of Dunes in [[Desolate Dunes]]. It grants a 2% Jump Boost buff.
+
+The drop rate for this item depends on the amount of hunts completed by the player
+
+== Trivia ==
+[[Category:Event]]
+[[Category:Rare]]
+[[Category:Level 1]]
+[[Category:Accessory]]
+[[Category:Jump Boost]]
+[[Category:Items]]

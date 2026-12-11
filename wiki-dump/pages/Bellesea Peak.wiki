@@ -1,0 +1,46 @@
+{{Location infobox
+|image = bellesea.png
+|floor = [[Blooming Plateau|F8]]
+|level = 70 - 72
+|type = Inhabited
+|theme = F8
+|inhabitants = *[[Leaf Rhino]]
+*[[Sky Raven]]}}
+== Overview ==
+'''Bellesea Peak''' is one of the areas in [[Blooming Plateau]][[Blooming Plateau.|.]]
+
+It's a balcony area on [[Bellesea Keep]] that has a teleportation platform that leads to the [[Ruined Temple]], the entrance to the dungeon.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #54c6d2" | Enemy
+! style="text-align:center; background-color: #54c6d2" | Respawn Time
+! style="text-align:center; background-color: #54c6d2" | Health
+! style="text-align:center; background-color: #54c6d2" | Exp
+! style="text-align:center; background-color: #54c6d2" | Damage
+! class="unsortable" style="text-align:center; background-color: #54c6d2" | Vel
+! class="unsortable" style="text-align:center; background-color: #54c6d2" | Drops
+|-
+|[[Leaf Rhino]]
+|30s
+|35,000
+|195
+|650
+|50 - 100
+|{{ItemIcon|Final Wish}}{{ItemIcon|Jade Blade}}
+|-
+|[[Sky Raven]]
+|30s
+|37,500
+|203
+|800
+|50 - 100
+|{{ItemIcon|Breeze}}{{ItemIcon|Aspiration}}
+|}
+
+[[Category:Blooming Plateau]]
+[[Category:F8]]
+[[Category:Locations]]
+[[Category:Bellesea Peak]]
+[[Category:Level 70]]
+[[Category:Level 72]]

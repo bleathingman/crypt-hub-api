@@ -1,0 +1,24 @@
+{{ItemID}}
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Dark Fang.png | Icon
+DarkFangIngame.png | In-game
+</gallery>|type=Longsword|rarity=Rare|level=115|def=|obtain=[[Gift System 2026|Gift of Shade]]|abilities=* +9% Health Regeneration
+* +3% Stamina Regeneration|desc=|description=|cost=None|dmg=2,528|crit=12%}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a {{Rare}} level 115 Longsword, obtained from opening the [[Gift System 2026|Gift of Shade]] during the [[Gift System 2026|2026 Gift Hunt]]. It has an 12% critical chance and does 2,528 damage. This weapon cannot be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a +9% health regeneration and +12% stamina regeneration buff.
+
+The drop rate for this item is '''100%''' when opening the '''Gift'''.
+== Trivia ==
+[[Category:Level 115]]
+[[Category:Rare]]
+[[Category:1HSword]]
+[[Category:Longsword]]
+[[Category:Items]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Regeneration]]
+[[Category:Weapons]]

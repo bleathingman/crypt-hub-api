@@ -1,0 +1,149 @@
+{{Location infobox
+|image = intermediateshop_pulllemons.PNG
+|floor = [[Arcadia]]
+|type = Town/Marketplace
+|inhabitants = 1
+|theme = F1A
+}}
+
+== Overview ==
+The '''Intermediate Shop''' is located in [[Arcadia]]. In this building, an NPC will sell the player certain items for [[Vel]], offering both weaponry and armor. 
+
+<h2>Shop</h2>
+
+=== Longswords ===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+|-
+|[[Kite Blade]] [[File:Kite Blade.png|20px]]
+|12%
+|38
+|15
+|[[File:ShopVelIcon.png|20px]] 1,250
+|-
+|[[Nectar Protector]] [[File:Nectar Protector.png|20px]]
+|12%
+|76
+|21
+|[[File:ShopVelIcon.png|20px]] 2,250
+|}
+
+=== Greatswords ===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+|-
+|[[Contrition]] [[File:Contrition.png|20px]]
+|18%
+|38
+|15
+|[[File:ShopVelIcon.png|20px]] 1,250
+|- 
+|[[Ripper]] [[File:Ripper.png|20px]]
+|18%
+|76
+|21
+|[[File:ShopVelIcon.png|20px]] 2,250
+|}
+
+=== Katana ===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+|-
+|[[BushBack Blade]] [[File:BushBack Blade.png|20px]]
+|15%
+|38
+|15
+|[[File:ShopVelIcon.png|20px]] 1,250
+|-
+|[[Hornit]] [[File:Hornit.png|20px]]
+|15%
+|76
+|21
+|[[File:ShopVelIcon.png|20px]] 2,250
+|}
+
+=== Rapiers ===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+|-
+|[[Crimson Rapier]] [[File:Crimson Rapier.png|20px]]
+|11%
+|38
+|15
+|[[File:ShopVelIcon.png|20px]] 1,250
+|-
+|[[Obsidian]] [[File:Obsidian.png|20px]]
+|11%
+|76
+|21
+|[[File:ShopVelIcon.png|20px]] 2,250
+|}
+
+=== Spear ===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+|-
+|[[Ancient Spear]] [[File:Ancient Spear.png|20px]]
+|21%
+|70
+|20
+|[[File:ShopVelIcon.png|20px]] 2,000
+|}
+
+=== Armor ===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Defense
+!Level
+!Cost
+|-
+|[[Berserker Armor]] [[File:Berserker Armor.png|20px]]
+|339
+|21
+|[[File:ShopVelIcon.png|20px]] 2,750
+|}
+
+=== Accessory ===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Boost
+!Level
+!Cost
+|-
+|[[Feathered Autumn Hat]] [[File:Feathered Autumn Hat.png|20px]]
+|8% Stamina Regeneration
+|15
+|[[File:ShopVelIcon.png|20px]] 1,750
+|}
+
+[[Category:Arcadia]]
+[[Category:Shop]]
+[[Category:F1]]
+[[Category:Intermediate Shop]]
+[[Category:Market Place]]
+[[Category:Level 15]]
+[[Category:Level 18]]
+[[Category:Level 20]]
+[[Category:Level 21]]
+[[Category:Common]]
+[[Category:NPC]]

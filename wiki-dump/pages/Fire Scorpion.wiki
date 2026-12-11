@@ -1,0 +1,48 @@
+{{Mob infobox
+|image = <gallery>
+Firec.png | Original
+TotallyFireScorpion.png | Catacombs
+Fire_Scorpion.png | SBO
+</gallery>
+|exp = 600
+|hp = 65,000
+|dmg = 525
+|drops =
+* [[Desert Storm]] [[File:Desert Storm.png|20x20px]]
+* [[Heremus]] [[File:Heremus.png|20x20px]]
+* [[Necromancer's Cloak]] [[File:Necromancer's Cloak.png|20x20px]]
+* [[Golem Shield]] [[File:Golem Shield.png|20x20px]]
+* [[Sun Staff]] [[File:Sun Staff.png|20x20px]]
+|vel = 675 - 750
+|description = A gigantic scorpion. It has fierce, red eyes and a crimson stinger. Its underbelly is brown and it is clad in some sort of impressive, golden plating or exoskeleton.
+|found = *[[Desolate Dunes]]
+*[[Scorpion's Dwelling]]
+*<s>[[Catacombs (Powers Event)]]</s>
+|respawn time = 45s
+|type=Mini-boss}}
+
+== Overview ==
+The '''Fire Scorpion''' is the mini-boss of the [[Desolate Dunes]]. It has a chance to drop [[Desert Storm]], [[Heremus]],  [[Sun Staff]], [[Necromancer's Cloak]] and [[Golem Shield]].
+
+== Strategy ==
+Due to the large sight range and quick mobility, this mob may be difficult to handle. Due to the remaster of '''Floor 5''', this boss is no longer located in a dungeon and instead in a large, flat area without much terrain to be used against it. It is quite difficult to loop so the best option is to gather other people to fight alongside you.
+<br style="clear:both;" />
+
+== Trivia ==
+* Prior to the remaster of '''Floor 5''', the '''Fire Scorpion''' had its own little maze, much like the [[Rotling]] of [[Hidden Wilds|Floor 4]].
+** The maze was added back with a different route during the 2nd remaster of '''Desolate Dunes'''.
+*The [[Catacombs (Powers Event)]] atmosphere was blue, thus affecting the glass texture of the fire scorpion, turning its orange coat to a bluish tint.
+* The '''Fire Scorpion''' appears to be a much larger [[Sand Scorpion]] clad in golden armor or a golden exoskeleton.
+*In SBO, this miniboss was highly sought after for its drops. It also had more health than the boss, though had less minions to compensate.
+**It also had a tendency to fling people, unlike in this game.
+*This miniboss received a damage cap limited to 650 damage per hit during '''Version 178'''.
+**As of '''Version 179''', it has been changed to be limited to 3,250 damage per hit.
+*This miniboss received a new legendary drop, 6 years after its release.
+
+[[Category:Mobs]]
+[[Category:Mini-Boss]]
+[[Category:F5]]
+[[Category:Desolate Dunes]]
+[[Category:Event Catacombs]]
+[[Category:Insect]]
+[[Category:Mob]]

@@ -1,0 +1,65 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Sakura Blossoms Chest.png|centre|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Luscious Mist Aura
+| icon = Luscious Mist Aura.png
+| image1 = Luscious Mist In-game.png
+| image2 = Luscious Mist In-game GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Petal Storm Aura
+| icon = Petal Storm Aura.png
+| image1 = Petal Storm In-game.png
+| image2 = Petal Storm In-game GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Cyber Bloom Aura
+| icon = Cyber Bloom Aura.png
+| image1 = Cyber Bloom In-game.png
+| image2 = Cyber Bloom In-game GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Sakura Strikes Aura
+| icon = Sakura Strikes Aura.png
+| image1 = Sakura Strikes In-game.png
+| image2 = Sakura Strikes Bugged In-game.gif
+}}
+|-
+{{Aura Gallery
+| title = Incandescent Blossom Aura
+| icon = Incandescent Blossom Aura.png
+| image1 = Incandescent Blossom In-game.png
+| image2 = Incandescent Bloom In-game GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Mystic Fire Aura
+| icon = Mystic Fire Aura.png
+| image1 = Mystic Fire In-game.png
+| image2 = Mystic Fire In-game GIF.gif
+}}
+|}
+
+==Trivia==
+*The Sakura Strikes aura only displays while swinging, making it the first and only aura with such mechanics in the game.
+
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Rare]]
+[[Category:Common]]
+[[Category:Uncommon]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]

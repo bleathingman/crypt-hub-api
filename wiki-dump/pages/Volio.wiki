@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Volio.png | Icon
+Volio In-game.png | In-game
+</gallery>
+|type=Limited Merchant (Limited Rapier)
+|rarity=Uncommon
+|level=40
+|dmg=Clean: 370
+Max: 518
+|crit=20%
+|abilities=*2% Health Regeneration
+*2% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 15,000
+|obtain=*[[Arcadia Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#2BAA44">Uncommon</span> level 40 Rapier, purchasable for 15,000 Vel from the [[Arcadia Exclusive Shop]] in [[Arcadia]]. It has a 20% critical chance and does 370 damage. When [[Upgrading|upgraded]] to +10, it does 518 damage. In addition, it grants the user a +2% health regeneration buff and +2% stamina regeneration buff.
+
+==Trivia== 
+*This item was added to the [[Arcadia Exclusive Shop]] on '''July 14th, 2024'''.
+[[Category:Limited Merchant]]
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Uncommon]]
+[[Category:Rapier]]
+[[Category:Level 65]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]

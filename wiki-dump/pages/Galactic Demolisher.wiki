@@ -1,0 +1,51 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Galactic Demolisher.png | Icon
+Galactic_In_Game.png | In-game
+Galactic Demolisher Concept Art.png | Concept Art
+</gallery>
+| type = Longsword
+| level = 300
+| rarity = Burst
+| crit = 12%
+| dmg = Clean: 9,958
+Max: 24,895
+| obtain = [[Crystal Forge]]
+| abilities =
+* 50% Health Regeneration
+* 50% Stamina Regeneration
+| cost = Untradable
+| description =A bright pink longsword linked to the cosmos. It could cleave stars in twain.}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a level 300 <span style="color:#340001">Burst</span> longsword, crafted in the [[Crystal Forge]]. It has a 12% critical chance and does 9,958 damage. When [[Upgrading|upgraded]] to +25, it does 24,895 damage. In addition, it grants the user a 50% health/stamina regeneration buffs.
+
+To craft, it requires 6 Million [[Vel]] as well as the following non-upgraded items:
+*Two [[Upgrade Crystal|Burst Upgrade Crystals]]. {{ItemIcon|Burst Upgrade Crystal}}
+*One [[Virulence]]. {{ItemIcon|Virulence}}
+*Three [[Bloodrender|Bloodrenders]]. {{ItemIcon|Bloodrender}}
+*One [[Solstice Saber]]. {{ItemIcon|Solstice}}
+*Two [[Stinger XE-VII|Stingers XE-VII]]. {{ItemIcon|Stinger XE-VII}}
+
+==Trivia==
+
+*'''Galactic Demolisher''' was designed by [https://www.roblox.com/users/95235908/profile TriZZby (supercarlothetitan)].
+**It was intended to be a greatsword as shown in the Concept Art, it had blue streaks that weren't included in the final model added to the game.
+*Combining dual '''Galactic Demolisher''' with [[Black Crafter's Outfit]] and dual [[Apotheosis]] gives the player '''200%''' health and stamina regeneration, the maximum regeneration possible due to the 200% regeneration cap (if there was no limit, it would give 215% health and stamina regeneration).
+*It has been buffed from 30% to 50% stamina/health regeneration as of '''September 23rd, 2023'''.
+
+[[Category:Longsword]]
+[[Category:Burst]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Crystal Forge]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Level 300]]
+[[Category:Untradable]]
+[[Category:1HSword]]

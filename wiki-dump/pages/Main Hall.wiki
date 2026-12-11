@@ -1,0 +1,54 @@
+{{Location_infobox|image = <gallery>
+Main Hall.png | Preview
+Main Hall map.png | Map
+</gallery>|floor = [[Transylvania|F10]]|type = Inhabited|inhabitants = * [[Wendigo]]
+* [[Winged Minion]]
+* [[Minion]]|theme = F10|level=92 - 98}}
+== Overview ==
+The '''Main Hall''' is a area inside of [[Eve Citadel]]. It serves as the main body of the dungeon.<br>
+The '''Main Hall''' is a maze with various identical doors leading to different rooms, being the [[Left Wing]], [[Library]], [[Furnace Room]], [[Chamber 001]] and [[Main Hall Staircase]]. Each of these rooms lead back into the '''main hall'''.<br>
+To get directly to the '''Main Hall Staircase''', continuously move up and right until there is a dead end, then go to the door directly at the top.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #868f9c" | Enemy
+! style="text-align:center; background-color: #868f9c" | Respawn Time
+! style="text-align:center; background-color: #868f9c" | Health
+! style="text-align:center; background-color: #868f9c" | Exp
+! style="text-align:center; background-color: #868f9c" | Damage
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Vel
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Drops
+|-
+|[[Minion]]
+|30s
+|50,000
+|203
+|800
+|0 - 25
+|{{ItemIcon|Mercurius}}
+|-
+|[[Shady Villager]]
+|30s
+|50,000
+|338
+|1,500
+|10 - 35
+|{{ItemIcon|Bone Reaper}} {{ItemIcon|Dark Star}} {{ItemIcon|Angel's Tears}} {{ItemIcon|Killer's Cloak}} {{ItemIcon|Top Hat}}
+|-
+|[[Wendigo]] 
+|30s
+|107,500
+|263
+|1,000
+|10 - 35
+|{{ItemIcon|Mystic Gemblade}} {{ItemIcon|Deity's Might}} {{ItemIcon|Deathplate Armor}}
+|}
+
+[[Category:Transylvania]]
+[[Category:F10]]
+[[Category:Dungeon]]
+[[Category:Locations]]
+[[Category:Eve Citadel]]
+[[Category:Level 92]]
+[[Category:Level 96]]
+[[Category:Level 98]]

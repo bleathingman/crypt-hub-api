@@ -1,0 +1,200 @@
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+<tabber>
+Cursed Bone=
+{{Item infobox
+|name = Cursed Bone
+|image = Cursed Bone.png
+|type = Material
+|rarity = Uncommon
+|obtain =
+* [[Terror Incarnate]]
+* [[Enraged Wendigo]]
+* [[Count Dracula, Vlad Tepes]]
+* [[Watcher (Spooky Hollow)|Watcher]]
+* [[Crumbling Gargoyle]]
+* [[Cursed Giant]]
+* [[Rotten Brute]]
+* [[Decayed Warrior]]
+* [[Dark Spirit]]
+* [[Abyssal Spider]]
+* [[Vampiric Bat]]
+* [https://swordburst2.fandom.com/wiki/Candy_Bags#Big_Candy_Bag Big Candy Bag]
+* [[Candy Bags|Small Candy Bag]]
+|desc=
+|description=
+|cost=}}
+
+==Overview==
+'''Cursed Bone''' is a <span style="color:#2BAA44">Uncommon</span> material dropped by:
+[[Terror Incarnate]] (x15). [[Crumbling Gargoyle]], [[Cursed Giant]] and [[Rotten Brute]] (x5). [[Watcher (Spooky Hollow)|Watcher]], [[Decayed Warrior]], [[Dark Spirit]], [[Abyssal Spider]] and [[Vampiric Bat]] (x3). [https://swordburst2.fandom.com/wiki/Candy_Bags#Big_Candy_Bag Big Candy Bag] (x100). [[Candy Bags|Small Candy Bag]] (x50). [[Enraged Wendigo]] and [[Count Dracula, Vlad Tepes]] (x10).
+
+This is used to craft:
+*[[Primordial Nightmare (Sealed)]] [[File:Primordial Nightmare (Sealed).png|20x20px]]
+*[[Primordial Oracle (Sealed)]] [[File:Primordial Oracle (Sealed).png|20x20px]]
+*[[Primordial Nightmare]] [[File:Primordial Nightmare.png|20x20px]]
+*[[Primordial Oracle]] [[File:Primordial Oracle.png|20x20px]]
+*[[Hellfire Pumpkin]] [[File:Hellfire Pumpkin.png|20x20px]]
+
+==Trivia== 
+*To craft all of these forge items, you will need 5,850 of this item.
+**This accounts for the total value of all 5 items (meaning the items must be in your inventory at the same time, both sealed and released).
+
+|-|Cursed Energy=
+
+{{Item infobox
+|name = Cursed Energy
+|image = Cursed Energy.png
+|type = Material
+|rarity = Uncommon
+|obtain =
+* [[Terror Incarnate]]
+* [[Enraged Wendigo]]
+* [[Count Dracula, Vlad Tepes]]
+* [[Crumbling Gargoyle]]
+* [[Cursed Giant]]
+* [[Rotten Brute]]
+* [[Watcher (Spooky Hollow)|Watcher]]
+* [https://swordburst2.fandom.com/wiki/Candy_Bags#Big_Candy_Bag Big Candy Bag]
+* [[Candy Bags|Small Candy Bag]]
+|desc=
+|description=
+|cost=}}
+
+==Overview==
+<b>Cursed Energy</b> is a <span style="color:#2BAA44">Uncommon</span> material dropped by [[Terror Incarnate]] (x12). [[Crumbling Gargoyle]], [[Cursed Giant]] and [[Rotten Brute]] (x3). [[Watcher (Spooky Hollow)|Watcher]] (x5). [https://swordburst2.fandom.com/wiki/Candy_Bags#Big_Candy_Bag Big Candy Bag] (x100). [[Candy Bags|Small Candy Bag]] (x50). [[Enraged Wendigo]] and [[Count Dracula, Vlad Tepes]] (x8).
+
+This is used to craft:
+*[[Primordial Nightmare (Sealed)]] [[File:Primordial Nightmare (Sealed).png|20x20px]]
+*[[Maiden's Weep (Sealed)]] [[File:Maiden's Weep (Sealed).png|20x20px]]
+*[[Primordial Oracle (Sealed)]] [[File:Primordial Oracle (Sealed).png|20x20px]]
+*[[Primordial Nightmare]] [[File:Primordial Nightmare.png|20x20px]]
+*[[Maiden's Weep]] [[File:Maiden's Weep.png|20x20px]]
+*[[Primordial Oracle]] [[File:Primordial Oracle.png|20x20px]]
+*[[Hellfire Pumpkin]] [[File:Hellfire Pumpkin.png|20x20px]]
+
+==Trivia== 
+*To craft all of these forge items, you will need 6,550 of this item.
+
+|-|Lower Wings=
+
+{{Item infobox
+|name = Lower Wings of Primordial Terror
+|image = Lower Wings of Primordial Terror.png
+|type = Material
+|rarity = Rare
+|obtain =[[Terror Incarnate]]
+|desc=
+|description=
+|cost=}}
+
+==Overview==
+'''Lower Wings of Primordial Terror''' is a <span style="color:#117CAE">Rare</span> material dropped by [[Terror Incarnate]].
+
+This is used to craft:
+*[[Primordial Oracle (Sealed)]] [[File:Primordial Oracle (Sealed).png|20x20px]]
+*[[Primordial Oracle]] [[File:Primordial Oracle.png|20x20px]]
+*[[Hellfire Pumpkin]] [[File:Hellfire Pumpkin.png|20x20px]]
+
+==Trivia==
+* To craft all of these forge items, you will need 11 of this item.
+
+|-|Upper Wings=
+
+{{Item infobox
+|name = Upper Wings of Primordial Terror
+|image = Upper Wings of Primordial Terror.png
+|type = Material
+|rarity = Rare
+|obtain =[[Terror Incarnate]]
+|desc=
+|description=
+|cost=}}
+
+==Overview==
+<b>Upper Wings of Primordial Terror</b> is a <span style="color:#117CAE">Rare</span> material dropped by [[Terror Incarnate]].
+
+This is used to craft:
+*[[Maiden's Weep (Sealed)]] [[File:Maiden's Weep (Sealed).png|20x20px]]
+*[[Primordial Oracle (Sealed)]] [[File:Primordial Oracle (Sealed).png|20x20px]]
+*[[Maiden's Weep]] [[File:Maiden's Weep.png|20x20px]]
+*[[Primordial Oracle]] [[File:Primordial Oracle.png|20x20px]]
+*[[Hellfire Pumpkin]] [[File:Hellfire Pumpkin.png|20x20px]]
+
+==Trivia==
+*To craft all of these forge items, you will need 11 of this item.
+
+|-|Nightmare Fuel=
+
+{{Item infobox
+|name = Nightmare Fuel
+|image = Nightmare Fuel.png
+|type = Material
+|rarity = Legendary
+|obtain = *[[Quests]]
+*[[Count Dracula, Vlad Tepes]]
+|desc=
+|description=
+|cost=}}
+
+==Overview==
+<b>Nightmare Fuel</b> is a <span style="color:#970DAA">Legendary</span> material dropped by [[Count Dracula, Vlad Tepes]] or [[Quests]].
+
+This is used to craft:
+*[[Primordial Nightmare (Sealed)]] [[File:Primordial Nightmare (Sealed).png|20x20px]]
+*[[Primordial Nightmare]] [[File:Primordial Nightmare.png|20x20px]]
+
+==Trivia==
+* To craft all of these forge items, you will need 28 of this item.
+
+|-|Maiden's Tears=
+
+{{Item infobox
+|name = Maiden's Tears
+|image = Maiden's Tears.png
+|type = Material
+|rarity = Legendary
+|obtain = *[[Quests]]
+*[[Enraged Wendigo]]
+|desc=
+|description=
+|cost=}}
+
+==Overview==
+<b>Maiden's Tears</b> is a <span style="color:#970DAA">Legendary</span> material dropped by [[Enraged Wendigo]] or [[Quests]].
+
+This is used to craft:
+*[[Maiden's Weep (Sealed)]] [[File:Maiden's Weep (Sealed).png|20x20px]]
+*[[Maiden's Weep]] [[File:Maiden's Weep.png|20x20px]]
+
+==Trivia==
+* To craft all of these forge items, you will need 30 of this item.
+
+|-|Primordial Core=
+
+{{Item infobox
+|name = Primordial Core of Terror
+|image = Primordial Core of Terror.png
+|type = Material
+|rarity = Legendary
+|obtain = *[[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]
+*[[Terror Incarnate]]
+|desc=
+|description=
+|cost=}}
+
+==Overview==
+'''Primordial Core of Terror''' is a <span style="color:#970DAA">Legendary</span> material dropped in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]].
+
+This is used in crafting [[Primordial Oracle]] [[File:Primordial Oracle.png|20x20px]]
+
+==Trivia==
+* You will only need 1 for its unique weapon.
+
+</tabber>
+[[Category:Event]]
+[[Category:Information]]
+[[Category:Items]]
+[[Category:Craft Ingredient]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Pity]]

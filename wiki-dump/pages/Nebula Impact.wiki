@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Nebula Impact.png | Icon
+Nebula Impact In-game.png | In-game
+</gallery>
+|type=Limited HI3 Spear
+|rarity=Legendary
+|level=300
+|dmg=Clean: 11,490
+Max: 22,980
+|crit=25%
+|abilities=*+29% Health Regeneration
+*+29% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 100,000,000
+|obtain=[[Helmfirth Exclusive Shop]]|description=TBA}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 300 Spear, purchasable for 100,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]]. It has a 25% critical chance and does 11,490 damage. When [[Upgrading|upgraded]] to +20, it does 22,980 damage. In addition, it grants the user a +29% health regeneration buff and +29% stamina regeneration buff.
+<br style="clear:both;" />
+
+== Trivia ==
+
+* This item was added to the [[Helmfirth Exclusive Shop]] on '''March 26th, 2025'''.
+
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/MiHoYo HoYoverse]|source=[https://honkaiimpact3.fandom.com/wiki/Midnight_Ataegina Original Design]|desc=The Midnight Ataegina was created by HoYoverse for its original version in Honkai Impact, with HoYoverse also responsible for both the creation and visual adaptation for Honkai Impact 3rd.|img=[[File:Original design 33.webp|200x200px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Spear]]
+[[Category:Level 300]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Jade Blade.png | Icon
+Jade.png| In-game
+</gallery>
+|type = Greatsword
+|obtain = [[Leaf Rhino]]
+|level = 70
+|rarity = Uncommon
+|dmg = Clean: 715
+Max: 1,001
+|crit = 18%
+|description=A greatsword made from purest jade and Leaf Rhino hide.}}
+
+== Overview ==
+'''Jade Blade''' is an <span style="color:#2BAA44">Uncommon</span> level 70 greatsword, dropped from [[Leaf Rhino|Leaf Rhinos]] in [[Blooming Plateau]]. It has an 18% critical chance and does 715 damage. When [[Upgrading|upgraded]] to +10, it does 1,001 damage.
+
+The drop rate for this item is 2%.
+
+==Trivia==
+* This greatsword is quite similar to [[Emerald Strike]].
+**Both '''Jade Blade''' and '''Emerald Strike''' have names based on different, green colored, valuable rocks.
+
+[[Category:Blooming Plateau]]
+[[Category:Drop Item]]
+[[Category:F8]]
+[[Category:Greatsword]]
+[[Category:Level 70]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:2HSword]]
+[[Category:Items]]

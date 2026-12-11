@@ -1,0 +1,54 @@
+{{Ability_infobox
+|image=<gallery>
+Summon Pistol.png | Icon
+Summon Pistol Old Icon.png | Old Icon
+Summon Pistol High Detail.png | High detail
+PistolLogo.png | Neon
+SummonPistol.gif | In-use
+</gallery>
+|type=Offensive
+|obtain= [[Ra, the Enlightener]]
+|damage= 600%
+<small>(35,000 base)</small>
+
+|cost=40%
+|description=Fire off a shot from a summoned pistol.
+|cooldown=4s}}
+
+==Overview==
+'''{{PAGENAME}}''' is a universal skill dropped by [[Ra, the Enlightener]] in [[Hypersiddia]]. When used, it deals 600% of the damage from the user's equipped weapon in a splash range, consuming 40% of the stamina bar and having a four second cooldown. If the user does not have a weapon equipped or their weapon does not exceed 35,000 damage after a 600% multiplier, the skill will deal 35,000 damage instead.
+
+The drop rate for this item is '''0.125% (1/800)'''.
+
+'''This cannot be traded.'''
+<br style="clear:both;" />
+
+==Trivia==
+*As of '''Version 136''', released '''November 22th, 2020''', '''Summon Pistol''' is no longer client-sided.
+*Originally, '''Summon Pistol''' was exclusively obtained from '''Ka''', however, the released of '''Hypersiddia'''<nowiki/>'s dungeon made it obtainable from '''Ra''', '''Da''' and '''Za'''.
+*Since '''December 30th, 2020''', '''Summon Pistol''' deals 24,000 damage for all weapons.
+**Prior to this, it dealt a flat 800% of the equipped weapon's damage, meaning that it could not be used without an active weapon.
+**As of '''August 7th, 2023''', this has since been changed to the (at the time) current damage.
+**This has been changed again during '''August 11th, 2023''' to it's current damage
+* This is the first skill to both be obtained as a drop and not be event-restricted.
+*Since '''Summon Pistol''' is skill drop, players have to manually check their [[skills]] tab in the inventory to check if it has been obtained.
+**This is no longer the case as skills appear as regular drops as of '''August 11th, 2023'''.
+*The ring that appears in the front of the barrel is a yellow version of '''Ka's''' ring.
+*'''Summon Pistol''' is a possible reference to '''Gun Gale Online''', with other possible references being the design of '''Hypersiddia''' and the '''Energy Blades'''.
+*'''Summon Pistol''' was the rarest drop in the game in terms of raw chance until the addition of [[Prismatic Apex]] which had a 0.04% drop chance.
+**When it was originally added, however, it had the lowest chance in the game's history, being 0.01%, tied with [[Summon Tree]]'s 0.01% drop chance from [[Birchman]].
+***It was later buffed to a 0.05% chance, though with the release of '''Hypersiddia'''<nowiki/>'s dungeon it was buffed once again to 0.1%.
+****And was further buffed to it's current 0.125%.
+*Despite being label<nowiki/>led as a pistol the model is a revolver.
+*When casting '''summon pistol''', the user will be unable to attack with their weapon for two seconds.
+*This skill is often complained about due to the lack of damage and strong usage of energy on the stronger floor 11/12 bosses.
+*This skill used to have a 220% multi before being changed to 255%.
+**It was further buffed on '''October 29th, 2023''' to 435% damage multiplier.
+***This makes '''Summon Pistol''' stronger than all the sword skills with the exception of [[Infinity Slash]].
+**As of '''December 25th, 2025''', '''Summon Pistol''' was buffed to a 600% damage multiplier.
+*'''Summon pistol''' was changed to drop only from '''Ra, the Enlightener''' on '''October 13th, 2026''', removing it from the drop table of: [[Da, the Demeanor]], [[Ka, the Mischief]], [[Wa, the Curious]], and [[Za, the Eldest]].
+**'''Da, the Demeaner''' and '''Ka, the Mischief''' were given their own 'summon firearm' skill drops on the same day, being [[Summon Minigun]] and [[Summon Rifle]] respectively. '''Wa, the Curious''' and '''Za, the Eldest''' were not given their own skill drops.
+
+[[Category:Skills]]
+[[Category:Information]]
+[[Category:F11]]

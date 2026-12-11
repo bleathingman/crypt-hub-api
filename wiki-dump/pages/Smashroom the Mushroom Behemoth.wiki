@@ -1,0 +1,52 @@
+== Overview ==
+{{Mob infobox
+|name = Smashroom the Mushroom Behemoth
+|image =Smash.png 
+|type = Boss
+|found = [[Entoloma Gloomlands]]
+|respawn time = 1m 30s
+|hp = 162,500
+|dmg = 650
+|exp = 1,838
+|vel = 1050 - 1200
+|drops = * [[Azurite Longsword]] [[File:Azurite Longsword.png|20x20px]]
+* [[Fist]] [[File:Fist.png|20x20px]]
+* [[Durendal]] [[File:Durendal.png|20x20px]]
+* [[Scarlet Katana]] [[File:Scarlet Katana.png|20x20px]]
+* [[Venom Etcher]] [[File:Venom Etcher.png|20x20px]]
+* [[Arcana Robe]] [[File:Arcana Robe.png|20x20px]]
+* [[Sapphire Platemail]] [[File:Sapphire Platemail.png|20x20px]]
+* [[Righteous Shield]] [[File:Righteous Shield.png|20x20px]]
+* [[Gilden Reach]] [[File:Gilden Reach In-game Icon.png|20x20px]]
+|description = This creature has the appearance of a mushroom, with its cap a deep blue with orange mushrooms dotted around various place of this beast. It has 3 black legs and 2 sandy large coloured arms, stone in texture with blue tendrils wrapping around one and some lying loose with bright yellow bulbs on the tip of each one
+}}
+'''Smashroom the Mushroom Behemoth''' is the boss of the [[Entoloma Gloomlands]]. It has a 3% chance of dropping [[Azurite Longsword]], [[Scarlet Katana]], [[Venom Etcher]], [[Arcana Robe]], [[Righteous Shield]], a 0.4% chance to drop [[Sapphire Platemail]] and a 0.25% chance of dropping [[Durendal]], [[Fist]], or [[Gilden Reach]] Additionally, defeating it grants access to the [[Blooming Plateau]].
+
+[https://www.youtube.com/watch?v=uV4UlcPPM44&t=2250s Smashroom the Mushroom Behemoth Location].
+
+==Strategy==
+<u>'''Option 1:'''</u>
+
+In order to defeat this boss a team of five to six people is recommended, so you can successfully defeat the boss.
+
+<u>'''Option 2:'''</u>
+
+An easy way to defeat '''Smashroom the Mushroom Behemoth''' alone is to lure it to the entrance of its room and attack it from a safe distance with either a long range weapon or by using weapon abilities.
+
+<u>'''Option 3:'''</u>
+
+'''Smashroom the Mushroom Behemoth''' can also be easily defeated by luring it to the one of the pairs of mushrooms on either side of the door to the portal room. By standing between the wall of the chamber and the mushrooms, '''Smashroom the Mushroom Behemoth''' will not be able to hit you yet you can hit it with most weapons. Rapiers work best for this strategy, though greatswords and katanas too, provided that you own their [[Animation Packs|animation packs]].
+
+==Trivia == 
+
+*Originally, this boss' name was just "'''Smashroom'''," which meant that it had the shortest name of any boss in the game. 
+**Currently, the shortest boss name is [[Atheon]], with only 6 letters.
+* '''Smashroom the Mushroom Behemoth''' has the most amount of rare drops out of any single enemy in the entire game - five including the [[Righteous Shield]].
+*As of '''Version 154''', damage to this boss is limited to a maximum of 11,375 per hit.
+**As of '''Version 178''', it was changed to be limited to a maximum of 8,125 per hit.
+
+[[Category:Boss]]
+[[Category:Entoloma Gloomlands]]
+[[Category:F7]]
+[[Category:Mobs]]
+[[Category:Dungeon]]

@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Peacekeeper.png | Icon
+Peacekeeper in-game.png | In-game
+</gallery>
+|type = Rapier
+|rarity = Common
+|level = 36
+|dmg = Clean: 225
+Max: 315
+|crit = 11%
+|cost=[[File:ShopVelIcon.png|20px]] 9,000
+|obtain = [[Advanced Shop]]
+|description = The color may represent the material was crafted by the pearl. It is a silver blade with a guard similar to the guard on some katanas such as the Klinge.
+}}
+
+== Overview ==
+'''Peacekeeper''' is a <span style="color:#AEAEAE">Common</span> level 36 rapier, purchasable for 9,000 Vel at the [[Advanced Shop]] in [[Arcadia]]. It has an 11% critical chance deals 225 damage. When [[Upgrading|upgraded]] to +10, it does 315 damage.
+
+== Trivia ==
+* The blade and filler are used in [[Blazeguard]], [[Salvaje]] and [[Frenzy]].
+* The Guard of the blade is similar to those on some katanas such as [[Klinge]], [[Florance]], [[Precipice Edge]], and [[Midnight Gleam Blade]].
+[[Category:Shop Item]]
+[[Category:Rapier]]
+[[Category:Advanced Shop]]
+[[Category:Common]]
+[[Category:Weapons]]
+[[Category:Level 36]]
+[[Category:Arcadia]]
+[[Category:F1]]
+[[Category:Items]]

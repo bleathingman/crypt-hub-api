@@ -1,0 +1,34 @@
+{{Unavailable|type=mini-boss}}{{Mob infobox
+|found = <s>[[Redveil Grove]]</s>
+|type = Mini-boss
+|hp = 125,000
+|dmg = 5% HP
+|exp = 175
+|drops =
+*[[Skeletal Skewer]] [[File:Skeletal Skewer.png|20x20px]]
+*[[Vindicator]] [[File:Vindicator.png|20x20px]]
+*[[Upgrade Protection Scroll]] [[File:Upgrade Protection Scroll.png|20x20px]]
+|vel = 100 - 301
+|image = Gorrockp.png
+|respawn time = 10s
+}}
+
+== Overview ==
+'''Gorrock the Grove Protector''' was one of two mini-bosses found in [[Redveil Grove]]. It had 125,000 HP and spawned every 10 seconds.
+
+When defeated, the player would obtain 175 [[Experience]] and 100 - 301 [[Vel]]. It had a 2% chance to drop [[Vindicator]], [[Skeletal Skewer]] or an [[Upgrade Protection Scroll]].
+
+This mini-boss was originally made in Thanksgiving of 2017 but was brought back on the 18th of January, 2020 with the remaster of '''Redveil Grove'''. Unfortunately, it was once again been removed with the 2022 remaster of <b>Redveil Grove</b>.
+
+== Trivia ==
+*'''Gorrock the Grove Protector''' was the second miniboss to have 4 health bars.
+** They had the same amount of HP as [[Sa'jun the Centurian Chieftain]] but dealt damage in a specific percentage for all players regardless of level or armour, just like other event enemies.
+*This mob moved very slowly compared to others, making it easy to outrun.
+*This mini-boss was commonly farmed for scrolls and especially the 2 powerful rare swords in the past.
+
+[[Category:F2]]
+[[Category:Redveil Grove]]
+[[Category:Mobs]]
+[[Category:Event Boss]]
+[[Category:Event]]
+[[Category:Mini-Boss]]

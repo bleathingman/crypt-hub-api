@@ -1,0 +1,58 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Redemption.png | Icon
+Redemption 1.png| In-game
+</gallery>
+| type = Rapier
+| level = 250
+| rarity = Burst
+| crit = 11%
+| dmg = Clean: 5,556
+Max: 13,890
+| obtain = [[Crystal Forge]]
+| abilities =
+* 19% Stamina Regeneration
+* 5% Health Regeneration
+| cost = Untradable
+| description =All foes in your path shall be run through with the unstoppable power of this blade.}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a level 250 <span style="color:#340001">Burst</span> rapier, crafted in the [[Crystal Forge]]. It has an 11% critical chance and does 5,556 damage. When [[Upgrading|upgraded]] to +25, it does 13,890 damage. In addition, it grants the user a 5% health regeneration and 19% stamina regeneration buff.
+
+To craft, it requires 1 Million [[Vel]] as well as the following non-upgraded items:
+*One [[Upgrade Crystal|Burst Upgrade Crystal]]. {{ItemIcon|Burst Upgrade Crystal}}
+*One [[Requiem]]. {{ItemIcon|Requiem}}
+*One [[Shatterthorn]]. {{ItemIcon|Shatterthorn}}
+*One [[Endless Light]]. {{ItemIcon| Endless Light}}
+
+== Trivia ==
+
+* Meteor Depths is designed by [https://www.roblox.com/users/2910590276/profile Endless_Eternal (Kakurikun)] and modelled by [https://www.roblox.com/users/309775741/profile YatoFett].
+* On November 25th, 2022, This weapon was buffed. Its base damage was increased from 3,662 to 4,375.
+**Initially, there was an error that meant the damage displayed was inaccurate. This was fixed on December 12th of the same year.
+** Shortly after, on November 28th, '''Meteor Depths'''' critical chance was increased from 11% to 13% and it gained a +12% health regeneration buff. However, its stamina regeneration buff was lowered from +17% to +12%.***Later, its damage was buffed further from 4,375 at base to 5,556. However, its critical chance was reverted back to 11%.
+****Then, around the release of [[Sector-235|Floor 12]], its health regeneration boost was nerfed to +5% health regeneration, however, its stamina regeneration boost was buffed to +19%.
+*This is one of the thickest rapiers in the game.
+**It is also one of the longest, only being surpassed by [[Laevateinn]] and [[Ordinance]]
+*Like the other Tier 1 <span style="color:#340001">Burst</span> weapons, this sword takes on characteristics of the swords used to make it.
+**The jagged, glowing-yellow designs may be from [[Shatterthorn]].
+**The spikes of [[Endless Light]] appear to be on the guard, although on '''Redemption''' they are more clawlike and organic-looking. 
+**The blade somewhat resembles two blades of [[Requiem]] fused together.
+**Although it is no longer included in the crafting recipes, the distinct, bat-wing-like design on the guard is taken from [[Vampiric Curse]].
+*'''Redemption'''<nowiki/>'s overall style and color scheme heavily resembles the [https://dungeonquestroblox.fandom.com/wiki/Soulstealer_Greatsword?so=search Soulstealer Greatsword] in [https://www.roblox.com/games/2414851778/Dungeon-Quest Dungeon Quest].
+
+[[Category:Burst]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Crystal Forge]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Rapier]]
+[[Category:Level 250]]
+[[Category:Health]]
+[[Category:Untradable]]

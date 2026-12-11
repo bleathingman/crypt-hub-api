@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Nirvana.png | Icon
+Nirvana New.png | In-game
+Nirvana In-game.png | In-game (Old)
+</gallery>
+|type= Limited Greatsword
+|rarity=Legendary
+|level=275
+|dmg=Clean: 8,650
+Max: 17,300
+|crit=18%
+|abilities=*+15% Health Regeneration
+*+15% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 7,000,000
+|obtain=[[Frosty Fields]]
+|description=TBA}}
+
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 275 Greatsword, purchasable for 7,000,000 Vel from the [[Frosty Fields Exclusive Shop]]. It has an 18% critical chance and does 8,650 damage. When [[Upgrading|upgraded]] to +20, it does 17,300 damage. In addition, it grants the user a +15% health regeneration buff and +15% stamina regeneration buff.
+
+==Trivia==
+
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Greatsword]]
+[[Category:Level 275]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Frosty Fields]]

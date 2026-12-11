@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Slate.png | Icon
+Slateingame.png | In-game
+Slate sbo.png | SBO
+</gallery>
+|level = 67
+|dmg = Clean: 677
+Max: 947
+|type = Greatsword
+|rarity = Common
+|cost=[[File:ShopVelIcon.png|20px]] 42,500
+|crit=18%
+|obtain= [[Helmfirth Weapon Shop]]
+|description=A sword created from heavily compressed rock, polished and sanded to be almost like metal in appearance.}}
+== Overview ==
+<b>Slate</b> is a <span style="color:#AEAEAE">Common</span> level 67 greatsword, purchasable for 42,500 [[Vel]] in [[Helmfirth]]. It has an 18% critical chance and does 677 damage. When [[Upgrading|upgraded]] to +10, it does 947 damage.
+
+== Trivia ==
+
+*'''Slate''' is a returning sword from ''Swordburst Online''.
+* The hilt of '''Slate''' is identical to that of [[Crystalerium Blade]].
+
+[[Category:Common]]
+[[Category:F6]]
+[[Category:Greatsword]]
+[[Category:Helmfirth]]
+[[Category:Level 67]]
+[[Category:Shop Item]]
+[[Category:Weapons]]
+[[Category:2HSword]]

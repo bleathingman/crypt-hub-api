@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item_infobox
+| name= Frost Slayer
+| type= Katana
+| rarity= Tribute
+| level= 30
+| dmg= 1,500
+| crit= 10%
+| obtain= [[Gift System 2026|Gift of Sorrowful Solace]]
+| abilities = *+20% Health Regeneration
+*+15% Stamina Regeneration
+| image = <gallery>
+Frost Slayer.png | Icon
+Frost Slayer ING.png | In-game
+Frost Slayer ING GIF.gif | Effect
+</gallery>
+|cost=untradeable}}
+==Overview==
+<b>{{PAGENAME}}</b> is a {{Tribute}} level 30 Katana, obtained from opening the [[Gift System 2026|Gift of Sorrowful Solace]] during the [[Gift System 2026|2026 Gift Hunt]]. It has an 10% critical chance and does 1,500 damage. This weapon cannot be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a +20% health regeneration and +15% stamina regeneration buff.
+
+The drop rate for this item is '''100%''' when opening the '''Gift'''.
+
+[[Category:Tributes]]
+[[Category:Tribute]]
+[[Category:Level 30]]
+[[Category:Event]]
+[[Category:Katana]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]

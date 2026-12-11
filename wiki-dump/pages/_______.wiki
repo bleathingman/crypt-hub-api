@@ -1,0 +1,40 @@
+{{Mob infobox
+|name = ???????
+|image = <gallery>
+New Shadow Ent.png | Current Model
+Shadow Ent.png | Previous Model
+Real name.png | Previous Model's Nametag
+</gallery>
+|type = Mob
+|found = *[[Hypersiddia]]
+*[[HighwayIntersection]]
+*[[Cybernetic Citadel]]
+|respawn time = 30s
+|hp = 297,500
+|exp = 1100
+|vel = 150 - 750
+|drops = * [[Blackout]] [[File:Blackout.png|20x20px]]
+* [[Voidripper]] [[File:Voidripper.png|20x20px]]
+* [[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=
+|dmg=5,500}}
+
+==Overview==
+The '''???????''', also known as the '''Amalgamate ''', is a mob found in [[Hypersiddia]]. When defeated, it grants the player 1,100 [[Experience]] and may drop [[Blackout]], [[Voidripper]], or [[Upgrade Crystal|Legendary Upgrade Crystal]].
+
+==Trivia==
+* As part of '''Hypersiddia'''’s Dungeon Update, <b>{{PAGENAME}}</b> has been given a new model, which has a similar color palette to the [[Shadow Figure]]. 
+**Its model seems to be some sort of huge, mutated creature, having parts similar to the [[Reaper]] and [[Mortis the Flaming Sear]] with several glowing, purple eyes.
+**Due to the remodel, it is the second largest mob in the game, only beaten by [[Rogue Android]] which has a similar stature to its original model.
+**The original '''???????''' was a reskin of the [[Ent]] from [[Va' Rok]] that was resized.
+*'''???????''' is the only mob to lack any numbers or letters in its name.
+*The admin who discovered the name of the <nowiki>''</nowiki>'''???????'''<nowiki>'' has gone to name the 3 ''</nowiki>'''???????'''<nowiki>''</nowiki> that were once in the [[Miniboss Arena]] as 'jim', 'jimmy', and 'jimbo'.
+**Since the dungeon update for '''Floor 11''', these were replaced with '''Rogue Androids'''.
+*This is one of the hardest-hitting enemies in the game, dealing over twice as much damage per hit as [[Baal, The Tormentor|Baal, the Tormentor]] and the [[Gargoyle Reaper]].
+**It does, however, attack significantly slower than them.
+*This mob does not have any collision hitbox, similar to the [[Bat]].
+[[Category:Mobs]]
+[[Category:Hypersiddia]]
+[[Category:F11]]
+[[Category:HighwayIntersection]]
+[[Category:Cybernetic Citadel]]

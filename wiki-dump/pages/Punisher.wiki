@@ -1,0 +1,51 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Punisher.png | Icon
+Punisher In-game.png | In-game
+Jbkkjjsjsjsjsjsjs.gif | In-game gif
+Punisher Render.jpg | Render
+</gallery>
+| type = Punisher <small>(Spear)</small>
+| level = 300
+| rarity = Tribute
+| crit = 50%
+| dmg = Clean: 12,500
+Max: 25,000
+| obtain = [[Sector-235]]
+| abilities =
+*  12% Health Regeneration
+*  12% Stamina Regeneration
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a level 300 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] spear, dropped from all mobs/chests in [[Sector-235]]. It has a 50% critical chance and does 12,500 damage. When [[Upgrading|upgraded]] to +20, it does 25,000 damage. In addition, it grants the user a +12% health and stamina regeneration buff.
+
+The drop rate for this item is:
+*0.002% (1/50,000) from [[Sector-235|normal mobs]]. [[File:Elite Scav..png|20x20px]]
+*0.003% (1/33,333) from [[Sector-235|4 mini-bosses]]. [[File:MinibossIcon.png|20x20px]][[File:MinibossIcon.png|20x20px]][[File:MinibossIcon.png|20x20px]][[File:MinibossIcon.png|20x20px]]
+*0.006% (1/16,666) from [[Chests|Ancient Chests]]. [[File:AncientC.png|20x20px]]
+*0.008% (1/12,500) from [[Chests|Ancient Wood Chest]]. [[File:AncientWoodenChest.png|20x20px]]
+*0.006% (1/16,666) from [[Suspended Unborn]]. [[File:BossIcon.png|20x20px]]
+*0.006% (1/16,666) from [[Atheon]]. [[File:BossIcon.png|20x20px]]
+
+==Trivia==
+*This spear is the first level 300 <span style="color:#AB8C42">Tribute</span> to drop from mobs.
+*This is also the 2nd [[Tributes|<span style="color:#AB8C42">Tribute</span>]] spear to be released.
+*The '''Punisher''' is 10 levels higher compared to the other tributes of the same floor, [[Derezzed Dark Disc]], [[Destined Dark Disc]], [[Daunted Dark Disc]] and [[Divulged Dark Disc]].
+**It has a lower critical rate than the [[Blitzvollmond]], which has 63% for some reason.
+
+[[Category:Level 300]]
+[[Category:Tributes]]
+[[Category:Spear]]
+[[Category:F12]]
+[[Category:Sector-235]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Tribute]]
+[[Category:Items]]

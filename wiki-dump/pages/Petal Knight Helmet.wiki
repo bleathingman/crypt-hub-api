@@ -1,0 +1,24 @@
+{{ItemID}}
+{{Item infobox
+|type = Accessory (Helmet)
+|image = <gallery>
+Petal Knight Helmet.png | Icon
+Petalknighthelmetingame.png | In-game
+</gallery>
+|abilities =
++10% Stamina Regeneration
+|rarity = Uncommon
+|level = 70
+|obtain = [[Petal Knight]]
+|def=700}}
+==Overview==
+<b>{{PAGENAME}}</b> are an <span style="color:#2BAA44">Uncommon</span> level 70 accessory dropped by [[Petal Knight]]. It grants the user a +10% stamina regeneration buff and 700 Defense.
+
+The drop rate for this item is 2%.
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:F8]]
+[[Category:Blooming Plateau]]
+[[Category:Uncommon]]
+[[Category:Stamina]]

@@ -1,0 +1,68 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Dragon Pals Icon.png|centre|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Bunny
+!In-game image
+!In-game gif
+|-
+{{Pets Gallery
+| title = Toxic Dragon
+| icon = Toxic Dragon.png
+| image1 = "???".png
+| image2 = ToxicDragon Gif.gif
+| stats = +4% Speed Boost
+}}
+|-
+{{Pets Gallery
+| title = Frozen Dragon
+| icon = Frozen Dragon.png
+| image1 = "???".png
+| image2 = Ice Dragon.gif
+| stats = +8% Speed Boost
+}}
+|-
+{{Pets Gallery
+| title = Crimson Dragon
+| icon = Crimson Dragon.png
+| image1 = "???".png
+| image2 = Crimson Dragon.gif
+| stats = +8% Speed Boost
+}}
+|-
+{{Pets Gallery
+| title = Enchanted Dragon
+| icon = Enchanted Dragon.png
+| image1 = "???".png
+| image2 = EnchantedDragonGIF.gif
+| stats = +8% Speed Boost
+}}
+|-
+{{Pets Gallery
+| title = Divine Dragon
+| icon = Divine Dragon.png
+| image1 = Divine Dragon in game.png
+| image2 = Divine Dragon In-game GIF.gif
+| stats = +12% Speed Boost
+}}
+|-
+{{Pets Gallery
+| title = Void Dragon
+| icon = Void Dragon.png
+| image1 = Void Dragon In-game.png.png
+| image2 = Void Dragon In-game GIF.gif
+| stats = +12% Speed Boost
+}}
+|}
+
+==Trivia==
+*Originally, the '''Dragon Pals''' were not going to have stat buffs, but it was announced that they will have Speed and/or Damage buffs in the next publish.
+**The damage buff was a mistake.
+
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Companions]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Accessory]]

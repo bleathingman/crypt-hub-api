@@ -1,0 +1,37 @@
+{{ItemID}}
+== Overview ==
+{{Item infobox
+|type = Silver Age Katana (Katana)
+|image = <gallery>
+Shirubaeiji.png | Icon
+Shirubaeiji in-game fixed.png | In-game
+Shirubaeiji in-game.png | In-game (Old)
+</gallery>
+|dmg = Clean: 66
+Max: 105
+|crit = 15%
+|rarity = Rare
+|level = 15
+|obtain = [[Rahjin the Thief King]]
+|cost=None|description= }}'''Shirubaeiji''' is a <span style="color:#117CAE">Rare</span> level 15 katana, dropped by [[Rahjin the Thief King]] in the [[Virhst Woodlands]]. It has a 15% critical chance and deals 66 damage. When [[Upgrading|upgraded]] to +10, it does 92 damage.
+
+The drop rate for this item is 1%.
+
+== Trivia ==
+
+* For some reason this sword was held backwards on release. This has since been corrected.
+*'''{{PAGENAME}}''''s design could originate from [https://onepiece.fandom.com/wiki/Roronoa_Zoro Roronoa Zoro]'s [https://onepiece.fandom.com/wiki/Wado_Ichimonji Wado Ichimonji] from '''One Piece'''
+**It could also originate from [https://devilmaycry.fandom.com/wiki/Vergil Vergil]'s [https://devilmaycry.fandom.com/wiki/Yamato Yamato] from the '''Devil May Cry''' series, however only the color of the handle matches.
+**It could also be based off a normal, generic katana.
+*Despite being a <span style="color:#AEAEAE">common</span> item, this sword has a drop rate of 1%, even lower than <span style="color:#117CAE">rare</span> boss drops.
+**This is likely because '''Shirubaeiji''' was most likely intended to be a <span style="color:#117CAE">rare</span> drop. 1% is the standard drop rate of <span style="color:#117CAE">rare</span> items from regular mobs. Additionally, it is the only non-<span style="color:#117CAE">rare</span> Lvl 15 drop and it has the same base damage as the other <span style="color:#117CAE">rare</span> Lvl 15 weapons.
+**As of '''December 24th, 2023''', it now has the rarity: <span style="color:#117CAE">rare.</span>
+
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:F1]]
+[[Category:Katana]]
+[[Category:Virhst Woodlands]]
+[[Category:Boss Drop]]
+[[Category:Level 15]]
+[[Category:Common]]

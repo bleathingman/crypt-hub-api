@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox
+|name=Sokashi
+|image=<gallery>
+Sokashi Icon.png | Icon
+SokashiInGame.png | In-game
+</gallery>
+|type=Katana
+|rarity=Rare
+|level=250
+|dmg=Clean: 5,556
+Max: 8,889
+|crit=15%
+|cost=None
+|obtain=[[Bat]]
+|description=TBA
+|abilities=*+8% Health regeneration
+*+8% Stamina regeneration}}
+== Overview ==
+'''Sokashi''' is a <span style="color:#117CAE">Rare</span> level 250 katana, dropped by [[Bat]] in [[Sector-235]]. It has a 15% critical chance and does 5,556 damage. When [[Upgrading|upgraded]] to +15, it does 8,889 damage. In addition, it grants the user a +8% health and stamina regeneration buff.
+
+The drop rate for this item is 1%.
+
+== Trivia ==
+
+[[Category:Rare]]
+[[Category:Katana]]
+[[Category:Level 250]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Weapons]]

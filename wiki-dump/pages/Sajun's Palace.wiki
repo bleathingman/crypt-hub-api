@@ -1,0 +1,66 @@
+{{Location infobox
+|image = 
+<gallery>
+Sajun's Palace.png | Preview
+Sajun's P.png | Boss-Room
+</gallery>
+|floor = [[Desolate Dunes|F5]]
+|level = 48 - 50
+|theme = F5
+|type = Inhabited
+|inhabitants = *[[Green Patrolman]]
+*[[Patrolman Elite]]
+*[[Centaurian Defender]]
+*[[File:BossIcon.png|20x20px]] [[Sa'jun the Centurian Chieftain]]
+}}
+==Overview==
+The '''Sajun's Palace''' are an area in [[Desolate Dunes]].
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c58f38" | Enemy
+! style="text-align:center; background-color: #c58f38" | Respawn Time
+! style="text-align:center; background-color: #c58f38" | Health
+! style="text-align:center; background-color: #c58f38" | Exp
+! style="text-align:center; background-color: #c58f38" | Damage
+! class="unsortable" style="text-align:center; background-color: #c58f38" | Vel
+! class="unsortable" style="text-align:center; background-color: #c58f38" | Drops
+|-
+|[[Green Patrolman]]
+|30s
+|10,000
+|205
+|300
+|150 - 175
+| {{ItemIcon|Sandgem Blade}}
+|-
+|[[Patrolman Elite]]
+|30s
+|12,000
+|220
+|430
+|150 - 175
+| {{ItemIcon|Sandstorm}} {{ItemIcon|Ruby Pillar}}
+|-
+|[[Centaurian Defender]]
+|30s
+|20,000
+|300
+|400
+|150 - 200
+| {{ItemIcon|Sunray Buster}} {{ItemIcon|Fiery Sabre}} {{ItemIcon|Sandstone Spear}} {{ItemIcon|Stamina Regen Necklace}}
+|-
+|[[File:BossIcon.png|20px]] <b>[[Sa'jun the Centurian Chieftain]]</b>
+|1m 30s
+|125,000
+|1,088
+|750
+|900 - 1125
+| {{ItemIcon|Lightning Hammer}} {{ItemIcon|Flame Hammer}} {{ItemIcon|Sand Aerosol}} {{ItemIcon|Voltbrand}} {{ItemIcon|Solar Flare}} {{ItemIcon|Necromancer's Plate}} {{ItemIcon|Sunscorched}} {{ItemIcon|Sa'jun's Helmet}} {{ItemIcon|Wooden Bulwark Shield}}
+|}
+
+[[Category:F5]]
+[[Category:Desolate Dunes]]
+[[Category:Locations]]
+[[Category:Level 48]]
+[[Category:Level 50]]

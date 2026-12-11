@@ -1,0 +1,59 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Ame no Habakiri.png | Icon
+Feathery Cutter of Heaven ingame.png | In-game
+Ame no habakiri Early.png | Early Concept
+Ame no habakiri colourless .png | Early Model
+Art Habakiri.png | Fan art
+</gallery>
+| type = Katana
+| level = 300
+| rarity = Burst
+| crit = 15%
+| dmg = Clean: 9,958
+Max: 24,895
+| obtain = [[Crystal Forge]]
+| abilities =
+* 50% Health Regeneration
+* 30% Stamina Regeneration
+| cost = Untradable
+| description =A replica of the ancient katana once wielded by Susanoo. Its true power is yet to be reached.}}
+== Overview ==
+<b>{{PAGENAME}}</b> (天羽々斬) is a level 300 <span style="color:#340001">Burst</span> katana, crafted in the [[Crystal Forge]]. It has a 15% critical chance and does 9,958 damage. When [[Upgrading|upgraded]] to +25, it does 24,895 damage. In addition, it grants the user a 50% health regeneration buff and a 30% stamina regeneration buff.
+
+To craft, it requires 6 Million [[Vel]] as well as the following non-upgraded items: 
+*Two [[Upgrade Crystal|Burst Upgrade Crystals]]. {{ItemIcon|Burst Upgrade Crystal}}
+*Three [[Ringblade|Ringblades]]. {{ItemIcon|Ringblade}}
+*One [[Worldslayer]]. {{ItemIcon|Worldslayer}}
+*One [[Kurenai]]. {{ItemIcon|Kurenai}}
+*Two [[Kineto]]. {{ItemIcon|Kineto}}
+
+== Early Concept ==
+According to '''Kakurikun''', the '''Ame no Habakiri''' was first created around the [[Spooky Hollow (SB2 Event)|2022 Halloween Event]] where it was planned to be an additional drop from the [[Alpha Werewolf]] for the second part of the event. The intended design for the '''Ame no Habakiri''' was actually a deep red, flesh looking demonic sword with an oni mask attached on its guard, seen in the early concept image.
+
+As it went unused in the event, '''Kakurikun''' thought of remaking '''Soulrender'''. Luckily enough, he took [[Sector-235|Floor 12]] as an opportunity to finally add it in. '''Kakurikun''' then discussed with '''Yamikoza''' about the '''Ame no Habakiri'''<nowiki/>'s new design and gave him directions. Instead of scrapping the demonic style, the design is later used on [[Tsumukari Muramasa]], a legendary limited katana debuted in the [[Spooky Hollow 2023 (SB2 Event)|2023 Halloween Event]].
+
+The '''Ame no Habakiri''' is the combination of the first and second models of '''Soulrender''' with two pairs of neon wings attached to its tsuba in an X-shape, fitting its title.
+
+== Trivia ==
+* The '''Ame no Habakiri''' is designed by [https://www.roblox.com/users/2910590276/profile Endless_Eternal (Kakurikun)] and modelled by [https://www.roblox.com/users/408231278/profile Yamikoza].
+* The '''Ame no Habakiri''' resembles a significantly stronger form of [[Soulrender]]. Despite this, '''Soulrender''' is not used to create it.
+* The Ame no Habakiri (天羽々斬/あめのはばきり, Amenohabakiri), literally meaning "Feathery Cutter of Heaven"), is one of the most well-known Totsuka no Tsurugi, appearing as a blade in Japanese mythology wielded by the Shinto god, Susanoo to slay the legendary Yamata no Orochi, a monster serpent. "Haba" (羽々?) while using the kanji for "feather/wing", is also an archaic term for "big snake/great serpent" (Orochi).
+* Similar to [[Exodus]], [[Judgement]], [[Laevateinn]], [[Gungnir]] and [[Rapture]], '''Ame no Habakiri''' emits light when equipped.
+*'''{{PAGENAME}}''''s original concept is now used for [[Tsumukari Muramasa]]. 
+
+[[Category:Katana]]
+[[Category:Burst]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Crystal Forge]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Level 300]]
+[[Category:Untradable]]
+[[Category:Stamina]]

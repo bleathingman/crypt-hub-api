@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+GloomShroom Blade.png | Icon
+Screen_Shot_2017-12-10_at_4.40.40_PM.png| In-game
+</gallery> 
+|type = Longsword
+|obtain = [[Gloom Shroom]]
+|level = 59
+|rarity = Uncommon
+|crit = 12%
+|dmg = Clean: 584
+Max: 817
+|description=A purple and blue longsword created out of mushrooms so compressed that it is stronger than solid steel.}}
+
+== Overview ==
+[[GloomShroom Blade]] is a level 59 <span style="color:#2BAA44">Uncommon</span> longsword dropped by[[Gloom Shroom | Gloom Shrooms]] in [[Entoloma Gloomlands]]. It has a 12% critical chance and deals 584 damage. When [[Upgrading|upgraded]] to +10, it does 817 damage.
+
+The drop rate for this item is 2%
+
+== Trivia ==
+
+* This sword's blade has a similar color scheme to [[Amethyst Greatsword]], but inverted
+
+[[Category:Drop Item]]
+[[Category:Entoloma Gloomlands]]
+[[Category:F7]]
+[[Category:Level 59]]
+[[Category:Longsword]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:1HSword]]

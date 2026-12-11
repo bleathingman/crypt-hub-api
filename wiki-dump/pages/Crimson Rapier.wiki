@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Crimson Rapier.png| Icon
+Crimson Rapier in-game.png |In-game
+</gallery>
+|type = [[:Category: Rapier | Rapier]]
+|obtain = [[Intermediate Shop]]
+|level = 15
+|rarity = Common
+|crit = 11%
+|dmg = Clean: 38
+Max: 53
+|cost=[[File:ShopVelIcon.png|20px]] 1,250
+|description = The blade of the Rapier is a dark tone of red, on the red blade, is a smaller yellow blade/decor, the handle is a dark shade of brown and the base of the Rapier has a lighting effect, but it is not as large as Eclipse's or Pearl Engaurde.
+}}
+
+== Overview ==
+'''Crimson Rapier''' is a <span style="color:#AEAEAE">Common</span> level 15 rapier, purchasable for 1,250 Vel at the [[Intermediate Shop]] in [[Arcadia]]. It has an 11% critical chance and deals 38 damage.  When [[Upgrading|upgraded]] to +10, it does 53 damage.
+
+== Trivia ==
+* This weapon has a similar model to [[Eclipse]].
+*This weapon shares a model with [[Pearl Enguarde]].
+
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:Intermediate Shop]]
+[[Category:Level 15]]
+[[Category:Rapier]]
+[[Category:Shop Item]]
+[[Category:Weapons]]

@@ -1,0 +1,46 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.25|type=item}}
+{{Item_infobox
+|name=Sakura's Demise
+|type=Final Exit <small>(Longsword)</small>
+|rarity=Legendary
+|level=375
+|dmg=Clean: 22,450
+Maxed: 44,900
+|crit=12%
+|obtain=[[Azeis, Spirit of the Blossom]]
+|image=<gallery>
+Sakura's Demise.png | Icon
+Sakura's Demise In-game.png | In-game
+Sakura's Demise GIF.gif | Aura Effect
+Sakura’s Demise Render.png | Render (Old)
+</gallery>
+|abilities=
+*+20% health regeneration
+*+20% stamina regeneration
+}}
+
+==Overview==
+{{PAGENAME}} is a <span style="color:#970DAA">Legendary</span> level 375 longsword dropped by [[Azeis, Spirit of the Blossom]] in [[Eternal Garden]]. It has a 12% critical chance and deals 22,450 damage. When upgraded to +20, it deals 44,900 damage. In addition, it grants the user a +20% health regeneration and a +20% stamina regeneration buff.
+
+The drop rate for this item is '''0.125% (1/800)'''.
+
+== Trivia==
+*Like the other weapon drops from [[Azeis, Spirit of the Blossom]], '''{{PAGENAME}}''' also has a unique built-in aura.
+*Originally, this weapon was yellow instead of pink (see old render image above).
+
+[[Category:Longsword]]
+[[Category:Legendary]]
+[[Category:1HSword]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Eternal Garden]]
+[[Category:Boss Drop]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:F12.25]]

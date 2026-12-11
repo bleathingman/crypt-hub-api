@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|image=<gallery>
+Cccccccqwrsedsdfsfsdfsdf.png | Icon
+Rocking.png | In-game
+</gallery>|obtain=[[Redveil Grove|Any mob in Redveil Grove]]|level=-1|rarity=Common|type=Happy Birthday Yato! <small>(Longsword)</small>|crit=-1%|dmg=Clean: -915|cost=N/A|description=limited time for yato's birthday|name=Rock|abilities=-2025% health regeneration
+-2025% stamina regeneration}}
+
+== Overview ==
+'''Rock''' is a <span style="color:#AEAEAE">Common</span> level -1 longsword, dropped from every mob in [[Redveil Grove]] for a limited time. It has a -1% critical chance and deals -915 damage. It cannot be [[Upgrading|upgraded]]. In addition, it grants the user a -2025% health regeneration buff and a -2025% stamina regeneration buff. 
+
+The drop rate for this item is '''1% (1/100)'''.
+
+== Trivia ==
+
+* This item was added to the game on '''September 21st, 2025''' in celebration of Swordburst 2's lead developer's birthday: YatoFett.
+** His birthday is actually on '''September 15th'''.
+* Since this weapons deals ''negative'' damage, it will actually ''heal'' instead of deal damage. However, no damage number will appear.
+* If paired with [[Hellfire Pumpkin]], you can actually damage yourself whenever you hit any mob.
+
+[[Category:Common]]
+[[Category:Items]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Redveil Grove]]
+[[Category:F2]]
+[[Category:Level 1]]
+[[Category:Event]]

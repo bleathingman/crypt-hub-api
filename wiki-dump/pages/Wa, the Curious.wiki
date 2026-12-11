@@ -1,0 +1,34 @@
+{{Mob_infobox
+|name = {{PAGENAME}}
+|image = wawa.png
+|type = Mob
+|found = 
+* [[Hypersiddia]]
+* [[Lair of Deceit]]
+|respawn time = 30s
+|hp = 812,500
+|exp = 1,750
+|vel = 150 - 1,500
+|drops = * [[Upgrade Crystal]] [[File:Uncommon Upgrade Crystal.png|20x20px]] [[File:Rare Upgrade Crystal.png|20x20px]][[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=A sibling weaker than her brothers. A small head with sparkling eyes, bright pink cheeks and a little glowing crown on top, she appears to be curious of everything.|dmg=1750}}
+
+== Overview==
+<b>{{PAGENAME}}</b> is a (Secret) mob found in [[Hypersiddia]]. When defeated, she grants the player 1,750 [[Experience]] and may drop [[Uncommon Upgrade Crystal]], [[Upgrade Crystal|Rare Upgrading Crystal]] or  [[Legendary Upgrade Crystal]].
+
+==Trivia==  
+*Given her small size and low health, <b>Wa</b> is likely a younger variant or sibling of the main miniboss trio ([[Ra, the Enlightener|Ra]], [[Ka, the Mischief|Ka]], and [[Da, the Demeanor|Da]]) and [[Za, the Eldest|Za]].
+*This mob is canonically a female.
+*Due to how hidden she is, '''Wa''' is not well-known.
+*'''Wa''' is likely a joke relating to the number of -a minibosses in '''Hypersiddia''' and the theme among them of being siblings of differing age.
+**Additionally, the name also came from the noise small children and babies often make, 'wa', further linking to the theme of different ages.
+*Despite being a regular mob, she has more health than most of the mobs in '''Hypersiddia'''.
+*She was the third mob to drop a skill after [[Birchman]] and [[Treehorse]].
+*Summon Pistol was removed from Wa, the Curious's drop table on '''October 13th, 2026'''.
+[[Category:F11]]
+[[Category:Mobs]]
+[[Category:Hypersiddia]]
+[[Category:Dungeon]]
+[[Category:Lair of Deceit]]
+[[Category:Mob]]
+[[Category:Seer]]
+[[Category:Female]]

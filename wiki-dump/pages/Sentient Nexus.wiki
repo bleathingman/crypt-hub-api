@@ -1,0 +1,49 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Sentient Nexus.png | Icon
+Sentient Nexus Highlight New.png | In-game
+Sentient Nexus ingame.png | In-game (Old)
+Sentient Nexus In-game GIF.gif | Aura GIF
+Sentient Nexus In-game Old.jpg | In-game (Oldest)
+</gallery>
+| type = Caff's [[Tributes|Tribute]] <small>(Greatsword)</small>
+| level = 200
+| rarity = Tribute
+| crit = 54%
+| dmg = Clean: 4,375
+Max: 8,750
+| obtain = [[Va' Rok]]
+| abilities =
+*+2% Stamina Regeneration
+*+2% Health Regeneration
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a level 200 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] greatsword, dropped from all mobs/chests in [[Va' Rok]]. It has a 54% critical chance and does 4,375 damage. When [[Upgrading|upgraded]] to +20, it does 8,750 damage. In addition, it grants the user a +2% stamina and health regeneration buff.
+
+The drop rate for this item is:
+*0.0025% (1/40,000) from [[Va'Rok|normal mobs]]. [[File:Undeadw.png|20x20px]]
+*0.006% (1/16,666) from [[Chests|Iron Chests]]. [[File:Silver Chest.png|20x20px]]
+*0.008% (1/12,500) from [[Chests|Gold Chests]]. [[File:Golden Chest.png|20x20px]]
+*0.005% (1/20,000) from [[Gargoyle Reaper]]. [[File:MinibossIcon.png|20x20px]]
+*0.005% (1/20,000) from [[Polyserpant]]. [[File:MinibossIcon.png|20x20px]]
+
+==Trivia==
+*Based off of Caffbtglp's contributor weapon called [[Code.error]].
+*<b>Sentient Nexus</b> was revamped on '''June 17th, 2023'''.
+**In addition it added 3 light blue rings around the blade which have a particle and some color changes near the guard.
+
+[[Category:Level 200]]
+[[Category:Tributes]]
+[[Category:Greatsword]]
+[[Category:F9]]
+[[Category:Va' Rok]]
+[[Category:Boss Drop]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Weapons]]
+[[Category:Tribute]]
+[[Category:2HSword]]

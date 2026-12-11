@@ -1,0 +1,2518 @@
+==Overview==
+This page explains how sword skill damage is calculated in the game, using each weapon's base damage as a starting point.
+
+'''NOTE:''' The information regarding dual wielding will only detail the damage statistics for wielding the same weapon.
+
+To calculate the damage of two different weapons, add the base damage of both weapons, divide the result by 2, and then multiply it by x3.3 if dual wielding or x7 if using a single weapon.
+
+Additional comment: The (Clean) and (Max) labels refer to the weapon’s state—whether it is unmodified or fully upgraded when calculating the sword skill damage. Critical hits are not counted since they simply double the damage of any weapon.
+
+'''To calculate the total damage of an ability, this simple formula is used:'''
+
+'''<center><big><math>FD = WD * SM</math></big></center>'''
+
+Where:<br>
+*''FD ='' Final Damage
+*''WD ='' Weapon Damage
+*''SM ='' Skill Multiplier
+
+==Skill Table==
+
+{| class="article-table" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: left; color: #ffffff; font-size: 14px;"
+|-
+! Skill
+! Multiplicador<br>Total (No Crit.)
+! With [[Cursed Enhancement|CE]]
+! Hits
+! Damage
+! Suitable
+|-
+|[[Sweeping Strike]]
+| x300%
+| x750%
+| x1
+| Moderate
+| Normal/Non-Event Mobs
+|-
+|[[Whirlwind Spin]]
+| x400%
+| x1,000%
+| x1
+| Moderate
+| Normal/Non-Event Mobs
+|-
+|[[Downward Smash]]
+| x275%
+| 687.5%
+| x1
+| Low
+| Normal/Non-Event Mobs
+|-
+|[[Leaping Slash]]
+| x330%
+| x825%
+| x1
+| Moderate
+| Normal/Non-Event Mobs
+|-
+|[[Piercing Dash]]
+| x320%
+| x800%
+| x1
+| Moderate
+| Normal/Non-Event Mobs
+|-
+|[[Beam Rush]]
+| x330%
+| x825%
+| x1
+| Low
+| Normal/Non-Event Mobs
+|-
+|[[Reaper Frenzy]]
+| x100% 
+| x250%
+| x8
+| Moderate
+| Normal/Non-Event Mobs
+
+|-
+|[[Infinity Slash]]
+| x700%
+| x1,750%
+| x3
+| High
+| Normal/Non-Event Mobs
+|-
+|[[Summon Pistol]]
+| x600%
+| x1,500%
+| x1
+| Moderate
+| Normal/Non-Event Mobs
+|-
+|[[Swordstorm Chain]]
+| x1,400%
+| x3,500%
+| x14
+| Very High
+| Any occasion
+|-
+|[[Meteor Shot]]
+| x935%
+| x2,337.5%
+| x6
+| Very High
+| Any occasion
+|-
+|[[Vampiric Rampage]]
+| x25%
+| x62.5%
+| Varies
+| Very Low
+| Occasion of a event mob
+|-
+|[[Everfrost Strike]]
+| x350%
+| x875%
+| x1
+| Moderate
+| Normal/Event Bosses
+|-
+|[[Cursed Enhancement]]
+| x250%
+| -
+| Varies
+| Very High
+| Any occasion
+|}
+
+==Skill Example==
+
+{| class="article-table" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: left; color: #ffffff; font-size: 14px;"
+|-
+! Skill
+! Weapon
+! Damage
+! Total
+! With [[Cursed Enhancement|CE]]
+|-
+| [[Sweeping Strike]]
+| [[Mechanic Edge]]
+| 69,420 (Max)
+| 208,260
+| 520,650
+|-
+| [[Whirlwind Spin]]
+| Dual [[Mechanic Edge]]s
+| 69,420 (Max)
+| 277,680
+| 694,200
+|-
+| [[Downward Smash]]
+| [[Opposer]]
+| 50,612 (Max)
+| 139,183
+| 347,957
+|-
+| [[Everfrost Strike]]
+| [[Opposer]]
+| 50,612 (Max)
+| 177,142
+| 442,855
+|}
+<!--
+
+
+
+I'm not going to update that ._.
+
+
+
+==Overview==
+This page lists the damage of all the weapons within the game when you use their sword skill special.
+
+'''NOTE:''' The information and data on the table below for dual wielding will only detail the damage statistics of the same weapon being wielded.
+
+To calculate the damage of two different weapons. Add the base damage of both weapons then divide the added result by 2 then multiply it by x3.3 or x7, depending on if you are dual wielding or not.
+
+'''''Additional comment: The (Clean) and (Max) brackets below stand for the weapon if its maxed out or clean when calculating the weapon sword skill damage. Critical isn't counted since its any weapon damage x2.'''''
+
+<tabber>
+|-|Longswords (x3)=
+{| class="article-table" style="width: 100%;" cellspacing="1" cellpadding="1" border="0"
+! Name !! Lv. !! Crit !! Special damage
+(Clean Weapon)
+! Special damage 
+(Max Weapon)
+|-
+|[[File:Steel Longsword.png|25px]] [[Steel Longsword]]
+|1
+|12%
+|15
+|21
+|-
+|[[File:Crystalline.png|25px]] [[Crystalline]]
+|1
+|12%
+|315
+|441
+|-
+|[[File:Ruby Edge.png|25px]] [[Ruby Edge]]
+|1
+|5%
+|30
+|780
+|-
+|[[File:Blade of Grass.png|25px]] [[Blade of Grass]]
+|3
+|12%
+|24
+|33
+|-
+|[[File:Rogue's Blade.png|25px]] [[Rogue's Blade]]
+|5
+|12%
+|27
+|36
+|-
+|[[File:Ruined Longsword.png|25px]] [[Ruined Longsword]]
+|7
+|12%
+|45
+|63
+|-
+|[[File:Steel Edge.png|25px]] [[Steel Edge]]
+|9
+|12%
+|57
+|78
+|-
+|[[File:Rusty Longsword.png|25px]] [[Rusty Longsword]]
+|10
+|12%
+|63
+|87
+|-
+|[[File:Skyprince.png|25px]] [[Skyprince]]
+|12
+|12%
+|75
+|105
+|-
+|[[File:Kite Blade.png|25px]] [[Kite Blade]]
+|15
+|12%
+|114
+|159
+|-
+|[[File:Gear Axe.png|25px]] [[Gear Axe]]
+|15
+|12%
+|198
+|315
+|-
+|[[File:Gem Blade.png|25px]] [[Gem Blade]]
+|18
+|12%
+|171
+|237
+|-
+|[[File:Nectar Protector.png|25px]] [[Nectar Protector]]
+|21
+|12%
+|228
+|318
+|-
+|[[File:Cyclone Blade.png|25px]] [[Cyclone Blade]]
+|24
+|12%
+|285
+|399
+|-
+|[[File:Vindicator.png|25px]] [[Vindicator]]
+|24
+|12%
+|435
+|696
+|-
+|[[File:Ethereal Edge.png|25px]] [[Ethereal Edge]]
+|25
+|12%
+|306
+|423
+|-
+|[[File:HypoThermic Blade.png|25px]] [[HypoThermic Blade]]
+|27
+|12%
+|354
+|495
+|-
+|[[File:Star Duster.png|25px]] [[Star Duster]]
+|29
+|12%
+|408
+|570
+|-
+|[[File:Icebreaker.png|25px]] [[Icebreaker]]
+|30
+|12%
+|948
+|1515
+|-
+|[[File:Deep Freeze.png|25px]] [[Deep Freeze]]
+|32
+|12%
+|543
+|759
+|-
+|[[File:Frost Bite.png|25px]] [[Frost Bite]]
+|35
+|12%
+|630
+|1,008
+|-
+|[[File:Medic Blade.png|25px]] [[Medic Blade]]
+|36
+|12%
+|675
+|945
+|-
+|[[File:Anduril.png|25px]] [[Anduril]]
+|38
+|12%
+|780
+|1,092
+|-
+|[[File:Elfie Blade.png|25px]] [[Elfie Blade]]
+|40
+|12%
+|870
+|1,218
+|-
+|[[File:Eterna.png|25px]] [[Eterna]]
+|40
+|12%
+|945
+|1,512
+|-
+|[[File:Royal Blade.png|25px]] [[Royal Blade]]
+|43
+|12%
+|972
+|1,359
+|-
+|[[File:Golden Blade.png|25px]] [[Golden Blade]]
+|43
+|12%
+|1,086
+|1,518
+|-
+|[[File:Sandstorm.png|25px]] [[Sandstorm]]
+|43
+|12%
+|1,167
+|1,866
+|-
+|[[File:Sand Aerosol.png|25px]] [[Sand Aerosol]]
+|50
+|12%
+|1,257
+|2,514
+|-
+|[[File:Lightning Hammer.png|25px]] [[Lightning Hammer]]
+|50
+|12%
+|1,260
+|2,520
+|-
+|[[File:Flame Hammer.png|25px]] [[Flame Hammer]]
+|50
+|12%
+|1,260
+|2,520
+|-
+|[[File:Necrobrand Longsword.png|25px]] [[Necrobrand Longsword]]
+|52
+|12%
+|1,335
+|1,869
+|-
+|[[File:Ethereum.png|25px]] [[Ethereum]]
+|55
+|12%
+|1,572
+|2,199
+|-
+|[[File:GloomShroom Blade.png|25px]] [[GloomShroom Blade]]
+|59
+|12%
+|1,752
+|2,451
+|-
+|[[File:Dawnbreaker.png|25px]] [[Dawnbreaker]]
+|62
+|12%
+|1,851
+|2,589
+|-
+|[[File:Azurite Longsword.png|25px]] [[Azurite Longsword]]
+|65
+|12%
+|1,956
+|3,129
+|-
+|[[File:Shade.png|25px]] [[Shade]]
+|67
+|12%
+|2,031
+|2,841
+|-
+|[[File:Endarkener.png|25px]] [[Endarkener]]
+|70
+|12%
+|2,145
+|3,003
+|-
+|[[File:Final Wish.png|25px]] [[Final Wish]]
+|72
+|12%
+|2,226
+|3,114
+|-
+| [[File:Breeze.png|25px]] [[Breeze]]
+| 72
+| 12%
+|2,337
+|3,738
+|-
+|[[File:Council.png|25px]] [[Council]]
+|75
+|12%
+|2,472
+|3,954
+|-
+|[[File:Floria’s Gift.png|25px]] [[Floria’s Gift]]
+|75
+|12%
+|2,982
+|5,964
+|-
+|[[File:Gladius.png|25px]] [[Gladius]]
+|78
+|12%
+|2,487
+|3,480
+|-
+|[[File:Divine Inferno.png|25px]] [[Divine Inferno]]
+|80
+|12%
+|2,712
+|4,338
+|-
+|[[File:Chaos Blade.png|25px]] [[Chaos Blade]]
+|82
+|12%
+|2,814
+|4,500
+|-
+|[[File:Suspension.png|25px]] [[Suspension]]
+|85
+|12%
+|3,258
+|6,516
+|-
+|[[File:Life's Limit.png|25px]] [[Life's Limit]]
+|85
+|12%
+|3,258
+|6,516
+|-
+| [[File:Mercurius.png|25px]] [[Mercurius]]
+| 88 
+|12%
+|2,757
+|3,858
+|-
+|[[File:Endbringer.png|25px|]] [[Endbringer]]
+|92
+|12%
+|2,844
+|3,981
+|-
+| [[File:Saturn.png|25px]] [[Saturn]]
+|92
+|12%
+|2,884
+|3,981
+|-
+| [[File:Solaris.png|25px]] [[Solaris]]
+|92 
+|12%
+|3,216
+|5,145
+|-
+| [[File:Mystic Gemblade.png|25px]] [[Mystic Gemblade]]
+|96
+|12%
+|3,423
+|5,475
+|-
+|[[File:Rupture.png|25px]] [[Rupture]]
+|100
+|12%
+|3,678
+|7,356
+|-
+| [[File:Retribution.png|25px]] [[Retribution]]
+|100 
+|12%
+|3,678
+|7,356
+|-
+| [[File:Z Striker.png|25x25px]] [[Z Striker]]
+| 105
+| 12%
+|3,867
+|5,412
+|-
+| [[File:Energy Blade (Purple).png|25x25px]] [[Energy Blade (Purple)]]
+| 110
+| 12%
+|4,104
+|5,745
+|-
+|[[File:X Striker.png|25px]] [[X Striker]]
+|115
+|12%
+|4,428
+|6,198
+|-
+| [[File:King's Legacy.png|25x25px]] [[King's Legacy]]
+| 115
+| 12%
+|4,368
+|6,987
+|-
+|[[File:Achromatic Soul.png|25px]] [[Achromatic Soul]]
+|120
+|12%
+|4,791
+|7,665
+|-
+| [[File:Oathkeeper.png|25x25|25x25px]] [[Oathkeeper]]
+| 120
+| 12%
+|4,545
+|9,090
+|-
+|[[File:Prismatic Apex.png|25px]] [[Prismatic Apex]]
+|120
+|12%
+|4,863
+|9,726
+|-
+|[[File:Iridescence.png|25px]] [[Iridescence]]
+|125
+|12%
+|5,001
+|8,001
+|-
+|[[File:Virulence.png|25px]] [[Virulence]]
+|130
+|12%
+|5,181
+|10,362
+|-
+|[[File:Solstice.png|25px]] [[Solstice]]
+|130
+|12%
+|5,181
+|10,362
+|-
+|[[File:Knight Claymore.png|25px]] [[Knight Claymore]]
+|21
+|12%
+|7,734
+|10,827
+|-
+|[[File:Jacko Redeemer.png|25px]] [[Jacko Redeemer]]
+|52
+|12%
+|9,009
+|12,612
+|-
+|[[File:Duskbreaker.png|25px]] [[Duskbreaker]]
+|135
+|12%
+|10,353
+|16,563
+|-
+|[[File:Plutonic Visage.png|25px]] [[Plutonic Visage]]
+|150
+|12%
+|10,986
+|21,972
+|}
+|-| Greatswords (x2.75)=
+{| class="article-table" style="width: 100%;" cellspacing="1" cellpadding="1" border="0"
+!Name
+!Lv.
+!Crit
+!Special damage
+(Clean Weapon)
+!Special damage
+(Max Weapon)
+|-
+|[[File:Iron Greatsword.png|25px]] [[Steel Greatsword]]
+|1
+|18%
+|14
+|19
+|-
+|[[File:Peppermint Slasher.png|25px]] [[Peppermint Slasher]]
+|1
+|18%
+|627
+|1,001
+|-
+|[[File:Steel Greatsword.png|25px]] [[Light Greatsword]]
+|3
+|18%
+|22
+|30
+|-
+|[[File:Sun Set.png|25px]] [[Sun Set]]
+|6
+|18%
+|30
+|41
+|-
+|[[File:Ruined Greatsword.png|25px]] [[Ruined Greatsword]]
+|7
+|18%
+|41
+|58
+|-
+|[[File:Advocate.png|25px]] [[Advocate]]
+|9
+|18%
+|52
+|72
+|-
+|[[File:Rusty Greatsword.png|25px]] [[Rusty Greatsword]]
+|10
+|18%
+|58
+|80
+|-
+|[[File:Tsunami Blade.png|25px]] [[Tsunami Blade]]
+|12
+|18%
+|72
+|99
+|-
+|[[File:Contrition.png|25px]] [[Contrition]]
+|15
+|18%
+|105
+|146
+|-
+|[[File:Ruin Blade.png|25px]] [[Ruin Blade]]
+|15
+|18%
+|182
+|289
+|-
+|[[File:Noir Sunset.png|25px]] [[Noir Sunset]]
+|18
+|18%
+|157
+|217
+|-
+|[[File:Ripper.png|25px]] [[Ripper]]
+|21
+|18%
+|209
+|292
+|-
+|[[File:Garnette.png|25px]] [[Garnette]]
+|24
+|18%
+|256
+|366
+|-
+|[[File:Egg Smasher.png|25px]] [[Egg Smasher]]
+|24
+|18%
+|776
+|1,240
+|-
+|[[File:Silverlight.png|25px]] [[Silverlight]]
+|29
+|18%
+|374
+|523
+|-
+|[[File:Rime.png|25px]] [[Rime]]
+|32
+|18%
+|498
+|696
+|-
+|[[File:Celeste.png|25px]] [[Celeste]]
+|35
+|18%
+|578
+|924
+|-
+|[[File:Lionheart.png|25px]] [[Lionheart]]
+|36
+|18%
+|619
+|866
+|-
+|[[File:Elfie Greatsword.png|25px]] [[Elfie Greatsword]]
+|38
+|18%
+|715
+|1,001
+|-
+|[[File:Storm Breaker.png|25px]] [[Storm Breaker]]
+|40
+|18%
+|798
+|1,117
+|-
+|[[File:Emerald Strike.png|25px]] [[Emerald Strike]]
+|40
+|18%
+|866
+|1,386
+|-
+|[[File:Sunstained Greatsword.png|25px]] [[Sunstained Greatsword]]
+|43
+|18%
+|891
+|1,246
+|-
+|[[File:Rock Claymore.png|25px]] [[Rock Claymore]]
+|46
+|18%
+|996
+|1,392
+|-
+|[[File:Sunray Buster.png|25px]] [[Sunray Buster]]
+|48
+|18%
+|1,070
+|1,711
+|-
+|[[File:Crystalerium Blade.png|25px]] [[Crystalerium Blade]]
+|52
+|18%
+|1,224
+|1,713
+|-
+|[[File:Cerussite Greatsword.png|25px]] [[Cerussite Greatsword]]
+|55
+|18%
+|1,441
+|2,016
+|-
+|[[File:Amethyst Greatsword.png|25px]] [[Amethyst Greatsword]]
+|59
+|18%
+|1,606
+|2,247
+|-
+|[[File:Zircon Buster.png|25px]] [[Zircon Buster]]
+|62
+|18%
+|1,697
+|2,373
+|-
+|[[File:Durendal.png|25px]] [[Durendal]]
+|65
+|18%
+|1,876
+|3,751
+|-
+|[[File:Slate.png|25px]] [[Slate]]
+|67
+|18%
+|1,862
+|2,604
+|-
+|[[File:Jade Blade.png|25px]] [[Jade Blade]]
+|70
+|18%
+|1,966
+|2,753
+|-
+|[[File:Lycophyte Claymore.png|25px]] [[Lycophyte Claymore]]
+|72
+|18%
+|2,041
+|2,855
+|-
+|[[File:Trinity.png|25px]] [[Trinity]]
+|75
+|18%
+|2,266
+|3,625
+|-
+|[[File:Dragon's Bane.png|25px]] [[Dragon's Bane]]
+|78
+|18%
+|2,280
+|3,190
+|-
+|[[File:Oculus.png|25px]] [[Oculus]]
+|80
+|18%
+|2,486
+|3,977
+|-
+|[[File:Rigormortis.png|25px]] [[Rigormortis]]
+|82
+|18%
+|2,580
+|4,125
+|-
+|[[File:Cataclysm.png|25px]] [[Cataclysm]]
+|85
+|18%
+|2,987
+|5,973
+|-
+|[[File:Hellreaver.png|25px]] [[Hellreaver]]
+|85
+|18%
+|2,987
+|5,973
+|-
+|[[File:Bone Reaper.png|25px]] [[Bone Reaper]]
+|88 
+|18%
+|2,527
+|3,537
+|-
+|[[File:Vorpal Blade.png|25px]] [[Vorpal Blade]]
+|92
+|18%
+|2,948
+|4,716
+|-
+|[[File:Dark Star.png|25px]] [[Dark Star]]
+|96 
+|18%
+|3,138
+|5,019
+|-
+|[[File:Faithkeeper.png|25px]] [[Faithkeeper]]
+|100 
+|18%
+|3,371
+|6,743
+|-
+|[[File:Misery's End.png|25px]] [[Misery's End]]
+|100 
+|18%
+|3,371
+|6,743
+|-
+|[[File:Permafrost.png|25px]] [[Permafrost]]
+|100
+|18%
+|3,773
+|7,546
+|-
+|[[File:Doomslayer.png|25x25px]] [[Doomslayer]]
+| 105
+| 18%
+|3,545
+|4,961
+|-
+|[[File:Blackout.png|25x25px]] [[Blackout]]
+| 110
+| 18%
+|3,762
+|5,266
+|-
+|[[File:God Module.png|25x25pc|25x25px]] [[God Module]]
+| 115
+| 18%
+|4,004
+|6,405
+|-
+|[[File:Blade of Glass.png|25px]] [[Blade of Glass]]
+|120
+|18%
+|4,392
+|7,026
+|-
+
+|[[File:Ragnarok.png|25x25px]] [[Ragnarok]]
+| 120
+| 18%
+|4,166
+|8,333
+|-
+|[[File:Ionized Phaser.png|25px]] [[Ionized Phaser]]
+|125
+|18%
+|4,584
+|7,334
+|-
+|[[File:Spectral Lineage.png|25px]] [[Spectral Lineage]]
+|130
+|18%
+|4,749
+|9,499
+|-
+|[[File:Toxicity.png|25px]] [[Toxicity]]
+|130
+|18%
+|4,749
+|9,499
+|-
+|[[File:Digitalizer.png|25px]] [[Digitalizer]]
+|130
+|18%
+|4,749
+|9,499
+|-
+|[[File:Dark Harvest.png|25px]] [[Dark Harvest]]
+|140
+|18%
+|7,090
+|7,175
+|-
+|[[File:Enchanted Whisp.png|25px]] [[Enchanted Whisp]]
+|160
+|18%
+|8,258
+|11,561
+|-
+|[[File:Hallow’s Remnant.png|25px]] [[Hallow's Remnant]]
+|180
+|18%
+|9,490
+|15,183
+|-
+|[[File:Elkwood Behemoth.png|25px]] [[Elkwood Behemoth]]
+|180
+|18%
+|9,490
+|15,183
+|-
+|[[File:Autumn Fright.png|25px]] [[Autumn Fright]]
+|200
+|18%
+|10,071
+|20,141
+|-
+|[[File:Hallowing Eye.png|25px]] [[Hallowing Eye]]
+|200
+|18%
+|10,071
+|20,141
+|}
+|-| Katana (x3.3)=
+{| class="article-table" style="width: 100%;" cellspacing="1" cellpadding="1" border="0"
+!Name
+!Lv.
+!Crit
+!Special damage
+(Clean Weapon)
+!Special damage
+(Max Weapon)
+|-
+|[[File:Steel Katana.png|25px]] [[Steel Katana]]
+|1
+|15%
+|16
+|23
+|-
+|[[File:Shizen Katana.png|25px]] [[Shizen Katana]]
+|4
+|15%
+|26
+|36
+|-
+|[[File:Hiber Blade.png|25px]] [[Hiber Blade]]
+|5
+|15%
+|30
+|43
+|-
+|[[File:Ruined Katana.png|25px]] [[Ruined Katana]]
+|7
+|15%
+|50
+|69
+|-
+|[[File:Spirit of Suma.png|25px]] [[Spirit of Suma]]
+|9
+|15%
+|63
+|86
+|-
+|[[File:Rusty Katana.png|25px]] [[Rusty Katana]]
+|10
+|15%
+|69
+|96
+|-
+|[[File:Cyclone Katana.png|25px]] [[Cyclone Katana]]
+|12
+|15%
+|83
+|116
+|-
+|[[File:BushBack Blade.png|25px]] [[BushBack Blade]]
+|15
+|15%
+|125
+|175
+|-
+|[[File:Estranged Blade.png|25px]] [[Estranged Blade]]
+|18
+|15%
+|188
+|261
+|-
+|[[File:Hornit.png|25px]] [[Hornit]]
+|21
+|15%
+|251
+|350
+|-
+|[[File:Fire Loom Blade.png|25px]] [[Fire Loom Blade]]
+|24
+|15%
+|314
+|439
+|-
+|[[File:Chilling Edge.png|25px]] [[Chilling Edge]]
+|29
+|15%
+|449
+|627
+|-
+|[[File:Freezing Point.png|25px]] [[Freezing Point]]
+|32
+|15%
+|597
+|835
+|-
+|[[File:Cerberus.png|25px]] [[Cerberus]]
+|35
+|15%
+|693
+|1,109
+|-
+|[[File:Klinge.png|25px]] [[Klinge]]
+|36
+|15%
+|743
+|1,040
+|-
+|[[File:Leaf Blade.png|25px]] [[Leaf Blade]]
+|38
+|15%
+|858
+|1,201
+|-
+|[[File:Florance.png|25px]] [[Florance]]
+|40
+|15%
+|957
+|1,340
+|-
+|[[File:Mitsurin Edge.png|25px]] [[Mitsurin Edge]]
+|40
+|15%
+|1,040
+|1,663
+|-
+|[[File:Precipice Edge.png|25px]] [[Precipice Edge]]
+|43
+|15%
+|1,069
+|1,495
+|-
+|[[File:Sabaku.png|25px]] [[Sabaku]]
+|46
+|15%
+|1,195
+|1,670
+|-
+|[[File:Sandgem Blade.png|25px]] [[Sandgem Blade]]
+|48
+|15%
+|1,284
+|1,795
+|-
+|[[File:Fiery Sabre.png|25px]] [[Fiery Sabre]]
+|50
+|15%
+|1,383
+|2,211
+|-
+|[[File:Midnight Gleam Blade.png|25px]] [[Midnight Gleam Blade]]
+|52
+|15%
+|1,469
+|2,056
+|-
+|[[File:Boreal Edge.png|25px]] [[Boreal Edge]]
+|55
+|15%
+|1,729
+|2,419
+|-
+|[[File:Kinoko Edge.png|25px]] [[Kinoko Edge]]
+|59
+|15%
+|1,927
+|2,696
+|-
+|[[File:Andalusite Blade.png|25px]] [[Andalusite Blade]]
+|62
+|15%
+|2,036
+|2,851
+|-
+|[[File:Scarlet Katana.png|25px]] [[Scarlet Katana]]
+|65
+|15%
+|2,152
+|3,442
+|-
+|[[File:Floria Blade.png|25px]] [[Floria Blade]]
+|67
+|15%
+|2,234
+|3,125
+|-
+|[[File:Aspiration.png|25px]] [[Aspiration]]
+|70
+|15%
+|2,360
+|3,303
+|-
+|[[File:Shadow's Edge.png|25px]] [[Shadow's Edge]]
+|72
+|15%
+|2,571
+|4,112
+|-
+|[[File:Valikaze.png|25px]] [[Valikaze]]
+|75
+|15%
+|2,977
+|5,953
+|-
+|[[File:Ashrune Blade.png|25px]] [[Ashrune Blade]]
+|78
+|15%
+|2,736
+|3,828
+|-
+|[[File:Shadowfang.png|25px]] [[Shadowfang]]
+|80
+|15%
+|2,983
+|4,772
+|-
+|[[File:Reikoro.png|25px]] [[Reikoro]]
+|82
+|15%
+|3,095
+|4,950
+|-
+|[[File:Orenmir.png|25px]] [[Orenmir]]
+|85
+|15%
+|3,584
+|7,168
+|-
+|[[File:Oblivion.png|25px]] [[Oblivion]]
+|85
+|15%
+|3,584
+|7,168
+|-
+| [[File:Almace.png|25px]] [[Almace]]
+| 88 
+| 15%
+| 3,033
+| 4,244
+|-
+| [[File:Insomnia.png|25px]] [[Insomnia]]
+| 92 
+| 15%
+| 3,538
+| 5,660
+|-
+| [[File:Cursed Cleaver.png|25px]] [[Cursed Cleaver]]
+| 96 
+| 15%
+| 3,765
+| 6,023
+|-
+| [[File:Kusanagi.png|25px]] [[Kusanagi]]
+| 100 
+| 15%
+| 4,046
+| 8,092
+|-
+| [[File:Soulrender.png|25px]] [[Soulrender]]
+| 100 
+| 15%
+| 4,046
+| 8,092
+|-
+| [[File:Hyperslicer.png|25x25px]] [[Hyperslicer]]
+| 105
+| 15%
+|4,514
+|6,320
+|-
+|[[File:Shadow Cleaver.png|25px]] [[Shadow Cleaver]]
+|115
+|15%
+|4,871
+|6,818
+|-
+| [[File:Lich Blade.png|25x25px]] [[Lich Blade]]
+| 115
+| 15%
+|4,805
+|7,686
+|-
+|[[File:Cybertana.png|25px]] [[Cybertana]]
+|120
+|15%
+|5,270
+|8,432
+|-
+| [[File:Worldslayer.png|25x25px]] [[Worldslayer]]
+| 120
+| 15%
+|5,000
+|9,999
+|-
+|[[File:Alaric.png|25px]] [[Alaric]]
+|125
+|15%
+|5,501
+|8,801
+|-
+|[[File:Contrivance.png|25px]] [[Contrivance]]
+|125
+|15%
+|5,501
+|8,801
+|-
+|[[File:Murasama.png|25px]] [[Murasama]]
+|130
+|15%
+|5,699
+|11,398
+|-
+|[[File:Terminus.png|25px]] [[Terminus]]
+|130
+|15%
+|5,699
+|11,398
+|-
+|[[File:Rugged Sabre.png|25px]] [[Rugged Sabre]]
+|21
+|15%
+|8,507
+|11,910
+|-
+|[[File:Sawtooth Blade.png|25px]] [[Sawtooth Blade]]
+|52
+|15%
+|9,910
+|13,873
+|-
+|[[File:Dismay.png|25px]] [[Dismay]]
+|135
+|15%
+|11,388
+|18,219
+|-
+|[[File:Rendering Spirit.png|25px]] [[Rendering Spirit]]
+|150
+|15%
+|12,085
+|24,169
+|-
+|[[File:Night’s Blossom.png|25px]] [[Night’s Blossom]]
+|150
+|15%
+|12,085
+|24,169
+|}
+|-| Rapiers (x3.2)=
+{| class="article-table" style="width: 100%;" cellspacing="1" cellpadding="1" border="0"
+!Name
+!Lv.
+!Crit
+!Special damage
+(Clean Weapon)
+!Special damage
+(Max Weapon)
+|-
+|[[File:Steel Rapier.png|25px]] [[Steel Rapier]]
+|1
+|11%
+|16
+|22
+|-
+|[[File:Metallic Rapier.png|25px]] [[Metallic Rapier]]
+|3
+|11%
+|26
+|35
+|-
+|[[File:Bone Picker.png|25px]] [[Bone Picker]]
+|5
+|11%
+|29
+|38
+|-
+|[[File:Ruined Rapier.png|25px]] [[Ruined Rapier]]
+|7
+|11%
+|48
+|67
+|-
+|[[File:Rosemary.png|25px]] [[Rosemary]]
+|9
+|11%
+|61
+|83
+|-
+|[[File:Rusty_Rapier.png|25px]] [[Rusty Rapier]]
+|10
+|11%
+|67
+|93
+|-
+|[[File:Darkheart.png|25px]] [[Darkheart]]
+|12
+|11%
+|80
+|112
+|-
+|[[File:Crimson Rapier.png|25px]] [[Crimson Rapier]]
+|15
+|11%
+|122
+|170
+|-
+|[[File:Pearl Enguarde.png|25px]] [[Pearl Enguarde]]
+|18
+|11%
+|182
+|253
+|-
+|[[File:Obsidian.png|25px]] [[Obsidian]]
+|21
+|11%
+|243
+|339
+|-
+|[[File:Eclipse.png|25px]] [[Eclipse]]
+|24
+|11%
+|304
+|426
+|-
+|[[File:Skeletal Skewer.png|25px]] [[Skeletal Skewer]]
+|24
+|11%
+|464
+|742
+|-
+|[[File:Crystal Espada.png|25px]] [[Crystal Espada]]
+|29
+|11%
+|435
+|608
+|-
+|[[File:Frio.png|25px]] [[Frio]]
+|32
+|11%
+|579
+|810
+|-
+|[[File:Lazarus.png|25px]] [[Lazarus]]
+|35
+|11%
+|672
+|1,075
+|-
+|[[File:Peacekeeper.png|25px]] [[Peacekeeper]]
+|36
+|11%
+|720
+|1,008
+|-
+|[[File:Elfie Rapier.png|25px]] [[Elfie Rapier]]
+|38
+|11%
+|832
+|1,165
+|-
+|[[File:Frenzy.png|25px]] [[Frenzy]]
+|40
+|11%
+|928
+|1,299
+|-
+|[[File:Salvaje.png|25px]] [[Salvaje]]
+|40
+|11%
+|1,008
+|1,613
+|-
+|[[File:Desert Needle.png|25px]] [[Desert Needle]]
+|43
+|11%
+|1,037
+|1,450
+|-
+|[[File:Sandstone Rapier.png|25px]] [[Sandstone Rapier]]
+|46
+|11%
+|1,158
+|1,619
+|-
+|[[File:Heremus.png|25px]] [[Heremus]]
+|48
+|11%
+|1,245
+|1,741
+|-
+|[[File:Lustrous Rapier.png|25px]] [[Lustrous Rapier]]
+|52
+|11%
+|1,424
+|1,994
+|-
+|[[File:Piercing Light.png|25px]] [[Piercing Light]]
+|55
+|11%
+|1,677
+|2,346
+|-
+|[[File:Bloodshard.png|25px]] [[Bloodshard]]
+|55
+|11%
+|1,776
+|2,842
+|-
+|[[File:Vitreous.png|25px]] [[Vitreous]]
+|59
+|11%
+|1,869
+|2,614
+|-
+|[[File:Blazeguard.png|25px]] [[Blazeguard]]
+|62
+|11%
+|1,974
+|2,762
+|-
+|[[File:Venom Etcher.png|25px]] [[Venom Etcher]]
+|65
+|11%
+|2,086
+|3,338
+|-
+|[[File:Cellebore.png|25px]] [[Cellebore]]
+|67
+|11%
+|2,166
+|3,030
+|-
+|[[File:Esperanza.png|25px]] [[Esperanza]]
+|70
+|11%
+|2,288
+|3,203
+|-
+|[[File:Radiance.png|25px]] [[Radiance]]
+|72
+|11%
+|2,493
+|3,987
+|-
+|[[File:Conqueror.png|25px]] [[Conqueror]]
+|75
+|11%
+|2,637
+|4,218
+|-
+|[[File:Limbo.png|25px]] [[Limbo]]
+|78
+|11%
+|2,659
+|3,712
+|-
+|[[File:Shatterthorn.png|25px]] [[Shatterthorn]]
+|80
+|11%
+|2,893
+|4,627
+|-
+|[[File:Ravenmourne.png|25px]] [[Ravenmourne]]
+|82
+|11%
+|3,002
+|4,800
+|-
+|[[File:Requiem.png|25px]] [[Requiem]]
+|85
+|11%
+|3,475
+|6,950
+|-
+| [[File:Fleshrender.png|25px]] [[Fleshrender]]
+| 88 
+| 11%
+|2,941
+|4,115
+|-
+| [[File:Lightbringer.png|25px]] [[Lightbringer]]
+|92
+|11%
+|3,430
+|5,488
+|
+|-
+|[[File:Angel's Tears.png|25px]] [[Angel's Tears]]
+|96 
+|11%
+|3,651
+|5,840
+|-
+|[[File:Destiny's Song.png|25px]] [[Destiny's Song]]
+|100 
+|11%
+|3,923
+|7,846
+|-
+| [[File:Energy Blade (Blue).png|25x25px]] [[Energy Blade (Blue)]]
+| 110
+| 11%
+|4,378
+|6,128
+|-
+|[[File:Y Striker.png|25px]] [[Y Striker]]
+|115
+|11%
+|4,723
+|6,611
+|-
+| [[File:Portalripper.png|25x25px]] [[Portalripper]]
+| 115
+| 11%
+|4,659
+|7,453
+|-
+|[[File:Nova Star.png|25px]] [[Nova Star]]
+|120
+|11%
+|5,110
+|8,176
+|-
+| [[File:Endless Light.png|25x25px]] [[Endless Light]]
+| 120
+| 11%
+|4,848
+|9,696
+|-
+|[[File:Voidripper.png|25px]] [[Voidripper]]
+|125
+|11%
+|5,334
+|8,534
+|-
+|[[File:Binary Encoder.png|25px]] [[Binary Encoder]]
+|130
+|11%
+|5,526
+|11,053
+|-
+|[[File:Harvester.png|25px]] [[Harvester]]
+|130
+|11%
+|5,526
+|11,053
+|-
+|[[File:Rosepoint.png|25px]] [[Rosepoint]]
+|130
+|11%
+|5,526
+|11,053
+|-
+|[[File:Sawhook Blade.png|25px]] [[Sawhook Blade]]
+|21
+|11%
+|8,250
+|11,549
+|-
+|[[File:Nightfall.png|25px]] [[Nightfall]]
+|52
+|11%
+|9,610
+|13,453
+|-
+|[[File:Phantom Shard.png|25px]] [[Phantom Shard]]
+|135
+|11%
+|11,043
+|17,667
+|-
+|[[File:Fangtooth.png|25px]] [[Fangtooth]]
+|135
+|11%
+|11,043
+|17,667
+|-
+|[[File:Death Spike.png|25px]] [[Death Spike]]
+|150
+|11%
+|11,718
+|23,437
+|-
+|[[File:Vampiric Curse.png|25px]] [[Vampiric Curse]]
+|150
+|11%
+|11,718
+|23,437
+|}
+|-| Dual Wield (x3.3)=
+{| class="article-table" style="width: 100%;" cellspacing="1" cellpadding="1" border="0"
+!Name
+!Lv.
+!Crit
+!Special damage
+(Clean Weapon)
+!Special damage
+(Max Weapon)
+|-
+|[[File:Steel Longsword.png|25px]] [[Steel Longsword]]
+|1
+|12%
+|17
+|23
+|-
+|[[File:Crystalline.png|25px]] [[Crystalline]]
+|1
+|12%
+|347
+|485
+|-
+|[[File:Ruby Edge.png|25px]] [[Ruby Edge]]
+|1
+|5%
+|33
+|858
+|-
+|[[File:Blade of Grass.png|25px]] [[Blade of Grass]]
+|3
+|12%
+|26
+|36
+|-
+|[[File:Rogue's Blade.png|25px]] [[Rogue's Blade]]
+|5
+|12%
+|30
+|40
+|-
+|[[File:Ruined Longsword.png|25px]] [[Ruined Longsword]]
+|7
+|12%
+|50
+|69
+|-
+|[[File:Steel Edge.png|25px]] [[Steel Edge]]
+|9
+|12%
+|63
+|86
+|-
+|[[File:Rusty Longsword.png|25px]] [[Rusty Longsword]]
+|10
+|12%
+|69
+|96
+|-
+|[[File:Skyprince.png|25px]] [[Skyprince]]
+|12
+|12%
+|83
+|116
+|-
+|[[File:Kite Blade.png|25px]] [[Kite Blade]]
+|15
+|12%
+|125
+|175
+|-
+|[[File:Gear Axe.png|25px]] [[Gear Axe]]
+|15
+|12%
+|218
+|347
+|-
+|[[File:Gem Blade.png|25px]] [[Gem Blade]]
+|18
+|12%
+|188
+|261
+|-
+|[[File:Nectar Protector.png|25px]] [[Nectar Protector]]
+|21
+|12%
+|251
+|350
+|-
+|[[File:Cyclone Blade.png|25px]] [[Cyclone Blade]]
+|24
+|12%
+|314
+|439
+|-
+|[[File:Vindicator.png|25px]] [[Vindicator]]
+|24
+|12%
+|479
+|766
+|-
+|[[File:Ethereal Edge.png|25px]] [[Ethereal Edge]]
+|25
+|12%
+|337
+|465
+|-
+|[[File:HypoThermic Blade.png|25px]] [[HypoThermic Blade]]
+|27
+|12%
+|389
+|545
+|-
+|[[File:Star Duster.png|25px]] [[Star Duster]]
+|29
+|12%
+|449
+|627
+|-
+|[[File:Icebreaker.png|25px]] [[Icebreaker]]
+|30
+|12%
+|1,043
+|1,667
+|-
+|[[File:Deep Freeze.png|25px]] [[Deep Freeze]]
+|32
+|12%
+|597
+|835
+|-
+|[[File:Frost Bite.png|25px]] [[Frost Bite]]
+|35
+|12%
+|693
+|1,109
+|-
+|[[File:Medic Blade.png|25px]] [[Medic Blade]]
+|36
+|12%
+|743
+|1,040
+|-
+|[[File:Anduril.png|25px]] [[Anduril]]
+|38
+|12%
+|858
+|1,201
+|-
+|[[File:Elfie Blade.png|25px]] [[Elfie Blade]]
+|40
+|12%
+|957
+|1,340
+|-
+|[[File:Eterna.png|25px]] [[Eterna]]
+|40
+|12%
+|1,040
+|1,663
+|-
+|[[File:Royal Blade.png|25px]] [[Royal Blade]]
+|43
+|12%
+|1,069
+|1,495
+|-
+|[[File:Golden Blade.png|25px]] [[Golden Blade]]
+|43
+|12%
+|1,195
+|1,670
+|-
+|[[File:Sandstorm.png|25px]] [[Sandstorm]]
+|43
+|12%
+|1,284
+|2,053
+|-
+|[[File:Sand Aerosol.png|25px]] [[Sand Aerosol]]
+|50
+|12%
+|1,383
+|2,765
+|-
+|[[File:Lightning Hammer.png|25px]] [[Lightning Hammer]]
+|50
+|12%
+|1,386
+|2,772
+|-
+|[[File:Flame Hammer.png|25px]] [[Flame Hammer]]
+|50
+|12%
+|1,386
+|2,772
+|-
+|[[File:Necrobrand Longsword.png|25px]] [[Necrobrand Longsword]]
+|52
+|12%
+|1,469
+|2,056
+|-
+|[[File:Ethereum.png|25px]] [[Ethereum]]
+|55
+|12%
+|1,729
+|2,419
+|-
+|[[File:GloomShroom Blade.png|25px]] [[GloomShroom Blade]]
+|59
+|12%
+|1,927
+|2,696
+|-
+|[[File:Dawnbreaker.png|25px]] [[Dawnbreaker]]
+|62
+|12%
+|2,036
+|2,848
+|-
+|[[File:Azurite Longsword.png|25px]] [[Azurite Longsword]]
+|65
+|12%
+|2,152
+|3,442
+|-
+|[[File:Shade.png|25px]] [[Shade]]
+|67
+|12%
+|2,234
+|3,125
+|-
+|[[File:Endarkener.png|25px]] [[Endarkener]]
+|70
+|12%
+|2,360
+|3,303
+|-
+|[[File:Final Wish.png|25px]] [[Final Wish]]
+|72
+|12%
+|2,449
+|3,425
+|-
+| [[File:Breeze.png|25px]] [[Breeze]]
+| 72
+| 12%
+|2,571
+|4,112
+|-
+|[[File:Council.png|25px]] [[Council]]
+|75
+|12%
+|2,719
+|4,349
+|-
+|[[File:Floria’s Gift.png|25px]] [[Floria’s Gift]]
+|75
+|12%
+|3,280
+|6,560
+|-
+|[[File:Gladius.png|25px]] [[Gladius]]
+|78
+|12%
+|2,736
+|3,828
+|-
+|[[File:Divine Inferno.png|25px]] [[Divine Inferno]]
+|80
+|12%
+|2,983
+|4,772
+|-
+|[[File:Chaos Blade.png|25px]] [[Chaos Blade]]
+|82
+|12%
+|3,095
+|4,950
+|-
+|[[File:Suspension.png|25px]] [[Suspension]]
+|85
+|12%
+|3,584
+|7,168
+|-
+|[[File:Life's Limit.png|25px]] [[Life's Limit]]
+|85
+|12%
+|3,584
+|7,168
+|-
+| [[File:Mercurius.png|25px]] [[Mercurius]]
+| 88 
+|12%
+|3,033
+|4,244
+|-
+|[[File:Endbringer.png|25px|]] [[Endbringer]]
+|92
+|12%
+|3,129
+|4,379
+|-
+| [[File:Saturn.png|25px]] [[Saturn]]
+|92
+|12%
+|3,129
+|4,379
+|-
+| [[File:Solaris.png|25px]] [[Solaris]]
+|92 
+|12%
+|3,538
+|5,660
+|-
+| [[File:Mystic Gemblade.png|25px]] [[Mystic Gemblade]]
+|96
+|12%
+|3,765
+|6,023
+|-
+|[[File:Rupture.png|25px]] [[Rupture]]
+|100
+|12%
+|4,046
+|8,092
+|-
+| [[File:Retribution.png|25px]] [[Retribution]]
+|100 
+|12%
+|4,046
+|8,092
+|-
+| [[File:Z Striker.png|25x25px]] [[Z Striker]]
+| 105
+| 12%
+|4,254
+|5,953
+|-
+| [[File:Energy Blade (Purple).png|25x25px]] [[Energy Blade (Purple)]]
+| 110
+| 12%
+|4,514
+|6,320
+|-
+|[[File:X Striker.png|25px]] [[X Striker]]
+|115
+|12%
+|4,805
+|7,686
+|-
+| [[File:King's Legacy.png|25x25px]] [[King's Legacy]]
+| 115
+| 12%
+|4,872
+|7,795
+|-
+|[[File:Achromatic Soul.png|25px]] [[Achromatic Soul]]
+|120
+|12%
+|5,270
+|8,432
+|-
+| [[File:Oathkeeper.png|25x25|25x25px]] [[Oathkeeper]]
+| 120
+| 12%
+|5,000
+|9,999
+|-
+|[[File:Prismatic Apex.png|25px]] [[Prismatic Apex]]
+|120
+|12%
+|5,349
+|10,699
+|-
+|[[File:Iridescence.png|25px]] [[Iridescence]]
+|125
+|12%
+|5,501
+|8,801
+|-
+|[[File:Virulence.png|25px]] [[Virulence]]
+|130
+|12%
+|5,699
+|11,398
+|-
+|[[File:Solstice.png|25px]] [[Solstice]]
+|130
+|12%
+|5,699
+|11,398
+|-
+|[[File:Knight Claymore.png|25px]] [[Knight Claymore]]
+|21
+|12%
+|8,507
+|11,910
+|-
+|[[File:Jacko Redeemer.png|25px]] [[Jacko Redeemer]]
+|52
+|12%
+|9,910
+|13,873
+|-
+|[[File:Duskbreaker.png|25px]] [[Duskbreaker]]
+|135
+|12%
+|11,388
+|18,219
+|-
+|[[File:Plutonic Visage.png|25px]] [[Plutonic Visage]]
+|150
+|12%
+|12,085
+|24,169
+|}
+|-| Infinity Slash (x7 Total)=
+{| class="article-table" style="width: 100%;" cellspacing="1" cellpadding="1" border="0"
+!Name
+!Lv.
+!Crit
+!Special damage
+(Clean Weapon)
+!Special damage
+(Max Weapon)
+|-
+|[[File:Steel Longsword.png|25px]] [[Steel Longsword]]
+|1
+|12%
+|35
+|49
+|-
+|[[File:Crystalline.png|25px]] [[Crystalline]]
+|1
+|12%
+|735
+|1,029
+|-
+|[[File:Ruby Edge.png|25px]] [[Ruby Edge]]
+|1
+|5%
+|70
+|1,820
+|-
+|[[File:Blade of Grass.png|25px]] [[Blade of Grass]]
+|3
+|12%
+|56
+|77
+|-
+|[[File:Rogue's Blade.png|25px]] [[Rogue's Blade]]
+|5
+|12%
+|63
+|84
+|-
+|[[File:Ruined Longsword.png|25px]] [[Ruined Longsword]]
+|7
+|12%
+|105
+|147
+|-
+|[[File:Steel Edge.png|25px]] [[Steel Edge]]
+|9
+|12%
+|133
+|182
+|-
+|[[File:Rusty Longsword.png|25px]] [[Rusty Longsword]]
+|10
+|12%
+|147
+|203
+|-
+|[[File:Skyprince.png|25px]] [[Skyprince]]
+|12
+|12%
+|175
+|245
+|-
+|[[File:Kite Blade.png|25px]] [[Kite Blade]]
+|15
+|12%
+|266
+|371
+|-
+|[[File:Gear Axe.png|25px]] [[Gear Axe]]
+|15
+|12%
+|462
+|735
+|-
+|[[File:Gem Blade.png|25px]] [[Gem Blade]]
+|18
+|12%
+|399
+|553
+|-
+|[[File:Nectar Protector.png|25px]] [[Nectar Protector]]
+|21
+|12%
+|532
+|742
+|-
+|[[File:Cyclone Blade.png|25px]] [[Cyclone Blade]]
+|24
+|12%
+|665
+|931
+|-
+|[[File:Vindicator.png|25px]] [[Vindicator]]
+|24
+|12%
+|1,015
+|1,642
+|-
+|[[File:Ethereal Edge.png|25px]] [[Ethereal Edge]]
+|25
+|12%
+|714
+|987
+|-
+|[[File:HypoThermic Blade.png|25px]] [[HypoThermic Blade]]
+|27
+|12%
+|826
+|1,155
+|-
+|[[File:Star Duster.png|25px]] [[Star Duster]]
+|29
+|12%
+|952
+|1,330
+|-
+|[[File:Icebreaker.png|25px]] [[Icebreaker]]
+|30
+|12%
+|2,212
+|3,535
+|-
+|[[File:Deep Freeze.png|25px]] [[Deep Freeze]]
+|32
+|12%
+|1,267
+|1,771
+|-
+|[[File:Frost Bite.png|25px]] [[Frost Bite]]
+|35
+|12%
+|1,470
+|2,352
+|-
+|[[File:Medic Blade.png|25px]] [[Medic Blade]]
+|36
+|12%
+|1,575
+|2,205
+|-
+|[[File:Anduril.png|25px]] [[Anduril]]
+|38
+|12%
+|1,820
+|2,548
+|-
+|[[File:Elfie Blade.png|25px]] [[Elfie Blade]]
+|40
+|12%
+|2,030
+|2,842
+|-
+|[[File:Eterna.png|25px]] [[Eterna]]
+|40
+|12%
+|2,205
+|3,528
+|-
+|[[File:Royal Blade.png|25px]] [[Royal Blade]]
+|43
+|12%
+|2,268
+|3,171
+|-
+|[[File:Golden Blade.png|25px]] [[Golden Blade]]
+|43
+|12%
+|2,534
+|3,542
+|-
+|[[File:Sandstorm.png|25px]] [[Sandstorm]]
+|43
+|12%
+|2,723
+|4,354
+|-
+|[[File:Sand Aerosol.png|25px]] [[Sand Aerosol]]
+|50
+|12%
+|2,933
+|5,866
+|-
+|[[File:Lightning Hammer.png|25px]] [[Lightning Hammer]]
+|50
+|12%
+|2,940
+|5,880
+|-
+|[[File:Flame Hammer.png|25px]] [[Flame Hammer]]
+|50
+|12%
+|2,940
+|5,880
+|-
+|[[File:Necrobrand Longsword.png|25px]] [[Necrobrand Longsword]]
+|52
+|12%
+|3,115
+|4,361
+|-
+|[[File:Ethereum.png|25px]] [[Ethereum]]
+|55
+|12%
+|3,668
+|5,131
+|-
+|[[File:GloomShroom Blade.png|25px]] [[GloomShroom Blade]]
+|59
+|12%
+|4,088
+|5,719
+|-
+|[[File:Dawnbreaker.png|25px]] [[Dawnbreaker]]
+|62
+|12%
+|4,319
+|6,041
+|-
+|[[File:Azurite Longsword.png|25px]] [[Azurite Longsword]]
+|65
+|12%
+|4,564
+|7,301
+|-
+|[[File:Shade.png|25px]] [[Shade]]
+|67
+|12%
+|4,739
+|6,629
+|-
+|[[File:Endarkener.png|25px]] [[Endarkener]]
+|70
+|12%
+|5,005
+|7,007
+|-
+|[[File:Final Wish.png|25px]] [[Final Wish]]
+|72
+|12%
+|5,194
+|7,266
+|-
+| [[File:Breeze.png|25px]] [[Breeze]]
+| 72
+| 12%
+|5,453
+|8,722
+|-
+|[[File:Council.png|25px]] [[Council]]
+|75
+|12%
+|5,768
+|9,226
+|-
+|[[File:Floria’s Gift.png|25px]] [[Floria’s Gift]]
+|75
+|12%
+|6,958
+|13,916
+|-
+|[[File:Gladius.png|25px]] [[Gladius]]
+|78
+|12%
+|5,803
+|8,120
+|-
+|[[File:Divine Inferno.png|25px]] [[Divine Inferno]]
+|80
+|12%
+|6,328
+|10,122
+|-
+|[[File:Chaos Blade.png|25px]] [[Chaos Blade]]
+|82
+|12%
+|6,566
+|10,500
+|-
+|[[File:Suspension.png|25px]] [[Suspension]]
+|85
+|12%
+|7,602
+|15,204
+|-
+|[[File:Life's Limit.png|25px]] [[Life's Limit]]
+|85
+|12%
+|7,602
+|15,204
+|-
+| [[File:Mercurius.png|25px]] [[Mercurius]]
+| 88 
+|12%
+|6,433
+|9,002
+|-
+|[[File:Endbringer.png|25px|]] [[Endbringer]]
+|92
+|12%
+|6,636
+|9,289
+|-
+| [[File:Saturn.png|25px]] [[Saturn]]
+|92
+|12%
+|6,636
+|9,289
+|-
+| [[File:Solaris.png|25px]] [[Solaris]]
+|92 
+|12%
+|7,504
+|12,005
+|-
+| [[File:Mystic Gemblade.png|25px]] [[Mystic Gemblade]]
+|96
+|12%
+|7,987
+|12,775
+|-
+|[[File:Rupture.png|25px]] [[Rupture]]
+|100
+|12%
+|8,582
+|17,164
+|-
+| [[File:Retribution.png|25px]] [[Retribution]]
+|100 
+|12%
+|8,582
+|17,164
+|-
+| [[File:Z Striker.png|25x25px]] [[Z Striker]]
+| 105
+| 12%
+|9,023
+|12,628
+|-
+| [[File:Energy Blade (Purple).png|25x25px]] [[Energy Blade (Purple)]]
+| 110
+| 12%
+|9,576
+|13,405
+|-
+|[[File:X Striker.png|25px]] [[X Striker]]
+|115
+|12%
+|10,332
+|14,462
+|-
+| [[File:King's Legacy.png|25x25px]] [[King's Legacy]]
+| 115
+| 12%
+|10,192
+|16,303
+|-
+|[[File:Achromatic Soul.png|25px]] [[Achromatic Soul]]
+|120
+|12%
+|11,179
+|17,885
+|-
+| [[File:Oathkeeper.png|25x25|25x25px]] [[Oathkeeper]]
+| 120
+| 12%
+|10,605
+|21,210
+|-
+|[[File:Prismatic Apex.png|25px]] [[Prismatic Apex]]
+|120
+|12%
+|11,347
+|22,694
+|-
+|[[File:Iridescence.png|25px]] [[Iridescence]]
+|125
+|12%
+|11,669
+|18,669
+|-
+|[[File:Virulence.png|25px]] [[Virulence]]
+|130
+|12%
+|12,089
+|24,178
+|-
+|[[File:Solstice.png|25px]] [[Solstice]]
+|130
+|12%
+|12,089
+|24,178
+|-
+|[[File:Knight Claymore.png|25px]] [[Knight Claymore]]
+|21
+|12%
+|18,046
+|25,263
+|-
+|[[File:Jacko Redeemer.png|25px]] [[Jacko Redeemer]]
+|52
+|12%
+|21,021
+|29,428
+|-
+|[[File:Duskbreaker.png|25px]] [[Duskbreaker]]
+|135
+|12%
+|24,157
+|38,647
+|-
+|[[File:Plutonic Visage.png|25px]] [[Plutonic Visage]]
+|150
+|12%
+|25,634
+|51,268 (102,536 critical)
+|}
+</tabber>.
+-->
+[[Category:Blog posts]]
+[[Category:Information]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Shop Item]]
+[[Category:F1]]
+[[Category:F2]]
+[[Category:F3]]
+[[Category:F4]]
+[[Category:F5]]
+[[Category:F6]]
+[[Category:F7]]
+[[Category:F8]]
+[[Category:F9]]
+[[Category:F10]]
+[[Category:F11]]
+[[Category:Common]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Legendary]]
+[[Category:Virhst Woodlands]]
+[[Category:Arcadia]]
+[[Category:Redveil Grove]]
+[[Category:Avalanche Expanse]]
+[[Category:Hidden Wilds]]
+[[Category:Desolate Dunes]]
+[[Category:Helmfirth]]
+[[Category:Entoloma Gloomlands]]
+[[Category:Blooming Plateau]]
+[[Category:Va' Rok]]
+[[Category:Transylvania]]
+[[Category:Transylvania Shop]]
+[[Category:Hypersiddia]]
+[[Category:Spooky Hollow Shop]]
+[[Category:Boss Drop]]
+[[Category:Mini-Boss Drop]]
+[[Category:Event Item]]
+[[Category:Spooky Hollow]]

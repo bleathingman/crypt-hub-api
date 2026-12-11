@@ -1,0 +1,38 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image =<gallery>
+Jolrock the Snow Protecter.png
+</gallery> 
+|found = [[Avalanche Expanse]]
+|respawn time = 45s
+|hp = 250 Hits
+|exp = 250
+|drops = *[[Winter's Conquest]] [[File:Winter's Conquest.png|20x20px]]
+*[[Snowflake Shield]] [[File:Snowflake Shield.png|20x20px]]
+* [[Advent Crusher]] [[File:Advent Crusher.png|20x20px]]
+* [[Rising North]] [[File:Rising North.png|20x20px]]
+*[[Upgrade Protection Scroll]] [[File:Upgrade Protection Scroll.png|20x20px]]
+*[[Legendary Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|vel = 201 - 500
+|description =Carrying a bag of goodies, this hunched figure will deliver its present-shaped fists to your face!
+|type=Event Boss|dmg=10% HP}}
+
+==Overview==
+'''{{PAGENAME}}''' was an event boss found in the [[Avalanche Expanse]] during the [[Winter Event 2022 (SB2 Event)|2022 Winter Event]].
+
+They had a chance to drop a [[Upgrade Crystal|Legendary Upgrade Crystal]], a 1% drop chance to drop [[Winter's Conquest]], [[Snowflake Shield]], or [[Rising North]], a 2% drop chance to drop an [[Upgrade Protection Scroll]] and a 0.25% drop chance to drop [[Advent Crusher]].
+==Trivia==
+
+* This mob is an edited version of [[Gorrock the Grove Protector]] and Christmas-themed, rather than Thanksgiving-themed. They are likely supposed to be their counterpart for a different holiday.
+*The last word in '''Jolrock'''<nowiki/>'s name was misspelled. The correct spelling of the word is "Protect'''o'''r", not "Protect'''e'''r". This was likely a typo.
+*The presents that are us<nowiki/>ed for '''Jolrock's''' fist were the same model used for the body of [[Holiday Android]].
+
+[[Category:Event Boss]]
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:F3]]
+[[Category:Avalanche Expanse]]
+[[Category:Boss]]
+[[Category:Mob]]
+[[Category:Winter Event 2022]]

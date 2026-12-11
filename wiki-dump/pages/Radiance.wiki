@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Radiance.png | Icon
+Radiance-IG.png | In-game
+</gallery>
+|type = Rapier
+|dmg = Clean: 779
+Max: 1,246
+|crit = 11%
+|level = 72
+|rarity = Rare
+|obtain = [[Wingless Hippogriff]]
+|cost=None}}
+==Overview==
+'''Radiance''' is a <span style="color:#117CAE">Rare</span> level 72 rapier, dropped by the [[Wingless Hippogriff]] in the [[Blooming Plateau]]. It has an 11% critical chance and does 779 damage. When [[Upgrading|upgraded]] to +15, it does 1,246 damage.
+
+The drop rate for this item is 1%.
+==Trivia==
+*This rapier's guard is extremely similar to [[Piercing Light]]'s and [[Rusty Rapier]]'s.
+*Due to how uncommon the '''Wingless Hippogriff''' is to farm and this sword's low drop chance it is worth more than other <span style="color:#117CAE">Rare</span> weapons of the same level.
+**Additionally, there was only one '''Wingless Hippogriff''' in '''Floor 8''' until its second remaster, making this sword very difficult to get.
+*The color scheme may be an inverted design of [[Shadow's Edge]].
+*'''Radiance''' could be a reference to the blades seemingly glowing quality.
+*The design of the sword is similar to [[Esperanza]], though perhaps tuned down in both color brightness and vibrancy as well as the design of the blade itself. 
+[[Category:Rapier]]
+[[Category:F8]]
+[[Category:Rare]]
+[[Category:Drop Item]]
+[[Category:Blooming Plateau]]
+[[Category:Weapons]]
+[[Category:Level 72]]
+[[Category:Items]]

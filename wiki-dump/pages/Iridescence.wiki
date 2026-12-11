@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item infobox
+|name = Iridescence
+| image = <gallery>
+Iridescence.png | Icon
+iridescenceIngame.png | In-game
+</gallery>
+| type = Longsword
+| level = 185
+| rarity = Rare
+| crit = 12%
+| dmg = Clean: 3,194
+Max: 5,110
+| obtain = [[Meta Figure]]
+| abilities =
++5% Stamina Regeneration
+| description =
+|cost=}}
+
+==Overview==
+
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 185 longsword, dropped by [[Meta Figure|Meta Figures]] in [[Hypersiddia]]. It has a 12% critical chance and does 3,194 damage. When [[Upgrading|upgraded]] to +15, it does 5,110 damage. In addition, it grants the user a +5% stamina regeneration buff.
+
+The drop rate for this item is 1%.
+
+==Trivia==
+
+* Uniquely, this sword's model seems to be comprised of one singular mesh, much like [[Voidripper]] and [[Achromatic Soul]].
+
+[[Category:Hypersiddia]]
+[[Category:Rare]]
+[[Category:Longsword]]
+[[Category:Drop Item]]
+[[Category:F11]]
+[[Category:Weapons]]
+[[Category:Level 185]]
+[[Category:Stamina]]
+[[Category:Regeneration]]
+[[Category:1HSword]]

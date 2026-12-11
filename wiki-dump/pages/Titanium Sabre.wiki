@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Titanium Sabre Icon.png | Icon
+TitaniumSabre.png | In-game
+</gallery>
+| type = Rapier
+| level = 200
+| rarity = Common
+| crit = 11%
+| dmg = Clean: 3,662
+Max: 5,126
+| obtain = [[Crystal Lizard]]
+| description =???
+|cost=None}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#AEAEAE">Common</span> level 200 rapier, dropped by [[Crystal Lizard]] in [[Sector-235]]. It has a 11% critical chance and does 3,662 damage. When [[Upgrading|upgraded]] to +10, it does 5,126 damage.
+
+The drop rate for this item is 4%.
+<br style="clear:both;" />
+
+==Trivia==
+* Despite having "Sabre" in its name, it doesn't fall under the subcategory of Rapier "Sabre" like [[Nova Star]].
+** while also having "Sabre" at the end of its name, it is not a Katana like [[Fiery Sabre]].
+
+[[Category:Common]]
+[[Category:Rapier]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Level 200]]
+[[Category:Items]]
+[[Category:Weapons]]

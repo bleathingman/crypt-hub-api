@@ -1,0 +1,44 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Blazing Desire.png | Icon (Original)
+Crimson Conflict.png | Icon (In-game)
+Blazing Desire in game.png| In-game
+</gallery>
+| type = Demon Slayer <small>(Katana)<small>
+| level = 150
+| rarity = Legendary
+| crit = 15%
+| cost =[[File:ShopVelIcon.png|20px]] 6,500,000
+| dmg = Clean: 2,250
+Max: 4,500
+| obtain =
+*[[Helmfirth Exclusive Shop]]
+| description = TBA
+|abilities=* +10% Health Regeneration
+* +10% Stamina Regeneration}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 150 katana, purchasable for 6,500,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a 15% critical chance and does 2,250 damage. When [[Upgrading|upgraded]] to +20, it does 4,500 damage. In addition, it grants the user a +10% health regeneration buff and +10% stamina regeneration buff.
+<br style="clear:both;" />
+
+== Trivia==
+*This weapon has an incorrect icon, displaying the icon for the [[Crimson Conflict]] weapon instead.
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''August 10th, 2024'''.
+
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/Koyoharu_Gotouge Koyoharu Gotouge]|source=[https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba Original Design]|desc=The sword is based on '''Rengoku's''' katana. Ufotable is responsible for the visual adaptation in the anime, while the concept and design of the sword come from the original work.|img=[[File:16 Weapon based on.png|160x180px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Katana]]
+[[Category:Level 150]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

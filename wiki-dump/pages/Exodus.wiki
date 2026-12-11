@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Exodus.png | Icon
+ExodusInGame.png | In-Game
+</gallery>
+| type = Greatsword
+| level = 325
+| rarity = Legendary
+| crit = 18%
+| dmg = Clean: 15,621
+Max: 31,242
+| obtain =[[Atheon]]
+| description = TBA
+|cost=None|abilities=* +5% Health Regeneration
+* +25% Stamina Regeneration}}
+
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 325 greatsword, dropped by [[Atheon]] in [[Atheon's Realm]]. It has a 18% critical chance and does 15,621 damage. When [[Upgrading|upgraded]] to +20, it does 31,242 damage. In addition, it grants the user a +5% health regeneration buff and +25% stamina regeneration buff.
+
+This is used in crafting [[Opposer]].  [[File:Opposer.png|25x25px]]
+
+The drop rate for this item is '''0.4% (1/250)'''.
+*Since it depends on 2 probabilities (the drop chance itself and the chance that the Corrupted Boss does not appear) and taking into account the pity, the drop rate for this item is '''0.239% (1/418)'''.
+==Trivia==
+* Similar to [[Judgement]], [[Laevateinn]], [[Gungnir]] and [[Rapture]], '''Exodus''' emits light when equipped.
+* This is the only weapon that doesn't fit the inferno theme of [[Atheon]].
+* Exodus may be a reference to Ultrakill's Minos Prime, both having similarities with the blade and body respectively.
+* [[Bat]] used to be able to drop this weapon, but this was later patched.
+* This weaponused to have a drop rate of '''0.25% (1/400)'''. This was buffed to the current 0.4% on '''April 12th, 2024'''.
+
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 325]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:F12]]
+[[Category:Boss Drop]]
+[[Category:Weapons]]

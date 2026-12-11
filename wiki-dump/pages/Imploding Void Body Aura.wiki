@@ -1,0 +1,15 @@
+{{NoItem}}
+{{Item infobox
+|type = Body Aura
+|obtain = [[Burst Store]]
+|cost = <div style="color:#AB8C42;">400 [[File:RobuxIcon.png|15px]]
+|rarity = Legendary
+|level = 1
+|image = <gallery>
+Imploding Void Body Aura.png | Icon
+Imploding Void Body Aura Effect.gif| Equipped
+</gallery>
+|description=4 Long Distances!}}
+
+==Overview==
+<b>Imploding Void Body Aura</b> is a {{Legendary}} level 1 accessory, was purchasable for 400R$ in the [[Burst Store]].

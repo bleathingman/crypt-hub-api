@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Carrot Claw Gauntlet.webp| Icon
+Carrot Claw Gauntlet Ingame.png| In-game
+</gallery>
+|type = Accessory
+|rarity = Legendary
+|level = 200
+|def = 12,000
+|obtain = [[Killer Bunny]]
+|abilities=
+*+42% Health Regeneration
+*+42% Stamina Regeneration
+|desc=}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 200 accessory, dropped by [[Killer Bunny]] in [[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]. It gives 12,000 defense and grants a +42% Stamina Regeneration buff and +42% Health Regeneration buff.
+
+The drop rate for this item is '''0.5% (1/200)'''.
+<br style="clear:both;" />
+
+==Trivia==
+
+* This item was added to the game on '''May 5th, 2026'''
+* This item gives the second highest (beaten by [[Ascendant Insignia]]) amount of health regeneration and stamina regeneration for an accessory as of '''May 7th, 2026''', beating the previous highest of 40% from the Tier 2 Burst Shield: [[Apotheosis]], and [[Nightmare Cape]].
+
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Mini-Boss Drop]]
+[[Category:Legendary]]
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Drop Item]]
+[[Category:Egg Realm 2026]]
+[[Category:Level 200]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Items]]
+[[Category:Egg Realm]]

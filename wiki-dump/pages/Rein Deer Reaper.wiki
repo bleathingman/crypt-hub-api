@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Rein Deer Reaper.png| Icon
+Rein Deer Reaper in-game.png |In-game
+</gallery>
+|type = Limited Longsword
+|obtain = [[Frostgre]]
+|level = 92
+|rarity = Rare
+|crit = 12%
+|dmg = 1,779
+|description =
+|cost=None
+|abilities=10% Health Regeneration}}
+
+== Overview ==
+'''Rein Deer Reaper''' is a <span style="color:#117CAE">Rare</span> level 92 Longsword dropped by [[Frostgre]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has a 12% critical chance and deals 1,779 Damage. This weapon can not be upgraded to do more damage. In addition it provides a +10% health regeneration buff.
+
+The drop rate for this item was 2%.
+
+== Trivia ==
+
+[[Category:Rare]]
+[[Category:Longsword]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Level 92]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:1HSword]]

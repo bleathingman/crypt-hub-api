@@ -1,0 +1,27 @@
+{{Unavailable|type=mob}}{{Mob infobox
+|image = <gallery>
+CanyonKnight.png
+</gallery>
+|type = Mob
+|found = *<s>[[Virhst Woodlands]]</s>
+*<s>[[Decaying Maze]]</s>
+|respawn time = 30s
+|exp = 9
+|vel = 0-15
+|hp = 275
+|description = A green and orange kobold knight.
+|drops=
+|name=Canyon Knight
+|dmg=25}}
+==Overview==
+The '''Canyon Knight''' was a mob found in the [[Virhst Woodlands]]. When defeated , it granted the player 9 [[experience]] and 0-15 Vel.
+==Trivia==
+*This mob was added in the second revamp of the '''Virhst Woodlands''' along with the [[Earthen Crab]] and [[Crimsonite]]. Oddly, it was randomly removed about a month later. 
+**Originally, this was a scrapped mob, being unused until this update. 
+*This mob was a recolored version of the [[Ruin Knight]]. It seemed to be clad in wood and grass armor.  
+[[Category:Mobs]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Decaying Maze]]
+[[Category:Dungeon]]
+[[Category:Unavailable]]

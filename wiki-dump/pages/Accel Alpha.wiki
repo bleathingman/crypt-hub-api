@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Accel Alpha.png | Icon
+Accel Alpha in-game.png | In-game
+</gallery>
+|type = Rapier
+|rarity = Common
+|level = 110
+|dmg = Clean: 1,368
+Max: 1,915
+|crit = 11%
+|obtain = [[Sentry]]
+|description = 
+|cost=None}}
+== Overview ==
+'''Accel Alpha''' is a <span style="color:#AEAEAE">Common</span> level 110 rapier, dropped by [[Sentry]] in [[Hypersiddia]]. It has a 11% critical chance and deals 1,368 damage. When [[Upgrading|upgraded]] to +10, it does 1,915 damage.
+
+The drop rate for this item is 4%.
+<br style="clear:both;" />
+
+== Trivia ==
+
+* This is the first drop to be added to '''Sentries''', over a year after the mob's release.
+* This weapon shares its model with [[Accel Zulu]].
+
+[[Category:Drop Item]]
+[[Category:Rapier]]
+[[Category:Common]]
+[[Category:Weapons]]
+[[Category:Hypersiddia]]
+[[Category:F11]]
+[[Category:Level 110]]

@@ -1,0 +1,47 @@
+{{Location_infobox|name = {{PAGENAME}}
+|image = HighwayIntersect Downtown.png
+|floor = [[Hypersiddia|F11]]
+|type = Inhabited
+|theme = F11
+|inhabitants = 
+* [[Reaper]]
+* [[Elite Reaper]]
+|level=110 - 155}}
+==Overview==
+The '''{{PAGENAME}}''' is an area in [[Hypersiddia]], found by walking through the open breaker door in the [[Mall]].
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #0482a9" | Enemy
+! style="text-align:center; background-color: #0482a9" | Respawn Time
+! style="text-align:center; background-color: #0482a9" | Health
+! style="text-align:center; background-color: #0482a9" | Exp
+! style="text-align:center; background-color: #0482a9" | Damage
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Vel
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Drops
+|-
+|[[Reaper]]
+|30s
+|70,000
+|450
+|1,225
+|75 - 200
+| {{ItemIcon|Z Striker}} {{ItemIcon|Doomslayer}} {{ItemIcon|Solar Beam}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Elite Reaper]]
+|30s
+|140,000
+|575
+|2,250
+|100 - 475
+| {{ItemIcon|Zaber Blade}} {{ItemIcon|Hyperslicer}} {{ItemIcon|Legendary Upgrade Crystal}}
+|}
+
+==Trivia==
+
+[[Category:Locations]]
+[[Category:Hypersiddia]]
+[[Category:F11]]
+[[Category:Level 110]]
+[[Category:Level 120]]
+[[Category:Level 155]]

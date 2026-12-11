@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Solar Flare.png | Icon
+Solar Flare.webp | In-game
+</gallery>
+|type=Spear
+|rarity=Legendary
+|level=50
+|dmg=Clean: 420
+Max: 840
+|crit=21%
+|abilities=*+3% Health Regeneration
+*+3% Stamina Regeneration
+|cost=No price found
+|obtain=[[Sa'jun the Centurian Chieftain]] |description=TBA}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 50 Spear, dropped from [[Sa'jun the Centurian Chieftain]] in [[Desolate Dunes]] It has a 21% critical chance and does 420 damage. When [[Upgrading|upgraded]] to +20, it does 840 damage. In addition, it grants the user a +3% health regeneration buff and +3% stamina regeneration buff.
+
+The drop rate for this item is 0.25%.
+
+== Trivia ==
+*'''{{PAGENAME}}''' was released on '''March 26th, 2025''' due to the lack of spears in the intermediate floors.
+
+[[Category:Legendary]]
+[[Category:Level 50]]
+[[Category:Desolate Dunes]]
+[[Category:F5]]
+[[Category:Spear]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Items]]

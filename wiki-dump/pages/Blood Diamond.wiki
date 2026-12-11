@@ -1,0 +1,21 @@
+{{ItemID}}
+{{Item_infobox|name=Blood Diamond|type=Longsword|rarity=Rare|level=98|dmg=Clean: 1,212
+Maxed: 1,939|crit=12%|obtain=[[Clay Giant]]|image=<gallery>
+Blood Diamond.png | Icon
+BloodDiamondIngame.png | In-game
+</gallery>|abilities=N/A}}
+==Overview==
+Blood Diamond is a level 98 <span style="color:#117CAE">Rare</span> Longsword dropped by [[Clay Giant]] in [[Transylvania]]. It has a 12% critical chance and deals 1,212 damage. When upgraded to +15, it does 1,939 damage. 
+
+The drop rate for this item is 1%.
+==Trivia==
+*For some reason, this sword had a critical rate of 0%.
+**This has since been fixed.
+[[Category:Drop Item]]
+[[Category:F10]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 98]]
+[[Category:Rare]]
+[[Category:Transylvania]]
+[[Category:Weapons]]

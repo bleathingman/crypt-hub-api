@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item_infobox|name=Crown of Thorns|type=Accessory|rarity=Rare|level=92|abilities=*+23% Health Regeneration
+*+5% Stamina Regeneration|cost=None|obtain=[[Baal, The Tormentor]]|description=Thorned branches woven into a headband, said to be consecrated by the blood of a divine figure that once wore it. Despite, well, being made of thorns, it doesn't hurt to wear in the slightest and will bless its wearer with regeneration.|def=-375|image=<gallery>
+Crown of Thorns.png|Icon
+Crown of Thorns 1.png| In-game
+</gallery>}}
+
+== Overview ==
+The '''Crown of Thorns''' is a <span style="color:#117CAE">Rare</span> level 92 item dropped by [[Baal, The Tormentor|Baal, the Tormentor]] in [[Transylvania|Transylvania.]] It grants its wearer a 23% health regeneration and 5% stamina regeneration buff, but inflicts -375 defense.
+
+The drop rate for this item is 1.5%.
+
+== Trivia ==
+
+* This is a possible reference to Jesus Christ, Who's often depicted wearing a crown of thorns.
+** This crown was put on His head by His captors during His crucifixion as a form of mockery for claiming to be equal in nature to [https://en.wikipedia.org/wiki/God_the_Father God the Father], with a sign above His head in Latin, Greek, and Hebrew stating "Jesus of Nazareth, King of the Jews".
+
+* It offers slightly more HP regeneration than the [[coffin]] and grants a stamina regen buff, at the cost of some HP. 
+** At the stage of the game where the '''Crown of Thorns''' can be used, losing 375 health is quite insignificant, however, especially compared to losing stamina regeneration.
+*** To put this into perspective, a Lvl 92 player using a maxed [[Killer's Cloak]] would have 16,053 health. 375 HP would be about 2.3% of their health bar. This difference is minimal, even before considering the increase in health regeneration.
+* The '''Crown of Thorns''' was added on Valentines day.
+** It was nerfed 10 days after, from 25% HR -> 23% HR.
+*This item once granted the most health regeneration of any item in the game, however, this has since been surpassed by the <span style="color:#340001">burst</span>shields.
+[[Category:Rare]]
+[[Category:Mini-Boss Drop]]
+[[Category:Level 92]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Debuff]]
+[[Category:Stamina]]

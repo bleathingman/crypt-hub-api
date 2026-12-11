@@ -1,0 +1,26 @@
+{{unavailable|type=mob}}
+{{Mob infobox
+|found=*[[Avalanche Expanse]]
+|type=Event Mob
+|respawn time=32s
+|exp=200
+|vel=50-100
+|drops=*[[Frozen Euphoria]] [[File:Frozen Euphoria.png|20x20px]]
+|hp=5,000
+|dmg=250
+|image=<gallery>
+Candle_Boi.png
+</gallery>
+|description=He's a happy fella
+|name=Candle Boi}}
+== Overview ==
+The '''Candle Boi''' is a mob found in the [[Avalanche Expanse]] during [[Loneageedon]]. It has 5,000 HP and spawns every 32 seconds.
+
+When defeated, the player will obtain 200 [[Experience]] and 50 - 100 [[Vel]]. It has a 0,005% (1/20,000) chance to drop [[Frozen Euphoria]]
+== Trivia ==
+* This mob was introduced for lonewolfclasher's birthday event for a limited time.
+
+[[Category:Mobs]]
+[[Category:Avalanche Expanse]]
+[[Category:F3]]
+[[Category:Event]]

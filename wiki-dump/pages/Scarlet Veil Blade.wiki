@@ -1,0 +1,27 @@
+{{ItemID}}
+{{Item_infobox|name=Scarlet Veil Blade|type=Greatsword|rarity=Rare|level=98|dmg=Clean: 1,212
+Maxed: 1,939|crit=18%|obtain=[[Winged Minion]]|image=<gallery>
+Scarlet Veil Blade.png | Icon
+Scarletveil.png | In-game
+</gallery>|abilities=+2% Health Regeneration}}
+==Overview==
+Scarlet Veil Blade is a <span style="color:#117CAE">Rare</span> level 98 greatsword dropped by [[Winged Minion]] in [[Transylvania]]. It has a 18% critical chance and deals 1,212 damage. When upgraded to +15, it does 1,939 damage. In addition, it grants the user a +2% Health Regeneration buff.
+
+The drop rate for this item is 1%.
+<br style="clear:both;" />
+
+==Trivia==
+*For some reason, this sword has a critical rate of 0%.
+**This has since been fixed.
+
+[[Category:Greatsword]]
+[[Category:Rare]]
+[[Category:Level 98]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Items]]
+[[Category:2HSword]]

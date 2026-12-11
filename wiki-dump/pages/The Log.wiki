@@ -1,0 +1,68 @@
+{{ItemID}}
+{{Unobtainable|desc=This item is currently unavailable due to an update error. It will return once the issue is resolved.}}
+{{Item_infobox|name=The Log|type=DA LOG (Greatsword)|rarity=Tribute|level=60|dmg=Clean 1-50k
+Maxed: 2-100k|crit=25%|obtain=<s>[[Chests|Wood Chest from Floor 4]]</s>|image=<gallery>
+"No Icon".png | Icon
+TheRealLog.png | In-game
+</gallery>|abilities=*+20% Health Regeneration
+*+20% Stamina Regeneration|cost=See Market}}
+
+== Overview ==
+'''The Log''' is a level 60 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Greatsword, was obtained by winning Ayanakojj's (Yato's) "The Log" event, or dropped from Wooden Chests on [[Hidden Wilds|Floor 4]]. It has a 25% critical chance and does 1-50k damage. When upgraded to +20, it does 2-100k damage, the damage value changes every hour. In addition, it grants the user a +20% health regeneration buff and a +20% stamina regeneration buff.
+
+The drop rate for this weapon was '''0.0067% (1/14,925).'''
+
+== Trivia ==
+*At some point in early 2026, this item was removed from the chest’s loot table due to an update error that reverted [[Hidden Wilds|Floor 4]] to an older version.
+**Probably during the Egg Realm update on April 5th, 2026. 
+***On May 31st, 2026, they announced that The Log was brought back to the game, but it wasn't actually true.
+*Currently, the stats of this weapon are updated with each update, ranging between 1–50k base damage.
+* '''The Log''' is the second joke or troll weapon added to the game.
+* This weapon was first given out by Yato through a first-come, first-served event.
+* '''The Log''' was originally intended to replace [[Ryu|Ryu]]/[[Life's Privilege|Rhitta]] a year ago but was never added, which is why it has the SDS weapon type and it's old stats.  
+
+== The 10 original owners. ==
+{| class="sortable mw-collapsible mw-collapsed fandom-table"
+|+The Log Owners
+|halktwou
+|1
+|-
+|Pyrixl
+|1
+|-
+|TestBloxMB908
+|1
+|-
+|J_Ruuz
+|1
+|-
+|V10Shadow
+|1
+|-
+|YuukaMari1
+|1
+|-
+|MatiTailsRobloxGamer
+|1
+|-
+|GunjuRain
+|1
+|-
+|Yoruichi_Shihouin445
+|1
+|-
+|taco200906
+|1
+|}
+
+[[Category:Tributes]]
+[[Category:Weapons]]
+[[Category:Tribute]]
+[[Category:Items]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Level 60]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Event]]

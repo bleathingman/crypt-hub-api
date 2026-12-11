@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|name=Nova Radiance
+|type=Greatsword
+|rarity=Tribute
+|level=400
+|dmg=Clean: 30,125
+Max: 60,250
+|crit=40%
+|abilities=*+32% Health Regeneration
+*+45% Stamina Regeneration
+|obtain=[[Corrupted Atheon]]
+|image=<gallery>
+Nova Radiance.png | Icon
+Nova Radiance In-game.png| In-game
+Nova Radiance Effect.gif | Effect
+</gallery>}}
+== Overview ==
+'''Nova Radiance''' is a {{Tribute}} level 400 Greatsword, dropped by [[Corrupted Atheon]] in [[Atheon's Realm]]. It has an 40% critical chance and does 30,125 damage. When [[Upgrading|upgraded]] to +20, it does 60,250 damage. In addition, it grants the user a +32% health regeneration and a +45% stamina regeneration buff.
+
+The drop rate for this item is 0.08%.
+==Trivia==
+
+[[Category:Tribute]]
+[[Category:Items]]
+[[Category:Greatsword]]
+[[Category:Weaponsd]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Level 400]]
+[[Category:Weapons]]

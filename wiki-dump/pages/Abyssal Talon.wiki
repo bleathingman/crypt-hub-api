@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Item infobox
+|name=Abyssal Talon
+|image=<gallery>
+Abyssal Talon.png | Icon
+Abyssal Talon in-game.png | In-game
+</gallery>
+|type=Rapier
+|rarity=Rare
+|level=210
+|dmg=Clean: 4,416
+Max: 7,065
+|crit=16%
+|obtain=[[The Between#Reward Chest|Reward Chest]]
+|abilities=+12% Health Regeneration
++12% Stamina Regeneration
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Rare}} level 210 Rapier, dropped by [[The Between#Reward Chest|Reward Chest]] in [[The Between]]. It has a 16% critical chance and does 4,416 damage. When [[Upgrading|upgraded]] to +15, it does 7,065 damage. In addition, it grants the user a +12% health regeneration buff and +12% stamina regeneration buff.
+
+The drop rate for this item is '''5%''' on Normal, '''6%''' on Hard, and '''7.5%''' on Elite.
+
+[[Category:Rare]]
+[[Category:Rapier]]
+[[Category:Level 210]]
+[[Category:Drop Item]]
+[[Category:Drop]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Items]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

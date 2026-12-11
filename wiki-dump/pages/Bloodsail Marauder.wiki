@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Bloodsail Marauder.png | Icon
+BloodsailFront.png | In-game (Front)
+BloodsailBack.png | In-game (Back)
+Bloodsail Marauder Pity HinanawiEndearment.png | Pity
+</gallery>
+|type = Armor
+|rarity = Tribute
+|level = 450
+|def = Clean: 715,000
+Max: 1,001,000
+|obtain = [[Aeganatos, The Sunken Sovereign]]
+|abilities=
+* +45% Health Regeneration
+* +45% Stamina Regeneration
+|desc=|cost=}}
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 450 armor, dropped by [[Aeganatos, The Sunken Sovereign]] in [[Atlantis]].  At base, it provides the player with 715,000 defense, and when [[Upgrading|upgraded]] to +20, it provides the player with 1,001,000 defense. In addition, it grants the user +45% health regeneration buff and a +45% stamina regeneration buff.
+
+The drop rate of this item is '''0.004%''' '''(1/25,000)''', however, it is guaranteed to drop after '''2,000''' kills due to a unique pity system.
+
+==Trivia==
+*This armor was added to the game on '''October 20th, 2025'''.
+*This is the first obtainable armor that provides 1 million defense.
+*This is now the strongest armor in the game <small>(as of '''January 9th, 2026''')</small>, beating the previous strongest; [[Obsidian Titan]], by 63,497 defense when both are at +20.
+** Bloodsail Marauder was made tradeable on '''January 27th, 2026.'''
+
+
+[[Category:Level 450]]
+[[Category:Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Armor]]
+[[Category:Tribute]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]
+[[Category:Pity]]

@@ -1,0 +1,44 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Nightshade.png | Icon
+NightshadeFront.PNG | In-game (Front)
+NightshadeB.PNG | In-game (Back)
+</gallery>
+|type = Armor
+|rarity = Legendary
+|level = 90
+|def = Clean: 9,640
+Max: 13,496
+|obtain = [[Baal, The Tormentor]]
+|abilities=
+* +4% Health Regeneration
+* +4% Stamina Regeneration
+|cost=None}}
+==Overview==
+'''{{PAGENAME}}''' is <span style="color:#970DAA">Legendary</span> level 90 armor, dropped by [[Baal, The Tormentor]] in [[Transylvania]].  At base, it provides the player with 9,640 defense. When [[Upgrading|upgraded]] to +20, it provides the player with 13,496 defense. In addition, it grants the user +4% health regeneration buff and a +4% stamina regeneration buff.
+
+The drop rate for this item is '''0.25% (1/400)'''.
+<br style="clear:both;" />
+
+==Trivia==
+* This item was added to '''Baal, The Tormentor's''' drop pool on '''July 7th, 2025'''.
+* This armor was added to give more armor options for the intermediate floors.
+* Despite this armor dropping from a mini-boss, it has the same drop-rate as a main boss.
+** The [[Voided Embrace Shield]], [[Midnight's Embrace]], [[Astral Scholar's]] and [[Cobalt Titan]] shares this same oddity.
+*'''Nightshade''' was labelled as "Exclusive Blossom", the same item type as [[Abyss Sentinel]], instead of as armor.
+**This was shortly fixed after.
+*'''Nightshade''' shares the same coat-like style as the [[Berserker Armor]], [[Killer's Cloak]], [[Midnight Kin]], [[ShadowNinja Robe]], and [[Vampirique]], just to name a few.
+*Out of the only 3 level 90 items in the game, this is the only level 90 <span style="color:#970DAA">Legendary</span> armor in the game.
+
+[[Category:Legendary]]
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 90]]
+[[Category:F10]]
+[[Category:Transylvania]]

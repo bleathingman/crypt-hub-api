@@ -1,0 +1,73 @@
+<tabber>
+2022=
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image =Horseman3 edit.png
+|found = *[[Spooky Hollow (SB2 Event)|Spooky Hollow 2022]]
+*[[Saint Inn]] 
+|respawn time = 60s
+|hp = 600 Hits
+|exp = 500
+|drops = 
+*[[Vampiric Curse]] [[File:Vampiric Curse.png|20x20px]]
+*[[Hallowing Eye]] [[File:Hallowing Eye.png|20x20px]]
+*[[Midnight Kin]] [[File:Midnight Kin.png|20x20px]]
+*[[Spirit Shield]] [[File:Spirit Shield.png|20x20px]]
+|vel = 500 - 2,002
+|type=Event Boss
+|dmg=10% HP
+}}
+
+== Overview ==
+The '''{{PAGENAME}}''' was the boss of [[Spooky Hollow (SB2 Event)|Spooky Hollow 2022]]. They had 600 hits of HP and spawned every 60 seconds.<br>
+When defeated, the player would receive 500 experience and 500-2002 vel. They had a 0.25% chance to drop [[Hallowing Eye]], [[Vampiric Curse]], [[Midnight Kin]] or [[Spirit Shield]].
+
+|-|2023=
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image =Horseman3 edit.png
+|found =* [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow 2023]]
+*[[Saint Inn]] 
+|respawn time = 60s
+|hp = 500 Hits
+|exp = 500
+|drops = 
+* [[Brutal Chopper]] [[File:Brutal Chopper.png|20x20px]]
+* [[Blood Terror]] [[File:Blood Terror.png|20x20px]]
+* [[Tsumukari Muramasa]] [[File:Tsumukari Muramasa.png|20x20px]]
+* [[Devil's Advocate]] [[File:Devil's Advocate.png|20x20px]]
+* [[Parasitic Witch]] [[File:Parasitic Witch.png|20x20px]]
+* [[Medusa]] [[File:Medusa.png|20x20px]]
+|vel = 500 - 1,001
+|type=Event Boss
+|dmg=10% HP}}
+
+== Overview ==
+The '''{{PAGENAME}}''' was a boss of [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow 2023]]. They had 500 hits of HP and spawn every 60 seconds.<br>
+When defeated, the player would receive 500 experience and 500-1001 vel. They had a 0.1% chance to drop [[Brutal Chopper]], [[Blood Terror]], [[Tsumukari Muramasa]], [[Devil's Advocate]], [[Parasitic Witch]] or [[Medusa]].
+
+</tabber>
+
+==Trivia==
+
+* This was the only enemy to use a Roblox body in its model. It used the default 1.0 body.
+*Oddly, the '''Headless Horseman''' had no walking animation, only idle and attacking ones. Its horse would slide around the floor.
+*The '''Headless Horseman'''<nowiki/>'s nametag appeared above the horse's head rather than the actual '''Horseman'''.
+*For some reason, the <nowiki/>'''Headless Horseman'''<nowiki/>'s horse's legs bend the wrong way.
+*This is the only main<nowiki/> boss that can be<nowiki/> summoned using [[Summon Undead]].
+*Because it dropped so<nowiki/> many items, this<nowiki/> mob was grinded more than any other '''Spooky Hollow''' mob.
+*Depending on what wea<nowiki/>pons you used, th<nowiki/>is mob had a health equivalent range of 3,000 - 30,367,200. ''(Starter steel weapons at the low end and T3 burst weapons at the high end).''
+** This put it on the same level as either a [[Virhst Woodlands|Floor 1]] miniboss or slightly less than a third of [[Atheon]]'s health.
+*Depending on what armors you used, this mob had a damage equivalent range of 16 - 80,160. ''(level 1 with starter armor at the low end and a level 350 player with dual [[Svalinn]] and max [[Conqueror's Wish]] at the high end).''
+** This put it on the same level as either slightly weaker than the [[Wolf]] from '''Floor 1''' or slightly weaker than [[Atheon]] in [[Sector-235|Floor 12]].
+
+[[Category:Event Boss]]
+[[Category:Spooky Hollow]]
+[[Category:Mobs]]
+[[Category:Event]]
+[[Category:Saint Inn]]
+[[Category:Skeleton]]
+[[Category:Boss]]
+[[Category:Mob]]

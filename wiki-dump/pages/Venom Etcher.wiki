@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox
+|type = Rapier
+|obtain = [[Smashroom the Mushroom Behemoth]]
+|level = 65
+|rarity = Rare
+|crit = 11%
+|dmg = Clean: 652
+Max: 1,043
+|image = <gallery>
+Venom Etcher.png | Icon
+VenomEtcheringame.png | In-game
+</gallery>
+}}
+
+== Overview ==
+'''Venom Etcher''' is a <span style="color:#117CAE">Rare</span> level 65 rapier, dropped by [[Smashroom|Smashroom the Mushroom Behemoth]] in [[Entoloma Gloomlands]]. It has an 11% critical chance and does 652 damage. When [[Upgrading|upgraded]] to +15, it does 1,043 damage.
+
+The drop rate for this item is 3%.
+<br style="clear:both;" />
+
+== Trivia ==
+*'''Venom Etcher's '''guard closely resembles [[Skeletal Skewer]]'s, however, it appears to be flipped.
+*The sword seems to be based off of the fang of a venomous snake and a quill dipped in ink, having some sort of venom at its tip.
+**This lime green 'venom' actually extends through the middle of the blade, making its swing trail bright green.
+
+[[Category:Weapons]]
+[[Category:Rare]]
+[[Category:Level 65]]
+[[Category:F7]]
+[[Category:Rapier]]
+[[Category:Entoloma Gloomlands]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:Items]]

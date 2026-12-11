@@ -1,0 +1,99 @@
+{{ItemID}}
+{{Item_infobox
+|name=Stick
+|type=69 (Longsword)
+|rarity=Tribute
+|level=50
+|dmg=Randomized between 1-100,000 while clean
+|crit=30%
+|obtain=[[Chests|Ancient Wood Chest]]
+|image=<gallery>
+Stick.png | Icon
+Stickbutreal.png | In-game
+</gallery>|abilities=*30% Health Regeneration
+*30% Stamina Regeneration|cost=Tradeable}}
+==Overview==
+'''Stick''' is a level 50 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] dropped by the [[Chests|Ancient Wood Chest]] in [[Sector-235]]. It currently has a 30% critical chance and deals a set amount of damage, with it being randomized each game update. Its damage is randomized at an ''unknown'' frequency <small>(confirmation is needed)</small>. In addition, it grants the user a +30% health regeneration buff and a +30% stamina regeneration buff.
+
+The drop rate for this item is '''0.001% (1/100,000)'''.
+
+==Trivia==
+*'''Stick''' is a joke weapon that was said to be "the best weapon in game" before release.
+* This weapon is untradeable.
+*This weapon's level changed from 350 to 400 on '''July 28th, 2024.'''
+**This has changed again from 400 to 50 at an '''unknown date'''.
+*'''Stick''' is the only weapon in the game that changes its stats randomly during random updates. It's unknown when it'll change or what its next set of stats will be, it could be the best weapon in game one day, and the weakest the next.
+*'''{{PAGENAME}}''' is supposed to have its damaged changed each update, however the developers/contributors forget to do so on most of the updates.
+**On '''August 24th, 2025''', this was supposedly updated to have its damage change every hour. However, it does not seem to work as of '''September 27th, 2025'''.
+***The damage is now randomized as of '''June 10th, 2026''', but the frequency of it does not appear to change every hour as intended.
+*Stick was made tradeable on '''March 8th, 2026'''.
+==Damage History==
+
+{| class="mw-collapsible mw-collapsed article-table" data-expandtext="Show Damage History" data-collapsetext="Hide Damage History" style="text-align:center;"
+!Date||Damage (<font color="green">Clean</font>/<font color="crimson">Max</font>)
+|-
+|August 14th, 2023||<font color="green">1</font>/<font color="crimson">2</font>
+|-
+|September 4th, 2023||<font color="green">42,069</font>/<font color="crimson">84,138</font>
+|-
+|September 8th, 2023||<font color="green">20,500</font>/<font color="crimson">41,000</font>
+|-
+|November 14th, 2023||<font color="green">7</font>/<font color="crimson">14</font>
+|-
+|December 10th, 2023||<font color="green">35,000</font>/<font color="crimson">70,000</font>
+|-
+|March 12th, 2024||<font color="green">12,000</font>/<font color="crimson">24,000</font>
+|-
+|May 21st, 2024||<font color="green">69,420</font>/<font color="crimson">138,840</font>
+|-
+|July 28th, 2024||<font color="green">-2</font>/<font color="crimson">-4</font>
+|-
+|August 25th, 2024||<font color="green">10,000</font>/<font color="crimson">20,000</font>
+|-
+|February 26th, 2025||<font color="green">1</font>/<font color="crimson">2</font>
+|-
+|April 29th, 2025||<font color="green">20,000</font>/<font color="crimson">40,000</font>
+|-
+|May 22nd, 2025||<font color="green">2,000</font>/<font color="crimson">4,000</font>
+|-
+|June 8th, 2025
+|<font color="green">19,000</font>/<font color="crimson">38,000</font>
+|-
+|July 11th, 2025
+|<font color="green">20,000</font>/<font color="crimson">40,000</font>
+|-
+|August 16th, 2025
+|<font color="green">25,000</font>/<font color="crimson">50,000</font>
+|-
+|September 4th, 2025
+|<font color="green">66,077</font>/<font color="crimson">132,154</font>
+|-
+|September 11th, 2025
+|<font color="green">45,557</font>/<font color="crimson">91,114</font>
+|-
+|September 21st, 2025
+|<font color="green">60,744</font>/<font color="crimson">121,488</font>
+|-
+|September 26th, 2025
+|<font color="green">63,319</font>/<font color="crimson">126,638</font>
+|-
+|October 2nd, 2025
+|<font color="green">25,681</font>/<font color="crimson">51,362</font>
+|-
+|October ???, 2026
+|<font color="green">99,218</font>/<font color="crimson">198,436</font>
+|-
+|November 25th, 2026
+|<font color="green">51,586</font>/<font color="crimson">1</font><font color="crimson">0</font><font color="crimson">3,1</font><font color="crimson">7</font><font color="crimson">2</font>
+|-
+|December 4th, 2026
+|<font color="green">61,604</font>/<font color="crimson">123,208</font>
+|}
+
+[[Category:Level 400]]
+[[Category:Sector-235]]
+[[Category:Tributes]]
+[[Category:Longsword]]
+[[Category:Weapons]]
+[[Category:F12]]
+[[Category:Untradable]]

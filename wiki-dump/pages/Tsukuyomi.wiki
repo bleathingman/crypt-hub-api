@@ -1,0 +1,46 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Tsukuyomi.png | Icon
+Tsukuyomifixed.png | In-game
+Tsukuyomi in-game.png | In-game (flipped)
+</gallery>
+| type = Longsword
+| level = 200
+| rarity = Legendary
+| crit = 12%
+| dmg = 7,324
+| obtain = [[Enraged Wendigo]]
+| abilities =
+* 8% Health Regeneration
+* 8% Stamina Regeneration
+| description =}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 200 Longsword that is dropped by [[Enraged Wendigo]] in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. It has a 12% critical chance and does 7,324 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user an 8% health and stamina regeneration buff.
+
+The drop rate for this item was 0.25%.
+
+==Trivia==
+*Tsukuyomi is designed by Endless_Eternal (Kakurikun), modelled by ReizoTheDev.
+*Despite having the form of a katana, '''{{PAGENAME}}''' is a longsword type and can thus be dual-wielded.
+*On release, '''{{PAGENAME}}''' was held upside down. This was fixed in a later update.
+*This weapon is very powerful compared to the other level 200 [https://swordburst2.fandom.com/wiki/Item_Database#Longswords_ longswords], which deal only 3,662 base damage. Which is why this item cannot be upgraded, along with the other [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow]] legendaries.
+
+[[Category:1HSword]]
+[[Category:Longsword]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Spooky Hollow]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Mini-Boss Drop]]
+[[Category:Health]]
+[[Category:Legendary]]
+[[Category:Level 200]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Items]]

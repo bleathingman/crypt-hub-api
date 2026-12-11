@@ -1,0 +1,46 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name= {{PAGENAME}}
+|type=Limited Rapier
+|rarity = Legendary
+|level = 100
+|dmg = 2,602
+|abilities = *+60% Health Regeneration
+|image=<gallery>
+Candy Cane Slasher.png | Icon
+Candy Cane in-game.png | In-Game
+</gallery>
+|crit=11%
+|obtain=[[Krampus]]
+|description=
+|cost=None
+}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a level 100 Rapier <span style="color:#970DAA">Legendary</span>  dropped by [[Krampus]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has a 11% critical chance and does 2,602 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +60% health regeneration buff.
+
+The drop rate for this item was 0.4%.
+
+== Trivia ==
+*This weapon shares the same stats of [[Powered Icicle]] and [[Aetherius]].
+**Its regeneration was changed from 50% health/stamina regeneration to just a 60% health regeneration.
+*This rapier seems to be held at the opposite side, using the blunt part to hit instead of the sharp tip.
+*It was renamed from Candy Cane to '''Candy Cane Slasher''', as a result it went unobtainable temporarily until it was fixed.
+*This item has not been supplied by more than one mob since December 26th, 2023.
+
+[[Category:Rapier]]
+[[Category:Legendary]]
+[[Category:Level 100]]
+[[Category:Drop Item]]
+[[Category:Event Item]]
+[[Category:Weapons]]
+[[Category:Event]]
+[[Category:Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Mini-Boss Drop]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Items]]
+[[Category:Frosty Fields]]

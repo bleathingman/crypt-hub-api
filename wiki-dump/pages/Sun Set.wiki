@@ -1,0 +1,36 @@
+{{ItemID}}
+''Not to be confused with [[Sunset]].''{{Item infobox
+|type = [[:Category: Greatsword | Greatsword]]
+|obtain = [[Novice Shop]]
+|level = 5
+|rarity = Common
+|crit = 18%
+|dmg = Clean: 11
+Max: 15
+|cost=[[File:ShopVelIcon.png|20px]] 255
+|description = A tanned, old relic weapon.
+|image = <gallery>
+Sun Set.png| Icon
+Sun Set in-game.png | In-game
+SBO Vanquisher.jpg | SBO
+</gallery>
+}}
+
+== Overview ==
+'''Sun Set''' is a <span style="color:#AEAEAE">Common</span> level 5 greatsword, purchasable for 255 Vel at the [[Novice Shop]] in [[Arcadia]]. It has an 18% critical chance and deals 11 damage. When [[Upgrading|upgraded]] to +10, it does 15 damage.
+
+== Trivia ==
+*'''Sun Set''' is the recreation of ''Vanquisher'' from ''Swordburst Online''.
+* It has a similar design to [[Skyprince]].
+* '''Sun Set''' used to be <span style="color:#2BAA44">Uncommon</span> but suddenly changed to <span style="color:#AEAEAE">Common</span> due to players easily being able to obtain mass numbers of [[Upgrade Crystal|uncommon crystals]].
+* Judging by their similar names and color schemes, this could be a weaker version of [[Noir Sunset]].
+* Due to their very similar names, this sword is easily confused with [[Sunset]] from [[Sector-235|Floor 12]].
+
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:F1]]
+[[Category:Greatsword]]
+[[Category:Level 6]]
+[[Category:Shop Item]]
+[[Category:Weapons]]
+[[Category:2HSword]]

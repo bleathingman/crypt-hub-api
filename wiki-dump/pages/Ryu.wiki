@@ -1,0 +1,54 @@
+{{ItemID}}
+{{Item_infobox
+| name= Ryu
+| type= SDS <small>(Longsword)</small>
+| rarity= Tribute
+| level= 75
+| dmg= Clean: 2,500
+Max: 5,000
+| crit= 40%
+| obtain= *[[Chests|Gold Chests in Blooming Plateau]]
+*[[Hippogriff]]
+| abilities = *15% Health Regeneration
+*15% Stamina Regeneration
+| image = <gallery>
+Ryu.png | Icon
+Ryu In-game New.png | In-game
+Ryu Aura Effect.gif | Aura Effect
+RyuIngame.png | In-game (Old)
+Old Ryu Swing Effect.png | Swing Effect (Old)
+Dragon Handle 7DS.png | Anime
+</gallery>
+|cost=}}
+==Overview==
+'''Ryu''' is a level 75 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] dropped by [[Chests|Gold Chests]] (in Floor 8 only) and [[Hippogriff]] in [[Blooming Plateau]]. It has a 40% critical chance and does 2,500 damage. When upgraded to +20, it does 5,000 damage. In addition, it grants the user a +15% health regeneration buff and a +15% stamina Regeneration buff.
+
+The drop rate for this item is:
+*0.01% (1/10,000) from [[Chests|Gold Chests]]. [[File:Golden Chest.png|20x20px]]
+*0.01% (1/10,000) from [[Hippogriff]]. [[File:MinibossIcon.png|20x20px]]
+
+==Trivia==
+*The drop rate was buffed from '''0.003%''' '''(1/33,333)''' to the current '''0.01%''' on '''July 10th, 2024'''. In addition, '''Ryu''' cannot be traded and will no longer provide you with the [[Cosmetic Tags|Cosmetic Tag]].
+**On '''September 27th, 2025''', '''Ryu''' can now be traded with other players, but its '''Cosmetic Tag''' will no longer be granted.
+*'''Ryu''' is another tribute dropped by the '''Gold Chests''' in '''Blooming Plateau'''.
+*This weapon is a reference to [https://nanatsu-no-taizai.fandom.com/wiki/Meliodas Meliodas]' and [https://nanatsu-no-taizai.fandom.com/wiki/Percival Percival's] [https://nanatsu-no-taizai.fandom.com/wiki/Dragon_Handle Dragon Handle] from the [https://nanatsu-no-taizai.fandom.com/wiki/Seven_Deadly_Sins Seven Deadly Sins] anime, though this is the broken version.
+*It is also very short and does an absurd amount of damage for its level not to mention the high critical rate.
+*The lightning effect on the sword will soon change.
+**On '''January''' '''12th, 2024''', '''Ryu''' received an update which added a special aura effect that is only visible when the sword is drawn.
+***This effect also extends to any other auras that are equipped, making it one of the most unique items in the entire game.
+**This update also changed '''Ryu's''' handle color from red to dark purple.
+**on '''August 25th, 2024''', '''Ryu's''' drop rate was decreased to '''0.003%''' - the same as [[Life's Privilege]].
+*This weapon used to deal 10,500 damage at clean. However, this was nerfed on '''October 6th, 2024'''. It also became untradeable on the same day.
+**This weapon used to only drop from Gold Chests on floor 8. This was changed when it was added to Hippogriff's drop pool on the same date.
+[[Category:Tributes]]
+[[Category:Tribute]]
+[[Category:Level 75]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:F8]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Blooming Plateau]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]

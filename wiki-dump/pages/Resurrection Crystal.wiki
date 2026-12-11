@@ -1,0 +1,31 @@
+{{NoItem}}
+{{Item infobox
+|image = Resurrection Crystal.png
+|rarity = Rare
+|type = Miscellaneous
+|abilities =
+Resurrects the user with:
+* 50% Maximum Health
+* 100% Stamina
+|obtain = *[[Burst Store]]
+*[[Rekindled Unborn]]
+*[[Quests]]
+|level = 1
+|cost = <span style="color:#AB8C42;">10 [[File:RobuxIcon.png|15px]]
+}}
+<h2>Overview</h2>
+The <b>{{FULLPAGENAME}}</b> is a [[Rarity|rare]] categorized item, purchasable for 10 R$ each either individually or in sets of three from the [[Burst Store]]. They can also be obtained as drops from [[Rekindled Unborn]] or by completing [[Quests]].
+
+When used after death, the player will respawn with 50% of their maximum health and full stamina.
+==Trivia==
+*Since this item allows players to respawn in the same place with 50% of their health, it is often considered one of the most useful [[Burst Store]] items.
+**It does, however, spawn the user with around 100 HP and then immediately heal them to 50%. Because mobs still target dead players until they respawn elsewhere, this often leads to the mob that killed the player camping where they died and then spawnkilling them, rendering the '''Resurrection Crystal''' completely useless.
+*This is the first consumable item in the game.
+*The design of the item itself is from the various crystals in ''SAO''.
+*As of the '''May 18th, 2024''' minor update, '''Resurrection Crystal''' now stacks.
+[[Category:Rare]]
+[[Category:Consumable]]
+[[Category:Burst Store]]
+[[Category:Items]]
+[[Category:Level 1]]
+[[Category:Robux]]

@@ -1,0 +1,36 @@
+{{Contributor item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Aquareaver.png | Icon
+Aqua_Reaver_In_Game.png | In-game
+</gallery>
+| type = Contributor Blade <small>(Greatsword)</small>
+| level = 1
+| rarity = Tribute
+| crit = N/A
+| dmg = N/A
+| obtain = EpicfFishBowl
+| abilities =N/A
+| description =}}
+==Overview==
+<b>{{PAGENAME}}</b> is a level 1 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Greatsword. This weapon can not be dropped as it is a [[Contributors Weapons|Contributor Weapon]] made for [https://www.roblox.com/users/1390415574/profile EpicFishBowl]. It has a N/A critical chance and does  N/A damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a N/A health regeneration and N/A stamina regeneration buff.
+
+This weapon was created for EpicFishBowl's contributions to the Swordburst 2 game.
+
+==Trivia==
+*EpicFishBowl created a lot of the mobs that a player can see around Swordburst 2.
+*Originally the sword was going to be bigger than the length of a map. However, it was nerfed by [https://www.roblox.com/users/60673083/profile Savlethe].
+*The icon for this weapon is not of the weapon itself and instead is a picture of [https://www.youtube.com/watch?v=dQw4w9WgXcQ Rick Astley].
+
+[[Category:Greatsword]]
+[[Category:Contibutor]]
+[[Category:Tributes]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:2HSword]]
+[[Category:Contributor Weapon]]
+[[Category:Unobtainable]]

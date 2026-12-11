@@ -1,0 +1,39 @@
+{{Unavailable|type=Event Mob}}{{Mob_infobox
+|name=Mega Present
+|image=<gallery>
+Mega Present New.png | Current
+Mega Present.png | Old
+</gallery>
+|type=Event Mob
+|found=[[Arcadia]]
+|hp=10,000 hits (2025)
+16,000 hits (2026)
+|exp=2,500
+|dmg=0
+|drops=
+<small>2026</small>
+* [[Liberation]] [[File:LiberationKatanaIcon.png|20px]]
+* [[Legendary Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20px]] (1-3)
+<small>2025</small>
+* [[Proclamation]] [[File:Proclamation.png|20px]]
+* [[Legendary Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20px]] (1-3)
+<small>2024</small>
+* [[Declaration]] [[File:Declaration.png|20px]]
+|vel=50-1,000
+|respawn time=3m}}
+
+== Overview==
+'''Mega Present''' is the mob found in [[Arcadia]]. It has 16,000 hits of hp and respawns every 3 minutes. When defeated, the player will obtain 2,500 [[Experience]] and 50-1,000 [[Vel]]. They has a 4% chance to drop [[Liberation]] or a 100% chance to drop [[Legendary Upgrade Crystal]] (1-3). 
+
+'''Mega Present''' requires '''480''' hits for credit (2026).
+
+They had a 7.5% chance to drop [[Proclamation]] (2025) or [[Declaration]] (2024) and a 100% chance to drop [[Legendary Upgrade Crystal]] (1-3).
+
+'''Mega Present''' requires '''300''' hits for credit (2025).
+==Trivia==
+
+[[Category:Arcadia]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Mob]]
+[[Category:Mobs]]

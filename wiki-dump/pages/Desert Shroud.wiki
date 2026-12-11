@@ -1,0 +1,24 @@
+{{ItemID}}
+{{Item infobox
+|type = Armor
+|obtain = [[Sand Scorpion]]
+|level = 48
+|rarity = Uncommon
+|def = Clean: 2,634
+Max: 3,687
+|image = <gallery>
+Desert Shroud.png | Icon
+DesertShroud_Front.png | In-game (Front)
+DesertShroud_Back.png | In-game (Back)
+</gallery>|description=This old set of "armor" was found in the Scorpions' lair, where it was buried in the sand. It consists of a simple shroud covering a shirt, some leather straps and boots.}}
+
+== Overview ==
+[[Desert Shroud]] is an <span style="color:#2BAA44">Uncommon</span> level 48 armor that is dropped by [[Sand Scorpion|Sand Scorpions]] in the [[Desolate Dunes]]. At base, it has 2,634 defense. When [[Upgrading|upgraded]] to +10, it provides the player 3,687 defense.
+
+The drop rate for this item is 2%.
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Uncommon]]
+[[Category:Desolate Dunes]]
+[[Category:F5]]
+[[Category:Level 48]]

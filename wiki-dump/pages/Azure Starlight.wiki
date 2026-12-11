@@ -1,0 +1,46 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Azure_Star.png | Icon
+Снимок экрана 2026-08-23 164722.png | In-game
+Azure Starlight In-game GIF.gif | Aura GIF
+</gallery>
+| type = Vieny's [[Tributes|Tribute]] <small>(Katana)</small>
+| level = 175
+| rarity = Tribute
+| crit = 45%
+| dmg = Clean: 3,500
+Max: 7,000
+| obtain = [[Blooming Plateau]]
+| abilities =
+*  1% Health Regeneration
+*  2% Stamina Regeneration
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a level 175 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] katana, dropped from all mobs/chests in [[Blooming Plateau]]. It has a 45% critical chance and does 3,500 damage. When [[Upgrading|upgraded]] to +20, it does 7,000 damage. In addition, it grants the user a +1% health regeneration buff and +2% stamina regeneration.
+
+The drop rate for this item is:
+*0.003% (1/33,333) from [[Blooming Plateau|normal mobs]]. [[File:Sky.png|20x20px]]
+*0.006% (1/16,666) from [[Chests|Iron Chests]]. [[File:Silver Chest.png|20x20px]]
+*0.008% (1/12,500) from [[Chests|Gold Chests]]. [[File:Golden Chest.png|20x20px]]
+*0.003% (1/33,333) from [[Wingless Hippogriff]]. [[File:Hipo2.png|20x20px]]
+*0.006% (1/16,666) from [[Hippogriff]]. [[File:MinibossIcon.png|20x20px]]
+
+==Trivia==
+
+*This sword is based on Vienyx's contributor weapon called [[Starlight]]
+
+[[Category:Tributes]]
+[[Category:Katana]]
+[[Category:F8]]
+[[Category:Blooming Plateau]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 175]]
+[[Category:Tribute]]

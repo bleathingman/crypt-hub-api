@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Venomous Singularity1.png | Icon
+Venomous Singularity in-game.png | In-game
+</gallery>|type=Longsword|rarity=Legendary|level=330|dmg=Damage based on level.
++102 per level|crit=16%|abilities=*35% Health regeneration
+*50% Stamina regeneration|obtain=[[Skeletal Mage]]}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a level 330 {{Legendary}} Longsword, dropped by [[Skeletal Mage]] in [[Permafrost Purgatory]]. It has a 16% critical chance and deals damage based on the player's level (+102 per level). It cannot be [[Upgrading|upgraded]]. In addition, it grants the user a +35% health regeneration buff and a +50% stamina regeneration buff.
+
+The drop rate of this item is '''0.8% (1/125)'''.
+
+== Trivia ==
+* This weapon was added to the game on '''December 15th, 2025'''.
+*On '''March 8th, 2026''', the drop rate of this item changed from '''0.4%''' to '''0.8%'''.
+
+[[Category:Event]]
+[[Category:Legendary]]
+[[Category:Items]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Permafrost Purgatory]]
+[[Category:Level 330]]
+[[Category:Damage Scaling]]

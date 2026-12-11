@@ -1,0 +1,29 @@
+{{ItemID}}
+{{Item infobox
+|type = [[:Category: Rapier | Rapier]]
+|obtain = [[Icewhal]]
+|level = 29
+|rarity = Common
+|crit = 11%
+|dmg = Clean: 136
+Max: 190
+|image = <gallery>
+Crystal_Espada.png | Icon
+468f7da6a0542b09075f8e4422c3ecfe.png | In-game
+</gallery>
+|description = A rapier made of ice. It appears to be clumsily made.|cost=None}}
+== Overview ==
+'''Crystal Espada''' is a <span style="color:#AEAEAE">Common</span> level 29 rapier, dropped from the [[Icewhal|Icewhals]] in the [[Avalanche Expanse]]. It has an 11% critical chance and does 136 damage. When [[Upgrading|upgraded]] to +10, it does 190 damage.
+
+This item has a drop rate of 4%.
+
+== Trivia ==
+* The word "Espada" translates to a ''sword'' in multiple languages, specifically Spanish, Portuguese, and Brazilian. In Japanese, it means "The Ten Blades."
+*'''Crystal Espada'''<nowiki/>'s b<nowiki/>lade shares similarities with [[Frost Bite]] and [[Lazarus]].
+[[Category:Weapons]]
+[[Category:Rapier]]
+[[Category:Level 29]]
+[[Category:Avalanche Expanse]]
+[[Category:Drop Item]]
+[[Category:Common]]
+[[Category:F3]]

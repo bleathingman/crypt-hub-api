@@ -1,0 +1,41 @@
+{{Stub}}
+''If you have a sound effect but dont know how the page works, let a staff member know.'' 
+
+== Sound Effects ==
+{| class="wikitable"
+!Used in:
+!Sound:
+|-
+|Item Equip
+|[[File:ItemEquip.ogg]]
+|-
+|Item Receive
+|[[File:Item_Receive.ogg]]
+|-
+|Item Receive (Tribute)
+|[[File:Item_Receive_Tribute.mp3]]
+|-
+|Menu
+|[[File:Menu_Open.ogg]]
+|-
+|Death Sound #1
+|[[File:Death_Sound_1.ogg]]
+|-
+|Death Sound #2
+|[[File:Rr.mp3]]
+|-
+|Upgrade
+|[[File:Upgrade_Success.ogg]]
+|-
+|Downgrade
+|[[File:Upgrade_Fail.ogg]]
+|-
+|Click
+|[[File:Click.ogg]]
+|-
+|Select
+|[[File:Select.ogg]]
+|}
+
+== Trivia ==
+TO BE ADDED.

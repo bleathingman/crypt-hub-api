@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Novice Shield.png | Icon
+Noviceshield.png | In-Game
+</gallery>
+|type = Accessory (Shield)
+|obtain = 
+[[Dire Wolf]]
+|rarity = Uncommon
+|def = 75
+|level = 12
+|abilities =
+* +1% Health Regeneration
+* +1% Stamina Regeneration
+|description = A competently crafted plate of metal, ideal for novice adventurers. 
+|cost=None}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is an <span style="color:#2BAA44">Uncommon</span> level 12 accessory, dropped by the [[Dire Wolf]] in the [[Virhst Woodlands]]. It has 75 defense and grants +1% health and stamina regeneration buffs.
+
+The drop rate for this item is 3%.
+
+== Trivia ==
+* This is the first shield added in the game.
+*This shield was originally dropped by [[Rahjin the Thief King]] until it was replaced by [[Rahjin’s Shield|Rahjin's Shield]] and was set to drop from the '''Dire Wolf'''
+**For a brief period of time, this shield was dropped by the [[Ruined Kobold Lord]].
+**This makes it the third shield to drop from a miniboss, as it was a boss drop until some time after the second remaster of '''Floor 1'''.
+
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Uncommon]]
+[[Category:Shields]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Level 12]]
+[[Category:Stamina]]
+[[Category:Mini-Boss Drop]]
+[[Category:Health]]
+[[Category:Items]]

@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Azurite Apparation.png | Icon
+Azurite Apparation in-game.png | In-game
+</gallery>
+| type = Longsword <small>(Axe)</small>
+| level = 100
+| rarity = Rare
+| crit = 12%
+| dmg = 2,400
+| obtain = [[Cursed Giant]]
+| abilities =
+* 2% Health Regeneration
+* 11% Stamina Regeneration
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 100 Longsword (Axe) that is dropped by [[Cursed Giant]] in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. It has a 12% critical chance and does 2,400 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a 2% health and 11% stamina regeneration buff.
+
+The drop rate for this item is 1.5%.
+
+==Trivia==
+*This weapon is very powerful compared to the other level 100 [https://swordburst2.fandom.com/wiki/Item_Database#Longswords_ longswords], which deal only 1,301 base damage.
+
+[[Category:Longsword]]
+[[Category:Event Item]]
+[[Category:Rare]]
+[[Category:Event]]
+[[Category:Drop Item]]
+[[Category:1HSword]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Spooky Hollow]]
+[[Category:Weapons]]
+[[Category:Health]]
+[[Category:Level 100]]

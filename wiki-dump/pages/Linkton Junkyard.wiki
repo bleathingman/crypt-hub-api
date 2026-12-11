@@ -1,0 +1,48 @@
+{{Location_infobox|name = {{PAGENAME}}
+|image = Linkton Junkyard.png
+|floor = [[Sector-235|F12]]
+|type = Inhabited
+|theme = F12
+|inhabitants = 
+* [[Scav]]
+* [[Elite Scav]]
+|level=210 - 250}}
+==Overview==
+The '''{{PAGENAME}}''' is an area in [[Sector-235]], filled with scrap from various objects and mobs found in [[Hypersiddia]].
+
+==Trivia==
+*In the large pile of scrap the middle of '''{{PAGENAME}}''' lie the remnants of [[Saurus, the All-Seeing]], the boss of [[Hypersiddia]].
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #a65e1f" | Enemy
+! style="text-align:center; background-color: #a65e1f" | Respawn Time
+! style="text-align:center; background-color: #a65e1f" | Health
+! style="text-align:center; background-color: #a65e1f" | Exp
+! style="text-align:center; background-color: #a65e1f" | Damage
+! class="unsortable" style="text-align:center; background-color: #a65e1f" | Vel
+! class="unsortable" style="text-align:center; background-color: #a65e1f" | Drops
+|-
+|[[Scav]]
+|30s
+|400,000
+|1,000
+|6,899
+|1,000-1,500
+|{{ItemIcon|Narcoleptic}}{{ItemIcon|Kineto}}{{ItemIcon|Disintegrator}}{{ItemIcon|Dystopian Guardian}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Elite Scav]]
+|30s
+|725,000
+|1,350
+|7,100
+|1,250-1,750
+|{{ItemIcon|Ringmaster}}{{ItemIcon|Throneguard}}{{ItemIcon|Flameborne}}{{ItemIcon|Villainous Tungsten Trident}} {{ItemIcon|Emerald Bulwark}}{{ItemIcon|Legendary Upgrade Crystal}}
+|}
+
+[[Category:Locations]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Level 210]]
+[[Category:Level 230]]
+[[Category:Level 250]]

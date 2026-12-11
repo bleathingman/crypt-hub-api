@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item_infobox
+|name=Crimson Tide
+|image=<gallery>
+Crimson Tide.png | Icon
+ Crimson Tide In Game.png| In-game
+</gallery>
+|type=Katana
+|rarity=Legendary
+|level=435
+|dmg=Clean: 34,970
+Max: 69,940
+|crit=18%
+|abilities=+25% Health Regeneration
++25% Stamina Regeneration
+|obtain=[[Kraken]]
+|cost=Untradeable}}
+== Overview ==
+'''Crimson Tide''' is a {{Legendary}} level 435 katana dropped by [[Kraken]] in [[Atlantis]]. It has a 18% critical chance and does 34,970 damage. When [[Upgrading|upgraded]] to +20, it does 69,970 damage. In addition, it grants the user a +25% health regeneration and stamina regeneration buff.
+
+The drop rate for this item is '''0.25% (1/400).'''
+
+== Trivia ==
+* This weapon was added to the game on '''20th October, 2025.'''
+* This weapon is currently untradeable.
+
+[[Category:Katana]]
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Atlantida]]
+[[Category:Boss Drop]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

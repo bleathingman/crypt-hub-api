@@ -1,0 +1,42 @@
+{{Contributor item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Blitzklinge.png | Icon
+Blitzklinge_In_Game.png | In-game
+Blitzklinge_Concept_Art.png | Concept Art
+</gallery>
+|cost=Untradable
+|type=Exclusive Longsword <small>(Longsword)</small>
+|rarity=Tribute
+|level=1
+|dmg=120,000
+|crit=24%
+|abilities=+12% Stamina Regeneration
+}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a level 1 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Longsword. This weapon can not be dropped as it is a [[Contributors Weapons|Contributor Weapon]] made for [https://www.roblox.com/users/408231278/profile Yamikoza]. It has a 24% critical chance and does 120,000 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +12% stamina regeneration buff.
+
+This weapon was created for [https://www.roblox.com/users/408231278/profile Yamikoza]'s contributions to the Swordburst 2 game.
+
+==Trivia==
+* The sword's name is German for Lightning Blade.
+**"BLITZ-klinguh"
+*Yamikoza designed [[Binary Encoder]], [[Rendering Spirit]], [[Autumn Fright]] and [[Night’s Blossom]].
+**Yamikoza designed and modeled [[Advent Crusher]], [[Frozen Edge Rapier]], [[Snowflake Shield]], [[Ashened]]-Redesign, [[Hellscape]], [[Molten Piercer]], [[Recidivist]] and [[Easterian Tsurugi]] (this was based on [https://www.roblox.com/users/2910590276/profile Endless_Eternal]'s design of [[Easterian Blade]]).
+**Yamikoza modeled, but did not design, [[Frost Dragon Scythe]], endless-custom-weapon-redesign.
+**Yamikoza modeled some of the Floor 12 weapons.
+*Yamikoza's Kobold Code Pledge is below as follows:
+**"In the name of Peace and Chaos, I will devote my entire soul to decimate BGMMaster-of-none. So The Kingdom covered with, and ruled by Ash will stand forever. The Kobold Code is Life and Law. Punish me with death if I infringe." -Yamikoza
+
+[[Category:Longsword]]
+[[Category:Contibutor]]
+[[Category:Tributes]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Unobtainable]]
+[[Category:1HSword]]
+[[Category:Contributor Weapon]]

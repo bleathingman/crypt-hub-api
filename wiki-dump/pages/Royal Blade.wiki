@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Royal Blade.png | Icon
+Royal_Blade_In_Game.png | In-game
+</gallery>
+|level = 43
+|type = Longsword
+|crit = 12%
+|dmg = Clean: 324
+Max: 453
+|rarity = Common
+|obtain = [[Advanced Shop]]
+|cost=[[File:ShopVelIcon.png|20px]] 18,000
+|description = A very accurate replica of the longswords wielded by royalty long ago.
+}}
+
+== Overview ==
+'''Royal Blade''' is a <span style="color:#AEAEAE">Common</span> level 43 longsword, purchasable for 18,000 [[Vel]] at the [[Advanced Shop]] in [[Arcadia]]. It has a 12% critical chance and does 324 damage. When [[Upgrading|upgraded]] to +10, it does 453 damage.
+<br style="clear:both;" />
+
+== Trivia ==
+* The guard of this sword appears to be a simplified version of the one found on [https://swordburst2.fandom.com/wiki/Sand_Aerosol Sand Aerosol].
+* This sword can be commonly seen on higher floors, due to its accessibility and low level.
+[[Category:Advanced Shop]]
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:Level 43]]
+[[Category:Longsword]]
+[[Category:Shop Item]]
+[[Category:Weapons]]
+[[Category:1HSword]]

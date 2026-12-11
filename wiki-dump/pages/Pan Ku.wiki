@@ -1,0 +1,46 @@
+[[Category:Event Mini-boss]]
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Mini-boss]]
+{{unavailable|type=Mini-boss}}
+<span style="font-weight:800;font-size:130%;font-style:italic;background:linear-gradient(180deg,#000000,#FFFFFF);-webkit-background-clip:text;color:transparent;text-shadow:0 10 0px rgba(5, 7, 52),0 2px 5px rgb(17, 45, 190), 0 0 2px rgba(0,2,4,5);">Chaos-born</span>{{Mob infobox
+|name = {{PAGENAME}}
+|image = Pan Ku2.png
+|found = 
+*[[Eternal Domain Dungeon]]
+|hp = 120 Hits (base)
+|exp = 15%
+|vel = 500-750
+|type=Event Mini-boss
+|dmg=0% (Normal Hit)|description=}}
+==Overview==
+'''{{PAGENAME}}''' is one of mini-bosses of [[Eternal Domain Dungeon]]. When defeated, it grants the player with 15% Experience and 500-750 Vel.
+
+==Trivia==
+*
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Skills
+! style="text-align:center;" |Description
+|-
+|<span style="color:#ffca28">Spirit Charge</span>
+[[File:PankuSpiritCharge.gif|200px]]
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> 26s
+*<span style="color:#ffca28">Damage:</span> 16%
+*<span style="color:#ffca28">Description:</span> Multiple red squares will move from the front side of the arena to the back, dealing constant damage to players who touches.
+|-
+|<span style="color:#ffca28">Eight Trigrams</span>
+[[File:PankuEightTrigrams.gif|200px]]
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> 5s
+*<span style="color:#ffca28">Damage:</span> 16%
+*<span style="color:#ffca28">Description:</span> Pan Ku will spawn multiple red lines each individual line always takes away 16% of your health, but sometimes Pan Kun generates them overlapping.
+It has about 4 different attacks, but essentially it's the same, only the shape and thickness of the line change.
+|}
+
+
+[[Category:Event Mini-boss]]
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Mini-boss]]

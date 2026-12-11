@@ -1,0 +1,1293 @@
+__NOTOC__
+==Overview==
+The '''NPCs''' are people (with the exception of the Transylvania shopkeeper & Ololoo) in Swordburst 2. Some indicate a quest to do, or they sell items for [[Vel]].
+{{SectionIndex|id=merchants|title=Merchants|content=
+<div class="npc-index-container">
+{{NPCsIndex|id=M1|name=Aurelia|title=Beginner Weapons|image=Novice_NPC.png}}
+{{NPCsIndex|id=M2|name=John|title=Beginner Armor|image=John NPC.png}}
+{{NPCsIndex|id=M3|name=Thomas|title=Intermediate Equipment|image=Intermediate NPC.png}}
+{{NPCsIndex|id=M4|name=Max|title=Advanced Equipment|image=Advanced NPC.png }}
+{{NPCsIndex|id=M5|name=Larry|title=Shady Merchant|image=Common Crystals Trader.png}}
+{{NPCsIndex|id=M6|name=Mysterious man|title=Expert Merchant|image=ArcadiaM.png}}
+{{NPCsIndex|id=M7|name=Rose|title=Weapon Merchant|image=Helmfirth Shop Weapon.png}}
+{{NPCsIndex|id=M8|name=Gary|title=Armor Merchant|image=Helmfirth Shop Armor.png
+}}
+{{NPCsIndex|id=M9|name=Mysterious man|title=Expert Merchant|image=HelmfirthMerchantInGame.gif}}
+{{NPCsIndex|id=M10|name=Barry|title=Shady Merchant|image=Barry NPC.png}}
+{{NPCsIndex|id=M11|name=Kenji|title=Remnants Merchant|image=Remnants Merchant.png}}
+{{NPCsIndex|id=M12|name=Nightmare Ghoul|title=Nightmarish equipment|image=Trasnylvania_Smog.png}}
+{{NPCsIndex|id=M13|name=Spooky Ghoul|title=Spooky equipment|image=SH_shop_NPC.jpg}}
+{{NPCsIndex|id=M14|name=???|title=??? equipment|image=Spooky Hollow NPC 2023.png}}
+{{NPCsIndex|id=M15|name=???|title=??? equipment|image=Spooky Hollow 2024..png}}
+{{NPCsIndex|id=M16|name=Mysterious man|title=Expert Merchant|image=FFEM.png}}
+</div>}}
+{{SectionIndex|id=quests|title=Quest NPCs|content=
+<div class="npc-index-container">
+{{NPCsIndex|id=Q1|name=Ace, The Champion|title=Leaderboards Master|image=Ace NPC.png}}
+{{NPCsIndex|id=Q2|name=Itsuki|title=Wave Defence Challenger|image=Itsuki NPC.png}}
+{{NPCsIndex|id=Q3|name=Saburo|title=Knowledge Broker|image=Saburo NPC.png}}
+{{NPCsIndex|id=Q4|name=D.A. NPC|title=N/A|image=NPCforDestroyedArcadia.png}}
+{{NPCsIndex|id=Q5|name=G.H. NPC|title=N/A|image=NPCforGoblinHangout.png}}
+{{NPCsIndex|id=Q6|name=E.H NPC|title=N/A|image=Egg_Hunt_NPC_2025.png}}
+{{NPCsIndex|id=Q7|name=G.H NPC|title=N/A|image=F6_Npc.png}}
+</div>}}
+{{SectionIndex|id=Misc|title=Miscellaneous NPCs|content=
+<div class="npc-index-container">
+{{NPCsIndex|id=C1|name=Orochi|title=???|image=Orochi NPC.png}}
+{{NPCsIndex|id=C2|name=Desmond|title=Crystal Forge Specialist|image=Desmond NPC.png}}
+{{NPCsIndex|id=C3|name=Shion|title=Retired Adventurer|image=Shion NPC.png}}
+{{NPCsIndex|id=C4|name=Haruka|title=Retired Veteran|image=Haruka NPC.png}}
+{{NPCsIndex|id=C5|name=Lone|title=dev of silly|image=Lone NPC.png}}
+{{NPCsIndex|id=C6|name=BGM|title=Developer|image=BGM NPC.png}}
+{{NPCsIndex|id=C7|name=Vieny|title=Developer|image=Vieny NPC.png}}
+{{NPCsIndex|id=C8|name=Nami|title=Dev Kitty|image=Nami NPC.png}}
+{{NPCsIndex|id=C9|name=Ricky|title=Kitty|image=Ricky NPC.png}}
+{{NPCsIndex|id=C10|name=Garfield|title=Kitty|image=Garfield NPC.png}}
+{{NPCsIndex|id=C11|name=Remi|title=Kitty|image=Remi NPC.png}}
+{{NPCsIndex|id=C12|name=Leapers|title=N/A|image=SB2_Leapers.jpg}}
+{{NPCsIndex|id=C13|name=Leapers|title=(Old Leapers)|image=SB2_Leapers.jpg}}
+{{NPCsIndex|id=C14|name=Leapers|title=(Arcadia Leapers)|image=SB2_Leapers.jpg}}
+{{NPCsIndex|id=C15|name=Leapers|title=(Winter Leapers)|image=SB2_Leapers.jpg}}
+{{NPCsIndex|id=C16|name=Ololoogooogolgolgog|title=N/A|image=Oog dark.png}}
+{{NPCsIndex|id=C17|name=Secret NPC|title=N/A|image=Secret_NPC_Floor_11.jpg}}
+{{NPCsIndex|id=C18|name=Winter Town NPC|title=N/A|image=F6_Npc_2.png}}
+</div>}}
+
+<div class="mw-collapsible mw-collapsed old-shop"><div class="mw-collapsible-toggle">
+<div class="old-shop-backg">[[File:FFEM.png]]</div>
+<div class="old-shop-ov"></div><h2><span class="old-shop-title">Merchants</span> <span class="old-shop-status">(Click)</span></h2></div><div class="mw-collapsible-content">
+<h2>Item Vendors:</h2>
+This type of '''NPC''' offers a variety of items for the adventure, with dialogues of no more than three lines. '''Seven''' of them provide assistance early in the journey, while the '''others''' sell '''exclusive items''' meant for '''collection'''.
+<span id="M1"></span>
+{{NPC Shop/Quest
+|name=Aurelia
+|title=[[Novice Shop|Beginner Weapons]]
+|image=Novice_NPC.png
+|type=Shop
+|items=
+*Longsword
+*Greatsword
+*Katana
+*Rapier
+|location=[[Arcadia]]
+|locationimage=ArcadiaNEW.png
+|level=1-9
+|id=aurelia
+|color=#969696
+|color2=#3F4147 
+|color3=#626262
+}}
+<span id="M2"></span>
+{{NPC Shop/Quest
+|name=John
+|title=[[Novice Shop|Beginner Armor]]
+|image=John NPC.png
+|type=Shop
+|items=
+*Armor
+|location=[[Arcadia]]
+|locationimage=ArcadiaNEW.png
+|level=1-12
+|id=john
+|color=#969696
+|color2=#3F4147 
+|color3=#656462
+}}
+<span id="M3"></span>
+{{NPC Shop/Quest
+|name=Thomas
+|title=[[Novice Shop|Intermediate Equipment]]
+|image=Intermediate NPC.png
+|type=Shop
+|items=
+*Longsword
+*Greatsword
+*Katana
+*Rapier
+*Spear
+*Accessory
+*Armor
+|location=[[Arcadia]]
+|locationimage=ArcadiaNEW.png
+|level=15-21
+|id=thomas
+|color=#00AAFF
+|color2=#124767
+|color3=#0170A7
+}}
+<span id="M4"></span>
+{{NPC Shop/Quest
+|name=Max
+|title=[[Advanced Shop|Advanced Equipment]]
+|image=Advanced NPC.png 
+|type=Shop
+|items=
+*Longsword
+*Greatsword
+*Katana
+*Rapier
+*Armor
+|location=[[Arcadia]]
+|locationimage=ArcadiaNEW.png
+|level=36-41
+|id=max
+|color=#FF547E
+|color2=#5E2D41
+|color3=#A73854
+}}
+<span id="M5"></span>
+{{NPC Shop/Quest
+|name=Larry
+|title=[[Common Crystals Trader|Shady Merchant]]
+|image=Common Crystals Trader.png
+|type=Shop
+|items=
+*Material
+|location=[[Arcadia]]
+|locationimage=ArcadiaNEW.png
+|level=+0
+|id=larry
+|color=#3A3A3A
+|color2=#24262C
+|color3=#262627
+}}
+<span id="M6"></span>
+{{NPC Shop/Quest
+|name=Mysterious man
+|title=[[Arcadia Exclusive Shop|Expert Merchant]]
+|image=ArcadiaM.png
+|type=Shop
+|items=
+*Longsword
+*Greatsword
+*Katana
+*Rapier
+*Spear
+*Scythe
+*Armor
+*Accessory
+|location=[[Arcadia]]
+|locationimage=ArcadiaNEW.png
+|level=10-300
+|id=arcadia-mysterious-man
+|color=#D07DFF
+|color2=#543F67
+|color3=#9D71AB
+|unavailable=yes
+}}
+<span id="M8"></span>
+{{NPC Shop/Quest
+|name=Gary
+|title=[[Helmfirth Armor Shop|Armor Merchant]]
+|image=Helmfirth Shop Armor.png
+|type=Shop
+|items=
+*Armor
+|location=[[Helmfirth]]
+|locationimage=F6 Thumb.png
+|level=52-67
+|id=gary
+|color=#00FF7E
+|color2=#126040
+|color3=#01A754
+}}
+<span id="M7"></span>
+{{NPC Shop/Quest
+|name=Rose
+|title=[[Helmfirth Weapon Shop|Weapon Merchant]]
+|image=Helmfirth Shop Weapon.png
+|type=Shop
+|items=
+*Longsword
+*Greatsword
+*Katana
+*Rapier
+*Spear
+|location=[[Helmfirth]]
+|locationimage=F6 Thumb.png
+|level=52-67
+|id=rose
+|color=#FF6991
+|color2=#5E3446
+|color3=#A9475F
+}}
+<span id="M9"></span>
+{{NPC Shop/Quest
+|name=Mysterious man
+|title=[[Helmfirth Exclusive Shop|Expert Merchant]]
+|image=HelmfirthMerchantInGame.gif
+|type=Shop
+|items=
+*Longsword
+*Greatsword
+*Katana
+*Rapier
+*Spear
+*Scythe
+*Armor
+*Accessory
+*Material
+|location=[[Helmfirth]]
+|locationimage=F6 Thumb.png
+|level=0-450
+|id=mysterious-man
+|color=#D07DFF
+|color2=#543F67
+|color3=#9D71AB
+}}
+<span id="M10"></span>
+{{NPC Shop/Quest
+|name=Barry
+|title='''Shady Merchant'''
+|image=Barry NPC.png
+|type=Shop
+|items=
+*Currency (x75 Vel)
+|location=[[Helmfirth]]
+|locationimage=F6 Thumb.png
+|level=1+
+|id=barry
+|color=#490000
+|color2=#28141B
+|color3=#310101
+}}
+<span id="M11"></span>
+{{NPC Shop/Quest
+|name=Kenji
+|title=[[Remnants Merchant]]
+|image=Remnants Merchant.png
+|type=Shop
+|items=
+*Material
+|location=[[Helmfirth]]
+|locationimage=F6 Thumb.png
+|level=1+
+|id=kenji
+|color=#AD70FF
+|color2=#463667
+|color3=#724BA8
+}}
+<span id="M12"></span>
+{{NPC Shop/Quest
+|name=Nightmare Ghoul
+|title=[[Transylvania Shop|Nightmarish equipment]]
+|image=Trasnylvania_Smog.png
+|type=Shop
+|items=
+*Longsword
+*Accessory
+|location=[[Transylvania]]
+|locationimage=F10 Thumb.png
+|level=82
+|id=nightmare-ghoul
+|color=#550000
+|color2=#2B141B
+|color3=#3B0402
+}}
+<span id="M13"></span>
+{{NPC Shop/Quest
+|name=Spooky Ghoul
+|title=[[Spooky Hollow Shop#2022|Spooky equipment]]
+|image=SH_shop_NPC.jpg
+|type=Shop
+|items=
+*Longsword
+*Greatsword
+*Katana
+*Rapier
+|location=[[Spooky Hollow (SB2_Event)|Spooky Hollow 2022]]
+|locationimage=Spookyhollowbanner.PNG
+|level=21
+|id=spooky-ghoul
+|color=#550000
+|color2=#2B141B
+|color3=#3B0402
+|unavailable=yes
+}}
+<span id="M14"></span>
+{{NPC Shop/Quest
+|name=???
+|title=[[Spooky Hollow Shop#2023|??? equipment]]
+|image=Spooky Hollow NPC 2023.png
+|type=Shop
+|items=
+*Accesory
+|location=[[Spooky Hollow 2023 (SB2_Event)|Spooky Hollow 2023]]
+|locationimage=Spooky Hollow Shop 2023.png
+|level=1
+|id=???
+|color=#000
+|color2=#000
+|color3=#000
+|unavailable=yes
+}}
+<span id="M15"></span>
+{{NPC Shop/Quest
+|name=???
+|title=[[Spooky Hollow Shop#2024|??? equipment]]
+|image=Spooky Hollow 2024..png
+|type=Shop
+|items=
+*Longsword
+*Greatsword
+*Rapier
+*Armor
+*Accessory
+*Skin (Aura)
+|location=[[Spooky Hollow 2024 (SB2_Event)|Spooky Hollow 2024]]
+|locationimage=Spooky Hollow Shop 2024.png
+|level=0-400
+|id=???
+|color=#000
+|color2=#000
+|color3=#000
+|unavailable=yes
+}}
+<span id="M16"></span>
+{{NPC Shop/Quest
+|name=Mysterious man
+|title=[[Frosty Fields Exclusive Shop|Festive Expert Merchant]]
+|image=FFEM.png
+|type=Shop
+|items=
+*Longsword
+*Greatsword
+*Katana
+*Rapier
+|location=[[Frosty Fields 2024|Frosty Fields (2024)]]
+|locationimage=Frosty_Fields.png
+|level=240-400
+|id=festive-mysterious-man
+|color=#27C2F5
+|color2=#11556B
+|color3=#1E738F
+|unavailable=yes
+}}
+</div></div>
+
+<div class="mw-collapsible mw-collapsed old-shop"><div class="mw-collapsible-toggle">
+<div class="old-shop-backg">[[File:Locations Nav Icon.png]]</div>
+<div class="old-shop-ov"></div><h2><span class="old-shop-title">Quest NPCs</span> <span class="old-shop-status">(Click)</span></h2></div><div class="mw-collapsible-content">
+The only time the '''Quest NPCs''' were seen was in '''2018''' during the '''Roblox Heroes''' event, where each one teleported you to a different location to complete the '''event'''. Currently, there are no [[Quests]] given by '''NPCs''', but they can be completed through the menu on a '''daily''' and '''weekly''' basis.
+*After 7 years in the Egg Hunt event, an NPC appeared again where you can get rewards.
+*NPCs that give quests were added on October 13, 2026. These quests are added to the [[Quests|quest list]].
+<span id="Q1"></span>
+{{NPC Shop/Quest
+|name=Ace, The Champion
+|title=Leaderboards Master
+|image=Ace NPC.png
+|type=Quest
+|rewards=
+Depending on your rank, you can earn a title, Body Aura, and Dual Aura. Check the [[Leaderboards]] page for more information.
+|location=[[Helmfirth]]
+|locationimage=F6 Thumb.png
+|level=80+
+|id=ace
+|color=#F0DDA1
+|color2=#5D5545
+|color3=#71A6A6
+|unavailable=yes
+|type2=Weekly and Seasonal
+}}
+<span id="Q2"></span>
+{{NPC Shop/Quest
+|name=Itsuki
+|title=Wave Defence Challenger
+|image=Itsuki NPC.png
+|type=Quest
+|rewards=
+<b>Objective</b><br>Clear '''200 Hard''' waves in Wave Defense
+<b>Reward</b><br>'''45,800 [[Floor Remnants]]'''<br>'''50%''' chance of '''1 Elite Wave Key'''
+<div style="padding:10px 12px;border-radius:10px;background:rgba(10,20,28,0.55);border:1px solid rgba(26,176,193,0.35);font-size:13px;">He still ''says'' to clear the '''Normal''' Gauntlet three times. The trial he actually gives is '''200 Hard''' waves.</div>
+|location=[[Helmfirth]]
+|locationimage=F6 Thumb.png
+|level=80+
+|id=itsuki
+|color=#FFB04D
+|color2=#5E4932
+|color3=#A77434
+|unavailable=yes
+|type2=Daily
+}}
+<span id="Q3"></span>
+{{NPC Shop/Quest
+|name=Saburo
+|title=Knowledge Broker
+|image=Saburo NPC.png
+|type=Quest
+|rewards=
+<b>Objective</b><br>Collect '''1 [[Floor Remnants|Floor Remnant]]'''
+<div><b>Reward</b><br>'''1 Elite Wave Key'''</div>
+|location=[[Helmfirth]]
+|locationimage=F6 Thumb.png
+|level=80+
+|id=saburo
+|color=#BCA374
+|color2=#4B453E
+|color3=#7E6E50
+|unavailable=yes
+|type2=One-time
+}}
+<span id="Q4"></span>
+{{NPC Shop/Quest
+|name=Destroy Arcadia NPC
+|title=N/A
+|image=NPCforDestroyedArcadia.png
+|type=Quest
+|rewards=(This NPC only teleports you to the event area. You don't need to talk to him to claim the reward.)
+*[https://www.roblox.com/es/catalog/1829328892/Galactic-Helm Galactic Helm]
+|location=[[Virhst Woodlands]]
+|locationimage=Screenshot 2026-01-13 160845.png
+|level=1+
+|id=destroy-arcadia
+|color=#202020
+|color2=#202020
+|color3=#202020
+|unavailable=yes
+}}
+<span id="Q5"></span>
+{{NPC Shop/Quest
+|name=Goblin Hangout NPC
+|title=N/A
+|image=NPCforGoblinHangout.png
+|type=Quest
+|rewards=(This NPC only teleports you to the event area.)
+*[https://www.roblox.com/es/catalog/1886253490/Incredibles-2-Backpack Incredibles 2 Backpack]
+|location=[[Virhst Woodlands]]
+|locationimage=Screenshot 2026-01-13 160845.png
+|level=1+
+|id=goblin-hangout
+|color=#202020
+|color2=#202020
+|color3=#202020
+|unavailable=yes
+}}
+<span id="Q6"></span>
+{{NPC Shop/Quest
+|name=Egg Hunt NPC
+|title=N/A
+|image=Egg_Hunt_NPC_2025.png
+|type=Quest
+|rewards=
+*[[Cosmetic_Tags#30|Tag]] (First reset)
+*[[Easterian Cape]] (Second reset)
+*[[Eggsellent Shield]] (Third reset)
+*[[Easterian Flame Body Aura]] (Fourth reset)
+*[[Bunny Dagger]] (Fifth reset)
+*[[Bloodsteel Titan]] (Sixth reset)
+|location=[[Arcadia]]
+|locationimage=ArcadiaNEW.png
+|level=0-415
+|id=egg-hunt
+|color=#202020
+|color2=#202020
+|color3=#202020
+|unavailable=yes
+}}
+<span id="Q7"></span>
+{{NPC Shop/Quest
+|name=Gift Hunt NPC
+|title=N/A
+|image=F6_Npc.png
+|type=Quest
+|rewards=
+*[[Gift System 2026|Gift of Giving]]
+|location=[[Helmfirth]]
+|locationimage=F6 Thumb.png
+|level=100
+|id=gift-hunt
+|color=#202020
+|color2=#202020
+|color3=#202020
+|unavailable=yes
+}}
+</div></div>
+
+<div class="mw-collapsible mw-collapsed old-shop"><div class="mw-collapsible-toggle">
+<div class="old-shop-backg">[[File:Newf8.png]]</div>
+<div class="old-shop-ov"></div><h2><span class="old-shop-title">Miscellaneous NPCs</span> <span class="old-shop-status">(Click)</span></h2></div><div class="mw-collapsible-content">
+These NPCs will only speak a few lines of dialogue without giving any items to the player.
+<span id="C1"></span>
+{{NPC Simple
+|name=Orochi
+|title=???
+|type=NPC
+|image=Orochi NPC.png
+|image-size=120px
+|location-image=F6_Thumb.png
+|location=[[Helmfirth]]
+|dialogue-id=orochi
+|color=#B45050
+|color2=#482C33
+|color3=#773535
+}}<span id="C2"></span>
+{{NPC Simple
+|name=Desmond
+|title=Crystal Forge Specialist
+|type=NPC
+|image=Desmond NPC.png
+|image-size=120px
+|location-image=F6_Thumb.png
+|location=[[Helmfirth]]
+|dialogue-id=desmond
+|color=#63BEFF
+|color2=#304D67
+|color3=#427DA7
+}}<span id="C3"></span>
+{{NPC Simple
+|name=Shion
+|title=Retired Adventurer
+|type=NPC
+|image=Shion NPC.png
+|image-size=120px
+|location-image=F6_Thumb.png
+|location=[[Helmfirth]]
+|dialogue-id=shion
+|color=#BE96FF
+|color2=#4B4167
+|color3=#8166AB
+}}<span id="C4"></span>
+{{NPC Simple
+|name=Haruka
+|title=Retired Veteran
+|type=NPC
+|image=Haruka NPC.png
+|image-size=120px
+|location-image=F6_Thumb.png
+|location=[[Helmfirth]]
+|dialogue-id=haruka
+|color=#BE7CFF
+|color2=#4B3A67
+|color3=#8055AB
+}}<span id="C5"></span>
+{{NPC Simple
+|name=Lone
+|title=dev of silly
+|type=NPC
+|image=Lone NPC.png
+|image-size=80px
+|location-image=F6_Thumb.png
+|location=[[Helmfirth]]
+|dialogue-id=lone
+|color=#A4E0FF
+|color2=#3E5967
+|color3=#71A7A7
+}}<span id="C6"></span>
+{{NPC Simple
+|name=BGM
+|title=Developer
+|type=NPC
+|image=BGM NPC.png
+|image-size=120px
+|location-image=F10 Thumb.png
+|location=[[Transylvania]]
+|dialogue-id=bgm
+|color=#005C00
+|color2=#122A1B
+|color3=#022202
+}}<span id="C7"></span>
+{{NPC Simple
+|name=Vieny
+|title=Developer
+|type=NPC
+|image=Vieny NPC.png
+|image-size=100px
+|location-image=Newf8.png
+|location=[[Blooming Plateau]]
+|dialogue-id=vieny
+|color=#FFB92C
+|color2=#5E4D2D
+|color3=#694703
+}}<span id="C8"></span>
+{{NPC Simple
+|name=Nami
+|title=Dev Kitty
+|type=NPC
+|image=Nami NPC.png
+|image-size=80px
+|location-image=F6_Thumb.png
+|location=[[Helmfirth]]
+|dialogue-id=nami
+|color=#FF45B3
+|color2=#5E2950
+|color3=#AA317A
+}}<span id="C9"></span>
+{{NPC Simple
+|name=Ricky
+|title=Kitty
+|type=NPC
+|image=Ricky NPC.png
+|image-size=100px
+|location-image=F6_Thumb.png
+|location=[[Helmfirth]]
+|dialogue-id=ricky
+|color=#000000
+|color2=#12141B
+|color3=#040405
+}}<span id="C10"></span>
+{{NPC Simple
+|name=Garfield
+|title=Kitty
+|type=NPC
+|image=Garfield NPC.png
+|image-size=120px
+|location-image=F6_Thumb.png
+|location=[[Helmfirth]]
+|dialogue-id=garfield
+|color=#FFAA00
+|color2=#5E471B
+|color3=#A97001
+}}<span id="C11"></span>
+{{NPC Simple
+|name=Remi
+|title=Kitty
+|type=NPC
+|image=Remi NPC.png
+|image-size=90px
+|location-image=F6_Thumb.png
+|location=[[Helmfirth]]
+|dialogue-id=remi
+|color=#FFF
+|color2=#5E6067
+|color3=#A8A8A7
+}}<span id="C12"></span>
+{{NPC Simple
+|name=Leapers
+|title= N/A
+|type=NPC
+|image=SB2_Leapers.jpg
+|image-size=120px
+|location-image=Screenshot 2026-01-13 160845.png
+|location=[[Virhst Woodlands]]
+|dialogue-id=leapers
+|color=#202020
+|color2=#202020
+|color3=#202020
+}}<span id="C13"></span>
+{{NPC Simple
+|name=Leapers
+|title= (Old Leapers)
+|type=NPC
+|image=SB2_Leapers.jpg
+|image-size=120px
+|location-image=Screenshot 2026-01-13 160845.png
+|location=[[Virhst Woodlands]]
+|dialogue-id=leapersold
+|color=#202020
+|color2=#202020
+|color3=#202020
+|unavailable=yes
+}}<span id="C14"></span>
+{{NPC Simple
+|name=Leapers
+|title=(Arcadia Leapers)
+|type=NPC
+|image=SB2_Leapers.jpg
+|image-size=120px
+|location-image=ArcadiaNEW.png
+|location=[[Arcadia]]
+|dialogue-id=leapersarcadia
+|color=#202020
+|color2=#202020
+|color3=#202020
+|unavailable=yes
+}}<span id="C15"></span>
+{{NPC Simple
+|name=Leapers
+|title=(Winter Leapers)
+|type=NPC
+|image=SB2_Leapers.jpg
+|image-size=120px
+|location-image=Freezing Lake (Winter Event 2022).png
+|location=[[Avalanche Expanse]]
+|dialogue-id=leapersf3
+|color=#202020
+|color2=#202020
+|color3=#202020
+|unavailable=yes
+}}<span id="C16"></span>
+{{NPC Simple
+|name=Ololoogooogolgolgog
+|title=???
+|type=NPC
+|image=Oog dark.png
+|image-size=120px
+|location-image=Spooky Hollow 2024.png
+|location=[[Spooky Hollow 2024 (SB2_Event)|Spooky Hollow 2022/2024]]
+|dialogue-id=ololoo
+|color=#202020
+|color2=#202020
+|color3=#202020
+|unavailable=yes
+}}<span id="C17"></span>
+{{NPC Simple
+|name=Secret NPC
+|title=N/A
+|type=NPC
+|image=Secret_NPC_Floor_11.jpg
+|image-size=120px
+|location-image=Floor11.png
+|location=[[Hypersiddia]]
+|dialogue-id=secretnpc
+|color=#202020
+|color2=#202020
+|color3=#202020
+}}<span id="C18"></span>
+{{NPC Simple
+|name=Winter Town NPC
+|title=N/A
+|type=NPC
+|image=F6_Npc_2.png
+|image-size=120px
+|location-image=F6_Thumb.png
+|location=[[Helmfirth]]
+|dialogue-id=winter-town-npc
+|color=#202020
+|color2=#202020
+|color3=#202020
+|unavailable=yes
+}}
+</div></div>
+<!--
+While keeping the original dialogue intact.
+==Dialogues==
+<tabber>
+Destroy Arcadia =
+'''NPC for Destroy Arcadia'''
+
+{| class="article-table"; border="1"; style= "text-align: left; color: #ffebee; font-size: 14px; background-color: #1F1C1C;  width: 100%;"
+|- style="font-weight: bold;"
+|[[File:NPCforDestroyedArcadia.png|200px|center]]
+|-
+|
+1). NPC: ‣ Arcadia is under attack!<br>
+‣ You: Let me help!<br>
+‣ NPC: Ok, follow me! <br><br>
+<center>'''Unnecessary dialogues'''</center><br>
+<div class="mw-collapsible mw-collapsed">
+2). ‣ NPC: Arcadia is under attack!<br>
+‣ You: Bye!<br></div>
+|}
+
+|-| Goblin Hangout =
+
+'''NPC for Goblin Hangout'''
+
+{| class="article-table"; border="1"; style= "text-align: left; color: #ffebee; font-size: 14px; background-color: #1F1C1C; width: 100%;"
+|- style="font-weight: bold;"
+|[[File:NPCforGoblinHangout.png|450x400px|center]]
+|-
+|
+1). ‣ NPC: You there!<br>
+‣ You: What happened!?<br>
+‣ NPC: I was attacked, the goblins took something very precious to me.<br>
+‣ You: Is there anything i can do to help?<br>
+‣ NPC: Yes! you can go to thier and retrieve what was stolen.<br>
+‣ You: I'd rather not, that sounds too hard.<br>
+‣ NPC: be on your way then traveler...<br><br>
+2). ‣ NPC: You there!<br>
+‣ You: What happened!?<br>
+‣ NPC: I was attacked, the goblins took something very precious to me.<br>
+‣ You: Is there anything i can do to help?<br>
+‣ NPC: Yes! you can go to thier and retrieve what was stolen.<br>
+‣ You: I'll Do ti!<br><br>
+<center>'''Unnecessary dialogues'''</center><br>
+<div class="mw-collapsible mw-collapsed">
+3). ‣ NPC: You there!<br>
+‣ You: Bye!<br><br>
+4). ‣ NPC: You there!<br>
+‣ You: What happened!?<br>
+‣ NPC: I was attacked, the goblins took something very precious to me.<br>
+‣ You: Bye!<br><br>
+5). ‣ NPC: You there!<br>
+‣ You: What happened!?<br>
+‣ NPC: I was attacked, the goblins took something very precious to me.<br>
+‣ You: Is there anything i can do to help?<br>
+‣ NPC: Yes! you can go to thier and retrieve what was stolen.<br>
+‣ You: Bye!<br><br></div>
+|}
+
+|-| Leapers =
+
+'''Leapers Old (F1)'''
+
+{| class="article-table"; border="1"; style= "text-align: left; color: #ffebee; font-size: 14px; background-color: #1F1C1C; width: 100%;"
+|- style="font-weight: bold;"
+|[[File:SB2 Leapers.jpg|200px|center]]
+|-
+|
+1). ‣ NPC: Greetings.<br>
+‣ You: What is that floating thing?<br>
+‣ NPC: An Item Crystal!<br>
+‣ You: Whats that?<br>
+‣ NPC: It's rare Object that can spawn in hidden places around any floor.<br>
+‣ You: How does it work?.<br>
+‣ NPC: If you destroy it theres a chance you might recieve an item!<br><br>
+2). ‣ NPC: Greetings.<br>
+‣ You: How did you get here?<br>
+‣ NPC: This hole...<br>
+‣ You: Did you make that hole?<br>
+‣ NPC: I dug it with my own hands...<br>
+‣ You: Wow, are you serious?<br>
+‣ NPC: No...heheh<br><br>
+<center>'''Unnecessary dialogues'''</center><br>
+<div class="mw-collapsible mw-collapsed">
+3). ‣ NPC: Greetings.<br>
+‣ You: I have to go.<br><br></div>
+|}
+
+'''Leapers Old (Arcadia)'''
+
+
+{| class="article-table"; border="1"; style= "text-align: left; color: #ffebee; font-size: 14px; background-color: #1F1C1C; width: 100%;"
+|- style="font-weight: bold;"
+|[[File:SB2 Leapers.jpg|200px|center]]
+|-
+|
+1). ‣ NPC: Greetings.<br>
+‣ You: What are you?<br>
+‣ NPC: We were players just like you...<br>
+‣ You: ...<br>
+‣ NPC: Kidding... we are leapers, we go from floor to floor gelping players like yourself.<br>
+‣ You: Well, got any advice?<br>
+‣ NPC: Stay patient and trust your journey.<br><br>
+
+2). ‣ NPC: Greetings.<br>
+‣ You: What are you?<br>
+‣ NPC: We were players just like you...<br>
+‣ You: ...<br>
+‣ NPC: Kidding... we are leapers, we go from floor to floor gelping players like yourself.<br>
+‣ You: Why do you look like that.<br>
+‣ NPC: Why do YOU look like that?<br><br>
+
+3). ‣ NPC: Greetings.<br>
+‣ You: Hello<br>
+‣ NPC: What do you need?<br>
+‣ You: Heard any rumors lately.<br>
+‣ NPC: Well, i did hear one...<br>
+‣ You: What was it?<br>
+‣ NPC: In [[Redveil Grove]] i overheard a player say that the merchants here are going to start selling daggers.<br>
+‣ You: Do you know if thats true? if so when?<br>
+‣ NPC: Its just a rumor...you never know.<br>
+‣ You: Oh, well thanks anyways!<br>
+‣ NPC: you're very welcome.<br><br>
+<center>'''Unnecessary dialogues'''</center><br>
+<div class="mw-collapsible mw-collapsed">
+4). ‣ NPC: Greetings.<br>
+‣ You: I have to go.<br><br>
+3). ‣ NPC: Greetings.<br>
+‣ You: What are you?<br>
+‣ NPC: We were players just like you...<br>
+‣ You: ...<br>
+‣ NPC: Kidding... we are leapers, we go from floor to floor gelping players like yourself.<br>
+‣ You: I dont need any help.<br><br></div>
+|}
+
+
+'''Leapers Old (F3 Winter Event)'''
+
+{| class="article-table"; border="1"; style= "text-align: left; color: #ffebee; font-size: 14px; background-color: #1F1C1C; width: 100%;"
+|- style="font-weight: bold;"
+|[[File:SB2 Leapers.jpg|200px|center]]
+|-
+|
+1). ‣ NPC: Greetings.<br>
+‣ You: Could you tell more about this area?<br>
+‣ NPC: I sense a great disturbance within...<br>
+‣ You: What disturbance?<br>
+‣ NPC: Patience my friend.<br><br>
+2). ‣ NPC: Greetings.<br>
+‣ You: What is behind the ice?<br>
+‣ NPC: An ancient area that you may of visited before<br>
+‣ You: Can you tell me waht it is?<br>
+‣ NPC: Hmmm...<br>
+‣ You: ....<br>
+‣ NPC: I think its...<br>
+‣ You: ....<br>
+‣ NPC: ....<br>
+‣ You: Well?<br>
+‣ NPC: Oh your still here?<br><br>
+<center>'''Unnecessary dialogues'''</center><br>
+<div class="mw-collapsible mw-collapsed">
+3). ‣ NPC: Greetings.<br>
+‣ You: I have to go.<br><br></div>
+|}
+
+'''Current Leapers (F1)'''
+
+{| class="article-table"; border="1"; style= "text-align: left; color: #ffebee; font-size: 14px; background-color: #1F1C1C; width: 100%;"
+|- style="font-weight: bold;"
+|[[File:SB2 Leapers.jpg|200px|center]]
+|-
+|
+1). ‣ NPC: Hey there.<br>
+‣ You: How did you get here?<br>
+‣ NPC: This hole...<br>
+‣ You: Did you make that hole?<br>
+‣ NPC: I dug it with my own hands...<br>
+‣ You: Wow, are you serious?<br>
+‣ NPC: No...heheh<br><br>
+2). ‣ NPC: Hey there.<br>
+‣ You: Where is the Item Crystal?<br>
+‣ NPC: Not here.<br>
+‣ You: Do you know where it is?<br>
+‣ NPC: Mmmm...<br>
+‣ You: ....<br>
+‣ NPC: I think its...<br>
+‣ You: ....<br>
+‣ NPC: ....<br>
+‣ You: Anything?<br>
+‣ NPC: Oh, you're still here?<br><br>
+3). ‣ NPC: Hey there.<br>
+‣ You: Is there anything you know?<br>
+‣ NPC: The end is near.<br>
+‣ You: What do you mean?<br>
+‣ NPC: Everything will all come to an end. everything will cease as we know it.<br>
+‣ You: ...<br>
+‣ NPC: ,,,<br><br>
+<center>'''Unnecessary dialogues'''</center><br>
+<div class="mw-collapsible mw-collapsed">
+4). ‣ NPC: Hey there.<br>
+‣ You: I have to go.<br><br></div>
+|}
+
+|-| Ololoogooogolgolgog =
+
+[[Ololoogooogolgolgog]]
+
+{| class="article-table"; border="1"; style= "text-align: left; color: #ffebee; font-size: 14px; background-color: #1F1C1C; width: 100%;"
+|- style="font-weight: bold;"
+|[[File:Oog dark.png|300px|center]]
+|-
+|
+1). ‣ NPC: ...<br>
+‣ You: Who are you?<br>
+‣ NPC: Ololoogooogolgolgog I am secretly the<br><br>
+2). ‣ NPC: ...<br>
+‣ You: What is your purpose?<br>
+‣ NPC: I am a great storyteller and guide for you<br>
+‣ You: Tell me advice.<br>
+‣ NPC: The great beacon of souls await a great offering<br>
+‣ You: The Forge?<br>
+‣ NPC: Sacrifice the desites items it wants, and you will<br>
+‣ You: What does it seek?<br>
+‣ NPC: It only seeks pure and untouched gears in your<br>
+3). ‣ NPC: ...<br>
+‣ You: What is your purpose?<br>
+‣ NPC: I am a great storyteller and guide for you<br>
+‣ You: Tell me a story.<br>
+‣ NPC: ...<br>
+‣ You: So?<br>
+‣ NPC: Let me tell you the Legend of the First Flame.<br>
+‣ You: ...<br>
+‣ NPC: There once lived a harmonious realm no person has reached. Two beings of universal power lived through that land.<br>
+‣ You: ...<br>
+‣ NPC: Kurieitá, divinely elegant and heid the power of creation; they built the foundation of life, Atheon, tempered and raised in in<br>
+‣ You: Wait, isn't Alex the creator-?<br>
+‣ NPC: SILENCE! I never mentioned Kurieitá being the<br>
+‣ You: ...<br>
+‣ NPC: Kurieitá praise continued, whereas Atheon's ambitions grew to their role; Atheon wanted their powers.<br>
+‣ You: (i can go to popcorn)<br>
+‣ NPC: On a night like this, Atheon challenged Kurieitá's wit. Kurieitá accepted but knew little of Atheon's great strength.<br>
+‣ You: ...<br>
+‣ NPC: Their battle shook the realm until it was split into two. Atheon took the throne from Kurieita's defeat, who hid right after th<br>
+‣ You: What happened to the realm?<br>
+‣ NPC: Atheon resided on Kurieitá's realm to become its ruler. The splitted realm is where we and all other floors reside<br>
+‣ You: Wait, can we travel to their realm-?<br>
+‣ NPC: NO! Our realms are too far apart. Yet, Atheon's<br>
+‣ You: Like those enemies?<br>
+‣ NPC: Precisely.<br><br>
+4). ‣ NPC: ...<br>
+‣ You: What is your purpose?<br>
+‣ NPC: I am a great storyteller and guide for you<br>
+‣ You: Tell me a story.<br>
+‣ NPC: ...<br>
+‣ You: So?<br>
+‣ NPC: Let me tell you the Legend of the First Flame.<br>
+‣ You: ...<br>
+‣ NPC: There once lived a harmonious realm no person has reached. Two beings of universal power lived through that land.<br>
+‣ You: ...<br>
+‣ NPC: Kurieitá, divinely elegant and heid the power of creation; they built the foundation of life, Atheon, tempered and raised in in<br>
+‣ You: Wait, isn't Alex the creator-?<br>
+‣ NPC: SILENCE! I never mentioned Kurieitá being the<br>
+‣ You: ...<br>
+‣ NPC: Kurieitá praise continued, whereas Atheon's ambitions grew to their role; Atheon wanted their powers.<br>
+‣ You: (i can go to popcorn)<br>
+‣ NPC: On a night like this, Atheon challenged Kurieitá's wit. Kurieitá accepted but knew little of Atheon's great strength.<br>
+‣ You: ...<br>
+‣ NPC: Their battle shook the realm until it was split into two. Atheon took the throne from Kurieita's defeat, who hid right after th<br>
+‣ You: Where is Kurieitá?<br>
+‣ NPC: Their whereabouts are lost to history. The only scrap. I know Kurieitá's defeat and fleeing the realms for good<br>
+‣ You: How much history is missing?<br>
+‣ NPC: Forgotten beyond recognition. i've never seen<br><br>
+5). ‣ NPC: ...<br>
+‣ You: What is your purpose?<br>
+‣ NPC: I am a great storyteller and guide for you<br>
+‣ You: Tell me a story.<br>
+‣ NPC: ...<br>
+‣ You: So?<br>
+‣ NPC: Let me tell you the Legend of the First Flame.<br>
+‣ You: ...<br>
+‣ NPC: There once lived a harmonious realm no person has reached. Two beings of universal power lived through that land.<br>
+‣ You: ...<br>
+‣ NPC: Kurieitá, divinely elegant and heid the power of creation; they built the foundation of life, Atheon, tempered and raised in in<br>
+‣ You: Wait, isn't Alex the creator-?<br>
+‣ NPC: SILENCE! I never mentioned Kurieitá being the<br>
+‣ You: ...<br>
+‣ NPC: Kurieitá praise continued, whereas Atheon's ambitions grew to their role; Atheon wanted their powers.<br>
+‣ You: (i can go to popcorn)<br>
+‣ NPC: On a night like this, Atheon challenged Kurieitá's wit. Kurieitá accepted but knew little of Atheon's great strength.<br>
+‣ You: ...<br>
+‣ NPC: Their battle shook the realm until it was split into two. Atheon took the throne from Kurieita's defeat, who hid right after th<br>
+‣ You: How do you know this story?<br>
+‣ NPC: A handy-dandy book told me.<br>
+‣ You: ...<br>
+‣ NPC: Perhaps folklore; who doesn't like a good story?<br><br>
+6). ‣ NPC: ...<br>
+‣ You: Why are you here?<br>
+‣ NPC: Consider asking yourself "Why am I playing?"<br><br>
+7). ‣ NPC: ...<br>
+‣ You: You look weird.<br>
+‣ NPC: Don't your mirror crack on you.<br><br>
+<center>'''Unnecessary dialogues'''</center><br>
+<div class="mw-collapsible mw-collapsed">
+8). ‣ NPC: ...<br>
+‣ You: ...<br></div>
+|}
+
+
+|-| Secret NPC =
+
+'''Secret NPC (F11)'''
+
+{| class="article-table"; border="1"; style= "text-align: left; color: #ffebee; font-size: 14px; background-color: #1F1C1C; width: 100%;"
+|- style="font-weight: bold;"
+|[[File:Secret NPC Floor 11.jpg|200px|center]]
+|-
+|
+1). ‣ NPC: Electric Avenue by Eddy Grant, 1982.<br>
+‣ You: What?<br>
+‣ NPC: Now in the street there is violence.<br>
+‣ You: ...<br>
+‣ NPC: No place to hang out our washing.<br>
+‣ You: Um....<br>
+‣ NPC: Oh no we gonna rock down to electric avenue And then we'll take it higher<br>Oh we gonna rock down to electric avenue And then we'<br>
+‣ You: Alright, i'll let you sing then...<br>
+‣ NPC: Workin'so hard like a soldier Can't afford a thing on TV Deep in my heart I am warrior Can't get food for them kid.<br>
+‣ You: ...<br>
+‣ NPC: Good God we gonna rock down to electric avenue And then we'll take it higher Oh we gonna rock down to electric avenue And then.<br>
+‣ You: .<br>
+‣ NPC: Oh no <br>Oh no <br>Oh no <br>Oh no <br> Oh no, we gonna rock down to electric avenue And then we'll take it higher Oh, we gonna rock down to el<br>
+‣ You: .<br>
+‣ NPC: Who is to blame in one country Never can get to the one Dealin'in multiplication And they still can't feed everyone.<br>
+‣ You: Are you done yet?<br>
+‣ NPC: Yeah. I'm tired.<br>
+<center>'''Unnecessary dialogues'''</center><br>
+<div class="mw-collapsible mw-collapsed">
+2). ‣ NPC: Electric Avenue by Eddy Grant, 1982.<br>
+‣ You: Goodbye!<br>
+3). ‣ NPC: Electric Avenue by Eddy Grant, 1982.<br>
+‣ You: What?<br>
+‣ NPC: Now in the street there is violence.<br>
+‣ You: Goodbye!<br>
+4). ‣ NPC: Electric Avenue by Eddy Grant, 1982.<br>
+‣ You: What?<br>
+‣ NPC: Now in the street there is violence.<br>
+‣ You: ...<br>
+‣ NPC: No place to hang out our washing.<br>
+‣ You: Goodbye!<br>
+5). ‣ NPC: Electric Avenue by Eddy Grant, 1982.<br>
+‣ You: What?<br>
+‣ NPC: Now in the street there is violence.<br>
+‣ You: ...<br>
+‣ NPC: No place to hang out our washing.<br>
+‣ You: Um....<br>
+‣ NPC: Oh no we gonna rock down to electric avenue And then we'll take it higher<br>Oh we gonna rock down to electric avenue And then we'<br>
+‣ You: Goodbye!<br>
+6). ‣ NPC: Electric Avenue by Eddy Grant, 1982.<br>
+‣ You: What?<br>
+‣ NPC: Now in the street there is violence.<br>
+‣ You: ...<br>
+‣ NPC: No place to hang out our washing.<br>
+‣ You: Um....<br>
+‣ NPC: Oh no we gonna rock down to electric avenue And then we'll take it higher<br>Oh we gonna rock down to electric avenue And then we'<br>
+‣ You: Alright, i'll let you sing then...<br>
+‣ NPC: Workin'so hard like a soldier Can't afford a thing on TV Deep in my heart I am warrior Can't get food for them kid.<br>
+‣ You: Goodbye!<br>
+7). ‣ NPC: Electric Avenue by Eddy Grant, 1982.<br>
+‣ You: What?<br>
+‣ NPC: Now in the street there is violence.<br>
+‣ You: ...<br>
+‣ NPC: No place to hang out our washing.<br>
+‣ You: Um....<br>
+‣ NPC: Oh no we gonna rock down to electric avenue And then we'll take it higher<br>Oh we gonna rock down to electric avenue And then we'<br>
+‣ You: Alright, i'll let you sing then...<br>
+‣ NPC: Workin'so hard like a soldier Can't afford a thing on TV Deep in my heart I am warrior Can't get food for them kid.<br>
+‣ You: ...<br>
+‣ NPC: Good God we gonna rock down to electric avenue And then we'll take it higher Oh we gonna rock down to electric avenue And then.<br>
+‣ You: Goodbye!<br>
+8). ‣ NPC: Electric Avenue by Eddy Grant, 1982.<br>
+‣ You: What?<br>
+‣ NPC: Now in the street there is violence.<br>
+‣ You: ...<br>
+‣ NPC: No place to hang out our washing.<br>
+‣ You: Um....<br>
+‣ NPC: Oh no we gonna rock down to electric avenue And then we'll take it higher<br>Oh we gonna rock down to electric avenue And then we'<br>
+‣ You: Alright, i'll let you sing then...<br>
+‣ NPC: Workin'so hard like a soldier Can't afford a thing on TV Deep in my heart I am warrior Can't get food for them kid.<br>
+‣ You: ...<br>
+‣ NPC: Good God we gonna rock down to electric avenue And then we'll take it higher Oh we gonna rock down to electric avenue And then.<br>
+‣ You: .<br>
+‣ NPC: Oh no <br>Oh no <br>Oh no <br>Oh no <br> Oh no, we gonna rock down to electric avenue And then we'll take it higher Oh, we gonna rock down to el<br>
+‣ You: Goodbye!<br>
+9). ‣ NPC: Electric Avenue by Eddy Grant, 1982.<br>
+‣ You: What?<br>
+‣ NPC: Now in the street there is violence.<br>
+‣ You: ...<br>
+‣ NPC: No place to hang out our washing.<br>
+‣ You: Um....<br>
+‣ NPC: Oh no we gonna rock down to electric avenue And then we'll take it higher<br>Oh we gonna rock down to electric avenue And then we'<br>
+‣ You: Alright, i'll let you sing then...<br>
+‣ NPC: Workin'so hard like a soldier Can't afford a thing on TV Deep in my heart I am warrior Can't get food for them kid.<br>
+‣ You: ...<br>
+‣ NPC: Good God we gonna rock down to electric avenue And then we'll take it higher Oh we gonna rock down to electric avenue And then.<br>
+‣ You: .<br>
+‣ NPC: Oh no <br>Oh no <br>Oh no <br>Oh no <br> Oh no, we gonna rock down to electric avenue And then we'll take it higher Oh, we gonna rock down to el<br>
+‣ You: .<br>
+‣ NPC: Who is to blame in one country Never can get to the one Dealin'in multiplication And they still can't feed everyone.<br>
+‣ You: Goodbye!<br></div>
+|}
+
+|-| Egg Hunt NPC =
+{| class="article-table"; border="1"; style= "text-align: left; color: #ffebee; font-size: 14px; background-color: #1F1C1C; width: 100%;"
+|- style="font-weight: bold;"
+|[[File:Egg Hunt NPC 2025.png|300px|center]]
+|-
+|
+1). ‣ NPC: Hello there. Do you wanna redo your index or do you have a question?<br>
+‣ You: How to get eggs as accessories?<br>
+‣ NPC: Once you've completed your index and reset it. Each reset will add a chance overall to when you collect eggs. You'll have a chance to receive the accessory accolated to that egg.<br><br>
+
+2). ‣ NPC: Hello there. Do you wanna redo your index or do you have a question?<br>
+‣ You: What is this event?<br>
+‣ NPC: Welcome to the egg hunt event. Collect eggs to add to your index, some are more hidden than others. Once you've completed the egg hunt three times, you'll earn a exclusive skill.<br><br>
+
+3). ‣ NPC: Hello there. Do you wanna redo your index or do you have a question?<br>
+‣ You: Reset my index.<br>
+‣ NPC: Well.<br>
+‣ NPC: Your index has been reset. You can earn accessories now when you collect eggs.<br><br>
+
+3.5).‣ NPC: Hello there. Do you wanna redo your index or do you have a question?<br>
+‣ You: Reset my index.<br>
+‣ NPC: Well.<br>
+‣ NPC: You haven't completed your egg index.<br><br>
+
+<center>'''Unnecessary dialogues'''</center><br>
+<div class="mw-collapsible mw-collapsed">
+4). ‣ NPC: Hello there. Do you wanna redo your index or do you have a question?<br>
+‣ You: I'm good.<br></div>
+
+|-| Gift Hunt NPC =
+{| class="article-table"; border="1"; style= "text-align: left; color: #ffebee; font-size: 14px; background-color: #1F1C1C; width: 100%;"
+|- style="font-weight: bold;"
+|[[File:F6 Npc.png|150px|center]][[File:F6 Npc 2.png|150px|center]]
+|-
+|
+'''Main Npc:'''<br>
+1). ‣ NPC: Hey mannnn... so you gotta deliver gifts to the townspeople, but you have 5 minutes to do so. Do you accept this challenge?<br>
+‣ You: Yes<br>
+‣ NPC: Alright get to it!<br><br>
+'''Townspeople Npcs:'''<br>
+‣ NPC: Hi!<br>
+‣ NPC: Hello!<br>
+‣ NPC: Hello there!<br>
+‣ NPC: Your gift is appreciated!<br>
+‣ NPC: No way a gift for me!<br>
+‣ NPC: Thanks for the gift!<br>
+‣ NPC: Thanks you!<br>
+‣ NPC: Thanks!<br>
+<center>'''Unnecessary dialogues'''</center><br>
+<div class="mw-collapsible mw-collapsed">
+'''Main Npc:'''<br>
+1). ‣ NPC: Hey mannnn... so you gotta deliver gifts to the townspeople, but you have 5 minutes to do so. Do you accept this challenge?<br>
+‣ You: I'm good.<br></div>
+
+|-| Item Vendors =
+{| class="article-table"; border="1"; style= "text-align: left; color: #ffebee; font-size: 14px; background-color: #1F1C1C; width: 100%;"
+|- style="font-weight: bold;"
+|
+'''Novice Shop:'''<br>
+‣ NPC: Hey, how can I help you?<br>
+‣ You: What are you selling?<br>
+‣ NPC: Some fine beginner's equipment!<br><br>
+
+'''Intermediate Shop:'''<br>
+‣ NPC: Hey, how can I help you?<br>
+‣ You: What are you selling?<br>
+‣ NPC: Some fine intermediate equipment!<br><br>
+
+'''Advanced Shop:'''<br>
+‣ NPC: Hey, how can I help you?<br>
+‣ You: What are you selling?<br>
+‣ NPC: Some fine advanced equipment!<br><br>
+
+'''Common Crystals Trader:'''<br>
+‣ NPC: Hey, tired of dismantling cheap commons?<br>
+‣ You: Are you selling common crystals?<br>
+‣ NPC: Yep, only for 75 vel a crystal.<br><br>
+
+'''Exclusive Shop:'''<br>
+‣ NPC: Hey, how can I help you?<br>
+‣ You: What are you selling?<br>
+‣ NPC: Some fine limited time expert equipment!<br><br>
+
+'''Armor Shop:'''<br>
+‣ NPC: Hey, how can I help you?<br>
+‣ You: What are you selling?<br>
+‣ NPC: The best armor around!<br><br>
+
+'''Weapon Shop:'''<br>
+‣ NPC: Hey, how can I help you?<br>
+‣ You: What are you selling?<br>
+‣ NPC: The best weapons around!<br><br>
+
+'''Transylvania Shop & ??? (2024 & 2023):'''<br>
+‣ NPC: ...<br>
+‣ You: What are you selling?<br>
+‣ NPC: ...<br><br>
+
+
+'''Spooky Hollow Shop (2022):'''<br>
+‣ NPC: Oh!<br>
+‣ You: What are you selling?<br>
+‣ NPC: Some fine halloween items.<br><br>
+
+<center>'''Unnecessary dialogues'''</center><br>
+<div class="mw-collapsible mw-collapsed">
+‣ NPC: x<br>
+‣ You: Bye!<br><br></div>
+
+|}
+</tabber>
+-->
+[[Category:Limited Merchant]]
+[[Category:NPC]]
+[[Category:Arcadia]]
+[[Category:Virhst Woodlands]]
+[[Category:Avalanche Expanse]]
+[[Category:Helmfirth]]
+[[Category:Transylvania]]
+[[Category:Event]]
+[[Category:F1]]
+[[Category:F3]]
+[[Category:F6]]
+[[Category:F10]]
+[[Category:Novice Shop]]
+[[Category:Intermediate Shop]]
+[[Category:Advanced Shop]]
+[[Category:Transylvania Shop]]
+[[Category:Spooky Hollow]]
+[[Category:Spooky Hollow 2023]]
+[[Category:Spooky Hollow 2024]]
+[[Category:Spooky Hollow Shop]]
+[[Category:Information]]

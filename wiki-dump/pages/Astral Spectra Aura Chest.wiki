@@ -1,0 +1,60 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Astral Spectra Aura Chest.png|centre|220x220px]]
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Divine Light
+| icon = Divine Light Aura.png
+| image1 = Divinelight-1.png
+| image2 = Divine Light.gif
+}}
+|-
+{{Aura Gallery
+| title = Arcane Flames
+| icon = Arcane Flames Aura.png
+| image1 = Arcaneflame.png
+| image2 = Arcane.gif
+}}
+|-
+{{Aura Gallery
+| title = Antimatter
+| icon = Antimatter Aura.png
+| image1 = AntiMatter.png
+| image2 = Antimatter In-game.gif.gif
+}}
+|-
+{{Aura Gallery
+| title = Glistening Shards
+| icon = Glistening Shards Aura.png
+| image1 = GlisteningShards.png
+| image2 = Glisteningshards In-game.gif.gif
+}}
+|-
+{{Aura Gallery
+| title = Neutron Spark
+| icon = Neutron Spark Aura.png
+| image1 = NeutronSpark.png
+| image2 = Neutronspark In-game.gif.gif
+}}
+|-
+{{Aura Gallery
+| title = Astral Rose
+| icon = Astral Rose Aura.png
+| image1 = Astralrose.png
+| image2 = Astral Rose.gif
+}}
+|}
+
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]

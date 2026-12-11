@@ -1,0 +1,30 @@
+{{ItemID}}
+{{Item infobox|name={{PAGENAME}}|type=Rapier|rarity=Rare|level=10|dmg=Level Based
++5 per level|crit=10%|abilities=+9% Health Regeneration
++9% Stamina Regeneration|obtain=[[Gorilla Berserker]]|image=<gallery>
+Amber Sting.png | Icon
+Amber Sting in game.png| In-game
+</gallery>}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 10 Rapier dropped by [[Gorilla Berserker]] in [[Virhst Woodlands]]. It has a 10% critical chance and deals +5 damage for each level of the equipped user. This weapon can not be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a +9% health regeneration and a +9% stamina regeneration buff.
+
+The drop rate for this item is '''10% (1/10)'''.
+
+== Trivia ==
+
+* This item was added to the game on '''June 9th, 2026'''.
+
+[[Category:Event]]
+[[Category:Rare]]
+[[Category:Items]]
+[[Category:Rapier]]
+[[Category:Weaponsd]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Virhst Woodlands]]
+[[Category:Level 10]]
+[[Category:Damage Scaling]]
+[[Category:Weapons]]

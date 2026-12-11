@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Sea Carver.png | Icon
+Sea Carver in-game.png | In-game
+</gallery>
+|type = Limited Greatsword
+|obtain = [[Gift System 2026|Gift of Lost Archives]]
+|level = 325
+|rarity = Legendary
+|crit = 25%
+|dmg = 54,500
+|description = 
+|cost=Untradable
+|abilities=*+34% Stamina Regeneration
+*-6% Health Regeneration}}
+== Overview ==
+<b>{{PAGENAME}}</b> is a {{Legendary}} level 325 Greatsword, obtained from opening the [[Gift System 2026|Gift of Lost Archives]] during the [[Gift System 2026|2026 Gift Hunt]]. It has an 25% critical chance and does 54,500 damage. This weapon cannot be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a -6% health regeneration and +34% stamina regeneration buff.
+
+The drop rate for this item is '''100%''' when opening the '''Gift'''.
+
+== Trivia ==
+
+[[Category:Legendary]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Level 325]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]

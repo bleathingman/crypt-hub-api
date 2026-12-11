@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Aspiration.png | Icon
+Aspiration-IG.png | In-game
+</gallery>
+| type = Katana
+| level = 70
+| rarity = Uncommon
+|dmg = Clean: 715
+Max: 1,001
+|crit = 15%
+|obtain = [[Sky Raven]]
+|lvl = 70
+|description=A sky-blue katana with a neon yellow pommel and a neon yellow circle above the handguard.}}
+
+==Overview==
+'''Aspiration''' is an <span style="color:#2BAA44">Uncommon</span> level 70 katana, dropped from [[Sky Raven|Sky Ravens]] in [[Blooming Plateau]]. It has a 15% critical chance and deals 715 damage. When [[Upgrading|upgraded]] to +10, it does 1,001 damage.
+
+The drop rate for this item is 2%.
+==Trivia==
+*This katana has a similar shape to [[Ashrune Blade]].
+
+[[Category:Blooming Plateau]]
+[[Category:Drop Item]]
+[[Category:F8]]
+[[Category:Katana]]
+[[Category:Level 70]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:Items]]

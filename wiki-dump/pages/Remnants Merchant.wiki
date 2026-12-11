@@ -1,0 +1,97 @@
+__NOTOC__
+<div class="merch-loc-box">
+<div class="merch-loc-img">[[File:Remnants Merchant.png|250x250px]]</div>
+<div class="merch-loc-over"></div>
+<div class="merch-loc-cont">
+<div class="merch-loc-title">Remnants Merchant</div>
+<div class="merch-loc-sub">Kenji, please give me a discount!</div>
+<div class="merch-loc-div"></div>
+<div class="merch-loc-inf">
+<div class="merch-loc-row"><span>Floor</span><b>6</b></div>
+<div class="merch-loc-row"><span>Type</span><b>Town/Marketplace</b></div></div>
+<div class="merch-loc-qt">"Welcome, If you've brought Remnants from the Gauntlet, you've come to the right place."</div></div>
+<div class="merch-loc-ov">
+<div class="merch-loc-ov-title">Overview</div>
+<div class="merch-loc-ov-text">The '''Remnants Merchant''' is located in [[Helmfirth]] and exclusively uses '''Floor Remnants''' as its currency. Kenji is a key piece for wave defense since thanks to him you can obtain one of the materials to craft multiple powerful weapons and more items that can help you on your adventure.</div></div></div>
+
+==Shop==
+'''The merchant's reset time depends on your weekly quest timer.'''
+{| class="sortable article-table" style="width:100%;" border="1"
+!Name
+!Level
+!Type
+!Cost
+!Quantity Available
+|-
+|[[Refined Remnant]] {{ItemIcon|Refined Remnant}}
+|0
+|Material
+|[[File:Floor Remnants.png|20px]] 750,000
+|1
+|-
+|[[10m Boost Token]] {{ItemIcon|10m Boost Token}}
+|0
+|Item
+|[[File:Floor Remnants.png|20px]] 150,000
+|10
+|-
+|[[Vel Crystal]] {{ItemIcon|Vel Crystal}}
+|0
+|Item
+|[[File:Floor Remnants.png|20px]] 80,000
+|10
+|-
+|[[Wave Skip Token]] {{ItemIcon|Wave Skip Token}}
+|0
+|Material
+|[[File:Floor Remnants.png|20px]] 45,000
+|50
+|-
+|[[Shadow Shard]] {{ItemIcon|Shadow Shard}}
+|0
+|Material
+|[[File:Floor Remnants.png|20px]] 35,000
+|25
+|-
+|[[Upgrade Protection Scroll]] {{ItemIcon|Upgrade Protection Scroll}}
+|0
+|Material
+|[[File:Floor Remnants.png|20px]] 25,000
+|ꝏ
+|-
+|[[Blessing Removal Stone]] {{ItemIcon|Blessing Removal Stone}}
+|0
+|Material
+|[[File:Floor Remnants.png|20px]] 20,000
+|ꝏ
+|-
+|[[Upgrade Crystal#Burst|Burst Upgrade Crystal]] {{ItemIcon|Burst Upgrade Crystal}}
+|0
+|Material
+|[[File:Floor Remnants.png|20px]] 20,000
+|ꝏ
+|-
+|[[Upgrade Crystal#Tribute|Tribute Upgrade Crystal]] {{ItemIcon|Tribute Upgrade Crystal}}
+|0
+|Material
+|[[File:Floor Remnants.png|20px]] 15,000
+|ꝏ
+|-
+|[[Upgrade Crystal#Legendary|Legendary Upgrade Crystal]] {{ItemIcon|Legendary Upgrade Crystal}}
+|0
+|Material
+|[[File:Floor Remnants.png|20px]] 8,000
+|ꝏ
+|-
+|[[Upgrade Crystal#Rare|Rare Upgrade Crystal]] {{ItemIcon|Rare Upgrade Crystal}}
+|0
+|Material
+|[[File:Floor Remnants.png|20px]] 2,500
+|ꝏ
+|-
+|[[Upgrade Crystal#Uncommon|Uncommon Upgrade Crystal]] {{ItemIcon|Uncommon Upgrade Crystal}}
+|0
+|Material
+|[[File:Floor Remnants.png|20px]] 750
+|ꝏ
+|}

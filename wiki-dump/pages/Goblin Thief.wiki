@@ -1,0 +1,25 @@
+{{Unavailable|type=mob|desc=The [[w:c:Roblox:Roblox Heroes (2018)|Roblox Heroes event]] is over.}}
+{{Mob infobox
+|image = Goblin Thief.png
+|found = [[Destroyed Arcadia]]
+[[Goblin Hideout]]
+|hp = 20 Hits
+|exp = 10
+|respawn time = 30s
+|vel = 15 - 35
+|dmg=
+10% [[Destroyed Arcadia]]
+7% [[Goblin Hideout]]
+|type=Event Mob}}
+
+== Overview ==
+The <b>{{PAGENAME}}</b> was one of the inhabitants of [[Destroyed Arcadia]] and [[Goblin Hideout]]. They give 10 Exp and 15 - 35 Vel when killed.
+[[Category:Mobs]]
+[[Category:Event]]
+[[Category:F1]]
+[[Category:Arcadia]]
+[[Category:Virhst Woodlands]]
+[[Category:Goblin Hideout]]
+[[Category:Destroyed Arcadia]]
+[[Category:Event Mob]]
+[[Category:Mob]]

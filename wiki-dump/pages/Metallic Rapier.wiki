@@ -1,0 +1,29 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Metallic Rapier.png| Icon
+MetallicRapierInGame.PNG | In-game
+</gallery>
+|type = Rapier
+|obtain = [[Hermit Crab]]
+|level = 3
+|rarity = Common
+|crit = 11%
+|dmg = Clean: 8
+Max: 11
+|description = A small, blue rapier with a dome-shaped hilt.
+|cost=None}}
+
+== Overview ==
+'''Metallic Rapier''' is an <span style="color:#AEAEAE">Common</span> level 3 rapier, dropped by [[Hermit Crab|Hermit Crabs]] in the [[Virhst Woodlands]]. It has an 11% critical chance and deals 8 damage. When [[Upgrading|upgraded]] to +10, it does 11 damage.
+
+The drop rate for this item is 4%.
+== Trivia ==
+* This sword somewhat resembles the Ancient Rapier from ''Swordburst Online.''
+[[Category:Drop Item]]
+[[Category:F1]]
+[[Category:Level 3]]
+[[Category:Rapier]]
+[[Category:Common]]
+[[Category:Virhst Woodlands]]
+[[Category:Weapons]]

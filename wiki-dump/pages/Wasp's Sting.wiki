@@ -1,0 +1,28 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|type=Limited Rapier|image=<gallery>
+Wasp's Sting.png | Icon
+Wasp's Sting in game.png | In-game
+</gallery>|dmg=Clean: 5,800
+Max: 11,600|crit=21%|abilities=+16% Stamina Regeneration
++10% Health Regeneration|rarity=Legendary|level=250|obtain=[[Helmfirth Exclusive Shop]]|cost=[[File:ShopVelIcon.png|20px]] 40,000,000}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 250 Rapier, purchasable for 40,000,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a 21% critical chance and does 5,800 damage. When [[Upgrading|upgraded]] to +20, it does 11,600 damage. In addition, it grants the user a +10% health regeneration buff and a +16% stamina regeneration buff.
+
+== Trivia ==
+* This weapon was added to the [[Helmfirth Exclusive Shop]] on '''May 31st, 2025.'''
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Rapier]]
+[[Category:Level 250]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

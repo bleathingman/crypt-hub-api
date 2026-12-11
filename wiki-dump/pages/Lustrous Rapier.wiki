@@ -1,0 +1,29 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Lustrous Rapier.png | Icon
+Lustrousrapieringame.PNG | In-Game
+</gallery>
+|type = Rapier
+|obtain = [[Helmfirth Weapon Shop]]
+|level = 52
+|rarity = Common
+|crit = 11%
+|dmg = Clean: 445
+Max: 623
+|cost=[[File:ShopVelIcon.png|20px]] 23,750
+}}
+
+== Overview ==
+'''Lustrous Rapier''' is a <span style="color:#AEAEAE">Common</span> level 52 rapier, purchasable for 23,750 [[Vel]] from the [[Helmfirth Weapon Shop]] in [[Helmfirth]]. It has an 11% critical chance and does 445 damage. When [[Upgrading|upgraded]] to +10, it does 623 damage.
+
+== Trivia ==
+* The guard of '''{{PAGENAME}}''' has a similar mesh to both [[Frenzy]] and [[Salvaje]].
+[[Category:Rapier]]
+[[Category:Level 52]]
+[[Category:Common]]
+[[Category:Weapons]]
+[[Category:F6]]
+[[Category:Shop Item]]
+[[Category:Helmfirth]]
+[[Category:Items]]

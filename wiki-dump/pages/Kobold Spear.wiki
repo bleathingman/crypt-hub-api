@@ -1,0 +1,28 @@
+{{ItemID}}
+{{Item_infobox|name=Kobold Spear|type=Spear|rarity=Uncommon|level=12|dmg=Clean: 25
+Max: 35|crit=21%|cost=|obtain=*[[Ruin Kobold Knight]]
+*[[Ruined Kobold Knight]]|description=|image=<gallery>
+Kobold Spear.png | Icon
+KSpear.png | In-game
+</gallery>}}
+
+==Overview==
+
+The '''Kobold Spear''' is an <span style="color:#2BAA44">Uncommon</span> lvl 12 spear, dropped by [[Ruin Kobold Knight]] and [[Ruined Kobold Knight]] in [[Virhst Woodlands]]. It has a 21% critical chance and does 25 damage. When upgraded to +10 it does 35 damage.
+
+The drop rate for this item is 2%.
+
+==Trivia==
+
+* This is the weakest and lowest level spear.
+** This is no longer the case since [[Rusty Spear]] released.
+* This weapon is also used by the mobs that drop it.
+* When the spear class was added this was temporarily still in the rapier class, possibly because the developers forgot about them. Along with [[Sandstone Spear]].
+* This weapon may resemble the [https://en.wikipedia.org/wiki/Assegai Zulu Iklwa spear].
+[[Category:Spear]]
+[[Category:Uncommon]]
+[[Category:F1]]
+[[Category:Drop Item]]
+[[Category:Virhst Woodlands]]
+[[Category:Level 12]]
+[[Category:Weapons]]

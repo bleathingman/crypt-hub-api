@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Invocation.png | Icon
+Invocation New.png | In-game
+InvocationING.png| In-game (Old)
+</gallery>
+|type= Limited Longsword
+|rarity=Legendary
+|level=350
+|dmg=Clean: 20,235
+Max: 40,470
+|crit=24%
+|abilities=*+18% Health Regeneration
+*+18% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 50,000,000
+|obtain=[[Frosty Fields]]
+|description=TBA}}
+
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 350 Longsword, purchasable for 50,000,000 [[Vel]] from the [[Frosty Fields Exclusive Shop]]. It has a 24% critical chance and deals 20,235 damage. When [[Upgrading|upgraded]] to +20, it deals 40,470 damage. In addition, it grants the user a +18% health regeneration buff and +18% stamina regeneration buff.
+
+==Trivia==
+
+* This item was added to the [[Frosty Fields Exclusive Shop]] on '''January 6th, 2025'''.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:Level 350]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Frosty Fields]]

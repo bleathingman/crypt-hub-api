@@ -1,0 +1,44 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+TreeIcon.png | Icon
+Tree Wep ingame.png | In-Game
+Tree Render.png | Render
+</gallery>
+| type = Limited Greatsword
+| obtain = [[Krampus]]
+| level = 325
+| rarity = Legendary
+| crit = 18%
+| dmg = 31,242
+| description =
+|cost=None
+| abilities = 70% Stamina Regeneration
+}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a level 325 Greatsword <span style="color:#970DAA">Legendary</span> dropped by [[Krampus]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has a 18% critical chance and does 31,242 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +70% stamina regeneration buff.
+
+The drop rate for this item was 0.1%
+
+== Trivia ==
+*This was dropped in part 1 of the winter 2023 event.
+**Initially, there was a bug that allowed this weapon to be upgraded to do more damage. However, this was quickly fixed.
+
+
+[[Category:Legendary]]
+[[Category:2HSword]]
+[[Category:Greatsword]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Stamina]]
+[[Category:Boss Drop]]
+[[Category:Level 325]]
+[[Category:Mini-Boss Drop]]
+[[Category:Items]]
+[[Category:Event Mini-Boss Drop]]

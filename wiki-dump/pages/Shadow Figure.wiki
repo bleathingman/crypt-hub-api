@@ -1,0 +1,43 @@
+{{Mob_infobox
+|name = Shadow Figure
+|image = <gallery>
+ShadowFigure.png | Current Model
+Screenshot 135.png | Previous Model
+</gallery>
+|type = Mob
+|found = *[[Hypersiddia]]
+*[[Cybernetic Citadel]]
+*[[HighwayIntersection]]
+*[[IndustrialComplex]]
+*[[Miniboss Arena]]
+*[[Lair of Deceit]]
+|respawn time = 30s
+|hp = 235,750
+|exp = 850
+|vel = 100 - 600
+|drops = 
+*[[Shadow Cleaver]] [[File:Shadow Cleaver.png|20x20px]]
+*[[Achromatic Soul]] [[File:Achromatic Soul.png|20x20px]]
+*[[Scarlet Lance]] [[File:Scarlet Lance.png|20x20px]]
+*[[ShadowNinja Robe]] [[File:ShadowNinja Robe.png|20x20px]]
+*[[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|dmg=1,250}}
+== Overview==
+The '''Shadow Figure''' is a mob found in [[Hypersiddia]]. When defeated, it grants the player 850 [[Experience]] and may drop [[Shadow Cleaver]], [[Achromatic Soul]], [[ShadowNinja Robe|Shadowninja Robe]], [[Scarlet Lance|Scarlet Lance.]] or [[Legendary Upgrade Crystal]]
+
+==Trivia==
+*As part of '''Hypersiddia'''’s Dungeon Update, the <b>{{PAGENAME}}</b><nowiki/>'s model was updated. Its forearms, hands and facial features are neon magenta and its body is nearly transparent, emitting thick smoke rather than just being black.
+**Prior to this, the '''Shadow Figure''' was just a reskin of the [[Gargoyle Reaper]] from [[Va' Rok]] but without a scythe.
+***Despite the '''Shadow Figure''' not having a weapon, it will still show the swing animation from the '''Gargoyle Reaper''' when attacking.
+*This is the second regular enemy to have multiple health bars, the first being the [[Clay Giant]], which was later nerfed.
+**After this, several other enemies (such as the [[???????]] and [[Rogue Android]]) were given multiple healthbars.
+*As a reskin of the '''[[Gargoyle Reaper]]''', it is able to spot players from far distances, pursuing them for a long period of time. 
+
+[[Category:Mobs]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:HighwayIntersection]]
+[[Category:Cybernetic Citadel]]
+[[Category:IndustrialComplex]]
+[[Category:Miniboss Arena]]
+[[Category:Lair of Deceit]]

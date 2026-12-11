@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Icesword.png| Icon
+Icesword in-game.png |In-game
+</gallery>
+|type = Limited Longsword
+|obtain = [[Frostgre]]
+|level = 40
+|rarity = Uncommon
+|crit = 12%
+|dmg = 406
+|description =
+|cost=None
+|abilities=*2% Health Regeneration
+*2% Stamina Regeneration
+}}
+
+== Overview ==
+'''Icesword''' is an <span style="color:#2BAA44">Uncommon</span> level 40 Longsword dropped by [[Frostgre]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has a 12% critical chance and deals 406 Damage. This weapon can not be upgraded to do more damage. In addition it provides the user a +2% health and stamina regeneration buff.
+
+The drop rate for this item was 3%.
+
+== Trivia ==
+
+[[Category:Uncommon]]
+[[Category:Longsword]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Level 40]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:1HSword]]

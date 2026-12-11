@@ -1,0 +1,30 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image =harbinger.png
+|found = *[[Spooky Hollow (SB2 Event)|Spooky Hollow]]
+*[[Saint Inn]]
+*[[Elkwood Wilderness]]
+|respawn time = 30s
+|hp = 35 Hits
+|exp = 40
+|drops = [[Moonlight Catalyst]] [[File:Moonlight Catalyst.png|20x20px]]
+|vel = 50 - 75
+|type=Event Mob
+|dmg=4% HP}}
+
+== Overview==
+The '''{{PAGENAME}}''' is a mob found in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. When defeated, it grants the player 40 [[experience]] and had a 1.5% chance to drop [[Moonlight Catalyst]].
+
+==Trivia==
+
+*This mob was an edited [[Shady Villager]]. It had different-colored clothing, a skeletal face, and wielded [[Dark Harvest]] rather than [[Bone Reaper]].
+**Despite wielding '''Dark Harvest''', it did not drop it.
+
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Spooky Hollow]]
+[[Category:Saint Inn]]
+[[Category:Elkwood Wilderness]]
+[[Category:Skeleton]]
+[[Category:Event Mob]]

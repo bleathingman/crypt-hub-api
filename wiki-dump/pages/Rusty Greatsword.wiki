@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Rusty Greatsword.png | Icon
+rustygreat1.png | In-game
+</gallery>
+|type = Forgotten Greatsword <small>(Greatsword)</small>
+|rarity = Common
+|level = 10
+|dmg = Clean: 21
+Max: 29
+|crit = 18%
+|obtain = [[Snowgre]]
+|description =
+}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#AEAEAE">Common</span> level 10 greatsword, dropped by [[Snowgre|Snowgres]] in the [[Avalanche Expanse]]. It has an 18% critical chance and deals 21 damage. When [[Upgrading|upgraded]] to +10, it deals 29 damage.
+
+The drop rate of this item is 4%.
+
+== Trivia ==
+*This sword is based on [[Rusty Rapier]] and exists to create a full set of rusty weapons along with the [[Rusty Katana]],[[Rusty Longsword]] and [[Rusty Spear]].
+**Like the '''Rusty Longsword''' and '''Rusty Katana''' which it was added alongside, this sword lacked a proper icon at first, instead displaying a question mark.
+[[Category:Greatsword]]
+[[Category:Drop Item]]
+[[Category:Avalanche Expanse]]
+[[Category:F3]]
+[[Category:Weapons]]
+[[Category:Common]]
+[[Category:2HSword]]

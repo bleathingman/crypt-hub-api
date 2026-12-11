@@ -1,0 +1,146 @@
+{{Location infobox
+|image = helmfirthweaponshoplemon.png
+|floor = Helmfirth
+|type = Town/Marketplace
+|inhabitants = 1
+| theme = F6
+}}
+
+== Overview==
+The '''Weapon Shop''' is located in [[Helmfirth]]. In this shop, a NPC will sell the player certain items for [[Vel]], offering weaponry and armors for players interested in purchasing.
+
+<h2 style="clear:both">Shop</h2>
+
+=== Longswords ===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+|-
+|[[Necrobrand Longsword]] [[File:Necrobrand Longsword.png|20px]]
+|12%
+|445
+|52
+|[[File:ShopVelIcon.png|20px]] 23,750
+|-
+|[[Ethereum]] [[File:Ethereum.png|20px]]
+|12%
+|524
+|55
+|[[File:ShopVelIcon.png|20px]] 30,000
+|-
+|[[Shade]] [[File:Shade.png|20px]]
+|12%
+|677
+|67
+|[[File:ShopVelIcon.png|20px]] 42,500
+|}
+
+=== Greatswords ===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+|-
+|[[Crystalerium Blade]] [[File:Crystalerium Blade.png|20px]]
+|18%
+|445
+|52
+|[[File:ShopVelIcon.png|20px]] 23,750
+|-
+|[[Cerussite Greatsword]] [[File:Cerussite Greatsword.png|20px]]
+|18%
+|524
+|55
+|[[File:ShopVelIcon.png|20px]] 30,000
+|-
+|[[Slate]] [[File:Slate.png|20px]]
+|18%
+|677
+|67
+|[[File:ShopVelIcon.png|20px]] 42,500
+|}
+
+=== Katanas ===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+|-
+|[[Midnight Gleam Blade]] [[File:Midnight Gleam Blade.png|20px]]
+|15%
+|445
+|52
+|[[File:ShopVelIcon.png|20px]] 23,750
+|-
+|[[Boreal Edge]] [[File:Boreal Edge.png|20px]]
+|15%
+|524 
+|55
+|[[File:ShopVelIcon.png|20px]] 30,000
+|-
+|[[Floria Blade]] [[File:Floria Blade.png|20px]]
+|15%
+|677
+|67
+|[[File:ShopVelIcon.png|20px]] 42,500
+|}
+
+=== Rapier ===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+|-
+|[[Lustrous Rapier]] [[File:Lustrous Rapier.png|20px]]
+|11%
+|445
+|52
+|[[File:ShopVelIcon.png|20px]] 23,750
+|-
+|[[Piercing Light]] [[File:Piercing Light.png|20px]]
+|11%
+|524
+|55
+|[[File:ShopVelIcon.png|20px]] 30.000
+|-
+|[[Cellebore]] [[File:Cellebore.png|20px]]   
+|11%          
+|677
+|67
+|[[File:ShopVelIcon.png|20px]] 42,500
+|}
+
+=== Spear ===
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Crit
+!Damage
+!Level
+!Cost
+|-
+|[[Frozen Shard]] [[File:Frozen Shard.png|20px]]
+|21%
+|612
+|60
+|[[File:ShopVelIcon.png|20px]] 35,000
+|}
+[[Category:F6]]
+[[Category:Shop]]
+[[Category:Market Place]]
+[[Category:Helmfirth]]
+[[Category:Level 52]]
+[[Category:Level 55]]
+[[Category:Level 67]]
+[[Category:Weapons]]
+[[Category:Common]]
+[[Category:NPC]]
+[[Category:Locations]]

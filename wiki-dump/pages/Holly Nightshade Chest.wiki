@@ -1,0 +1,62 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:HollyNightshade.png|centre|220x220px]]
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Ragged Will
+| icon = RaggedWillIcon.png
+| image1 = RaggedWillAura.png
+| image2 = Ragged Will GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Starred Abyss
+| icon = StarredAbyssIcon.png
+| image1 = Starry Abyss in game.webp
+| image2 = Starred Abyss GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Webbed Permafrost
+| icon = WebbedPermafrostIcon.png
+| image1 = WebbedPermafrostAura.png
+| image2 = Webbed Permafrost GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Frost Fire
+| icon = FrostFireIcon.png
+| image1 = FrostFireAura.png
+| image2 = Frost Fire GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Stargazer's Wish
+| icon = StargazerIcon.png
+| image1 = Stargazer's Wish in game.jpg
+| image2 = Stargazer's Wish GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Hallowed Starscape
+| icon = HallowedStarscapeIcon.png
+| image1 = Hallowed Starscape in game.jpg
+| image2 = Hallowed Starscape GIF.gif
+}}
+|}
+
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

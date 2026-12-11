@@ -1,0 +1,29 @@
+{{NoItem}}
+{{Unobtainable}}
+{{Item infobox
+|type = Body Aura
+|obtain = [[Burst Store]]
+||cost = <div style="color:#AB8C42;"><s>350</s> [[File:RobuxIcon.png|15px]]
+|rarity = Rare
+|level = 1
+|image = <gallery>
+Crow's Madness Body Aura.png | Icon
+Crow's Madness In-game.png | In-game
+Crow's Madness BA In-game Gif.gif | GIF
+</gallery>
+|description=Darkness sets in... Madness arises!}}
+[[File:Crow's Madness Body Aura.png|thumb|1x1px]]
+
+==Overview==
+'''Crow's Madness Body Aura''' is a <span style="color:#117CAE">Rare</span> level 1 accessory, was purchasable for 350R$ in the [[Burst Store]].
+
+==Trivia==
+* 
+
+[[Category:Accessory]]
+[[Category:Rare]]
+[[Category:Burst Store]]
+[[Category:Robux]]
+[[Category:Level 1]]
+[[Category:Aura]]
+[[Category:Items]]

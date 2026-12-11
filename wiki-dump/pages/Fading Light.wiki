@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|type=Katana
+|image=<gallery>
+Fading Light.png | Icon
+Fading Light Katana.png | In-game
+Fading Light Effect.gif | Effect
+</gallery>
+|dmg=Clean: 25,000
+Max: 50,000
+|crit=25%
+|abilities=+29% Stamina Regeneration
++29% Health Regeneration
+|rarity=Legendary
+|level=375
+|obtain=[[Helmfirth Exclusive Shop]]
+|cost=[[File:ShopVelIcon.png|20px]] 100,000,000}}
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 375 Katana, purchasable for 100,000,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a 25% critical chance and does 25,000 damage. When [[Upgrading|upgraded]] to +20, it does 50,000 damage. In addition, it grants the user a +29% health regeneration buff and +29% stamina regeneration buff.
+
+== Trivia ==
+* This weapon was added to the [[Helmfirth Exclusive Shop]] on '''July 7th, 2025.'''
+* This weapon has an built-in aura. <small>(See effect for details)</small>
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Katana]]
+[[Category:Level 375]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

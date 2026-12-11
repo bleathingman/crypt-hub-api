@@ -1,0 +1,32 @@
+{{NoItem}}{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+|type = Skin
+|obtain = [https://swordburst2.fandom.com/wiki/Nightmarish_Candy_Bag Nightmare Candy Bag]
+|rarity = Legendary
+|level = 0
+|image = <gallery>
+Specter Encounter Aura.png | Icon
+Spectre Encounter ING.png | In-game
+Spectre Encounter GIF.gif | In-game GIF
+</gallery>
+|price = See [[Market]]
+}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 0 aura obtained from [[Nightmare Candy Bag]]. <br>
+This aura has a 0.5% chance to drop from the Nightmare Candy Bag.
+
+== Trivia ==
+*[https://www.roblox.com/users/24059009/profile nam1chu] made the icon for this aura.
+
+
+[[Category:Accessory]]
+[[Category:Legendary]]
+[[Category:Level 1]]
+[[Category:Aura]]
+[[Category:Event]]
+[[Category:Sleepy Hollow]]
+[[Category:Items]]
+[[Category:Event Item]]
+[[Category:Event Aura]]

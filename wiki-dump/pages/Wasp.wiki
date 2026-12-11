@@ -1,0 +1,33 @@
+{{Mob infobox
+|type = Mob
+|found = 
+*[[Redveil Grove]]
+*[[Entrance Ruins]]
+|respawn time = 30s
+|exp = 60
+|vel = 30 - 40
+|drops = [[Dusty Robe]] [[File:Dusty Robe.png|20x20px]]
+|hp = 1,200
+|dmg = 150
+|description = An enlargement of a tiny wasp, with a green body, big yellow wings, glowing yellow eyes, and a glowing orange stinger.
+|image =
+<gallery>
+Wasp.png| Current
+Wasp AB.png |Ayana's Birthday
+</gallery>
+}}
+== Overview ==
+The '''Wasp''' is a mob found in [[Redveil Grove]]. It has 1,200 HP and spawns every 30 seconds.
+
+When defeated, the player will obtain 60 [[Experience]] and 30 - 40 [[Vel]]. It has a 2% chance to drop the [[Dusty Robe]].
+
+== Trivia ==
+* Players can have difficulty escaping '''Wasps''' due to their ability to climb steep slopes.
+
+[[Category:Mobs]]
+[[Category:F2]]
+[[Category:Dungeon]]
+[[Category:Redveil Grove]]
+[[Category:Redveil Tower]]
+[[Category:Aphid Overpass]]
+[[Category:Insect]]

@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Defender Armor.png | Icon
+Defender_Front.png | In-game (Front)
+Defender_Back.png | In-game (Back)
+</gallery>
+|type = Armor
+|obtain = *[[Alpha Icewhal]]
+|level = 29
+|rarity = Common
+|def = Clean: 871
+Max: 1,219
+|description = A light blue cloak over a white shirt and black pants.}}
+
+== Overview ==
+'''Defender Armor''' is a <span style="color:#AEAEAE">Common</span>level 29 armor, dropped by [[Alpha Icewhal]] in the [[Alpha's Circle]]. At base, it has 871 defense. When [[Upgrading|upgraded]] to +10, it provides the player 1,219 defense.
+
+The drop rate for this item is 6%.
+
+== Trivia ==
+*'''Defender Armor''' uses the same texture as [[Berserker Armor]] but is light blue.
+
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:F3]]
+[[Category:Avalanche Expanse]]
+[[Category:Level 29]]
+[[Category:Common]]
+[[Category:Mini-Boss Drop]]
+[[Category:Items]]

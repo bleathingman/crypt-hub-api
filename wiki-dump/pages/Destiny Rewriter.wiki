@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Destiny Rewriter.webp | Icon
+Destiny Rewriter In-game.png | In-game
+</gallery>
+|type=Katana (Angelic Theme)
+|rarity=Legendary
+|level=300
+|dmg=Clean: 14,000
+Max: 28,000|crit=35%|abilities=*24% Health Regeneration
+*24% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 200,000,000
+|obtain=*[[Helmfirth Exclusive Shop]]}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 300 Katana, purchasable for 200,000,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 35% critical chance and does 14,000 damage. When [[Upgrading|upgraded]] to +20, it does 28,000 damage. In addition, it grants the user a +24% health regeneration buff and 24% stamina regeneration buff.
+
+== Trivia ==
+* This item was added to the [[Helmfirth Exclusive Shop]] on '''May 6th, 2026'''.
+
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Katana]]
+[[Category:Level 300]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

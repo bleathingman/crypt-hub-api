@@ -1,0 +1,153 @@
+{{Location_infobox|name = {{PAGENAME}}
+|image = Plantation.png
+|floor = [[Hypersiddia|F11]]
+|type = Inhabited
+|level = 110 - 200
+|theme = F11
+|inhabitants = 
+* [[Sentry]]
+* [[Elite Reaper]]
+* [[Shadow Figure]]
+* [[Meta Figure]]
+* [[Soul Eater]]
+* [[Command Falcon]]
+* [[Armageddon Eagle]]
+* [[Watcher]]
+* [[???????]]
+* [[Rogue Android]]
+* [[File:MinibossIcon.png|20px]] [[Za, the Eldest]]
+* [[File:MinibossIcon.png|20px]] [[Duality Reaper]]
+<h5>Mobs Removed</h5>
+* <s>[[Cybold]]
+* [[File:MinibossIcon.png|20px]] [[OG Za, the Eldest]]
+* [[File:MinibossIcon.png|20px]] [[OG Duality Reaper]]</s>
+}}
+== Overview ==
+The '''{{PAGENAME}}''' is an area in [[Hypersiddia]].
+
+==Trivia==
+*Initially, this area was called the 'Plantation'. After about a month it was renamed to the '''Cybernetic Citadel''', likely because there was little implication that anything was being grown or produced in this area like in an actual plantation.
+*In this area, an Imposter from the game ''Among Us'' can be found behind a fence.
+*This area is one of the many areas that has an AFK Farming Spot. One can be found near the entrance to the [[Malware Gateway]]. The other being close to the First AFK Spot mentioned.
+<br style="clear:both;" />
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #0482a9" | Enemy
+! style="text-align:center; background-color: #0482a9" | Respawn Time
+! style="text-align:center; background-color: #0482a9" | Health
+! style="text-align:center; background-color: #0482a9" | Exp
+! style="text-align:center; background-color: #0482a9" | Damage
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Vel
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Drops
+|-
+|[[Sentry]]
+|30s
+|25,000
+|300
+|600
+|25 - 100
+| {{ItemIcon|Accel Alpha}} {{ItemIcon|Accel Zulu}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Elite Reaper]]
+|30s
+|140,000
+|575
+|2,250
+|100 - 475
+| {{ItemIcon|Zaber Blade}} {{ItemIcon|Hyperslicer}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Soul Eater]]
+|30s
+|90,500
+|475
+|1,375
+|75 - 255
+| {{ItemIcon|Cybertana}} {{ItemIcon|Energy Blade (Blue)}} {{ItemIcon|Cybermilitary}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Command Falcon]]
+|30s
+|101,250
+|500
+|1,500
+|75 - 250
+| {{ItemIcon|God Module}} {{ItemIcon|Portalripper}} {{ItemIcon|Y Striker}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Armageddon Eagle]]
+|30s
+|168,750
+|600
+|2,450
+|100 - 500
+| {{ItemIcon|Energy Blade (Purple)}} {{ItemIcon|Violet Shadowreap}} {{ItemIcon|Lich Blade}}  {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Shadow Figure]]
+|30s
+|235,750
+|850
+|1,875
+|100 - 600
+| {{ItemIcon|Achromatic Soul}} {{ItemIcon|Shadow Cleaver}}  {{ItemIcon|Scarlet Lance}}  {{ItemIcon|ShadowNinja Robe}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Meta Figure]]
+|30s
+|375,000
+|1,250
+|3,000
+|101 - 1,001
+| {{ItemIcon|Iridescence}} {{ItemIcon|Contrivance}} {{ItemIcon|Software Defender}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Watcher]]
+|30s
+|125,000
+|550
+|1,800
+|75 - 300
+| {{ItemIcon|X Striker}} {{ItemIcon|Guardian's Guard}} {{ItemIcon|Blade of Glass}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[???????]]
+|30s
+|297,500
+|1,100
+|5,250
+|150 - 750
+| {{ItemIcon|Blackout}} {{ItemIcon|Voidripper}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Rogue Android]]
+|30s
+|329,500
+|1,125
+|2,625
+|150 - 750
+| {{ItemIcon|King's Legacy}} {{ItemIcon|Ionized Phaser}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Duality Reaper]]'''
+|45s
+|2,000,000
+|5,500
+|3,000
+|375 - 1,875
+|{{ItemIcon|Ragnarok}}{{ItemIcon|Nyarus Pendelum}}{{ItemIcon|Digitalizer}}{{ItemIcon|Photon Scythe}}{{ItemIcon|Rosepoint}}{{ItemIcon|Azured Bastion Shield}} {{ItemIcon|Uncommon Upgrade Crystal}}{{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Za, the Eldest]]'''
+|45s
+|2,500,000
+|6,000
+|3,500
+|375 - 1,875
+|{{ItemIcon|Azureveil Strikeblade}}{{ItemIcon|Virulence}}{{ItemIcon|Toxicity}}{{ItemIcon|Terminus}}{{ItemIcon|Binary Encoder}} {{ItemIcon|Legendary Upgrade Crystal}}
+|}
+
+
+[[Category:Locations]]
+[[Category:Hypersiddia]]
+[[Category:F11]]
+[[Category:Level 110]]
+[[Category:Level120]]
+[[Category:Level135]]
+[[Category:Level145]]
+[[Category:Level155]]
+[[Category:Level170]]
+[[Category:Level175]]
+[[Category:Level185]]
+[[Category:Level200]]

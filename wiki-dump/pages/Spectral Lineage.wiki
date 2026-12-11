@@ -1,0 +1,55 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Spectral Lineage.png | Icon
+SpecLineageInGame.PNG | In-game
+Spectral Lineage Old In-game.png | In-game (Old)
+OGspectral.png | In-game (Original Pre-Release Model)
+</gallery>
+| type = Greatsword
+| level = 200
+| rarity = Legendary
+| crit = 18%
+| dmg = Clean: 3,662
+Max: 7,324
+| obtain = [[Saurus, the All-Seeing]]
+| abilities = +9% Health Regeneration
+| cost = None
+| description = }}
+
+== Overview ==
+
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 200 greatsword, dropped by [[Saurus, the All-Seeing]] in [[Hypersiddia]]. It has an 18% critical chance and does 3,662 damage. When [[Upgrading|upgraded]] to +20, it does 7,324 damage. In addition, it grants the user a +9% health regeneration buff.
+
+This is used in crafting [[Dark Null]]. [[File:Dark Null.png|25x25px]]
+
+The drop rate for this item is 0.25%.
+
+== Trivia ==
+* Similarly to [[Oathkeeper]] and [[Soulrender]], '''Spectral Lineage'''<nowiki/>'s inventory icon was inaccurate and instead depicted an older model of itself. These icons were fixed in '''v170'''.
+* Unlike [[Digitalizer]] and [[Toxicity]], '''Spectral Lineage''' is a c<nowiki/>ompetent all-rounder, being decent - though not excelling - in both regenerative boosts and size.
+** Because of this, however, it can often be overlooked in favour of '''Digitalizer'''<nowiki/>'s excellent regenerative boosts or '''Toxicity''''<nowiki/>s extremely large size.
+* While in development, this sword was called 'Hellfire'.
+**This was likely changed to avoid confusion with [[Hellreaver]].
+**This is quite similar to [[Solstice]] and [[Boomshock Shield]], two other items that also had their names changed prior to release.
+**'Hellfire' was also intended to have colour-changing RGB portions, however, this was removed.
+**Prior to its release, '''Spectral Lineage''' also had several different models - five in total, including the current one. The first three had a very large gap in the middle of the blade, much like [[Retribution]] and '''Toxicity'''. The fourth was identical to the current model, just with different colouration.
+***The first version of '''Spectral Lineage'''<nowiki/>'s model was re-used, albeit edited, for [[Enchanted Whisp]].
+* '''Spectral Lineage''' is in one of the game's thumbnails, wielded by a character wearing [[Retrograde Platemail]] in the [[Lair of Deceit]].
+**Oddly, in the thumbnail, the white lines in '''Spectral Lineage'''<nowiki/>'s blade appear green.
+
+
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:Greatsword]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Regeneration]]
+[[Category:Weapons]]
+[[Category:2HSword]]
+[[Category:Health]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Level 200]]

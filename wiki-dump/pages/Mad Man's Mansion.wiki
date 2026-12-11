@@ -1,0 +1,44 @@
+''Not to be confused with [[Mad Man's Manor]].''{{Location_infobox|theme = F10|name = Mad Man's Mansion|image = Mad Man's Mansion-0.png|floor = [[Transylvania|F10]]|type = Inhabited|inhabitants = *[[Undead Servant]] 
+*[[Wendigo]]|level=96 - 100}}
+== Overview ==
+'''Mad Man's Mansion''' is an area in [[Transylvania]]. It can be found by going across the huge bridge in [[Old Transylvania]] and then turning right, going through the gates and up the slope.<br>
+Mad Man's Mansion consists of four corridors that interconnect in a + shape.<br>
+It is only populated by one [[Undead Servant]] and four [[Wendigo]]s.
+
+==Trivia==
+*In this area, an occasional [[Chests|gold chest]] can spawn.
+*This area is very rarely visited as it is tucked away from the main route and its mobs can also be found in the [[Eve Citadel]], meaning it has little purpose other than exploration.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #868f9c" | Enemy
+! style="text-align:center; background-color: #868f9c" | Respawn Time
+! style="text-align:center; background-color: #868f9c" | Health
+! style="text-align:center; background-color: #868f9c" | Exp
+! style="text-align:center; background-color: #868f9c" | Damage
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Vel
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Drops
+|-
+|[[Wendigo]] 
+|30s
+|107,500
+|263
+|1,000
+|10 - 35
+|{{ItemIcon|Mystic Gemblade}} {{ItemIcon|Deity's Might}} {{ItemIcon|Deathplate Armor}}
+|-
+|[[Undead Servant]]
+|30s
+|175,000
+|507
+|1,250
+|10 - 90
+|{{ItemIcon|Rupture}}{{ItemIcon|Nightplate Shield}} 
+|}
+
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Locations]]
+[[Category:Level 96]]
+[[Category:Level 98]]
+[[Category:Level 100]]

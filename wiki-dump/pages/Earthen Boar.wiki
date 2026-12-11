@@ -1,0 +1,11 @@
+{{Mob infobox|name=Earthen Boar|image=EarthenBoar.png|type=Mob|found=[[Virhst Woodlands]]|respawn time=30s|hp=130|exp=14|dmg=22
+|drops=[[Ruined Longsword]] [[File:Ruined Longsword.png|20x20px]]
+|description=A medium-sized boar with green skin and yellow eyes|vel=5-7}}
+==Overview==
+The '''Earthen Boar''' is a mob found in the [[Virhst Woodlands]]. When defeated, it grants the player with 14 [[experience]] and 5-7 vel. It has 4% chance to drop [[Ruined Longsword]].
+==Trivia==
+*This mob was added separately in September 2022 alongside several new drops for both '''Floor 1''' and [[Avalanche Expanse|Floor 3]].
+*Referred to as the Angry Booger.
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Mobs]]

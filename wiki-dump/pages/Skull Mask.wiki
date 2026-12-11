@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Skull Mask.png | Icon
+Skull Mask Ingame.png | Ingame
+</gallery>
+|abilities =
+*+21% Stamina Regeneration 
+*-3% Health Regeneration
+|rarity = Rare
+|level = 72
+|obtain = [[Forest Wanderer]]
+|type = Accessory (Mask)
+|description = A light grey mask designed to look like a skull without a jaw. It has bright red glowing pupils.
+}}
+
+==Overview==
+<b>Skull Mask</b> is a <span style="color:#117CAE">Rare</span> level 72 accessory that is dropped by [[Forest Wanderer|Forest Wanderers]] in the [[Blooming Plateau]]. It provides a +21% stamina regeneration buff but inflicts a -3% health regeneration penalty.
+
+The drop rate for this item is 1%.
+
+==Trivia==
+* When released, the stats of this accessory were bugged, raising its Stamina Regeneration to 22,000%.
+** This was fixed in a previous update and additionally nerfed to 20%, alongside a debuff of -10% health regeneration prior to Christmas 2021.
+*** This was later buffed to a 21% stamina regeneration buff and only a -6% health regeneration debuff in '''Version 158'''. Then, later on, its health regeneration debuff was lowered to -3% in '''Version 170'''.
+* The design of this mask resembles the mask worn by ''Death Gun'' in the anime series ''Sword Art Online''.
+* This accessory was once a polar opposite of [[Coffin]]; having the same buffs and debuffs, just swapped between hp and stamina.
+* Because of its high regenerative bonus and very small debuff, it is a very good option for those who do not have [[Festive Cape]] or just generally need large amounts of stamina.
+*[[Formaug's Necklace]] provides the same stamina buff without the health debuf.
+[[Category:Accessory]]
+[[Category:Drop Item]]
+[[Category:Rare]]
+[[Category:F8]]
+[[Category:Blooming Plateau]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Debuff]]

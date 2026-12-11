@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox
+|name=Cinder Fang
+|image=<gallery>
+Cinder Fang.png | Icon
+Cinder Fang in-game.png | In-game
+Cinder Fang Effect.gif | Effect
+</gallery>
+|type=Longsword
+|rarity=Legendary
+|level=400
+|dmg=Clean: 25,000
+Max: 50,000
+|crit=20%
+|obtain=[[The Between#Reward Chest|Reward Chest]]
+|abilities=+26% Health Regeneration
++18% Stamina Regeneration
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Legendary}} level 400 Longsword, dropped by [[The Between#Reward Chest|Reward Chest]] in [[The Between]]. It has a 20% critical chance and does 25,000 damage. When [[Upgrading|upgraded]] to +20, it does 50,000 damage. In addition, it grants the user a +26% health regeneration buff and +18% stamina regeneration buff.
+
+The drop rate for this item is '''0.4%''' on Normal, '''0.48%''' on Hard, and '''0.6%''' on Elite.
+
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:Level 400]]
+[[Category:Drop Item]]
+[[Category:Drop]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Items]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

@@ -1,0 +1,38 @@
+{{ItemID}}
+''"Not to be confused with the Level 24 Longsword from Arcadia Exclusive Shop, see '''[[OG Divine Inferno]]'''."''
+{{Item infobox
+|image = <gallery>
+Divine Inferno.png | Icon
+Divine InfernoIG.png | In-game
+DivineInfernoSBO.JPG | SBO
+</gallery>
+|type = Longsword
+|obtain = [[Undead Berserker]]
+|level = 82
+|rarity = Rare
+|dmg = Clean: 938
+Max: 1,598
+|crit = 12%
+|description=Somebody had the wise idea of putting flames in glass. Did it work? No, but it inspired an idea of making a sword to look like that.}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 82 longsword, dropped by [[Undead Berserker]]s in [[Va' Rok]]. It has a 12% critical chance and deals 999 damage. When [[Upgrading|upgraded]] to +15, it does 1,598 damage.
+
+The drop rate for this item is 1%.
+
+== Trivia==
+*'''Divine Inferno''' is a popular returning sword from SwordBurst Online.
+*This sword is part of the "Swordburst Online Toy Set" from ROBLOX toys.
+**It is also the sword wielded by the male character in the Swordburst 2 game icon.
+*The crossguard, pommel, and grip are very similar to those of [[Council]] and [[Ethereum]]; however, the bottom part of the guard is from the [[Scarlet Katana]] guard meshes.
+* "'''Divine Inferno'''" means Godly Fire or Godly Flame.
+*Prior to '''Version 179''', this sword was weaker than [[Chaos Blade]], something very strange as it is dropped by a stronger mob. As of this version, the two swords swapped levels and statistics.
+** '''Divine Inferno''' was, generally, more popular than '''Chaos Blade''' even before this change due to its unique, flame-like appearance.
+[[Category:Drop Item]]
+[[Category:F9]]
+[[Category:Level 82]]
+[[Category:Longsword]]
+[[Category:Rare]]
+[[Category:Weapons]]
+[[Category:Va' Rok]]
+[[Category:1HSword]]

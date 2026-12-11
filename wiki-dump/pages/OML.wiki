@@ -1,0 +1,95 @@
+== Overview ==
+
+The '''OMLs''' (Old Max Legendaries) are the unofficial currency of Swordburst 2. Used to be from [[Desolate Dunes]], [[Entoloma Gloomlands]], [[Blooming Plateau]] and [[Va' Rok]], but now are only accepted from [[Va' Rok|Floor 9]]  
+
+Disclaimer: Do not take the example literally, (EX: Trading C Xilphas for 7-10 OMLs)  
+
+This excludes:
+
+*[[Chaos Platemail]] [[File:Chaos Platemail.png|25px]]
+*[[Demon Shield]] [[File:Demon Shield.png|25px]]
+*[[Fire Seeker Shield]] [[File:Fire Seeker Shield.png|25px]]
+*[[Magma Infuser]] [[File:Magma Infuser.png|25px]]
+*[[DragonFang Scythe]] [[File:DragonFang Scythe.png|25px]]
+* [[Hellscape Twinblade]] [[File:Hellscape Twinblade.png|20x20px]]
+
+==Trivia==
+*People used to consider Armor as part of OMLs but the community decided to exclusively use Weapons.
+*[[DragonFang Scythe]] is not considered an OML because it was added on '''August 5th, 2023''' which is after the release of '''Floor 9'''.
+*[[Magma Infuser]] is not considered an OML because it was added on '''September 19th, 2023''' which is after the release of '''Floor 9'''.
+*[[Hellscape Twinblade]] is not considered an OML because it was added on '''March 26th, 2025''' which is after the release of '''Floor 9'''.
+*Depending on the relevance of the [[Helmfirth Exclusive Shop|Helmfirth Exclusive Merchant]], OMLs can cost between 5-12 million Vel.
+
+==OMLs List==
+
+<h3 style="padding:2.5px; border: 1px solid #FFC500; text-align:center; -moz-border-radius:8px; background-color: rgba(184, 11, 0, 0.25); "><center>[[Mortis the Flaming Sear|'''Mortis the Flaming Sear''']]</center></h3>
+
+<div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px;">
+<div style="border: 1px solid #FFC500; background-color: rgba(174, 20, 219, 0.32); text-align: center; padding: 10px;">
+<gallery widths="100" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" bordercolor="#FFC500" bordersize="1">File:Life's Limit.png</gallery>
+<big>[[Life's Limit]]</big>
+</div>
+<div style="border: 1px solid #FFC500; background-color: rgba(174, 20, 219, 0.32); text-align: center; padding: 10px;">
+<gallery widths="100" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" bordercolor="#FFC500" bordersize="1">File:Hellreaver.png</gallery>
+<big>[[Hellreaver]]</big>
+</div>
+<div style="border: 1px solid #FFC500; background-color: rgba(174, 20, 219, 0.32); text-align: center; padding: 10px;">
+<gallery widths="100" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" bordercolor="#FFC500" bordersize="1">File:Orenmir.png</gallery>
+<big>[[Orenmir]]</big>
+</div>
+<div style="border: 1px solid #FFC500; background-color: rgba(174, 20, 219, 0.32); text-align: center; padding: 10px;">
+<gallery widths="100" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" bordercolor="#FFC500" bordersize="1">File:Requiem.png</gallery>
+<big>[[Requiem]]</big>
+</div>
+</div>
+<br>
+<h3 style="padding:2.5px; border: 1px solid #FFC500; text-align:center; -moz-border-radius:8px; background-color: rgba(184, 11, 0, 0.25); "><center>[[Gargoyle Reaper|'''Gargoyle Reaper''']]</center></h3>
+
+<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;">
+<div style="border: 1px solid #FFC500; background-color: rgba(174, 20, 219, 0.32); text-align: center; padding: 10px;">
+<gallery widths="100" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" bordercolor="#FFC500" bordersize="1">File:Suspension.png</gallery>
+<big>[[Suspension]]</big>
+</div>
+<div style="border: 1px solid #FFC500; background-color: rgba(174, 20, 219, 0.32); text-align: center; padding: 10px;">
+<gallery widths="100" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" bordercolor="#FFC500" bordersize="1">File:Cataclysm.png</gallery>
+<big>[[Cataclysm]]</big>
+</div>
+<div style="border: 1px solid #FFC500; background-color: rgba(174, 20, 219, 0.32); text-align: center; padding: 10px;">
+<gallery widths="100" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" bordercolor="#FFC500" bordersize="1">File:Oblivion.png</gallery>
+<big>[[Oblivion]]</big>
+</div>
+</div>
+
+==Brief History==
+
+In the past, the [[Vel]] (official currency) was limited to '''10M''', which forced players to seek a new method of exchange since the currency became virtually worthless. During that time, players found the <span style="color:#970DAA">legendary</span> weapons from floors [[Desolate Dunes|5]], [[Entoloma Gloomlands|7]], [[Blooming Plateau|8]] and [[Va' Rok|9]] to be very convenient, making them the standard. However, for some reason, players lost interest in the <span style="color:#970DAA">legendary</span> weapons from the previous floors.This led to the term '''OML''' being standardized to refer solely to the <span style="color:#970DAA">legendary</span> weapons from floor [[Va' Rok|9]] (specifically those released with the launch of floor [[Va' Rok|9]]).
+
+Note: At that time, the <span style="color:#970DAA">legendaries</span> from [[Transylvania|Floor 10]] and later [[Hypersiddia|Floor 11]] before the dungeon update were called NMLs (New Max Legendaries), which became the term used for all <span style="color:#970DAA">legendaries</span> from subsequent floors. Their value was half that of an OML (0.5), meaning that two NMLs equaled one OML. However, as more floors were introduced, the value became distorted since some weapons could be worth the same as or even more than an OML.
+
+==Definitions==
+The value of '''NML''' or '''NCL''' has fallen out of use and, as a result, there is no exchange rate that represents half of 1 OML. Previously, [[Vel]] often represented half of an '''OML''' (although the drawback is that Vel tends to fluctuate).
+
+Just to clarify: '''NML''' and '''NCL''' still refer to New Legendaries. However, the notion of their value is no longer relevant, as the '''OML''' range is no longer limited to '''0.5''', due to the wide range of weapons available today.
+
+{| class="article-table" border="1" style="background-color:#408CDC; color:black"
+|-
+|'''OML'''
+|Old Max Legendary (+20)
+|-
+|'''OCL'''
+|Old Clean Legendary (No upgrades)
+|-
+|'''NML'''
+|New Max Legendary (+20)
+|-
+|'''NCL'''
+|New Clean Legendary (No upgrades)
+|}
+Due to the topic of this page, the other terms and their relevance will not be addressed.
+
+[[Category:Va' Rok]]
+[[Category:Floor 9]]
+[[Category:Information]]
+[[Category:Level 85]]
+[[Category:Legendary]]
+[[Category:Items]]

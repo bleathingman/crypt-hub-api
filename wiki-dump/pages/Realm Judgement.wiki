@@ -1,0 +1,39 @@
+{{Unavailable|type=Ability|desc=This Skill is currently <b>not obtainable</b> in game via normal means of farming.}}
+{{Ability_infobox
+|image=<gallery>
+Realm Judgement.png | Icon
+Realm JudgementInUse.gif | In-use
+</gallery>
+|type=Offensive
+|obtain= [[Guardian's Vessel]]
+[[Eternal Domain Dungeon]]
+|cooldown=30s
+|damage=
+3,000%
+*100% x 30 <small>(every 0.5 second)</small>
+|cost=45%
+|effect=|description=Unleash a chain on top nearby targets. If a entity dies, the chain will break to nearby connected targets.
+
+Every 0.5 seconds, you'll do 1.25x damage of your current weapon equipped or (10000) if none are equipped.}}
+
+==Overview==
+'''{{PAGENAME}}''' is a universal [[Skills|skill]] dropped by [[Guardian's Vessel]] (only in Part 1 Dungeon). 
+
+Later in Part 2, you can drop [https://swordburst2.fandom.com/wiki/Shard_of_Judgement Shard Of Judgement] (from beating the [https://swordburst2.fandom.com/wiki/Eternal_Domain_Dungeon Eternal Domain Dungeon], upon use will grant you this skill)
+
+The drop rate for this item is '''0.4% (1/250)''', however, it is guaranteed to drop after '''400''' kills due to a unique pity system.
+
+'''As it is a skill, this cannot be traded.'''
+
+==Trivia==
+*{{PAGENAME}} was released on '''August 17th, 2025'''.
+*<s>This skill is essentially a weaker version of [[Everfrost Strike]] and [[Meteor Shot]] combined.</s> 
+*This skill was later reworked on '''September 5th, 2025''', Due to complains of how weak the skill was.
+*This skill is the most powerful in terms of damage in the game by far. It beats [[Meteor Shot]] by 2,065%, which was the previous strongest skill in the game (at 935% damage).
+**This skill can further be improved to deal 6,450% damage when combined with [[Cursed Enhancement]]. <small>(It's not a perfect 3,000 x 2.5 since CE only lasts for 23 hits before it expires).</small>
+
+[[Category:Drop Item]]
+[[Category:Skills]]
+[[Category:Mini-Boss Drop]]
+[[Category:Eternal Domain]]
+[[Category:Pity]]

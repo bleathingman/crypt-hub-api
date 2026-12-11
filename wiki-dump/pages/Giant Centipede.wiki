@@ -1,0 +1,24 @@
+{{Mob infobox
+|found = *[[Desolate Dunes]]
+*[[Scorpion's Dwelling]]
+*[[Oasis Valley]]
+|respawn time = 30s
+|hp = 10,000
+|dmg = 440
+|exp = 195
+|drops = [[Rock Claymore]] [[File:Rock Claymore.png|20x20px]]
+|vel = 150 - 175
+|image = Centipede.png
+|description = A deformed centipede, corrupted by the harsh climate of the desert.|type=Mob}}
+
+== Overview ==
+The '''Giant Centipede''' is found in the [[Desolate Dunes]]. It resides in the miniboss arena of the floor.
+
+When defeated, the '''Giant Centipede''' has a 2% chance at dropping [[Rock Claymore]]. 
+== Trivia ==
+*There was once a glitch that caused the <b>Giant Centipedes</b> head to spawn on its back.
+**This was extremely similar to glitches affecting [[Patrolman Elite|Patrolman Elites]] and [[Lion Protector|Lion Protectors]].
+[[Category:Mobs]]
+[[Category:F5]]
+[[Category:Desolate Dunes]]
+[[Category:Insect]]

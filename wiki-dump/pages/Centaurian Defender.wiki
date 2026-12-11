@@ -1,0 +1,45 @@
+{{Mob infobox
+|image = <gallery>
+defender.png | Original
+Centaurianv2.png | Catacombs
+Centaurion.png | SBO
+</gallery>
+|found = *[[Desolate Dunes]]
+*[[Centaurian Province]]
+*[[Sajun's Palace]]
+*<s>[[Catacombs (Powers Event)]]</s>
+|respawn time = 30s
+|hp = 20,000
+|dmg = 400
+|exp = 300
+|drops =
+*[[Sunray Buster]] [[File:Sunray_Buster.png|20x20px]]
+*[[Fiery Sabre]] [[File:Fiery Sabre.png|20x20px]]
+*[[Sandstone Spear]] [[File:Sandstone Spear.png|20x20px]]
+*[[Stamina Regen Necklace]] [[File:Stamina Regen Necklace.png|20x20px]]
+|vel = 150 - 200
+|description = A centaur guard wielding a naginata. It has a metal helmet, brown beard and tail, blue eyes, two blue pauldrons with straps and a blue rug. Its skin and body hair are an orange-yellow color.
+|type=Mob}}
+
+== Overview ==
+The <b>{{PAGENAME}}</b> is a mob found in the [[Desolate Dunes]].
+
+It has a 1% chance of dropping [[Sunray Buster]], [[Fiery Sabre]] or 2% chance of dropping [[Sandstone Spear]] or [[Stamina Regen Necklace]].
+<br style="clear:both;" />
+
+== Trivia ==
+* This mob can outrun a walking player, making it difficult to avoid without sprinting.
+*'''Centaurian Defenders''' often move away from their target and then regenerate HP.
+*'''Centaurian Defenders''' previously had a glitch that caused their arms to appear very far down or to be absent altogether, as shown in the 'Catacombs' screenshot. This has been fixed.
+**This bug was very similar to the one once experienced by [[Lion Protector|Lion Protectors]].
+* The '''Centaurian Defender''' is a returning mob from ''Swordburst Online.''
+**'''Centaurian Defenders''' in SBO wielded a spear, and were notoriously difficult to defeat, swarming players upon entering the boss room.
+*One of this mob's drops: [[Sandstone Spear]], is the same as the weapon it wields. 
+
+[[Category:Mobs]]
+[[Category:F5]]
+[[Category:Desolate Dunes]]
+[[Category:Event Catacombs]]
+[[Category:Dungeon]]
+[[Category:Event Mob]]
+[[Category:Mob]]

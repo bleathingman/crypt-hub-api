@@ -1,0 +1,49 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+PinkSacredPiercer.png | Icon
+PinkSacred.png| In-game
+</gallery>
+| type = Century's [[Tributes|Tribute]] <small>(Rapier)</small>
+| level = 250
+| rarity = Tribute
+| crit = 33%
+| dmg = Clean: 6,125
+Max: 12,250
+| obtain = [[Hypersiddia]]
+| abilities =
+*  +3% Health Regeneration
+*  +3% Stamina Regeneration
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a level 250 rapier [[Tributes|<span style="color:#AB8C42">Tribute</span>]], dropped by all mobs/chests in [[Hypersiddia]]. It has an 33% critical chance and does 6,125 damage. When [[Upgrading|upgraded]] to +20, it does 12,250 damage. In addition, it grants the user a +3% health regeneration and stamina regeneration buffs.
+
+The drop rate for this item is:
+*0.0025% (1/40,000) from [[Hypersiddia|normal mobs]]. [[File:Sentry.png|20x20px]]
+*0.003% (1/33,333) from [[Chests|Wa, the Curious]]. [[File:Wawa.png|20x20px]]
+*0.006% (1/16,666) from [[Chests|Diamond Chests]]. [[File:Diamondchest.png|20x20px]]
+*0.008% (1/12,500) from [[Chests|Neon Chest]]. [[File:Neon Chest.png|20x20px]]
+*0.004% (1/25,000) from [[Hypersiddia|5 mini-bosses]]. [[File:MinibossIcon.png|20x20px]][[File:MinibossIcon.png|20x20px]][[File:MinibossIcon.png|20x20px]][[File:MinibossIcon.png|20x20px]][[File:MinibossIcon.png|20x20px]]
+==Trivia==
+
+*This is one of three "Sacred Piercers," the other two being the [[Golden Sacred Piercer|Golden]] and [[Purple Sacred Piercer|Purple Sacred Piercers]].
+**They likely resemble the [https://en.wikipedia.org/wiki/Haladie Haladie] from ancient Syria and India, but with significantly longer blade.
+*Like most other <span style="color:#AB8C42">Tributes</span>, this weapon has 3x the normal critical hit chance for its weapon type.
+*This was the first <span style="color:#AB8C42">Tribute</span> to be added to the game, along with the other '''Sacred Piercers''' and [[Galaxia]].
+*Prior to '''June 18th''', the '''Sacred Piercers''' had the same base damage as the Tier 1 <span style="color:#340001">Bursts</span> despite only being Level 200.
+
+[[Category:Rapier]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:Health]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Mini-Boss Drop]]
+[[Category:Tributes]]
+[[Category:Level 250]]
+[[Category:Tribute]]
+[[Category:Stamina]]

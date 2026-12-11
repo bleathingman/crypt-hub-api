@@ -1,0 +1,36 @@
+{{Mob_infobox
+|name = {{PAGENAME}}
+|image = Limor.png
+|type = Mini-boss
+|found = 
+* [[Sector-235]]
+* [[Domain of the Undoer]]
+|respawn time = 45s
+|hp = 8,750,000
+|dmg = 40,000
+|exp = 20,000
+|vel = 7,500 - 9,000
+|drops = 
+*[[Witherer]] [[File:Witherer.png|20x20px]]
+*[[Ravoris]] [[File:Ravoris.png|20x20px]]
+*[[Igalima]] [[File:Igalima.png|20x20px]]
+*[[Crownsguard Fatigues]] [[File:Crownsguard Fatigues.png|20x20px]]
+*[[Cypher Mage]] [[File:Cypher Mage.png|20x20px]]
+*[[Radioactive Sovereign]] [[File:Radioactive Sovereign.png|20x20px]]
+*[[Radiated Ore]] [[File:Radiated Ore.png|20x20px]]
+*[[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is an mini-boss found in [[Sector-235]]. When defeated, it grants the player with 20,000 [[Experience]] and can drop [[Witherer]], [[Ravoris]], [[Igalima]], [[Crownsguard Fatigues]], [[Cypher Mage]], [[Radiated Ore]] or [[Legendary Upgrade Crystal]].
+
+==Trivia== 
+*When this Mini-boss was first dropped it's animations were so broken that it would stretch across the entire boss room, although the hitbox was still normal.
+*It is possible to afk farm this boss, as long as there is someone luring it to the left wall.
+*During '''November 25th, 2023''', '''Limor the Devourer's''' damage was buffed from 23,681 to 40,000.
+**It's health was lowered from 14,750,000 to 8,750,000 and has a slight delay with attacking.
+
+[[Category:Mini-Boss]]
+[[Category:F12]]
+[[Category:Sector-235]]
+[[Category:Mobs]]

@@ -1,0 +1,30 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Cerussite Greatsword.png | Icon
+Ceruingame.jpg | In-game
+</gallery>
+|type = Greatsword
+|obtain = [[Helmfirth Weapon Shop]]
+|level = 55
+|rarity = Common
+|crit = 18%
+|dmg = Clean: 524
+Max: 733
+|cost=[[File:ShopVelIcon.png|20px]] 30,000
+|description = A weapon crafted with carbon material, topped with a pure opal.
+}}
+==Overview ==
+
+'''Cerussite Greatsword '''is a <span style="color:#AEAEAE">Common</span> level 55 greatsword, purchasable for 30,000 [[Vel]] from the [[Helmfirth Weapon Shop]] in [[Helmfirth]]. It has an 18% critical chance and does 524 damage. When [[Upgrading|upgraded]] to +10, it does 733 damage.
+==Trivia==
+*This strongly resembles [[Slate]], a returning sword from Swordburst Online.
+*The blade is similar to [https://swordburst2.fandom.com/wiki/Sunray_Buster Sunray Buster] and [https://swordburst2.fandom.com/wiki/Rock_Claymore Rock Claymore].
+[[Category:Common]]
+[[Category:F6]]
+[[Category:Greatsword]]
+[[Category:Helmfirth]]
+[[Category:Level 55]]
+[[Category:Shop Item]]
+[[Category:Weapons]]
+[[Category:2HSword]]

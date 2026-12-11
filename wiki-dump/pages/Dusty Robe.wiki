@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Dusty Robe.png | Icon
+Dusty Robe in-game.png | In-game (Front)
+Dusty Robe in-game Back.png | In-game (Back)
+</gallery>
+|type = Armor
+|obtain =
+[[Wasp]]
+|level = 15
+|rarity = Common
+|def = Clean: 233
+Max: 326
+|description=An elegant, orange robe with yellow and white details. It is worn with a brown leather belt and white gloves. Its chest seems to have two holes cut into it.}}
+
+== Overview ==
+'''Dusty Robe''' is a <span style="color:#AEAEAE">Common</span> level 15 armor, dropped by [[Wasp|Wasps]] in [[Redveil Grove]]. At base, it has 233 defense. When [[Upgrading|upgraded]] to +10, it provides the player 326 defense.
+
+The drop rate for this item is 4%.
+
+== Trivia ==
+* This armor's texture was originally created by [https://www.roblox.com/users/266280/profile Blotnik].
+* [[White Priest Robe]] has the same design as Dusty Robe except the primary color is white.
+* '''Dusty Robe''' uses the same texture as Tropical Plate and Desert Shroud from '''''Sword Burst Online.'''''
+* As of an unknown update prior to '''October 21st, 2017''', '''Dusty Robe''' has been removed from the [[Intermediate Shop]], along with [[Obsidian]]. Both were made available as drops from [[Wasp|Wasps]] in [[Redveil Grove]].
+[[Category:Armor]]
+[[Category:Common]]
+[[Category:Level 16]]
+[[Category:Drop Item]]
+[[Category:F2]]
+[[Category:Redveil Grove]]

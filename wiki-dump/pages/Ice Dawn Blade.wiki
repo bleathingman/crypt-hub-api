@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Ice Dawn Blade New.png | Icon
+Ice Dawn Blade in-game.png |In-game
+</gallery>
+|type = Limited Katana
+|obtain = [[Rat]]
+|level = 85
+|rarity = Legendary
+|crit = 15%
+|dmg = 2,172
+|description =
+|cost=None
+|abilities=+30% Stamina Regeneration
+}}
+
+== Overview ==
+'''Ice Dawn Blade''' is a <span style="color:#970DAA">Legendary</span> level 85 Katana dropped by [[Rat]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has a 15% critical chance and deals 2,172 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +30% stamina regeneration buff.
+
+The drop rate for this item was 0.4%.
+
+== Trivia ==
+
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Katana]]
+[[Category:Level 85]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Boss Drop]]
+[[Category:Mini-Boss Drop]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Frosty Fields]]

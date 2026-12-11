@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Aoi-tachi.png | Icon
+Image-34-2.png | In-game
+</gallery>
+|type = Katana
+|rarity = Legendary
+|level = 285
+|def = 
+|obtain = [[Warlord]]
+|abilities=
+* +11% Health Regeneration
+* +11% Stamina Regeneration
+|dmg=Clean: 9,763
+Max: 19,526|crit=15%}}
+==Overview==
+'''{{PAGENAME}}''' is legendary level 285 katana, dropped by [[Warlord]] in [[Sector-235]].  It has an 15% critical chance and does 9,763 damage. When [[Upgrading|upgraded]] to +20, it does 19,526 damage. In addition, it grants the user a +11% health regeneration and stamina buffs.
+
+The drop rate for this item is 0.1% (1/1,000).
+==Trivia==
+
+* The Aoi-tachi is designed by Endless_Eternal (Kakurikun), modelled by Yamikoza.
+* Aoi (青い, aoi) simply means "blue" in Japanese.
+** A tachi is a type of saber-like traditionally made Japanese sword worn by the samurai class of feudal Japan.
+[[Category:Legendary]]
+[[Category:Katana]]
+[[Category:Level 285]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Weapons]]

@@ -1,0 +1,37 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.5|type=item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Butcher's Bane.png | Icon
+Butcher's Bane ingame.png | In-game
+</gallery>
+| type = Greatsword
+| level = 325
+| rarity = Uncommon
+| crit = 18%
+| dmg = Clean: 10,640
+Max: 14,896
+| obtain = [[Rapapouillie]]
+| description =
+|cost=None|abilities=*+12% Health Regeneration
+*+12% Stamina Regeneration}}
+==Overview==
+'''{{PAGENAME}}''' was a <span style="color:#2BAA44">Uncommon</span> level 325 Greatsword, dropped by [[Rapapouillie]] in [[Glutton's Lair]]. It has an 18% critical chance and does 7,212 damage. When [[Upgrading|upgraded]] to +10, it does 14,896 damage. In addition, it grants the user +12% health regeneration and +12% stamina regeneration buffs.
+
+The drop rate for this item is 2%.
+==Trivia==
+
+[[Category:Uncommon]]
+[[Category:Greatsword]]
+[[Category:Level 325]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:F12.5]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:Glutton's Lair]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]

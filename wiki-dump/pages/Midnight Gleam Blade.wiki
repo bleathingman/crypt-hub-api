@@ -1,0 +1,30 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Midnight Gleam Blade.png | Icon
+In-gameMidnightGleamBlade.png | In-game
+</gallery>
+|type = Katana
+|obtain = [[Helmfirth Weapon Shop]]
+|level = 52
+|rarity = Common
+|crit = 15%
+|dmg = Clean: 445
+Max: 623
+|cost=[[File:ShopVelIcon.png|20px]] 23,750
+|description=A monchrome katana with a fairly basic design, though a reflective grey inside part of the blade.}}
+
+== Overview ==
+'''Midnight Gleam Blade''' is a <span style="color:#AEAEAE">Common</span> level 52 katana, purchasable for 23,750 [[Vel]] from the [[Helmfirth Weapon Shop]] in [[Helmfirth]]. It has a 15% critical chance and deals 445 damage. When [[Upgrading|upgraded]] to +10, it does 623 damage.
+<br style="clear:both;" />
+
+== Trivia ==
+*The guard is similar to [[Fiery Sabre]] and [[Ashrune Blade]], being black in contrast.
+[[Category:Common]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Katana]]
+[[Category:Level 52]]
+[[Category:Shop Item]]
+[[Category:Weapons]]
+[[Category:Items]]

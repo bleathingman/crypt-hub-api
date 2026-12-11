@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Frostbite Reaver.png | Icon
+reaverfrostbitescythe.png | In-game (Current Animation)
+Frostbite Reaver in game.png| In-game (Old)
+</gallery>
+|type = Limited Scythe
+|obtain = [[Ghost of the Future]]
+|level = 200
+|rarity = Legendary
+|crit = 18%
+|dmg = 7,850
+|description =
+|cost=None
+|abilities=*+8% Health Regeneration
+*+8% Stamina Regeneration
+}}
+==Overview==
+'''Frostbite Reaver''' is a <span style="color:#970DAA">Legendary</span> level 200 Scythe, dropped by [[Ghost of the Future]] in [[Frosty Fields]] during the 2024 Winter Event. It has an 18% critical chance and deals 7,850 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +8% stamina and health regeneration buff.
+
+The drop rate for this item was 0.25%.
+==Trivia==
+
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 200]]
+[[Category:Scythe]]
+[[Category:2HSword]]
+[[Category:Mini-Boss Drop]]
+[[Category:Event Mini-Boss Drop]]

@@ -1,0 +1,40 @@
+{{Mob infobox
+| image = Undeadser.png
+| found = * [[Transylvania]]
+* [[Mad Man's Mansion]]
+* [[Eve Citadel]] 
+* [[Left Wing]]
+* [[Chamber 001]]
+* [[Library]]
+* [[Lair of Torment]]
+|respawn time = 30s|hp = 175,000|exp = 507|vel = 10 - 90
+|drops = 
+* [[Nightplate Shield]] [[File:Nightplate Shield.png|20x20px]]
+* [[Rupture]] [[File:Rupture.png|20x20px]]
+|dmg=1,250
+|type=Mob
+|description=Even in death, this armored, withered, skeletal, axe-wielding menance serves its master, Grim the Overseer.}}
+
+==Overview==
+The <b>{{PAGENAME}}</b> is a mob in [[Transylvania]]. It has 175,000 health, and gives 507 exp and 10-90 vel once killed. It has a 1% chance to drop the [[Nightplate Shield]], and a 0.067% chance to drop [[Rupture]].
+
+==Trivia==
+*In updated '''v170''' servers, this mob drops both '''Nightplate Shield''' and '''Rupture.''' Prior to this, it had no drops whatsoever, making it little more than a nuisance for players in the [[Lair of Torment]].
+*This mob is a reskin of the [[Undead Berserker]], a mob found in [[Va' Rok|Va’ Rok]], and was also used later with [[Egnor, the Undead King]].
+**These two mobs are both the only regular enemies to drop shields.
+** This version of the mob has a black skull.
+*This mob appears as the minion of the floor boss in its boss room, [[Grim the Overseer]].
+*As of '''v170''',  the '''Undead Servant''' is the first  mob to drop a legendary weapon.
+**While, technically, [[Crystalite|Crystalites]] and [[Gemulite|Gemulites]] were regular enemies and dropped legendary items, they only dropped crystals, not weapons or armor.
+
+[[Category:Mobs]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Dungeon]]
+[[Category:Eve Citadel]]
+[[Category:Lair of Torment]]
+[[Category:Library]]
+[[Category:Chamber 001]]
+[[Category:Left Wing]]
+[[Category:Mad Man's Mansion]]
+[[Category:Skeleton]]

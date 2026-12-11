@@ -1,0 +1,24 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name=Needolin|image=<gallery>
+Needolin.png | Icon
+needolin in game.png | In-game
+</gallery>|type=Limited Light (Rapier)|rarity=Legendary|level=300|dmg=Clean: 11,490
+Max: 22,980|crit=20%|cost=[[File:ShopVelIcon.png|20px]] 50,000,000|obtain=[[Helmfirth Exclusive Shop]]}}
+
+== Overview ==
+'''Needolin''' is a {{Legendary}} level 300 Rapier, purchasable for 50,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]]. It has a 20% critical chance and does 11,490 damage. When [[Upgrading|upgraded]] to +20, it does 22,980 damage. In addition, it grants the user a +29% health regeneration buff and +15% stamina regeneration buff.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Rapier]]
+[[Category:Level 300]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

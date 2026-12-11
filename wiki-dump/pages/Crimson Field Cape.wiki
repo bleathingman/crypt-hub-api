@@ -1,0 +1,29 @@
+{{ItemID}}
+{{Item infobox
+|name={{PAGENAME}}
+|type=Cape (Accessory)|rarity=Legendary|level=1
+|obtain=[[Burst Store]]
+|cost = 400 [[File:RobuxIcon.png|15px]]
+|image=<gallery>
+Crimson Field Cape.png | Icon
+redcape.png | In-game
+</gallery>|abilities=+19% Health Regeneration}}
+
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 1 accessory, purchasable for 400R$ in the [[Burst Store]]. It grants a +19% health regeneration buff.
+
+==Trivia==
+*On April 11th, 2021, this cape was buffed due to having not regenerative stats.
+*This is one of the six skinned-mesh cape accessories to be released in '''Version 156'''.
+*This cape was designed to resemble [[Phantom Cape]] and [[Shiny Yellow Cape]].
+**The three are all counterparts to one another. For example, '''Crimson Field Cape''' focuses on health regeneration.
+*Because of its 19% health regeneration buff, this is an excellent alternative to [[Coffin]], lacking some defense and 1% health regeneration but not inflicting a stamina regeneration debuff.
+
+[[Category:Robux]]
+[[Category:Legendary]]
+[[Category:Burst Store]]
+[[Category:Accessory]]
+[[Category:Level 1]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Items]]

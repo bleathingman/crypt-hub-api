@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|rarity=Legendary
+|level=200
+|type=Limited Merchant (Limited Axe (Greatsword))
+|dmg=Clean: 4,000
+Max: 8,000
+|image=<gallery>
+Atlantis's Pride.png | Icon
+Fbfb26de-2408-47c0-a14a-f74ab33fbf0d.png | In-game
+</gallery>
+|crit=18%
+|cost=[[File:ShopVelIcon.png|20px]] 5,000,000
+|obtain=*[[Helmfirth Exclusive Shop]]
+|abilities=* +6% Health Regeneration
+* +6% Stamina Regeneration}}
+
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 200 Greatsword, purchasable for 5,000,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 18% critical chance and does 4,000 damage. When [[Upgrading|upgraded]] to +20, it does 8,000 damage. In addition, it grants the user a +6% health regeneration buff and +6% stamina regeneration buff.
+
+<br style="clear:both;" />
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''July 14th, 2024'''
+*Despite its name, this weapon is not obtainable from [[Atlantis]].
+
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/Level-5_(company) Level-5] & [https://en.wikipedia.org/wiki/Japan_Studio Japan Studio]|source=[https://img.neoseeker.com/v_concept_art.php?caid=25429 Original Design]|desc=The original design of this weapon is a conceptual design by the developers of the game White Knight Chronicles II, and is therefore subject to copyright.|img=[[File:Original design 27.png|200x140px|right]]}}
+
+[[Category:Legendary]]
+[[Category:2HSword]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Greatsword]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Level 200]]
+[[Category:Helmfirth]]
+[[Category:Limited Merchant]]
+[[Category:Items]]

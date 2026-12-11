@@ -1,0 +1,46 @@
+{{Mob_infobox
+|name = {{PAGENAME}} [駄]
+|image = <gallery>
+dad.png | Current Model
+Datrans.png | Previous Model
+</gallery>
+|type = Mini-boss
+|found = *[[Hypersiddia]]
+*[[Miniboss Arena]]
+|respawn time = 45s
+|hp = 2,125,000
+|exp = 4,000
+|vel = 375 - 1,850
+|drops = 
+* [[Worldslayer]] [[File:Worldslayer.png|20x20px]]
+* [[Cultist Robes of Evil]] [[File:Cultist Robes of Evil.png|20x20px]]
+* [[Ruby Bulwark]] [[File:Ruby Bulwark.png|20x20px]]
+* [[Summon Minigun]] [[File:Summon Minigun.png|20x20px]]
+*[[Ancient Data Chip]] [[File:Ancient Data Chip.png|20x20px]]
+* [[Upgrade Crystal]] [[File:Rare Upgrade Crystal.png|20x20px]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=
+|dmg=2,625}}
+==Overview==
+'''{{PAGENAME}} (dà/dā 駄)''' is one of the three minibosses that make up the [[Miniboss Arena]] trio in [[Hypersiddia]], paired with [[Ra, the Enlightener|Ra]] and [[Ka, the Mischief|Ka]]. When defeated, it grants the player 4,000 [[Experience]] and drops [[Worldslayer]], [[Cultist Robes of Evil]], [[Ruby Bulwark]], [[Summon Minigun]], [[Ancient Data Chip]], [[Upgrade Crystal|Rare Upgrade Crystal]] or an [[Upgrade Crystal|Legendary Upgrade Crystal]].
+
+==Trivia==
+*As part of '''Hypersiddia'''’s Dungeon Update, <b>Da</b> welds four [[Ruby Bulwark|Ruby Bulwarks]] that encircle them, though they serve as weapons, rather than function like what shield is meant to be. 
+**This is one of several mobs encountered to give their weapon as a drop. Other enemies include the [[Ruined Kobold Lord]], [[Rahjin the Thief King]], [[Sa'jun the Centurian Chieftain]], the [[Gargoyle Reaper]], [[Shady Villager|Shady Villagers]] and [[Za, the Eldest]].
+**Prior to this update, '''Da''' was a direct reskin of [[Mortis the Flaming Sear]], found in [[Va' Rok]], but instead of a ring aura, a back shield was used. This shield was edited with the update, still being present but having a different shape.
+*** Because '''Da''' has a shield instead of a ring, it is easier for people climb up them to get on the head. When positioned correctly, '''Da''' cannot attack the player. 
+****This makes '''Da''' the second enemy to use an accessory that they drop, after the [[Ruin Kobold Knight]].
+*'''Da''' is arguably the strongest of the miniboss trio.
+*Unlike '''Ra''' and '''Ka''', '''Da''' is about as fast as the player, while the others are faster.
+*'''Da''' has the most HP of the trio (12 Healthbars).
+*Along with '''Ka''', this is the first miniboss to drop a legendary-tier armor.
+*In Japanese, "Da" means '"to give"'. In an older generation of Japanese dialect, "Da" also means '"to throw away"' or '"to go to the waste; never going to Heaven"', potentially referencing the abandoned streets of '''Hypersiddia'''.
+**In an older Chinese script language, Da also means '"evil"', referring to the '''Cultist Robes of Evil'''.
+**The remodel of this boss was made by BlankkDes
+* Summon Pistol was removed from '''Da, the Demeanor's''' drop table on '''October 13th, 2026''' and was replaced with '''Summon Minigun'''.
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:Mini-Boss]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Miniboss Arena]]
+[[Category:Seer]]

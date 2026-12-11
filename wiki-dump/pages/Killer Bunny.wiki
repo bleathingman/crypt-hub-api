@@ -1,0 +1,38 @@
+{{unavailable|type=Mini-boss}}
+{{Mob infobox
+|name = Killer Bunny
+|image = KillerBunny.png
+|type = Event Mini-boss
+|found = *<s>[[Egg Realm 2023 (SB2 Event)|Egg Realm]]</s>
+*<s>[[Egg Realm 2025 (SB2 Event)|Egg Realm 2025]]</s>
+*[[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]
+|respawn time = 45s
+|hp = 175 Hits
+|exp = 225
+|vel = 50-250
+|drops = *[[Easterian Shield]] [[File:Easterian Shield.png|20x20px]]
+*[[Easterian Tsurugi]] [[File:Easterian Tsurugi.png|20x20px]]
+*[[Chroma Carver]] [[File:Chroma Carver.png|20x20px]]
+*[[Rabbit Trace]] [[File:Rabbit Trace.png|20x20px]]
+*[[Eggcellent Burst Body Aura]] [[File:Eggcellent Burst Body Aura.png|20x20px]]
+*[[Carrot Claw Gauntlet]] [[File:Carrot Claw Gauntlet.png|20x20px]]
+*[[Easterian Attire]] [[File:Easterian Attire.webp|20x20px]]
+|description =
+|dmg=5% hp}}
+
+==Overview==
+The <b>{{PAGENAME}}</b> is the mini-boss of the [[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]. It had 175 Hits and spawned every 45 seconds. When defeated, the player would obtain 225 Experience and 50 - 250 Vel. 
+
+It has 0.1% chance to drop [[Easterian Shield]] or [[Easterian Tsurugi]], or [[Chroma Carver]], a 0.5% chance to drop [[Carrot Claw Gauntlet]], a 0.25% chance to drop [[Rabbit Trace]], a 0.2% chance to drop [[Eggcellent Burst Body Aura]] and a 0.05% chance to drop [[Easterian Attire]].
+
+==Trivia==
+
+* This was a weaker variant of the [[Alpha Killer Bunny]].
+* Like the '''Alpha Killer Bunny''', this mob was based on the '''Rabbit of Caerbannog''' from '''Monty Python and the Holy Grail'''. Unlike its stronger equivalent, this mob was much closer to the rabbit, being white rather than black.
+
+[[Category:Event Mini-Boss]]
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Egg Realm 2023]]
+[[Category:Mini-Boss]]
+[[Category:Mob]]

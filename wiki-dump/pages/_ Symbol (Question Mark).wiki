@@ -1,0 +1,259 @@
+==Overview==
+There are multiple ? symbols scattered throughout different floors which have a connection to the [[Gift System|Gift of Puzzles]]. Although YatoFett stated that these are a result of the [[Gift System]] being removed improperly, it is likely that he is simply trying to keep it a secret since there are ? symbols in [[Transylvania]], which was not a part of the [[Frosty Fields]]/[[Gift System]] event.
+
+These symbols can not be obtained or interacted with in any known way, so it is speculated that once the [[Gift System|Gift of Puzzles]] is finished, they will be replaced with something else and/or become obtainable.
+
+The floors that have the ? symbols are [[Virhst Woodlands]], [[Avalanche Expanse]], [[Hidden Wilds]], [[Desolate Dunes]], [[Helmfirth]], [[Entoloma Gloomlands]], [[Blooming Plateau]], [[Va' Rok]], [[Transylvania]] and [[Hypersiddia]]. It is believed that each of these floors has five ? symbols scattered throughout its map, but there could be different amounts on each one. This means that, in theory, there are 50 ? symbols in total across all floors.
+
+Interestingly, nearly all the colors of the puzzle pieces on the [[Gift System#Trivia|Gift of Puzzles]] icon match the colors of the ? symbols:
+<gallery widths="300px" position="center" hideaddbutton="true" bordercolor="#FFFFFF" bordersize="none" navigation="true">
+Puzzle Without BG.gif|The Gift of Puzzles Full Model
+QM All Floors.png|A ? Symbol From Each Floor
+</gallery><br>
+The connections are as follows:
+*<span style="color:#0267D7">Blue</span> Puzzle Pieces = [[Virhst Woodlands]] & [[Avalanche Expanse]] ? Symbols
+*<span style="color:#00C806">Green</span> Puzzle Pieces = [[Hidden Wilds]] ? Symbols
+*<span style="color:#00E19D">Cyan</span> Puzzle Pieces = [[Helmfirth]] & [[Entoloma Gloomlands]] ? Symbols
+*<span style="color:#FAEB00">Yellow</span> Puzzle Pieces = [[Desolate Dunes]] & [[Blooming Plateau]] ? Symbols
+*<span style="color:#A92901">Red-Orange</span> Puzzle Pieces = [[Va' Rok]] ? Symbols
+*<span style="color:#7900d4">Purple</span> Puzzle Pieces = [[Transylvania]] ? Symbols
+*<span style="color:#0001B2">Dark Blue</span> Puzzle Pieces = [[Hypersiddia]] ? Symbols
+*<span style="color:#D5007E">Magenta</span> Puzzle Pieces = '''Unknown''' ? Symbols (Possibly will be in [[Sector-235]] or [[Floor 13]].)
+
+For whatever reason, some floors have the same ? symbol colors while, on the otherhand, there are no <span style="color:#D5007E">magenta</span> ? symbols anywhere yet.
+
+There is some controversy around the connection of the <span style="color:#A92901">red-orange</span> puzzle pieces since the ? symbols in [[Va' Rok]] are <span style="color:#DE0103">red</span> with no shade of orange. However, it is possible that the red lighting of the floor turns the <span style="color:#A92901">red-orange</span> color of the ? symbols into <span style="color:#DE0103">red</span>. This also explains why the <span style="color:#0267D7">blue</span> ? symbols in [[Virhst Woodlands]] and [[Avalanche Expanse]] and the <span style="color:#FAEB00">yellow</span> ? symbols in [[Desolate Dunes]] and [[Blooming Plateau]] are different shades.
+
+==Locations==
+===[[Virhst Woodlands]]===
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left;"
+! style="text-align:center;" | Location
+! style="text-align:center;" | Photo
+|-
+|Within [[Decaying Maze]] before the grassy maze zone.
+|[[File:F1 Question Mark 1.png|thumb|450px]]
+|-
+|Next to a rocky cliff outside [[Decaying Maze]] entrance.
+|[[File:F1 Question Mark 2.png|thumb|450px]]
+|-
+|Within [[Rahjin the Thief King|Rahjin the Thief King's]] portal room.
+|[[File:F1 Question Mark 3.png|thumb|450px]]
+|-
+|Where the [[Leapers]] used to be.
+|[[File:F1 Question Mark 4.png|thumb|450px]]
+|-
+|Next to a teleporter at [[Ruined Maze]] entrance.
+|[[File:F1 Question Mark 5.png|thumb|450px]]
+|}
+
+===[[Avalanche Expanse]]===
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left;"
+! style="text-align:center;" | Location
+! style="text-align:center;" | Photo
+|-
+|Near edge of map by spawn; directly between spawn and the bridge to the dungeon.
+|[[File:F3 Question Mark 1.png|thumb|450px]]
+|-
+|Next to where the giant bridge to [[Qerach the Forgotten Golem]] connects to the ground.
+|[[File:F3 Question Mark 2.png|thumb|450px]]
+|-
+|Left side of the hallway before [[Ra'thae the Ice King]].
+|[[File:F3 Question Mark 3.png|thumb|450px]]
+|-
+|Right behind [[Alpha Icewhal]] spawn.
+|[[File:F3 Question Mark 4.png|thumb|450px]]
+|-
+|In [[Freezing Lake]] right next to an icicle.
+|[[File:F3 Question Mark 5.png|thumb|450px]]
+|}
+
+===[[Hidden Wilds]]===
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left;"
+! style="text-align:center;" | Location
+! style="text-align:center;" | Photo
+|-
+|Inside the dungeon to [[Irath the Lion]] on the floor.
+|[[File:F4 Question Mark 1.png|thumb|450px]]
+|-
+|Left directly outside of the [[Rotted Ruins]].
+|[[File:F4 Question Mark 2.png|thumb|450px]]
+|-
+|Behind the spawn teleporter next to a hill.
+|[[File:F4 Question Mark 3.png|thumb|450px]]
+|-
+|On the steps next to [[Irath the Lion]].
+|[[File:F4 Question Mark 4.png|thumb|450px]]
+|-
+|In the main forest area between spawn and dungeon entrances under a waterfall.
+|[[File:F4 Question Mark 5.png|thumb|450px]]
+|}
+
+===[[Desolate Dunes]]===
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left;"
+! style="text-align:center;" | Location
+! style="text-align:center;" | Photo
+|-
+|In the corner of the ruined church in [[Desert Ruins]].
+|[[File:F5 Question Mark 1.jpg|thumb|450px]]
+|-
+|On top of a cliff next to a stream in [[Oasis Valley]].
+|[[File:F5 Question Mark 2.jpg|thumb|450px]]
+|-
+|In an [[Oasis Valley]] pond right before the hill path to [[Barren Cave (F5)|Barren Cave]].
+|[[File:F5 Question Mark 3.jpg|thumb|450px]]
+|-
+|Before the boss room inside [[Sajun's Palace]].
+|[[File:F5 Question Mark 4.jpg|thumb|450px]]
+|-
+|Can be found on the left side of the town behind a house, right before going up the hill to enter the boss tower
+|[[File:F5 5th ?.webp|thumb|310x310px]]
+|}
+
+===[[Helmfirth]]===
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left;"
+! style="text-align:center;" | Location
+! style="text-align:center;" | Photo
+|-
+|Under the leafs of a tree on the way to the [[Crystal Forge]]
+|[[File:F6 Tree?.png|thumb|310x310px]]
+|-
+|Turning to the left side of the upgrade house infront of spawn 
+|[[File:F6 Upgrade?.webp|thumb|310x310px]]
+|-
+|On the way to where the [[Rekindled Unborn]] is, behind a blue gift
+|[[File:F6 Gift?.webp|thumb|310x310px]]
+|-
+|Inside a house: from spawn facing the upgrade and dismantle building just go left till you get to the last building in that direction
+|[[File:F6 House?.webp|thumb|310x310px]]
+|-
+|'''Not found yet.'''
+|[[File:"???".png|thumb|310x310px]]
+|}
+
+===[[Entoloma Gloomlands]]===
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left;"
+! style="text-align:center;" | Location
+! style="text-align:center;" | Photo
+|-
+|Between [[Frogazoid]] and dungeon gate next to a giant, dark mushroom.
+|[[File:F7 Question Mark 1.png|thumb|450px]]
+|-
+|In the dungeon next to some steps in one of the flooded areas.
+|[[File:F7 Question Mark 2.png|thumb|450px]]
+|-
+|In the dungeon next to a mushroom in one of the flooded areas.
+|[[File:F7 Question Mark 3.png|thumb|450px]]
+|-
+|Next to [[Frogazoid]] with a giant, white mushroom.
+|[[File:F7 Question Mark 4.png|thumb|450px]]
+|-
+|Next to dungeon gate with a giant, dark mushroom.
+|[[File:F7 Question Mark 5.png|thumb|450px]]
+|}
+
+===[[Blooming Plateau]]===
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left;"
+! style="text-align:center;" | Location
+! style="text-align:center;" | Photo
+|-
+|In the dungeon maze next to a wall.
+|[[File:F8 Question Mark 1.png|thumb|450px]]
+|-
+|Next to one of the castle walls next to teleporter.
+|[[File:F8 Question Mark 2.png|thumb|450px]]
+|-
+|Next to spawn on top of a wooden box.
+|[[File:F8 Question Mark 3.png|thumb|450px]]
+|-
+|In the [[Formaug the Jungle Giant]] area inside one of the flowers.
+|[[File:F8 Question Mark 4.png|thumb|450px]]
+|-
+|On top of cliff by spawn next to windmill and pond.
+|[[File:F8 Question Mark 5.png|thumb|450px]]
+|}
+
+===[[Va' Rok]]===
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left;"
+! style="text-align:center;" | Location
+! style="text-align:center;" | Photo
+|-
+|On lava vent next to [[Polyserpant]]. (<mark>'''Max graphics makes it invisible.'''</mark>)
+|[[File:F9 Question Mark 1.png|thumb|450px]]
+|-
+|Next to one of the brick walls in the castle to the left of spawn.
+|[[File:F9 Question Mark 2.png|thumb|450px]]
+|-
+|Right next to the dungeon entrance doors.
+|[[File:F9 Question Mark 3.png|thumb|450px]]
+|-
+|Next to a stone pillar inside the dungeon castle area to the left of entrance next to a gold chest spawn.
+|[[File:F9 Question Mark 4.png|thumb|450px]]
+|-
+|On one of the rock parkour platforms inside of the dungeon.
+|[[File:F9 Question Mark 5.png|thumb|450px]]
+|}
+
+===[[Transylvania]]===
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left;"
+! style="text-align:center;" | Location
+! style="text-align:center;" | Photo
+|-
+|Next to the waterfall by the path to [[Baal, The Tormentor]] on some rocky terrain.
+|[[File:F10 Question Mark 1.png|thumb|450px]]
+|-
+|Inside the [[Mysterious Tunnel]] next to the [[Hidden Bay]].
+|[[File:F10 Question Mark 2.png|thumb|450px]]
+|-
+|To the left of the dungeon entrance ramp in [[Upper Transylvania]].
+|[[File:F10 Question Mark 3.png|thumb|450px]]
+|-
+|Inside [[Eve Citadel]] on the upper balcony.
+|[[File:F10 Question Mark 4.png|thumb|450px]]
+|-
+|To the left of the hand statue room in [[Central Transylvania]].
+|[[File:F10 Question Mark 5.png|thumb|450px]]
+|}
+
+===[[Hypersiddia]]===
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left;"
+! style="text-align:center;" | Location
+! style="text-align:center;" | Photo
+|-
+|Within [[Saurus, the All-Seeing|Saurus, the All-Seeing's]] portal room.
+|[[File:F11 Question Mark 1.png|thumb|450px]]
+|-
+|In the [[Wa, the Curious]] room.
+|[[File:F11 Question Mark 2.png|thumb|450px]]
+|-
+|Inside the secret party room on top of the miniature city model.
+|[[File:F11 Question Mark 3.png|thumb|450px]]
+|-
+|Near the [[Command Falcon]] roof spot on way to the [[Da, the Demeanor|Da]], [[Ra, the Enlightener|Ra]] and [[Ka, the Mischief|Ka]] arena.
+|[[File:F11 Question Mark 4.png|thumb|450px]]
+|-
+|Hidden under the bridge path connected to the [[Da, the Demeanor|Da]], [[Ra, the Enlightener|Ra]] and [[Ka, the Mischief|Ka]] arena.
+|[[File:F11 Question Mark 5.png|thumb|450px]]
+|}
+
+[[Category:Information]]
+[[Category:Event]]
+[[Category:F1]]
+[[Category:F3]]
+[[Category:F4]]
+[[Category:F5]]
+[[Category:F6]]
+[[Category:F7]]
+[[Category:F8]]
+[[Category:F9]]
+[[Category:F10]]
+[[Category:F11]]
+[[Category:Virhst Woodlands]]
+[[Category:Avalanche Expanse]]
+[[Category:Hidden Wilds]]
+[[Category:Desolate Dunes]]
+[[Category:Helmfirth]]
+[[Category:Entoloma Gloomlands]]
+[[Category:Blooming Plateau]]
+[[Category:Transylvania]]
+[[Category:Hypersiddia]]
+[[Category:Va' Rok]]

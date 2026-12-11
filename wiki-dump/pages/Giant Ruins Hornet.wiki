@@ -1,0 +1,36 @@
+{{Mob infobox
+|image = <gallery>
+hornss.png | Original
+GRHv2.png | Catacombs
+Giant Ruins Hornet AB.png | Ayana's Birthday
+</gallery>
+|found = *[[Redveil Grove]]
+*[[Entrance Ruins]]
+*<s>[[Catacombs (Powers Event)]]</s>
+|type = Mob
+|respawn time = 30s
+|exp = 100
+|vel = 40 - 50
+|dmg= 175
+|drops = [[Cyclone Blade]] [[File:Cyclone Blade.png|20x20px]]
+|hp = 1,400
+|description = A gigantic, red, and black hornet with dual stingers and 2 pairs of wings, one red and one orange. It dwells deep within the dungeon tower.
+}}
+== Overview ==
+The '''Giant Ruins Hornet''' is a mob found in [[Redveil Grove]]. It has 1,400 HP and spawns every 30 seconds.
+
+When defeated, the player can obtain 100 [[Experience]] and 40 - 50 [[Vel]]. It has a 2% chance to drop [[Cyclone Blade]].
+
+== Trivia ==
+* Before a previous patch, the '''Giant Ruins Hornet''' and the [[Wasp]] would rise to a certain height when knocked over. This made it impossible for the player, '''Wasps''' or '''Giant Ruins Hornets''' to hit each other.
+* This is a stronger variant of the '''Wasp'''.
+* In the first remaster of '''Redveil Grove''', the '''GIant Ruins Hornet''' was removed altogether. It was not re-added until its second remaster on October 30th, 2022.
+**When it was initially removed, [[Vindicator]] and [[Skeletal Skewer]] were made obtainable and [[Gorrock the Grove Protector]] was re-added as a replacement.
+[[Category:Mobs]]
+[[Category:F2]]
+[[Category:Dungeon]]
+[[Category:Redveil Tower]]
+[[Category:Event Catacombs]]
+[[Category:Redveil Grove]]
+[[Category:Insect]]
+[[Category:Mob]]

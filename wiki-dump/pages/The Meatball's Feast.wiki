@@ -1,0 +1,41 @@
+{{unavailable|type=location|desc=The [[Glutton's Lair]] is over.}}
+{{Location_infobox|name = {{PAGENAME}}
+|image = <gallery>
+MeatballFeastOut.png | Outside
+InMeatballFeast.png | Inside
+</gallery>
+|floor = [[Glutton's Lair|F12.5]]
+|type = Inhabited
+|level = 375+
+|theme = F12U
+|inhabitants = 
+* [[File:MinibossIcon.png|20px]] [[Meatball Abomination]]
+}}
+==Overview==
+The '''{{PAGENAME}}''' is a mini-boss area of [[Glutton's Lair]], inhabited only by [[Meatball Abomination]].
+<br style="clear:both;" />
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #1e0e0b" | Enemy
+! style="text-align:center; background-color: #1e0e0b" | Respawn Time
+! style="text-align:center; background-color: #1e0e0b" | Health
+! style="text-align:center; background-color: #1e0e0b" | Exp
+! style="text-align:center; background-color: #1e0e0b" | Damage
+! class="unsortable" style="text-align:center; background-color: #1e0e0b" | Vel
+! class="unsortable" style="text-align:center; background-color: #1e0e0b" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] [[Meatball Abomination|'''Meatball Abomination''']]
+|45s
+|52,500,000
+|35,000
+|180,000
+|25,000-40,000
+|{{ItemIcon|Meatball Slammer}}{{ItemIcon|Nephelom Plate}}{{ItemIcon|Rare Upgrade Crystal}}
+|}
+
+[[Category:F12.5]]
+[[Category:Glutton's Lair]]
+[[Category:Locations]]
+[[Category:Miniboss Room]]
+[[Category:Level 375]]

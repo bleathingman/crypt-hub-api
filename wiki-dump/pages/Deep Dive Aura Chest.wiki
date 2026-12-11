@@ -1,0 +1,71 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Deep Dive Aura Chest.png|center|thumb]]
+==Aura List==
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Soft Corals Aura
+| icon = Soft Coral Aura.png
+| image1 = Screenshot 2025-10-21 160442.png
+| image2 = Softcoral.gif.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Starving Venom Aura
+| icon = Starving Venom Aura.png
+| image1 = Starving Venom ING.png
+| image2 = Starving Venom.gif.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Terrifying Poison Aura
+| icon = Terrifying Poison Aura.png
+| image1 = Screenshot 2025-10-21 160503.png
+| image2 = Terrifying Poison.gif.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Depth's Light Aura
+| icon = Depth's Light Aura.png
+| image1 = Screenshot 2025-10-21 160519.png
+| image2 = Depth's Light.gif.gif
+
+
+}}
+|-
+{{Aura Gallery
+| title = Angler Trap Aura
+| icon = Angler Trap Aura.png
+| image1 = Angler Trap ING.png
+| image2 = Angler Trap.gif.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Abyss Current Aura
+| icon = Abyss Current Aura .png
+| image1 = Screenshot 2025-10-21 160545.png
+| image2 = Abyss Current.gif.gif
+
+}}
+|}
+==Trivia==
+*These auras were made 3-5 years PRIOR to the release of the [[Atlantis|Atlantis]] Floor.
+
+
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

@@ -1,0 +1,62 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Community Chest A Icon.png|centre|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = XTox
+| icon = XTox.png
+| image1 = Xtoxx.png
+| image2 = Xtox GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Grit
+| icon = Grit.png
+| image1 = Reddd.png
+| image2 = Grit GIF1.gif
+}}
+|-
+{{Aura Gallery
+| title = X-Citing
+| icon = X-Citing.png
+| image1 = Xciting.png
+| image2 = X-Citing GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Snow Mist
+| icon = Snow Mist.png
+| image1 = Snow.png
+| image2 = Snow Mist GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Antique Light
+| icon = Antique Light.png
+| image1 = Butter.png
+| image2 = Antique Light GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Astra Starlight
+| icon = Astra Starlight.png
+| image1 = Stardustt.png
+| image2 = Astra Starlight GIF.gif
+}}
+|}
+
+[[Category:Chest]]
+[[Category:Aura]]
+[[Category:Burst Store]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Legendary]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Common]]

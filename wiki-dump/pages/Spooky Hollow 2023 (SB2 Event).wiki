@@ -1,0 +1,171 @@
+{{DISPLAYTITLE:Spooky Hollow (2023)}}
+{{unavailable|type=location|desc=The [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow 2023]] is over.}}
+{{Location_infobox
+|name = Spooky Hollow
+|type = Event
+|theme = HalloweenEvents
+|image = Spooky Hollow 2023.png
+|floor= Was accessible from [[Redveil Grove|Floor 2]]
+|level= 25 - 250
+|inhabitants =
+* [[Spooky Hollow Shop|Spooky Hollow Shopkeeper]] <small>(NPC)</small>
+* [[Tremor]]
+* [[Rotten Brute]]
+* [[Cursed Giant]]
+* [[Dark Spirit]]
+* [[Abyssal Spider]]
+* [[Crumbling Gargoyle]]
+* [[Decayed Warrior]] 
+* [[Vampiric Bat]]
+* [[File:MinibossIcon.png|20px]] [[Count Dracula, Vlad Tepes]]
+* [[File:MinibossIcon.png|20px]] [[Enraged Wendigo]]
+* [[File:BossIcon.png|20px]] [[Headless Horseman]] (2023)
+|description=Once a bright forest in the hollow of a mountain during fall, now fallen dark due to an eternal solar eclipse. Roamed by hostile mobs, most being petrified by the power of the now sealed [[Medusa]].}}
+
+==Overview==
+'''Spooky Hollow''' is a limited-time exclusive '''Swordburst 2''' event map accessible by entering the pumpkin portal in [[Redveil Grove]] on a large rock next to the spawn pad. It consisted of '''7 sub-areas'''.
+
+*[[Haunted Hollows]]
+*[[Mistshroud Glade]]
+*[[Facility 01-A]]
+*[[Wendigo's Refuge]]
+*[[Elkwood Wasteland]]
+*[[Forbidden Catacombs]]
+*[[Saint Inn]]
+
+This event was released on '''October 28th, 2023.'''<br>
+This event ended on '''December 1st, 2023'''.
+
+<br style="clear:both;" />
+
+==Drops==
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #a72c10" | Enemy
+! style="text-align:center; background-color: #a72c10" | Respawn Time
+! style="text-align:center; background-color: #a72c10" | Health
+! style="text-align:center; background-color: #a72c10" | Exp
+! style="text-align:center; background-color: #a72c10" | Damage
+! class="unsortable" style="text-align:center; background-color: #a72c10" | Vel
+! class="unsortable" style="text-align:center; background-color: #a72c10" | Drops
+|-
+|[[Abyssal Spider]]
+|30s
+|20 Hits
+|40
+|3%
+|25-50
+|{{ItemIcon|Doomsday Clock}}
+|-
+|[[Rotten Brute]]
+|30s
+|35 Hits
+|75
+|3%
+|50-100
+|{{ItemIcon|Vampire Vanquisher}} {{ItemIcon|Verdant Soul}}
+|-
+|[[Cursed Giant]]
+|30s
+| 45 Hits
+|100
+|4%
+|50-150
+|{{ItemIcon|Azurite Apparation}} {{ItemIcon|Jack'O Platemail}}
+|-
+|[[Decayed Warrior]]
+|30s
+| 30 Hits
+|40
+|4%
+|50-75
+|{{ItemIcon|Excomunicator}}
+|-
+|[[Dark Spirit]]
+|30s
+|25 Hits
+|40
+|2%
+|25-50
+|{{ItemIcon|Lunar Eclipse}}
+|-
+|[[Crumbling Gargoyle]]
+|30s
+|40 Hits
+|75
+|4%
+|50-100
+|{{ItemIcon|Devouring Spirit}} {{ItemIcon|Vengeful Spirit}}
+|-
+|[[Vampiric Bat]]
+|20s
+|10 Hits
+|200
+|2%
+|100-300
+|{{ItemIcon|Dracula's Cape}}
+|-
+|[[Tremor]]
+|6s
+|1,000 Hits
+|0
+|100%
+|0-1
+| -
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #a72c10" | Enemy
+! style="text-align:center; background-color: #a72c10" | Respawn Time
+! style="text-align:center; background-color: #a72c10" | Health
+! style="text-align:center; background-color: #a72c10" | Exp
+! style="text-align:center; background-color: #a72c10" | Damage
+! class="unsortable" style="text-align:center; background-color: #a72c10" | Vel
+! class="unsortable" style="text-align:center; background-color: #a72c10" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Enraged Wendigo]]'''
+|45s
+|250 Hits
+|300
+|8%
+|500-750
+|{{ItemIcon|Tsukuyomi}} {{ItemIcon|Death's Maelstorm}} {{ItemIcon|Galerik}} {{ItemIcon|Phantom Zephyr}}
+|-
+|[[File:MinibossIcon.png|20px]] [[Count Dracula, Vlad Tepes|'''Count Dracula, Vlad Tepes''']]
+|45s
+|200 Hits
+|300
+|6%
+|500-750
+|{{ItemIcon|Blood Quench}} {{ItemIcon|Bat Wing}} {{ItemIcon|Vampirique}} {{ItemIcon|Tombo}} {{ItemIcon|Vampiric Rampage}}
+|-
+|[[File:BossIcon.png|20px]] [[Headless Horseman|'''Headless Horseman''']]
+|1m
+|500 Hits
+|500
+|10%
+|500-1,002
+|{{ItemIcon|Brutal Chopper}} {{ItemIcon|Blood Terror}} {{ItemIcon|Tsumukari Muramasa}} {{ItemIcon|Devil's Advocate}}{{ItemIcon|Parasitic Witch}}{{ItemIcon|Medusa}}
+|}
+
+== Trivia==
+*This is the sixth event implemented by the '''SB2 development team'''.
+*The map is divided into 4 different colored areas.
+**Orange, which is the area around spawn.
+**Red, which is where [[Count Dracula, Vlad Tepes]] and [[Headless Horseman]] are found.
+**Blue, which is where [[Enraged Wendigo]] is found.
+**White, which is where the rat mini-boss might have been found, but was never released.
+***The rat was finally added and redesigned for the event [[Frosty Fields]].
+
+[[Category:Spooky Hollow]]
+[[Category:Locations]]
+[[Category:Event]]
+[[Category:Level 25]]
+[[Category:Level 50]]
+[[Category:Level 58]]
+[[Category:Level 70]]
+[[Category:Level 85]]
+[[Category:Level 100]]
+[[Category:Level 200]]
+[[Category:Level 250]]

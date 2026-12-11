@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Dream Nail.png | Icon
+Dream Nail in game.png | In-game
+Dream Nail Gif.gif | In-game GIF
+</gallery>
+|type=Limited dark (Rapier)
+|rarity=Tribute
+|level=405
+|dmg=Clean: 31,500
+Max: 63,000|crit=35%|abilities=*+58% Health Regeneration
+*+20% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 350,000,000
+|obtain=[[Helmfirth Exclusive Shop]]}}
+
+== Overview ==
+'''Dreamnail''' is a [[Tributes|Tribute]] level 405 Rapier, purchasable for 350,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]]. It has a 35% critical chance and does 31,500 damage. When [[Upgrading|upgraded]] to +20, it does 63,000 damage. In addition, it grants the user a +58% health regeneration buff and +20% stamina regeneration buff.
+
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Rapier]]
+[[Category:Level 400]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

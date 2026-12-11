@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Dark Voodo.png | Icon
+Dark Voodo1.png | In-game (Current Animation)
+DarkVoodo.png | In-game (Old)
+</gallery>
+|type= Limited Scythe
+|rarity=Legendary
+|level=200
+|dmg=Clean:7,600
+Max: 15,200
+|crit=16%
+|abilities=*+10% Health Regeneration
+*+10% Stamina Regeneration
+|cost= See [[Market]]
+|obtain= [[Terror Incarnate]]|description=TBA}}
+==Overview==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 200 Scythe, dropped by [[Terror Incarnate]] in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. It has a 16% critical chance and does 7,600 damage. When [[Upgrading|upgraded]] to +20, it does 15,200 damage. In addition, it grants the user an 10% health and 10% stamina regeneration buff.
+
+The drop rate for this item is 0.1%.
+==Trivia==
+* This weapon had an incorrect icon, displaying the icon for the [[Crimson Lust]] weapon instead.
+**This was already fixed on February 24th, 2025, and it took more than two updates to implement this change, even though it had already been announced in those updates.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Legendary]]
+[[Category:Scythe]]
+[[Category:Level 200]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Spooky Hollow]]
+[[Category:Regeneration]]

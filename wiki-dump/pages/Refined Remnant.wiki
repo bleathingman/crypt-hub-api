@@ -1,0 +1,35 @@
+{{NoItem}}
+{{Item_infobox
+|name=Refined Remnant
+|image=Refined Remnant.png
+|rarity=Burst
+|type=Material
+|cost=[[File:Floor Remnants.png|20px]] 750,000
+|obtain=[[Remnants Merchant]]
+}}
+== Overview ==
+'''Refined Remnant''' is a Material that can be purchase for 750,000 [[Floor Remnants]] from the [[Remnants Merchant]] in [[Helmfirth]]. Only '''one Refined Remnant''' can be purchased per week. The reset time varies for each player and depends on when their '''[[Quests|weekly quests]]''' reset.
+
+This item is specifically used to craft:
+
+* [[Sentence of Order]] {{ItemIcon|image=Sentence of Order.png}}
+* [[Rubricatus's Crimson Aegis]] {{ItemIcon|image=Rubricatus's Crimson Aegis.png}}
+* [[Corrupted Omen]]{{ItemIcon|image=Corrupted Omen.png}}
+* [[Corrupted Opposer]]{{ItemIcon|image=Corrupted Opposer.png}}
+* [[Corrupted Onslaught]]{{ItemIcon|image=Corrupted Onslaught.png}}
+* [[Corrupted Ordinance]]{{ItemIcon|image=Corrupted Ordinance.png}}
+* [[Corrupted Odyssey]]{{ItemIcon|image=Corrupted Odyssey.png}}
+* [[Corrupted Conqueror's Wish]]{{ItemIcon|image=Corrupted Conqueror's Wish.png}}
+* [[Corrupted Svalinn]]{{ItemIcon|image=Corrupted Svalinn.png}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Merchant]]
+[[Category:Burst]]
+[[Category:Material]]
+[[Category:Level 0]]
+[[Category:Helmfirth]]
+[[Category:Consumable]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Information]]

@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Silverlight.png | Icon
+Silverlighter.PNG | In-game
+</gallery>
+|type = Greatsword
+|obtain = [[Angry Snowman]]
+|level = 29
+|rarity = Common
+|crit = 18%
+|dmg = Clean: 136
+Max: 190
+|description=A greatsword of pure ice. Its blade is disproportionately strong as it can easily withstand any strikes.}}
+
+== Overview ==
+'''Silverlight''' is a <span style="color:#AEAEAE">Common</span> level 29 greatsword, dropped from the [[Angry Snowman]] in [[Avalanche Expanse]]. It has an 18% critical chance and deals 136 damage. When [[Upgrading|upgraded]] to +10, it does 190 damage.
+
+The drop rate for this item is 4%.
+
+== Trivia ==
+*'''Silverlight''' had its appearance altered since Alpha.
+*'''Silverlight''' may be a reference to the sword in '''Runescape''' where it is used in damaging a demon called Delrith in a quest called Demon Slayer.
+*'''Silverlight''' has a half-translucent blade, much like [[Lycophyte Claymore]], [[Rigormortis]], and [[Hellreaver]].
+* This weapon is commonly paired with the [[White Priest Robe]] since it is also obtained from the same mob.
+
+[[Category:Avalanche Expanse]]
+[[Category:Common]]
+[[Category:Drop Item]]
+[[Category:F3]]
+[[Category:Greatsword]]
+[[Category:Level 29]]
+[[Category:Weapons]]
+[[Category:2HSword]]

@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Item_infobox
+|name=King's Current
+|image=<gallery>
+Kings Current.png | Icon
+Kings Current In game.png | In-Game
+King's Current pity.png | Pity
+</gallery>
+|type=Pride of Atlantis (Longsword)
+|rarity=Tribute
+|level=450
+|dmg=Clean: 44,000
+Max: 88,000
+|crit=45%
+|abilities=+50% Health Regeneration
++50% Stamina Regeneration
+|obtain=[[Leviathan]]
+|cost=}}
+== Overview ==
+'''King's Current''' is a level 450 {{Tribute}} longsword dropped by [[Leviathan]] in [[Atlantis]]. It has a 45% critical chance and does 44,000 damage. When upgraded to +20, it does 88,000 damage. In addition, it grants the user a +50% health and stamina regeneration buff.
+
+The drop rate for this weapon is '''0.004% (1/25,000)''', however, it is guaranteed to drop after '''750''' kills due to a unique pity system.
+
+== Trivia ==
+* This weapon was added to the game on '''October 20th, 2025.'''
+* On '''October 25th, 2025''', this weapon's critical chance was buffed from 35% -> 45%, along with its damage and regeneration stats being buffed from 40k -> 44k, 80k -> 88k and 40% -> 50%. It was also given a pity of 750.
+** King's Current was made tradeable on '''January 27th, 2026.'''
+
+[[Category:Atlantis]]
+[[Category:Drop Item]]
+[[Category:Tributes]]
+[[Category:Longsword]]
+[[Category:Level 450]]
+[[Category:Tribute]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]
+[[Category:Mini-Floor]]
+[[Category:Mini-Boss Drop]]
+[[Category:Pity]]
+[[Category:Weapons]]

@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Item infobox
+|type = Katana
+|image = <gallery>
+Orenmir.png | Icon
+OrenmirinG.PNG | In-game
+</gallery>
+|dmg = Clean: 1,086
+Max: 2,172
+|crit = 15%
+|abilities =
+*+5% Health Regeneration
+*+2% Stamina Regeneration
+|rarity = Legendary
+|level = 85
+|obtain = [[Mortis the Flaming Sear]]
+|cost=None|description=A primarily purple katana with a very thick blade that has a neon orange edge, an unusually shaped handguard and an orange pommel and details on the hilt.}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 85 katana, dropped by [[Mortis the Flaming Sear]] in [[Va' Rok]]. It has a 15% critical chance and does 1,086 damage. When [[Upgrading|upgraded]] to +20, it does 2,172 damage. In addition, it also grants the user a 5% health regeneration buff and a 2% stamina regeneration buff.<br>'''{{PAGENAME}}''' is an [[OML]] along with only '''six''' other weapons.
+
+The drop rate for this item is 0.25%
+
+== Trivia ==
+* It is later revealed that Orenmir is the '''descendant''' of [[Saishuen]] and the '''physical manifestation''' of Saishuen's will. making them both share similarities in appearance in a meaningful way.
+* This is the first katana to give a health and stamina regen buff.
+* The direct definition of '''Orenmir''' is to be something "evil, demonic or unholy".
+* The handle and pattern of this weapon are similar to that of [[Shadowfang]], [[Kusanagi]], [[Soulrender]], [[Reikoro]] and [[Oblivion]] except within different colors.
+* It closely resembles the Orc Blade, a ROBLOX Gear.
+* While not popular for its range, the katana is best known for its decent stats as it boosts both stamina and health.
+* Before the nerf of the '''Floor 9''' legendary weapons, '''Orenmir''' had +6% health regen and +5% stamina regen.
+* People often address this weapon as "Oren" as a nickname.
+
+[[Category:Drop Item]]
+[[Category:F9]]
+[[Category:Katana]]
+[[Category:Legendary]]
+[[Category:Level 85]]
+[[Category:Regeneration]]
+[[Category:Va' Rok]]
+[[Category:Weapons]]
+[[Category:Stamina|Stamina]]
+[[Category:Boss Drop]]
+[[Category:Health]]
+[[Category:Items]]

@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox|name=Sacred Genesis|image=<gallery>
+Sacred Genesis ico.webp | Icon
+Sacred Genesis In-game.png | In-game
+</gallery>
+|type=Angelic Theme (Longsword)
+|rarity=Legendary
+|level=225
+|dmg=Clean: 5,600
+Max: 11,200
+|crit=20%
+|abilities=+25% Health Regeneration
++25% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 80,000,000
+|obtain=[[Helmfirth Exclusive Shop]]}}
+
+==Overview==
+'''Sacred Genesis''' is a {{Legendary}} level 225 Longsword, purchasable for 80,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 20% critical chance and deals 5,600 damage. When [[Upgrading|upgraded]] to +20, it does 11,200 damage. In addition, it grants the user a +25% health regeneration buff and stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''May 6th, 2026'''.
+*'''{{PAGENAME}}''' was designed and modeled by [https://www.roblox.com/users/45171578/profile shani776].
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 225]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

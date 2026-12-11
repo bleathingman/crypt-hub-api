@@ -1,0 +1,51 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Plutonic Visage.png | Icon
+Plutonic Visage New.png | In-game
+PlutonicVisage2.PNG | In-game (Old)
+PlutonicVisage1.png | Model Bugged (Old)
+</gallery>
+| type = Longsword
+| level = 225
+| rarity = Legendary
+| crit = 12%
+| dmg = Clean: 4,569
+Max: 9,138
+| obtain = <s>[[Egnor, the Undead King]]</s>
+| abilities =
+* +5% Health Regeneration
+* +5% Stamina Regeneration
+| description =}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 225 longsword that was dropped by [[Egnor, the Undead King]] in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. It has a 12% critical chance and does 4,569 damage. When [[Upgrading|upgraded]] to +20, it does 9,138 damage. In addition, it grants the user a +5% health regeneration buff and a +5% stamina regeneration buff.
+
+The drop rate for this item was 0.25%
+
+==Trivia==
+
+*Oddly, upon release, '''Plutonic Visage''' was he<nowiki/>ld the wrong way around. This was fixed in '''v173'''.
+*The <nowiki/>shape of this blade hold<nowiki/>s some resemblance to the '''Blades of Chaos''' from '''God of War'''
+*The design of '''Plutonic Visag'''<nowiki/>'''e''' was taken from a post on '''DeviantArt''' called [https://www.deviantart.com/ajdrawer/art/Gokuseiken-41116923 Gokuseiken] by ajdrawer in 2006. 
+**'''ajdrawer''' does not appear to <nowiki/>have any affiliation with the game or Roblox as a whole, nor does it appear that the design was made for others to use freely or for it to be used in this game.
+***This is very similar to the <nowiki/>design of [[Life's Limit]], which was also taken without permission or knowledge from a user on '''DeviantArt'''.
+
+{{OriginalExternalCredits|creator=[https://www.deviantart.com/ajdrawer/gallery AjDrawer]|source=[https://www.deviantart.com/ajdrawer/art/Gokuseiken-41116923 Original Design]|desc=The original design was published on October 09, 2006, on the platform 'DeviantArt'.|img=[[File:Original design 5.png|160x160px|right]]}}
+
+[[Category:1HSword]]
+[[Category:Longsword]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Spooky Hollow]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Mini-Boss Drop]]
+[[Category:Health]]
+[[Category:Legendary]]
+[[Category:Level 225]]
+[[Category:Event Mini-Boss Drop]]

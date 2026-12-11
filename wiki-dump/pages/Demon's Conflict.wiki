@@ -1,0 +1,33 @@
+{{Contributor item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Demon's Conflict.png | Icon
+???.png | In-game
+</gallery>
+|type=Contributor Hammer (Scythe)
+|rarity=Tribute
+|level=1
+|dmg=1,500,000
+|crit=54%
+|abilities=+11% Stamina Regeneration}}
+==Overview ==
+<b>{{PAGENAME}}</b> is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 1 Scythe. This weapon can not be dropped as it is a [[Contributors Weapons|Contributor Weapon]] made for [https://www.roblox.com/users/101291900/profile sulierbean3]. It has a 54% critical chance and does 1,500,000 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +11% stamina regeneration buff.
+
+This weapon was created for sulierbean3's contributions to the Swordburst 2 game.
+
+==Trivia ==
+
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Contibutor]]
+[[Category:Tributes]]
+[[Category:Tribute]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Hammer]]
+[[Category:Unobtainable]]
+[[Category:Contributor Weapon]]

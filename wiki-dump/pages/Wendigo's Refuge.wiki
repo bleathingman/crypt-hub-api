@@ -1,0 +1,61 @@
+{{Unavailable|type=location}}
+{{Location infobox
+|image = 
+<gallery>
+Wendigo's Refuge 2024.png |2024
+Wendigo's Refuge..png |2023
+</gallery>
+|floor = [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow]]
+|level = 21-350
+|type = Inhabited
+|theme = HalloweenEvents
+|inhabitants = *[[File:MinibossIcon.png|20px]] [[Enraged Wendigo]]}}
+==Overview==
+The '''Wendigo's Refuge''' is a mini-boss area of [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow 2023]], inhabited by only [[Enraged Wendigo|Enraged Wendigo.]]
+
+'''Wendigo's Refuge''' is a strange cave where the only occupant was the mini-boss. It was a spacious cave designed to help avoid his long-range skill.
+
+==Drops==
+===2024===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #6d0600" | Enemy
+! style="text-align:center; background-color: #6d0600" | Respawn Time
+! style="text-align:center; background-color: #6d0600" | Health
+! style="text-align:center; background-color: #6d0600" | Exp
+! style="text-align:center; background-color: #6d0600" | Damage
+! class="unsortable" style="text-align:center; background-color: #6d0600" | Vel
+! class="unsortable" style="text-align:center; background-color: #6d0600" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Enraged Wendigo]]'''
+|45s
+|250 Hits
+|4,812(0.01%)
+|7%
+|39,999-40,000
+| {{ItemIcon|Tsukuyomi}} {{ItemIcon|Death's Maelstorm}} {{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Crawling Spider Candy}} {{ItemIcon|Ghastly Ghost Candy}} {{ItemIcon|Spooky Eye Candy}} {{ItemIcon|Dreaded Skull Candy}} {{ItemIcon|Maiden's Tears}} {{ItemIcon|Cursed Bone}} {{ItemIcon|Cursed Energy}}
+|}
+
+===2023===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #a72c10" | Enemy
+! style="text-align:center; background-color: #a72c10" | Respawn Time
+! style="text-align:center; background-color: #a72c10" | Health
+! style="text-align:center; background-color: #a72c10" | Exp
+! style="text-align:center; background-color: #a72c10" | Damage
+! class="unsortable" style="text-align:center; background-color: #a72c10" | Vel
+! class="unsortable" style="text-align:center; background-color: #a72c10" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Enraged Wendigo]]'''
+|45s
+|250 Hits
+|300
+|8%
+|500-750
+|{{ItemIcon|Tsukuyomi}} {{ItemIcon|Death's Maelstorm}} {{ItemIcon|Galerik}} {{ItemIcon|Phantom Zephyr}}
+|}
+
+[[Category:Event]]
+[[Category:Locations]]
+[[Category:Spooky Hollow]]
+[[Category:Level 21]]
+[[Category:Level 350]]

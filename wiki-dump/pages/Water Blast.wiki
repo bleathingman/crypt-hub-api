@@ -1,0 +1,35 @@
+{{Ability_infobox
+|image = <gallery>
+Water Blast.png | Icon
+Water Blast ingame.gif | In-game
+Water Blast Pity.png | Pity
+WaterBlastInStudioEffect.gif | In-studio Effect
+</gallery>
+|type=Offensive Debuff
+|obtain=[[Leviathan]]
+|damage=75,000 or (4x weapon damage)
+|effect=Stun
+|cooldown=30s
+|duration=7 seconds
+|description=Charge up a water blast to shoot nearby targets doing 4x damage of your current weapon equipped or (75,000) if none are equipped. When a target is hit, they are temporarily stunned.|cost=15%}}
+==Overview==
+'''Water Blast''' is a universal [[Skills|skill]] dropped by [[Leviathan]].
+
+The drop rate for this skill is '''0.1% (1/1000)''', however, it is guaranteed to drop after '''500''' kills due to a unique pity system.
+
+'''As it is a skill, it cannot be traded.'''
+
+== Trivia ==
+* This skill was added to the game on '''October 20th, 2025'''.
+* It has its own separate freeze/stun timer from [[Everfrost Strike]]. This means that the freeze/stun duration of both '''Everfrost Strike''' and '''Water Blast''' can be stacked on top of each other back to back, effectively extending the freeze/stun duration to 17 seconds.
+* Enemies hit by this skill behave slightly differently to '''Everfrost Strike''' despite both skills having the same effect. '''Water Blast''' does not freeze enemy animations entirely, but '''Everfrost Strike''' does.
+* When PvPing a player, the player that gets hit by '''Water Blast''' has their movement speed set to 0. They can still perform actions such as jumping and using skills (including skills that manipulate movement).
+* On '''October 25th, 2025''', this skill was given a pity of 500.
+* This Skill is based on and references [https://onepiece.fandom.com/wiki/Fish-Man_Karate Fish-Man Karate] from [https://en.wikipedia.org/wiki/One_Piece One Piece].
+
+[[Category:Drop Item]]
+[[Category:Skills]]
+[[Category:Drop]]
+[[Category:Atlantis]]
+[[Category:F12.75]]
+[[Category:Pity]]

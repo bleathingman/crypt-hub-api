@@ -1,0 +1,55 @@
+{{ItemID}}
+{{Item infobox
+|name=Corrupted Svalinn
+|image=<gallery>
+Corrupted Svalinn.png | Icon
+Corrupted Svalinn gif.gif | In-game
+</gallery>
+|type=Accessory (Shield)
+|rarity=Burst
+|level=350
+|def=(Scaling) 30% of your best armor's base defense
+|obtain=[[Wave Defense Forge]]
+|abilities=*+70% Health Regeneration
+*+70% Stamina Regeneration
+|cost=Untradeable}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Burst}} level 350 accessory, crafted in the [[Wave Defense Forge]]. Uniquely, unlike other accessories in the game, it provides scaling defense equal to 30% of your best armor's '''base defense''' in your inventory. In addition, it grants the user a +70% health regeneration buff and +70% stamina regeneration buff.
+
+Scaling mechanic example: If the strongest armor the player gives 1,000 defense, '''Corrupted Svalinn''' will give 300. If they then obtain an armor that gives 2,000 defense, '''Corrupted Svalinn''' will now give 600. <small>(All armors are clean and upgradeable in this example)</small>
+<div style="border: 1px solid white; padding: 10px; text-align: center; border-radius: 4px; box-sizing: border-box; max-width: 100%; width: fit-content;">
+<math>\text{Shield Defense} = \text{Best Armor's Clean Defense} \times 0.3</math>
+<small>Only upgradeable armor is taken into account.</small></div>
+
+To craft, it requires 15 Million [[Vel]] as well as the following items:
+
+* 1 [[Svalinn]] {{ItemIcon|Svalinn}}
+* 1 [[Corrupted Flame]] {{ItemIcon|Corrupted Flame}}
+* 3 [[Elite Shard]] {{ItemIcon|Elite Shard}}
+* 1 [[Refined Remnant]] {{ItemIcon|Refined Remnant}}
+* 1 [[Ancient Data Chip]] {{ItemIcon|Ancient Data Chip}}
+* 2 [[Experimental Ore]] {{ItemIcon|Experimental Ore}}
+* 1 [[Infernal Ore]] {{ItemIcon|Infernal Ore}}
+* 2 [[Nuclear Ore]] {{ItemIcon|Nuclear Ore}}
+* 1 [[Radiated Ore]] {{ItemIcon|Radiated Ore}}
+* 10 [[Rare Shard]] {{ItemIcon|Rare Shard|image=Rare Shard.png}}
+* 20 [[Normal Shard]] {{ItemIcon|Normal Shard}}
+
+== Trivia ==
+
+* This accessory was added to the game on '''October 13th, 2026'''.
+* The previously strongest armor is {{HighestArmor}}, which gives {{#invoke:DamageCommas|commas|{{HighestArmorDefense}}}} defense <small>(while clean)</small> and {{#invoke:DamageCommas|commas|{{HighestArmorMaxDefense}}}} at +20, giving Corrupted Svalinn a staggering 214,500 defense, more than any other accessory added to date.
+* This item gives the highest amount of health regeneration and stamina regeneration for an accessory (as of '''October 19th, 2026''').
+
+[[Category:Shield]]
+[[Category:Burst]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Wave Defense Forge]]
+[[Category:Item]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Untradable]]
+[[Category:Accessory]]

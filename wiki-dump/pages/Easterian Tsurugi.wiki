@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = Easterian Tsurugi
+|type = Limited Katana
+|rarity = Legendary
+|dmg = Clean: 3,662
+Max: 7,324
+|abilities = 
++8% Stamina Regeneration
++15% Health Regeneration
+|obtain = [[Killer Bunny]]
+|level = 200
+|image=<gallery>
+EasterianTsurugi.png | Icon
+Easterian Tsurugi Ingame.png | In-Game
+</gallery>|crit=15%
+|description=|cost=No price found}}
+==Overview==
+'''Easterian Tsurgi''' is a Limited, <span style="color:#970DAA">Legendary</span> level 200 [[Item Database|Katana]], dropped by '''[[Killer Bunny]]''' in the [[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]. It has a 15% critical chance and deals 3,662 damage. When upgraded to +20, it does 7,324 damage. In addition, it grants its wielder a +8% stamina regeneration buff, and a +15% health regeneration buff.
+
+The drop rate for this item is 0.1%.
+
+==Trivia==
+* This weapon is designed and modelled by '''Yamikoza'''.
+
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Katana]]
+[[Category:Weapons]]
+[[Category:Egg Realm 2023]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 150]]
+[[Category:Mini-Boss Drop]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Items]]
+[[Category:Egg Realm]]

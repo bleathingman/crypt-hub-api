@@ -1,0 +1,25 @@
+{{ItemID}}
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Glacial Insight.png | Icon
+Glacial Insight in game.png | In-Game
+</gallery>|type=Spear|rarity=Tribute|level=1|dmg=Damage based on level.
++224 per level.|crit=60%|abilities=+35% Health Regeneration
++35% Stamina Regeneration|obtain=[[Gift System 2026|The Parting Gift]]}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a level 1 {{Tribute}} Spear, obtained from opening the [[Gift System 2026|The Parting Gift]] during the [[Gift System 2026|2026 Gift Hunt]]. That is craftable at the [[Crystal Forge|Crystal forge]] in [[Helmfirth]]. It has a 60% critical chance and deals damage based on the player's level (+224 per level+). In addition, it grants the user a +35% Health Regeneration and a +35% Stamina Regeneration buff.
+
+The drop rate for this item is '''100%''' when opening the '''Gift'''.
+== Trivia ==
+[[Category:Level 1]]
+[[Category:Tribute]]
+[[Category:Tributes]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Regeneration]]
+[[Category:Spear]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Craft Item]]
+[[Category:Weapons]]

@@ -1,0 +1,42 @@
+{{Location_infobox|theme = F10|image = Forgotten Wash.png|floor = [[Transylvania|F10]]|type = Inhabited|inhabitants = 
+* [[Winged Minion]]
+* [[Minion]]|level=92 - 98}}
+== Overview ==
+'''Forgotten Wash''' is an area in [[Transylvania]]. It is the spawn area for players.
+
+== Trivia ==
+* This is the easiest area to find exploiters in, usually they are flopped over either at the base of the stairs or on the spawn point.
+* The [[minion]]<nowiki/>[[minion|s]] in this area commonly come onto the spawn point and attack players.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #868f9c" | Enemy
+! style="text-align:center; background-color: #868f9c" | Respawn Time
+! style="text-align:center; background-color: #868f9c" | Health
+! style="text-align:center; background-color: #868f9c" | Exp
+! style="text-align:center; background-color: #868f9c" | Damage
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Vel
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Drops
+|-
+|[[Minion]]
+|30s
+|50,000
+|203
+|800
+|0 - 25
+|{{ItemIcon|Mercurius}}
+|-
+|[[Winged Minion]]
+|30s
+|60,000
+|218
+|825
+|0 - 25 
+|{{ItemIcon|Almace}} {{ItemIcon|Scarlet Veil Blade}} {{ItemIcon|Fleshrender}} 
+|}
+
+[[Category:Transylvania]]
+[[Category:F10]]
+[[Category:Locations]]
+[[Category:Level 92]]
+[[Category:Level 98]]

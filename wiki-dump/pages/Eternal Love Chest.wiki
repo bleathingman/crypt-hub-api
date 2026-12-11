@@ -1,0 +1,63 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Eternal Love Chest.png|centre|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Lover's Envy
+| icon = Lover's Envy.png
+| image1 = Lover's Envy In-game GIF.png
+| image2 = Lover's Envy GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Love Rush
+| icon = Love Rush.png
+| image1 = Love Rush In-game.png
+| image2 = Love Rush GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Virtual Love
+| icon = Virtual Love.png
+| image1 = Virtual Love In-game.png
+| image2 = Virtual Love GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Fierce Love
+| icon = Fierce Love..png
+| image1 = Fierce Love.png
+| image2 = Fierce Love GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Slumbering Affection
+| icon = Slumbering Affection..png
+| image1 = Slumbering Affection.png
+| image2 = Slumbering Affection GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Glistening Hearts
+| icon = Glistening Hearts.png
+| image1 = Glistening Hearts In-game.png
+| image2 = Glistening Hearts GIF.gif
+}}
+|}
+
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Rare]]
+[[Category:Common]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]

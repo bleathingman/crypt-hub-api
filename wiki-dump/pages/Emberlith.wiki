@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox|
+name={{PAGENAME}}|
+type=Limited FL Limited Longsword
+|rarity=Tribute|
+level=310
+|dmg=Damage based on level.
++105 per level|
+crit=28%|
+obtain=[[Eternal Domain Dungeon]]
+|abilities=*+29% Stamina Regeneration
+*+29% Health Regeneration
+|image=<gallery>
+Emberlith.png | Icon
+Emberlith. InGame1.png | In-game
+Emberliltheffect3.gif | Effect
+</gallery>
+|cost=}}
+== Overview ==
+'''{{PAGENAME}}''' is a level 310 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Longsword dropped by dropped by completing the [[Eternal Domain Dungeon]] during the 2025 Swordburst 2 x Fabled Legacy collaboration. It has a 28% critical chance and deals damage based on the player's level (+105 per level). In addition, it grants the user a +29% Stamina Regeneration and a +29% Health Regeneration buff.
+
+The drop rate for this item is '''0.04% (1/2,500)'''.
+<br style="clear:both;" />
+
+== Trivia ==
+* This weapon originates from the 9th dungeon "Ethereal Farlands" on '''[https://fabled-legacy-roblox.fandom.com/wiki/Emberlith Fabled Legacy]'''.
+* This weapon was added to the game on '''September 4th, 2025'''.
+* This weapon has a built-in aura. <small>(See effect for details)</small>
+* As of September 15th 2025, this weapon had a bug where it supposed to give +28% Health and Stamina Regen but on the "Stat Tab" it would give you +29% Health and Stamina Regen.
+* This weapon was untradeable when it was added to the game. It later became tradeable after the Swordburst 2 x Fabled Legacy collaboration ended on '''September 21st, 2025'''.
+
+[[Category:Items]]
+[[Category:Tribute]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 310]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Dungeon Drop]]
+[[Category:Damage Scaling]]

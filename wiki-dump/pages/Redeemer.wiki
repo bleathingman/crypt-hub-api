@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|type=Limited Cross <small>(Longsword)</small>
+|rarity=Rare
+|level=55
+|dmg=Clean: 555
+Max: 888
+|abilities=
+*+1% Health Regeneration 
+*+2% Stamina Regeneration 
+|crit=12%
+|obtain=*[[Egg Mimic]]
+|image=<gallery>
+Redeemer.png | Icon
+Redeemer1.png | In-Game
+</gallery>
+|description=
+|cost=None}}
+
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 55 longsword that was dropped by [[Egg Mimic]] in [[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]. It has a 12% critical chance and deals 555 damage. When [[Upgrading|upgraded]] to +15, it does 888 damage. In addition, it grants the user a +1% health regeneration and +2% stamina regeneration buff.
+
+The drop rate for this item was 1%.
+
+==Trivia==
+*Giant upside-down '''Redeemers''' can be seen around the map.
+*The cross seems to be not centered when sheathing two of them.
+*The name and shape of this weapon are a reference to Jesus Christ of Nazareth.
+
+[[Category:Weapons]]
+[[Category:Longsword]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Rare]]
+[[Category:Drop Item]]
+[[Category:Level 55]]
+[[Category:Stamina]]
+[[Category:Regeneration]]
+[[Category:1HSword]]
+[[Category:Health]]
+[[Category:Egg Realm 2023]]
+[[Category:Egg Realm]]
+[[Category:Items]]

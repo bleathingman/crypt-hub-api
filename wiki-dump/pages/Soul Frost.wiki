@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = Soul Frost
+|image = <gallery>
+Soul Frost1.png | Icon
+Soul Frost in-game.png | In-game
+SoulFrost Pity.png | Pity
+</gallery>
+|type = Scythe
+|level = 450
+|rarity = Tribute
+|crit = 38%
+|dmg = Damage based on level.<br>+200 per level
+|obtainment = [[Terror Incarnātus, The Eldritch Unbound]]
+|abilities =
+* 50% Health Regeneration
+* 38% Stamina Regeneration
+|description =}}
+'''Soul Frost''' is a level 450 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Scythe dropped by [[Terror Incarnātus, The Eldritch Unbound]] in [[Permafrost Purgatory]]. It has a 38% critical chance and scales by +200 damage every player level. This weapon can not be upgraded to do more damage. In addition, it grants the user a +50% health and 38% stamina regeneration buff.
+
+The drop rate for this item is 0.02% (1/5,000). However, it is guaranteed to drop after 450 kills from the pity system.
+==Trivia==
+*On '''March 8th, 2026''', the drop rate of this item changed from '''0.01%''' to '''0.02%'''.
+
+[[Category:Event]]
+[[Category:Tribute]]
+[[Category:Items]]
+[[Category:Scythe]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Permafrost Purgatory]]
+[[Category:Level 450]]
+[[Category:Damage Scaling]]
+[[Category:Pity]]

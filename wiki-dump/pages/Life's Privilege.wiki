@@ -1,0 +1,49 @@
+{{ItemID}}
+{{Item_infobox
+| name= Life's Privilege
+| type= Greatsword <small>(Axe)</small>
+| rarity= Tribute
+| level= 75
+| dmg= Clean: 2,500
+Maxed: 5,000
+| crit= 11%
+| obtain= •[[Chests|Gold Chests in Blooming Plateau]]
+•[[Hippogriff]]
+| abilities = 4% Stamina Regeneration
+| image = <gallery>
+Rhitta.png | Icon
+Life'sPrivilegeInGame.png | In-game
+Life's Privilege Aura Effect GIF.gif | Aura Effect
+Rhitta 7DS.png | Anime
+</gallery>
+|cost=}}
+==Overview==
+'''Life's Privilege''' is a level 75 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Greatsword (Axe) dropped by the [[Chests|Gold Chests]] (in F8 only) and [[Hippogriff]] in [[Blooming Plateau]]. It has an 11% critical chance and does 2,500 damage. When upgraded to +20, it does 5,000 damage. In addition, it grants the user a +4% Stamina Regeneration buff.
+
+The drop rate for this item is:
+*0.01% (1/10,000) from [[Chests|Gold Chests]]. [[File:Golden Chest.png|20x20px]]
+*0.01% (1/10,000) from [[Hippogriff]]. [[File:MinibossIcon.png|20x20px]]
+
+==Trivia==
+*This weapon is a reference to [https://nanatsu-no-taizai.fandom.com/wiki/Escanor Escanor]'s [https://nanatsu-no-taizai.fandom.com/wiki/Rhitta Divine Axe Rhitta] from the [https://nanatsu-no-taizai.fandom.com/wiki/Seven_Deadly_Sins Seven Deadly Sins anime].
+**In the anime, Rhitta is wielded as a 1-handed axe, but in the game it's a 2-handed weapon.
+*It shares the same method of obtainment as the [[Stick]] from [[Sector-235]], both dropping from a single chest type, the only difference is '''Gold Chest''' having multiple spawn locations.
+**As of '''December 12th, 2023''', [[Ryu]] was added after, making it 3 items with the same obtainment.
+*This weapon used to deal 10,000 damage at clean and 20,000 damage at max. This was nerfed to its current 2,500 clean and 5,000 max on '''October 7th, 2024'''.
+*The drop rate was buffed from 0.0001% to the current 0.0028% during '''December 25th, 2023'''.
+**This was further increased to 0.003% on '''August 22nd, 2024'''.
+**This was further increased to 0.01% on '''October 7th, 2024'''
+***In addition, '''Life's Privilege''' became untradeable and no longer provided you with the [[Cosmetic Tags|Cosmetic Tag]].
+****It became tradeable again on '''September 27th, 2025'''.
+
+[[Category:Level 75]]
+[[Category:Blooming Plateau]]
+[[Category:Tributes]]
+[[Category:Greatsword]]
+[[Category:Axe]]
+[[Category:Weapons]]
+[[Category:F8]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Drop Item]]
+[[Category:Tribute]]

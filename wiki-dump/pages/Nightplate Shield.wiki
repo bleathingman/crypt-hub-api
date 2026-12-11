@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Item infobox
+|type = Accessory (Shield)
+|image = <gallery>
+Nightplate Shield.png | Icon
+NightplateIngame.png | In-game
+</gallery>
+|def = 1,800
+|level = 96
+|abilities =
+* +2% Health Regeneration
+* +2% Stamina Regeneration
+|rarity = Rare
+|obtain = [[Undead Servant]]
+| description = 
+}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 96 accessory, dropped by [[Undead Servant|Undead Servants]] in [[Transylvania]]. It has 1,800 defense and grants +2% health and stamina regeneration buffs.
+
+This is used in crafting [[Positive Shield]].
+
+The drop rate for this item is 1%.
+
+== Trivia ==
+
+* '''Nightplate Shield''' was originally a scrapped shield that was forgotten about until its re-introduction in August 2022.
+*This is the second shield to drop from a regular enemy, after [[Ashrune Shield]].
+*This shield's name is very similar to [[Deathplate]], potentially causing some confusion as to whether this is an armor or accessory.
+
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Rare]]
+[[Category:Drop Item]]
+[[Category:Shields]]
+[[Category:F10]]
+[[Category:Level 96]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Transylvania]]
+[[Category:Health]]

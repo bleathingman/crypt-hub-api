@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item_infobox
+| name= Cosmic Fragment
+| type= Great Axe <small>(Greatsword)</small>
+| rarity= Tribute
+| level= 1
+| dmg= Clean: 15,000
+Max: 30,000
+| crit= 18%
+| obtain= Special Event
+| abilities = *1% Health Regeneration
+*1% Stamina Regeneration
+| image = <gallery>
+Cosmic Fragment.png | Icon
+Cosmic fragment.png | In-game
+cosmic fragment swing trail.gif | Swing Effect
+Cosmic Fragment Close Up Effect.gif | Closed-Up
+</gallery>
+|cost=Untradable}}
+==Overview==
+'''Cosmic Fragment''' is a level 1 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] greataxe. It has an 18% critical chance and does 15,000 damage. When upgraded to +20 it does 30,000 damage. In addition, it grants the user a +1% Health and Stamina Regeneration buff.
+
+This weapon was made by [Https://www.roblox.com/users/33903799/profile D0nutcrazy].
+
+==Trivia==
+* This weapon can only be obtain through '''Special Event''' hosted through Swordburst 2 Discord Server
+
+[[Category:Greatsword]]
+[[Category:Tributes]]
+[[Category:Tribute]]
+[[Category:Event Item]]
+[[Category:Contributor Weapon]]
+[[Category:Level 1]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]
+[[Category:Weapons]]

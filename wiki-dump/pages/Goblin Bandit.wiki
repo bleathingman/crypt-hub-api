@@ -1,0 +1,30 @@
+{{Unavailable|type=mob|desc=The [[w:c:Roblox:Roblox Heroes (2018)|Roblox Heroes event]] is over.}}
+{{Mob infobox
+|found = [[Destroyed Arcadia]]
+[[Goblin Hideout]]
+|hp = 12 Hits
+|exp = 7
+|vel = 5-21
+|image = Goblin Bandit.png
+|dmg=
+*8% [[Destroyed Arcadia]]
+*6% [[Goblin Hideout]]
+|type=Event Mob}}
+
+==Overview==
+The <b>{{PAGENAME}}</b> is one of the inhabitants of [[Destroyed Arcadia]] and [[Goblin Hideout]]. They give 7 Exp and 5 - 21 Vel when killed.
+
+== Trivia ==
+* The '''Goblin Bandit''' is similar to the [[Minion]] in [[Transylvania]]
+** This is because the '''Minion'''<nowiki/>'s model is an edited version of the '''Goblin Bandit'''
+
+<br />
+[[Category:Mobs]]
+[[Category:Event]]
+[[Category:F1]]
+[[Category:Arcadia]]
+[[Category:Virhst Woodlands]]
+[[Category:Goblin Hideout]]
+[[Category:Destroyed Arcadia]]
+[[Category:Mob]]
+[[Category:Event Mob]]

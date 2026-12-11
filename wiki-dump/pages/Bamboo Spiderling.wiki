@@ -1,0 +1,34 @@
+{{Mob infobox
+|found =
+*[[Hidden Wilds]]
+*[[Catacombs]] 
+*[[The Ever Reaching Tropics]]
+*[[Rotted Guardhouse]]
+*[[Catacombs (Powers Event)]]
+|type = Mob
+|respawn time = 30s 
+|hp = 3,000
+|dmg = 350
+|exp = 150
+|vel = 50 - 75
+|image = <gallery>
+Bamboo.png | Original
+Spiderlingv2.png | Catacombs
+</gallery>}}
+== Overview ==
+The '''Bamboo Spiderling''' is a mob found in the [[Hidden Wilds]]. It has 3,000 HP and spawns every 30 seconds.
+
+When defeated, the player will obtain 150 [[Experience]] and 50 - 75 [[Vel]].
+
+== Trivia ==
+* The '''Bamboo Spiderling''' is similar to the trapdoor spiderling in ''Shard Online.''
+* The '''Bamboo Spiderling''' is a smaller variation of the [[Bamboo Spider]].
+[[Category:Mobs]]
+[[Category:F4]]
+[[Category:Hidden Wilds]]
+[[Category:Event Catacombs]]
+[[Category:Dungeon]]
+[[Category:Catacombs]]
+[[Category:The Ever Reaching Tropics]]
+[[Category:Rotted Guardhouse]]
+[[Category:Spider]]

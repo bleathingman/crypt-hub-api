@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Maiden's Weep.png | Icon
+Maiden's Weep in game new.png | In-game
+Maiden's Weep Effect 2.gif | Aura Effect
+Maiden's Weep In-game.png | In-game (Old)
+Maiden's Weep Aura GIF.gif | Aura Effect (Old)
+</gallery>|type=Limited Spear|rarity=Tribute|level=300|dmg=Damage based on level.
++150 per level|crit=35%|abilities=
+*+30% Stamina Regeneration
+*+30% Health Regeneration|cost=None|obtain=[[Crystal Forge]]|description=}}
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 300 '''Spear''', crafted in the [[Crystal Forge]]. It has a 35% critical chance. This weapon can not be upgraded to deal more damage. In addition, it grants the user a 30% health/stamina regeneration buff, as well as a [[Cosmetic Tags|Cosmetic Tag]] if you gather the 4 tributes from the [[The Forge|Spooky Hollow forge]].
+
+To craft, it requires:
+
+*X1,250 [[Spooky Craft Items|Cursed Energy]] [[File:Cursed Energy.png|20x20px]]
+*X2 [[Spooky Craft Items|Upper Wings of Primordial Terror]] [[File:Upper Wings of Primordial Terror.png|20x20px]]
+*X10 [[Spooky Craft Items|Maiden's Tears]] [[File:Maiden's Tears.png|20x20px]]
+*X1,800 [[Candies|Crawling Spider Candy]] [[File:Crawling Spider Candy.png|20x20px]]
+*X1,800 [[Candies|Dreaded Skull Candy]] [[File:Dreaded Skull Candy.png|20x20px]]
+*X1,800 [[Candies|Ghastly Ghost Candy]] [[File:Ghastly Ghost Candy.png|20x20px]]
+*X1,800 [[Candies|Spooky Eye Candy]] [[File:Spooky Eye Candy.png|20x20px]]
+*X1 [[Maiden's Weep (Sealed)]] [[File:Maiden's Weep (Sealed).png|20x20px]]
+
+==Trivia==
+* This weapon has a statue of a lady crying as the handle, giving meaning to the name of the weapon.
+*This weapon was buffed on December 2nd, 2024 from 56,000 damage at level 400 and 30% crit.
+.
+[[Category:Tribute]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Crystal Forge]]
+[[Category:Item]]
+[[Category:Spooky Hollow]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Level 400]]
+[[Category:Untradable]]
+[[Category:Spear]]
+[[Category:Damage Scaling]]

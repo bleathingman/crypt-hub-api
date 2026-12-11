@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Voided Embrace Shield.png | Icon
+Voided Embrace Shield In-game.png | In-game
+</gallery>
+|type = Shield <small>(Accessory)</small>
+|rarity = Legendary
+|level = 60
+|def = 925
+|obtain = [[Frogazoid]]
+|abilities = *+3% Health Regeneration
+*+4% Stamina Regeneration
+|desc=|description=TBA|cost=None}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 60 accessory, dropped from [[Frogazoid]] in [[Entoloma Gloomlands]]. It has 925 defense and grants a +3% health regeneration buff and +4% stamina regeneration buff.
+
+The drop rate for this item is 0.25% (1/400).
+
+== Trivia ==
+
+* This item was added to [[Frogazoid|Frogazoid's]] drop pool on '''March 26th, 2025'''.
+* The type of '''Voided Embrace Shield''' is labeled a "Shield" instead of an accessory.
+**This already happens with [[Geryon]], the shield that [[Atheon]] drops.
+* Despite this shield dropping from a mini-boss, it has the same drop-rate as a main boss.
+* Oddly enough, this shield is only level 60, when the [[Righteous Shield]] from [[Smashroom the Mushroom Behemoth]] is level 65. This is possibly to consider the easy accessibility to [[Frogazoid]] when entering [[Entoloma Gloomlands]].
+* This is the '''only''' level 60 <span style="color:#970DAA">Legendary</span> item in the game as of '''April 4th, 2025'''.
+
+[[Category:Legendary]]
+[[Category:Accessory]]
+[[Category:Level 60]]
+[[Category:Entoloma Gloomlands]]
+[[Category:F7]]
+[[Category:Drop Item]]
+[[Category:Mini_Boss_Drop]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Items]]
+[[Category:Shields]]
+[[Category:Shield]]

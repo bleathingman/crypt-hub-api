@@ -1,0 +1,65 @@
+
+{{Location_infobox|name = Furnace Room|image = Furnace Room.png|floor = [[Transylvania|F10]]|type = Inhabited|inhabitants = *[[Minion]]
+*[[Winged Minion]]
+*[[Wendigo]]
+*[[Clay Giant]]|theme = F10|level=92 - 98}}
+== Overview ==
+The '''Furnace Room''' is an area inside of the [[Eve Citadel]].<br>
+It consists of a large area with ramps at the entrance to get down, some platforms to get to the other side of the area and the next door which leads to another area of the [[Main Hall]].
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #868f9c" | Enemy
+! style="text-align:center; background-color: #868f9c" | Respawn Time
+! style="text-align:center; background-color: #868f9c" | Health
+! style="text-align:center; background-color: #868f9c" | Exp
+! style="text-align:center; background-color: #868f9c" | Damage
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Vel
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Drops
+|-
+|[[Minion]]
+|30s
+|50,000
+|203
+|800
+|0 - 25
+|{{ItemIcon|Mercurius}}
+|-
+|[[Winged Minion]]
+|30s
+|60,000
+|218
+|825
+|0 - 25 
+|{{ItemIcon|Almace}} {{ItemIcon|Scarlet Veil Blade}} {{ItemIcon|Fleshrender}} 
+|-
+|[[Clay Giant]]
+|30s
+|95,000
+|337
+|1,000 
+|25 - 100
+|{{ItemIcon|Cursed Cleaver}}{{ItemIcon|Blood Diamond}}
+|-
+|[[Wendigo]] 
+|30s
+|107,500
+|263
+|1,000
+|10 - 35
+|{{ItemIcon|Mystic Gemblade}} {{ItemIcon|Deity's Might}} {{ItemIcon|Deathplate Armor}}
+|}
+
+==Trivia==
+*This area is great for safe farm [[Wendigo]] drops since they spawn at the other side of the area and, if you are weak, you can jump in the little steps and kill '''Wendigos''' without taking damage.
+*Falling into the pit in the middle of the room does not kill players or teleport them back to the beginning of the dungeon but instead traps them until they reset themselves.
+*This is one of the few areas that involve parkour in it. One of them being [https://swordburst2.fandom.com/wiki/Burning_Abyss Burning Abyss.]
+
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Dungeon]]
+[[Category:Locations]]
+[[Category:Eve Citadel]]
+[[Category:Level 92]]
+[[Category:Level 96]]
+[[Category:Level 98]]

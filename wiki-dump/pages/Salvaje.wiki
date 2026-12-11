@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Salvaje.png | Icon
+Salvaje-IG.png | In-game
+</gallery>
+|type = Rapier
+|obtain =
+[[Rotling]]
+|level = 40
+|rarity = Rare
+|crit = 11%
+|dmg = Clean: 315
+Max: 504
+|cost=None}}
+
+== Overview==
+'''Salvaje''' is a <span style="color:#117CAE">Rare</span> level 40 rapier, dropped by [[Rotling|Rotlings]] in [[Hidden Wilds]]. It has an 11% critical chance and does 315 damage. When [[Upgrading|upgraded]] to +15, the Salvaje does 504 damage.
+
+The drop rate for this item is 1.5%.
+
+== Trivia ==
+*'''Salvaje''' is Spanish for 'wild.'
+*This weapon has a similar appearance to [[Emerald Strike]] and [[Eterna]].
+*It was initially meant to be <span style="color:#117CAE">Rare</span> like '''Emerald Strike''' and '''Eterna''', but was actually <span style="color:#2BAA44">Uncommon</span> on release which allowed many players to upgrade it easily. It became rare on '''November 11th, 2017''', though the players who had upgraded their '''Salvaje''' when it was <span style="color:#2BAA44">Uncommon</span> kept their upgrades on it.
+*In early access, sometimes when you obtained this rapier, you would glitch out of the game, and then when you would join back, the rapier's info had been turned into question marks.
+*This sword's pommel is extremely similar to [[Rigormortis]]' and [[Hellreaver]]'s.
+
+<br />
+[[Category:Rapier]]
+[[Category:F4]]
+[[Category:Drop Item]]
+[[Category:Level 40]]
+[[Category:Weapons]]
+[[Category:Rare]]
+[[Category:Hidden Wilds]]
+[[Category:Mini-Boss Drop]]
+[[Category:Items]]

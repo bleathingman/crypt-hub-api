@@ -1,0 +1,24 @@
+{{NoItem}}
+{{Unobtainable}}
+{{Item infobox|name=Crimson Flame Body Aura|image=<gallery>
+Crimson Flame Body Aura.png | Icon
+crimson flame front.png | In-game Front
+crimson flame back.png | In-game back
+Crimson Flame BA Effect.gif|Effect
+</gallery>|type=Skin|rarity=Rare|level=0|obtain=[[Crimson Bundle]]}}
+
+== Overview ==
+'''Crimson Flame Body Aura''' is a <span style="color:#117CAE">Rare</span> level 0 aura, obtained from [[Crimson Bundle]].
+
+== Trivia ==
+
+[[Category:Accessory]]
+[[Category:Rare]]
+[[Category:Level 1]]
+[[Category:Aura]]
+[[Category:Event Item]]
+[[Category:Items]]
+[[Category:Event]]
+[[Category:Level 0]]
+[[Category:Items]]
+[[Category:Burst Store]]

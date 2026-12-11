@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Item infobox
+|name=Abyssal Wanderer
+|image=<gallery>
+Abyssal Wanderer.png | Icon
+abyssal_wanderer_front.png | In-game (Front)
+abyssal_wanderer_back.png | In-game (Back)
+</gallery>
+|type=Armor
+|rarity=Rare
+|level=265
+|def=Clean: 106,000
+Max: 148,400
+|abilities=* +8% Health Regeneration
+* +8% Stamina Regeneration
+|obtain=[[Failed Experiment]]
+|description=TBA}}
+==Overview==
+'''Abyssal Wanderer''' is a level 265 <span style="color:#117CAE">Rare</span> armor, dropped by [[Failed Experiment]] in [[Sector-235]]. At base, it has a defense of 106,000 When [[Upgrading|upgraded]] to +15, it provides the player 148,400 defense. In addition, it grants the user a 8% health regeneration buff and a 8% stamina regeneration.
+
+The drop rate for this item is 1%.
+
+==Trivia==
+
+[[Category:Rare]]
+[[Category:Armor]]
+[[Category:Level 265]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]

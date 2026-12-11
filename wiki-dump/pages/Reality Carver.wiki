@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name={{PAGENAME}}|type=Limited FL Spear|rarity=Legendary|level=80|dmg=Damage based on level. +23 per level.|crit=10%|obtain=*[[Guardian's Vessel]]
+*[[Eternal Domain Dungeon]]|image=<gallery>
+Reality Carver Icon.png | Icon
+reality cleaver.png | In-game
+Reality Carver Effect.gif | Effect
+</gallery>|cost=|abilities=*+10% health regeneration
+*+10% stamina regeneration}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 80 Spear dropped by [[Guardian's Vessel]] in [[Eternal Domain]] or [[Eternal Domain Dungeon]] during the 2025 Swordburst 2 x Fabled Legacy collaboration. It has a 10% critical chance and deals damage based on the player's level (+23 per level). This weapon cannot be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a +10% health regeneration buff and a +10% stamina regeneration buff.
+
+*The drop rate for this item is '''0.4% (1/250)''' from [[Guardian's Vessel]] on [[Eternal Domain]].
+*The drop rate for this item is '''1% (1/100)''' from [[Eternal Domain Dungeon]].
+
+== Trivia ==
+* This sword is the original cosmetic weapon of [https://fabled-legacy-roblox.fandom.com/wiki/Cosmetics/Event_Cosmetics#Infinite_Battlepass_Cosmetics Fabled Legacy].
+** And it originally came from the season 1 Infinite Battlepass from [https://fabled-legacy-roblox.fandom.com/wiki/Cosmetics/Event_Cosmetics#Infinite_Battlepass_Cosmetics Fabled Legacy].
+* This weapon was added to the game on '''August 16th, 2025.'''
+* This weapon has a built-in aura. <small>(See effect for details)</small>
+* This weapon was classified as a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] upon release. It was later changed to <span style="color:#970DAA">Legendary</span> within 24 hours.
+* This weapon was untradeable when it was added to the game. It later became tradeable after the Swordburst 2 x Fabled Legacy collaboration ended on '''September 21st, 2025'''.
+
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Mini-Boss Drop]]
+[[Category:Spear]]
+[[Category:Level 80]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Damage Scaling]]

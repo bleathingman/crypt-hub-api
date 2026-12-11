@@ -1,0 +1,29 @@
+{{ItemID}}
+{{Item_infobox|name=Photon Scythe|type=Scythe|rarity=Legendary|level=200|dmg=Clean: 3,662
+Maxed: 7,324|crit=18%|obtain=[[Duality Reaper]]|image=<gallery>
+Photon Scythe.png | Icon
+PhotonScytheyes.png | In-game (Current Animation)
+Photon scythe ingame.png | In-game (Old)
+</gallery>|abilities=*-3% Health Regeneration
+*+13% Stamina Regeneration}}
+==Overview==
+'''Photon Scythe''' is a <span style="color:#970DAA">Legendary</span> level 200 scythe dropped by the [[Duality Reaper]] in [[Hypersiddia]]. It has an 18% critical chance and deals 3,662 damage. When upgraded to +20, it does 7,324 damage. In addition, it grants the user +13% stamina regeneration buffs, but also a -3% health regeneration debuff.
+
+The drop rate for this item is 0.125%.
+==Trivia==
+*Upon release, this scythe had a critical chance of 0%. This was fixed shortly after in a minor patch alongside several of the other weapons that were added with it.
+*Like the other level 200 weapons, despite being a higher level than [[Nyarus Pendelum]] and [[Azureveil Strikeblade]], it does less damage than them.
+*Despite sharing the term "photon," it does not resemble the [[Photon Claymore]] or [[Photon Spear]], having a completely different style.
+**Although potentially coincidental, it may have been due to its color scheme before release. The '''Photon Scythe''' was originally a scrapped design and was blue rather than lilac.
+
+[[Category:Drop Item]]
+[[Category:Legendary]]
+[[Category:Level 200]]
+[[Category:Hypersiddia]]
+[[Category:Scythe]]
+[[Category:F11]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]

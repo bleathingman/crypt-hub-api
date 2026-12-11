@@ -1,0 +1,64 @@
+{{ItemID}}
+{{Item infobox|name=Red Crafter's Outfit|image=<gallery>
+Red Crafter's Outfit.png | Icon
+RedCraftFront.png | In-game (Front)
+RedCraftBack.png | In-game (Back)
+</gallery>|type=Attire <small>(Armor)</small>|rarity=Burst|level=250|def=Clean: 70,712
+Max: 98,996|abilities=* 40% Health Regeneration
+*10% Stamina Regeneration|obtain=*[[Crystal Forge]]
+*<s>[[Chests|Halloween Chest]]</s> <small>(formerly)</small>|cost = Untradable|description=A classy and striking uniform that imbues those who wear it with an unmatched vitality.}}
+
+==Overview ==
+The Red Crafter's Outfit is a level 250 <span style="color:#340001">Burst</span> attire crafted in the [[Crystal Forge]]. At base, it has a defense of 70,712. When [[Upgrading|upgraded]] to +25, it provides the player 98,996 defense. In addition, it grants the user a 40% health regeneration buff and a 10% stamina regeneration buff, as well as a [[Cosmetic Tags|Cosmetic Tag]], if you collect this attire and its four [[Item Database|counterparts]].
+
+To craft this, it requires non-upgraded items of the following: 
+*One [[Upgrade Crystal|Burst Upgrade Crystal]]. {{ItemIcon|Burst Upgrade Crystal}}
+*Five [[Upgrade Crystal|Legendary Upgrade Crystals]]. {{ItemIcon|Legendary Upgrade Crystal}}
+*One [[Dragonskull Robe]]. {{ItemIcon|Dragonskull Robe}}
+*One [[Purple Crafter’s Outfit]]. [[File:Purple Crafter’s Outfit.png|25px]]
+
+It also costs 1.25 Million (1,250,000) [[Vel]] to craft.
+
+==Trivia ==
+*As of '''November 25th, 2022''', This Armor has been buffed as the original Halloween Legendary nerfs were reverted.
+**Interestingly, this armor appears to be one of the only items that does not suffer from a scaling issue.
+* This armor is an edited version of [[Crafter's Outfit]]
+**This edit was done by [https://www.roblox.com/users/66126618/profile EndlessTriad], with the original '''Crafter's Outfit''' texture being by [https://www.roblox.com/users/266280/profile Blotnik].
+**Notable differences include the different coloration, the bandages on the left arm and the different pockets.
+**This item's design was created for [https://www.roblox.com/users/186380572 PeriDraws] to portray his character 'Rika Bluesteel Steampunk' from his web series '''BrokenLens'''. The texture itself is used as their alternate outfit, with a blue counterpart being in his game [https://www.roblox.com/games/5968698969 Seenu Battlegrounds].
+**It was still obtainable through Halloween Chests even after the rarity change from <span style="color:#970DAA">Legendary</span> to <span style="color:#340001">Burst</span>, making it the only <span style="color:#340001">Burst</span> Item that can be acquired through drops before [[Undying Flame Essence]] was added to the game.
+***The drop chance for this item was 0.05%
+**"'''Orange Whal Leather Cloak'''" was originally going to take '''Red Crafter's Outfit''' place but was cancelled
+*This armor was originally intended to be replaced to be an aura, but that decision was ultimately cancelled.
+*This used to be the best armor for health regeneration in the game, now being surpassed by [[Negative Suit]] by 2%.
+**'''Negative Suit''' additionally has nearly 4x more defense, making it much more viable.
+**The regeneration values were updated so that the larger percentage is on top in '''Version 173'''.
+***'''Version 173''' also gave it 1% more health regeneration. 
+****During '''December 24th, 2022''', the regeneration of '''Negative Suit''' was severely nerfed so this is once again the best for health regen.  
+*****During the rework to the crafters armors, this item gained an additional 24% health regeneration. The new max health regen attained is using [[Red Crafter's Outfit]] (+40%) and 2 [[Dracula's Cape]] (+100%) and 2 [[Galactic Demolisher]] (+100%) for a staggering total of +240%.
+*****However, the extra regen is irrelevant due to it capping at 200%.
+*This [[:Category:Craft Item|Craft Item]] gets its crafters outfit design from the other crafters outfits, and the red color from the other half of the items in the crafting process.
+*This is the 3rd and both the most powerful and rarest crafters variant that has been added to the game.
+**It is also the 2nd crafters variant to drop from a chest.
+***Additionally it is the only one to be craftable.
+*As of the 2023 Easter Event, '''Red Crafter's Outfit''' defense was buffed to 20,291, making it the fourth strongest armor in the game.
+*The recipe for '''Red Crafter's Outfit''' broke in '''Version 182''' along with '''Negative Suit'''.
+**This has since been fixed in '''Version 183.'''
+*The recipe has changed and has received a defense buff in '''Version 184'''. 
+[[Category:Attire]]
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Stamina]]
+[[Category:Regeneration]]
+[[Category:Spooky Hollow]]
+[[Category:Health]]
+[[Category:Burst]]
+[[Category:Crystal Forge]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Level 175]]
+[[Category:Untradable]]
+[[Category:Items]]
+[[Category:Crafter's]]

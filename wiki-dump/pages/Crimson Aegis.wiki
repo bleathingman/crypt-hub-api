@@ -1,0 +1,21 @@
+{{ItemID}}
+{{Unobtainable|desc=This item is <b>not obtainable</b>}}
+{{Item infobox|name=Crimson Aegis|image=<gallery>
+Crimson Aegis.png | Icon
+crimson aegis.png | In-game
+Crimson Aegis Effect.gif|Effect
+</gallery>|type=Accessory (Shield)|rarity=Rare|level=1|def=250|obtain=[[Crimson Bundle]]}}
+
+== Overview ==
+'''Crimson Aegis''' is a level 1 <span style="color:#117CAE">Rare</span> shield that is obtained from the [[Crimson Bundle]]. It has 250 defense and grants the user a +35% health and stamina regeneration buff.
+
+[[Category:Accessory]]
+[[Category:Rare]]
+[[Category:Level 1]]
+[[Category:Shield]]
+[[Category:Event Item]]
+[[Category:Items]]
+[[Category:Event]]
+[[Category:Level 1]]
+[[Category:Items]]
+[[Category:Burst Store]]

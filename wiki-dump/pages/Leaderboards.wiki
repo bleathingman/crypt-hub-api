@@ -1,0 +1,122 @@
+{{DISPLAYTITLE:Leaderboards}}
+<templatestyles src="LBBoard/styles.css" />
+<div style="text-align:center;margin:8px 0 18px;">
+<div style="font-size:12px;letter-spacing:4px;color:#e6c36a;">WAVE DEFENSE · LEADERBOARDS</div>
+<div style="font-size:32px;font-weight:800;color:#fff8e8;text-shadow:0 0 18px rgba(230,195,106,.4);">Season 0</div>
+<div style="margin-top:6px;color:#b8c9d4;font-size:14px;">Claim weekly rewards from [[Helmfirth#Ace, The Champion|Ace]] in Helmfirth.</div>
+</div>
+
+Weekly boards reset every week. All Time / Season 0 boards do not reset; those rewards can only be earned once.
+
+== Rankings ==
+<tabber>
+|-|Week 7=
+{{#tag:tabber
+|Weekly Waves={{LBWaves7}}
+{{!}}-{{!}}Weekly Elite Waves={{LBElite7}}
+}}
+|-|Week 6=
+{{#tag:tabber
+|Weekly Waves={{LBWaves6}}
+{{!}}-{{!}}Weekly Elite Waves={{LBElite6}}
+}}
+|-|Week 5=
+{{#tag:tabber
+|Weekly Waves={{LBWaves5}}
+{{!}}-{{!}}Weekly Elite Waves={{LBElite5}}
+}}
+|-|Week 4=
+{{#tag:tabber
+|Weekly Waves={{LBWaves4}}
+{{!}}-{{!}}Weekly Elite Waves={{LBElite4}}
+}}
+|-|Week 3=
+{{#tag:tabber
+|Weekly Waves={{LBWaves3}}
+{{!}}-{{!}}Weekly Elite Waves={{LBElite3}}
+}}
+|-|Week 2=
+{{#tag:tabber
+|Weekly Elite Waves={{LBElite2}}
+}}
+|-|Week 1=
+{{#tag:tabber
+|Weekly Waves={{LBWaves1}}
+{{!}}-{{!}}Weekly Elite Waves={{LBElite1}}
+}}
+</tabber>
+
+== Aura rewards ==
+Each Tribute aura comes with its matching body aura. Weekly boards also give two copies of the weapon aura. Season 0 boards pay the set once to the top '''50'''.
+
+<div style="text-align:center;font-size:12px;letter-spacing:3px;color:#e6c36a;margin:18px 0 8px;">WEEKLY BOARDS</div>
+<div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:14px;max-width:740px;margin:0 auto;">
+<div style="box-sizing:border-box;width:226px;display:flex;flex-direction:column;align-items:center;padding:14px 12px 12px;border-radius:14px;border:1px solid #7ad7a0;background:linear-gradient(180deg,#163024,#0e1012);text-align:center;">
+<div style="font-size:11px;letter-spacing:1.5px;color:#9ee7b8;">WEEKLY WAVES · #1–20</div>
+<div style="display:flex;align-items:center;justify-content:center;gap:8px;margin:10px 0 8px;min-height:44px;">[[File:Natures Bloom Aura.png|40px|link=https://swordburst2.fandom.com/wiki/Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense_]]<span style="font-size:15px;font-weight:800;line-height:1.2;"><span class="plainlinks">[https://swordburst2.fandom.com/wiki/Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense_ <span style="color:#fff8e8;">Natures Bloom Aura</span>]</span></span></div>
+<div style="width:100%;height:150px;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:10px;background:rgba(0,0,0,.3);">[[File:Natures Bloom Aura in-game.gif|200x140px|link=https://swordburst2.fandom.com/wiki/Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense_]]</div>
+<div style="width:100%;height:110px;margin-top:8px;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:10px;background:rgba(0,0,0,.3);">[[File:Natures Bloom Body Aura in-game.gif|180x100px|link=https://swordburst2.fandom.com/wiki/Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense_]]</div>
+<div style="margin-top:6px;font-size:12px;color:#9ee7b8;">Natures Bloom Body Aura</div>
+<div style="margin-top:auto;width:100%;padding-top:8px;border-top:1px solid rgba(122,215,160,.25);font-size:12px;color:#e8e8e8;"><b>Title:</b> Natures Grace<br>Weapon aura ×2 · 35 Vel Crystal</div>
+</div>
+
+<div style="box-sizing:border-box;width:226px;display:flex;flex-direction:column;align-items:center;padding:14px 12px 12px;border-radius:14px;border:1px solid #c45cff;background:linear-gradient(180deg,#2a1030,#0e1012);text-align:center;">
+<div style="font-size:11px;letter-spacing:1.5px;color:#e0b4ff;">WEEKLY ELITE WAVES · #1–20</div>
+<div style="display:flex;align-items:center;justify-content:center;gap:8px;margin:10px 0 8px;min-height:44px;">[[File:Cataclysmic Frenzy Aura.png|40px|link=https://swordburst2.fandom.com/wiki/Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense_]]<span style="font-size:15px;font-weight:800;line-height:1.2;"><span class="plainlinks">[https://swordburst2.fandom.com/wiki/Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense_ <span style="color:#fff8e8;">Cataclysmic Frenzy Aura</span>]</span></span></div>
+<div style="width:100%;height:150px;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:10px;background:rgba(0,0,0,.3);">[[File:Cataclysmic Frenzy Aura in-game.gif|200x140px|link=https://swordburst2.fandom.com/wiki/Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense_]]</div>
+<div style="width:100%;height:110px;margin-top:8px;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:10px;background:rgba(0,0,0,.3);">[[File:Cataclysmic Frenzy Body Aura in-game.gif|180x100px|link=https://swordburst2.fandom.com/wiki/Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense_]]</div>
+<div style="margin-top:6px;font-size:12px;color:#e0b4ff;">Cataclysmic Frenzy Body Aura</div>
+<div style="margin-top:auto;width:100%;padding-top:8px;border-top:1px solid rgba(196,92,255,.25);font-size:12px;color:#e8e8e8;"><b>Title:</b> Berserker<br>Weapon aura ×2 · 35 Vel Crystal</div>
+</div>
+</div>
+<div style="text-align:center;font-size:12px;letter-spacing:3px;color:#e6c36a;margin:18px 0 8px;">SEASON 0 BOARDS</div>
+<div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:14px;max-width:740px;margin:0 auto;">
+<div style="box-sizing:border-box;width:226px;display:flex;flex-direction:column;align-items:center;padding:14px 12px 12px;border-radius:14px;border:1px solid #e8c547;background:linear-gradient(180deg,#3a2e14,#0e1012);text-align:center;">
+<div style="font-size:11px;letter-spacing:1.5px;color:#ffe09a;">MOB KILLS S0 · #1–50</div>
+<div style="display:flex;align-items:center;justify-content:center;gap:8px;margin:10px 0 8px;min-height:44px;">[[File:Gilded Radiance Aura.png|40px|link=https://swordburst2.fandom.com/wiki/Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense_]]<span style="font-size:15px;font-weight:800;line-height:1.2;"><span class="plainlinks">[https://swordburst2.fandom.com/wiki/Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense_ <span style="color:#fff8e8;">Gilded Radiance Aura</span>]</span></span></div>
+<div style="width:100%;height:150px;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:10px;background:rgba(0,0,0,.3);">[[File:Gilded Radiance Aura.gif|200x140px|link=https://swordburst2.fandom.com/wiki/Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense_]]</div>
+<div style="width:100%;height:110px;margin-top:8px;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:10px;background:rgba(0,0,0,.3);">[[File:Gilded Radiance Body Aura.gif|180x100px|link=https://swordburst2.fandom.com/wiki/Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense_]]</div>
+<div style="margin-top:6px;font-size:12px;color:#ffe09a;">Gilded Radiance Body Aura</div>
+<div style="margin-top:auto;width:100%;padding-top:8px;border-top:1px solid rgba(232,197,71,.25);font-size:12px;color:#e8e8e8;"><b>Title:</b> Seraphim<br>Weapon aura ×2 · once per season</div>
+</div>
+
+<div style="box-sizing:border-box;width:226px;display:flex;flex-direction:column;align-items:center;padding:14px 12px 12px;border-radius:14px;border:1px solid #9aa4b2;background:linear-gradient(180deg,#2a3038,#0e1012);text-align:center;">
+<div style="font-size:11px;letter-spacing:1.5px;color:#d5dde8;">BOSS KILLS S0 · #1–50</div>
+<div style="display:flex;align-items:center;justify-content:center;gap:8px;margin:10px 0 8px;min-height:44px;">[[File:Monochrome Shimmer Aura.png|40px|link=https://swordburst2.fandom.com/wiki/Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense_]]<span style="font-size:15px;font-weight:800;line-height:1.2;"><span class="plainlinks">[https://swordburst2.fandom.com/wiki/Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense_ <span style="color:#fff8e8;">Monochrome Shimmer Aura</span>]</span></span></div>
+<div style="width:100%;height:150px;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:10px;background:rgba(0,0,0,.3);">[[File:Monochrome Shimmer Aura.gif|200x140px|link=https://swordburst2.fandom.com/wiki/Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense_]]</div>
+<div style="width:100%;height:110px;margin-top:8px;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:10px;background:rgba(0,0,0,.3);">[[File:Monochrome Shimmer BA.gif|180x100px|link=https://swordburst2.fandom.com/wiki/Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense_]]</div>
+<div style="margin-top:6px;font-size:12px;color:#d5dde8;">Monochrome Shimmer Body Aura</div>
+<div style="margin-top:auto;width:100%;padding-top:8px;border-top:1px solid rgba(154,164,178,.25);font-size:12px;color:#e8e8e8;"><b>Title:</b> Champion<br>Weapon aura ×2 · once per season</div>
+</div>
+
+<div style="box-sizing:border-box;width:226px;display:flex;flex-direction:column;align-items:center;padding:14px 12px 12px;border-radius:14px;border:1px solid #c45a5a;background:linear-gradient(180deg,#3a1418,#0e1012);text-align:center;">
+<div style="font-size:11px;letter-spacing:1.5px;color:#ffb0b0;">ELITE WAVES S0 · #1–50</div>
+<div style="display:flex;align-items:center;justify-content:center;gap:8px;margin:10px 0 8px;min-height:44px;">[[File:Sanguine Stormborn Aura.png|40px|link=https://swordburst2.fandom.com/wiki/Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense_]]<span style="font-size:15px;font-weight:800;line-height:1.2;"><span class="plainlinks">[https://swordburst2.fandom.com/wiki/Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense_ <span style="color:#fff8e8;">Sanguine Stormborn Aura</span>]</span></span></div>
+<div style="width:100%;height:150px;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:10px;background:rgba(0,0,0,.3);">[[File:Sanguine Stormborn Aura in-game.gif|200x140px|link=https://swordburst2.fandom.com/wiki/Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense_]]</div>
+<div style="width:100%;height:110px;margin-top:8px;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:10px;background:rgba(0,0,0,.3);">[[File:Sanguine Stormborn Body Aura in-game.gif|180x100px|link=https://swordburst2.fandom.com/wiki/Obtainable_Auras_(Mobs_/_Quests)#Wave_Defense_]]</div>
+<div style="margin-top:6px;font-size:12px;color:#ffb0b0;">Sanguine Stormborn Body Aura</div>
+<div style="margin-top:auto;width:100%;padding-top:8px;border-top:1px solid rgba(196,90,90,.25);font-size:12px;color:#e8e8e8;"><b>Title:</b> Ascended<br>Weapon aura ×2 · once per season</div>
+</div>
+</div>
+
+{| class="wikitable" style="width:100%;max-width:720px;margin:18px auto;text-align:center;background:#16181c;color:#e8e8e8;"
+! style="background:#0e2a40;color:#8ec8e8;" | Board
+! style="background:#0e2a40;color:#8ec8e8;" | Aura set
+! style="background:#0e2a40;color:#8ec8e8;" | Title
+! style="background:#0e2a40;color:#8ec8e8;" | Who earns it
+|-
+| Weekly Waves || Natures Bloom Aura<br>Natures Bloom Body Aura || Natures Grace || Ranks 1–20 each week
+|-
+| Weekly Elite Waves || Cataclysmic Frenzy Aura<br>Cataclysmic Frenzy Body Aura || Berserker || Ranks 1–20 each week
+|-
+| Mob Kills S0 || Gilded Radiance Aura<br>Gilded Radiance Body Aura || Seraphim || Ranks 1–50, once
+|-
+| Boss Kills S0 || Monochrome Shimmer Aura<br>Monochrome Shimmer Body Aura || Champion || Ranks 1–50, once
+|-
+| Elite Waves S0 || Sanguine Stormborn Aura<br>Sanguine Stormborn Body Aura || Ascended || Ranks 1–50, once
+|}
+
+<div style="text-align:center;color:#8b97a2;font-size:13px;margin:8px 0 24px;">Weekly ranks 21–100 receive 25 Vel Crystal. Season 0 ranks 51–100 on the All Time boards do not receive these aura sets.</div>
+
+[[Category:Wave Defense]]
+[[Category:Leaderboards]]

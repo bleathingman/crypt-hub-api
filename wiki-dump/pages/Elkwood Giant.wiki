@@ -1,0 +1,27 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image =elkwood.png
+|found = *[[Spooky Hollow (SB2 Event)|Spooky Hollow]]
+*[[Elkwood Wilderness]]
+|respawn time = 30s
+|hp = 50 Hits
+|exp = 100
+|drops = [[Sawtooth Blade]] [[File:Sawtooth Blade.png|20x20px]]
+|vel = 50 - 150
+|type=Event Mob
+|dmg=5% HP}}
+
+== Overview ==
+'''{{PAGENAME}}''' was a mob found in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. When defeated, it granted 100 [[experience]] and had a 3% chance to drop [[Sawtooth Blade]].
+
+==Trivia==
+
+* This mob was a recolored [[Ent]].
+
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Spooky Hollow]]
+[[Category:Elkwood Wilderness]]
+[[Category:Mob]]
+[[Category:Event Mob]]

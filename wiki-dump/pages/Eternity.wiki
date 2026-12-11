@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable|desc=This item item is no longer obtainable, it's only available through trading of this item or the [[Gift of Eternal Bloom]].}}
+{{Item infobox
+|image = <gallery>
+Eternity.png | Icon
+Eternity in-game.png | In-game
+"file:///C:/Users/nonam/Desktop/12.PNG".png | In-game
+Eternity In-game GIF.gif | In-game GIF
+</gallery>
+|type = Everlasting Blade (Katana)
+|rarity = Rare
+|level = 75
+|dmg = 1,400
+|crit = 20%
+|obtain = [[Gift System|Gift of Eternal Bloom]]
+|description =
+|abilities =*+2% Stamina Regeneration
+*+1% Health Regeneration
+}}
+
+==Overview==
+'''Eternity''' is a <span style="color:#117CAE">Rare</span> level 75 Everlasting Blade (Katana) that is obtained from the [[Gift System|Gift of Eternal Bloom]] during the 2023 Winter Event. It has a 20% critical chance and deals 1,400 damage. This item is not upgradable. In addition, it grants the user a +2% stamina regeneration and +1% health regeneration buff.
+
+==Trivia==
+
+*This weapon's name and design is a reference to the [https://genshin-impact.fandom.com/wiki/Musou_Isshin Musou Isshin] from the game, [https://genshin-impact.fandom.com/wiki/Genshin_Impact_Wiki Genshin Impact], the character who wields it is in pursuit for eternity, hence the name.
+*For some reason, this katana has 20% crit rate instead of the regular 15%.
+
+[[Category:Level 75]]
+[[Category:Rare]]
+[[Category:Katana]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]
+[[Category:Items]]

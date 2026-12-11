@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Item infobox
+|name = Dragons Soul
+| image = <gallery>
+Dragons Soul.png | Icon
+Dragons Soul in game.png | In-game
+</gallery>
+| type = Contributor Scythe <small>(Hammer / Greatsword)</small>
+| level = 420
+| rarity = Tribute
+| crit = 35%
+| dmg = 70,000
+| obtain = [[Rekindled Unborn]]
+| abilities =
+*  50% Health Regeneration
+*  50% Stamina Regeneration
+| description =}}
+==Overview==
+<b>Dragons Soul</b> is a level 420 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Greatsword dropped by [[Rekindled Unborn]] in [[Undershroud]]. It has a 35% critical chance and deals 70,000 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +50% health regeneration buff and a +50% stamina regeneration buff.
+
+The drop rate for this weapon is '''0.004% (1/25,000)'''.
+
+==Trivia==
+*This weapon is the original version of [[Dragons Fang]].
+**<s>Surprisingly enough, this version has better stats in comparison to it's Contributor's counterpart.</s>
+*This weapon was added to '''Rekindled Unborn's''' drop pool on '''June 13th, 2025'''.
+*Despite this weapon having similar statistics to other limited tributes from the rotating floors and the [[Helmfirth Exclusive Shop]], it still falls slightly short in means of damage, regeneration, and range.
+
+[[Category:Tribute]]
+[[Category:Items]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Helmfirth]]
+[[Category:F6]]
+[[Category:Level 400]]

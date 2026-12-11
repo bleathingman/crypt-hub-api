@@ -1,0 +1,198 @@
+<div style="background: linear-gradient(135deg, rgba(57, 108, 174, 0.35), rgba(32, 32, 32, 0.85)); border: 1px solid rgba(57, 108, 174, 0.75); border-left: 4px solid #396CAE; border-radius: 8px; padding: 14px 18px; margin: 15px 0; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35), inset 0 0 18px rgba(57, 108, 174, 0.08); color: #e8e8e8;">Due to the large amount of extra contents that was added, This floor will be staying here forever. So it will no longer be a rotating floor, but just a "mini" floor, although it won’t lose its hierarchy as floor 12.75. 
+<br>● Not to be confused with [[Floor 13]].</div>
+{{Location infobox
+|image = <gallery>
+PhaseRoomYouBetterPayMeForThisPage.png | Preview 1
+Omgitsphaseroomcheckingwiki.png | Kraken Boss Arena
+LeviathanArea.png | Leviathan Boss Arena
+HeyPhaseRoom.png | Main Boss Area
+</gallery>
+|floor = 12.75 (Mini Floor)
+|level = 370-450
+|theme = F12AT
+|type = Inhabited
+|inhabitants = 
+*[[Shark]]
+*[[Sea Da Fish]]
+*[[Cryptic Coelacanth]]
+*[[Xenoglow]]
+*[[Steelfin Skirmisher]]
+*[[Cobalt Darkray]]
+*[[Wither Fish]]
+*[[Plasma Slug]]
+*[[Larry the Crab]]
+*[[Nautilus Arcwave]]
+*[[File:MinibossIcon.png|20px]] [[Leviathan]]
+*[[File:MinibossIcon.png|20px]] [[Kraken]]
+*[[File:BossIcon.png|20px]] [[Aeganatos, The Sunken Sovereign]]
+|description=A Giant Underwater Castle and Underground Area with Fish-themed enemy and ocean-themed decoratives.}}
+==Overview==
+'''{{PAGENAME}}''' is a mini-floor <small>(neither [[Sector-235|floor 12]] nor floor 13)</small> of Swordburst 2. It got mistakenly by most people as a new Main Floor, due to the size of the map and total of 13 Enemies.
+
+Access to this floor is granted to players upon defeating [[Atheon]] in [[Atheon's Realm]].
+
+'''Clarification and disambiguation:''' After the release of the first and second mini floor 12.25, 12.5 - [[Glutton's Lair]], [[Eternal Garden]] , this floor is now called 12.75 to not get both floors confused (This is only in the Wiki to concisely separate the content in the game).
+
+==Interactive Map==
+<interactive-map name="Atlantis (F12.75)" />
+
+==Drops==
+<div style="border: 1px solid #527BBF; padding: 2px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 5px; clear: both;">
+<b><center>Tributes dropped on this floor</center></b>
+</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="90" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="7" bordercolor="#527BBF" bordersize="1" ;="" clear:="" both;"="">
+File:Curse Atlantis.png|link=%3F%3F%3F|<center><b><big>[[Curse Atlantis]]</big></b></center>
+</gallery>
+|}
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #527BBF" | Enemy
+! style="text-align:center; background-color: #527BBF" | Respawn Time
+! style="text-align:center; background-color: #527BBF" | Health
+! style="text-align:center; background-color: #527BBF" | Exp
+! style="text-align:center; background-color: #527BBF" | Damage
+! class="unsortable" style="text-align:center; background-color: #527BBF" | Vel
+! class="unsortable" style="text-align:center; background-color: #527BBF" | Drops
+|-
+|[[Shark]]
+|30s
+|3,000,000
+|35,000
+|108,000
+|19,000-23,000
+|{{ItemIcon|Midnight Relic}} {{ItemIcon|Coral Strike}} {{ItemIcon|Aurelite Vanguard}}
+|-
+|[[Sea Da Fish]]
+|30s
+|2,350,000
+|24,900
+|99,000
+|14,000-18,000
+|{{ItemIcon|Eyes Deep}} {{ItemIcon|Tide Breaker}}
+|-
+|[[Cryptic Coelacanth]]
+|30s
+|1,500,000
+|11,750
+|82,000
+|9,250-10,750
+|{{ItemIcon|Water Bane}} {{ItemIcon|Glacial Fin}} {{ItemIcon|Mirthtide Marauder}}
+|-
+|[[Xenoglow]]
+|30s
+|1,500,000
+|9,000
+|68,000
+|8,500-9,500
+|{{ItemIcon|Sea Anchored}} {{ItemIcon|Forgotten Waters}}
+|-
+|[[Steelfin Skirmisher]]
+|30s
+|1,500,000
+|13,250
+|86,000
+|9,500-11,000
+|{{ItemIcon|Oceans Claw}} {{ItemIcon|Poseidon's Aegis}}
+|-
+|[[Cobalt Darkray]]
+|30s
+|1,500,000
+|16,000
+|89,000
+|10,750-12,000
+|{{ItemIcon|Seabed Blade}} {{ItemIcon|Aquatic Burst}}
+|-
+|[[Wither Fish]]
+|30s
+|1,500,000
+|11,000
+|80,000
+|9,000-10,500
+|{{ItemIcon|Ocean Fang}} {{ItemIcon|Monarch's Tide}} {{ItemIcon|Coral Crusader}}
+|-
+|[[Plasma Slug]]
+|30s
+|1,500,000
+|8.500
+|62,000
+|7,500-9.000
+|{{ItemIcon|Coral Slicer}} {{ItemIcon|Blackwake Raider}}
+|- 
+|[[Nautilus Arcwave]]
+|30s
+|1,500,000
+|18,000
+|94,000
+|11,000-12,750
+|{{ItemIcon|Abyssal Pressure}} {{ItemIcon|Glacial Waveguard}}
+|-
+|[[Larry the Crab]]
+|30s
+|2,650,000
+|29,000
+|102,000
+|17,000-21,000
+|{{ItemIcon|Oceans Current}} {{ItemIcon|Ocean Blue}}
+|}
+
+===Mini-Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #527BBF" | Enemy
+! style="text-align:center; background-color: #527BBF" | Respawn Time
+! style="text-align:center; background-color: #527BBF" | Health
+! style="text-align:center; background-color: #527BBF" | Exp
+! style="text-align:center; background-color: #527BBF" | Damage
+! class="unsortable" style="text-align:center; background-color: #527BBF" | Vel
+! class="unsortable" style="text-align:center; background-color: #527BBF" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Leviathan]]</b>
+|45s
+|75,000,000
+|85,000
+|165,000
+|60,000-80,000
+|{{ItemIcon|Ocean Royal}} {{ItemIcon|Kings Current}} {{ItemIcon|Artic Reptide}} {{ItemIcon|Crimson Current}} {{ItemIcon|Aqualis Guardian}} {{ItemIcon|Water Blast}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Kraken]]</b>
+|45s
+|65,000,000
+|62,000
+|185,000
+|50,000-70,000
+|{{ItemIcon|Reef's Revenge}} {{ItemIcon|Siren's Harvester}} {{ItemIcon|Oceans Melody}} {{ItemIcon|Crimson Tide}}
+|}
+
+===Main Boss===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #527BBF" | Enemy
+! style="text-align:center; background-color: #527BBF" | Respawn Time
+! style="text-align:center; background-color: #527BBF" | Health
+! style="text-align:center; background-color: #527BBF" | Exp
+! style="text-align:center; background-color: #527BBF" | Damage
+! class="unsortable" style="text-align:center; background-color: #527BBF" | Vel
+! class="unsortable" style="text-align:center; background-color: #527BBF" | Drops
+|-
+|[[File:BossIcon.png|20px]] <b>[[Aeganatos, The Sunken Sovereign]]</b>
+|1m <small>(Depending on the servers, the respawn time may increase.)</small>
+|140,000,000
+|120,000
+|215,000
+|100,000-200,000
+|{{ItemIcon|Current's Divide}} {{ItemIcon|Fallen Water}} {{ItemIcon|Azure Tide}} {{ItemIcon|Sea Splitter}} {{ItemIcon|Bloodsail Marauder}} {{ItemIcon|Water Domain}}
+|}
+<span style="color: yellow;">'''Depending on the servers, the respawn time may increase.'''</span>
+==Trivia==
+* This floor was released on the '''20th October, 2025.'''
+* This mini-floor was originally referred to as the "Ocean Floor" before its release.
+* This rotating floor is comparatively larger than [[Eternal Garden]] & [[Glutton's Lair]] and is the largest mini floor to date, with a larger map and more areas for players to explore.
+* With this '''mini-floor''', the Yato survey conducted on '''March 9th, 2024''', would be completed, in which he proposed the '''3 mini-floors''' he would create ('''Sakura Blossoms''', '''Underwater City''', '''Abandoned Temple'''). '''Sakura Blossoms''', currently named [[Eternal Garden]], won. Afterwards, the one with the fewest votes ('''Abandoned Temple''', now [[Glutton's Lair]]), although not actually a temple, fulfilled the part where players would have to explore narrow corridors. Finally, '''Underwater City''' became '''Atlantis'''. Between these 3 '''mini-floors''', It took '''1 year, 5 months, and 10 days (528 days)'''.
+** This does not include the '''events''' that took place during that time.
+* '''Atlantis''' is the name of a '''mythical''' and '''mysterious''' island mentioned in texts written by the Greek philosopher '''Plato'''.
+
+[[Category:Locations]]
+[[Category:Alantis]]
+[[Category:Mini-Floor]]
+[[Category:Floors]]
+[[Category:F12.75]]

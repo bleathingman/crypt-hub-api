@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Dreamweaver.png | Icon
+Dreamweaver In-game.png | In-game
+</gallery>
+|type= (Limited Rapier)
+|rarity=Legendary
+|level=100
+|dmg=Clean: 1,300
+Max: 2,600
+|crit=15%
+|abilities=*+5% Health Regeneration
+*+5% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 7,500,000
+|obtain=[[Spooky Hollow Shop#2024|Hollow Shopkeeper]]|description=TBA}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 100 Rapier, purchasable for 7,500,000 Vel from the [https://swordburst2.fandom.com/wiki/Spooky_Hollow_Shop#2024 Hollow Shopkeeper]. It has a 15% critical chance and does 1,300 damage. When [[Upgrading|upgraded]] to +20, it does 2,600 damage. In addition, it grants the user a +5% health regeneration and stamina regeneration buffs.
+
+==Trivia==
+*For some reason the icon for this weapon seems to be too wide and is using the incorrect image which uses [[Primordial Oracle]] instead.
+**This has already been fixed.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Rapier]]
+[[Category:Level 100]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Doom Albaxross.png | Icon
+yesphaseroomimdonewiththis.png | In-game (Current Animation)
+Image-56.png | In-game (Old Animation)
+</gallery>
+|type=Limited Scythe
+|rarity=Legendary
+|level=50
+|dmg=Clean: 450
+Max: 900
+|crit=20%
+|abilities=*+5% Health Regeneration
+*+5% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 910,000
+|obtain=
+*[[Arcadia Exclusive Shop]]
+*[[Helmfirth Exclusive Shop]]|description=TBA}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 50 Scythe, purchasable for 910,000 Vel from the [[Arcadia Exclusive Shop]] or [[Helmfirth Exclusive Shop]]. It has a 20% critical chance and does 450 damage. When [[Upgrading|upgraded]] to +20, it does 900 damage. In addition, it grants the user a +5% health regeneration buff and +5% stamina regeneration buff.
+==Trivia==
+*This item was added to the [[Arcadia Exclusive Shop]] on '''August 24th, 2024'''.
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Scythe]]
+[[Category:2HSword]]
+[[Category:Level 150]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

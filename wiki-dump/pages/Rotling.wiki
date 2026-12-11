@@ -1,0 +1,44 @@
+{{Mob infobox
+|hp = 28,000
+|dmg = 325
+|drops =
+* [[Frenzy]] [[File:Frenzy.png|20x20px]]
+* [[Salvaje]] [[File:Salvaje.png|20x20px]]
+* [[Eterna]] [[File:Eterna.png|20x20px]]
+|respawn time = 45s 
+|exp = 500
+|vel = 300 - 600
+|image = Rotlingg.png
+|found =
+* [[Hidden Wilds]]
+* [[Rotted Guardhouse]]
+|type=Mini-boss}}
+
+==Overview==
+The '''Rotling''' is the mini-boss of the [[Hidden Wilds]]. It has 28,000 HP and spawns every 45 seconds.
+
+When defeated, the player will obtain 500 [[Experience]] and 300 - 600 [[Vel]]. It has a 3% chance to drop [[Frenzy]] and a 1.5% chance to drop [[Eterna]] or [[Salvaje]].
+
+[https://www.youtube.com/watch?v=uV4UlcPPM44&t=1698s Rotling Location]
+
+== Looping Strategy ==
+[[Looping]] Rank: Medium - High
+
+Circle the Rotling, while using a weapon to deal damage. The player must make sure to keep circling, as the boss can deal a good amount of damage if one disrupts the circle. It is recommended to use [[Skills|Block]] while circling to minimize the damage intake. 
+
+==Trivia== 
+*A common glitch is that the '''Rotling''' does not take damage, usually if you lure it out of the boundaries; causing it to no longer move, attack, or take damage.
+*This mob has a similar model to the [[Boneling]] and [[Grunt]] (the latter also having the same animations).
+*This mob is also one of the most common places to farm rares because it has a 25s respawn and a 2% chance to get a rare drop. It is also a 4% chance to get a drop.
+* After the first Floor 4 revamp ('''January 18th, 2020'''), the [[Rotted Ruins]] have been removed and the '''Rotling''' was relocated.
+**This was changed with the second remaster of '''Floor 4''' on July 31st 2022 (8PM EST), where the '''Rotted Ruins''' were re-added
+*This is the fastest respawning mini-boss/boss in the game, with a respawn of 25 seconds.
+*This miniboss received a damage cap limited to 560 damage per hit during '''Version 175'''.
+** As of '''Version''' '''179''', the damage cap has been changed to be limited to 1,400 damage per hit.
+
+[[Category:Mobs]]
+[[Category:F4]]
+[[Category:Mini-Boss]]
+[[Category:Hidden Wilds]]
+[[Category:Dungeon]]
+[[Category:Rotted Guardhouse]]

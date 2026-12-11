@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Item infobox
+|name = King's Legacy
+|image =
+<gallery>
+King's Legacy.png | Icon
+Screenshot_133.png | In-game
+</gallery>
+|type = Longsword
+|rarity = Rare
+|level = 135
+|dmg = Clean: 1,823
+Max: 2,916
+|abilities =
+* +1% Health Regeneration
+* +1% Stamina Regeneration
+|crit = 12%
+|obtain = *[[Rogue Android]]
+*[[Wa, the Curious]]
+|description=An antique longsword. Its main defining traits are its range and neon black-and-white colour scheme.}}
+== Overview ==
+'''King's Legacy''' is a <span style="color:#117CAE">Rare</span> level 135 longsword dropped by [[Rogue Android|Rogue Androids]] and [[Wa, the Curious]] in [[Hypersiddia]]. It has a 12% critical chance and does 1,823 damage. When [[Upgrading|upgraded]] to +15, it does 2,916 damage. In addition, it grants the user a +1% health regeneration and stamina regeneration buff.
+
+The drop rate for this item is 1%.
+
+== Trivia ==
+* The model of the sword is similar to Kirito's ''Vox Unitas'' Longsword from SAO.
+* In [https://saob.fandom.com/wiki/Floor_7_Secret SBO], a secret can be found in Floor 7 that refers back to this sword.
+*This is the second-longest longsword in the game, being slightly shorter than [[Jacko Redeemer]]. The [[Snowflake Gorge (SB2 Event)|Snowflake Gorge]] update introduced [[Crystalline]] and [[Icebreaker|Icebreak]]<nowiki/>[[Icebreaker|er]] which exceeded '''King's Legacy'''<nowiki/>'s range, though those two swords have since been shortened.
+**Its range was also nerfed in '''Version 160''', making it shorter than the sword it had previously surpassed, [[Life's Limit]].
+***At an unclear point after this, the nerf was undone and it is now, once again, the longest longsword in the game due to the aforementioned nerfs of '''Crystalline''' and '''Icebreaker'''.
+
+[[Category:Rare]]
+[[Category:Longsword]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Level 135]]
+[[Category:Stamina]]
+[[Category:Regeneration]]
+[[Category:1HSword]]
+[[Category:Health]]

@@ -1,0 +1,38 @@
+{{ItemID}}
+''Not to be confused with [[Blade of Glass]]''{{Item infobox
+|image =  <gallery>
+Blade of Grass.png | Icon
+RobloxScreenShot04022017 140601444 (2).png | In-game
+BladeOfGrassSOAB.jpg | SBO
+</gallery>
+|obtain = [[Wolf]]
+|type = Balanced Blade<br>(Longsword)
+|level = 3
+|rarity = Common
+|crit = 12%
+|dmg = Clean: 8
+Max: 11
+|description = A blade woven by the fibers of the rich grass, exclusively crafted in the Virhst Woodlands. Players of lower levels favor this weapon, as it is easily obtained, despite having not been made of the greatest materials.
+|cost=None}}
+
+== Overview ==
+'''Blade of Grass''' is an <span style="color:#AEAEAE">Common</span> level 3 longsword dropped by [[Wolf|Wolves]] in the [[Virhst Woodlands]]. It has a 12% critical chance and deals 8 damage. When [[Upgrading|upgraded]] to +10, it does 11 damage.
+
+The drop rate for this item is 4%.
+
+== Trivia ==
+*'''Blade of Grass''' is a returning item from ''Swordburst Online''.
+**This weapon required crafting in order to use it in the previous game.
+*[[Skyprince]] and [[Deep Freeze]] have similar models to this weapon.
+*This weapon's color scheme can be compared to that of [[Shizen Katana]].
+*Before a previous update, this item was dropped by [[Frenzy Boar]].
+*It is the only sword with the title "Balanced Blade".
+*Due to their very similar names, this sword is easily confused with the [[Blade of Glass]] from [[Hypersiddia|Floor 11]].
+[[Category:F1]]
+[[Category:Drop Item]]
+[[Category:Longsword]]
+[[Category:Common]]
+[[Category:Virhst Woodlands]]
+[[Category:Weapons]]
+[[Category:1HSword]]
+[[Category:Level 3]]

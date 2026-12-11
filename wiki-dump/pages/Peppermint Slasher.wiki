@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = Peppermint Slasher
+|type = Limited Greatsword
+|rarity = Rare
+|dmg = Clean: 228
+Max: 364
+|abilities = 
++4% Health Regeneration 
+|obtain = *<s>[[Wintula the Punisher]]</s>
+*<s>[[Withered Wintula]]</s>
+|level = 1
+|image=<gallery>
+Peppermint_Slasher.png | Icon
+Pepper3.png | In-Game
+</gallery>|crit=18%
+|description=A greatsword chiselled out of a giant block of peppermint. Its red-and-white stripes have faded to a tan colour and it seems suspiciously sticky.}}
+
+
+==Overview==
+'''Peppermint Slasher''' is a <span style="color:#117CAE">Rare</span> level 1 [[Item Database|greatsword]], dropped by [[Wintula the Punisher]] in [[Snowflake Gorge (SB2 Event)|Snowflake Gorge]]. It has an 18% critical chance and does 228 damage. When upgraded to +15, it does 364 damage. In addition, it grants the user a +4% health regeneration buff.
+
+The drop rate for this item was 1.5%.
+
+== Trivia ==
+*This weapon is incredibly powerful for its level, similarly to [[Vindicator]] and [[Skeletal Skewer]] before they were nerfed.
+**This is likely because it is a limited event item, much like how the other two were before [[Gorrock the Grove Protector]] was re-added to [[Redveil Grove|Floor 2]].
+*This weapon is the third-longest greatsword in the game, being surpassed by [[Toxicity]] though being longer than [[Hellreaver]] and [[Faithkeeper]]. 
+
+[[Category:Greatsword]]
+[[Category:Event Item]]
+[[Category:Rare]]
+[[Category:Weapons]]
+[[Category:Event]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:Level 1]]
+[[Category:Regeneration]]
+[[Category:Snowflake Gorge]]
+[[Category:2HSword]]
+[[Category:Health]]
+[[Category:Event Boss Drop]]
+[[Category:Items]]
+[[Category:Winter Event 2022]]

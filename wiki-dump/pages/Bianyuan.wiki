@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox|name={{PAGENAME}}|type=Greatsword (Axe)|rarity=Uncommon|level=10|dmg=Damage based on level.
++4 per level|crit=5%|obtain=*[[Guardian's Vessel]]
+*[[Eternal Domain Dungeon]]|abilities=*+3% Stamina Regeneration
+*+3% Health Regeneration|image=<gallery>
+Bianyuan Icon.png | Icon
+Bianyuan In-game.png | In-game
+</gallery>|cost=}}
+== Overview ==
+'''{{PAGENAME}}''' is a level 10 <span style="color:#2BAA44">Uncommon</span> Greatsword dropped by [[Guardian's Vessel]] in [[Eternal Domain]] or [[Eternal Domain Dungeon]]. It has a 5% critical chance and deals damage based on the player's level (+4 per level). It cannot be [[Upgrading|upgraded]]. In addition, it grants the user a +3% Stamina Regeneration and a +3% Health Regeneration buff.
+
+*The drop rate for this item is '''5% (1/20)''' from [[Guardian's Vessel]] on [[Eternal Domain]].
+*The drop rate for this item is '''15%''' from [[Eternal Domain Dungeon]].
+
+== Trivia ==
+*This weapon originates from the 7th dungeon "Eternal Domain" from '''[https://fabled-legacy-roblox.fandom.com/wiki/Bianyuan Fabled Legacy]'''.
+** This weapon was modified to only have the battleaxe instead of having the floating naginata and katanas from the original.
+* This weapon was added to the the game on '''August 16th, 2025.'''
+* This weapon was untradeable when it was added to the game. It later became tradeable after the Swordburst 2 x Fabled Legacy collaboration ended on '''September 21st, 2025'''.
+
+[[Category:Items]]
+[[Category:Uncommon]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Level 10]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Damage Scaling]]

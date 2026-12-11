@@ -1,0 +1,27 @@
+{{NoItem}}
+{{Item infobox
+|type = Accessory
+|obtain = [[Burst Store]]
+* 250R$
+|rarity = Rare
+|level = 1
+|image = <gallery>
+Ember.png | Icon
+In-gameEmber.png | In-game Photo
+Ember BA In-game GIF.gif | In-game GIF
+</gallery>
+}}
+
+== Overview ==
+'''Ember''' is a <span style="color:#117CAE">Rare</span> level 1 accessory, purchasable for 250R$ in the [[Burst Store]].
+
+== Trivia ==
+* The body aura mimics of an aftermath of a forest fire, with black smoke and orange sparkles.
+* Despite its unique design, it is rarely sought for due to its cheap value compared to other [[Auras|body auras]].
+* During its early stage release, this accessory allowed players to walk on water, specifically in [[Virhst Woodlands]]. This was fixed shortly after.
+[[Category:Accessory]]
+[[Category:Rare]]
+[[Category:Burst Store]]
+[[Category:Robux]]
+[[Category:Level 1]]
+[[Category:Aura]]

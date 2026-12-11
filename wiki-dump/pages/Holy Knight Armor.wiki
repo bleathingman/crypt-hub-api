@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox
+|type = Armor
+|image = <gallery>
+Holy Knight Armor.png | Icon
+HKA Front.png | In-game (Front)
+HKA_Back.png | In-game (Back)
+</gallery>
+|def = Clean: 7,121
+Max: 9,969
+|abilities =
++6% Stamina Regeneration
+|rarity = Rare
+|level = 82
+|obtain = [[Undead Warrior]]
+|description = Elegant and sturdy armor that shimmers with yellow light, providing sight even in the darkest of caves.
+|cost=None}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 82 armor dropped by [[Undead Warrior|Undead Warriors]] in [[Va' Rok]]. At base, it has 7,121 defense. When [[Upgrading|upgraded]] to +15, it provides the player 9,969 defense. In addition, it grants the user a +6% stamina regeneration buff.
+
+The drop rate for this item is 1%.
+
+== Trivia ==
+* This piece of armor is quite similar to [[Paladin Armor]].
+* The symbol on the breastplate could possibly resemble the ''Tyrell Sigil'' from the game series ''The Game of Thrones''.
+*This armor shares its title with the [[Holy Knight Shield]].
+[[Category:Rare]]
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:F9]]
+[[Category:Level 82]]
+[[Category:Va' Rok]]
+[[Category:Regeneration]]
+[[Category:Stamina]]

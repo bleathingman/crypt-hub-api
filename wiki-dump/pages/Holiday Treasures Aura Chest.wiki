@@ -1,0 +1,63 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Holiday Treasures Aura Chest.png|center|thumb|220x220px]]
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Sweet Candy Canes
+| icon = Sweet Candy Canes.png
+| image1 = Sweet Candy Canes aura in-game.png
+| image2 = Sweet Candy Canes GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Gleaming Stars
+| icon = Gleaming Stars.png
+| image1 = Gleaming Stars aura in-game.png
+| image2 = Gleaming Stars In-game Gif.gif
+}}
+|-
+{{Aura Gallery
+| title = Silver Glint
+| icon = Silver Glint.png
+| image1 = Silver Glint aura in-game.png
+| image2 = Silver Glint In-game Gif.gif
+}}
+|-
+{{Aura Gallery
+| title = Frostbitten Affection
+| icon = Frostbitten Affection.png
+| image1 = Frostbitten Affection aura in-game.png
+| image2 = Frostbitten Affection GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Festive Light
+| icon = Festive Light.png
+| image1 = Festive Light aura in-game.png
+| image2 = Festive Lights GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Horai Spirit
+| icon = Horai Spirit.png
+| image1 = Horai Spirit aura in-game.png
+| image2 = Horai Spirit GIF.gif
+}}
+|}
+
+== Trivia ==
+*This aura chest is available for the 2023 Winter Event.
+
+[[Category:Chest]]
+[[Category:Aura]]
+[[Category:Burst Store]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Legendary]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Accessories]]
+[[Category:Items]]

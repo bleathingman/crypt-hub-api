@@ -1,0 +1,49 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Parasitic Witch.png | Icon
+Parasitic Witch In-game .png | In-game
+</gallery>
+| type = Spear
+| level = 325
+| rarity = Legendary
+| crit = 25%
+| dmg = 31,242
+| obtain = [[Headless Horseman]] <small>(2023)</small>
+| abilities =
+*  25% Health Regeneration
+*  25% Stamina Regeneration
+| description =|def=|cost=No price found.}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 325 Spear, dropped by the [[Headless Horseman]]. It has a 25% critical chance and does 31,242 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a 25% health and stamina regeneration buff.
+
+The drop rate for this item was 0.1%.
+==Trivia==
+*'''Parasitic Witch''' is designed by Endless_Eternal (Kakurikun).
+*On the supposed release the item did not drop due to a bug, there was a person who received this item before it officially came out in the game.
+*Despite being a spear, '''{{PAGENAME}}''' has a crit rate of 30% instead of the normal 21%.
+**It was later nerfed to 25% crit rate.
+***And was further lowered to the normal crit 21%.
+****In an unknown update it was reverted back to 25% crit rate.
+*<s>This weapon is the only level 350 <span style="color:#970DAA">Legendary</span> item in the game.</s> 
+**As of the December 2023 [[Frosty Fields]] event, '''Parasitic Witch''' got nerfed along with other Halloween 2023 weapons and '''Parasitic Witch's''' level dropped from 350 to 290 to compensate for the damage nerf.
+***This was changed to lvl 325 not too long after.
+***Its base damage 21,250 and max damage 42,500 was changed to 21,250 without being able to upgraded until it was finally turned into 31,242.
+
+[[Category:Legendary]]
+[[Category:Spear]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Spooky Hollow]]
+[[Category:Boss Drop]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Level 325]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Items]]

@@ -1,0 +1,32 @@
+{{Mob infobox
+|found = * [[Avalanche Expanse]]
+* [[Frozen Tundra]]
+|type = Mob
+|respawn time = 30s
+|exp = 100
+|vel = 25 - 30
+|hp = 1,500
+|dmg = 200
+|image = <gallery>
+ca.png | Original
+BdaySnowHorse1.png | Loneageedon
+</gallery>
+|drops = 
+[[Hefty Coat]] [[File:Hefty Coat.png|20x20px]]
+|description = The body of the Snowhorse is simular to that of a seahorse. The Snowhorse glows a light blue color.
+}}
+
+== Overview ==
+The '''Snowhorse''' is a mob found in the [[Avalanche Expanse]]. It has 1,500 HP and spawns every 30 seconds.
+
+When defeated, the player will obtain 100 [[Experience]] and 25 - 30 [[Vel]]. It has a 2% chance to drop [[Hefty Coat]].
+<br style="clear:both;" />
+
+== Trivia ==
+* The '''Snowhorse''' has a similar model to the [[Treehorse]], a mob in [[Hidden Wilds]], but has a slightly different design.
+* The '''Snowhorse''' has significantly less HP than other mobs found in the [[Frozen Tundra]], but its speed is faster than the player's walking speed.
+[[Category:Mobs]]
+[[Category:Avalanche Expanse]]
+[[Category:Frozen Tundra]]
+[[Category:F3]]
+[[Category:Dungeon]]

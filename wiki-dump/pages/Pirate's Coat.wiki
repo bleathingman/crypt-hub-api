@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|type = Armor
+|level = 38
+|rarity = Uncommon
+|def = Clean: 1,620
+Max: 2,268
+|obtain = [[Wattlechin Crocodile]]
+|image = <gallery>
+Pirate's Coat.png | Icon (Old)
+NewPiratesFront.PNG | In-game (Front)
+NewPiratesBack.PNG | In-game (Back)
+Pirate Front.png | Old
+</gallery>
+|name=Pirate's Coat|dmg=|crit=|abilities=|cost=|description=This black outfit once belonged to a pirate, who presumably fell prey to one of the Crocodiles that lurk in Paradise Cove.}}
+
+== Overview ==
+'''Pirate's Coat''' is an <span style="color:#2BAA44">Uncommon</span> level 38 Armor dropped by [[Wattlechin Crocodile]]s on [[Hidden Wilds|Floor 4]]. At base, it has 1,620 defense. When [[Upgrading|upgraded]] to +10, it provides the player 2,268 defense.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+* As of '''November 20th, 2020''', this armor has been redesigned for copyright reasons.
+**''<nowiki/>'' This was likely because it was incredibly similar to Arno Dorian''<nowiki/>'''s outfit, from ''Assassin's Creed Unity.''
+*The NPC Armor in the ''Novice Shop'' in ''Arcadia'' wears ''Pirate's Coat'' armor.
+*This armor's name and dropping from a crocodile could be a reference to Peter Pan, when the Tic Toc Croc eats Captain Hook.
+
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:F4]]
+[[Category:Uncommon]]
+[[Category:Level 38]]
+[[Category:Hidden Wilds]]

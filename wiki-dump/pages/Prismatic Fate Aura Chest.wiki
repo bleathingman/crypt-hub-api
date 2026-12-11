@@ -1,0 +1,66 @@
+[[File:Prismatic Fate Chest.webp|center|thumb]]
+==Aura List==
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Sanguine's Destiny Aura
+| icon = Sanguine's Destiny Aura.webp
+| image1 = Sanguine's Destiny Auraingame.png
+| image2 = Sanguine's Destiny Auraeffect.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Veridical Vitality Aura
+| icon = Veridical Vitality Aura.webp
+| image1 = Veridical Vitality Auraingame.png
+| image2 = Veridical Vitality Auraeffect.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Burning Ambition Aura
+| icon = Burning Ambition Aura.webp
+| image1 = Burning Ambition Auraingame.png
+| image2 = Burning Ambition Auraeffect.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Royal Providence Aura
+| icon = Royal Providence Aura.webp
+| image1 = Royal Providence Auraingame.png
+| image2 = Royal Providence Auraeffect.gif
+
+
+}}
+|-
+{{Aura Gallery
+| title = Spectral Amethyst Aura
+| icon = Spectral Amethyst Aura.webp
+| image1 = Spectral Amethyst Auraingame.png
+| image2 = Spectral Amethyst Auraeffect.gif
+
+}}
+|-
+{{Aura Gallery
+| title = Prismatic Serenity Aura
+| icon = Prismatic Serenity Aura.webp
+| image1 = Prismatic Serenity Auraingame.png
+| image2 =  Prismatic Serenity Auraeffect.gif
+
+}}
+|}
+
+[[Category:Burst Store]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

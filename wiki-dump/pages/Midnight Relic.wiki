@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item_infobox
+|name=Midnight Relic
+|image=<gallery>
+Midnight Relic.png | Icon
+MidnightRelicingame.png | In-Game
+</gallery>
+|level=405
+|type=Greatsword (Axe)
+|rarity=Rare
+|dmg=Clean: 31,215
+Maxed: 49,944
+|crit=18%
+|abilities=+15% Health Regeneration
++15% Stamina Regeneration
+|obtain=[[Shark]]}}
+== Overview ==
+'''Midnight Relic''' is a level 405 {{Rare}} Greatsword dropped by [[Shark]] in [[Atlantis]]. It has a 18% critical chance and does 31,215 damage. When upgraded to +15, it does 49,944 damage. In addition, it grants the user a +15% health and stamina regeneration buff.
+
+The drop rate for this weapon is '''1% (1/100).'''
+<br style="clear:both;" />
+
+== Trivia ==
+* This weapon was added to the game on '''October 20th, 2025.'''
+
+
+[[Category:Items]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Atlantis]]
+[[Category:Level 405]]
+[[Category:Rare]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

@@ -1,0 +1,48 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Plasmafang.png | Icon
+plasmafangscythe.jpg | In-game
+PlasmaFangInGameRetake.png | In-game(old)
+</gallery>
+| type = BGM's [[Tributes|Tribute]] <small>(Scythe)</small>
+| level = 225
+| rarity = Tribute
+| crit = 54%
+| dmg = Clean: 5,250
+Max: 10,500
+| obtain = [[Transylvania]]
+| abilities =
++6% Stamina Regeneration
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a level 225 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] scythe, dropped from all mobs/chests in [[Transylvania]]. It has a 54% critical chance and does 5,250 damage. When [[Upgrading|upgraded]] to +20, it does 10,500 damage. In addition, it grants the user a +6% stamina regeneration buff.
+
+The drop rate for this item is:
+*0.0025% (1/40,000) from [[Transylvania|normal mobs]]. [[File:Winged minion.png|20x20px]]
+*0.006% (1/16,666) from [[Chests|Iron Chests]]. [[File:Silver Chest.png|20x20px]]
+*0.008% (1/12,500) from [[Chests|Gold Chests]]. [[File:Golden Chest.png|20x20px]]
+*0.005% (1/20,000) from [[Baal, The Tormentor]]. [[File:MinibossIcon.png|20x20px]]
+<br style="clear:both;" />
+
+==Trivia==
+* This weapon is based off of BGMMaster's contributor weapon, [[Venom Fang]].
+*This weapon is tied with [[Demon's Shadow|Demon's Darkness]] for the second highest crit chance of any weapon.
+*This is the first [[:Category:Scythe|Scythe]] tribute.
+**This also makes it the first sub-category type [[Tributes|Tribute]].
+*This is the 9th and most recent scythe to be added.
+**The first was [[Cataclysm]], [[Misery's End]] and [[Bone Reaper]] are tied for second, [[Permafrost]] is fourth, 5th is a tie between [[Dark Harvest]] and [[Hallowing Eye]], 7th is [[Meteor Depths]], [[Frost Dragon Scythe]] is 8th, and 9th is [[Plasma Fang]], the most recent addition.
+
+[[Category:Level 225]]
+[[Category:Tributes]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Weapons]]
+[[Category:Scythe]]
+[[Category:Tribute]]

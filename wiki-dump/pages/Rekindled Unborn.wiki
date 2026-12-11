@@ -1,0 +1,73 @@
+
+{{Mob_infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Suspended 2.png
+</gallery>
+|type = Raid Boss
+|found = [[Undershroud]]
+|respawn time = 2m
+|hp = 750 Hits
+|dmg = 37,500 + 7%
+|exp = 10,000
+|vel = 50,000-100,000
+|drops =
+* [[Vermillion Glory]] [[File:Vermillion Glory.png|20x20px]]
+* [[Rei Rei]] [[File:Rei Rei.png|20x20px]]
+* [[Divine Decree]] [[File:Divine Decree.png|20x20px]]
+* [[Enchanted Falls]] [[File:Enchanted Falls.png|20x20px]]
+* [[Demon's Fang]] [[File:Demon's Fang.png |20x20px]]
+* [[Dragons Soul]] [[File:Dragons Soul.png|20x20px]]
+* [[Yato's Calamity (Helmfirth)|Yato's Calamity]] [[File:Yato's Calamity F6.png|20x20px]]
+* [[Dragons Sight|Dragons Sight]] [[File:Dragons Sight.png|20x20px]]
+* [[Widow's Kiss]] [[File:Widow's Kiss.png|20x20px]]
+* [[Shirokuro]] [[File:Shirokuro.png|20x20px]]
+* [[Scarlet Mirage]] [[File:Scarlet Mirage.png|20x20px]]
+* [[Aurora's Reach]] [[File:Aurora's Reach.png|20x20px]]
+* [[Purple Crafter’s Outfit]] [[File:Purple Crafter’s Outfit.png|20x20px]]
+* [[Obsidian Titan]] [[File:Obsidian Titan.png|20x20px]]
+* [[Rekindled Vengeance]] [[File:Rekindled Vengeance.png|20x20px]]
+* [[Nightmare Cape]] [[File:Nightmare Cape.png|20x20px]]
+* [[Upgrade Crystal]] [[File:Common Upgrade Crystal.png|20x20px]] [[File:Rare Upgrade Crystal.png|20x20px]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+* [[Upgrade Protection Scroll]] [[File:Upgrade Protection Scroll.png|20x20px]]
+* [[Resurrection Crystal]] [[File:Resurrection Crystal.png|20x20px]]
+|description=}}
+
+==Overview==
+'''{{PAGENAME}}''' is the raid boss in [[Undershroud]]. When defeated, it grants the player with 10,000 [[Experience]] and 50,000-100,000 [[Vel]]. They have a 100% chance to drop [[Common Upgrade Crystal]], a 50% chance to drop [[Rare Upgrade Crystal]], a 20% chance to drop [[Legendary Upgrade Crystal]] or [[Upgrade Protection Scroll]], a 0.4% (1/250) chance to drop [[Rekindled Vengeance]], a 0.125% (1/800) chance to drop [[Scarlet Mirage]], a 0.1% (1/1000) chance to drop [[Aurora's Reach]], a 0.2% (1/500) chance to drop [[Purple Crafter’s Outfit]] or [[Resurrection Crystal]], a 0.1% (1/1000) chance to drop [[Divine Decree]] or [[Widow's Kiss]], a 0.065% (1/1538) chance to drop a [[Shirokuro]], a 0.05% (1/2000) chance to drop a [[Nightmare Cape]], a 0.04% (1/2500) chance to drop [[Vermillion Glory]], a 0.004% (1/25,000) chance to drop [[Dragons Soul]], a 0.003% (1/33,333) chance to drop [[Obsidian Titan]], a 0.0025% (1/40,000) chance to drop [[Rei Rei]] and a 0.002% (1/50,000) chance to drop [[Enchanted Falls]], [[Demon's Fang]] or [[Yato's Calamity (Helmfirth)|Yato's Calamity]].
+
+==Trivia==
+*'''Rekindled Unborn''' was added to the game on '''October 6th, 2024'''.
+*'''On December 14th, 2024''', the drop rates for [[Resurrection Crystal]] used to be 20% and 0.001% (1/100,000) for [[Enchanted Falls]], [[Demon's Fang]], and [[Yato's Calamity (Helmfirth)|Yato's Calamity]] upon release.
+**This was changed soon after due to fear of players hoarding too many '''resurrection''' '''crystals''' and the drop rates of the weapons were buffed because of how unreasonable it was.
+*'''Rekindled Unborn's''' respawn time was 15 minutes upon release. But player complaints reduced it down to 5 minutes.
+**After a few hours following its release, a poll was held to determine its respawn time and drop rate. The two options were: '''10''' minutes with a '''~0.0028%''' (1/35,000) drop rate, or '''5''' minutes with a '''0.002%''' (1/50,000) drop rate; the second option won by a landslide.
+* '''On June 14th, 2025''', '''Rekindled Unborn's''' respawn time was reduced from 5 minutes -> 2 minutes.
+*'''Rekindled Unborn''' is clearly a reskin of [[Suspended Unborn]] although it is just a placeholder to be replaced with its own model in a future update.
+* The weapons [[Enchanted Falls]], [[Demon's Fang]], and [[Yato's Calamity (Helmfirth)|Yato's Calamity]] are lower-damage versions of their original counterparts.
+** The original counterparts were custom-made weapons for contributors. '''Enchanted Falls''' is based off of [[Glacier Falls]]. '''Demon's Fang''' is based off of [[Plasma Fang]]. And '''Yato's Calamity''' is based off of [[Yato's Calamity]].
+* '''On October 16th, 2024''', [[Vermillion Glory]] was added to the drop table for this boss.
+* '''On October 17th, 2024''', [[Nightmare Cape]] was added to the drop table for this boss.
+* '''On October 20th, 2024''', [[Divine Decree]] and [[Widow's Kiss]] were added to the drop table for this boss.
+* '''On February 25th, 2025''', [[Obsidian Titan]], [[Shirokuro]], [[Aurora's Reach]], and [[Scarlet Mirage]] were added to the drop table for this boss.
+* '''On June 13th, 2025''', [[Rekindled Vengeance]], [[Dragons Soul]] and [[Rei Rei]] were added to the drop table for this boss.
+*Currently, it's the boss with the most drops in the entire game, with 15 unique items that can't be obtained from any other mob.
+* '''On August 30th, 2026''', [[Dragons Sight]] was added to the drop table for this boss.
+==Skill==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Skills
+! style="text-align:center;" |Description
+|-
+|<span style="color:#ffca28">Energy Lightnings</span>
+[[File:RekindledLightnings.gif|200x200px]]
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> 10 seconds
+*<span style="color:#ffca28">Damage:</span> 5%
+*<span style="color:#ffca28">Description:</span> {{PAGENAME}} will summon energy lightnings from its core to strike down its opponents.
+|}
+
+
+[[Category:Boss]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Mobs]]

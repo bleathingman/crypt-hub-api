@@ -1,0 +1,56 @@
+{{Location infobox
+|floor = [[Blooming Plateau|F8]]
+|level = 72 - 75
+|type = Boss Room
+|theme = F8
+|inhabitants = * [[Dungeon Crusador]]
+* [[File:BossIcon.png|20px]] [[Formaug the Jungle Giant]]
+|image = Giantl.png
+}}
+== Overview ==
+The '''Giant's Lair''' is the main boss room of the [[Blooming Plateau]].
+
+It is only inhabited by [[Formaug the Jungle Giant]] and four [[Dungeon Crusador]]s
+<br style="clear:both;" />
+
+== Trivia ==
+* Prior to '''v91''', the la<nowiki/>rge tree roots extended into the ground around the centre of the room.
+**Prior to the first r<nowiki/>emaster of '''Floor 8''', the tree roots had the wood texture and were a pinkish peach color.
+
+*This is the first boss room with the word <nowiki>''Lair''</nowiki> in its name.
+**Since '''Floor 8''', every single boss room has had the word "Lair" in its name, those being the [[Lair of Doom]], [[Lair of Torment]] and [[Lair of Deceit]].
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #54c6d2" | Enemy
+! style="text-align:center; background-color: #54c6d2" | Respawn Time
+! style="text-align:center; background-color: #54c6d2" | Health
+! style="text-align:center; background-color: #54c6d2" | Exp
+! style="text-align:center; background-color: #54c6d2" | Damage
+! class="unsortable" style="text-align:center; background-color: #54c6d2" | Vel
+! class="unsortable" style="text-align:center; background-color: #54c6d2" | Drops
+|-
+|[[Dungeon Crusader]]
+|30s
+|95,000
+|248
+|1,000
+|50 - 100
+| {{ItemIcon|Council}}{{ItemIcon|Shadow's Edge}}{{ItemIcon|Trident Shield}}{{ItemIcon|Mending Spirit}}
+|-
+|[[File:BossIcon.png|20px]] <b>[[Formaug the Jungle Giant]]</b>
+|1m 30s
+|375,000
+|2,338
+|1,500
+|150 - 450
+|{{ItemIcon|Formaug's Demise}}{{ItemIcon|Trinity}}{{ItemIcon|Valikaze}}{{ItemIcon|Rosa Expanse}}{{ItemIcon|Crystalized Spear}}{{ItemIcon|Dragonskull Robe}} {{ItemIcon|Formaug's Necklace}} {{ItemIcon|Guardian Angel}} {{ItemIcon|Summon Tree}}
+|}
+
+[[Category:F8]]
+[[Category:Blooming Plateau]]
+[[Category:Locations]]
+[[Category:Dungeon]]
+[[Category:Boss Room]]
+[[Category:Level 72]]
+[[Category:Level 75]]

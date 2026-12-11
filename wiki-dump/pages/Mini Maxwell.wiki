@@ -1,0 +1,9 @@
+{{ItemID}}
+{{Item_infobox|name=Mini Maxwell|type=Companion|rarity=Tribute|level=0|abilities=+20% Speed boost
++40% Jump boost|cost=2000 Robux|obtain=[[Bundles]]|description=Meow|image=<gallery>
+Mini Maxwell.png | Icon
+Mini Maxwell In-Game.png.png | In-Game
+</gallery>}}
+
+== Overview ==
+Mini Maxwell is a {{Tribute}} [[Companions|companion]] that can be obtained through purchasing [[Bundles|The Maow Bundle]]. The companion provides the player with a +20% Speed boost and a +40% Jump boost.

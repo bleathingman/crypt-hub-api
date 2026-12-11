@@ -1,0 +1,35 @@
+{{Mob infobox
+|found = 
+*[[Va' Rok]]
+*[[Mount Braith]]
+*[[Roaring Summit]]
+*[[Burning Abyss]]
+|drops =
+*[[Shadowfang]] [[File:Shadowfang.png|20x20px]]
+*[[Molten Piercer]] [[File:Molten Piercer.png|20x20px]]
+|vel = 50 - 250
+|exp = 264
+|image = Repta.png
+|hp = 90,000
+|dmg = 1,100
+|description = It resembles a red and white Stegosaurus, with black spikes on its back and its long tail. It also has red eyes and greenish-yellow fins on its cheeks. It keeps its mouth open.|respawn time=30s|type=Mob}}
+
+==Overview==
+The '''Reptasaurus''' is a mob located in [[Va' Rok]].
+
+When defeated, it grants 264 [[experience]] and 50 - 255 [[Vel]] and has a 1% chance to drop [[Shadowfang]] or [[Molten Piercer]].
+<br style="clear:both;" />
+
+==Trivia==
+*This mob can push you into lava easily in the [[Burning Abyss]].
+* Due to its size, it is impossible to loop, however it is rather easy to be brought down due to its slow attack rate and massive hitbox.
+*The -'''asaurus''' part of its name may suggest that it could related to dinosaurs. It is also the Latin prefix for "''Lizard"''.
+** The first half of its name, "'''Rept'''" is a Latin prefix for "''to Crawl, creep"'' and is often assigned to reptiles. In this case it may be a reference to its slow speed.
+***Its Latin name is roughly, ''"Creeping Lizard"''.
+
+[[Category:F9]]
+[[Category:Mobs]]
+[[Category:Va' Rok]]
+[[Category:Dungeon]]
+[[Category:Burning Abyss]]
+[[Category:Reptile]]

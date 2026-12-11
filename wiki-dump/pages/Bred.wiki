@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox
+|name=Bred
+|image=<gallery>
+Bred.png | Icon
+BredInGame.png | In-game
+</gallery>
+|type=Limited Bred (Longsword)
+|rarity=Legendary
+|level=1
+|dmg=Damage based on level.
++145 per level
+|crit=30%
+|obtain=[[Bundles#Twin Tail Star Bundle|Twin Tail Star Bundle]]
+|abilities=+25% Health Regeneration
++25% Stamina Regeneration
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 1 Longsword, that is obtained from the [[Burst Store]] limited [[Bundles#Twin Tail Star Bundle|Twin Tail Star Bundle]]. It has a 30% critical chance and has a damage output equal to 145x your level. This weapon can not be [[Upgrading|upgraded]]. In addition, it grants the user a 25% stamina regeneration buff and a 25% health regeneration buff.
+==Trivia==
+
+
+[[Category:Longsword]]
+[[Category:Legendary]]
+[[Category:Event Item]]
+[[Category:Weapons]]
+[[Category:Event]]
+[[Category:Longsword]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Level 1]]
+[[Category:Items]]
+[[Category:1HSword]]
+[[Category:Damage Scaling]]
+[[Category:Burst Store]]

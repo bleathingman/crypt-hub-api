@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+| name = Aquaburst
+| image = <gallery>
+Aquaburst.png | Icon
+Image-62.png | In-game
+</gallery>
+| type = SBO (Limited Longsword)
+|level=150
+| rarity = Rare
+| dmg=Clean:1,685
+Max: 2,696
+| crit = 8%
+| lvl = 150
+| abilities =
+* +5% Stamina Regeneration
+* +5% Health Regeneration
+|cost=[[File:ShopVelIcon.png|20px]]  1,000,000
+| obtain =[[Helmfirth Exclusive Shop]]
+}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 150 Longsword, purchasable for 1,000,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a crit chance of 8% and does 1,685 damage. When [[Upgrading|upgraded]] to +15 it does 2,696  damage, in addition it grants the user a +5% Stamina Regeneration buff and +5% Health Regeneration buff.
+==Trivia==
+*Days after its release, the price of this item was reduced from '''6,000,000''' to '''1,000,000'''.
+**Due to a pricing confusion with [[Holy Excaliber]].
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''August 17th, 2024'''.
+[[Category:Items]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Helmfirth]]
+[[Category:Event]]
+[[Category:Level 150]]
+[[Category:Event Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:stamina]]
+[[Category:Limited Merchant]]
+[[Category:Weapons]]

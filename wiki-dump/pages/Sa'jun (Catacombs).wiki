@@ -1,0 +1,50 @@
+{{Unavailable|type = mob and badge|desc = The [[w:c:Roblox:Powers|Roblox Powers event]] is over.}}
+{{Mob infobox
+|image = 
+<gallery>
+Sajun.png | Model
+Sa'Jeff.png | Badge
+</gallery>
+|found = [[Catacombs (Powers Event)]]
+|respawn time = 
+|hp = 225 Hits (Per Player)
+1,125 Hits (5 Players)
+|exp = 6
+|dmg = 75
+|drops = *[[Sand Aerosol]] [[File:Sand Aerosol.png|20x20px]]
+*[[Lightning Hammer]] [[File:Lightning_Hammer.png|20x20px]]
+*[[Flame Hammer]] [[File:Flame Hammer.png|20x20px]]
+*[[Fiery Sabre]] [[File:Fiery Sabre.png|20x20px]]
+*[[Necromancer's Plate]] [[File:Necromancer's Plate.png|20x20px]]
+*[[Stamina Regen Necklace]] [[File:Stamina Regen Necklace.png|20x20px]]
+*[[Golem Shield]] [[File:Golem Shield.png|20x20px]]
+*[[Upgrade Protection Scroll]] [[File:Upgrade Protection Scroll.png|20x20px]]
+*[[Infinity Slash]] [[File:Infinity Slash.png|20x20px]]
+*[https://www.roblox.com/catalog/2713325342 Power Pauldrons] [[File:Power Pauldrons.png|20x20px]] <small>(Roblox Accessory)</small>
+|vel = 1 - 26
+|type=Event Boss
+|name=Sa'jun}}
+==Overview==
+'''{{PAGENAME}}''' was the boss of the [[Event Catacombs]], part of the [https://www.roblox.com/event/Powers ROBLOX Power Event]. When defeated, the player would receive 6 Experience. They would also acquire the [[Skills|Infinity Slash]], along with a [https://www.roblox.com/badges/2124449998/Defetead-Sajeff badge].
+
+==Trivia== 
+*This boss, like all other mobs in the '''Catacombs''', dropped [[Vel]] and items.
+*The HP of this mob could not be determined, as its HP was scaled according to the team's players.
+**Although estimates made in later years suggest that each player on the team would need to make and additional '''225''' hits.
+*The boss itself is a direct copy of the [[Desolate Dunes|Floor 5]] boss, [[Sa'jun the Centurian Chieftain]], besides the addition of the event exclusive drops: [[Infinity Slash]] and [https://www.roblox.com/catalog/2713325342 Pauldrons <small>(Roblox Accessory)</small>]
+** '''Sa'jun''' does not have the title "the Centurian Chieftain" in his name, as at the time [[Sa'jun the Centurian Chieftain]], along other bosses, did not have a title in their name yet.
+**This was the only mob to be an identical copy visually of another including colors.
+* On the [https://www.roblox.com/badges/2124449998/Defetead-Sajeff badge] '''Sa'jun''' is <small>(incorrectly?)</small> referred to as "'''Sa'jeff the Centurian Chieftain'''". While the in-game instance of him is called "'''Sa'jun'''"
+**'''Sa'Jeff''' was the name of the Centurian Chieftan boss in SBO.
+
+==Strategy==
+If you had issues beating this boss, you could lure him to an archway and he would not damage you or anyone else once he touched it.
+
+[[Category:Event Boss]]
+[[Category:Event]]
+[[Category:Event Catacombs]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Boss]]
+[[Category:Mob]]
+[[Category:Mobs]]

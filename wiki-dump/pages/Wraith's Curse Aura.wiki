@@ -1,0 +1,33 @@
+{{NoItem}}{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+|type = Skin
+|obtain = [https://swordburst2.fandom.com/wiki/Candy_Bags#Big_Candy_Bag Big Candy Bag]
+|rarity = Legendary
+|level = 0
+|image = <gallery>
+Wraith's Curse Aura.png | Icon
+Wraith's curse aura in aura.png | In-game
+Wraith'sCurseGif.gif | In-game GIF
+Wraith's Curse Bugged GIF.gif | Bugged
+</gallery>
+}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 0 aura obtained from [https://swordburst2.fandom.com/wiki/Candy_Bags#Big_Candy_Bag Big Candy Bag].
+
+
+The drop rate for this item itself is 0.25%, but since it depends on two factors, the actual rate is 0.1875%.
+
+== Trivia ==
+*On '''Jan. 19th, 2025''', this aura became bugged, causing the idle particles to be invisible (see GIF above).
+** The textures for the aura were archived by mistake and is pending for a fix
+[[Category:Accessory]]
+[[Category:Legendary]]
+[[Category:Level 1]]
+[[Category:Aura]]
+[[Category:Event]]
+[[Category:Sleepy Hollow]]
+[[Category:Items]]
+[[Category:Event Item]]
+[[Category:Event Aura]]

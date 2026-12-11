@@ -1,0 +1,44 @@
+{{Mob infobox
+|image = 
+<gallery>
+530e7363ec96f418de0d005bc77398a1.png| Current
+Borik the BeeKeeper AB.png |Ayana's Birthday
+</gallery>
+|type = Boss
+|found = * [[Redveil Grove]]
+* [[Entrance Ruins]]
+|respawn time = 1m 30s
+|hp = 7,000
+|dmg = 225
+|exp = 290
+|vel = 200 - 300
+|drops = 
+* [[Vindicator]] [[File:Vindicator.png|20x20px]]
+* [[Eclipse]] [[File:Eclipse.png|20x20px]]
+* [[Winged Guard Armor]] [[File:Winged Guard Armor.png|20x20px]]
+* [[Borik's Mask]] [[File:Borik's Mask.png|20x20px]]
+|description = The boss of [[Redveil Grove]], '''Borik the Beekeeper''' is the source of all malice in this infested floor.
+}}
+
+== Overview==
+'''Borik The Beekeeper''' is the boss of [[Redveil Grove]], found in the [[Entrance Ruins]]. They have 7,000 HP and spawn every 1 minute and 30 seconds.
+
+When defeated, the player will obtain 290 [[Experience]] and 200 - 300 [[Vel]]. They have a chance to drop [[Eclipse]], [[Vindicator]], [[Winged Guard Armor]], or [[Borik's Mask]]. Additionally, defeating them grants access to the [[Avalanche Expanse]].
+
+
+== Trivia==
+*As of '''Version 135''', '''Borik the BeeKeeper''' moves incredibly quickly, easily outpacing a sprinting player, making them the fastest enemy in the game by far.
+*As of '''Version 154''', damage to this boss is limited to a maximum of 490 per hit.
+**This was changed to be limited to a maximum of 350 damage per hit during '''Version 179'''.
+*Despite being a boss mob, '''Borik the BeeKeeper''' has less health than the [[Pearl Guardian]].
+* This is the smallest boss in the game.
+*Getting to '''Borik the BeeKeeper''' was once a difficult task due to the immense size of the maze. This was dramatically shortened when '''Redveil Grove''' was remastered. 
+**However, during '''October 31st, 2022''', [[Redveil Grove]] was revamped again, introducing a new map layout and a new longer maze.
+***This was likely why '''Borik the BeeKeeper''' has so little HP, to compensate for the difficulty of the maze.
+
+[[Category:Boss]]
+[[Category:F2]]
+[[Category:Dungeon]]
+[[Category:Mobs]]
+[[Category:Redveil Tower]]
+[[Category:Redveil Grove]]

@@ -1,0 +1,52 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Hero's Guardian New Icon.png | Icon
+Hero's Guardian New in game.png | In-game
+Hero's Guardian.png | Icon (OLD)
+Heros guardian in game.png | In-game (OLD)
+HG_Concept.png | Concept
+Hero's Guardian Idea Source.png | Model Source
+Hero's Guardian Render New.png | Render
+Hero's guardian weapon render.png | Render (Old)
+Hero's Guardian Very first render.png | Render (1st Ever Render)
+</gallery>
+| type = Rapier
+| level = 1
+| rarity = Tribute
+| crit = 11%
+| dmg = Clean: 1,000
+Max: 2,000
+| obtain = Win BGM's Hero's Guardian event
+| abilities =
+*  +1% Health Regeneration
+*  +1% Stamina Regeneration
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a level 1 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Rapier, obtained by winning BGM's Hero's Guardian event. It has an 11% critical chance and does 1,000 damage. When upgraded to +20, it does 2,000 damage. In addition, it grants the user a +1% health and stamina regeneration buff.
+
+This item is a replacement for [[Hero's Guardian (Shield)]] and is not obtained through normal means.
+==Owners==
+Total Known Supply: '''100+'''
+==Trivia==
+* This weapon's concept and current model was created by [https://www.roblox.com/users/89308058/profile Flametail_Knight (joshuaking700)] and its 1st and 2nd model were created by [https://www.roblox.com/users/200675481/profile theflamingdragon99].
+**The model is a combination of [[Broken Promise]] and [[Hero's Triumph]] (see "Model Source" photo above).
+***Despite being a combination of these weapons, the sword's name only reflects [[Hero's Triumph]].  This is likely due to the original item being the [[Hero's Guardian (Shield)|shield]], which was made directly to match with [[Hero's Triumph]].
+*This weapon's model originally was flipped upside down.
+*Upon release, this weapon's model was completely invisible until it was fully added to the game.
+*If you had equipped this item as a vanity back when it was a [[Hero's Guardian (Shield)|shield]], the sword would become permanently bound to the item it was a vanity to.  The sword model does not appear if it is stuck as a vanity.
+
+[[Category:Tributes]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 1]]
+[[Category:Unobtainable]]
+[[Category:F-1]]
+[[Category:Event Item]]
+[[Category:Tribute]]
+[[Category:Rapier]]
+[[Category:Items]]

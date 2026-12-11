@@ -1,0 +1,30 @@
+{{ItemID}}
+{{Item infobox
+|type = Accessory (Scarf)
+|obtain = [[Burst Store]]
+|cost = 300  [[File:RobuxIcon.png|15px]]
+|image = <gallery>
+Red Fiery Scarf.png | Icon
+In-gameeRedFieryScarf.png | In-game
+</gallery>
+|rarity = Rare
+|level = 1
+|abilities = 
+* +9% Health Regeneration
+* +8% Stamina Regeneration
+}}
+
+== Overview ==
+'''Red Fiery Scarf''' is a <span style="color:#117CAE">Rare</span> level 1 accessory, purchasable for 300R$ in the [[Burst Store]]. It grants the user +9% health regeneration and +8% stamina regeneration buffs.
+
+== Trivia ==
+* Due to the red tone, collectors often match '''Red Fiery Scarf''' with [[Chaos Platemail]].
+[[Category:Accessory]]
+[[Category:Rare]]
+[[Category:Burst Store]]
+[[Category:Robux]]
+[[Category:Regeneration]]
+[[Category:Scarf]]
+[[Category:Stamina]]
+[[Category:Level 1]]
+[[Category:Health]]

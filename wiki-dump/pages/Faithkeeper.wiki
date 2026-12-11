@@ -1,0 +1,47 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Faithkeeper.png | Icon
+INGAME_FAITH.png | In-game
+</gallery>
+|type = Greatsword
+|rarity = Legendary
+|level = 100
+|dmg = Clean: 1,301
+Max: 2,602
+|crit = 18%
+|abilities = * +10% Health Regeneration
+* -5% Stamina Regeneration
+|obtain = [[Grim the Overseer]]
+|cost=[[Market]]
+|description=An incredibly holy greatsword. It imbues its wielder with great vitality for a reasonable price.}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">legendary</span> level 100 Greatsword, dropped by [[Grim the Overseer]] in [[Transylvania]]. It has an 18% critical chance and does 1,301 damage. When [[Upgrading|upgraded]] to +20, it does 2,602 damage; in addition, it grants the user +10% health regeneration buff but inflicts a -5% stamina regeneration debuff.
+
+The drop rate for this item is 0.25%
+
+==Trivia==
+
+*This sword's colour scheme is the same as that of [[Conqueror]].
+*'''Faithkeeper''' is a decent sword thanks to its 10% health regeneration, but the -5% Stamina Regeneration debuff can be offputting.
+**Although the -5% stamina regeneration debuff damages this weapon's popularity, it is still a direct upgrade to [[Hellreaver]] which has the same debuff but less HP regeneration and less damage, something which people have little concern for.
+**This sword's debuff can countered by using [[Festive Cape]] or [[Skull Mask]] due to those two accessories having high stamina regeneration boosts.
+*This weapon is often used in PVP battles because of its hitbox, much like '''Hellreaver'''.
+*As of November 20th, 2020, '''Faithkeeper''' and [[Misery's End]] have had their ranges buffed. '''Faithkeeper''' is now roughly the same length as '''Hellreaver'''.
+*Players often call this weapon "Faith" as a shortened nickname.
+*'''Faithkeeper''' and '''Misery's End''' were the only '''Floor 10''' legendary weapons at the time not to be nerfed upon the release of [[Hypersiddia]].
+*The shape of this sword's blade is similar to [[Ionized Phaser]], [[Doomslayer]], and [[Durendal]].
+[[Category:Drop Item]]
+[[Category:F10]]
+[[Category:Greatsword]]
+[[Category:Legendary]]
+[[Category:Level 100]]
+[[Category:Regeneration]]
+[[Category:Transylvania]]
+[[Category:Weapons]]
+[[Category:Boss Drop]]
+[[Category:2HSword]]
+[[Category:Health]]
+[[Category:Debuff]]
+[[Category:Items]]

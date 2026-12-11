@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Hanging Firefly Jar.png | Icon
+HangingJar.png | In-game 
+</gallery>
+|type = Accessory (Lantern)
+|abilities =
+*+8% Health Regeneration
+*+4% Stamina Regeneration
+|rarity = Uncommon
+|obtain = [[Gloom Shroom]]
+|description = Fireflies stuck in a jar that is hanging from a pole. The light of the trapped fireflies soothes the soul of the wearer, increasing regenerative capabilities.
+|level=59}}
+
+==Overview==
+<b>Hanging Firefly Jar</b> is an <span style="color:#2BAA44">Uncommon</span> level 59 accessory, dropped by [[Gloom Shroom]] in [[Entoloma Gloomlands]]. When equipped, it grants an 8% health regeneration buff and a 4% stamina regeneration buff.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+[[Category:Uncommon]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Regeneration]]
+[[Category:Accessory]]
+[[Category:Level 59]]
+[[Category:Entoloma Gloomlands]]
+[[Category:F7]]
+[[Category:Drop Item]]
+[[Category:Items]]

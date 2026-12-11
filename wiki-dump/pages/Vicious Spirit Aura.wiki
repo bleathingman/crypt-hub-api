@@ -1,0 +1,19 @@
+{{NoItem}}
+{{Item infobox
+|name = {{PAGENAME}}
+|type = Skin
+|obtain = [[Corrupted Atheon]]
+|rarity = Legendary
+|level = 0
+|image = <gallery>
+Vicious Spirit Aura.png | Icon
+Vicious Spirit Aura In-game.png | In-game
+Vicious Spirit Aura Effect.gif | In-game (GIF)
+</gallery>
+}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 0 aura obtained from [[Corrupted Atheon]].
+
+The drop rate for this item is '''0.2%'''.
+== Trivia ==

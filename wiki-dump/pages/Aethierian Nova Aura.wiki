@@ -1,0 +1,19 @@
+{{NoItem}}{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item infobox|name={{PAGENAME}}|type=Skin|obtain=[[Eternal Domain Dungeon]]|rarity=Legendary|level=0|image=<gallery>
+Aethierian Nova Aura.png | Icon
+ANova.png | In-game
+ANova.gif | In-game GIF
+</gallery>cost=Untradeable}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 0 aura obtained from completing the [[Eternal Domain Dungeon]] 10 times and claiming the quest in the quests tab.
+
+The drop rate for this item is '''100%''' when claiming the [[Quests|Quest]].
+== Trivia ==
+
+[[Category:Items]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Aura]]
+[[Category:Legendary]]
+[[Category:Level 0]]

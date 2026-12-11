@@ -1,0 +1,32 @@
+{{unavailable|type=Mini-boss}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = Ghost of the Past.png
+|found = *[[Frosty Fields 2024]]
+*[[Frosty Fields|Frosty Fields 2023]]
+*[[Old Helmfirth]]
+|respawn time = 45s
+|hp = 250 Hits
+|exp = 445
+|vel = 5,000-7,500
+|dmg=5%
+|drops = 
+*[[Nightmaric Hell]] [[File:Nightmaric Hell.png|20x20px]]
+*[[Memories From The Past]] [[File:Memories From The Past.png|20x20px]]
+*[[Purple Striker]] [[File:Purple Striker.png|20x20px]]
+*[[Icy Dragon's Wrath]] [[File:Icy Dragon's Wrath.png|20x20px]]
+*[[Mystic's Snowbound]] [[File:Mystic's Snowbound.png|20x20px]]
+|type=Event Mini-boss
+|description=
+}}
+
+==Overview==
+'''{{PAGENAME}}''' is a mini-boss in [[Frosty Fields 2024|Frosty Fields]] found in [[Old Helmfirth]]. When defeated, it grants the player with 445 [[Experience]] and 5,000-7,500 [[Vel]]. They have a 0.1% chance to drop [[Nightmaric Hell]], [[Memories From The Past]] or [[Purple Striker]] and a 0.25% chance to drop [[Icy Dragon's Wrath]] or [[Mystic's Snowbound]].
+
+==Trivia==
+
+[[Category:Event Mini-Boss]]
+[[Category:Event]]
+[[Category:Mini-Boss]]
+[[Category:Frosty Fields]]
+[[Category:Mobs]]

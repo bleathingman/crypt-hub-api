@@ -1,0 +1,47 @@
+{{Mob infobox
+| image = gorg.png
+| found = [[Va' Rok]]
+| hp = 350,000
+| dmg = 2,250
+|respawn time = 45s
+| exp = 1,046
+| drops =
+* [[Suspension]] [[File:Suspension.png|20x20px]]
+* [[Cataclysm]] [[File:Cataclysm.png|20x20px]]
+* [[Oblivion]] [[File:Oblivion.png|20x20px]]
+* [[Coffin]] [[File:Coffin.png|20x20px]]
+* [[Horns]] [[File:Horns.png|20x20px]]
+| vel = 225 - 1,125
+|description = A flying, sinister gargoyle with long horns and massive wings. The Gargoyle Reaper has a fully blackened body that appears to be seared, similar to Mortis the Flaming Sear. Like a grim reaper, it wields a scythe that resembles the Cataclysm.|type=Mini-boss}}
+
+==Overview==
+The '''{{PAGENAME}}''' is one of the two mini-bosses of [[Va' Rok]]. It drops [[Suspension]], [[Cataclysm]], [[Oblivion]], [[Horns]], and a [[Coffin]]. This mini-boss spawns every 45 seconds.
+
+==Location==
+[https://www.youtube.com/watch?v=uV4UlcPPM44&t=2620s Gargoyle Reaper Location]
+
+==Strategy ==
+You can encircle it and attack it while someone else distracts it. 
+
+The best way to deal Gargoyle Reaper is to lure the [[Undead Warrior|Undead Warriors]] first to the Lava area, as these mobs will not be able to get across the invisible walls, trap 4-5 of them before you attack The Gargoyle Reaper. Once you've finished trapping, try to lure the Reaper into a 'sticking point' and kill it with longer weapons such as [[Limbo]], [[Requiem]], and [[Oblivion]], as it might not be able to hit you. The spawn point is already a 'sticking point', as you remain on the left side of its respawn point. In this position, don't attack its side or rear while it's stuck as it will becoming freed and begin to chase you and other players.
+
+Another tip is to attack its wings as they are a large portion of its hitbox that cannot harm you, meaning that it is easy to loop the '''Gargoyle Reaper''' while striking its wings with a weapon - preferably a long one.
+
+==Trivia==
+*Its weapon seems to be '''Cataclysm''', though larger and darker.
+*This is the first miniboss to drop legendary items.
+*Although [[Mortis the Flaming Sear]] has more health than the '''Gargoyle Reaper''' it inflicts more damage to players. This is to make it just as difficult to defeat due to its valuable drops.
+**Prior to the dungeon update in [[Hypersiddia]], the '''Gargoyle Reaper''' was tied with [[Baal, The Tormentor|Baal, the Tormentor]] for damage as they both dealt the most damage out of all mobs in the game. They have since been surpassed by enemies such as the [[???????]] and [[Duality Reaper]].
+* Attacking the reaper behind its back was once an effective strategy before the pillars were patched to no longer have collisions.
+*The '''Gargoyle Reaper''' was potentially inspired by [https://swordartonline.fandom.com/wiki/The_Fatal_Scythe the Fatal Scythe] from the SAO anime as it wields a similar weapon to them. 
+**Unlike Fatal Scythe, however, the '''Gargoyle Reaper''' itself is not based on any personifications of Death, rather a massive, living gargoyle.
+*The '''Gargoyle Reaper''' is the first mob to gives its weapon as a drop, the others being [[Rahjin the Thief King]], the [[Ruined Kobold Lord]], [[Sa'jun the Centurian Chieftain]], [[Shady Villager|Shady Villagers]], [[Da, the Demeanor]], [[Za, the Eldest]] and [[Egnor, the Undead King]].
+*Its health has been nerfed down from 700,000 to 350,000. It's still unclear when exactly this took place.
+*The word "Gargoyle" means, "a grim carved human or animal face or figure projecting from the ledges of a building's roof, typically acting as a spout to carry water clear of a wall". This may be a link to the gargoyles seen around '''Floor 9''' on some of the ruined walls spouting red fluid into drains.
+*As of '''Version 179''', this miniboss received a cap limited to a maximum of 28,000 damage per hit.
+
+[[Category:Mini-Boss]]
+[[Category:Mobs]]
+[[Category:F9]]
+[[Category:Va' Rok]]
+[[Category:Mob]]

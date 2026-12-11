@@ -1,0 +1,43 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.25|type=item}}
+{{Item infobox
+|type = Dagger <small>(Longsword)</small>
+|image = <gallery>
+Caelum.png | Icon
+Caelum In-game.png | In-game
+Caelum Render.png | Original Color Render
+</gallery>
+|dmg = Clean: 11,915
+Max: 19,064
+|crit = 12%
+|rarity = Rare
+|level = 350
+|obtain = [[Ancient Blossom Knight]]
+|cost=
+|description=
+|abilities=*+16% Health regeneration
+*+16% Stamina regeneration
+}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 350 Dagger (Longsword), dropped by the [[Ancient Blossom Knight]] in the [[Eternal Garden]]. It has an 12% critical chance and deals 11,915 damage. When [[Upgrading|upgraded]] to +15, it does 19,064 damage. In addition, it grants the user a +16% health and stamina regeneration buff.
+
+The drop rate for this item is 1%.
+
+==Trivia==
+*Originally, Caelum weapon was supposed to be had different colors instead of pink.
+*The creator of '''{{PAGENAME}}''' is [https://www.roblox.com/users/224623638/profile?friendshipSourceType=PlayerSearch MidnightFlameXX]
+
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Rare]]
+[[Category:Level 350]]
+[[Category:Weapons]]
+[[Category:Items]]
+[[Category:Drop Item]]
+[[Category:Eternal Garden]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:F12.25]]

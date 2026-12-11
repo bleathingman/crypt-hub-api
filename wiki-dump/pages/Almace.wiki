@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox
+| image = <gallery>
+Almace.png | Icon
+In-game Almace.PNG | In-game
+</gallery>
+| type = Katana
+| level = 92
+| rarity = Uncommon
+| crit = 15%
+| dmg = Clean: 1,036
+Max: 1,450
+| obtain =
+[[Winged Minion]]
+|description=A thick, metal and fairly straight katana with an unusual detail at the base of the blade and an odd cubic pattern in the handguard, some bandages on the handguard and a spiked pommel.}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is an <span style="color:#2BAA44">Uncommon</span> level 92 katana, dropped by [[Winged Minion|Winged Minions]] in [[Transylvania]]. It has a 15% critical chance and deals 1,036 damage. When [[Upgrading|upgraded]] to +10, it does 1,450 damage.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+*This weapon's name derives from the novel ''The Song of Roland.''
+**Additionally, this weapon and [[Durendal]] both derive from the novel ''Bulfinch's Mythology.''
+*With the blade being black in color and its edge gray, it shares similar features with [[Mercurius]], [[Bone Reaper]], and [[Fleshrender]]. All <span style="color:#2BAA44">Uncommon</span> weapons from the same floor.
+** This group of weapons represent all 4 sword types.
+*As of '''Version 179''', the <span style="color:#2BAA44">Uncommon</span> weapons of F10 had their levels and damage swapped with the <span style="color:#AEAEAE">Common</span> weapons for balancing.
+[[Category:Drop Item]]
+[[Category:F10]]
+[[Category:Katana]]
+[[Category:Level 92]]
+[[Category:Transylvania]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:Items]]

@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|name={{PAGENAME}}
+|type=Katana
+|rarity=Tribute
+|level=450
+|dmg=Clean: 41,500
+Max: 83,000
+|crit=45%
+|abilities=*+30% Health Regeneration
+*+80% Stamina Regeneration
+|obtain=[[Rekindled Unborn]]
+|image = <gallery>
+Dragons Sight.png | Icon
+Dragons Sight ING.png | In-game
+Dragons Sight Effect.gif | Effect
+</gallery>
+}}
+==Overview==
+'''{{PAGENAME}}''' is a {{Tribute}} level 450 Katana, dropped by [[Rekindled Unborn]] in [[Undershroud]]. It has a 45% critical chance and does 41,500 damage. When upgraded to +20, it does 83,000 damage. In addition, it grants the user a 30% buff to Health Regeneration, a 80% buff to Stamina Regeneration.
+
+The drop rate for this item is '''1/25,000.'''
+
+[[Category:Items]]
+[[Category:Tribute]]
+[[Category:Katana]]
+[[Category:Level 450]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

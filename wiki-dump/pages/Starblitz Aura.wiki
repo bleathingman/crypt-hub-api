@@ -1,0 +1,20 @@
+{{NoItem}}{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+|type = Skin
+|obtain = Obtained through joining the game
+|rarity = Common
+|level = 0
+|image = <gallery>
+StarblitzIconNew.png | Icon
+Starblitz Aura.png | In-game
+Starblitz Aura.gif | In-game GIF
+</gallery>
+|cost=Untradable}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#AEAEAE">Common</span> level 0 aura, was obtained by joining the game after the [[Spooky Hollow 2024 (SB2 Event)|Halloween update]] on '''December 2nd, 2024''', until it was removed on '''May 22nd, 2025'''. (172 Days)
+
+==Trivia==
+
+* '''{{PAGENAME}}''' was given to players as compensation for having to play with lag issues.
+* Players will receive '''2''' once you log into the game, and the typography will appear as if you obtained a <span style="color:#ab8c42">Tribute</span>, even though it's <span style="color:#AEAEAE">Common</span>.

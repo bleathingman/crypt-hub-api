@@ -1,0 +1,202 @@
+{{DISPLAYTITLE:Frosty Fields (2023)}}
+{{unavailable|type=location|desc=The [[Frosty Fields]] is over.}}
+{{Location_infobox
+|name = Frosty Fields
+|type = Event
+|theme=WinterEvent
+|image = <gallery>
+Helmswood.png | In-game
+Frosty Fields Map.png | 2023 Map
+</gallery>
+|floor= Was accessible in [[Helmfirth]]
+|level= 32-340+
+|inhabitants = 
+*[[Frostgre]]
+*[[Gemulite]]
+*[[Crystalite]]
+*[[Glacius Howler]]
+*[[Icy Snowman]]
+*[[Icy Imp]]
+*[[Dark Frost Goblin]]
+*[[File:MinibossIcon.png|20x20px]] [[Rat]]
+*[[File:MinibossIcon.png|20x20px]] [[Krampus]]
+*[[File:MinibossIcon.png|20x20px]] [[Ghost of the Past]]
+*[[File:MinibossIcon.png|20x20px]] [[Ghost of the Present]]
+*[[File:MinibossIcon.png|20x20px]] [[Ghost of the Future]]
+*[[File:MinibossIcon.png|20x20px]] [[Kloff, Marauder of the Frost]]
+*[[File:BossIcon.png|20x20px]] [[Vyroth, The Frostflame]]
+|description=A frozen tundra overran by monsters after [[Vyroth, The Frostflame]] destroyed [[Helmfirth]].
+}}
+==Overview==
+The '''Frosty Fields''' is a limited-time exclusive Swordburst 2 event map accessible in floor 6 portal.
+
+It consists of '''8''' sub-areas (The names of certain areas were removed or moved below the map, but reviewing last year's records, they remain preserved).
+
+* [[Helmswood]]
+* [[Overblown Arch]]
+* [[Vagrant's Resting Place]]
+* [[Crystalline Cavern]]
+* [[Helmfirth]]
+* [[Old Helmfirth]]
+* [[Krampus's Manor]]
+* [[Dragon's Lair]]
+
+Event Dates
+{| class="article-table" border="1" style="background-color:#202020; color:white; width: 100%"
+|-
+|
+*The first part of the event was released on December 24th, 2023.
+**The second part of the event was released on February 17th, 2024. In addition, the [[Gift System]] was added.
+***The event ended on April 7th, 2024.
+|}
+==Information==
+
+<div style="border: 1px solid #4776AD; padding: 10px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 15px; clear: both;">
+<b><center>This page is the core of the entire event, so all other event pages can be accessed here.</center></b>
+</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="140" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="7" bordercolor="#4776AD" bordersize="1" ;="" clear:="" both;"="">
+The Final Gift.png|<center><b><big>[[Gift System]]</big></b></center>|link=Gift System
+</gallery>
+|}
+
+==Drops==
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #1073c1" | Enemy
+! style="text-align:center; background-color: #1073c1" | Respawn Time
+! style="text-align:center; background-color: #1073c1" | Health
+! style="text-align:center; background-color: #1073c1" | Exp
+! style="text-align:center; background-color: #1073c1" | Damage
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Vel
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Drops
+|-
+|[[Icy Snowman]]
+|30s
+|13 Hits
+|40
+|6%
+|20-30
+|{{ItemIcon|Osrenta}}
+|-
+|[[Glacius Howler]]
+|30s
+|25 Hits
+|50
+|8%
+|25-30
+|{{ItemIcon|Winterbane}} {{ItemIcon|Shimo}}
+|-
+|[[Crystalite]] & [[Gemulite]]
+|30s
+|25 Hits
+|60
+|3%
+| 10-40
+| {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Icy Imp]]
+|30s
+|30 Hits
+|80
+|4%
+|10-50
+|{{ItemIcon|Icebreaker}} {{ItemIcon|Peppermint Scythe}}
+|-
+|[[Frostgre]]
+|30s
+|60 Hits
+|60
+|3%
+|30-35 
+|{{ItemIcon|Rein Deer Reaper}} {{ItemIcon|Icesword}} {{ItemIcon|Cyronid}}
+|-
+|[[Dark Frost Goblin]]
+|30s
+|30 Hits
+|100
+|3%
+|150-200
+|{{ItemIcon|Snowblade}}{{ItemIcon|Akuma Fuyu}}{{ItemIcon|TwinSpear}}{{ItemIcon|Christmas Wish}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #1073c1" | Enemy
+! style="text-align:center; background-color: #1073c1" | Respawn Time
+! style="text-align:center; background-color: #1073c1" | Health
+! style="text-align:center; background-color: #1073c1" | Exp
+! style="text-align:center; background-color: #1073c1" | Damage
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Vel
+! class="unsortable" style="text-align:center; background-color: #1073c1" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Rat]]'''
+|45s
+|185 Hits
+|350
+|14%
+|100-300
+|{{ItemIcon|Cetosar}} {{ItemIcon|Glacial Artifact}} {{ItemIcon|Drakovir}} {{ItemIcon|Ice Dawn Blade}} {{ItemIcon|Powered Icicle}} {{ItemIcon|Cold Soul Blade}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Krampus]]'''
+|45s
+|450 Hits
+|350
+|10%
+|100-300
+|{{ItemIcon|Subzero}} {{ItemIcon|Empyrean Scythe}} {{ItemIcon|Krampus's Catastrophe}} {{ItemIcon|Tree}} {{ItemIcon|Aetherius}} {{ItemIcon|Candy Cane Slasher}} {{ItemIcon|Lucent}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Ghost of the Past]]'''
+|45s
+|250 Hits
+|445
+|5%
+|500-650
+|{{ItemIcon|Nightmaric Hell}}{{ItemIcon|Memories From The Past}}{{ItemIcon|Purple Striker}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Ghost of the Present]]'''
+|45s
+|350 Hits
+|445
+|8%
+|500-650
+|{{ItemIcon|Blessed Onimaru}}{{ItemIcon|Memories From The Present}}{{ItemIcon|SkullCleaver}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Ghost of the Future]]'''
+|45s
+|550 Hits
+|445
+|6%
+|500-650
+|{{ItemIcon|Cerulean Gilded Blade}} {{ItemIcon|Memories From The Future}} {{ItemIcon|Evergreen Lance}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Kloff, Marauder of the Frost]]'''
+|45s
+|400 Hits
+|400
+|8%
+|250-400
+|{{ItemIcon|Winter Merchant}} {{ItemIcon|Nutcracker}} {{ItemIcon|Abridged Amethyst}} {{ItemIcon|Atomizer}} {{ItemIcon|Gift of Everfrost}}
+|-
+|[[File:BossIcon.png|20px]] '''[[Vyroth, The Frostflame]]'''
+|90s
+|850 Hits
+|350
+|10%
+|100-300
+|{{ItemIcon|Scorched Winter}} {{ItemIcon|Fractured Falls}} {{ItemIcon|Arctic Ignition}} {{ItemIcon|Jotunfrost}} {{ItemIcon|Aurora Pyreblade}} {{ItemIcon|Frostfire Twinblades}}
+|}
+
+==Trivia==
+*This is the seventh & ninth event implemented by the '''SB2 development team.'''
+**Third & fourth winter event that Swordburst 2 had.
+*On the release of this event, droprate/exp/vel boosts did not work, this is most likely due '''{{PAGENAME}}''' being made on a copy of [[Helmfirth]] where boosts are disabled.
+*It's possible that the event concept could be inspired from the [[Destroyed Arcadia]] event.
+*The event was divided into 2 separate parts.
+*Near the '''Krampus''' boss room, there is an easter egg of Gut’s Sword (Dragonslayer)  which is referencing to the manga / anime berserk.
+**This sword seems to be hiding near a tree!
+
+[[Category:Event]]
+[[Category:Locations]]
+[[Category:Frosty Fields]]

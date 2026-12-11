@@ -1,0 +1,12 @@
+{{Mob infobox|name=Earthen Crab|image=EarthenCrab.png|type=Mob|found=[[Virhst Woodlands]]|respawn time=30s|hp=150|exp=16|dmg=28
+|drops= *[[Ruined Katana]] [[File:Ruined Katana.png|20x20px]]
+*[[Ruined Rapier]] [[File:Ruined Rapier.png|20x20px]]
+|description=A large, grassy crab with a flat back.|vel=5-7}}
+==Overview==
+The '''Earthen Crab''' is a mob found in the [[Virhst Woodlands]]. When defeated, it grants the player with 16 [[experience]] and 5-7 vel. It has a 4% chance to drop [[Ruined Katana]] or [[Ruined Rapier]].
+==Trivia==
+*This mob was created for the second revamp of the '''Virhst Woodlands''' along with the [[Canyon Knight]] and [[Crimsonite]].
+*This mob's model is an edited version of the [[Hermit Crab]]'s. Because of this, its hitbox is inaccurate and its name tag is a large distance above it, just above where the large shell would be.
+[[Category:Mobs]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]

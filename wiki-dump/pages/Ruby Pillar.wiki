@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Ruby Pillar.png | Icon
+Ruby Pillar in-game.png | In-game
+</gallery>
+|type = Rapier
+|obtain = [[Patrolman Elite]]
+|level = 48
+|rarity = Uncommon
+|crit = 11%
+|dmg = Clean: 389
+Max: 544
+|description = 
+|cost = }}
+
+==Overview==
+'''Ruby Pillar''' is an <span style="color:#2BAA44">Uncommon</span> level 48 rapier, dropped by the [[Patrolman Elite]] in [[Desolate Dunes]]. It has an 11% critical chance and does 389 damage. When [[Upgrading|upgraded]] to +10, it does 544 damage.
+
+The drop rate of this item is 1%.
+
+== Trivia ==
+
+* Despite being an uncommon, this rapier has the drop rate of a rare.
+
+[[Category:Drop Item]]
+[[Category:F5]]
+[[Category:Rapier]]
+[[Category:Level 48]]
+[[Category:Desolate Dunes]]
+[[Category:Uncommon]]
+[[Category:Weapons]]

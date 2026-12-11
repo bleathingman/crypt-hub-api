@@ -1,0 +1,23 @@
+{{Unavailable|type=mob|desc=The [[w:c:Roblox:Roblox Heroes (2018)|Roblox Heroes event]] is over.}}
+{{Mob infobox
+|image = Cave Spiderworm.png
+|found = [[Goblin Hideout]]
+|hp = 15 hits
+|respawn time = 30s
+|exp = 1
+|drops =
+|vel = 0
+|description = A spider, with a worm tail that does medium damage.|dmg=6% HP|type=Event Mob}}
+
+==Overview==
+The '''Cave Spiderworm '''is a spider that can be found in the [[Goblin Hideout]], part of the ROBLOX Heroes Event.
+
+This mob does not give any drops other than vel.
+
+== Trivia ==
+* Although it is intended to be a hybrid worm/spider, it has little resemblance to a spider as it has six legs rather than eight.
+[[Category:Mobs]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Event]]
+[[Category:Goblin Hideout]]

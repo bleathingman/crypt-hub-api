@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Item infobox
+|name = Software Defender
+|image = <gallery>
+Software Defender.png | Icon
+Df1.jpg | In-game (Front)
+Df2.jpg | In-game (Back)
+</gallery>
+|type = Armor
+|rarity = Rare
+|level = 170
+|def = Clean: 18,999
+Max: 25,336
+|obtain = [[Meta Figure]]
+|abilities=
++10% Stamina Regeneration
+|cost=None|description=}}
+
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 170 armor, dropped from [[Meta Figure|Meta Figures]] in [[Hypersiddia]]. At base, it has a defense of 18,999. When [[Upgrading|upgraded]] to +15, it provides the player 25,336  defense. In addition, it grants the user a +10% stamina regeneration buff.
+
+The drop rate for this item is 1%.
+
+==Trivia==
+*This armor's texture was made by [https://www.roblox.com/users/266280 Blotnik].
+*<b>{{PAGENAME}}</b> is often used rather than the [[Cultist Robes of Evil]] or [[Cultist Robes of Light]] due to it being easier to upgrade, easier to obtain and having a difference of only 139 defense and 1% regeneration. 
+**This was later changed during '''March 13th, 2023''', making it 10 levels higher and now has a difference of 2,600 defense, but is still generally used since it is cheaper than both '''Cultist Robes of Evil''' and '''Cultist Robes of Light'''.
+**This was changed again during '''July 27th, 2023''', receiving 40 levels and now has a difference of 616 defense.
+*This is one of the five armors to have fingerless gloves.
+[[Category:Hypersiddia]]
+[[Category:Level 170]]
+[[Category:Rare]]
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:F11]]
+[[Category:Regeneration]]
+[[Category:Stamina]]

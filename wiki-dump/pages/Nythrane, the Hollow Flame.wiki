@@ -1,0 +1,101 @@
+<span style="font-weight:800;font-size:130%;font-style:italic;background:linear-gradient(180deg, #8aaaec, #556aac);-webkit-background-clip:text;color:transparent;-webkit-text-stroke:0.8px #3a4665;text-shadow:0 0 2px rgba(0,2,4,5),0 2px 5px rgba(255, 102, 0),0 10 10px rgba(0, 34, 154);">"Reflection of Existence"</span>
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = Nythrane, the Hollow Flame Image.png
+|found =
+*[[The Between]] (Wave 75)
+|drops =
+* [[Cinder Fang]] [[File:Cinder Fang.png|20x20px]]
+* [[Hollow Pyre]] [[File:Hollow Pyre.png|20x20px]]
+* [[Ashwail]] [[File:Ashwail.png|20x20px]]
+* [[Whiteflame Lance]] [[File:Whiteflame Lance.png|20x20px]]
+* [[Funeral Crescent]] [[File:Funeral Crescent.png|20x20px]]
+* [[Palebrand]] [[File:Palebrand.png|20x20px]]
+* [[Nythrane Robes]] [[File:Nythrane Robes.png|20x20px]] (Normal)
+* [[Nythrane Chainmail]] [[File:Nythrane Chainmail.png|20x20px]] (Normal)
+* [[Normal Shard]] [[File:Normal Shard.png|20x20px]] (Normal)
+* [[Rare Shard]] [[File:Rare Shard.png|20x20px]] (Hard)
+* [[Elite Shard]] [[File:Elite Shard.png|20x20px]] (Elite)
+* [[Catalyst Runes]] [[File:Catalyst Runes.png|20x20px]] (2-3 Elite)
+|type = Boss}}
+== Overview ==
+'''{{PAGENAME}}''' is an expedition boss in [[The Between]] and appears on '''Wave 75''' on Normal, Hard, and Elite. Health is not set separately on each difficulty. Nythrane cannot roll a variant. Attack damage listed as a percent is a percent of your max health.
+
+{| class="article-table" style="text-align:center;"
+! Difficulty !! Floor Remnants
+|-
+| Normal || 2,300
+|-
+| Hard || 5,250
+|-
+| Elite || 11,500
+|}
+
+When defeated, Nythrane leaves a '''Reward Chest'''.
+
+== Skills ==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width:100%;"
+! style="text-align:center;width:20%;" | Skill
+! style="text-align:center;" | Description
+|-
+| style="text-align:center;" | <span style="color:#91c9d4">Purple Fire Orb</span>
+|
+*<span style="color:#91c9d4">Range:</span> Up to 50 studs
+*<span style="color:#91c9d4">Description:</span> Launched up to 50 studs away. It lasts 2 seconds, then explodes for 1 second.
+|}
+
+== Drops ==
+All drops come from the '''Reward Chest'''.
+
+=== Weapons ===
+{| class="article-table sortable"
+! Weapon !! Type !! Rarity !! Level !! Normal !! Hard !! Elite
+|-
+| [[Cinder Fang]] {{ItemIcon|image=Cinder Fang.png}} || Longsword || {{Legendary}} || 400 || 0.4% || 0.48% || 0.6%
+|-
+| [[Hollow Pyre]] {{ItemIcon|image=Hollow Pyre.png}} || Greatsword || {{Legendary}} || 425 || 0.26% || 0.3% || 0.39%
+|-
+| [[Ashwail]] {{ItemIcon|image=Ashwail.png}} || Longsword || {{Legendary}} || 435 || 0.23% || 0.27% || 0.345%
+|-
+| [[Whiteflame Lance]] {{ItemIcon|image=Whiteflame Lance.png}} || Rapier || {{Legendary}} || 455 || 0.2% || 0.24% || 0.3%
+|-
+| [[Funeral Crescent]] {{ItemIcon|image=Funeral Crescent.png}} || Scythe || {{Tribute}} || 460 || 0.13% || 0.15% || 0.195%
+|-
+| [[Palebrand]] {{ItemIcon|image=Palebrand.png}} || Rapier || {{Tribute}} || 465 || 0.05% || 0.06% || 0.075%
+|}
+
+=== Armor ===
+Normal difficulty only.
+{| class="article-table"
+! Item !! Rarity !! Level !! Chance
+|-
+| [[Nythrane Robes]] {{ItemIcon|image=Nythrane Robes.png}} || {{Legendary}} || 300 || 0.33%
+|-
+| [[Nythrane Chainmail]] {{ItemIcon|image=Nythrane Chainmail.png}} || {{Tribute}} || 450 || 0.013%
+|}
+
+=== Shards ===
+Each difficulty drops its own shard.
+{| class="article-table"
+! Item !! Rarity !! Difficulty !! Chance !! Pity
+|-
+| [[Normal Shard]] {{ItemIcon|image=Normal Shard.png}} || {{Rare}} || Normal || 33% || None
+|-
+| [[Rare Shard]] {{ItemIcon|image=Rare Shard.png}} || {{Legendary}} || Hard || 33% || None
+|-
+| [[Elite Shard]] {{ItemIcon|image=Elite Shard.png}} || {{Burst}} || Elite || 1% || None
+|}
+
+=== Catalyst Runes ===
+Elite chests drop 2–3 [[Catalyst Runes]].
+
+== See also ==
+* [[The Between]]
+* [[Vaelith, the Riftborn]]
+* [[Aegor, Warden of the Deep]]
+* [[Rubricatus, The Sentinel of Order]]
+
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Mobs]]
+[[Category:Boss]]

@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Akuma's Nightmare.png | Icon
+Screenshot 2024-08-11 085618.png| In-game
+</gallery>
+|type=Fate/unlimited codes (Limited Rapier)
+|rarity=Legendary
+|level=175
+|dmg=Clean: 2,955
+Max: 5,910 |crit=10%|abilities=*10% Health Regeneration
+*10% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 13,000,000
+|obtain=*[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 175 Rapier, purchasable for 13,000,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 10% critical chance and does 2,955 damage. When [[Upgrading|upgraded]] to +20, it does 5,910 damage. In addition, it grants the user a +10% health regeneration buff and 10% stamina regeneration buff.
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''August 10th, 2024'''.
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/Type-Moon Type-Moon]|source=[https://en.wikipedia.org/wiki/Fate/stay_night Original Design]|desc= This weapon is based on Gilgamesh's weapon. For the anime series and other productions, various studios like A-1 Pictures and CloverWorks have participated, although they are not directly involved in the game is responsible for the visual adaptation in the anime, while the concept and design of the weapon come from the original work.|img=[[File:17 Weapon based on.webp|240x200px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Rapier]]
+[[Category:Level 175]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

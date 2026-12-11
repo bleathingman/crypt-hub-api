@@ -1,0 +1,80 @@
+<span style="font-weight:800;font-size:130%;font-style:italic;background:linear-gradient(180deg, #969056, #cbb475);-webkit-background-clip:text;color:transparent;-webkit-text-stroke:0.8px #615838;text-shadow:0 0 2px rgba(0,2,4,5),0 2px 5px rgba(255, 102, 0),0 10 10px rgba(0, 34, 154);">"Protector of Nature"</span>
+{{Mob_infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+UKA UKA 🦍.png
+</gallery>
+|type = Gorilla Global Boss
+|found = [[Virhst Woodlands]]
+|respawn time = 1 Hour
+|hp = 3,000 Hits
+|dmg = 13% of max health
+|exp = 4% of current level
+|vel = 2,500 - 10,000
+|drops =
+* [[Rootbreaker]] [[File:Rootbreaker.png|20x20px]]
+* [[Solar Spire]] [[File:Solar Spire.png|20x20px]]
+* [[Palm Leaf Cleaver]] [[File:Palm Leaf Cleaver.png|20x20px]]
+* [[Jungle's Grace]] [[File:Jungle's Grace.png|20x20px]]
+* [[Banananana]] [[File:Banananana.png |20x20px]]
+* [[Amber Sting]] [[File:Amber Sting.png|20x20px]]
+* [[Blade Of The Canopy]] [[File:Blade Of The Canopy.png|20x20px]]
+|description=}}
+
+==Overview==
+'''{{PAGENAME}}''' is the Global Boss in [[Virhst Woodlands]]. When defeated, it grants the player with 4% of your [[Experience]] to level up and 2,500-10,000 [[Vel]]. They have a 25% chance to drop [[Rootbreaker]], a 5% chance to drop [[Solar Spire]], a 25% chance to drop [[Palm Leaf Cleaver]], a 1% chance to drop [[Jungle's Grace]], a 0.2% chance to drop [[Banananana]], a 10% chance to drop [[Amber Sting]], and a 0.4% chance to drop [[Blade Of The Canopy]].
+
+'''{{PAGENAME}}''' disappears '''30 minutes''' after spawning. For example, if it spawns at '''2 PM''', it will disappear at '''2:30 PM''' and spawn again at '''3 PM''', '''repeating''' the cycle.
+<br style="clear:both;" />
+==Spawn Locations==
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="text-align:center; clear: both;"
+|<gallery widths="400" heights="120" perrow="1"; clear: both;>File:Gorilla Location Map.png</gallery>
+|-
+|
+<gallery widths="180" heights="120" perrow="3"; clear: both;>
+File:Gorilla Location 1.png
+File:Gorilla Location 2.png
+File:Gorilla Location 3.png
+File:Gorilla Location 4.png
+File:Gorilla Location 5.png
+File:Gorilla Location 6.png
+File:Gorilla Location 7.png
+File:Gorilla Location 8.png
+File:Gorilla Location 9.png
+File:Gorilla Location 10.png
+File:Gorilla Location 11.png
+File:Gorilla Location 12.png</gallery>
+|}
+
+==Skills ==
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+!<span style="color:#ffca28">Whirlwind</span>
+!<span style="color:#ffca28">THE ULTIMATE DEFENSE</span>
+!<span style="color:#ffca28">Quaking Crush</span>
+|-
+|<br>[[File:Gorilla Skill 1.gif|200x200px]]
+|<br>[[File:Gorilla Skill 2.gif|200x200px]]
+|<br>[[File:Gorilla Skill 3.gif|200x200px]]
+|- style="text-align:left;"
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> Instantly after performing the Quaking Crush skill or every 2-4 seconds (random).
+*<span style="color:#ffca28">Damage:</span> 2-3% damage if you are in the circle at all times.
+*<span style="color:#ffca28">Description:</span> After performing this skill, Gorilla Berserker will immediately use the Quaking Crush skill again.
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> Instantly after performing the Quaking Crush skill or every 2-4 seconds (random).
+*<span style="color:#ffca28">Defense:</span> Blocks each attack or skill for a few seconds. (essentially invincible for a short while)
+*<span style="color:#ffca28">Description:</span> After performing this skill, Gorilla Berserker will immediately use the Quaking Crush skill again.
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> 2-4 seconds (random).
+*<span style="color:#ffca28">Damage:</span> 30%
+*<span style="color:#ffca28">Description:</span> {{PAGENAME}} will use this ability randomly until he changes skills.
+|}
+
+== Trivia ==
+
+* '''Gorilla Berserker''' was added to the game on '''June 9th, 2026'''.
+
+[[Category:Global Boss]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Mobs]]

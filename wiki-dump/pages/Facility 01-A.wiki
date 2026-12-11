@@ -1,0 +1,72 @@
+{{Unavailable|type=location}}
+{{Location infobox
+|name=Facility 01-A
+|image=<gallery>
+Facility 01-A 2024..png |2024
+Facility01A.png |2023
+</gallery>
+|floor=[[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]
+|level=21+
+|type=Inhabited
+|theme = HalloweenEvents
+|inhabitants=
+*[[Tremor]]
+|description=A backrooms like area, a maze with thick stone walls.
+}}
+==Overview==
+'''{{PAGENAME}}''' is a (secret) area found by following the sign at the spawn, leading you to a destroyed building with a massive hole where inside lays '''{{PAGENAME}}'''. the area resembles the backrooms, although the materials which the area is made of is much different.  At the entrance there is a message on the wall warning you for [[Tremor]] inside the maze.
+<br style="clear:both;" />
+
+==Drops==
+===2024===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #6d0600" | Enemy
+! style="text-align:center; background-color: #6d0600" | Respawn Time
+! style="text-align:center; background-color: #6d0600" | Health
+! style="text-align:center; background-color: #6d0600" | Exp
+! style="text-align:center; background-color: #6d0600" | Damage
+! class="unsortable" style="text-align:center; background-color: #6d0600" | Vel
+! class="unsortable" style="text-align:center; background-color: #6d0600" | Drops
+|-
+|[[Tremor]]
+|6s
+|9M Hits
+|0
+|25%
+|1
+| -
+|}
+
+===2023===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #a72c10" | Enemy
+! style="text-align:center; background-color: #a72c10" | Respawn Time
+! style="text-align:center; background-color: #a72c10" | Health
+! style="text-align:center; background-color: #a72c10" | Exp
+! style="text-align:center; background-color: #a72c10" | Damage
+! class="unsortable" style="text-align:center; background-color: #a72c10" | Vel
+! class="unsortable" style="text-align:center; background-color: #a72c10" | Drops
+|-
+|[[Tremor]]
+|6s
+|1,000 Hits
+|0
+|100%
+|0-1
+| -
+|}
+
+==Gallery==
+<div style="clear: both;">
+<gallery widths="200px" bordercolor="#FFFFFF" bordersize="none" position="center" spacing="small" hideaddbutton="true" navigation="true" columns="2">
+File:Facility 01-A 2024...png|350px|thumb|The destroyed building that leads to <b>{{PAGENAME}}</b> (2024)
+File:Facility 01-A 2024.png|350px|thumb|The warning message you see upon entering the area reading: "IT LURKS!" "RUN IF YOU SEE IT!!" (2024)
+File:Facility01AEntrance.png|350px|thumb|The destroyed building that leads to <b>{{PAGENAME}}</b>b(2023)
+File:Facility01AWarning.png|350px|thumb|The warning message you see upon entering the area reading: "IT LURKS!" "RUN IF YOU SEE IT!!" (2023)
+</gallery>
+</div>
+[[Category:Event]]
+[[Category:Locations]]
+[[Category:Spooky Hollow]]
+[[Category:Level 21]]
+[[Category:Level 350]]

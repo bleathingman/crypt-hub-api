@@ -1,0 +1,52 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Blitzvollmond Icon.png | Icon
+Blitzvollmond UpdatedIG.png |In-game
+Blitzvollmond in-game.png | In-game (old)
+</gallery>
+| type = Spear
+| level = 175
+| rarity = Tribute
+| crit = 63%
+| dmg = Clean: 3,500
+Max: 7,000
+| obtain = [[Blooming Plateau]]
+| abilities =
+*  13% Health Regeneration
+*  8% Stamina Regeneration
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a level 175 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] spear, dropped from all mobs/chests in [[Blooming Plateau]]. It has a 63% critical chance and does 3,500 damage. When [[Upgrading|upgraded]] to +20, it does 7,000 damage. In addition, it grants the user a +13% health regeneration buff and +8% stamina regeneration.
+
+The drop rate for this item is:
+*0.003% (1/33,333) from [[Blooming Plateau|normal mobs]]. [[File:Sky.png|20x20px]]
+*0.006% (1/16,666) from [[Chests|Iron Chests]]. [[File:Silver Chest.png|20x20px]]
+*0.008% (1/12,500) from [[Chests|Gold Chests]]. [[File:Golden Chest.png|20x20px]]
+*0.003% (1/33,333) from [[Hippogriff]]. [[File:MinibossIcon.png|20x20px]]
+*0.006% (1/16,666) from [[Wingless Hippogriff]]. [[File:Hipo2.png|20x20px]]
+
+==Trivia==
+
+*Interestingly, this weapon has nearly the same color palette as [[Azure Starlight|Azure Starlight]], the other tribute from [[Blooming Plateau]].
+*So far, this is the only spear with <span style="color:#AB8C42">Tribute</span> rarity and the only dual-bladed spear.
+**As of '''December 25th, 2023''', [[Frostfire Twinblades]] was added making it the first <span style="color:#970DAA">Legendary</span> and second dual-bladed spear.
+*For some reason, the critical hit rate does not follow the normal tribute crit rate pattern of 3x the (non-tribute) crit of the same weapon type (21% for spears), which would be 63%.
+**This has since been corrected to its current crit rate.
+*Upon release into the game Blitzvollmond's holding position was oriented incorrectly and was patched as of '''August 29th, 2023'''
+*Despite being a spear, it does not follow the traditional spearhead-elongated handle combination and is rather curved like the limbs of a bow. 
+
+[[Category:Level 175]]
+[[Category:Tributes]]
+[[Category:Spear]]
+[[Category:F8]]
+[[Category:Blooming Plateau]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Tribute]]

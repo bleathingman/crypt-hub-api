@@ -1,0 +1,44 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox|
+name={{PAGENAME}}|
+type=Limited FL Limited Spear |
+rarity=Tribute|
+level=410
+|dmg=72,000|
+crit=35%|
+obtain=[[Eternal Domain Dungeon]]
+|abilities=*+30% Stamina Regeneration
+*+30% Health Regeneration
+|image=<gallery>
+Demoncull.png | Icon
+Demoncull in game.png | In-game
+DemoncullAura-Effect.gif | Effect
+Demoncullpity--.png | Pity
+</gallery>
+|cost=}}
+== Overview ==
+'''{{PAGENAME}}''' is a level 410 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] spear dropped by dropped by completing the [[Eternal Domain Dungeon]] during the 2025 Swordburst 2 x Fabled Legacy collaboration. It has a 35% critical chance and deals 72,000 damage. In addition, it grants the user a +30% Stamina Regeneration and a +30% Health Regeneration buff.
+
+The drop rate for this item is '''0.0134% (1/7,462)'''. However, you can get this weapon after clearing the dungeon '''175 times''' due to a pity system.
+
+== Trivia ==
+* This is a premium cosmetic from [https://fabled-legacy-roblox.fandom.com/wiki/Cosmetics#Premium_Cosmetics Fabled Legacy].
+* This weapon was added to the game on '''September 4th, 2025'''.
+* This weapon has a built-in aura. <small>(See effect for details)</small>
+* This weapon was untradeable when it was added to the game. It later became tradeable after the Swordburst 2 x Fabled Legacy collaboration ended on '''September 21st, 2025'''.
+* On '''October 10th, 2025''', this weapon was changed from level 400 -> 415.
+* On '''October 25th, 2025''', this weapon's damage was nerfed from scaling with the player's level <small>(180 per level. 81,000 when at level 450, the max at the time)</small> to being a flat 72,000.
+
+
+[[Category:Items]]
+[[Category:Tribute]]
+[[Category:Spear]]
+[[Category:Level 365]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Dungeon Drop]]

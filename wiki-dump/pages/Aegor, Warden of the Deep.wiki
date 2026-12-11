@@ -1,0 +1,87 @@
+<span style="font-weight:800;font-size:130%;font-style:italic;background:linear-gradient(180deg, #6d85e2, #4757a1);-webkit-background-clip:text;color:transparent;-webkit-text-stroke:0.8px #323f70;text-shadow:0 0 2px rgba(0,2,4,5),0 2px 5px rgba(255, 102, 0),0 10 10px rgba(0, 34, 154);">"Reflection of Dominion"</span>
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = Aegor, Warden of the Deep image.png
+|found =
+*[[The Between]] (Wave 50)
+|hp =
+*Normal: 80,000,000
+*Hard: 88,000,000
+*Elite: 96,000,000
+|drops =
+* [[Abyssal Talon]] [[File:Abyssal Talon.png|20x20px]]
+* [[Depthpiercer]] [[File:Depthpiercer.png|20x20px]]
+* [[Deepwarden’s Hook]] [[File:Deepwarden’s Hook.png|20x20px]]
+* [[Warden’s Spine]] [[File:Warden’s Spine.png|20x20px]]
+* [[Warden Platemail]] [[File:Warden Platemail.png|20x20px]] (Normal)
+* [[Warden Vanguard]] [[File:Warden Vanguard.png|20x20px]] (Normal)
+* [[Catalyst Runes]] [[File:Catalyst Runes.png|20x20px]] (1 Elite)
+|type = Boss}}
+== Overview ==
+'''{{PAGENAME}}''' is an expedition boss in [[The Between]] and appears on '''Wave 50''' on Normal, Hard, and Elite. Aegor cannot roll a variant. Attack damage listed as a percent is a percent of your max health.
+
+{| class="article-table" style="text-align:center;"
+! Difficulty !! Health !! Floor Remnants
+|-
+| Normal || 80,000,000 || 2,300
+|-
+| Hard || 88,000,000 || 5,250
+|-
+| Elite || 96,000,000 || 11,500
+|}
+
+When defeated, Aegor leaves a '''Reward Chest'''.
+
+== Skills ==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width:100%;"
+! style="text-align:center;width:20%;" | Skill
+! style="text-align:center;" | Description
+|-
+| style="text-align:center;" | <span style="color:#6984ff">Slam</span>
+|
+*<span style="color:#6984ff">Description:</span> Rises 25 studs, then slams the ground.
+|-
+| style="text-align:center;" | <span style="color:#6984ff">Spikes</span>
+|
+*<span style="color:#6984ff">Description:</span> Spikes burst out of the floor. Rise time 0.25 seconds.
+|}
+
+== Drops ==
+All drops come from the '''Reward Chest'''.
+
+=== Weapons ===
+{| class="article-table sortable"
+! Weapon !! Type !! Rarity !! Level !! Normal !! Hard !! Elite
+|-
+| [[Abyssal Talon]] {{ItemIcon|image=Abyssal Talon.png}} || Rapier || {{Rare}} || 210 || 5% || 6% || 7.5%
+|-
+| [[Depthpiercer]] {{ItemIcon|image=Depthpiercer.png}} || Rapier || {{Rare}} || 240 || 2.5% || 3% || 3.75%
+|-
+| [[Deepwarden’s Hook]] {{ItemIcon|image=Deepwarden’s Hook.png}} || Longsword || {{Legendary}} || 265 || 1% || 1.2% || 1.5%
+|-
+| [[Warden’s Spine]] {{ItemIcon|image=Warden’s Spine.png}} || Rapier || {{Legendary}} || 300 || 0.5% || 0.6% || 0.75%
+|}
+
+=== Armor ===
+Normal difficulty only.
+{| class="article-table"
+! Item !! Rarity !! Level !! Chance
+|-
+| [[Warden Platemail]] {{ItemIcon|image=Warden Platemail.png}} || {{Legendary}} || 250 || 2%
+|-
+| [[Warden Vanguard]] {{ItemIcon|image=Warden Vanguard.png}} || {{Legendary}} || 285 || 0.66%
+|}
+
+=== Catalyst Runes ===
+Normal chests do not drop [[Catalyst Runes]]. Elite chests drop 1.
+
+== See also ==
+* [[The Between]]
+* [[Vaelith, the Riftborn]]
+* [[Nythrane, the Hollow Flame]]
+* [[Rubricatus, The Sentinel of Order]]
+
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Mobs]]
+[[Category:Boss]]

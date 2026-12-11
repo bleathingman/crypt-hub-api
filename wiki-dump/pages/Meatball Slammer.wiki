@@ -1,0 +1,42 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.5|type=item}}
+{{Item_infobox
+|name={{PAGENAME}}
+|type=Longsword
+|rarity=Legendary
+|level=375
+|dmg=Clean: 22,450
+Maxed: 44,900
+|crit=12%
+|obtain=[[Meatball Abomination]]
+|image=<gallery>
+Meatball Slammer.png | Icon
+Meatball Slammer1.png | In-game
+</gallery>
+|abilities=
+*+15% Health regeneration
+*+25% Stamina regeneration
+}}
+
+==Overview==
+'''{{PAGENAME}}''' was a <span style="color:#970DAA">Legendary</span> level 375 Longsword dropped by [[Meatball Abomination]] in [[Glutton's Lair]]. It has a 12% critical chance and deals 22,450 damage. When upgraded to +20, it deals 44,900 damage. In addition, it grants the user a +15% health regeneration buff and a +25% stamina regeneration buff.
+
+The drop rate for this item is '''0.125% (1/800)'''.
+
+==Trivia==
+*Along with [[Ham]], this is one of the only edible weapons in the entire game if it were real.
+
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:1HSword]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Glutton's Lair]]
+[[Category:Longsword]]
+[[Category:F12.5]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]

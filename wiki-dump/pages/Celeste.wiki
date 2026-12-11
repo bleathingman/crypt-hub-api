@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item infobox
+|type = [[:Category: Greatsword | Greatsword]]
+|obtain = [[Qerach The Forgotten Golem]]
+|level = 35
+|rarity = Rare
+|crit = 18%
+|dmg = Clean: 210
+Max: 336
+|description = A greatsword with a white double-edged blade and an upside-down crescent handguard.
+|image = <gallery>
+Celeste.png | Icon
+Celesteig.png | In-game
+</gallery>
+|cost=None}}
+
+== Overview ==
+'''Celeste''' is a <span style="color:#117CAE">Rare</span> level 35 greatsword, dropped by [[Qerach The Forgotten Golem]] in [[Avalanche Expanse]]. It has an 18% critical chance and deals 210 damage. When [[Upgrading|upgraded]] to +15, it does 336 damage.
+
+The drop rate for this item is 1.5%.
+<br style="clear:both;" />
+
+== Trivia ==
+* Before the early access ended, '''Celeste''' was in the game icon for Swordburst 2.
+* This weapon shares its name with a blue and white spear from ''Swordburst Online.''
+* This weapon was the strongest Greatsword in the game during [[Early Access]].
+* "Celeste" means "Light Blue" in Spanish.
+*This has a similar color palette to [[Destiny's Song|Destiny's Song.]]
+*Until an update in September 2022, this weapon was an <span style="color:#2BAA44">Uncommon</span>. Its rarity was changed along with [[Cerberus]]' to match [[Lazarus]] and [[Frost Bite]].
+
+[[Category:Avalanche Expanse]]
+[[Category:Drop Item]]
+[[Category:F3]]
+[[Category:Greatsword]]
+[[Category:Level 35]]
+[[Category:Weapons]]
+[[Category:Mini-Boss Drop]]
+[[Category:Rare]]
+[[Category:2HSword]]

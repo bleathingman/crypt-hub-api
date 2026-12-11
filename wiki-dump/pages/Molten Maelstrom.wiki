@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Molten Maelstrom.png | Icon
+Image-66.png | In-game
+Molten Maelstrom effect.gif | Effect
+Molten Maelstrom Render 1.png | Render 1
+Molten Maelstrom Render 2.jpg | Render 2
+</gallery>
+|type= (Limited Greatsword)
+|rarity=Tribute
+|level=270
+|dmg=Clean: 9,460
+Max: 18,920|crit=40%|abilities=*+25% Health Regeneration
+*+25% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 130,000,000
+|obtain=[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 270 Greatsword, purchasable for 130,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]]. It has a 40% critical chance and deals 9,460 damage. When [[Upgrading|upgraded]] to +20, it deals 18,920 damage. In addition, it grants the user a +25% health regeneration buff and a +25% stamina regeneration buff.
+
+==Trivia==
+*This weapon was added to the [[Helmfirth Exclusive Shop]] on '''August 24th, 2024'''.
+*This weapon has a built-in aura. <small>(See effect for details)</small>
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Level 270]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

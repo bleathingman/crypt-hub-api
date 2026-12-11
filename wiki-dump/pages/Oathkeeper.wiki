@@ -1,0 +1,54 @@
+{{ItemID}}
+{{Item infobox
+|name = Oathkeeper
+|image = 
+<gallery>
+Oathkeeper.png | Icon
+Oathkeeper in-game (v160).png | In-game
+OldOathKeeper.png | Old Model
+</gallery>
+|type = Longsword
+|level = 150
+|rarity = Legendary
+|crit = 12%
+|dmg = Clean: 2,168
+Max: 4,336
+|abilities =
+* 3% Health Regeneration
+* 4% Stamina Regeneration
+|obtain = [[Ka, the Mischief]]
+|description = A longsword that represents the true definition of "Oath - 誓い(Chikai)", which is a promise you've made to someone who you trust. Two crystals aside tied together, as a sign of bond between you and your unforgettable best friend.}}
+==Overview==
+'''Oathkeeper''' is a <span style="color:#970DAA">Legendary</span> level 150 Longsword, dropped from [[Ka, the Mischief]] in [[Hypersiddia]]. It has a 12% critical chance and does 2,168 damage. When upgraded to +20, it does 4,336 damage. In addition, it grants the user +3% Health Regeneration and +4% Stamina Regeneration.
+
+This is used in crafting [[Void Collider]]. [[File:Void Collider.png|25x25px]]
+
+The drop rate for this item is 0.125%.
+
+==Trivia==
+* The blade is a bright-blue version of [[Solaris]]' blade.
+**However, the glowing parts of the blade are swapped.
+*In the '''v160''' update on  January 31st, 2022 this weapon was revamped, being given a new hilt and guard, as well as a thinner blade.
+**Prior to this, realistically, players would find this weapon very uncomfortable to hold as the handguard would stop them from holding the sword perfectly straight due to the old model having handles on both sides instead of just one.
+* Due to duping, the legendary drops from [[Da, the Demeanor|Da]], [[Ra, the Enlightener|Ra]], and '''Ka''' are cheap to get and are usually given away.
+*Its name and old handle are similar to [https://kingdomhearts.fandom.com/wiki/Oathkeeper Oathkeeper (OKP)] from the '''Kingdom Hearts '''series.
+**It also has some influence from the [https://dungeonquestroblox.fandom.com/wiki/Desert_Fury Desert Fury] in '''Dungeon Quest'''.
+*The reversed guard of '''Oathkeeper'''  is also somewhat present in [[Void Collider]]. 
+**However, like the other parts of crafted weapons, it is distorted in the final product.
+**This sword has been buffed in version 182. 
+
+[[Category:Legendary]]
+[[Category:Level 120]]
+[[Category:Hypersiddia]]
+[[Category:F11]]
+[[Category:Longsword]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Stamina]]
+[[Category:1HSword]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Items]]

@@ -1,0 +1,22 @@
+'''This page is only set for items and accessories ''accessible in [[Vel]]-based stores''. For more prices on drop items/accessories, [[Auras|auras]], or [[Burst Store|burst store]], please check [[Market]].'''
+
+{{Shop Prices}}
+
+[[Category:Limited Merchant]]
+[[Category:NPC]]
+[[Category:Arcadia]]
+[[Category:Advanced Shop]]
+[[Category:Intermediate Shop]]
+[[Category:Novice Shop]]
+[[Category:Transylvania Shop]]
+[[Category:Shop]]
+[[Category:Shop Item]]
+[[Category:Helmfirth]]
+[[Category:Information]]
+[[Category:Spooky Hollow]]
+[[Category:Spooky Hollow Shop]]
+[[Category:F1]]
+[[Category:F3]]
+[[Category:F6]]
+[[Category:F10]]
+[[Category:Event]]

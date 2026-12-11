@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+| image = <gallery>
+Dark Star.png | Icon
+DarkStarInGame.PNG | In-game
+</gallery>
+| type = Greatsword
+| rarity = Rare
+| level = 96
+| crit = 18%
+| dmg = Clean: 1,188
+Max: 1,900
+|abilities =
++2% Stamina Regeneration
+| obtain = [[Shady Villager]]
+|description=A greatsword made out of the last fragments of a dying star that landed near Transylvania. Its astrokinetic power has long faded.}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 96 greatsword, dropped from [[Shady Villager|Shady Villagers]] in [[Transylvania]]. It has an 18% critical chance and does 1,188 damage. When [[Upgrading|upgraded]] to +15, it does 1,900 damage. In addition, it grants the user a +2% stamina regeneration buff.
+
+The drop rate for this item is 1%.
+
+== Trivia ==
+*'''Dark Star''' has the same color palette as [[Cursed Cleaver]] and '''Mystic Gemblade'''.
+* This sword's handguard is identical to that of [[Angel's Tears]], though purple and without any glowing parts.
+* The name of this sword is likely derived from '''''Dark Stars''''', a type of stars emit no light whatsoever.
+* Similarly to [[Retribution]], the center of the blade is hollow. Unlike it, however, '''Dark Star''' has neon purple lining and a different shape.
+*Having a dark solid outside and transparent colored inside, it shares this trait with [[Solaris]], another rare from the same floor.
+[[Category:Drop Item]]
+[[Category:F10]]
+[[Category:Greatsword]]
+[[Category:Level 96]]
+[[Category:Rare]]
+[[Category:Transylvania]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:2HSword]]
+[[Category:Stamina]]

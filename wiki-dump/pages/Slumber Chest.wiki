@@ -1,0 +1,60 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Chest_Zzz.png|centre|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Pure Dream
+| icon = Pure Dream.png
+| image1 = Pure Dream ingame.png
+| image2 = Pure Dream GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Sweet Fantasy
+| icon = Sweet Fantasy.png
+| image1 = Sweet Fantasy ingame.png
+| image2 = Sweet Fantasy GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Sleepy
+| icon = Sleepy Aura.png
+| image1 = Sleepy Aura ingame.png
+| image2 = Sleepy GIF1.gif
+}}
+|-
+{{Aura Gallery
+| title = Scarlet Memory
+| icon = Scarlet Memory.png
+| image1 = Scarlet Memory1.png
+| image2 = Scarlet Memory GIF1.gif
+}}
+|-
+{{Aura Gallery
+| title = Umbral Nightmare
+| icon = Umbral Nightmare.png
+| image1 = Umbral Nightmare ingame.png
+| image2 = Umbral Nightmare GIF1.gif
+}}
+|-
+{{Aura Gallery
+| title = Treacherous Dream
+| icon = Treacherous Dream.png
+| image1 = Treacherous Dream ingame.png
+| image2 = Treacherous Dream GIF.gif
+}}
+|}
+
+[[Category:Chest]]
+[[Category:Aura]]
+[[Category:Burst Store]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]

@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Volcanic Core.png| Icon
+volcanic core.png| In-game
+</gallery>
+|type = Limited Accessory (Shield)
+|rarity = Legendary
+|level = 100
+|def = 2,362
+|cost =[[File:ShopVelIcon.png|20px]]  170,000
+|obtain = 
+*[[Arcadia Exclusive Shop]]
+|description =
+|name={{PAGENAME}}
+|abilities=*+10% Health regeneration
+*+10% Stamina regeneration
+}}
+
+==Overview==
+'''{{PAGENAME}}''' is a level 100 <span style="color:#970DAA">Legendary</span> Shield, purchasable for 170,000 [[Vel]] from the [[Arcadia Exclusive Shop]] in [[Arcadia]]. It has 2,362 defense and grants a +10% health and stamina regeneration buff.
+<br style="clear:both;" />
+
+==Trivia==
+*This shield is stronger than [[Liberator's Vengeance]] and is a cheaper alternative, despite being this cheap and of the same level.
+*This item was added to the [[Arcadia Exclusive Shop]] on '''September 7th, 2024'''.
+
+{{OriginalExternalCredits|creator=[https://www.artstation.com/bxx1089 Ocean South]|source=[https://www.artstation.com/artwork/wQx4w Original Design]|desc=The original design was published on 2017, on the platform 'artstation'.|img=[[File:Original design 15.png|200x140px|right]]}}
+
+[[Category:Legendary]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Shield]]
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Level 100]]
+[[Category:Arcadia]]
+[[Category:Limited Merchant]]
+[[Category:Items]]

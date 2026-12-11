@@ -1,0 +1,65 @@
+{{Item infobox
+|image = <gallery>
+Anchor on.png | On
+Anchor off.png | Off
+Portal anchor.png | Portal
+</gallery>
+|type = Interactive Map Object
+|abilities =
+Resurrects the user with:
+* 50% Health
+* 100% Stamina
+|obtain = Close Proximity
+|description = Immense blocks of magic crystal, containing the power of life.
+|rarity=}}
+==Overview==
+'''Respawn Anchors''' are physical crystals that exist as part of the map and are activated by close proximity.
+
+After death, the player will respawn at the most recently activated anchor with 50% of their maximum health and full stamina.
+
+==Trivia ==
+
+*They share the same function as [[Resurrection Crystal|Resurrection Crystals]], although in a set location and without the resurrection UI. They even share the resurrection particles.
+*Clicking the Roblox "spawn" icon above the '''anchor''' will bring you back to the primary teleport pad. 
+**The crystal shape is a copy of the 4 corner crystals surrounding teleport pads.
+*Despite having the classic Roblox forcefield after respawning, you can still take damage.
+** This is likely due to the fact that the SB2 health system is separate from the Roblox health system.
+** Because of this, and how resurrection spawns the player with 1 HP for a split second, it is possible to be spawnkilled repeatedly by enemies that are next to the '''respawn anchor'''.
+*If the crystal is obstructed, the player will be spawned in higher up.  
+**If both the crystal and the area above are obstructed, the player will be spawned in, both higher and farther away from the original spawn. 
+***Both of these alternative spots are predetermined.
+***The game will no longer try and resolve collision after this step, so if you get a friend to lure a tall mob to stand in the crystal and have another get a mob into the far away spot, you will get stuck inside the mob until either it or you die. 
+****This glitch was discovered by a player getting themselves stuck inside the shell of [[the Cucurbita]].
+****During a lag spike, the game may skip its collision check and you may only need a tall mob in the crystal.
+*****Also during a lag spike, the respawn particle effect may continuously spawn until the game unfreezes, sometimes leading to a massive buildup.
+*The respawn particle effect appears where the player spawns in, even if its not the intended location.
+*These are often used to easily afk farm without fear of death.
+*There are no '''anchors''' near boss rooms. 
+**There are however, many instances where one can be found near or at the entrance to a dungeon.
+*The crystal glows internally with the color of its outer shell when activated.
+* There are currently nine colors: Blue, Orange, Pink, Yellow, White, Red, Gray, Purple, and Green.
+
+==Gallery ==
+[Color] Floor (Location)
+<gallery>
+File:Anchor on.png|[Orange] [[Spooky Hollow (SB2 Event)|Spooky Hollow]] ([[Elkwood Wilderness]])
+File:Anchor on 2.png|[Pink] [[Spooky Hollow (SB2 Event)|Spooky Hollow]] ([[Sleepy Hollow]])
+File:Anchor on 3.png|[Green] [[Spooky Hollow (SB2 Event)|Spooky Hollow]] ([[Elkwood Wilderness]])
+File:Anchor on 4.png|[Red] [[Va' Rok]] ([[Burning Abyss]])
+File:Anchor on 5.png|[Red 2] [[Va' Rok]] ([[Twilight Cathedral]])
+File:Anchor on 6.png|[White] [[Va' Rok]] ([[Mount Misery]])
+File:Anchor on 7.png|[Yellow] [[Va' Rok]] ([[Mount Braith]])
+File:Anchor on 8.png|[White] [[Transylvania]] ([[Old Transylvania]]) 
+File:Anchor on 9.png|[Blue] [[Hypersiddia]] ([[Memorial]])
+</gallery>
+
+[[Category:Hypersiddia]]
+[[Category:Spooky Hollow]]
+[[Category:Event]]
+[[Category:Information]]
+[[Category:Respawn Anchor]]
+[[Category:F9]]
+[[Category:Va' Rok]]
+[[Category:Transylvania]]
+[[Category:F11]]
+[[Category:F10]]

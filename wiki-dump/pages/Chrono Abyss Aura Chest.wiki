@@ -1,0 +1,60 @@
+[[File:Chrono abyss aura chest.webp|center|thumb]]
+==Aura List From Highest Chance to Lowest Chance==
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!In-game Effect
+|-
+{{Aura Gallery
+| title = Corrupting Haze aura
+| icon = Corrupting haze aura.webp
+| image1 = Corrupting Haze Aura In-game.png  
+| image2 = Corrupting Haze Aura Effect.gif
+}}
+|-
+{{Aura Gallery
+| title = Ignition Burst Aura
+| icon = Ignition burst aura.webp 
+| image1 = Ignition Burst Aura In-game.png
+| image2 = Crimson Carnage Aura Effect.gif
+}}
+|-
+{{Aura Gallery
+| title = Crimson Carnage aura
+| icon = Crimson carnage aura.webp 
+| image1 = Crimson Carnage Aura In-game.png 
+| image2 = Ignition Burst Aura Effect.gif
+}}
+|-
+{{Aura Gallery
+| title = Celestial Genesis aura
+| icon = Celestial genesis aura.webp 
+| image1 = Celestial Genesis Aura In-game.png
+| image2 = Celestial Genesis Aura Effect.gif
+}}
+|-
+{{Aura Gallery
+| title = Smoldering Flame Aura
+| icon = Smoldering flame aura.webp
+| image1 = Smoldering Flame Aura In-game.png
+| image2 = Smoldering Flame Aura Effect.gif
+}}
+|-
+{{Aura Gallery
+| title = Voidflame Aura
+| icon = Voidflame aura.webp
+| image1 = Voidflame Aura In-game.png
+| image2 = Voidflame Aura Effect.gif
+}}
+|}
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

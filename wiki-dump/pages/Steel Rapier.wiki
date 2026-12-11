@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Steel Rapier.png | Icon
+SteelRapierInGame.PNG | In-game
+Steelrapier Fanart.png | Fan Art
+</gallery>
+|type = [[:Category: Rapier | Rapier]]
+|obtain = [[Novice Shop]]
+|level = 1
+|rarity = Common
+|crit = 11%
+|dmg = Clean: 5
+Max: 7
+|cost=[[File:ShopVelIcon.png|20px]] 100
+|description = A basic,thin,pointed metal piece, forged for novice adventurers. 
+}}
+== Overview ==
+'''Steel Rapier''' is a <span style="color:#AEAEAE">Common</span> level 1 rapier, purchasable for 100 [[Vel]] at the [[Novice Shop]] in [[Arcadia]]. It has an 11% critical chance and deals 5 damage. When [[Upgrading|upgraded]] to +10, it deals 7 damage.
+
+== Trivia ==
+*'''Steel Rapier '''is one of the four starting weapons that players may receive when starting the game.
+** The other starter weapons are [[Steel Katana]], [[Steel Longsword|Longsword]], and [[Steel Greatsword|Greatsword]].
+
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:F1]]
+[[Category:Level 1]]
+[[Category:Rapier]]
+[[Category:Shop Item]]
+[[Category:Weapons]]

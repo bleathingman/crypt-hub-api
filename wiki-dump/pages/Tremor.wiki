@@ -1,0 +1,39 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Tremor Jumpscare.png | Model
+Tremor.png | In Facility 01-A
+</gallery>
+|found = 
+*[[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow 2024]]
+*[[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow 2023]]
+*[[Facility 01-A]]
+|respawn time = 6s
+|hp = *1,000 Hits (2023)
+*9,999,999 Hits (2024)
+|exp = 0
+|vel = 1
+|type=Event Mob
+|dmg=100% HP (2023)
+*25% HP (2024)}}
+
+== Overview==
+The '''{{PAGENAME}}''' is a mob found in [[Facility 01-A]] in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. It has 9,999,999 hits of HP and respawns after 6 seconds.
+
+When defeated, it grants the player nothing.
+<br style="clear:both;" />
+
+==Trivia==
+*'''{{PAGENAME}}''' was broken on release, it was unable to be hit and died roughly 1 second after it spawned.
+**This has since been fixed.
+**The only known way to damage '''Tremor''' and get the kill before it died, was by using the spear skill.
+**This is only possible because only 1 hit is required for kill credit for Event Mobs.
+*Due to the bad AI of '''{{PAGENAME}}''', if you get it stuck behind a wall you can damage it without dying.
+*'''{{PAGENAME}}''' can drop 1 vel, due to a bug across all mobs where mobs can drop 1 vel over their supposed maximum
+*'''{{PAGENAME}}''' used to have 9,223,372,036,854,776,000 <small>(over 9.2 Quintillion)</small> health, but has been nerfed to 1000 after it got fixed.
+.
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Spooky Hollow]]
+[[Category:Event Mob]]

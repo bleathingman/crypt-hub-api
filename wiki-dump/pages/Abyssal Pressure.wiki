@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Item infobox
+|image=<gallery>
+Abyssal Pressure.png | Icon
+AbyssalPressure.png | In-Game
+</gallery>
+|type=Greatsword
+|rarity=Rare
+|level=400
+|dmg=
+|crit=18%
+|obtain=[[Nautilus Arcwave]]
+|description=|name={{PAGENAME}}
+|abilities=*15% Health regeneration
+*15% Stamina regeneration
+|cost=
+|dmg=Clean: 30,493
+Max: 48,790
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Rare}} level 400 Greatsword, dropped by [[Nautilus Arcwave]] in [[Atlantis]]. It has a critical chance of 18% and a base damage of 30,493. and when upgraded to +15, it deals a total of 48,790 damage. In addition, it grants the user +15% health and stamina regeneration buffs.
+
+The drop rate of this item is '''1% (1/100)'''.
+
+== Trivia ==
+* This weapon was added to the game on '''October 20th, 2025'''.
+
+
+[[Category:Items]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Atlantis]]
+[[Category:Level 400]]
+[[Category:Rare]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

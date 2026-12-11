@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|name=Nythrane Chainmail
+|image=<gallery>
+Nythrane Chainmail.png | Icon
+Nythrane Chainmail In-game Front.webp | Front
+Nythrane Chainmail In-game Back.webp | Back
+</gallery>
+|type=Armor
+|rarity=Tribute
+|level=450
+|def=Clean: 700,000
+Max: 980,000
+|obtain=[[The Between#Reward Chest|Reward Chest]]
+|abilities=+60% Health Regeneration
++20% Stamina Regeneration
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Tribute}} level 450 armor, dropped by [[The Between#Reward Chest|Reward Chest]] in [[The Between]]. At base, it provides the player with 700,000 defenses, and when [[Upgrading|upgraded]] to +20, it provides the player with 980,000 defense. In addition, it grants the user a +60% health regeneration buff and +20% stamina regeneration buff.
+
+The drop rate for this item is '''0.013%''' on Normal.
+
+[[Category:Tribute]]
+[[Category:Level 450]]
+[[Category:Drop Item]]
+[[Category:Armor]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]
+[[Category:The Between]]
+[[Category:Wave Defense]]

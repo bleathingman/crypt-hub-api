@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Wooden Bulwark Shield.png | Icon
+Wooden Bulwark Shield in game.png | In-game
+</gallery>
+|type = Accessory (Shield)
+|obtain = [[Sa'jun the Centurian Chieftain]]
+|rarity = Rare
+|def = 815
+|level = 50
+|abilities =
+* +3% Health Regeneration
+* +3% Stamina Regeneration
+|description = 
+|cost=None}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 50 accessory, dropped by [[Sa'jun the Centurian Chieftain]] in the [[Desolate Dunes]]. It has 815 defense and grants a +3% health regeneration buff, but inflicts a +3% stamina regeneration debuff.
+
+The drop rate for this item is 1.5%.
+
+== Trivia ==
+
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:F5]]
+[[Category:Desolate Dunes]]
+[[Category:Boss Drop]]
+[[Category:Rare]]
+[[Category:Shields]]
+[[Category:Level 50]]
+[[Category:Health]]

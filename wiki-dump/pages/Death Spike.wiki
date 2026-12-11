@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Death Spike.png | Icon
+Death Spike new model ingame.png| In-Game
+Death Spike ingame.png | Old Model
+</gallery>
+| type = Rapier
+| level = 225
+| rarity = Legendary
+| crit = 11%
+| dmg = Clean: 4,569
+Max: 9,138
+| obtain = <s>[[Egnor, the Undead King]]</s>
+| abilities =
++16% Health Regeneration
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 225 rapier, dropped from [[Egnor, the Undead King]]. It has an 11% critical chance and does 4,569 damage. When [[Upgrading|upgraded]] to +20, it does 9,138 damage. In addition, it grants the user a +16% health regeneration buff.
+
+The drop rate for this item is 0.25%
+
+==Trivia == 
+
+*'''Death Spike'''<nowiki/>'s blade is made out of 3 bones linked together and covered in spikes, with the final bone being sharpened to a edge.
+**Based off their size and shape, the bones depicted could be femurs.
+**The spikes were introduced in '''Version 173.'''
+*** When the the sword was first added with '''Spooky Hollow''' , it received a lot of complaints because of how plain it looked compared to other <span style="color:#970DAA">Legendary</span> weapons.  Because of this, [https://www.roblox.com/users/126585274/profile Emeraldboy] remodelled his original design to help make it look better.
+
+[[Category:Legendary]]
+[[Category:Rapier]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Mini-Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Spooky Hollow]]
+[[Category:Health]]
+[[Category:Level 225]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Items]]

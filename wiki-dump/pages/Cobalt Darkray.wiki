@@ -1,0 +1,21 @@
+{{Mob_infobox
+|name=Cobalt Darkray
+|image=stinkraylookingthing.png
+|type=Mob
+|found=[[Atlantis]]
+|hp=1,500,000
+|exp=16,000
+|dmg=89,000
+|vel=10,750-12,000
+|drops=
+*[[Aquatic Burst]] [[File:Aquatic Burst.png|20x20px]]
+*[[Seabed Blade]] [[File:Seabed Blade.png|20x20px]]
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a mob found in the mini-floor [[Atlantis]]. When defeated, it grants the player with 16,000 [[Experience]] and 10,750-12,000 [[Vel]]. They have a 2% chance to drop [[Aquatic Burst]] and [[Seabed Blade]], and a 0.0025% chance to drop [[Curse Atlantis]].
+
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:Atlantis]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

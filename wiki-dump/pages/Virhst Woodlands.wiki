@@ -1,0 +1,296 @@
+{{Location infobox
+|theme = F1
+|floor = 1
+|level = 1+
+|type = Inhabited
+|inhabitants = 
+*[[Leapers]] (NPC)
+*[[Chests|Wood Chest]]
+*[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+*[[Frenzy Boar]]
+*[[Hermit Crab]]
+*[[Wolf]]
+*[[Bear]]
+*[[Earthen Crab]]
+*[[Earthen Boar]]
+*[[Ruin Knight]]
+*[[Draconite ]]
+*[[Ruined Kobold Knight]]
+*[[Ruin Kobold Knight]]
+*[[File:MinibossIcon.png|20px]] [[Dire Wolf]]
+*[[File:MinibossIcon.png|20px]] [[Ruined Kobold Lord]]
+*🌎 [[Gorilla Berserker]]
+*[[File:BossIcon.png|20px]] [[Rahjin the Thief King]]
+<center>Removed</center>
+*<s>[[Canyon Knight]]</s>
+*<s>[[Crimsonite]]</s>
+*<s>[[Item Crystal]]</s>
+*<s>[[Mimic]]</s>
+*<s>[[Community Present]]</s>
+*<s>[[File:MinibossIcon.png|20px]] [[The Evil Chicken]]</s>
+|image = <gallery>
+Screenshot 2026-01-13 160845.png | Preview
+F1Old.png | Preview (Old)
+F1 Thumb.png | Preview (Oldest)
+</gallery> 
+|description = The starting floor, where beginners and high levels alike rejoice. Inhabited by both natural and unnatural monsters and animals, this floor is populated somewhat heavily. It is within a thick-ish forest, with a large plain-like area.}}
+
+==Overview==
+'''Virhst Woodlands''' is the 1st floor of ''Swordburst 2''. It is an inhabited floor, consisting of 5 different sub-areas. 
+*'''Virhst Woodlands'''
+*[[Wolves' Domain]]
+*[[Ruined Maze]]
+*[[Decaying Maze]]
+*[[Kobold Quarters]]
+This floor is unlocked from the beginning of the game.
+
+<br style="clear:both;" />
+
+==Interactive Map==
+<interactive-map name="Virhst Woodlands (F1)" />
+
+==Trivia==
+*The term "Virhst" is a corruption of the word ''first'', hence why it is the first floor.
+*This is one of the only floors with background ambience. To hear it better, toggle the Mute Music option in the settings tab in-game.
+*Resulting from the Version 68 Update, every mob in the '''Virhst Woodlands''' now has animated models.
+*This floor served as the hub for the [[Catacombs (Powers Event)|ROBLOX Powers]] and '''ROBLOX Incredibles''' [[Destroyed Arcadia]] and [[Goblin Hideout]] events.
+*As of January 8th, 2020, this floor has been remodeled with the more modern types of terrain. It was also revamped to also have an easier layout, making it easier for newer players to locate areas in the game.
+**After this, on August 18th 2022, it was remastered a second time, adding new mobs, a new miniboss and a new layout far closer to its original version. The dungeon is still fairly easy to find, however, as the main path is paved with bricks.
+
+==Drops==
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #193819" | Enemy
+! style="text-align:center; background-color: #193819" | Respawn Time
+! style="text-align:center; background-color: #193819" | Health
+! style="text-align:center; background-color: #193819" | Exp
+! style="text-align:center; background-color: #193819" | Damage
+! class="unsortable" style="text-align:center; background-color: #193819" | Vel
+! class="unsortable" style="text-align:center; background-color: #193819" | Drops
+|-
+|[[Frenzy Boar]]
+|30s
+|50
+|4
+|10
+|1 - 5
+|{{ItemIcon|Light Greatsword}} {{ItemIcon|Light Fields Armor}}
+|-
+|[[Hermit Crab]]
+|30s
+|65
+|6
+|10
+|1 - 5
+| {{ItemIcon|Shizen Katana}} {{ItemIcon|Metallic Rapier}}
+|-
+|[[Wolf]]
+|30s
+|120
+|10
+|20
+|3 - 5
+| {{ItemIcon|Blade of Grass}} {{ItemIcon|Wolf Leather Armor}}
+|-
+|[[Earthen Boar]]
+|30s
+|130
+|14
+|22
+|5 - 7
+| {{ItemIcon|Ruined Longsword}}
+|-
+|[[Earthen Crab]]
+|30s
+|150
+|16
+|28
+|5 - 7
+| {{ItemIcon|Ruined Katana}} {{ItemIcon|Ruined Rapier}}
+|-
+|[[Bear]]
+|30s
+|200
+|16
+|35
+|5 - 10
+| {{ItemIcon|Brass Heavyweight}} {{ItemIcon|Spirit of Suma}}
+|-
+|[[Draconite]]
+|30s
+|250
+|20
+|30
+|10 - 15
+| -
+|-
+|[[Ruin Knight]]
+|30s
+|275
+|20
+|25
+|10 - 15
+| {{ItemIcon|Darkheart}}
+|-
+|[[Ruined Kobold Knight]]
+|30s
+|450
+|30
+|58
+|10 - 20
+| {{ItemIcon|Ruined Greatsword}} {{ItemIcon|Kobold Spear}} {{ItemIcon|Ruined Kobold Helmet}}
+|-
+|[[Ruin Kobold Knight]]
+|30s
+|450
+|30
+|69
+|10 - 20
+| {{ItemIcon|Kobold Spear}} {{ItemIcon|Decaying Shroud}} {{ItemIcon|Kobold Helmet}}
+|}
+
+===Chests===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #193819" | Chests
+! style="text-align:center; background-color: #193819" | Respawn Time
+! style="text-align:center; background-color: #193819" | Health
+! class="unsortable" style="text-align:center; background-color: #193819" | Vel
+! class="unsortable" style="text-align:center; background-color: #193819" | Drops
+|-
+|[[Chests|Wood Chest]]
+|45s
+|1
+|75 - 150
+| {{ItemIcon|Common Upgrade Crystal}}  {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+|1m 30s
+|1
+|200 - 375
+| {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #193819" | Enemy
+! style="text-align:center; background-color: #193819" | Respawn Time
+! style="text-align:center; background-color: #193819" | Health
+! style="text-align:center; background-color: #193819" | Exp
+! style="text-align:center; background-color: #193819" | Damage
+! class="unsortable" style="text-align:center; background-color: #193819" | Vel
+! class="unsortable" style="text-align:center; background-color: #193819" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Dire Wolf]]</b>
+|45s
+|1,500
+|70
+|25
+|40 - 60
+| {{ItemIcon|Skyprince}} {{ItemIcon|Novice Shield}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Ruined Kobold Lord]]</b>
+|45s
+|2,500
+|100
+|69
+|45 - 60
+| {{ItemIcon|Ruin Blade}} {{ItemIcon|Lumiere}}
+|-
+|[[File:BossIcon.png|20px]] <b>[[Rahjin the Thief King]]</b>
+|1m 30s
+|3,500
+|170
+|60
+|75 - 105
+| {{ItemIcon|Gear Axe}} {{ItemIcon|Advocate}} {{ItemIcon|Shirubaeiji}} {{ItemIcon|Coat of Twilight}} {{ItemIcon|Rahjin’s Shield}} 
+|}
+
+<h3 style="clear:both;">Global Boss</h3>
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #193819" | Enemy
+! style="text-align:center; background-color: #193819" | Respawn Time
+! style="text-align:center; background-color: #193819" | Health
+! style="text-align:center; background-color: #193819" | Exp
+! style="text-align:center; background-color: #193819" | Damage
+! class="unsortable" style="text-align:center; background-color: #193819" | Vel
+! class="unsortable" style="text-align:center; background-color: #193819" | Drops
+|-
+|🌎 <b>[[Gorilla Berserker]]</b>
+|1 Hour
+|3,000 Hits
+|4%
+|13%
+|2,500-10,000
+| {{ItemIcon|Rootbreaker}}{{ItemIcon|Solar Spire}}{{ItemIcon|Palm Leaf Cleaver}}{{ItemIcon|Jungle's Grace}}{{ItemIcon|Banananana}}{{ItemIcon|Amber Sting}}{{ItemIcon|Blade Of The Canopy}}
+|}
+
+<h3 style="clear:both;">Mobs Removed</h3>
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #193819" | Enemy
+! style="text-align:center; background-color: #193819" | Respawn Time
+! style="text-align:center; background-color: #193819" | Health
+! style="text-align:center; background-color: #193819" | Exp
+! style="text-align:center; background-color: #193819" | Damage
+! class="unsortable" style="text-align:center; background-color: #193819" | Vel
+! class="unsortable" style="text-align:center; background-color: #193819" | Drops
+|-
+|<s>[[Item Crystal]]</s>
+|1m 5s
+|10
+|0
+|0
+|0 - 1
+| {{ItemIcon|Crafter's Outfit}}
+|-
+|<s>[[Canyon Knight]]</s>
+|30s
+|275
+|9
+|25
+|0 - 15
+| -
+|-
+|<s>[[Crimsonite]]</s>
+|30s
+|250
+|10
+|30
+|1 - 12
+| -
+|-
+|[[File:MinibossIcon.png|20px]] <s><b>[[Mimic]]</b></s>
+|30s
+|225 Hits
+|250
+|6%
+|75 - 350
+|{{ItemIcon|Gift of Mimics}}
+|-
+|<s>[[Community Present]]</s>
+|3m 40s
+|50,000 Hits
+|2,500
+|0
+|50 - 1,000
+| {{ItemIcon|Gift of Community}}
+|-
+|<s>[[File:MinibossIcon.png|20px]] <b>[[The Evil Chicken]]</b></s>
+|65s
+|2,000 Hits
+|0
+|9%
+|0 - 1
+| {{ItemIcon|Tasteful Vengeance}}
+|}
+
+
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Locations]]
+[[Category:Floors]]
+[[Category:Level 3]]
+[[Category:Level 7]]
+[[Category:Level 9]]
+[[Category:Level 11]]
+[[Category:Level 12]]
+[[Category:Level 15]]

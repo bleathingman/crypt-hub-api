@@ -1,0 +1,32 @@
+{{Mob infobox
+|image = 
+<gallery>
+Leaf.png| Current
+Leaf Beetle Ayana's birthday.png |Ayana's Birthday
+</gallery>
+|found = * [[Redveil Grove]]
+* [[Ancient Forest]]
+|type = Mob
+|respawn time = 30s
+|exp = 34
+|vel = 10 - 25
+|hp = 600
+|dmg = 75
+|drops = [[Noir Sunset]] [[File:Noir Sunset.png|20x20px]]
+|description = A beetle with a brownish body color. It has 8 legs and has red wings.
+}}
+
+== Overview ==
+The '''Leaf Beetle''' is a mob found in [[Redveil Grove]]. It has 600 HP and spawns every 30 seconds.
+
+When defeated, the player will obtain 34 [[Experience]] and 10 - 25 [[Vel]]. It has a 4% chance to drop the [[Noir Sunset]].
+
+== Loop Strategy ==
+'''[[Looping]] Rank: Medium'''
+
+To successfully loop the Leaf Beetle, walk in a triangular or circular pattern. As it moves past the user, swing and hit its side, and continue repeating that process.
+[[Category:Mobs]]
+[[Category:F2]]
+[[Category:Redveil Grove]]
+[[Category:Leafy Plains]]
+[[Category:Insect]]

@@ -1,0 +1,44 @@
+{{ItemID}}
+{{Item infobox
+|type = Accessory (Shield)
+|image = <gallery>
+Fire Seeker Shield.png | Icon
+FireSeek-IG.png | In-game
+</gallery>
+|def = 1,725
+|level = 85
+|abilities =
+* +5% Health Regeneration
+* +5% Stamina Regeneration
+|rarity = Legendary
+|obtain = [[Polyserpant]]
+| description = A red shield with an eye shape in the middle and gold lines around it.
+}}
+
+== Overview ==
+<b>Fire Seeker Shield</b> is a <span style="color:#970DAA">Legendary</span> level 85 accessory, dropped by [[Polyserpant]] in [[Va' Rok]]. It has 1,725 defense and grants +5% health and stamina regeneration buffs.
+
+This is used in crafting [[Apotheosis]]. {{ItemIcon|Apotheosis}}
+
+The drop rate for this item is 0.125%.
+
+== Trivia ==
+*'''Fire Seeker Shield''' is the second <span style="color:#970DAA">Legendary</span> shield accessory to exist in-game, the first being [[Demon Shield]].
+* The design of this shield looks similar to the Gossip Stones from The Legend of Zelda: Ocarina Of Time.
+**It also has some resemblance to the [[Gargoyle Reaper]]'s face but with one eye.
+* When viewed at the right perspective, a joint was visible between the shield and the player's back. This was fixed in '''Version 102'''.
+**Additionally, the shield seemed to hover a small distance from the player's back rather than actually being worn on it like other shields.
+*[[Mortis the Flaming Sear]] used to drop this shield to later be swapped out for [[Polyserpant]].
+[[Category:Shields]]
+[[Category:Va' Rok]]
+[[Category:Regeneration]]
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:F9]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Accessory]]
+[[Category:Boss Drop]]
+[[Category:Level 85]]
+[[Category:Stamina]]
+[[Category:Health]]

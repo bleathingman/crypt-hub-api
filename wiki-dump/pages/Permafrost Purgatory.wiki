@@ -1,0 +1,122 @@
+{{unavailable|type=location|desc=The '''Permafrost Purgatory''' is over.}}
+{{Location_infobox
+|name=Permafrost Purgatory
+|type=Event
+|theme=HalloweenEvents
+|floor=Acess through Menu
+|level=50 - 450
+|inhabitants=
+* [[Ghost]]
+* [[Watcher (Spooky Hollow)|Watcher]]
+* [[Cursed Visage]]
+* [[Primordial Tentacle]]
+* [[File:MinibossIcon.png|20px]] [[Skeletal Mage]]
+* [[File:BossIcon.png|20px]] [[Terror Incarnātus, The Eldritch Unbound]]
+|image = <gallery>
+Villagesmall.png | Spawn Area
+Graveyard.png | Graveyard Area
+CastleBridge.png | Front Castle
+Minibosslibrary.png | Miniboss's Area
+Typyrixforthispictureyesthatsthename.png | Terror's Arena
+</gallery>
+|description=A village surrounded by dangers and sinister monsters that guard a castle.}}
+== Overview ==
+'''Permafrost Purgatory''' was a limited-time exclusive '''Swordburst 2''' event map accessible by the menu. It consisted of '''3 sub-areas'''.
+
+* '''Graveyard'''
+* '''Castle'''
+* [[Crystal Forge]]
+
+This event was released on '''December 15th, 2025'''. This event removed its main boss on '''March 16th, 2026''',
+and ended on '''March 26th, 2026'''.
+
+== Information ==
+<div style="border: 1px solid #FF8B00; padding: 10px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 15px; clear: both;">'''<center>This page is the core of the entire event, all informations will be listed below.</center>'''</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|<gallery widths="98" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="7" bordercolor="#FF8B00" bordersize="1" ;="" clear:="" both;"="">
+File:Permafrost Purgatory Forge.png|link=Crystal_Forge#Nightmares_Forged_|<center>'''<big>[https://swordburst2.fandom.com/wiki/Crystal_Forge#Nightmares_Forged_ Nightmare Forged]</big>'''</center>
+File:Nightmare Candy Bag.png|link=Nightmare Candy Bag|<center>'''<big>[[Nightmare Candy Bag]]</big>'''</center>
+File:Nightmarish Ghost Candy1.png|link=Nightmarish_Candies|<center>'''<big>[[Nightmarish Candies]]</big>'''</center>
+File:Nightmarish Upper Wings.png|link=Nightmare_Craft_Items|<center>'''<big>[[Nightmare Craft Items]]</big>'''</center>
+</gallery>
+|}
+
+== Drops ==
+
+=== Mobs ===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #6d0600" |Enemy
+! style="text-align:center; background-color: #6d0600" |Respawn Time
+! style="text-align:center; background-color: #6d0600" |Health
+! style="text-align:center; background-color: #6d0600" |Exp
+! style="text-align:center; background-color: #6d0600" |Damage
+! class="unsortable" style="text-align:center; background-color: #6d0600" |Vel
+! class="unsortable" style="text-align:center; background-color: #6d0600" |Drops
+|-
+|[[Ghost]]
+|30s
+|100 Hits
+|1,218 (0.002%)
+|6%
+|40,000-90,000
+|{{ItemIcon|Bloodwing}} {{ItemIcon|Rotblight Husk}} {{ItemIcon|Skincarver Acolyte}} {{ItemIcon|Nightmare Candy Bag}} {{ItemIcon|Nightmarish Spider Candy}} {{ItemIcon|Nightmarish Eye Candy}}
+|-
+|[[Watcher (Spooky Hollow)|Watcher]]
+|30s
+|200 Hits
+|609 (0.001%)
+|8%
+|30,000-80,000
+|{{ItemIcon|Yuletide's Malice}} {{ItemIcon|Jacko Piercer}}  {{ItemIcon|Tombshroud Exile}} {{ItemIcon|Nightmare Candy Bag}} {{ItemIcon|Nightmarish Skull Candy}} {{ItemIcon|Nightmarish Eye Candy}}
+|-
+|[[Cursed Visage]]
+|Randomly Spawn in by Terror
+|99 HP
+|4
+|10 HP
+|1-5
+| -
+|-
+|[[Primordial Tentacle]]
+|When Terror is 30% HP
+|1,600 Hits (Attacking 1 will damage all 3)
+|4
+|10 HP
+|1-5
+| -
+|}
+
+=== Bosses ===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #6d0600" |Enemy
+! style="text-align:center; background-color: #6d0600" |Respawn Time
+! style="text-align:center; background-color: #6d0600" |Health
+! style="text-align:center; background-color: #6d0600" |Exp
+! style="text-align:center; background-color: #6d0600" |Damage
+! class="unsortable" style="text-align:center; background-color: #6d0600" |Vel
+! class="unsortable" style="text-align:center; background-color: #6d0600" |Drops
+|-
+|[[File:MinibossIcon.png|20x20px]] [[Skeletal Mage]]
+|45s
+|2,750 Hits
+|6,089 (0.01%)
+|9%
+|125,000-165,000
+|{{ItemIcon|Venomous Singularity}}{{ItemIcon|Demon Pride}}{{ItemIcon|Graveborne Gentleman}}{{ItemIcon|Nightveil Revenant}}{{ItemIcon|Summon Undead}}{{ItemIcon|Nightmare Candy Bag}}{{ItemIcon|Nightmarish Spider Candy}} {{ItemIcon|Nightmarish Eye Candy}} {{ItemIcon|Nightmarish Skull Candy}}{{ItemIcon|Dark Energy}}{{ItemIcon|Nightmarish Lower Wings}}
+|-
+|[[File:BossIcon.png|20x20px]] [[Terror Incarnātus, The Eldritch Unbound]]
+|1m 15s
+|2,900 Hits
+|24,354 (0.04%)
+|10%
+|200,000-250,000
+|{{ItemIcon|Soul Frost}}{{ItemIcon|Crimson Talon}}{{ItemIcon|Fuscia Malice Aura}}{{ItemIcon|Cursed Three Fold Slash}}{{ItemIcon|Nightmare Candy Bag}}{{ItemIcon|Nightmarish Spider Candy}}{{ItemIcon|Nightmarish Eye Candy}}{{ItemIcon|Nightmarish Skull Candy}}{{ItemIcon|Nightmarish Ghost Candy}}{{ItemIcon|Dark Energy}}{{ItemIcon|Nightmarish Upper Wings}}{{ItemIcon|Primordial Nightmare Core}}
+|}
+
+== Trivia ==
+* This is the twelfth event implemented by the '''SB2 development team'''.
+* This event, inspired by '''Halloween''', was renamed to '''Nightmare Before Christmas''' due to the update delay.
+* On '''March 8th, 2026''', all the drops on this floor had their drop rates doubled.
+[[Category:Locations]]
+[[Category:Event]]
+[[Category:Permafrost Purgatory]]

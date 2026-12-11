@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image=<gallery>
+BunnyDagger.webp| Icon
+Bunny Dagger Front.png| In-game
+Bunny Dagger Effect.gif | Built-in Effect
+</gallery>
+|type=Bunny Tribute (Longsword)
+|rarity=Tribute
+|level=415
+|dmg=Level Based
++178 per level
+|crit=40%
+|abilities=+35% Health Regeneration
++35% Stamina Regeneration
+|obtain=[[Egg Hunt (SB2 Event)|Egg Hunt 2026]]}}
+
+== Overview ==
+'''Bunny Dagger''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 415 Dagger, obtained by finishing a hunt the 5th time during the [[Egg Hunt (SB2 Event)|Egg Hunt event]] during the 2026 Easter Event. It has a 40% Crit chance and does damage based on the player's level. This weapon can not be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a 35% health and stamina regeneration buff.
+
+[[Category:Level 415]]
+[[Category:Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Longsword]]
+[[Category:Tributes]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]
+[[Category:Damage Scaling]]
+[[Category:Weapons]]

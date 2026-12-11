@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = Everlasting Vow
+|type = Limited Spear
+|obtain = [[Broken Bearus]]
+|level = 10
+|image = <gallery>
+Everlasting Vow.png| Icon
+EverlastingVow.png| In-game
+</gallery>
+|rarity = Common
+|crit = 10%
+|dmg = Level Based
++8 per level
+|abilities = * +4% Health Regeneration
+* +4% Stamina Regeneration
+}}
+
+== Overview ==
+'''Everlasting Vow''' is a <span style="color:#AEAEAE">Common</span> level 10 Spear dropped by [[Broken Bearus]] in [[Arcadia]] during the 2025 Valentines Event. It has an 10% Crit chance and does damage based on the player's level. This weapon can not be [[Upgrading|upgraded]] to deal more damage. In Addition, it grants the user a 4% Health and Stamina regeneration buff.
+
+The drop rate for this item is 20%.
+
+[[Category:Level 10]]
+[[Category:Boss Drop]]
+[[Category:Drop Item]]
+[[Category: Longsword]]
+[[Category:Common]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]
+[[Category:Damage Scaling]]
+[[Category:Weapons]]

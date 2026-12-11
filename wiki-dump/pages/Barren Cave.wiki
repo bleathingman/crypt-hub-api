@@ -1,0 +1,13 @@
+== Overview ==
+There are two locations named "Barren Cave"
+
+Barren Cave may refer to either a location in [[Avalanche Expanse|Floor 3]] or a location in [[Desolate Dunes|Floor 5]].<gallery widths="240" orientation="square" spacing="large" position="center" navigation="true" hideaddbutton="true" captionsize="large" captionalign="center" captionposition="below" columns="4">
+File:Barren.png|'''[[Barren Cave (F3)|Barren Cave (Location in F3)]]'''
+File:Barren Cave.png|'''[[Barren Cave (F5)|Barren Cave (Location in F5)]]'''
+</gallery>
+[[Category:F3]]
+[[Category:Avalanche Expanse]]
+[[Category:F5]]
+[[Category:Desolate Dunes]]
+[[Category:Locations]]
+__DISAMBIG__

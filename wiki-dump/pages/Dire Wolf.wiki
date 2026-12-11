@@ -1,0 +1,44 @@
+{{Mob infobox
+|image = <gallery>
+NewDireWolf.png | Current
+Dire Wolf-0.png | Old
+sbowolf.png | SBO
+</gallery>
+|found = * [[Virhst Woodlands]]
+* [[Wolves' Domain]]
+|respawn time = 45s
+|type = Mini-boss
+|vel = 20 - 46
+|hp = 1,500
+|dmg = 25
+|description = A lone wolf, with gray fur and light highlights.
+|exp = 70
+|drops = * [[Skyprince]] [[File:Skyprince.png|20x20px]]
+* [[Novice Shield]] [[File:Novice Shield.png|20x20px]]
+}}
+
+==Overview==
+The '''Dire Wolf''' is a mini-boss found in the [[Virhst Woodlands]]. It has 1,500 HP and spawns every 45 seconds.
+
+When defeated, the player will obtain 70 [[Experience]] and 20 - 46 [[Vel]]. It has a 3% chance to drop [[Skyprince]] or [[Novice Shield]].
+
+==Looping Strategy==
+'''Looping Rank: Medium'''
+
+To successfully loop the '''Dire Wolf''', get behind it and walk back and forth (left to right) with a slight backward motion to keep distance between you and the '''Dire Wolf'''. Try to keep its tail facing you and swing when it moves to go to you while hitting it in the tail. It doesn't move as fast as other bosses.
+
+==Trivia==
+*The '''Dire Wolf''' originates from ''Swordburst Online'' as the first mini-boss the player meets. '''Dire Wolf''' dropped '''Skyduster''', which corresponds to [[Skyprince]] in Swordburst 2.
+**The '''Dire Wolf''' was also much larger so more players could battle at once. Its size has been reduced due to the lack of players reaching the spot.
+*The '''Dire Wolf''' may sometimes jump off of its island and either get stuck on the side of the island or be forced to respawn.
+*Due to its formerly long respawn time, '''Skyprince''' was very time-consuming to get.
+**Before its respawn time was shortened, the '''Dire''' <nowiki/>'''Wolf'''<nowiki/>'s respawn time was 3 minutes to 30 seconds.
+* This mob's ears heavily resemble horns.
+* Until the addition of the [[Ruined Kobold Lord]], this was the only mini-boss in the '''Virhst Woodlands'''.
+*This miniboss received a damage cap limited to 105 per hit during '''Version 178'''.
+[[Category:Mini-Boss]]
+[[Category:F1]]
+[[Category:Mobs]]
+[[Category:Virhst Woodlands]]
+[[Category:Wolves' Domain]]
+[[Category:Wolf]]

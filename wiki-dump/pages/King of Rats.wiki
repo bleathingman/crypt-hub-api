@@ -1,0 +1,16 @@
+{{Unavailable|type=mob}}
+{{Mob infobox|name=King of Rats|type=Event Mob|found=[[Glutton's Lair]]|hp=650 hits|exp=2,000|dmg=55,000|drops=[[Gift System 2026|Gift of Rats]] [[File:Gift of Rats.png|20x20px]]|vel=3,000-5,000|image=King of Rats.png|respawn time =Every time the player collects 5 cheeses}}
+
+== Overview ==
+'''King of Rats''' was a mob found in [[Glutton's Lair]]. It had 650 hits of hp and respawns every time the player collects 5 cheeses. When defeated, the player will obtain 2,000 [[Experience]] and 3,000-5,000 [[Vel]].
+
+They had a 10% chance to drop the [[Gift System 2026|Gift of Rats]].
+
+== Trivia ==
+
+[[Category:Event]]
+[[Category:Gift System]]
+[[Category:Mob]]
+[[Category:Mobs]]
+[[Category:Event Mob]]
+[[Category:Event Mini-Boss]]

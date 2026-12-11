@@ -1,0 +1,35 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = Wintula the Punisher
+|image = Wintula.png 
+|found = *<s>[[Snowflake Gorge (SB2 Event)|Snowflake Gorge]]</s>
+|respawn time = 35s
+|hp = 500 Hits
+|exp = 250
+|drops = *[[Permafrost]] [[File:Permafrost.png|20x20px]]
+*[[Peppermint Slasher]] [[File:Peppermint Slasher.png|20x20px]]
+*[[Upgrade Protection Scroll]] [[File:Upgrade Protection Scroll.png|20x20px]]
+|vel = 10 - 451
+|description = A huge, upbuilt, fabric being with gleaming, crimson eyes.
+|type=Event Boss|dmg=6% HP}}
+
+== Overview==
+'''Wintula the Punisher''' was an event boss found in [[Snowflake Gorge (SB2 Event)|Snowflake Gorge]].
+
+They had a 1.5% drop chance to drop [[Permafrost]] or [[Peppermint Slasher]], and a 1% drop chance to drop an [[Upgrade Protection Scroll]].
+== Trivia==
+*This was one of the largest bosses in the game.
+*It was possible to get on top of this boss' head. However, this was not as useful as some other bosses because a player's hits would not connect with its hitbox.
+*It was possible for players to get trapped for a few seconds upon the boss dying if it died on top of a player. Likewise, it was also possible for a player to get stuck if the boss flung them. To get unstuck, jump while moving backwards.
+*If the boss landed on a player as it spawned, it could fling them, sometimes to the edge of the boss room, sometimes through the floor and out of the world.
+*This boss' design may have been inspired by '''Oogie Boogie''' from '''The Nightmare Before Christmas''' due to its almost entirely fabric body and Christmas theme.
+*This boss' head has a mild resemblance to the [[Leaf Ogre]]'s.
+* In the [[Winter Event 2022 (SB2 Event)|2022 Winter Event]], while most mobs from [[Snowflake Gorge]] did return, '''Wintula The Punisher''' technically was the only one that didn't return, instead being replaced by a new variation, [[Withered Wintula]].
+**The two both had identical stats, however. The only differences were their appearances and drops.
+
+[[Category:Event Boss]]
+[[Category:Mobs]]
+[[Category:Snowflake Gorge]]
+[[Category:Event]]
+[[Category:Boss]]
+[[Category:Mob]]

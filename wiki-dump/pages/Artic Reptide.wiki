@@ -1,0 +1,44 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Artic Reptide.png | Icon
+Artic Reptide in-game.jpg | In-game
+Artic Reptide effect.gif | Effect
+</gallery>
+|type = Longsword
+|rarity = Legendary
+|level = 435
+|dmg = Clean: 34,970
+Max: 69,940
+|crit = 15%
+|obtain = [[Leviathan]]
+|description =
+|name={{PAGENAME}}
+|abilities=*30% Health regeneration
+*30% Stamina regeneration
+|cost=}}
+==Overview==
+'''{{PAGENAME}}''' is a level 435 {{Legendary}} Longsword, dropped by [[Leviathan]] in [[Atlantis]]. It has a 15% critical chance and deals 34,970 damage. When [[Upgrading|upgraded]] to +20, it deals 69,940 damage. In addition, it grants the user a +30% stamina regeneration buff and a +30% health regeneration buff.
+
+The drop rate of this item is '''0.125% (1/800)'''.
+
+==Trivia== 
+*This weapon was added to the game on '''October 20th, 2025'''.
+*This weapon has a built-in aura. <small>(See effect for details)</small>
+*The weapon seems to have an intended spelling error, as the supposed correct spelling would have been "Arctic Riptide".
+
+[[Category:Atlantis]]
+[[Category:Drop Item]]
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Weapons]]
+[[Category:Level 435]]
+[[Category:Tribute]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]
+[[Category:Boss Drop]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

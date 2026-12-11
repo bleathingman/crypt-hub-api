@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item infobox
+|name=Blade Of The Canopy
+|type=Katana
+|rarity=Tribute
+|level=80
+|dmg=Level Based
++16 per level
+|crit=35%
+|abilities=+20% Health Regeneration
++25% Stamina Regeneration
+|obtain=[[Gorilla Berserker]]
+|image=<gallery>
+Blade Of The Canopy.png | Icon
+Blade Of The Canopy In-game.png| In-game
+Blade Of The Canopy Effect.gif | Effect
+</gallery>}}
+== Overview ==
+'''Blade Of The Canopy''' is a {{Tribute}} level 80 Katana, dropped by [[Gorilla Berserker]] in [[Virhst Woodlands]]. It has a 35% critical chance and deals +16 damage for every level of the equipped user. This weapon can not be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a +20% health regeneration buff and a +25% stamina regeneration buff.
+
+The drop rate for this item is '''0.4% (1/250)'''.
+
+== Trivia ==
+
+* This item was added to the game on '''June 9th, 2026'''.
+
+[[Category:Event]]
+[[Category:Tribute]]
+[[Category:Items]]
+[[Category:Katana]]
+[[Category:Weaponsd]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Virhst Woodlands]]
+[[Category:Level 80]]
+[[Category:Damage Scaling]]
+[[Category:Weapons]]

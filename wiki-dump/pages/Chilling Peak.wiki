@@ -1,0 +1,24 @@
+== Overview ==
+{{Location infobox
+|image = 
+<gallery>
+7504b49be2fbd8e717c3097c49f284fb.png | Original
+Chilling Peak Lo.png | Loneageedon
+</gallery>
+|floor = [[Avalanche Expanse|F3]]
+|theme = F3
+|type = Uninhabited
+}}
+The '''Chilling Peak''' is an area in [[Avalanche Expanse]].
+
+<nowiki> </nowiki>From there, you get to see the view of the [[Great Lake]], a castle, and the bridge leading to the [[Frozen Tundra]] dungeon.
+<br style="clear:both;" />
+
+== Trivia ==
+* A ladder somewhere close to it leads down to the [[Great Lake]] but is also used for those who accidentally fall off the bridge leading to the [[Frozen Tundra]].
+*This location can be seen above the bed on the intro screen of Swordburst 2.
+
+[[Category:F3]]
+[[Category:F3]]
+[[Category:Avalanche Expanse]]
+[[Category:Locations]]

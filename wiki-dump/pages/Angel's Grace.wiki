@@ -1,0 +1,229 @@
+{{ItemID}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Angel's_Grace.png | Icon
+Angel's Grace1.png| In-Game
+Angel's Grace Wings.gif|Built-In Effect
+Angel Render.png| Render
+</gallery>
+|type= Angel's Grace 1 in a million (Longsword)
+|rarity=Tribute
+|level=1
+|dmg=Clean: 55%
+Max: 110%
+|crit=80%
+|abilities=*+60% Health Regeneration
+*+70% Stamina Regeneration
+|cost=Untradeable
+|obtain=Any Mobs}}
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 1 Longsword. It has a 80% critical chance and is uniquely one of the few weapons in the game to deal scaling damage, equal to 110% of the strongest upgradeable weapon in the player's inventory. Upgrading '''Angel's Grace''' raises its damage, while upgrading the copied weapon does nothing.<br/>
+
+<big>Explanation: </big>
+'''{{PAGENAME}}''' copies the strongest '''upgradeable''' weapon in your inventory and deals '''110%''' of its damage.
+
+It always uses that weapon's '''clean (base) damage'''. Upgrading that weapon does '''nothing'''. Only upgrading '''{{PAGENAME}}''' raises the damage.
+
+''Example'' with [[Sea Splitter]] '''(55,000 base damage)''':
+{| class="article-table"
+! {{PAGENAME}} !! Damage
+|-
+| Clean (+0) || '''60,500'''
+|-
+| +20 || '''121,000'''
+|}
+Your Sea Splitter can be +0 or +20, the numbers stay the same.
+
+Weapons that can't be upgraded (e.g. [[Ancient Godpiercer]], [[Stick]], [[The Log]]) are never copied.
+
+In addition, it grants the user a +60% health regeneration buff and +70% stamina regeneration buff, as well as a [[Cosmetic Tags|Cosmetic Tag]].
+
+The drop rate of this item is '''0.0001% (1/1,000,000)'''.
+
+== Angel's Grace Legitimate Copies: 54 ==
+{| class="sortable mw-collapsible mw-collapsed fandom-table"
+|+Legit Owners
+|[https://www.roblox.com/users/33524877/profile 4KIES]: 2
+|-
+|[https://www.roblox.com/users/7519173184/profile TworzTheAncientTree]: 2
+|-
+|[https://www.roblox.com/users/3851863758/profile iSweatBadges]: 1
+|-
+|[https://www.roblox.com/users/1168704847/profile blazed_skull]: 1
+|-
+|[https://www.roblox.com/users/4237753506/profile EtherealEclipseMoon]: 1
+|-
+|[https://www.roblox.com/users/90066746/profile meticuIa]: 1
+|-
+|[https://www.roblox.com/users/378655040/profile doodles_beejr]: 1
+|-
+|[https://www.roblox.com/users/497549058/profile secretlovestories]: 1
+|-
+|[https://www.roblox.com/users/51624236/profile x_kien]: 1
+|-
+|[https://www.roblox.com/users/19620871/profile Shikkei]: 1
+|-
+|[https://www.roblox.com/users/319840797/profile Egglysium]: 1
+|-
+|[https://www.roblox.com/users/4752147543/profile 5knun2rs]: 1
+|-
+|[https://www.roblox.com/users/360470140/profile lonewolfclasher]: 2
+|-
+|[https://www.roblox.com/users/533787513/profile Shiba_Inuku]: 1
+|-
+|[https://www.roblox.com/users/69714972/profile cuieng2]: 1
+|-
+|[https://www.roblox.com/users/4222124253/profile linnshouldsleep]: 1
+|-
+|[https://www.roblox.com/users/59572203/profile LanceT20]: 1
+|-
+|[https://www.roblox.com/users/2263379552/profile Furuhazhi]: 1
+|-
+|[https://www.roblox.com/users/640206395/profile DevineKe]: 1
+|-
+|[https://www.roblox.com/users/7029231003/profile vMichaaa]: 2
+|-
+|[https://www.roblox.com/users/1330431316/profile Lj_Foxkilla]: 1
+|-
+|[https://www.roblox.com/users/895752337/profile 5Xec]: 2
+|-
+|[https://www.roblox.com/users/223281396/profile DragoBlueFure]: 1
+|-
+|[https://www.roblox.com/users/65476862/profile Maloave]: 1
+|-
+|[https://www.roblox.com/users/45237928/profile SacredMooni]: 1
+|-
+|[https://www.roblox.com/users/570791385/profile Sokaniro]: 1
+|-
+|[https://www.roblox.com/users/4663056297/profile rose_benskito]: 1
+|-
+|[https://www.roblox.com/users/202022303/profile stompingwheel04]: 1
+|-
+|[https://www.roblox.com/users/289305340/profile ImTheBestDwarf]: 1
+|-
+|[https://www.roblox.com/users/497131866/profile Wild_Flower122]: 1
+|-
+|[https://www.roblox.com/users/33903799/profile D0nutcrazy]: 2
+|-
+|[https://www.roblox.com/users/477317696/profile kitchencelgirlfumble]: 1
+|-
+|[https://www.roblox.com/es/users/448662160/profile Dizguel]: 1
+|-
+|[https://www.roblox.com/users/5352127370/profile vForsakenWraith]: 2
+|-
+|[https://www.roblox.com/users/438027352/profile killerkandsbhvghbman]: 2
+|-
+|[https://www.roblox.com/users/591658137/profile xMattrixx]: 1
+|-
+|[https://www.roblox.com/users/424591482/profile Usualhorse06]: 1
+|-
+|[https://www.roblox.com/users/61456705/profile Cygnus_IX]: 1
+|-
+|[https://www.roblox.com/users/106794955/profile WickedF_te]: 1
+|-
+|[https://www.roblox.com/users/3868145781/profile NonRefundableFries]: 1
+|-
+|[https://www.roblox.com/users/156074308/profile vk_sy]: 2
+|-
+|[https://www.roblox.com/users/142906657/profile Paul6791]: 1
+|-
+|[https://www.roblox.com/users/11412684487/profile MyHighSchoolBuIIy]: 1
+|-
+|[https://www.roblox.com/users/376862875/profile OleQQQQ]: 1
+|-
+|[https://www.roblox.com/es/users/202320532/profile superLuchito]: 1
+|-
+|[https://www.roblox.com/users/7799258423/profile Ng1UrUgIy]: 1
+|}
+
+== Angel's Grace Event / Special Copies: 36 ==
+
+{| class="sortable mw-collapsible mw-collapsed fandom-table"
+|+Event Owners
+|[https://www.roblox.com/users/475975042/profile Pyrixl]: 2
+|-
+|[https://www.roblox.com/users/200675481/profile theflamingdragon99]: 2
+|-
+|[https://www.roblox.com/users/189258163/profile?friendshipSourceType=PlayerSearch Bondrewd_TheNovel]: 2
+|-
+|[https://www.roblox.com/users/80877763/profile ReizoTheDev]: 2
+|-
+|[https://www.roblox.com/users/1666720713/profile teeniesthiro]: 2
+|-
+|[https://www.roblox.com/users/1801714748/profile BGMDev]: 2
+|-
+|[https://www.roblox.com/users/161577703/profile axioql]: 2
+|-
+|[https://www.roblox.com/users/360470140/profile lonewolfclasher]: 2
+|-
+|[https://www.roblox.com/users/478848349/profile Vienyx]: 2
+|-
+|[https://www.roblox.com/users/4752147543/profile 5knun2rs]: 1
+|-
+|[https://www.roblox.com/users/80692318/profile jeloflyy]: 1
+|-
+|[https://www.roblox.com/users/1945168488/profile miwawashi]: 1
+|-
+|[https://www.roblox.com/users/22026533/profile nanoAB]: 1
+|-
+|[https://www.roblox.com/users/274340482/profile Sadis11]: 2
+|-
+|[https://www.roblox.com/users/292631317/profile unveiledgun]: 1
+|-
+|[https://www.roblox.com/users/497549058/profile secretlovestories]: 1
+|-
+|[https://www.roblox.com/users/154528574/profile SereneSelyne]: 1
+|-
+|[https://www.roblox.com/users/124949071/profile witchbIadde]: 1
+|-
+|[https://www.roblox.com/users/366287307/profile Deluxela]: 1
+|-
+|[https://www.roblox.com/users/23562654/profile yoshibrawler5]: 1
+|-
+|[https://www.roblox.com/users/3568636132/profile ACC0UNTREDACTED]: 1
+|-
+|[https://www.roblox.com/users/506638760/profile jordyzitho]: 1
+|-
+|[https://www.roblox.com/users/860848538/profile yosey2]: 1
+|-
+|[https://www.roblox.com/users/1530306336/profile nayuriizu]: 1
+|-
+|[https://www.roblox.com/users/373676463/profile slicur]: 1
+|}
+
+==Trivia==
+*This weapon was modeled by '''[https://www.roblox.com/users/309775741/profile YatoFett]''' and textured and colored by '''[https://www.roblox.com/users/189258163/profile LeBondreud]'''.
+*'''Angel's Grace''' is the first item in the game that isn’t affected by 3x boost, and it’s the hardest weapon to acquire.
+**The first weapon that has a drop rate of '''0.0001% (1/1,000,000)'''.
+**This item (according to developers) drops from ANY mob with a loot table, indicated by if they drop vel.
+*This weapon is planned to always have the highest damage obtainable by all players in the game. As such, it has been buffed a total of two times (as of '''September 14th, 2025''')
+**'''October 9th, 2024''': 100,000 damage -> 120,000 damage
+**'''September 14th, 2025''': 120,000 damage -> 145,000 damage
+**'''October 13th, 2026''': '''Angel's Grace''' has been reworked. It now takes the player's strongest upgradeable weapon damage, and multiplies it by 110%.
+***Example: If the strongest weapon the player has deals 1,000 damage, '''Angel's Grace''' will deal 1,100. If they then obtain a weapon that deals 2,000 damage, '''Angel's Grace''' will now deal 2,200. <small>(All weapons are clean and upgradeable in this example)</small>
+***At the time of this change, it was a buff to '''Angel's Grace'''. The strongest upgradeable weapon is [[Sentence of Order]] <small>(which was added on the same day)</small>, which deals 77,460 damage, or 154,920 damage at +20. If '''Angel's Grace''' were to be upgraded to +20 while scaling off of [[Sentence of Order]], it would deal 170,412 damage - an increase of ~18% or 25,412 damage over the previous fixed damage of 145,000.
+****If '''Angel's Grace''' has '''Curse of Bloodfrenzy''' applied with 100% potential, it will deal 213,015 damage; excluding it's 90% critical rate stat.
+****Due to the difficulty in obtaining '''Sentence of Order''', this damage is unachievable for many. The strongest upgradeable weapon that isn't obtained from the [https://swordburst2.fandom.com/wiki/The_Between#Reward_Chest Reward Chest] or crafted from the [[Wave Defense Forge]] is [[Sea Splitter]] <small>(as of '''November 5th, 2026''')</small>. This would make '''Angel's Grace''' deal 121,000 damage when maxed.
+***[[Stick]] and [[The Log]] is ignored for this damage calculation.
+*This weapon's model was leaked all the way back during [[Frosty Fields]], but no one knew what happened to it until it was confirmed to have been added.
+* At first, the existence of this item was seen as a joke by the contributors, but in the end, it became a reality.
+* On '''October 13th, 2026''', '''Angel's Grace''' was changed to be upgradeable.
+*This weapon provides the most health and stamina regeneration out of any weapon in the game.
+**This weapon provides the player 205% health regeneration and 235% stamina by combining [[Bloodsteel Titan]] with dual [[Carrot Cartridge Belt]]. 141% health regeneration and 255% stamina by combining [[Bloodsteel Titan]] with dual [[Ecliptic Void Shield]]
+**When equipping dual '''Angel's Grace''' it grants 255% health and 300% stamina regeneration. This is the maximum possible regeneration due to the 300% regeneration cap (without the cap, it would provide 305% stamina). By combining [[Bloodsteel Titan]] with dual [[Carrot Cartridge Belt]].
+***2x [[Ecliptic Void Shield]] would provide 325% stamina regeneration and 201% health regeneration, but the current maximum regeneration is capped at 300% (as of '''November 5th, 2026'''), so it's much more recommended to use two [[Carrot Cartridge Belt]] for higher health regeneration while still having capped stamina regeneration.
+*On an '''unknown date''', animated avatar wings were added as a built-in feature to '''Angel's Grace''' <small>(see built-in effect above)</small>. The only other known weapons to give a special visual effect on the wielder's avatar is [[Fractured Falls]] and [[Krampus's Catastrophe]].
+**The wings are purely cosmetic, giving no real advantages to the player.
+
+[[Category:Level 1]]
+[[Category:Tributes]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Weapons]]
+[[Category:Untradable]]
+[[Category:Information]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Drop Item]]

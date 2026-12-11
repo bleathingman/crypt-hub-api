@@ -1,0 +1,44 @@
+{{Contributor item}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+A.C.W_Striker.png | Icon
+A.C.W_Striker_In_Game.png | In-game
+A.C.W_Striker_Concept_Art.png | Concept Art
+</gallery>
+|cost=Untradable
+|type=Contributor Trident <small>(Spear)</small>
+|rarity=Tribute
+|level=1
+|dmg=70,000
+|crit=63%
+|abilities=+17% Health Regeneration
+}}
+==Overview==
+<b>{{PAGENAME}}</b> is a level 1 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Trident. This weapon can not be dropped as it is a [[Contributors Weapons|Contributor Weapon]] made for [https://www.roblox.com/users/1844224574/profile BlankkDes]. It has a 63% critical chance and does 70,000 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +17% health regeneration buff.
+
+This weapon was created for BlankkDes's contributions to the Swordburst 2 game.
+
+==Trivia==
+*BlankkDes was responsible for the animations, models and remodels of mobs.
+**They also created the animations for the new [https://swordburst2.fandom.com/wiki/Item_Database#Spears_ spear] class.
+*This weapon's concept was based on the remnants of the A.C.W-Sentry concept mob.
+*A.C.W stands for "Ancient Chibettan Weapon".
+*A small fox logo engraved into a grip plate can be seen on the weapon.
+*Originally this weapon was a trident, but now it has the appearance of a glaive.
+**Previously, whilst it was a trident, this weapon's model had a much shorter range; now, since it got remodeled to a glaive, its range is extended.
+*The apocalyptic-theme of this weapon would sometimes trick the community into thinking that this weapon came from F12.
+*The Icon for this weapon is not of the weapon itself and instead is a picture of Gus Fring from Breaking Bad.
+*Unfortunately, this contributor passed away, Rest in peace
+
+[[Category:Rapier]]
+[[Category:Contibutor]]
+[[Category:Tributes]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Unobtainable]]
+[[Category:Contributor Weapon]]
+[[Category:Items]]
+[[Category:Tribute]]

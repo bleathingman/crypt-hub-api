@@ -1,0 +1,227 @@
+{{Location infobox
+|image = F9 Thumb.png
+|floor = 9
+|theme = F9
+|level = 75 - 85+
+|type = Inhabited
+|inhabitants = 
+*[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+*[https://swordburst2.fandom.com/wiki/Chests#Gold Gold Chest]
+* [[Batting Eye]]
+* [[Lingerer]]
+* [[Fishrock Spider]]
+* [[Reptasaurus]]
+* [[Ent]]
+* [[Undead Warrior]]
+* [[Enraged Lingerer]]
+* [[Undead Berserker]]
+* [[File:MinibossIcon.png|20px]] [[Polyserpant]]
+* [[File:MinibossIcon.png|20px]] [[Gargoyle Reaper]]
+* [[File:BossIcon.png|20px]] [[Mortis the Flaming Sear]]
+|description = A cluster of volcanic islands in an ocean of lava. The primary island is a hellish, scorched grassland with a large mountain at one end.
+}}
+== Overview ==
+'''Va' Rok''' is the 9th floor in Swordburst 2. It is an inhabited floor, consisting of 7 different sub-areas.
+
+*[[Mount Braith]]
+*[[Mount Misery]]
+*[[Abandoned Church]]
+*[[Roaring Summit]]
+*[[Burning Abyss]]
+*[[Twilight Cathedral]]
+*[[Lair of Doom]]
+
+Access to this floor is granted to players upon defeating the Floor 8 boss, [[Formaug the Jungle Giant]] in [[Blooming Plateau]]. 
+<br style="clear:both;" />
+
+==Map Description==
+<div class="mw-collapsible mw-collapsed" style="border: 1px solid #ccc; padding: 30px; margin-bottom: 20px; background-color: #202020;">
+<div class="mw-collapsible-toggle">[Click to Expand/Collapse]</div> <div class="mw-collapsible-content">
+<br><br>
+It appears to be in a hellish land with ruined buildings, with various creatures similar to demons and monsters in appearance.
+
+'''Va' Rok''''s spawn pad is settled in a charred grassland at the base of [[Mount Braith]], with a lava river in the center, splitting the land into two. Some distance ahead of the spawn point, just at the base of the mountain and to the right, is a small arena that is inhabited by the [[Polyserpant]]. Just downhill of this arena, to the right again, is a portal that leads to [[Mount Misery]]. Through this portal is another island with a large volcano, at the top of which is another portal, through which is a small plateau where the [[Gargoyle Reaper]] spawns.
+
+The primary route is straight ahead of the arena structure and up the mountain, leading to the [[Roaring Summit]]. At the top of this is the tower, within which is the [[Burning Abyss]] and [[Twilight Cathedral]]. Venturing through these areas will take players to the [[Lair of Doom]], the throne-room of [[Mortis the Flaming Sear]].
+
+</div></div>
+
+==Interactive Map==
+<interactive-map name="Va' Rok (F9)" />
+
+==Trivia==
+* This Floor was released on '''April 22nd, 2018''', with the new vote-kicking and flagging system update.
+** At launch, the vote-kick system did not work properly.
+*'''Va' Rok''' is the third floor to have two minibosses, the first being [[Redveil Grove]], the second being the [[Avalanche Expanse]] and the fourth being the [[Virhst Woodlands]].
+**Although '''Floor 1''' came before these other floors, its second miniboss was not added until long after their release. 
+
+*This is the fourth floor to have all of its mobs possessing animations.
+
+* When this Floor was first released, a bug made the level cap stay at Level 75, rather than Level 85. This was unintentional and was fixed in the '''v85''' update.
+
+* The floor also seems to somewhat resemble The Lord of the Rings, especially the towers within the background of '''Va' Rok''', and the towers of Lord of the Rings: The Two Towers.
+
+*'''Va' Rok''' is the second floor to have more than one enemy share the same item drop, the first being '''Redveil Grove''', with the [[Dusty Robe]] from the [[Pearl Keeper]] and the [[Wasp]].
+
+*The name '''Va' Rok''' is probably a reference to the Runescape city "Varrok". 
+
+*The spawn point has been re-positioned to make the map shorter with the '''June 27th, 2019''' update. 
+**Prior to this, the spawn point was at the beginning of '''Mount Misery'''. The teleporter at the top of it that leads to the '''Gargoyle Reaper'''<nowiki/>'s island previously led to a teleporter at the end of some small islands behind the current spawn and the teleporter that now leads to '''Mount Misery''' led directly to the '''Gargoyle Reaper'''<nowiki/>'s island.
+
+*This is the first floor to have a legendary-tier item in each item category. 
+**This floor also has the second most legendary drops out of every other floor, with seven weapons, one armor and two accessories, only surpassed by [[Hypersiddia]].
+*** It is <u>also</u> the 2nd floor to have [[Tributes|Tribute]] weapons.
+
+<br />
+==Drops==
+<div style="border: 1px solid #d3461f; padding: 2px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 5px; clear: both;">
+<b><center>Tributes dropped on this floor.</center></b>
+</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="90" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="2" bordercolor="#d3461f" bordersize="1" ;="" clear:="" both;"="">
+Saishuen.png|<center><b><big>[[Saishuen]]</big></b></center>|link=Saishuen
+Sentient Nexus.png|<center><b><big>[[Sentient Nexus]]</big></b></center>|link=Sentient Nexus
+</gallery>
+|}
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #d3461f" | Enemy
+! style="text-align:center; background-color: #d3461f" | Respawn Time
+! style="text-align:center; background-color: #d3461f" | Health
+! style="text-align:center; background-color: #d3461f" | Exp
+! style="text-align:center; background-color: #d3461f" | Damage
+! class="unsortable" style="text-align:center; background-color: #d3461f" | Vel
+! class="unsortable" style="text-align:center; background-color: #d3461f" | Drops
+|-
+|[[Batting Eye]] 
+|30s
+|41,000
+|213
+|700
+|50 - 100
+|{{ItemIcon|Gladius}}
+|-
+|[[Lingerer]]
+|30s
+|50,000
+|230
+|780
+|50 - 150 
+|{{ItemIcon| Dragon's Bane}} {{ItemIcon|Ashrune Blade}}
+|-
+|[[Fishrock Spider]]
+|30s
+|55,000 
+|221
+|850
+|50 - 200
+|{{ItemIcon|Limbo}}{{ItemIcon|Hellscape}}
+|-
+|[[Undead Warrior]]
+|30s
+|77,000
+|255
+|1,150
+|100 - 200
+|{{ItemIcon|Chaos Blade}} {{ItemIcon|Reikoro}} {{ItemIcon|Holy Knight Armor}}
+|-
+|[[Reptasaurus]]
+|30s
+|90,000
+|264
+|1,100
+|50 - 250
+|{{ItemIcon|Shadowfang}}{{ItemIcon|Molten Piercer}}
+|-
+|[[Ent]]
+|30s
+|135,000
+|281
+|1,650
+|100 - 300
+|{{ItemIcon|Oculus}} {{ItemIcon|Shatterthorn}} {{ItemIcon|Slayer's Plate}}
+|-
+|[[Enraged Lingerer]]
+|30s
+|65,000
+|230
+|950
+|50 - 150
+|{{ItemIcon|Dragon's Bane}} {{ItemIcon|Ashrune Blade}} {{ItemIcon|Limbo}}{{ItemIcon|Hellscape}}
+|-
+|[[Undead Berserker]]
+|30s
+|135,000
+|281
+|1,500
+|100 - 200
+|{{ItemIcon|Divine Inferno}}{{ItemIcon|recidivist}}{{ItemIcon|Ashrune Shield}} 
+|}
+
+===Chests===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #d3461f" | Chests
+! style="text-align:center; background-color: #d3461f" | Respawn Time
+! style="text-align:center; background-color: #d3461f" | Health
+! class="unsortable" style="text-align:center; background-color: #d3461f" | Vel
+! class="unsortable" style="text-align:center; background-color: #d3461f" | Drops
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Iron Iron Chest]
+|1m 30s
+|1
+|150 - 375
+| {{ItemIcon|Uncommon Upgrade Crystal}} {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|-
+|[https://swordburst2.fandom.com/wiki/Chests#Gold Gold Chest]
+|3m
+|1
+|375 - 1,500
+| {{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #d3461f" | Enemy
+! style="text-align:center; background-color: #d3461f" | Respawn Time
+! style="text-align:center; background-color: #d3461f" | Health
+! style="text-align:center; background-color: #d3461f" | Exp
+! style="text-align:center; background-color: #d3461f" | Damage
+! class="unsortable" style="text-align:center; background-color: #d3461f" | Vel
+! class="unsortable" style="text-align:center; background-color: #d3461f" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Gargoyle Reaper]]</b>
+|45s
+|350,000
+|1,046
+|2,250
+|225 - 1,125
+|{{ItemIcon|Suspension}} {{ItemIcon|Cataclysm}} {{ItemIcon|Oblivion}} {{ItemIcon|Coffin}} {{ItemIcon|Horns}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Polyserpant]]</b>
+|45s
+|400,000
+|893
+|1,000
+|150 - 450
+|{{ItemIcon|Rigormortis}} {{ItemIcon|Ravenmourne}} {{ItemIcon|Magma Infuser}} {{ItemIcon|Fire Seeker Shield}} 
+|-
+|[[File:BossIcon.png|20px]] <b>[[Mortis the Flaming Sear]]</b>
+|1m 30s
+|800,000
+|8,922
+|1,500
+|300 - 1,200
+|{{ItemIcon|Life's Limit}} {{ItemIcon|Hellreaver}}{{ItemIcon|DragonFang Scythe}}{{ItemIcon|Orenmir}} {{ItemIcon|Requiem}} {{ItemIcon|Hellscape Twinblade}} {{ItemIcon|Chaos Platemail}}  {{ItemIcon|Demon Shield}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Spearitual Strike}}
+|}
+
+[[Category:Locations]]
+[[Category:F9]]
+[[Category:Va' Rok]]
+[[Category:Floors]]
+[[Category:Level 85]]
+[[Category:Level 78]]
+[[Category:Level 80]]
+[[Category:Level 82]]
+[[Category:Scythe]]
+[[Category:Tributes]]

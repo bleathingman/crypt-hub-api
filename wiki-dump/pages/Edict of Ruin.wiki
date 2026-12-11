@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox
+|name=Edict of Ruin
+|image=<gallery>
+Edict of Ruin.png | Icon
+Edict of Ruin in-game.png | In-game
+Edict of Ruin Effect.gif | Effect
+</gallery>
+|type=Longsword
+|rarity=Legendary
+|level=460
+|dmg=Clean: 40,535
+Max: 81,070
+|crit=40%
+|obtain=[[The Between#Reward Chest|Reward Chest]]
+|abilities=+24% Health Regeneration
++30% Stamina Regeneration
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Legendary}} level 460 Longsword, dropped by [[The Between#Reward Chest|Reward Chest]] in [[The Between]]. It has a 40% critical chance and does 40,535 damage. When [[Upgrading|upgraded]] to +20, it does 81,070 damage. In addition, it grants the user a +24% health regeneration buff and +30% stamina regeneration buff.
+
+The drop rate for this item is '''0.25%''' on Normal, '''0.3%''' on Hard, and '''0.375%''' on Elite.
+
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:Level 460]]
+[[Category:Drop Item]]
+[[Category:Drop]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Items]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

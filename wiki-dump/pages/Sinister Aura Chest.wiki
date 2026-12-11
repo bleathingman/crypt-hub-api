@@ -1,0 +1,67 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:SinisterAuraChest.png|center|thumb|220x220px]]
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Cursed Repulsion
+| icon = Cursed Repulsion..png
+| image1 = Cursed Repulsion.png
+| image2 = Cursed Repulsion GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Halloween's Spirit
+| icon = Halloween's Spirit..png
+| image1 = Halloween's Spirit.png
+| image2 = Halloween Spirit GIF.gif
+| note = This aura creates some pink and blue lightning with small bats icon when you attack.
+}}
+|-
+{{Aura Gallery
+| title = Enchanted Candy
+| icon = Enchanted Candy..png
+| image1 = Enchanted Candy.png
+| image2 = Enchanted Candy GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Voided Distinction
+| icon = Voided Distinction.png
+| image1 = Void Distinction1.png
+| image2 = Voided Distinction GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Cauldron's Mystique
+| icon = Cauldron's Mystique..png
+| image1 = Cauldron's Mystique.png
+| image2 = Km 20240630 360p 12f 20240630 143409.gif
+}}
+|-
+{{Aura Gallery
+| title = Flaming Prominence
+| icon = Flaming Prominence..png
+| image1 = Flaming Prominence.png
+| image2 = Flaming Prominence GIF.gif
+}}
+|}
+
+'''Note''': This aura is sometimes mistaken for [https://swordburst2.fandom.com/wiki/Summer_Chest#Campfire Campfire], another fire aura. Flaming Prominence is an anime style aura, whereas Campfire has a realistic visual.  
+
+
+== Trivia ==
+* Halloween 2023
+
+[[Category:Chest]]
+[[Category:Aura]]
+[[Category:Burst Store]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Legendary]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]

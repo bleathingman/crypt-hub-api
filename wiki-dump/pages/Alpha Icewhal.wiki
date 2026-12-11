@@ -1,0 +1,41 @@
+{{Mob infobox
+|type = Mini-boss
+|image = <gallery>
+icel.png | Original
+BdayMiniBoss2.png| Loneageedon
+deformed.png | SBO
+AlphaIcewhalv2.png | Catacombs
+</gallery>
+|found = *[[Avalanche Expanse]]
+*[[Alpha's Circle]]
+*[[Catacombs (Powers Event)]]
+|respawn time = 45s
+|hp = 10,000
+|dmg = 225
+|exp = 250
+|vel = 225 - 300
+|drops = 
+*[[Star Duster]] [[File:Star Duster.png|20x20px]]
+*[[Defender Armor]] [[File:Defender Armor.png|20x20px]]
+*[[Cerberus]] [[File:Cerberus.png|20x20px]]
+}}
+==Overview==
+The '''Alpha Icewhal''' is one of two mini-bosses found in the [[Avalanche Expanse]]. It has 10,000 HP and spawns every 45 seconds.
+
+When defeated, the player will obtain 250 [[Experience]] and 225 - 300 [[Vel]]. It has a 6% chance to drop [[Star Duster]] or [[Defender Armor]] and a 1.5% chance to drop [[Cerberus]].
+
+[https://www.youtube.com/watch?v=uV4UlcPPM44&t=1484s Alpha Icewhal Location]
+
+==Trivia==
+*The '''Alpha Icewhal''' is a returning mob from ''Swordburst Online''. In ''Swordburst Online'', it spawned in Floor 4 and also dropped the '''Frost Bite'''.
+*Many players have found a way to easily kill the '''Alpha Icewhal''' by trapping it against a rock and attacking its tail until defeated.
+*Some players may have mistaken the red line part as an eye, but it is in fact its mouth. This means that '''Alpha Icewhal''' is blind, which also applies to the [[Icewhal]].
+*This mob appears during Wave 3 of the [[Catacombs (Powers Event)|Powers Event]]. In the event its fur is very bright due to the lighting.
+*The '''Alpha Icewhal''' has returned to the ''Alpha Icewhal Circle'' (where it originally spawned).
+*This miniboss received a damage cap limited to 700 damage per hit during '''Version 179'''.
+[[Category:Mini-Boss]]
+[[Category:Mobs]]
+[[Category:Avalanche Expanse]]
+[[Category:F3]]
+[[Category:Event Catacombs]]
+[[Category:Alpha's Circle]]

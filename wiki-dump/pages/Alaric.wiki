@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|name = Alaric
+| image = <gallery>
+Alaric.png | Icon
+alaricIngame.png | In-game
+</gallery>
+| type = Katana
+| level = 185
+| rarity = Rare
+| crit = 15%
+| dmg = Clean: 3,194
+Max: 5,110
+| obtain = *[[DJ Reaper]]
+*[[Wa, the Curious]]
+| abilities =
++5% Stamina Regeneration
+| description =
+|cost=}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 185 katana, dropped by [[DJ Reaper|DJ Reapers]] and [[Wa, the Curious]] in [[Hypersiddia]]. It has a 15% critical chance and does 3,194 damage. When [[Upgrading|upgraded]] to +15, it does 5,110 damage. In addition, it grants the user a +5% stamina regeneration buff.
+
+The drop rate for this item is 1%.
+
+== Trivia ==
+*This weapon was commissioned by : [https://www.roblox.com/users/1927771523/profile jackelzi]
+[[Category:Hypersiddia]]
+[[Category:Rare]]
+[[Category:Katana]]
+[[Category:Drop Item]]
+[[Category:F11]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Weapons]]
+[[Category:Level 185]]
+[[Category:Stamina]]
+[[Category:Items]]

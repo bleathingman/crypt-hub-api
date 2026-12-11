@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = Vampire Vanquisher
+|type = Limited Greatsword
+|rarity = Rare
+|dmg = 1,440
+|abilities = 
+* -2% Health Regeneration 
+* 3% Stamina Regeneration 
+|obtain = [[Rotten Brute]]
+|level = 70
+|image=<gallery>
+Vampire Vanquisher.png | Icon
+Vampire Vanquisher in-game.png | In-Game
+</gallery>|crit=18%
+|description=}}
+==Overview==
+'''Vampire Vanquisher''' is a <span style="color:#117CAE">Rare</span> level 70 [[Item Database|greatsword]], dropped by [[Rotten Brute]] in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. It has an 18% critical chance and does 1440 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a -2% health and 3% stamina regeneration buff.
+
+The drop rate for this item is 1.5%.
+
+== Trivia ==
+*This weapon is very powerful compared to the other level 70 [https://swordburst2.fandom.com/wiki/Item_Database#Greatswords_ greatsword], which deals only 715 base damage ([[Jade Blade]]).
+*This sword seems to be made out of silver, which was widely believed to be a weakness of vampires due to it being a holy metal in Eastern European Folklore.
+*This sword is stronger than the [[Entoloma Gloomlands|Floor 7]] <span style="color:#970DAA">Legendary</span>, [[Durendal]]. It is only 5 levels higher and does slightly more damage than it, making '''Durendal''' almost obselete due to it being harder to max at that level.
+
+[[Category:Greatsword]]
+[[Category:Event Item]]
+[[Category:Rare]]
+[[Category:Weapons]]
+[[Category:Event]]
+[[Category:Drop Item]]
+[[Category:Level 70]]
+[[Category:Regeneration]]
+[[Category:Spooky Hollow]]
+[[Category:2HSword]]
+[[Category:Health]]
+[[Category:Stamina]]

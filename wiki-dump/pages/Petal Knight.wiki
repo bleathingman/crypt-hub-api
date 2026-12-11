@@ -1,0 +1,34 @@
+{{Mob infobox
+|image = <gallery>
+Capture-1517535621.PNG | In-game
+PetalKnight2.jpg | SBO
+</gallery>
+|found = *[[Blooming Plateau]]
+*[[Divine Garden]]
+*[[Bellesea Keep]]
+|hp = 30,000
+|dmg = 650
+|respawn time = 30s
+|exp = 180
+|drops =
+*[[Endarkener]] [[File:Endarkener.png|20x20px]]
+*[[Petal Knight Cloak]] [[File:Petal Knight Cloak.png|20x20px]]
+*[[Petal Knight Helmet]] [[File:Petal Knight Helmet.png|20x20px]]
+|vel = 50 - 101
+|description = A floating knight wearing green armor and a petal skirt.|type=Mob}}
+
+== Overview ==
+The '''Petal Knight''' is one of the mobs found in the [[Blooming Plateau]]. When defeated, it has a 1% chance to drop [[Petal Knight Cloak]] and a 2% chance to drop [[Endarkener]] or [[Petal Knight Helmet]].    
+
+== Strategy ==
+* It is possible to trap the '''Petal Knight''' by leading it to a fence. The player then must jump over the fence, allowing for a simple kill with the proper spacing at [[Bellesea Keep]]
+<br style="clear:both;" />
+
+== Trivia ==
+* The '''Petal Knight '''has 2 alternating attacks; a slash attack and a lunge attack.
+* This mob originated from ''Swordburst Online.''
+* The '''Petal Knight''' is faster than many other mobs, making it difficult to out [[Category:Mobs]] run.
+[[Category:F8]]
+[[Category:Blooming Plateau]]
+[[Category:Divine Garden]]
+[[Category:Bellesea Peak]]

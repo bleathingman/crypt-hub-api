@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Grim Crescent.png | Icon
+Grimscytheyesphaseroom.png | In-game (Current Animation)
+GrimCrescent.png | In-game (Old)
+</gallery>
+|type= Limited RY Scythe
+|rarity=Legendary
+|level=275
+|dmg=Clean: 9,450
+Max: 18,900
+|crit=20%
+|abilities=*+24% Health Regeneration
+*+50% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 50,000,000
+|obtain=[[Helmfirth Exclusive Shop]]|description=TBA}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 275 Scythe, purchasable for 50,000,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a 20% critical chance and does 9,450 damage. When [[Upgrading|upgraded]] to +20, it does 18,900 damage. In addition, it grants the user a +24% health regeneration buff and +50% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''March 26th, 2025'''.
+
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/Monty_Oum Monty Oum]|source=[https://rwby.fandom.com/wiki/Crescent_Rose Original Design]|desc=The Crescent Rose was created by Monty Oum for its original version in RWBY, with Rooster Teeth responsible for the visual adaptation for the series.|img=[[File:Original design 37.webp|150x150px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Scythe]]
+[[Category:2HSword]]
+[[Category:Level 275]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

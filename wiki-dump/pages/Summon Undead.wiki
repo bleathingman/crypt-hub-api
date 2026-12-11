@@ -1,0 +1,45 @@
+{{Unavailable|type=Ability|desc=This Skill is currently <b>not obtainable</b> in game via normal means of farming.}}
+{{Ability_infobox
+|image=<gallery>
+Summon Undead.png | Icon
+Arisearcadia.gif | Use in Arcadia
+Ariseatheon.gif | Use in Floor 3
+Arisef8.gif  | Use in Floor 8
+Arisef11.gif | Use in Floor 11
+Arisef3.gif | Use at Atheon's Realm
+</gallery>
+|type=Offensive
+|obtain=[https://swordburst2.fandom.com/wiki/Skeletal_Mage Skeletal Mage]
+|damage=10% (of your weapon’s damage)
+<div style="text-align:left;">
+<small>
+</small>
+</div>
+|cost=10% (skill activation)
+(Plus '''around''' 6-10% each second)
+|description=Summon 6-7 undead mobs around you. These mobs will attack nearby entities for you, but at the cost of your stamina. These mobs will do (10%) of your weapons damage, however no added attributes will apply to your damage.
+|cooldown=
+30s (if your stamina reaches 0))
+10s (disable the skill manually)}}
+
+==Overview==
+'''{{PAGENAME}}''' is a universal [[Skills|skill]] dropped by [https://swordburst2.fandom.com/wiki/Skeletal_Mage Skeletal Mage]. When you use it, you get 6–7 Undead mobs, and each one will deal 10% of your weapon’s damage in exchange for a large amount of stamina (This skill cannot be activated if you're close to another player that is using it).
+
+The drop rate for this item is '''0.2% (1/500)''', however, it is guaranteed to drop after '''1,000''' kills due to a unique pity system.
+
+'''As it is a skill, this cannot be traded.'''
+
+==Trivia==
+* You can't summon any Main Boss Mob. (except [[Headless Horseman]])
+* <s>You can't use this skill in Floor 6.</s> You can use this skill in Floor 6 now but it's kinda pointless.
+* <s>Only 1 person can have this skill activated at a time in the same server</s>. Only 1 player can use the skill at certain proximity, the others can use this skill elsewhere on the map.
+* On '''March 8th, 2026''', the drop rate of this item changed from '''0.1%''' to '''0.2%'''.
+*On '''June 9, 2026, {{PAGENAME}}''' now summons any type of mob (includes event ones), not just those on the designated floor.
+
+[[Category:Skills]]
+[[Category:Mini-Boss Drop]]
+[[Category:Permafrost Purgatory]]
+[[Category:Event]]
+[[Category:Pity]]
+[[Category:Event Skill]]
+[[Category:Event Mini-Boss Drop]]

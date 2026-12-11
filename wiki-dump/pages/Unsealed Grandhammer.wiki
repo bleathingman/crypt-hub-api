@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Unsealed Grandhammer.png | Icon
+Unsealed Grandhammer in-game.png | In-game
+</gallery>
+| type = FL Limited Greatsword (Hammer)
+| rarity = Common
+| level = 10
+| dmg = Damage based on level.
++3 per level
+| crit = 5%
+| cost =
+| obtain = [[Eternal Domain Dungeon]]
+| description=|abilities=+3% Stamina Regeneration
++3% Health Regeneration}}
+
+==Overview==
+{{PAGENAME}} is an <span style="color:#AEAEAE">Common</span> level 10 greatsword, dropped by completing the [[Eternal Domain Dungeon]]. It has a 5% critical chance and deals damage based on the player's level (+3 per level). It can not be [[Upgrading|upgraded]]. In addition, it grants the user a +3% Stamina Regeneration and a +3% Health Regeneration buff.
+
+The drop rate of this item is '''10% (1/10)'''.
+==Trivia==
+*This weapon originates from the 7th dungeon "Eternal Domain" from '''[https://fabled-legacy-roblox.fandom.com/wiki/Unsealed_Grandhammer Fabled Legacy]'''.
+*This weapon was added to the game on '''September 4th, 2025'''.
+*This weapon was untradeable when it was added to the game. It later became tradeable after the Swordburst 2 x Fabled Legacy collaboration ended on '''September 21st, 2025'''.
+
+[[Category:Common]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Level 10]]
+[[Category:Items]]
+[[Category:Regeneration]]
+[[Category:Damage Scaling]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]

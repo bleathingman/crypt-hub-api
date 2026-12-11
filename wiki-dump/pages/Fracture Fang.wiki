@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Item infobox
+|name=Fracture Fang
+|image=<gallery>
+Fracture Fang.png | Icon
+Fracture Fang in-game.png | In-game
+</gallery>
+|type=Longsword
+|rarity=Rare
+|level=100
+|dmg=Clean: 1,460
+Max: 2,336
+|crit=16%
+|obtain=[[The Between#Reward Chest|Reward Chest]]
+|abilities=+10% Health Regeneration
++10% Stamina Regeneration
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Rare}} level 100 Longsword, dropped by [[The Between#Reward Chest|Reward Chest]] in [[The Between]]. It has a 16% critical chance and does 1,460 damage. When [[Upgrading|upgraded]] to +15, it does 2,336 damage. In addition, it grants the user a +10% health regeneration buff and +10% stamina regeneration buff.
+
+The drop rate for this item is '''20%''' on Normal, '''24%''' on Hard, and '''30%''' on Elite.
+
+[[Category:Rare]]
+[[Category:Longsword]]
+[[Category:Level 100]]
+[[Category:Drop Item]]
+[[Category:Drop]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Items]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

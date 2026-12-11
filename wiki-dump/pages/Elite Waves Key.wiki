@@ -1,0 +1,16 @@
+{{Currency infobox
+|name=Elite Wave Key
+|image=Elite Waves Key.png
+|type=Currency
+|obtain=[[Quests|Daily Quest]].
+|description=Use to do elite wave, Will consume one per elite wave.
+|ColorCurrency=Key
+}}
+
+== Overview ==
+'''Elite Waves Key''' is a consumable that is needed in order to start a Elite Waves in [[The Between]]. These keys can be obtained by doing the [[Quests|daily quest]] such as completing 100 hard waves or 150 hard waves. Each key can only be used once. You can see how much keys you have currently by hitting the magnifying glass next you your vel in your menu.
+
+[[Category:Currency]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Information]]

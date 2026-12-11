@@ -1,0 +1,55 @@
+{{Location_infobox
+|name = Library
+|floor = [[Transylvania|F10]]
+|type = Inhabited
+|inhabitants = *[[Undead Servant]]
+*[[Winged Minion]]
+|image = Library.png
+|level=92 - 100
+|theme = F10}}
+== Overview ==
+The '''Library '''is an area inside of the [[Eve Citadel]], located in [[Transylvania]].<br>
+This room is a small library with a magenta mist upscaled to the same proportions as [[Grim the Overseer]].<br>
+This area is inhabited by [[Winged Minion]]s and [[Undead Servant]]s.<br>
+The next doors lead to other areas of the [[Main Hall]].
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #868f9c" | Enemy
+! style="text-align:center; background-color: #868f9c" | Respawn Time
+! style="text-align:center; background-color: #868f9c" | Health
+! style="text-align:center; background-color: #868f9c" | Exp
+! style="text-align:center; background-color: #868f9c" | Damage
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Vel
+! class="unsortable" style="text-align:center; background-color: #868f9c" | Drops
+|-
+|[[Winged Minion]]
+|30s
+|60,000
+|218
+|825
+|0 - 25 
+|{{ItemIcon|Almace}} {{ItemIcon|Scarlet Veil Blade}} {{ItemIcon|Fleshrender}} 
+|-
+|[[Undead Servant]]
+|30s
+|175,000
+|507
+|1,250
+|10 - 90
+|{{ItemIcon|Rupture}}{{ItemIcon|Nightplate Shield}} 
+|}
+
+==Trivia==
+*This room has some false doors, they do not lead anywhere and are likely intended to confuse players.
+*This area is an effective spot to grind '''Undead Servants''' by using a '''Winged Minion''' to jump ontop of one of the tables. Although '''Winged Minions''' can occasionally jump up to you, it is still much easier than most other areas.
+
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Dungeon]]
+[[Category:Locations]]
+[[Category:Eve Citadel]]
+[[Category:Level 92]]
+[[Category:Level 96]]
+[[Category:Level 98]]
+[[Category:Level 100]]

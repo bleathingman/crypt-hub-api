@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Crystalized Spear.png | Icon
+Crystalized Spear in game.png | In-game
+</gallery>
+|type=Spear
+|rarity=Legendary
+|level=75
+|dmg=Clean: 902
+Max: 1,804
+|crit=21%
+|abilities=*+4% Health Regeneration
+*+4% Stamina Regeneration
+|cost=No price found
+|obtain=[[Formaug the Jungle Giant]]|description=TBA}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 75 Spear, dropped from [[Formaug the Jungle Giant]] in [[Blooming Plateau]]. It has a 21% critical chance and does 902 damage. When [[Upgrading|upgraded]] to +20, it does 1,804 damage. In addition, it grants the user a +4% health regeneration buff and +4% stamina regeneration buff.
+
+The drop rate for this item is 0.25%.
+
+== Trivia ==
+*'''{{PAGENAME}}''' was released on '''March 26th, 2025''' due to the lack of spears in the intermediate floors.
+
+[[Category:Legendary]]
+[[Category:Level 70]]
+[[Category:Blooming Plateau]]
+[[Category:F8]]
+[[Category:Spear]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Items]]

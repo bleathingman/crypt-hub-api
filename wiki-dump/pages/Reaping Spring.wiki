@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name=Reaping Spring
+|image=<gallery>
+Reaping Spring.png| Icon
+Reapingspringscythe.png | In-game (Current Animation)
+Reaping Spring in game.png| In-game (Old)
+Reaping Spring GIF.gif | Aura Effect
+Reaping Spring Render.jpg | Render
+</gallery>
+|type=Limited Scythe
+|rarity=Tribute
+|level=300
+|dmg=Level Based
++118 per level
+|crit=32%
+|abilities=+25% Health Regeneration
++25% Stamina Regeneration
+|obtain=[[Alpha Killer Bunny]]}}
+
+== Overview ==
+'''Reaping Spring''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 300 Scythe dropped by [[Alpha Killer Bunny]] in [[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]] during the [[Egg Realm 2026 (SB2 Event)|Easter event]]. It has a 32% critical chance and does damage based on the player's level (+118 per level). This weapon can not be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a +25% health regeneration buff and a +25% stamina regeneration buff.
+
+The drop rate for this item is '''0.02%''' '''(1/5,000)'''.
+
+[[Category:Level 300]]
+[[Category:Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Scythe]]
+[[Category:Tributes]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]
+[[Category:Damage Scaling]]
+[[Category:Weapons]]

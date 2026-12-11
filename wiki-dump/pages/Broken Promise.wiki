@@ -1,0 +1,48 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Broken Promise Whiteoutline (2H).png | Icon
+Broken Promise in-game New.png | In-game (New)
+Broken Promise new in-game.png | In-game (Older)
+Broken Promise in-game.jpg | In-game (Oldest)
+Broken Promise render.jpg | Render
+</gallery>
+| type = Greatsword
+| level = 1
+| rarity = Tribute
+| crit = 8%
+| dmg = Clean: 1,000
+Max: 2,000
+| obtain = Win BGM's Broken Promise event
+| abilities =
+*  1% Health Regeneration
+*  1% Stamina Regeneration
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a level 1 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Greatsword, obtained by winning BGM's Broken Promise event. It has an 8% critical chance and does 1,000 damage. When upgraded to +20, it does 2,000 damage. In addition, it grants the user a +1% health and stamina regeneration buff.
+
+This item is not obtained through normal means.
+==Owners==
+Total Known Supply: 100'''+'''
+==Trivia==
+* The limit of wins for '''Broken Promise''' is 1 per person.
+* This weapon's model and type were changed on Dec. 1st, 2023.
+** '''Broken Promise''' was a longsword before it was changed into a greatsword.
+** This weapon's model was flipped on Dec. 10th, 2023 to be right-side up.
+
+[[Category:Tributes]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 1]]
+[[Category:Longsword]]
+[[Category:Unobtainable]]
+[[Category:F-1]]
+[[Category:Event Item]]
+[[Category:1HSword]]
+[[Category:2HSword]]
+[[Category:Greatsword]]
+[[Category:Tribute]]

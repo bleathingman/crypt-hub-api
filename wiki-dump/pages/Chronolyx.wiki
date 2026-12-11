@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+F12 Shield8.png | Icon
+Chronolyx In-Game.png | In-game
+</gallery>
+|type = Accessory (Shield)
+|rarity = Legendary
+|level = 275
+|def = 30,750
+|obtain = [[C-618 Uriotol, The Forgotten Hunter]]
+|abilities = * +2% Health Regeneration
+* +8% Stamina Regeneration
+|desc=|description=TBA|cost=None}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 275 accessory, dropped by [[C-618 Uriotol, The Forgotten Hunter]] in [[Sector-235]]. It has 30,750 defense and grants a +2% health regenaration buff and +8% stamina regeneration buff.
+
+This is used in crafting [[Svalinn]]. {{ItemIcon|Svalinn}}
+
+The drop rate for this item is 0.1%.
+
+==Trivia==
+*According to votes, '''{{PAGENAME}}''' would be the name of the 12th floor.
+**In the end, all voting results were veto'ed.
+*In a recent version, Chronolynx was buffed from 10,250 defense to 30,750. 
+[[Category:Legendary]]
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Level 275]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Shields]]
+[[Category:Shield]]
+[[Category:Items]]

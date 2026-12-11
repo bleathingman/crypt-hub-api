@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name=Bloodshard
+|type=Limited Rapier|rarity=Rare|level=55|dmg=Clean: 555
+Max: 888|crit=11%|obtain=[[Egg Mimic]]|image=<gallery>
+Bloodshard.png | Icon
+Bloood.jpg | In-game
+</gallery>
+|abilities =
++5% Health Regeneration}}
+
+== Overview ==
+'''Bloodshard''' is a <span style="color:#117CAE">Rare</span> level 55 rapier that was dropped by [[Egg Mimic|Egg Mimics]] in the [[Egg Realm (SB2 Event)|Egg Realm]]. It has an 11% critical chance and deals 555 damage. When [[Upgrading|upgraded]] to +15, it does 888 damage. In addition, it grants the user a +5% health regeneration buff.
+
+The drop rate for this item was unknown but presumably 1%.
+<br style="clear:both;" />
+
+== Trivia ==
+* When equipped by a player, this weapon was once held the incorrect way around, though the gltich has since been fixed.
+* This weapon was teased a while before its introduction by [https://www.roblox.com/users/309775741 YatoFett], a contributor.
+*Despite sharing the same name, this weapon does not drop from [[Bloodshard Spider]].
+[[Category:Rapier]]
+[[Category:Rare]]
+[[Category:Event Item]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Egg Realm]]
+[[Category:Egg Realm 2021]]
+[[Category:Level 55]]
+[[Category:Health]]

@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name=Stolen Love
+|image=<gallery>
+Stolen Love.png| Icon
+St in game.png| In-game
+StolenLoveBroken.png| In-game (Broken)
+</gallery>
+|type=Limited Longsword
+|rarity=Uncommon
+|level=50
+|dmg=Level Based
++13 per level
+|crit=10%
+|abilities=+5% Health Regeneration
++5% Stamina Regeneration
+|obtain=[[Broken Bearus]]}}
+
+== Overview ==
+'''Stolen Love''' is a <span style="color:#2BAA44">Uncommon</span> level 50 dropped by [[Broken Bearus]] in [[Arcadia]] during the 2025 Valentines Event. It has a 10% Crit chance and does damage based on the player's level. This weapon can not be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a 5% health and stamina regeneration buff.
+
+The drop rate for this item is 2%.
+
+[[Category:Level 50]]
+[[Category:Boss Drop]]
+[[Category:Drop Item]]
+[[Category: Longsword]]
+[[Category:Uncommon]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]
+[[Category:Damage Scaling]]
+[[Category:Weapons]]

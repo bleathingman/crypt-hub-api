@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|name=Solar Spire
+|type=Spear
+|rarity=Rare
+|level=20
+|dmg=Level Based
++7 per level
+|crit=12%
+|abilities=+11% Health Regeneration
++11% Stamina Regeneration
+|obtain=[[Gorilla Berserker]]
+|image=<gallery>
+Solar Spire.png | Icon
+Solar Spire in-game.png| In-game
+</gallery>}}
+== Overview ==
+'''Solar Spire''' is a {{Rare}} level 20 Spear, dropped by [[Gorilla Berserker]] in [[Virhst Woodlands]]. It has a 12% critical chance and deals +7 damage for every level of the equipped user. This weapon can not be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a +11% health regeneration buff and a +11% stamina regeneration buff.
+
+The drop rate for this item is '''5% (1/20)'''.
+
+== Trivia ==
+
+* This item was added to the game on '''June 9th, 2026'''.
+
+[[Category:Event]]
+[[Category:Rare]]
+[[Category:Items]]
+[[Category:Spear]]
+[[Category:Weaponsd]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Virhst Woodlands]]
+[[Category:Level 20]]
+[[Category:Damage Scaling]]
+[[Category:Weapons]]

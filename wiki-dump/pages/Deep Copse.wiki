@@ -1,0 +1,21 @@
+{{unavailable|type=location}}
+{{Location infobox
+|image = <gallery>
+Pearl keeper.png | Preview
+oldDeepCopse.webp | Preview (Old)
+</gallery>
+|floor = [[Redveil Grove|F2]]
+|level = 12+
+|inhabitants = *[[Pearl Keeper]]
+*[[File:MinibossIcon.png|20px]] [[Pearl Guardian]]
+|type=Miniboss Area}}
+
+== Overview ==
+The '''Deep Copse''' is an area at [[Redveil Grove]]. It is inhabited by [[Pearl Keeper]]s along with the [[Pearl Guardian]].
+
+== Trivia ==
+
+* Technically speaking, this area no longer exists due to the remaster of '''Floor 2''' removing the notifier that appears when entering this area at the bottom-right of the screen, however, the distinct indent and the '''Pearl Guardian''' are still present
+[[Category:Redveil Grove]]
+[[Category:F2]]
+[[Category:Locations]]

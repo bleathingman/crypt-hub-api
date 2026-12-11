@@ -1,0 +1,18 @@
+{{Unavailable|type=mob}}
+{{Mob infobox|name=Community Present|type=Event Mob|found=[[Virhst Woodlands]]|hp=50,000 hits|exp=2,500|dmg=0|drops=[[Gift System 2026|Gift of Community]] [[File:Gift of Community.png|20x20px]]|vel=50-1,000|image=Community Present.png|respawn time = 3 min 40 sec}}
+
+== Overview ==
+'''Mega Present''' was a mob found in [[Virhst Woodlands]]. It had 50,000 hits of hp and respawns every 3:40 minutes. When defeated, the player will obtain 2,500 [[Experience]] and 50-1,000 [[Vel]].
+
+It had a 100% chance to drop the [[Gift System 2026|Gift of Community]].
+<br style="clear:both;" />
+
+== Trivia ==
+*On '''March 3rd, 2026''', '''Community Present''' was nerfed from '''500,000''' hits to '''50,000''' hits.
+**Although in the stats for this mob still show that it has '''500,000''' hits.
+
+[[Category:Event]]
+[[Category:Gift System]]
+[[Category:Mob]]
+[[Category:Mobs]]
+[[Category:Event Mob]]

@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Hallow Merchant.png | Icon
+HalMerchFront.png | In-game (Front)
+HalMerchBack.png | In-game (Back)
+</gallery>
+|type = Armor
+|obtain = <s>[[Hostile Omen]]</s>
+|level = 21
+|rarity = Common
+|def = Clean: 416
+Max: 582
+|description =
+|abilities=*2% Health Regeneration
+*1% Stamina Regeneration}}
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#AEAEAE">Common</span> level 21 armor, dropped by [[Hostile Omen|Hostile Omens]] in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. At base, it has a defense of 416. When [[Upgrading|upgraded]] to +10, it provides the player 582 defense. In addition, it grants the user a %2 health regeneration buff and a %1 stamina regeneration buff.
+
+The drop rate for this item was 4%.
+
+== Trivia ==
+* The texture for this armor was made by [https://www.roblox.com/users/66126618 EndlessTriad].
+** Its texture is a combination of [[Crafter's Outfit]], [[Travelling Salesman]], [[Chaos Platemail]], [[Deathplate]] and the original [[Cultist Robes of Evil]].
+
+[[Category:Armor]]
+[[Category:Level 21]]
+[[Category:Common]]
+[[Category:Event Item]]
+[[Category:Drop Item]]
+[[Category:Spooky Hollow]]
+[[Category:Event]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]

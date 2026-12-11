@@ -1,0 +1,65 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Frozen Wonders Chest.png|centre|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Snowman's Paradise
+| icon = Snowman's Paradise.png
+| image1 = Snowman's Paradise In-game.png
+| image2 = Snowman's Paradise GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Gingerbread Spirit
+| icon = Gingerbread Spirit.png
+| image1 = Gingerbread Spirit In-game.png
+| image2 = Gingerbread Spirit GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Blessed Blizzard
+| icon = Blessed Blizzard.png
+| image1 = Blessed Blizzard In-game.png
+| image2 = Blessed Blizzard GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Azathoth's Winter Wrath
+| icon = Azathoth's Winter Wrath.png
+| image1 = Azathoth's Winter Wrath In-game.png
+| image2 = Azathoth's Winter Wrath GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Lovely Borealis
+| icon = Lovely Borealis.png
+| image1 = Lovely Borealis In-game.png
+| image2 = Lovely Borealis GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Yuletide Lights
+| icon = Yuletide Lights.png
+| image1 = Yuletide Lights In-game.png
+| image2 = Yuletide Lights GIF.gif
+}}
+|}
+
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Rare]]
+[[Category:Common]]
+[[Category:Uncommon]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Event Item]]
+[[Category:Accessories]]
+[[Category:Items]]
+[[Category:Chest]]

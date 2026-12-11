@@ -1,0 +1,39 @@
+{{RotatingFloors|floor=12.5|type=boss}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = <gallery> 
+Ramseis, Chef of Souls.png | Model
+Ramseis, Chef of Souls Icon.png | Front
+Ramseis, Chef of Souls F.png | Render (Face)
+Ramseis, Chef of Souls B.png | Render (Back)
+</gallery>
+|found = [[Glutton's Lair]]
+|respawn time = 60s
+|hp = 80,000,000
+|exp = 80,000
+|vel = 40,000-80,000
+|dmg = 250,000
+|drops = 
+* [[Chef's Embrace]] [[File:Chef's Embrace.png|20x20px]]
+* [[Light Flaming Piercer]] [[File:Light Flaming Piercer.png|20x20px]]
+* [[Desenorator]] [[File:Desenorator.png|20x20px]]
+* [[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|type=Boss
+|description=
+}}
+
+==Overview==
+'''{{PAGENAME}}''' is a main Boss found in the mini-floor [[Glutton's Lair]]. When defeated, it grants the player with 80,000 [[Experience]] and 40,000-80,000 [[Vel]]. They have a 0.125% chance to drop [[Chef's Embrace]] or [[Light Flaming Piercer]], a '''0.004%''' chance to drop [[Desenorator]], with a requirement of '''7500''' kills for guaranteed drop, and a 5% chance to drop [[Upgrade Crystal|Legendary Upgrade Crystal]].
+
+
+==Trivia==
+
+* Based on the name and the floor's theme, this is a meme boss which is reference to [https://en.wikipedia.org/wiki/Gordon_Ramsay '''Chef Gordon James Ramsay''']
+**There was a meme mob prior to this boss with the exact name, [https://swordburst2.fandom.com/wiki/Dummy#Gordon_Ramsay Gordon Ramsay].
+
+[[Category:Mobs]]
+[[Category:Boss]]
+[[Category:Glutton's Lair]]
+[[Category:F12.5]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]

@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item_infobox
+|name=Astral Breach
+|image=<gallery>
+Astral Breach.png | Icon
+Captura de pantalla 2026-10-14 144642.png | In-game
+Astral RNG Spirallance Stella.gif | Astral RNG
+</gallery>
+|type=Rapier
+|rarity=Tribute
+|level=400
+|dmg=Clean: 31,000
+Max: 62,000
+|crit=14%
+|abilities=+40% Health Regeneration
++42% Stamina Regeneration
+|obtain=[[The Between#Reward Chest|Reward Chest]]
+|cost=}}
+== Overview ==
+'''Astral Breach''' is a {{Tribute}} level 400 rapier obtainable from chests in [[The Between]]. It has a 14% critical chance and deals 31,000 damage. When fully upgraded, it deals 62,000 damage. In addition, it grants the user a +40% health regeneration buff and a +42% stamina regeneration buff.
+
+The drop rate for this item is '''1.33% (1/75)''' on Normal, Hard, and Elite.
+
+== Trivia ==
+'''Astral Breach''' used to be a Artifact called [https://astral-rng.fandom.com/wiki/Spirallance_Stella Spirallance Stella] from [https://www.roblox.com/games/17601395786/Astral-RNG Astral RNG] which was never released to the public and stayed unobtainable before the game was abandoned.
+
+[[Category:Tribute]]
+[[Category:Rapier]]
+[[Category:Level 400]]
+[[Category:Drop Item]]
+[[Category:Drop]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Items]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

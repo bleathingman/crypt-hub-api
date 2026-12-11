@@ -1,0 +1,21 @@
+{{Mob_infobox
+|name=Cryptic Coelacanth
+|image=Cryptic Coelacanth1.png
+|type=Mob
+|found=[[Atlantis]]
+|hp=1,500,000
+|exp=11,750
+|dmg=82,000
+|drops=
+*[[Glacial Fin]] [[File:Glacial Fin.png|20x20px]]
+*[[Water Bane]] [[File:Water Bane.png|20x20px]]
+*[[Mirthtide Marauder]] [[File:MirthtideMarauder.png|20x20px]]
+|vel=9,250-10,750}}
+== Overview ==
+'''{{PAGENAME}}''' is a mob found in the mini-floor [[Atlantis]]. When defeated, it grants the player with 11,750 [[Experience]] and 9,250-10,750 [[Vel]]. They have a 2% chance to drop [[Glacial Fin]], [[Mirthtide Marauder]] and [[Water Bane]], and a 0.0025% chance to drop [[Curse Atlantis]].
+
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:Atlantis]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

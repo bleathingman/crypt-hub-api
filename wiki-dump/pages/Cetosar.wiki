@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Cetosar Icon.png | Icon
+Cetosar In-Game.png | In-game
+Cetosar Render.png | Render
+</gallery>
+|type = Limited Longsword
+|obtain = [[Rat]]
+|level = 100
+|rarity = Legendary
+|crit = 12%
+|dmg = 2,602
+|description =
+|cost=None
+|abilities=+20% Health Regeneration
+}}
+
+== Overview ==
+'''Cetosar''' is a <span style="color:#970DAA">Legendary</span> level 100 Longsword dropped by [[Rat]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has a 12% critical chance and deals 2,602 damage. This weapon can not be upgraded to do more damage. In addition it provides the user a +20% health regeneration buff.
+
+The drop rate for this item was 0.4%.
+
+== Trivia ==
+* This is page number 1,000 within the wiki.
+
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Level 100]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:1HSword]]
+[[Category:Boss Drop]]
+[[Category:Mini-Boss Drop]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Frosty Fields]]

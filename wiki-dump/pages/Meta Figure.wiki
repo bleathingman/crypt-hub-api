@@ -1,0 +1,37 @@
+{{Mob_infobox
+|name = Meta Figure
+|image = Meta Figure.png
+|type = Mob
+|found = 
+* [[Hypersiddia]]
+* [[Cybernetic Citadel]]
+* [[Malware Gateway]]
+* [[Lair of Deceit]]
+|respawn time = 30s
+|hp = 375,000
+|exp = 1,250
+|vel = 101 - 1002
+|drops = 
+*[[Iridescence]] [[File:Iridescence.png|20x20px]]
+*[[Contrivance]] [[File:Contrivance.png|20x20px]]
+*[[Software Defender]] [[File:Software Defender.png|20x20px]]
+*[[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=|dmg=~3000}}
+
+==Overview==
+The '''Meta Figure''' is an enemy found in [[Hypersiddia]]. When defeated, it grants the player with 1,250 [[Experience]] and may drop [[Iridescence]], [[Contrivance]], [[Software Defender]] or [[Upgrade Crystal|Legendary Upgrade Crystal]].
+
+== Trivia==
+
+*The '''Meta Figure''' is a direct reskin of the [[Gargoyle Reaper]], though without a scythe and with particles.
+** The '''Meta Figure''' is quite similar in terms of stats to the '''Gargoyle Reaper''', having slightly less HP but dealing more damage.
+**The particles this mob emits are taken straight from the '''Electric''' aura from the [[Bamboozle Chest|Bamboozle Aura Chest]].
+*Despite been significantly smaller than them, the '''Meta Figure''' has much more HP than the [[???????]].
+
+[[Category:F11]]
+[[Category:Mobs]]
+[[Category:Hypersiddia]]
+[[Category:Dungeon]]
+[[Category:Lair of Deceit]]
+[[Category:Malware Gateway]]
+[[Category:Cybernetic Citadel]]

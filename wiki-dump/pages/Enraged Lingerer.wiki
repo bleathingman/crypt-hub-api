@@ -1,0 +1,30 @@
+{{Mob infobox
+|image = Enraged.png
+|found = *[[Va' Rok]]
+*[[Burning Abyss]]
+*[[Twilight Cathedral]]
+|hp = 65,000
+|dmg = 950
+|respawn time = 30s
+|exp = 230
+|drops =
+*[[Dragon's Bane]] [[File:Dragon's Bane.png|20x20px]]
+*[[Ashrune Blade]] [[File:Ashrune Blade.png|20x20px]]
+*[[Limbo]] [[File:Limbo.png|20x20px]]
+*[[Hellscape]] [[File:Hellscape.png|20x20px]]
+|vel = 50 - 150
+|description = A different version of Lingerer, but blue and stronger.  It seems to be more aggressive.|type=Mob}}
+
+==Overview==
+The '''Enraged Lingerer '''is a mob found in the dungeon of [[Va' Rok]]. It has a 2% chance to drop [[Limbo]], [[Dragon's Bane]] or the [[Ashrune Blade]].  
+
+==Trivia==
+*The '''Enraged Lingerer''' has the same attack animation as the [[Sky Raven]] but faster.
+*The color of this mob is probably meant to represent blue fire, as a counterpart to its original version, the [[Lingerer]].
+*The '''Enraged Lingerer''' takes 1 more second to respawn than the '''Lingerer'''
+[[Category:F9]]
+[[Category:Mobs]]
+[[Category:Va' Rok]]
+[[Category:Dungeon]]
+[[Category:Twilight Cathedral]]
+[[Category:Burning Abyss]]

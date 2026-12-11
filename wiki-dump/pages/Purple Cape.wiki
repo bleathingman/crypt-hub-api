@@ -1,0 +1,30 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name=Purple Cape|type=Cape (Accessory)|rarity=Rare|level=1|obtain=[[Egg Mimic]]|image=<gallery>
+Purple Cape.png | Icon
+grapecape.png| In-game
+</gallery>
+|abilities=* 8% Health Regeneration
+* 7% Stamina Regeneration}}
+
+== Overview ==
+'''Purple''' '''Cape''' is a <span style="color:#117CAE">Rare</span> level 1 accessory that was dropped by [[Egg Mimic]] in the [[Egg Realm (SB2 Event)|Egg Realm]]. It grants an 8% Health Regeneration buff and 7% Stamina Regeneration buff when equipped.
+
+The drop rate for this item was unknown but presumably 1%.
+
+== Trivia ==
+
+* On April 11th, 2021, this cape was buffed due to previously not granting any regenerative stats.
+*It is one of the three capes that dropped from the Egg Mimic, alongside [[Pink Cape]] and [[Yellow Cape]].
+*This is one of the six skinned-mesh cape accessories to be released in '''Version 156'''.
+[[Category:Rare]]
+[[Category:Event Item]]
+[[Category:Accessory]]
+[[Category:Drop Item]]
+[[Category:Level 1]]
+[[Category:Egg Realm]]
+[[Category:Items]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Egg Realm 2021]]

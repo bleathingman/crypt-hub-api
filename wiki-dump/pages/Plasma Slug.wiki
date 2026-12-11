@@ -1,0 +1,20 @@
+{{Mob_infobox
+|name=Plasma Slug
+|image=PhaseRoomSlug.png
+|type=Mob
+|found=[[Atlantis]]
+|hp=1,500,000
+|exp=8.500
+|dmg=62,000
+|vel=7,500-9.000
+|drops=
+* [[Coral Slicer]] [[File:Coral Slicer.png|20x20px]]
+*[[Blackwake Raider]] [[File:Blackwake Raider.png|20x20px]]}}
+==Overview==
+'''{{PAGENAME}}''' is a mob found in the mini-floor [[Atlantis]]. When defeated, it grants the player with 8,500 [[Experience]] and 7,500-9,000 [[Vel]]. They have a 4% chance to drop [[Coral Slicer]] and [[Blackwake Raider]], and a 0.0025% chance to drop [[Curse Atlantis]].
+
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:Atlantis]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

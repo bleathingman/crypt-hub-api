@@ -1,0 +1,69 @@
+{{BodyA}}
+[[File:Mythic Essense BA Chest.png|center|thumb]]
+==Aura List==
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Kapow Body Aura
+| icon = Kapow Body Aura.png
+| image1 = Kapow ING.png
+| image2 = Kapow GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Duality Flow Body Aura
+| icon = Duality Flow Body Aura.png
+| image1 = Duality Flow ING.png
+| image2 = Duality Flow GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Glacial Snowflake Body Aura
+| icon = Glacial Snowflake Body Aura.png
+| image1 = Glacial Snowflake ING.png
+| image2 = Glacial Snowflake GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Falling Star Body Aura
+| icon = Falling Star Body Aura.png
+| image1 = Falling Star ING.png
+| image2 = Falling Star GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Calamity Body Aura
+| icon = Calamity Body Aura.png
+| image1 = Calamity ING.png
+| image2 = Calamity GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Plasma Wrath Body Aura
+| icon = Plasma Wrath Body Aura.png
+| image1 = Plasma Wrath ING.png
+| image2 = Plasma Wrath GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Arcane Magic Body Aura
+| icon = Arcane Magic Body Aura.png
+| image1 = Arcane Magic ING.png
+| image2 = Arcane Magic GIF.gif
+}}
+|}
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Winterbane.png | Icon
+winterbanescythe.png | In-game (Current Animation)
+Winterbane in-game.png |In-game (Old)
+</gallery>
+|type=Limited Scythe <small>(Scythe)</small>
+|obtain = [[Glacius Howler]]
+|level = 75
+|rarity = Rare
+|crit = 18%
+|dmg = 1,318
+|description =
+|cost=None
+|abilities=*-15% Health Regeneration
+*+45% Stamina Regeneration
+}}
+
+== Overview ==
+'''Winterbane''' is a <span style="color:#117CAE">Rare</span> level 75 Scythe dropped by [[Glacius Howler]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has an 18% critical chance and deals 1,318 damage. This weapon can not be upgraded to do more damage. In addition it provides the user a -15% health regeneration and +45% stamina regeneration buff.
+
+The drop rate for this item was 2%.
+
+== Trivia ==
+
+[[Category:Rare]]
+[[Category:Scythe]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Level 75]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Debuff]]

@@ -1,0 +1,29 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox|name={{PAGENAME}}|type=FL Limited Katana|rarity=Rare|level=60|dmg=Damage based on level. +15 per level|crit=7%|obtain=[[Eternal Domain Dungeon]]|abilities=+6% Stamina Regeneration
++6% Health Regeneration|image=<gallery>
+Rose Katana.png | Icon
+Rose Katana in-game.jpg | In-game
+</gallery>|cost=}}
+== Overview ==
+'''{{PAGENAME}}''' is a level 60 <span style="color:#117CAE">Rare</span> Katana dropped by completing the [[Eternal Domain Dungeon]]. It has a 7% critical chance and deals damage based on the player's level (+15 per level). It can not be [[Upgrading|upgraded]]. In addition, it grants the user a +6% Stamina Regeneration and a +6% Health Regeneration buff.
+
+The drop rate for this item is '''2% (1/50)'''.
+
+== Trivia ==
+* This sword is the original cosmetic weapon of [https://fabled-legacy-roblox.fandom.com/wiki/Cosmetics/Event_Cosmetics#Valentines_2024_Cosmetics Fabled Legacy].
+** And it originally came from the Valentines 2024 Event from [https://fabled-legacy-roblox.fandom.com/wiki/Valentines_Event_(2024)#Loot_Crate_Items Fabled Legacy].
+* This weapon was added to the the game on '''September 4th, 2025.'''
+* This weapon was untradeable when it was added to the game. It later became tradeable after the Swordburst 2 x Fabled Legacy collaboration ended on '''September 21st, 2025'''.
+
+[[Category:Items]]
+[[Category:Rare]]
+[[Category:Katana]]
+[[Category:Level 60]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Damage Scaling]]

@@ -1,0 +1,46 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Moonlight Catalyst.png | Icon
+MoonlightCatalyst1.png | In-game 
+Duskbreaker.png | Old Icon
+DuskIng.png | Old Model
+</gallery>
+| type = Longsword
+| level = 180
+| rarity = Rare
+| crit = 12%
+| dmg = Clean: 3,038
+Max: 4,860
+| obtain = <s>[[Harbinger]]</s>
+| abilities =
+* 1% Health Regeneration
+* 3% Stamina Regeneration
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 180 longsword that was dropped by [[Harbinger|Harbingers]] in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. It has a 12% critical chance and does 3,038 damage. When [[Upgrading|upgraded]] to +15, it does 4,860 damage. In addition, it grants the user a +1% health regeneration buff and a +3% stamina regeneration buff.
+
+The drop rate for this item was 1.5%.
+
+==Trivia==
+*On April 29th, 2023, '''Moonlight Catalyst''' was added, completely replacing the sword 'Duskbreaker.' It was also given different regeneration boosts than
+**Oddly, Duskbreaker somewhat resembled an oversized, kite-shaped dagger rather than a longsword.
+***'''Duskbreaker''' was often scrapped for [[Upgrade Crystal|rare crystals]] rather than traded, most likely because of the large number of players that would grind '''Harbingers''' while grinding the [[Headless Horseman]], as well as its odd and fairly unpopular appearance.
+*Its new design is similar to [[Retribution]] and [[Endarkener]].
+**In the middle of '''Moonlight Catalyst'''<nowiki/>'s blade-hole is a small, glowing design. This design has appeared on several swords (including the aforementioned '''Endarkener''') but is best seen on [[Shade]].
+
+[[Category:Longsword]]
+[[Category:Event Item]]
+[[Category:Rare]]
+[[Category:Event]]
+[[Category:Drop Item]]
+[[Category:1HSword]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Spooky Hollow]]
+[[Category:Weapons]]
+[[Category:Health]]
+[[Category:Level 180]]

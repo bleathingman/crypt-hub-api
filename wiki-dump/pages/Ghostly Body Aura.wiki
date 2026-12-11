@@ -1,0 +1,29 @@
+{{NoItem}}
+{{Unobtainable}}
+{{Item infobox
+|type = Body Aura
+|obtain = [[Burst Store]]
+|cost = <div style="color:#AB8C42;">400 [[File:RobuxIcon.png|15px]]
+|rarity = Rare
+|level = 1
+|image = <gallery>
+Ghostly Body Aura.png | Icon
+Ghostly BA.png | In-game Photo
+Ghostly BA In-game GIF.gif | In-game GIF
+</gallery>
+|description = Emanate ghostly energy!
+}}
+
+==Overview==
+'''Ghostly Body Aura''' is a <span style="color:#117CAE">Rare</span> level 1 accessory, used to be purchasable for 400R$ in the [[Burst Store]].
+
+==Trivia==
+* 
+
+[[Category:Accessory]]
+[[Category:Rare]]
+[[Category:Burst Store]]
+[[Category:Robux]]
+[[Category:Level 1]]
+[[Category:Aura]]
+[[Category:Items]]

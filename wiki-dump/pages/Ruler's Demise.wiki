@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Ruler's Demise ico.webp | Icon
+Ruler's Demise in game.png | In-game
+Ruler's Demise GIF.gif | Effect
+</gallery>
+|type=Angelic Theme (Scythe)
+|rarity=Tribute
+|level=450
+|dmg=Clean: 43,250 
+Max: 86,500
+|crit=55%
+|abilities=*+50% Stamina Regeneration 
+*+50% Health Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 900,000,000
+|obtain=[[Helmfirth Exclusive Shop]]}}
+
+==Overview==
+'''Ruler's Demise''' is a {{Tribute}} level 450 Scythe, purchasable for 900,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 55% critical chance and deals 43,250 damage. When [[Upgrading|upgraded]] to +20, it does 86,500 damage. In addition, it grants the user a +50% health regeneration buff and stamina regeneration buff.
+
+==Trivia==
+*'''{{PAGENAME}}''' was designed and modeled by [https://www.roblox.com/users/45171578/profile shani776].
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''May 6th, 2026'''.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Scythe]]
+[[Category:Level 450]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

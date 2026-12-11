@@ -1,0 +1,35 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = Magnor, the NecromancerIcon.png
+|found = *[[Spooky Hollow (SB2 Event)|Spooky Hollow]]
+*[[Sleepy Hollow]]
+|respawn time = 45s
+|hp = 250 Hits
+|exp = 200
+|drops = [[Rendering Spirit]] [[File:Rendering Spirit.png|20x20px]]
+|vel = 100 - 300
+|type=Event Mini-boss
+|dmg=7% HP}}
+
+== Overview ==
+'''{{PAGENAME}}''' was a mini-boss found in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. They had 250 hits of HP and spawned every 45 seconds.
+
+When defeated, the player would obtain 200 [[experience]] and 100-300 Vel. They had a 0.25% chance to drop [[Rendering Spirit]].
+
+==Trivia==
+
+* '''Magnor'''<nowiki/>'s hood appeared to be the [https://roblox.fandom.com/wiki/Catalog:Viridian_Hood '''Viridian Hood'''], just with Roblox part textures instead.
+* Despite already dealing a high amount of damage per hit, '''Magnor''' also attacked very rapidly.
+*Interestingly, the collision hull for this mob only extended up to midway up their chest.
+**Because of this, players could stand inside their ribcage.
+*When spawning, the energy orb used to attack the player could be seen directly over the head of this mob. It could also be seen if '''Mangor''' was off the ground a bit.
+*The staff weapon emitted dark smoke particles.
+[[Category:Mobs]]
+[[Category:Spooky Hollow]]
+[[Category:Event]]
+[[Category:Skeleton]]
+[[Category:Sleepy Hollow]]
+[[Category:Event Mini-Boss]]
+[[Category:Mini-Boss]]
+[[Category:Mob]]

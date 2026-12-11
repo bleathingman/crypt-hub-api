@@ -1,0 +1,97 @@
+{{Location infobox
+|image = <gallery>
+F10OutStore.png | Outside
+F10InStore.png | Inside
+</gallery>
+|floor = [[Transylvania|F10]]
+|type = Town/Marketplace
+|inhabitants = 1
+|theme = F10
+|level=88 - 92}}
+== Overview ==
+The '''Transylvania Shop''' is located in [[Transylvania]]. In this building, an NPC will sell the player certain items for [[Vel]], offering both weaponry and accessories.   
+
+<h2 style="clear:both;">Weapons</h2>
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Damage
+!Level
+!Cost
+|-
+|[[Endbringer]] [[File:Endbringer.png|20px]]
+|948
+|88
+|[[File:ShopVelIcon.png|20px]] 87,500
+|-
+|[[Saturn]] [[File:Saturn.png|20px]]
+|948
+|88
+|[[File:ShopVelIcon.png|20px]] 87,500
+|}
+
+<h2 style="clear:both;">Accessories</h2>
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+!Name
+!Defense
+!Health Regen
+!Stamina Regen
+!Level
+!Cost
+|-
+|[[Hanging Lantern]] [[File:Hanging Lantern.png|20px]]
+|0
+| 12%
+|6%
+|92
+|[[File:ShopVelIcon.png|20px]] 62,500
+|-
+|[[Hip Lantern]] [[File:Hip Lantern.png|20px]]
+|0
+|6%
+|12%
+|92
+|[[File:ShopVelIcon.png|20px]] 62,500
+|-
+|[[Dark Paladin Shield]] [[File:Dark Paladin Shield.png|20px]]
+|1,475
+|2%
+| -
+|88
+|[[File:ShopVelIcon.png|20px]] 75,000
+|-
+|[[Light Paladin Shield]] [[File:Light Paladin Shield.png|20px]]
+|1,475
+| -
+|2%
+|88
+|[[File:ShopVelIcon.png|20px]] 75,000
+|-
+|[[Void Paladin Shield]] [[File:Void Paladin Shield.png|20px]]
+|1,475
+|1%
+|1%
+|88
+|[[File:ShopVelIcon.png|20px]] 75,000
+|}
+
+== Trivia ==
+*The '''Transylvania Shop''' is the first shop to sell accessories.
+*The shopkeeper seems to be the same type of creature as the shopkeeper in the [[Spooky Hollow Shop|Spooky Hollow Shop (2022)]].
+**Despite this, the [[Spooky Hollow (SB2 Event)|Spooky Hollow (2022)]] shopkeeper can talk, whereas the '''Transylvania''' shopkeeper does not.
+***It could also be argued that [[Reaper]] is a similar type of entity or the same kind to both shopkeepers, reason being is they bear similarities with their appearances.
+* Strangely, the common items from this shop are 4 levels higher than the uncommon of the same floor. 
+**This was later changed to swap the levels of the common and uncommon items with the exception of accessories.
+*All the items sold by the shopkeeper can be seen displayed behind him on the shelf just like in [[Arcadia]].
+[[Category:F10]]
+[[Category:Shop]]
+[[Category:Transylvania]]
+[[Category:Shields]]
+[[Category:Locations]]
+[[Category:Level 92]]
+[[Category:Common]]
+[[Category:Transylvania Shop]]
+[[Category:Level 88]]
+[[Category:Axe]]
+[[Category:Dagger]]
+[[Category:Market Place]]
+[[Category:NPC]]

@@ -1,0 +1,40 @@
+{{Mob infobox
+|image = ruinedkoboldlord2.png
+|found = * [[Virhst Woodlands]]
+* [[Ruined Maze]]
+|respawn time = 45s
+|type = Mini-boss
+|vel = 45 - 60
+|hp = 2,500
+|dmg = 69
+|description =
+|exp = 100
+|drops = 
+* [[Ruin Blade]] [[File:Ruin Blade.png|20x20px]]
+* [[Lumiere]] [[File:Lumiere.png|20x20px]]
+}}
+
+==Overview==
+'''{{PAGENAME}}''' is a mini-boss found in the [[Virhst Woodlands]]. It has 2,500 HP and spawns every 45 seconds.
+
+When defeated, the player will obtain 100 [[Experience]] and 45-60 [[Vel]]. It has a 1.5% chance to drop [[Ruin Blade]] and [[Lumiere]].
+
+==Trivia==
+
+*Upon its original intended release, the '''Ruined Kobold Lord''' did not spawn due to its model being incorrectly placed in the workspace. Because of this, players could see its model out-of-bounds.
+**When it was first added properly, it also dropped [[Novice Shield]].
+*During release this mini-boss had broken animations and moved statically like a statue until it was fixed later on.
+*The '''Ruined Kobold Lord''' was added with the re-remaster of the '''Virhst Woodlands''', over five years after the first mini-boss was added, being the [[Dire Wolf]].
+*The '''Ruined Kobold Lord''' is very similar to the original version of [[Rahjin the Thief King]], having the same skin color and very similar clothing. They also use the title 'Kobold Lord' 
+** This may imply that '''Rahjin''' and their original version are separate beings and that the '''Ruined Kobold Lord''' is the original version.
+**This is quite odd as sharing so many similarities to the original boss does run some copyright risks as both this enemy and the original boss are very, very similar to '''Illfang the Kobold Lord''' from the ''Sword Art Online'' anime.
+
+*This is one of several enemies to drop its own weapon, the others being the [[Gargoyle Reaper]], [[Sa'jun the Centurian Chieftain|Sa'Jun the Centurian Chieftain]], '''Rahjin the Thief King''', [[Shady Villager|Shady Villagers]], [[Da, the Demeanor]], [[Za, the Eldest]] and [[Egnor, the Undead King]].
+*This miniboss received a damage cap limited to 125 per hit during '''Version 178'''.
+
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Mini-Boss]]
+[[Category:Mobs]]
+[[Category:Dungeon]]
+[[Category:Ruined Maze]]

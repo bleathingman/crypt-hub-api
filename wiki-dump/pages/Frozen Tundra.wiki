@@ -1,0 +1,81 @@
+{{Location infobox
+|floor = [[Avalanche Expanse|F3]]
+|level = 32 - 35
+|type = Dungeon
+|theme = F3
+|inhabitants =
+* [[Ice Elemental]]
+* [[Snowhorse]]
+* [[Ice Walker]]
+* [[Item Crystal]] <small>(formerly)</small>
+* [[File:MinibossIcon.png|20px]] [[Qerach The Forgotten Golem]]
+* [[File:BossIcon.png|20px]] [[Ra'thae the Ice King]]
+|image =<gallery> 
+Screenshot 24.png | Entrance
+Frozen Tundra Lo.png  |Loneageedon
+Map_3.png | Map
+</gallery>
+}}
+== Overview ==
+The '''Frozen Tundra''' is the dungeon of the [[Avalanche Expanse]]. There is a long bridge the player must cross in order to reach the door.
+
+== Map ==
+Once inside, the player will be met with large, beautiful, and cavernous rooms filled with mobs. It relies on its dense population of strong mobs to provide difficulty. The path to the boss is fairly straightforward; The player follows the path where the stairs are increased in elevation. However, there are shortcuts a player may take to get to their destination faster. At the T- junction in the middle of the dungeon, there are three routes, If you turn right you will see nothing. If you go straight you will arrive at the miniboss area and if you turn left, that chamber is a good farm area for all levels.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #566195" | Enemy
+! style="text-align:center; background-color: #566195" | Respawn Time
+! style="text-align:center; background-color: #566195" | Health
+! style="text-align:center; background-color: #566195" | Exp
+! style="text-align:center; background-color: #566195" | Damage
+! class="unsortable" style="text-align:center; background-color: #566195" | Vel
+! class="unsortable" style="text-align:center; background-color: #566195" | Drops
+|-
+|[[Snowhorse]]
+|30s
+|1,500
+|100
+|200 
+|25 - 30
+|{{ItemIcon|Hefty Coat}}
+|-
+|[[Ice Walker]]
+|30s
+|3,200
+|160
+|225 
+|40 - 60
+|{{ItemIcon|Rime}} {{ItemIcon|Frio}}
+|-
+|[[Ice Elemental]]
+|30s 
+|3,650
+|170
+|150
+|40 - 60
+|{{ItemIcon|Deep Freeze}}{{ItemIcon|Freezing Point}}{{ItemIcon|Endeavor}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Qerach The Forgotten Golem]]</b>
+|45s
+| 20,000
+|300
+|250
+|225 - 375
+|{{ItemIcon|Frost Bite}}{{ItemIcon|Celeste}}{{ItemIcon|Sunshine Shield}}
+|-
+|[[File:BossIcon.png|20px]] <b>[[Ra'thae the Ice King]]</b>
+| 1m 30s
+| 33,000
+|500
+|275
+| 300 - 450
+|{{ItemIcon|Silver Stream}}{{ItemIcon|Lazarus}}{{ItemIcon|Sorrow's Silk Tunic}}
+|}
+[[Category:F3]]
+[[Category:Dungeon]]
+[[Category:Frozen Tundra]]
+[[Category:Avalanche Expanse]]
+[[Category:Locations]]
+[[Category:Level 32]]
+[[Category:Level 35]]

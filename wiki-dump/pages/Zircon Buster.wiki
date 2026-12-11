@@ -1,0 +1,34 @@
+{{ItemID}}
+
+{{Item infobox
+|image = <gallery>
+Zircon Buster.png | Icon
+ZirconBusteringame.png | In-game
+</gallery>
+|type = Greatsword
+|obtain = [[Snapper]]
+|level = 62
+|rarity = Uncommon
+|crit = 18%
+|dmg = Clean: 617
+Max: 863
+|description = A large purple greatsword. It contains some essences of mushrooms, flames, grass and bricks, not to mention plenty of zircons. Why the manufacturer added these essences is unknown.
+|cost=None}}
+
+== Overview ==
+'''Zircon Buster''' is an <span style="color:#2BAA44">Uncommon</span> level 62 greatsword, dropped by [[Snapper|Snappers]] in [[Entoloma Gloomlands]]. It has an 18% critical chance and does 617 damage. When [[Upgrading|upgraded]] to +10, it does 863 damage. 
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+* '''Zircon Buster''' resembles the ''Night's Edge'' and ''True Night's Edge'' from the game ''Terraria.''
+*Zircon is type of gemstone. The gem found in the middle of the sword resembles a zircon gemstone, relating to its name.
+*This sword has a near-identical color scheme to [[Kinoko Edge]].
+
+[[Category:Entoloma Gloomlands]]
+[[Category:F7]]
+[[Category:Greatsword]]
+[[Category:Level 62]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:2HSword]]

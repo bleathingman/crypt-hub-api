@@ -1,0 +1,29 @@
+{{ItemID}}
+{{Unobtainable|desc=This item item is no longer obtainable, it's only available through trading of this item or the [[Gift of Luck]].}}
+{{Item infobox
+|image = <gallery>
+Kaiun Omamori.png | Icon
+Kaiun Omamori In-game.webp | In-game
+</gallery>
+|type = Limited Katana
+|rarity = Rare
+|level = 100
+|dmg = 2,000
+|crit = 15%
+|obtain = [[Gift System|Gift of Luck]]
+|description =
+|abilities = +2% Stamina Regeneration
+}}
+
+== Overview ==
+'''Kaiun Omamori''' is a <span style="color:#117CAE">Rare</span> level 100 Katana that is obtained from the [[Gift System|Gift of Luck]] during the 2023 Winter Event. It has a 15% critical chance and deals 2,000 damage. This item is not upgradable. In addition, it grants the user a +2% stamina regeneration.
+
+== Trivia ==
+[[Category:Katana]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Level 100]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Rare]]
+[[Category:Weapons]]

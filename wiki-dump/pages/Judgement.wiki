@@ -1,0 +1,47 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Judgement.png | Icon
+Judgement ingame.png | In-game
+</gallery>
+| type = Katana
+| level = 325
+| rarity = Legendary
+| crit = 15%
+| dmg = Clean: 15,621
+Max: 31,242
+| obtain = [[Atheon]]
+| abilities = *+20% Health Regeneration
+*+10% Stamina Regeneration
+| cost = None
+| description = }}
+
+== Overview ==
+
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 325 katana, dropped by [[Atheon]] in [[Atheon's Realm]]. It has a 15% critical chance and does 15,621 damage. When [[Upgrading|upgraded]] to +20, it does 31,242 damage. In addition, it grants the user a +20% health regeneration buff and +10% stamina regeneration buff.
+
+This is used in crafting [[Onslaught]]. [[File:Onslaught.png|25x25px]]
+
+The drop rate for this item is '''0.4% (1/250)'''.
+*Since it depends on 2 probabilities (the drop chance itself and the chance that the Corrupted Boss does not appear) and taking into account the pity, the drop rate for this item is '''0.239% (1/418)'''.
+<br style="clear:both;" />
+
+== Trivia ==
+* Similar to [[Exodus]], [[Laevateinn]], [[Gungnir]] and [[Rapture]], '''Judgement''' emits light when equipped.
+*Out of all katanas, '''Judgement'''<nowiki/>'s blade likely has the most dramatic curve.
+*This weapon used to have a dr<nowiki/>op rate of '''0.25% (1/400)'''. This was buffed to the current 0.4% on '''April 12th, 2024'''.
+*[[Atheon]] wields this weapon on <nowiki/>the top hands.
+[[Category:Legendary]]
+[[Category:Katana]]
+[[Category:Level 325]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Items]]
+[[Category:Weapons]]

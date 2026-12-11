@@ -1,0 +1,28 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Purple Scarf.png | Icon
+PurpleScarf-IG.png | In-game
+</gallery>
+|type = Accessory (Scarf)
+|rarity = Rare
+|level = 1
+|cost = 200 [[File:RobuxIcon.png|15px]]
+|obtain = [[Burst Store]]
+|abilities=*+8% Health Regeneration
+*+8% Stamina Regeneration}}
+
+==Overview==
+<b>Purple Scarf</b> is a <span style="color:#117CAE">Rare</span> level 1 accessory, purchasable for 200R$ in the [[Burst Store]]. It grants an 8% health regeneration buff and an 8% stamina regeneration buff.
+
+== Trivia ==
+*'''Purple Scarf''' is the second scarf accessory to exist in-game, the first being [[Festive Scarf]].
+[[Category:Accessory]]
+[[Category:Rare]]
+[[Category:Burst Store]]
+[[Category:Scarf]]
+[[Category:Robux]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Level 1]]
+[[Category:Health]]

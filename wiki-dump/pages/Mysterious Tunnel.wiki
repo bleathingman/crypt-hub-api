@@ -1,0 +1,15 @@
+{{Location_infobox|name = Mysterious Tunnel|image = <gallery>
+Cave Entrance.png | Entrance
+Cave Tunnel.png | Tunnel
+Mysterious Cave.png | Cave
+</gallery>|theme = F10|floor = [[Transylvania|F10]]|type = Secret Area|inhabitants = }}
+== Overview ==
+The '''Mysterious Tunnel '''is an unnamed area in [[Transylvania]]. It can be found down the slope next to [[Mad Man's Mansion]] and leads to the [[Hidden Bay]]. 
+
+== Trivia ==
+* This area exists purely for exploration as it lacks any mobs, nor does it lead to anything spectacular.
+
+<nowiki> </nowiki>
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Locations]]

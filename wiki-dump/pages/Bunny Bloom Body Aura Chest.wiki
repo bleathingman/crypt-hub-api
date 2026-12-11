@@ -1,0 +1,60 @@
+{{BodyA}}{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Bunny Bloom Body Aura Chest.png|center|thumb]]
+
+{| class="fandom-table" style="text-align:center; width:100%;"
+|Aura
+|Gif
+|Image
+|-
+{{Aura Gallery
+|title=White Bunny Body Aura
+|icon=White Bunny Body Aura.png
+|image1=WhiteBunnyEars.gif
+|image2="???".png
+}}
+|-
+{{Aura Gallery
+|title=Golden Bunny Body Aura
+|icon=Golden Bunny Body Aura.png
+|image1=BrownBunnyEars.gif
+|image2="???".png
+}}
+|-
+{{Aura Gallery
+|title=Tuxedo Bunny Body Aura
+|icon=Tuxedo Bunny Body Aura.png
+|image1=TuxedoBunnyEars.gif
+|image2="???".png
+}}
+|-
+{{Aura Gallery
+|title=Black Bunny Body Aura
+|icon=Black Bunny Body Aura.png
+|image1=BlackBunnyEars.gif
+|image2="???".png
+}}
+|-
+{{Aura Gallery
+|title=Crimson Bunny Body Aura
+|icon=Crimson Bunny Body Aura.png
+|image1=CrimsonBunnyEars.gif
+|image2="???".png
+}}
+|-
+{{Aura Gallery
+|title=Prismatic Bunny Body Aura
+|icon=Prismatic Bunny Body Aura.png
+|image1=PrismBunnyEars.gif
+|image2="???".png
+}}
+|}
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

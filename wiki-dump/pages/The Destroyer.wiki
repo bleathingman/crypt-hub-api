@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name=The Destroyer
+|type=Limited DM Greatsword <small>
+|rarity=Tribute
+|level=440
+|dmg=Clean: 37,000 
+Maxed: 74,000
+|crit=38%
+|obtain=[[Helmfirth Exclusive Shop]]
+|abilities=*+50% Stamina Regeneration
+*+50% Health Regeneration|image=<gallery>
+The Destroyer.png | Icon
+The DestroyerING.png | In-game
+Destoryer Render.png | Render
+</gallery>
+|cost=[[File:ShopVelIcon.png|20px]] 800,000,000}}
+== Overview ==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 440 Greatsword, purchasable for 800,000,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a 38% critical chance and does 37,000 damage. When [[Upgrading|upgraded]] to +20, it does 74,000 damage. In addition, it grants the user a +50% health regeneration buff and +50% stamina regeneration buff.
+
+== Trivia ==
+* This weapon was added to the [[Helmfirth Exclusive Shop]] on '''July 7th, 2025.'''
+* '''The Destroyer''' is heavily based off of the [[doom:Crucible|Crucible]] from '''Doom Eternal'''.
+* This sword does not have a built-in aura, but gives off a faint red glow.
+* This is the '''second''' most expensive weapon to be released from the '''Helmfirth Exclusive Shop'''.
+** The first is [[Netherbloom]], costing 700,000,000 '''vel''' upon it's release.
+*** The third is now the [[Amethyst Demon Blade]], which costed 400,000,000 '''vel''', in the same shop edition as '''Netherbloom'''.
+* '''The Destroyer''' has the capabilities of being '''''statistically''''' the '''best''' '''weapon''' from the '''Helmfirth Exclusive Shop'''.
+** Given it's damage combined with it's superior range that's comparable to [[Night's Nexus]], it's critical hit rate makes it rival the damage per second of [[Netherbloom]], all while being cheaper.
+* '''The Destroyer''' ironically looks extremely similar to [[Hellreaver]] in design, being jokingly called "'''Hellreaver 2.0"''' not even a few hours after it's release.[https://doom.fandom.com/wiki/Crucible]
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Greatsword]]
+[[Category:Level 400]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

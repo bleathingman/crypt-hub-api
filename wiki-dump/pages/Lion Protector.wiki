@@ -1,0 +1,34 @@
+{{Mob infobox
+|image = Lion.png
+|found =
+*[[Hidden Wilds]]
+*[[Catacombs]]
+*[[Lion's Throne Room]]
+|hp = 15,000
+|dmg = 300
+|respawn time = 30s 
+|exp = 400
+|vel = 100 - 125
+|description = Large, rock bodies with a glowing gem on the top of their head, which may be how they see. Their model is similar to Qerach The Forgotten Golem but with different colors and a different material|type=Mob
+|drops=*[[Clover Shield]] [[File:Clover Shield.png|20x20px]]
+*[[Health Regen Necklace]] [[File:Health Regen Necklace.png|20x20px]]
+}}
+
+== Overview ==
+The '''Lion Protector''' is a mob found in the [[Hidden Wilds]]. It has a 2% chance of dropping a [[Clover Shield]] or [[Health Regen Necklace]].
+
+They can be circled easily to attack without taking damage by alternating left and right keys and moving backward occasionally.
+
+== Trivia ==
+* This mob is a recolor of [[Qerach The Forgotten Golem]], though rescaled to be far smaller.
+* The model of this mob used to suffer from a glitch that caused its limbs and head to fall into its torso, earning it the nickname 'Meatball' until it was fixed.
+*Since this mob has a such a large detection radius and rapid respawn time, the '''Lion Protector''' a great source for experience. All a player has to do is set up an autoclicker and stand on the edge of the arena.
+**Obviously, this strategy does not work for players that do not have powerful equipment already.
+
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:F4]]
+[[Category:Hidden Wilds]]
+[[Category:Dungeon]]
+[[Category:Catacombs]]
+[[Category:Lion's Throne Room]]

@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Guardian's Divine Harbinger.png | Icon
+Fix Guardian.png | In-game
+Screenshot 2024-08-04 041729.png | In-game (Old)
+Guardian's Divine Harbinger Render.png| Render 1
+Guardian's Divine Harbinger Render 2.png| Render 2
+</gallery>
+|type=GEA Limited Spear
+|rarity=Tribute
+|level=420
+|dmg=Clean: 35,000
+Max: 70,000|crit=30%|abilities=*+50% Health Regeneration
+*+50% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 325,000,000
+|obtain=[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 420 Spear, purchasable for 325,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 30% critical chance and does 35,000 damage. When [[Upgrading|upgraded]] to +20, it does 70,000 damage. In addition, it grants the user a +50% health regeneration buff and +50% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on the '''August 3rd, 2024.'''
+*This is statistically the '''third strongest''' weapon to be released from the [[Helmfirth Exclusive Shop]] (as of '''May 23rd, 2025''').
+**It is now also the '''forth most''' expensive, falling short by '''150,000,000''' [[Vel]] to the [[Amethyst Demon Blade]].
+***Despite the sizeable gap in price, the [[Amethyst Demon Blade]] has only '''10% more critical chance, 10% more health regeneration,''' and '''10% more stamina regeneration''' over this weapon.
+*This is the second longest weapon in the game, behind [[Yato's Calamity (Helmfirth)|Yato's Calamity]] and ahead of [[Sakura Paradise]].
+*This is the second best spear in the game as of '''July 8th, 2025'''.
+
+{{OriginalExternalCredits|creator='''Shift (#1)''' & [https://en.wikipedia.org/wiki/MiHoYo HoYoverse (#2)]|source=[https://en.wikipedia.org/wiki/God_Eater_(video_game) Original Design (#1)] & [https://honkaiimpact3.fandom.com/wiki/Sleeper%27s_Dream Original Design (#2)]|desc=This spear is based on '''Alisa Ilinichina Amiella's''' God Arc. Ufotable is responsible for the visual adaptation in the anime, while the concept and design of the sword come from the original work.<br>In this case, the sheet was taken from the game Honkai Impact, more specifically from the weapon Sleeper's Dream.|img=[[File:19 Weapon based on.webp|260x380px|right]]<br>[[File:Original design 20.png|260x380px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Spear]]
+[[Category:Level 400]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

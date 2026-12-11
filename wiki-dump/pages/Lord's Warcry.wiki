@@ -1,0 +1,47 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.25|type=item}}
+{{Item_infobox
+|name=Lord's Warcry
+|type=Battle Axe <small>(Greatsword)</small>
+|rarity=Legendary
+|level=375
+|dmg=Clean: 22,450
+Maxed: 44,900
+|crit=18%
+|obtain=[[Azeis, Spirit of the Blossom]]
+|image=<gallery>
+Lord's Warcry.png | Icon
+Lord's Warcry In-game.png | In-game
+Lord's Warcry Aura.gif | Aura Effect
+Blossom Battle Axe Render.jpg | Render
+</gallery>
+|abilities=
+*+20% health regeneration
+*+20% stamina regeneration
+}}
+
+==Overview==
+'''Lord's Warcry''' is a <span style="color:#970DAA">Legendary</span> level 375 battle axe dropped by [[Azeis, Spirit of the Blossom]] in [[Eternal Garden]]. It has a 18% critical chance and does 22,450 damage. When upgraded to +20, it does 44,900 damage. In addition, it grants the user a +20% health regeneration and stamina regeneration buffs.
+
+The drop rate for this item is 0.125%.
+<br style="clear:both;" />
+
+== Trivia==
+*Like the other weapon drops from [[Azeis, Spirit of the Blossom]], '''{{PAGENAME}}''' also has a unique built-in aura made by axioql.
+
+[[Category:Legendary]]
+[[Category:Axe]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:2HSword]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Eternal Garden]]
+[[Category:Greatsword]]
+[[Category:Boss Drop]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:F12.25]]

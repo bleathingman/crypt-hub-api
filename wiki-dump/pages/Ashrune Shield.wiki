@@ -1,0 +1,46 @@
+{{ItemID}}
+{{Item infobox
+|type = Accessory (Shield)
+|image = <gallery>
+Ashrune_Shield.png | Icon
+Ashrune.png | In-game
+</gallery>
+|def = 1,350
+|level = 80
+|abilities =
+* +2% Health Regeneration
+* -1% Stamina Regeneration
+|rarity = Rare
+|obtain = [[Undead Berserker]]
+|description = A shield with a beautiful red shine, moderately decorated with a thick golden outline and a simple pattern.
+|cost=None}}
+
+== Overview ==
+'''Ashrune Shield''' is a <span style="color:#117CAE">Rare</span> level 80 accessory, dropped by [[Undead Berserker|Undead Berserkers]]. It has 1,350 defense and grants a +2% health regeneration buff, but inflicts a -1% stamina regeneration debuff.
+
+This is used in crafting [[Apotheosis]]. {{ItemIcon|Apotheosis}}
+
+The drop rate of this item is 1%.
+<br style="clear:both;" />
+
+== Trivia ==
+*'''Ashrune Shield''' is often worn with [[Trident Shield]] as the two 'complete' one another, with the '''Trident Shield''' filling in the two gaps of the '''Ashrune Shield''' which, in turn, adds another layer.
+**Despite this, the two shields both have a stamina regeneration debuff, therefore amplifying the negative effect.
+*'''Ashrune Shield''' is one of the few shields that does not drop from a boss.
+* In the 2019 New Year's Update, '''Ashrune Shield''' was nerfed to provide only +9% Health Regeneration.
+**It was later nerfed again on August 14th, 2022 to only provided +2% health regeneration and -1% stamina regeneration, though its defense was almost tripled to compensate, from 500 to 1,350.
+***All other shields in the game received a similar change, having their regenerative boosts significantly nerfed and their defense significantly buffed.
+*This shield shares the term 'ashrune' with [[Ashrune Blade]].
+
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Rare]]
+[[Category:Drop Item]]
+[[Category:Shields]]
+[[Category:F9]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Va' Rok]]
+[[Category:Level 80]]
+[[Category:Health]]
+[[Category:Debuff]]

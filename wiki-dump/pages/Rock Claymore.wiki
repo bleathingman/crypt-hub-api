@@ -1,0 +1,30 @@
+{{ItemID}}
+{{Item infobox
+| type = Greatsword
+| rarity = Uncommon
+|image = <gallery>
+Rock Claymore.png | Icon
+RockClaymoreInGame.png | In-game
+</gallery>
+|obtain = [[ Giant Centipede ]]
+|dmg = Clean: 362
+Max: 506
+|crit = 18%
+|level = 46|description=A gigantic greatsword made out of solid rock aside from the metal edge.}}
+
+==  Overview ==
+'''Rock Claymore''' is an <span style="color:#2BAA44">Uncommon</span> level 46 greatsword, dropped by the [[Giant Centipede|Giant Centipedes]] in [[Desolate Dunes]]. It has a 18% critical chance and deals 362 damage. When [[Upgrading|upgraded]] to +10, it does 506 damage.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+*'''Rock Claymore''' is the first greatsword to have "Claymore" in its name.
+* The blade is similar to [[Sunray Buster]] and [[Cerussite Greatsword]].
+[[Category:Desolate Dunes]]
+[[Category:Drop Item]]
+[[Category:F5]]
+[[Category:Greatsword]]
+[[Category:Level 46]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:2HSword]]

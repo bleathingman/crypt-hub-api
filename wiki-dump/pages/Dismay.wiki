@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Dismay.png | Icon
+Dismay New.png | In-game
+DismayIng.png | In-game (Old)
+</gallery>
+| type = Katana
+| level = 180
+| rarity = Rare
+| crit = 15%
+| dmg = Clean: 3,038
+Max: 4,860
+| obtain = <s>[[Stone Gargoyle]]</s>
+| abilities =
++8% Health Regeneration
+| description =}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 180 katana, dropped by [[Stone Gargoyle|Stone Gargoyles]] in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. It has a 15% critical chance and does 3,038 damage. When [[Upgrading|upgraded]] to +15, it does 4,860 damage. In addition, it grants the user a +8% health regeneration buff.
+
+The drop rate for this item is 1.5%.
+
+== Trivia ==
+
+* The design for this sword originates from a [https://www.pinterest.co.uk/pin/664351382545959306/ Pinterest post].
+*This sword is significantly shorter than other high level katanas, leading to its obsolescence when compared to swords of the same level with much longer reach. Ironically, that perfectly matched to the weapon's name, as "Dismay" can also mean Sadness and Disappointment.
+*The solid colored blade emerging from the guard is quite similar to [[Brimlash]]. 
+*This weapon was remodeled on September, 14th, 2025 due to being a copy.
+
+[[Category:Spooky Hollow]]
+[[Category:Rare]]
+[[Category:Katana]]
+[[Category:Weapons]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Level 180]]
+[[Category:Items]]

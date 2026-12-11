@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Clover_Shield.png | Icon
+clover.png | In-game
+</gallery>
+|type = Accessory (Shield)
+|obtain = [[Lion Protector]]
+|rarity = Uncommon
+|def = 500
+|level = 40
+|abilities = +3% Stamina Regeneration
+|description = A simple, green shield with gold borders. Its shape is similar to a heart or lily-pad.
+}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is an <span style="color:#2BAA44">Uncommon</span> level 40 accessory, dropped by [[Lion Protector|Lion Protectors]]. It grants 500 defense and a +3% stamina regeneration buff.
+
+The drop rate of this item is 2%.
+
+==Trivia==
+* '''Clover Shield''' was accidentally released too early. It was called "Leafy Guard" and gave a 20% stamina regeneration boost. It was promptly removed by [[Developers|SIevin]], making this knowledge quite obscure. It was later re-introduced as '''Clover Shield'''.
+**This meant that '''Clover Shield''' was the first shield to be added to the game, though its 'official' addition was at the same time as the others, aside from those added after [[Demon Shield]].
+*Despite being named after clover, the design itself is closer to a Lily pad
+*'''Clover Shield''' was been moved from [[Irath the Lion]] to [[Lion Protector]] on '''March 2nd, 2023'''. 
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:F4]]
+[[Category:Drop Item]]
+[[Category:Hidden Wilds]]
+[[Category:Shields]]
+[[Category:Uncommon]]
+[[Category:Level 40]]
+[[Category:Stamina]]

@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item_infobox|name=Reef's Revenge|image=<gallery>
+Reef's Revenge.png | Icon
+Reef's Revenge ING.png | In-game
+</gallery>
+|type=Longsword
+|rarity=Legendary
+|level=425
+|dmg=Clean: 32,500
+Max: 65,000
+|crit=12%
+|abilities=+24% Health Regeneration
++24% Stamina Regeneration
+|obtain=[[Kraken]]}}
+== Overview ==
+'''Reef's Revenge''' is a level 425 {{Legendary}} longsword dropped by the [[Kraken]] in [[Atlantis]]. It has a 12% critical chance and deals 32,500 damage. When [[Upgrading|upgraded]] to +20, it deals 65,000 damage. In addition, it grants the user a 24% health and stamina regeneration buff.
+
+==Trivia==
+
+[[Category:Longsword]]
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Atlantida]]
+[[Category:Boss Drop]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

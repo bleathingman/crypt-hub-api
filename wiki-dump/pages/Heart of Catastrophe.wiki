@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Heart of Catastrophe.png | Icon
+Heart of Catastrophe in-game.png | In-game
+Heart of Catastrophe effect.gif | Effect
+HOC Effects 2.0.gif | Broken Effect
+HOCRender.png | Model Render 
+</gallery>
+|type= Limited Dark Sword (Greatsword)
+|rarity=Tribute
+|level=435
+|dmg=Clean: 36,500
+Max: 73,000
+|crit=31%
+|abilities=*+30% Health Regeneration
+*+65% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 500,000,000
+|obtain=[[Helmfirth Exclusive Shop]]
+|description=TBA}}
+== Overview ==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 435 Greatsword, purchasable for 500,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]]. It has a 31% critical chance and deals 36,500 damage. When [[Upgrading|upgraded]] to +20, it deals 73,000 damage. In addition, it grants the user a +30% health regeneration buff and a +65% stamina regeneration buff.
+
+== Trivia ==
+*This weapon was added to the [[Helmfirth Exclusive Shop]] on '''September 21st, 2025.'''
+*This weapon has an built-in aura. (<small>See effect for details)</small>  
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Level 415]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

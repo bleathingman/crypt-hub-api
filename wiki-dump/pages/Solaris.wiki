@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Solaris.png | Icon
+In-gameSolaris.png | In-game
+</gallery>
+| type = Longsword
+| level = 92
+| rarity = Rare
+| crit = 12%
+| dmg = Clean: 1,112
+Max: 1,779
+| obtain = [[Grunt]]
+|description=A double-bladed longsword. There was a feeble attempt to make it resemble the sun. Instead, it has a menacing orange glow.}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 92 longsword, dropped from the [[Grunt]] in [[Transylvania]]. It has a 12% critical chance and does 1,112 damage. When [[Upgrading|upgraded]] to +15, it does 1,779 damage.
+
+The drop rate for this item is 1%.
+
+== Trivia ==
+* This weapon has a similar color scheme to [[Limbo]] and the handle of [[Gladius]].
+** Its colors are also similar to those of [[Insomnia]], [[Lightbringer]] and [[Vorpal Blade]], though much more faded
+* The name of this weapon is the latin word for 'Of The Sun', referencing its orangish colors on the blade.
+* This sword's name may be confused with another item called [[Scenic Harmony Body Aura Chest|Solaris Body Aura]].
+*The blade of '''Solaris''' is split in two, like [[Shadowfang]] and [[Destiny's Song]].
+*The design of the blade is similar to [[Oathkeeper]], though with the location of the colored regions swapped. 
+**This is because '''Oathkeeper'''<nowiki/>'s blade is an edited version of '''Solaris'''<nowiki/>' blade.
+*Having a dark solid outsid<nowiki/>e and transparent colored inside, it sha<nowiki/>res this trait with [[Dark Star]], another <span style="color:#117CAE">Rare</span> from the same floor.
+
+[[Category:Drop Item]]
+[[Category:F10]]
+[[Category:Level 92]]
+[[Category:Longsword]]
+[[Category:Rare]]
+[[Category:Transylvania]]
+[[Category:Weapons]]
+[[Category:1HSword]]

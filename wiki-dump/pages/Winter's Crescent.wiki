@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name=Winter's Crescent
+|image=<gallery>
+Winter's Crescent.webp | Icon
+Winter's Crescent in game.png | In-game
+Winter's Crescent in-game GIF.gif | In-game GIF
+</gallery>
+|type=Limited Frozen Wonders Collection (Scythe)
+|rarity=Legendary
+|level=400
+|dmg=Clean: 30,000
+Max: 60,000
+|crit=36%
+|cost=[[File:ShopVelIcon.png|20px]] 415,000,000
+|obtain=[[Helmfirth Exclusive Shop]]
+|abilities=+50% Health Regeneration
++50% Stamina Regeneration}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Legendary}} level 400 Scythe, purchasable for 415,000,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 36% critical chance and does 30,000 damage. When [[Upgrading|upgraded]] to +20, it does 60,000 damage. In addition, it grants the user a +50% health regeneration buff and stamina regeneration buff.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Scythe]]
+[[Category:Level 400]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Nectar Protector.png | Icon
+Nectaringame.png | In-game
+</gallery>
+|obtain = [[Intermediate Shop]]
+|level = 21
+|rarity = Common
+|type = Longsword
+|dmg = Clean: 76
+Max: 106
+|crit = 12%
+|cost=[[File:ShopVelIcon.png|20px]] 2,250
+|description=A longsword with a black hilt and handguard plus a pastel yellow blade and bands. Its name stems from the various insects of Redveil Grove.}}
+
+== Overview ==
+'''Nectar Protector''' is a <span style="color:#AEAEAE">Common</span> level 21 longsword, purchasable for 2,250 Vel at the [[Intermediate Shop]] in [[Arcadia]]. It has a 12% critical chance and deals 76 damage. When [[Upgrading|upgraded]] to +10, it does 106 damage.
+
+== Trivia ==
+*[[HypoThermic Blade]] has the same sword model as the Nectar Protector, but with a blue-themed color scheme instead, similar to [[Skyprince]].
+*This weapon is often used by low level players for a while due to it being the last purchasable weapon until [[Medic Blade]] at level 36.
+
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:Intermediate Shop]]
+[[Category:Level 21]]
+[[Category:Longsword]]
+[[Category:Shop Item]]
+[[Category:Weapons]]
+[[Category:1HSword]]
+[[Category:Items]]
+[[Category:F1]]

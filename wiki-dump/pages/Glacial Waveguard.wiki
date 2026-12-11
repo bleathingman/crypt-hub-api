@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item_infobox
+|name=Glacial Waveguard
+|image=<gallery>
+GlacialWaveguard.png | Icon
+GlacialFront.png | Front
+GlacialBack.png | Back
+</gallery>
+|type=Armor
+|rarity=Rare
+|level=410
+|def=Clean: 410,560
+Max: 574,784
+|abilities=+26% Health Regeneration
++26% Stamina Regeneration
+|obtain=[[Nautilus Arcwave]]}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Rare}} level 410 Armor dropped by [[Nautilus Arcwave]] in [[Atlantis]]. At base, it provides the player with 410,560 defense, and when upgraded to +15, it provides the playher with 574,784 defense. In addition, it grants the user a +26% health and stamina regeneration buff.
+
+The drop rate of this item is '''1% (1/100)'''.
+
+== Trivia ==
+* This armour was added to the game on '''October 20th, 2025'''.
+
+[[Category:Rare]]
+[[Category:Level 410]]
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Atlantis]]
+[[Category:In Game]]

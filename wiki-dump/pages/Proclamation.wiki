@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item infobox
+|image = <gallery>
+Proclamation.png | Icon
+Proclamation in game.png | In-game
+Proclomation effect.gif | Effect
+</gallery>
+|type = Limited Spear
+|obtain = [[Mega Present]]
+|level = 25
+|rarity = Tribute
+|crit = 25%
+|dmg = 2,025
+|description = ???
+|cost=Tradeable
+|abilities=
+*+30% Health Regeneration
+*+30% Stamina Regeneration
+}}
+==Overview==
+'''{{PAGENAME}}''' is a level 25 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Spear dropped by [[Mega Present]] in [[Arcadia]] during the 2024 Winter Event. It has a 25% critical chance and deals 2,025 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +30% health regeneration buff and a +30% stamina regeneration buff.
+
+The drop rate for this item was 7.5%. 
+<br style="clear:both;" />
+
+==Trivia==
+
+* This weapon has a built-in aura. <small>(See effect for details)</small>
+* Proclamation was made tradeable on '''October 9th, 2026'''.
+[[Category:Event Item]]
+[[Category:Drop Item]]
+[[Category:Tribute]]
+[[Category:Level 25]]
+[[Category:Spear]]
+[[Category:Weapons]]

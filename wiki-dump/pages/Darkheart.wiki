@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Darkheart.png | Icon
+Darkheart in-game.png | In-game
+</gallery>
+|type = [[:Category: Rapier | Rapier]]
+|obtain = [[Ruin Knight]]
+|level = 12
+|rarity = Uncommon
+|crit = 11%
+|dmg = Clean: 25
+Max: 35
+|description = A black rapier with navy blue and red accents.
+|cost=None}}
+
+== Overview ==
+'''Darkheart '''is an <span style="color:#2BAA44">Uncommon</span> level 12 rapier, dropped by [[Ruin Knight]]s in the [[Virhst Woodlands]]. It has an 11% critical chance and deals 25 damage. When [[Upgrading|upgraded]] to +10, it does 35 damage.
+
+The drop rate for this item is 2%
+
+== Trivia ==
+*The guard of this sword resembles the logo of the game Assassin's Creed.
+*This sword is often used to gather mass amounts of uncommon upgrade crystals due to the large swarms of '''Ruin Knight'''s that spawn within the [[Decaying Maze]].
+*This is the strongest uncommon drop from '''Floor 1'''.
+*Named after the weapon from the old roblox Game ''Sword Fights on The Heights'', this weapon was later removed from the old roblox game and on 2017 it was created as a purchasable gamepass.
+[[Category:Drop Item]]
+[[Category:F1]]
+[[Category:Level 12]]
+[[Category:Uncommon]]
+[[Category:Rapier]]
+[[Category:Virhst Woodlands]]
+[[Category:Weapons]]
+[[Category:Items]]

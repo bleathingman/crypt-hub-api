@@ -1,0 +1,33 @@
+{{RotatingFloors|floor=12.5|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = <gallery> 
+Cheese-Dip Slime.png
+</gallery>
+|found = [[Glutton's Lair]]
+|respawn time = 30s
+|hp = 750,000
+|exp = 6,000
+|vel = 5,000-7,000
+|dmg = 30,000
+|drops = 
+*[[Meal Cutter]] [[File:Meal Cutter.png|20x20px]]
+*[[Chef's Tool]] [[File:Chef's Tool.png|20x20px]]
+*[[Cereal Killer]] [[File:Cereal Killer.png|20x20px]]
+*[[Upgrade Crystal]] [[File:Rare Upgrade Crystal.png|20x20px]]
+|type=Mob
+|description=
+}}
+
+==Overview==
+'''{{PAGENAME}}''' is a mob found in the mini-floor [[Glutton's Lair]]. When defeated, it grants the player with 6,000 [[Experience]] and 5,000-7,000 [[Vel]]. They have a 4% chance to drop [[Meal Cutter]] or a [[Upgrade Crystal|Rare Upgrade Crystal]], a 2% chance to drop [[Chef's Tool]], and a 1% chance to drop [[Cereal Killer]].
+
+==Trivia==
+*
+
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:Glutton's Lair]]
+[[Category:F12.5]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]

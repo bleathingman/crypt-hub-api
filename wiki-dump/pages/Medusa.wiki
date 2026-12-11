@@ -1,0 +1,44 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name={{PAGENAME}}
+|image=
+<gallery>
+Medusa.png | Icon
+Medusa in-game.webp | In-game
+</gallery>
+|type=Accessory (Shield)
+|rarity=Legendary
+|level=250
+|def=23,400
+|abilities =
+* 15% Health Regeneration
+* -7% Stamina Regeneration
+|obtain=[[Headless Horseman]]
+}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 250 accessory, dropped by [[Headless Horseman]] in [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow]]. It has 23,400 defense and grants a 15% health and -7% stamina regeneration buff.
+
+The drop rate for this item is 0.1%.
+
+
+== Trivia ==
+
+* It shares the same regeneration stats as [[Tombo]].
+
+*
+
+[[Category:Legendary]]
+[[Category:Accessory]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Shields]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Spooky Hollow]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Level 250]]
+[[Category:Shield]]

@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Mauve.png | Icon
+Mauve1.png | In-game
+</gallery>
+|type=Limited Longsword
+|rarity=Rare
+|level=95
+|dmg=Clean: 1,250
+Max: 2,000
+|crit=8%
+|abilities=*+8% Health Regeneration
+*+8% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 250,000
+|obtain=[[Arcadia Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 95 Longsword , purchasable for 250,000 Vel from the [[Arcadia Exclusive Shop]]. It has a 8% critical chance and does 1,250 damage. When [[Upgrading|upgraded]] to +15, it does 2,000 damage. In addition, it grants the user a +8% health regeneration buff and +8% stamina regeneration buff.
+==Trivia==
+*This item was added to the [[Arcadia Exclusive Shop]] on '''October 16th, 2024'''.
+
+{{OriginalExternalCredits|creator=[https://www.deviantart.com/albinosdoll AlbinosDoll]|source=[https://www.deviantart.com/albinosdoll/art/15-Paypal-Auction-closed-903989424 Original Design]|desc=The creator of this weapon is AlbinosDoll, and it was acquired by AlexLyre.|img=[[File:Original design 10.png|200x140px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Rare]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 95]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

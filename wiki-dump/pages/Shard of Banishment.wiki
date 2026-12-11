@@ -1,0 +1,32 @@
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item infobox
+|name ={{PAGENAME}}
+|image = <gallery>
+Crystal of Banishment.png | Icon 
+</gallery>
+|type = Material
+|rarity = Tribute
+|def = 
+|obtain = [[Eternal Domain Dungeon]] 
+|desc=
+|description=?
+|cost=Untradeable}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Material, dropped by dropped by completing the [[Eternal Domain Dungeon]] during the 2025 Swordburst 2 x Fabled Legacy collaboration.
+
+The drop rate for this item is '''0.02% (1/5,000)''', however, it is guaranteed to drop after completing the dungeon '''250 times''' due to a unique pity system.
+
+*When used, it will give you the [[Realm Banishment]] skill.
+*If you already have the skill, using it will give you 300,000 [[Vel]] instead.
+
+==Trivia==
+* This item was added to the game on '''September 4th, 2025'''.
+* '''September 10th, 2025.''' Pity was reduced from 300 to 250
+
+[[Category:Items]]
+[[Category:Tribute]]
+[[Category:Material]]
+[[Category:Level 0]]
+[[Category:Event Item]]
+[[Category:Event]]

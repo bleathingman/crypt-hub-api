@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Item_infobox|name={{PAGENAME}}|image=<gallery>
+Ancient Data Chip.png | Icon
+Screenshot 2026-10-15 023443.png | Pity
+</gallery>
+|pity|type=Material|rarity=Legendary|level=|obtain=*[[Ra, the Enlightener]]
+*[[Ka, the Mischief]]
+*[[Da, the Demeanor]]|cost=Untradeable}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a {{Legendary}} material dropped by [[Ra, the Enlightener]], [[Ka, the Mischief]] and [[Da, the Demeanor]] in [[Hypersiddia]].
+
+It is specifically used in the [[Wave Defense Forge]] in [[Helmfirth]] to craft the following items: 
+
+* [[Sentence of Order]]{{ItemIcon|image=Sentence of Order.png}}
+* [[Rubricatus's Crimson Aegis]]{{ItemIcon|image=Rubricatus's Crimson Aegis.png}}
+* [[Corrupted Omen]]{{ItemIcon|image=Corrupted Omen.png}}
+* [[Corrupted Opposer]]{{ItemIcon|image=Corrupted Opposer.png}}
+* [[Corrupted Onslaught]]{{ItemIcon|image=Corrupted Onslaught.png}}
+* [[Corrupted Ordinance]]{{ItemIcon|image=Corrupted Ordinance.png}}
+* [[Corrupted Odyssey]]{{ItemIcon|image=Corrupted Odyssey.png}}
+* [[Corrupted Conqueror's Wish]]{{ItemIcon|image=Corrupted Conqueror's Wish.png}}
+* [[Corrupted Svalinn]]{{ItemIcon|image=Corrupted Svalinn.png}}
+
+The drop rate of this item is '''0.5%(1/200)''' from '''Ra, the Enlightener''', '''Ka, the Mischief''' and '''Da, the Demeanor'''. However, it is guaranteed to drop after '''100 kills''' from each mini-boss due to a unique pity system. The pity is independent from each mini-boss.
+
+==Trivia== 
+* This material was added to the game on '''October 13th, 2026'''.
+
+[[Category:Legendary]]
+[[Category:Consumable]]
+[[Category:Items]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:F11]]
+[[Category:Boss Drop]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Hypersiddia]]
+[[Category:Pity]]

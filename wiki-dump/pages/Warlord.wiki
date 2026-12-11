@@ -1,0 +1,52 @@
+{{Mob_infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Warlord.png | In-game
+F12 miniboss 1 2.gif | Old Render
+</gallery>
+|type = Mini-boss
+|found = 
+* [[Sector-235]]
+* [[Domain of the Undoer]]
+|respawn time = 45s
+|hp = 7,500,000
+|dmg = 25,000
+|exp = 35,000
+|vel = 6,000-7,500
+|drops = 
+* [[Flamemour]] [[File:Flamemour.png|20x20px]]
+* [[Superior]] [[File:Superior.png|20x20px]]
+* [[Aoi-tachi]] [[File:Aoi-tachi.png|20x20px]]
+* [[Falchion]] [[File:Falchion.png|20x20px]]
+* [[Justice Halberd]] [[File:Justice Halberd.png|20x20px]]
+* [[Nuclear Sovereign]] [[File:Nuclear Sovereign.png|20x20px]]
+* [[Nuclear Ore]] [[File:Nuclear Ore.png|20x20px]]
+* [[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is an mini-boss found in [[Sector-235]]. When defeated, it grants the player with 35,000 [[Experience]] and can drop [[Flamemour]], [[Superior]], [[Aoi-tachi]], [[Falchion]], [[Justice Halberd]], [[Nuclear Ore]] or [[Legendary Upgrade Crystal]].
+
+== Trivia ==
+* [[Superior]], is the same as the weapon it wields.
+** Despite the boss holding it like a greatsword, it is a longsword and you can dual wield 2 of them.
+* Out of all the 4 mini-bosses, this is the least farmed one likely due to '''Superior''' being the only drop with high value.
+* During '''November 25th, 2023, Warlord's''' xp was buffed from 15,000 to 17,200.
+** It's health was lowered from 8,750,000 to 7,500,000.
+***The xp was further increased to 35,000 during '''May 17th, 2024'''.
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Skills
+! style="text-align:center;" |Description
+|-
+|<span style="color:#ffca28">Virulent Surge</span>
+[[File:VirulentSurge.gif|200px]]
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> 10s
+*<span style="color:#ffca28">Damage:</span> 50,000
+*<span style="color:#ffca28">Description:</span> {{PAGENAME}} will create a toxin area around himself that explodes and increases its range 3 fold to damage players within his domain.
+
+[[Category:Mini-Boss]]
+[[Category:F12]]
+[[Category:Sector-235]]
+[[Category:Mobs]]

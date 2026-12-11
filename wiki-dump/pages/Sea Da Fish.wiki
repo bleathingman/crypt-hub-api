@@ -1,0 +1,23 @@
+{{Mob_infobox
+|name=Sea Da Fish
+|image = 
+<gallery>
+Sea da Fish.png | In-game
+Sea Da Fish.png | Render
+</gallery>
+|type=Mob
+|found=[[Atlantis]]
+|hp=2,350,000
+|exp=24,900
+|dmg=99,000
+|vel=14,000-18,000
+|drops=* [[Tide Breaker]] [[File:Tide Breaker.png|20x20px]]
+* [[Eyes Deep]] [[File:Eyes Deep.png|20x20px]]}}
+== Overview ==
+'''{{PAGENAME}}''' is a mob found in the mini-floor [[Atlantis]]. When defeated, it grants the player with 24,900 [[Experience]] and 14,000-18,000 [[Vel]]. They have a 1% chance to drop [[Tide Breaker]] and [[Eyes Deep]], and a 0.0025% chance to drop [[Curse Atlantis]].
+
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:Atlantis]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

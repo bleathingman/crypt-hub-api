@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Crimson Conflict.png | Icon
+1722935130531.jpg | In-game
+Crimson Model Error.PNG | Release Model
+6 Weapon based on.png | Anime
+</gallery> 
+|type=Bleach (Limited Katana)
+|rarity=Rare
+|level=50
+|dmg=Clean: 450
+Max: 720|crit= 12%|abilities=
+*+3% Stamina Regeneration
+*+3% Health Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 150,000
+|obtain=*[[Arcadia Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 50 Katana, purchasable for 150,000 Vel from the [[Arcadia Exclusive Shop]] in [[Arcadia]]. It has a 12% critical chance and does 450 damage. When [[Upgrading|upgraded]] to +15, it does 720 damage. In addition, it grants the user a +3% stamina regeneration buff and +3% healt regeneration.
+
+==Trivia==
+*This item was added to the [[Arcadia Exclusive Shop]] on '''August 3rd, 2024'''.
+*This weapon is based on '''Retsu Unohana's''' katana.
+*On release, the weapon model was rotated incorrectly with the blade facing left instead of forwards.
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Rare]]
+[[Category:Katana]]
+[[Category:Level 50]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

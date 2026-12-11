@@ -1,0 +1,25 @@
+{{Ability_infobox
+|image=<gallery>
+Heal.png | Model
+Heal (In Use).gif | In-use
+</gallery>
+|type=Defensive
+|obtain=Level 50
+|effect=Regenerates 30% of the user's max health.
+|cost= 40%
+|description=Heal yourself in combat!
+|cooldown=25s}}
+
+==Overview==
+The '''Heal''' is a skill obtained by reaching Level 50.
+
+When used, the skill heals +30% of the player's health in exchange for roughly 40% of the stamina bar.
+
+==Trivia==
+* '''Heal''' was relased on April 8th 2021, 4 days into the [[Egg Realm (SB2 Event)|Egg Realm]] event.
+* This was the first level-unlocked skill to be added since the first four weapon skills, those being [[Sweeping Strike]], [[Downward Smash]], [[Leaping Slash]] and [[Piercing Dash]]. It is also the only one not to be unlocked at level 22.
+* The heart that appears when this skill is used follows the player as they walk.
+* After the addition of [[Summon Tree]] in [[Snowflake Gorge (SB2 Event)|Snowflake Gorge]], many players wanted some sort of health regeneration skill as a sort of counterpart. 
+** The initial idea for the heal skill came from user [https://www.roblox.com/users/918971121/profile hedurive] who wanted a 'heart skill' originally with the intention of it being for Valentine's Day. Many members of the '''Swordburst 2''' discord server seemed to support the idea, eventually getting enough traction for it to be implemented.
+[[Category:Skills]]
+[[Category:Level 50]]

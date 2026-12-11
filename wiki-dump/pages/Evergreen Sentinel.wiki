@@ -1,0 +1,38 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = Evergreen Sentinel
+|image = Sentinel2.png
+|found = *[[Snowflake Gorge (SB2 Event)|Snowflake Gorge]]
+*[[Avalanche Expanse]]
+|respawn time = 30s
+|type = Event Mob
+|hp = 35 Hits
+|exp = 70
+|drops = 
+* [[Icebreaker]] [[File:Icebreaker.png|20x20px]]
+* [[Upgrade Protection Scroll]] [[File:Upgrade Protection Scroll.png|20x20px]]
+* [[Summon Tree]] [[File:Summon Tree.png|20x20px]]
+* [[Green Crafter's Outfit]] [[File:Green Crafter's Outfit.png|20x20px]]
+|vel = 10 - 100
+|dmg=4% HP}}
+==Overview==
+'''Evergreen Sentinel''' was a mob found in [[Snowflake Gorge (SB2 Event)|Snowflake Gorge]] and [[Avalanche Expanse]] in the [[Winter Event 2022 (SB2 Event)|2022 Winter Event]].
+
+It had a 1% drop chance to drop [[Icebreaker]] or an [[Upgrade Protection Scroll]], along with a 0.1% chance to drop [[Summon Tree]], and a 0.075% chance to drop [[Green Crafter's Outfit]].
+
+==Trivia==     
+
+*The mob was a remodel of [[Ra'thae the Ice King]], the [[Avalanche Expanse|Floor 3]] boss, however, this remodel's attack speed animation was faster.
+*From '''Version 148''' and onwards, this mob could drop a limited [[Skills|skill]] called '''Summon Tree'''.
+*This mob was also the only normal mob to drop a skill and was one out of two mobs that dropped skills at the time, the other being [[Ka, the Mischief]] who now shares [[Summon Pistol]] with three other minibosses.
+* This was the only normal mob to drop '''Upgrade Protection Scrolls'''.
+*For the 2022 winter event, it was reintroduced to the '''Avalanche Expanse'''.
+*The [[Green Crafter's Outfit]] drop was added in the 2022 winter event.<br />
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:F1]]
+[[Category:Snowflake Gorge]]
+[[Category:Avalanche Expanse]]
+[[Category:F3]]
+[[Category:Event Mob]]
+[[Category:Winter Event 2022]]

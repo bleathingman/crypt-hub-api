@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Fire Loom Blade.png | Icon
+FireLoom Blade.png | In-game
+</gallery>
+|type = Katana
+|rarity = Uncommon
+|level = 24
+|dmg = Clean: 95
+Max: 133
+|crit = 15%
+|obtain = [[Bushback Tortoise]]
+|description = A fiery orange blade with a transparent light orange outline. The hilt is red and black. The guard is orange.
+}}
+
+==Overview==
+
+'''Fire Loom Blade''' is an <span style="color:#2BAA44">Uncommon</span> level 24 katana, dropped by [[Bushback Tortoise]]s in [[Redveil Grove]]. It has a 15% critical chance and deals 95 damage. When [[Upgrading|upgraded]] to +10, it does 133 damage.
+
+The drop chance for this item is 2%.
+
+== Trivia ==
+* '''Fire Loom Blade''' has the same model as [[Chilling Edge]] and [[Hornit]], but uses different colors.
+**The model for its blade was reused in several other swords, too. For example, [[Sabaku]] and [[Dragon's Bane]].
+*This katana is very useful for newer players that are progressing through '''Floor 2''' and [[Avalanche Expanse|Floor 3]] because it is tied for the strongest weapon from '''Floor 2''' with [[Garnette]], [[Eclipse]] and [[Cyclone Blade]] and is easily obtainable.
+[[Category:Drop Item]]
+[[Category:F2]]
+[[Category:Level 24]]
+[[Category:Katana]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:Redveil Grove]]
+[[Category:Redveil Tower]]

@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Blade of Hallowing Night.png| Icon
+Blade of Hallowing Night IG.png | In-game
+</gallery>
+|type=(Limited Katana)
+|rarity=Rare
+|level=325
+|dmg=Clean: 10,500
+Max: 16,800
+|crit=12%
+|abilities=*+12% Health Regeneration
+*+12% Stamina Regenaration
+|cost=[[File:ShopVelIcon.png|20px]] 2.500,000
+|obtain=[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 325 Katana, purchasable for 2,500,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a 12% critical chance and does 10,500 damage. When [[Upgrading|upgraded]] to +15, it does 16,800 damage. In addition, it grants the user a +12% health regeneration buff and a +12% stamina regeneration buff .
+
+==Trivia ==
+*Due to a mistake in the names prior to the update, this katana  was called "Entangled Thorn" before being fixed later to be called "Blade of Hallowing Night" 
+**Due to a mistake in the pricing prior to the update, this katana was 15,000,000 vel, later to be fixed and made 2,500,000
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''October 10th, 2024'''.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Rare]]
+[[Category:Katana]]
+[[Category:Level 325]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]
+[[Category:F6]]

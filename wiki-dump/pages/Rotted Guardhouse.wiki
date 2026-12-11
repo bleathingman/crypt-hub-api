@@ -1,0 +1,76 @@
+{{Location infobox
+|image = <gallery>
+RottedGuardhouseDoors.png | Entrance
+945abbc79cdc905989114d2b35b7d432.png | Old Entrance
+F4map.png | Old Map
+</gallery>
+|floor = [[Hidden Wilds|F4]]
+|level = 40
+|theme = F4
+|type = Miniboss Dungeon
+|inhabitants = 
+* [[Boneling]]
+* [[Bamboo Spider]]
+* [[Bamboo Spiderling]]
+* [[Dungeon Dweller]]
+* [[File:MinibossIcon.png|20px]] [[Rotling]]
+}}
+== Overview ==
+The '''Rotted Guardhouse''' is the [[Hidden Wilds]]' mini-boss dungeon that contains the mini-boss of the floor, the [[Rotling]]. It can be found in the top left corner of the [[Rotted Ruins]]. It is a huge room with a small corridor leading up to it. Previously, it was a small maze. This location was originally named the '''Rotted Ruins''' but was removed in the first revamp of '''Floor 4''' (January 18th, 2020) and was later re-added in the second revamp (July 31st, 2022) with the new name.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #459329" | Enemy
+! style="text-align:center; background-color: #459329" | Respawn Time
+! style="text-align:center; background-color: #459329" | Health
+! style="text-align:center; background-color: #459329" | Exp
+! style="text-align:center; background-color: #459329" | Damage
+! class="unsortable" style="text-align:center; background-color: #459329" | Vel
+! class="unsortable" style="text-align:center; background-color: #459329" | Drops
+|-
+|[[Bamboo Spiderling]]
+|30s
+|3,000
+|150
+|350
+|50 - 75 
+| -
+|-
+|[[Boneling]]
+|30s
+|6,000
+|230
+|375
+|75 - 100
+|{{ItemIcon|Storm Breaker}}
+|-
+|[[Bamboo Spider]]
+|30s
+|7,750
+|260
+|365
+|100 - 125
+|
+{{ItemIcon|Elfie Blade}}
+|-
+|[[Dungeon Dweller]]
+|30s
+|9,250
+|280
+|300
+|100 - 125
+|{{ItemIcon|Florance}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Rotling]]'''
+|45s
+|28,000
+|500
+|325
+|300-600
+|{{ItemIcon|Frenzy}}{{ItemIcon|Salvaje}} {{ItemIcon|Eterna}}
+|}
+[[Category:F4]]
+[[Category:Locations]]
+[[Category:Hidden Wilds]]
+[[Category:Dungeon]]
+[[Category:level 40]]

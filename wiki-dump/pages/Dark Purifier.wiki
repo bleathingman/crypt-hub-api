@@ -1,0 +1,46 @@
+{{ItemID}}
+{{Item infobox
+|name = Dark Purifier
+|type = Longsword
+|rarity = Legendary
+|dmg = Clean: 1,301
+Max: 2,602
+|abilities = 
+* 4% Health Regeneration
+* 1% Stamina Regeneration
+|obtain = [[Baal, The Tormentor]]
+|level = 100
+|image= <gallery>
+Dark Purifier.png | Icon
+Newdarkpurifier.png | In-game (New)
+DarkPurifierkurowashere.png | In-game (Old)
+Daedric Sword.webp | TESV: Skyrim
+</gallery>
+
+|crit=12%
+|description=}}
+==Overview==
+'''Dark Purifier''' is a <span style="color:#970DAA">legendary</span> level 100 longsword, dropped by [[Baal, The Tormentor]] in [[Transylvania]]. It has a 12% Critical Chance and deals 1,301 damage. When upgraded +20 it deals 2,602 damage. In addition, it grants the user a +4% Health regeneration and a +1% Stamina regeneration buff.
+
+The drop rate for this item is 0.125%
+<br style="clear:both;" />
+
+== Trivia ==
+
+* This weapon's design was taken directly from the [[morrowind:Daedric_Sword|Daedric Sword]] from '''The Elder Scrolls V: Skyrim'''.
+* Upon release, this weapon was incorrectly held backwards.
+* '''Dark Purifier''' has been moved from [[Grim the Overseer]] to '''Baal, The Tormentor'''.
+** This is likely due to low amounts of legendary items the mini-boss drops.
+
+[[Category:F10]]
+[[Category:Drop Item]]
+[[Category:Legendary]]
+[[Category:Level 100]]
+[[Category:Longsword]]
+[[Category:Regeneration]]
+[[Category:Transylvania]]
+[[Category:Weapons]]
+[[Category:Boss Drop]]
+[[Category:Stamina]]
+[[Category:1HSword]]
+[[Category:Health]]

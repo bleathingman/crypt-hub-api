@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Crimson Catastrophe.png | Icon
+1724543396070.jpg | In-game
+</gallery>
+|type=(Limited Katana)
+|rarity=Uncommon
+|level=15
+|dmg=Clean: 31
+Max: 43
+|crit=4%
+|abilities=*+3% Health Regeneration
+*+3% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 13,000
+|obtain=
+*[[Arcadia Exclusive Shop]]
+*[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#2BAA44">Uncommon</span> level 15 Katana, purchasable for 13,000 Vel from the [[Arcadia Exclusive Shop]] or [[Helmfirth Exclusive Shop]]. It has a 4% critical chance and does 31 damage. When [[Upgrading|upgraded]] to +10, it does 43 damage. In addition, it grants the user a +3% health regeneration buff and +3% stamina regeneration buff.
+==Trivia==
+*This item was added to the [[Arcadia Exclusive Shop]] on '''August 24th, 2024'''.
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Uncommon]]
+[[Category:Katana]]
+[[Category:Level 24]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Seraph's star.png | Icon
+Seraph’s Star.jpeg | In-game
+Km_20240721_240p_12f_20240722_083726.gif | In-game GIF
+</gallery>
+|type=Limited Merchant (Limited Longsword)
+|rarity=Legendary
+|level=150
+|dmg=Clean: 2,400
+Max: 4,800|crit=12%|abilities=*+5% Health Regeneration
+*+5% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 10,000,000
+|obtain=*[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 150 Longsword, purchasable for 10,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 12% critical chance and deals 2,400 damage. When [[Upgrading|upgraded]] to +20, it deals 4,800 damage. In addition, it grants the user a +5% health regeneration buff and a +5% stamina regeneration buff.
+
+==Trivia==
+*This weapon was added to the [[Helmfirth Exclusive Shop]] on '''July 21st, 2024'''.
+*This weapon has a built-in aura. <small>(See effect for details)</small>
+
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 150]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

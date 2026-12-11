@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Spirit Shield.png | Icon
+SpiritShieldInGameIcon.PNG | In-game
+</gallery>|type=Accessory (Shield)|rarity=Legendary|level=225|def=22,400
+|abilities = +6% Stamina Regeneration
+|obtain=<s>[[Headless Horseman]]</s>}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 225 accessory, dropped by the [[Headless Horseman]] in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. It has 22,400 defense and grants a 6% stamina regeneration buff.
+
+The drop rate for this item is 0.25%.
+
+== Trivia ==
+
+* This is the only shield to have translucent portions.
+*This shield glows brightly with a white light.
+**The brightness is additive so having 2 shields will be even brighter.
+*For a few months, the level requirements of accessories obtained in '''Spooky Hollow''' did not function correctly which allowed players of any level to equip this shield.   
+
+[[Category:Legendary]]
+[[Category:Accessory]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Shields]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:Spooky Hollow]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Level 225]]
+[[Category:Event Boss Drop]]
+[[Category:Items]]

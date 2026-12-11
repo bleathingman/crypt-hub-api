@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|image = 
+<gallery>
+Kinoko Edge.png | Icon
+KinokoEdge.png | In-game
+</gallery>
+|type = Katana
+|obtain = [[Jelly Wisp]]
+|level = 59
+|rarity = Uncommon
+|crit = 15%
+|dmg = Clean: 584
+Max: 817
+}}
+
+== '''Overview''' ==
+'''Kinoko Edge''' is an <span style="color:#2BAA44">Uncommon</span> level 59 katana, dropped from [[Jelly Wisp|Jelly Wisps]] in [[Entoloma Gloomlands]]. It has a 15% critical chance and deals 584 damage. When [[Upgrading|upgraded]] to +10, it does 817 damage.
+
+The drop rate for this item is 2%.
+
+== '''Trivia''' ==
+* Kinoko (きのこ<span style="color:rgb(84,84,84);font-family:arial,sans-serif;font-size:small;font-weight:400;">)</span> translates from romaji Japanese to English as 'mushroom.'
+* The guard of this weapon makes it look similar to [[Klinge]] and [[Florance]]'s guard.
+*This sword has a near-identical color scheme to [[Zircon Buster]].
+[[Category:Entoloma Gloomlands]]
+[[Category:Drop Item]]
+[[Category:F7]]
+[[Category:Katana]]
+[[Category:Level 59]]
+[[Category:Uncommon]]
+[[Category:Weapons]]

@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Mitsurin Edge.png | Icon
+will.png | In-game
+</gallery>
+|type = Katana
+|obtain = [[Irath the Lion]]
+|level = 40
+|rarity = Rare
+|crit = 15%
+|dmg = Clean: 315
+Max: 504
+|description =
+|cost=None}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 40 katana, dropped from [[Irath the Lion]] in [[Hidden Wilds]]. It has a 15% critical hit chance and deals 315 damage. When [[Upgrading|upgraded]] to +15, it does 504 damage.
+
+The drop rate for this item is 3%.
+
+== Trivia ==
+* This weapon was added in '''v169''' servers on the 31st of July, 2022.
+*This weapon serves to make katanas equal to other weapon classes in '''Floor 4''' as, initially, there was only [[Florance]]. Then, [[Leaf Blade]] was added and, to finish the set of three, '''Mitsurin Edge''' was added.
+*This weapon gets its name from the Japanese word 'mitsurin' which means a dense forest or a jungle. 
+
+[[Category:Drop Item]]
+[[Category:F4]]
+[[Category:Katana]]
+[[Category:Hidden Wilds]]
+[[Category:Level 40]]
+[[Category:Rare]]
+[[Category:Weapons]]
+[[Category:Boss Drop]]
+[[Category:Items]]

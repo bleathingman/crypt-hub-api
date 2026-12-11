@@ -1,0 +1,390 @@
+Every soundtrack in SwordBurst 2, grouped by where it plays. Press play on any track to listen. Composer credits are listed where known.
+
+<tabber>
+|-|Main Floors=
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:14px;align-items:start;">
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #4a5a8a88;background:linear-gradient(180deg,#4a5a8a33,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#4a5a8a,#4a5a8a55);color:#fff;font-size:18px;font-weight:800;">Main Menu <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Bedroom</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Main Menu <span style="font-weight:400;font-size:12px;opacity:0.7;">— ''Retro Future Nights'' by TexnoAXE</span></div>
+<div style="margin-top:4px;">[[File:Main Menu2.mp3]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #4f8a1c88;background:linear-gradient(180deg,#4f8a1c33,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#4f8a1c,#4f8a1c55);color:#fff;font-size:18px;font-weight:800;">[[Virhst Woodlands]] <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Floor 1</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Main Theme <span style="font-weight:400;font-size:12px;opacity:0.7;">— ''Forest Valley'' by DirectorMusic</span></div>
+<div style="margin-top:4px;">[[File:Woodlands.mp3]]</div>
+</div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Boss Dungeon · [[Decaying Maze]] <span style="font-weight:400;font-size:12px;opacity:0.7;">— ''Insidia'' by Aaron Krogh</span></div>
+<div style="margin-top:4px;">[[File:F1 Boss Dungeon.ogg]]</div>
+</div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">[[Arcadia]] <span style="font-weight:400;font-size:12px;opacity:0.7;">— ''Touch the Sky'' by Aaron Krogh</span></div>
+<div style="margin-top:4px;">[[File:Arcadia.ogg]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #a8323288;background:linear-gradient(180deg,#a8323233,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#a83232,#a8323255);color:#fff;font-size:18px;font-weight:800;">[[Redveil Grove]] <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Floor 2</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Main Theme <span style="font-weight:400;font-size:12px;opacity:0.7;">— ''Darkness'' by Aaron Krogh</span></div>
+<div style="margin-top:4px;">[[File:Redveil Grove.ogg]]</div>
+</div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Boss Dungeon · [[Redveil Tower]]</div>
+<div style="margin-top:4px;">[[File:F2dun.mp3]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #2b8fb088;background:linear-gradient(180deg,#2b8fb033,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#2b8fb0,#2b8fb055);color:#fff;font-size:18px;font-weight:800;">[[Avalanche Expanse]] <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Floor 3</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Main Theme <span style="font-weight:400;font-size:12px;opacity:0.7;">— ''Megaboss'' by Aaron Krogh</span></div>
+<div style="margin-top:4px;">[[File:Avalanche Expanse.ogg]]</div>
+</div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Boss Dungeon · [[Frozen Tundra]] <span style="font-weight:400;font-size:12px;opacity:0.7;">— ''A Desperate Fight'' by DirectorMusic</span></div>
+<div style="margin-top:4px;">[[File:F3 Boss Dungeon.ogg]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #2f8a2c88;background:linear-gradient(180deg,#2f8a2c33,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#2f8a2c,#2f8a2c55);color:#fff;font-size:18px;font-weight:800;">[[Hidden Wilds]] <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Floor 4</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Main Theme</div>
+<div style="margin-top:4px;">[[File:Hidden Wilds.ogg]]</div>
+</div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Boss Dungeon · [[Catacombs]]</div>
+<div style="margin-top:4px;">[[File:Dungeon Music.ogg]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #a8925a88;background:linear-gradient(180deg,#a8925a33,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#a8925a,#a8925a55);color:#fff;font-size:18px;font-weight:800;">[[Desolate Dunes]] <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Floor 5</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Main Theme</div>
+<div style="margin-top:4px;">[[File:Desolate Dunes.ogg]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #8a8a8088;background:linear-gradient(180deg,#8a8a8033,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#8a8a80,#8a8a8055);color:#fff;font-size:18px;font-weight:800;">[[Helmfirth]] <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Floor 6</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Main Theme</div>
+<div style="margin-top:4px;">[[File:Helmfirth.ogg]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #8a2a8088;background:linear-gradient(180deg,#8a2a8033,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#8a2a80,#8a2a8055);color:#fff;font-size:18px;font-weight:800;">[[Entoloma Gloomlands]] <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Floor 7</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Main Theme</div>
+<div style="margin-top:4px;">[[File:Entoloma_Gloomlands.ogg]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #d070a088;background:linear-gradient(180deg,#d070a033,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#d070a0,#d070a055);color:#fff;font-size:18px;font-weight:800;">[[Blooming Plateau]] <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Floor 8</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Main Theme</div>
+<div style="margin-top:4px;">[[File:Blooming_Plateau.ogg]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #b0402088;background:linear-gradient(180deg,#b0402033,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#b04020,#b0402055);color:#fff;font-size:18px;font-weight:800;">[[Va' Rok]] <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Floor 9</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Main Theme</div>
+<div style="margin-top:4px;">[[File:Va Rok.ogg]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #5a3a6a88;background:linear-gradient(180deg,#5a3a6a33,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#5a3a6a,#5a3a6a55);color:#fff;font-size:18px;font-weight:800;">[[Transylvania]] <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Floor 10</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Main Theme</div>
+<div style="margin-top:4px;">[[File:Transylvania Main.ogg]]</div>
+</div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">[[Upper Transylvania]] & [[Central Transylvania]]</div>
+<div style="margin-top:4px;">[[File:District Transylvania.ogg]]</div>
+</div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Boss Dungeon · [[Eve Citadel]]</div>
+<div style="margin-top:4px;">[[File:Eve Citadel.ogg]]</div>
+</div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">[[Main Hall Staircase]] & [[Lair of Torment]]</div>
+<div style="margin-top:4px;">[[File:Main Staircase and Lair of Torent.ogg]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #c0204c88;background:linear-gradient(180deg,#c0204c33,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#c0204c,#c0204c55);color:#fff;font-size:18px;font-weight:800;">[[Hypersiddia]] <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Floor 11</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Main Theme <span style="font-weight:400;font-size:12px;opacity:0.7;">— by EpicFishBowl</span></div>
+<div style="margin-top:4px;">[[File:Mainf11.mp3]]</div>
+</div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">[[Disco Ballroom]] <span style="font-weight:400;font-size:12px;opacity:0.7;">— by SIevin</span></div>
+<div style="margin-top:4px;">[[File:Club theme.mp3]]</div>
+</div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">[[Cybernetic Citadel]] <span style="font-weight:400;font-size:12px;opacity:0.7;">— by SIevin</span></div>
+<div style="margin-top:4px;">[[File:Za area.mp3]]</div>
+</div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">[[Lair of Deceit]]</div>
+<div style="margin-top:4px;">[[File:Dungeon theme.mp3]]</div>
+</div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Boss Room · [[Saurus, the All-Seeing]]</div>
+<div style="margin-top:4px;">[[File:Saurus's theme.mp3]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #9a6a3a88;background:linear-gradient(180deg,#9a6a3a33,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#9a6a3a,#9a6a3a55);color:#fff;font-size:18px;font-weight:800;">[[Sector-235]] <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Floor 12</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Main Theme (Lobby)</div>
+<div style="margin-top:4px;">[[File:Sector-235 Lobby.mp3]]</div>
+</div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">[[Sector 01 Entrance]]</div>
+<div style="margin-top:4px;">[[File:Sector 01 Entrance OST.ogg]]</div>
+</div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">[[Marshlands]]</div>
+<div style="margin-top:4px;">[[File:Marshlands OST.ogg]]</div>
+</div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">[[Chamber of the Unknown Lifeform]]</div>
+<div style="margin-top:4px;">[[File:Chamber of the Unknown Lifeform OST.ogg]]</div>
+</div>
+</div>
+</div>
+
+|-|Event Floors=
+<div style="margin:18px 0 10px;font-size:13px;letter-spacing:0.14em;font-weight:800;opacity:0.8;">HALLOWEEN</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:14px;align-items:start;">
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #d0661a88;background:linear-gradient(180deg,#d0661a33,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#d0661a,#d0661a55);color:#fff;font-size:18px;font-weight:800;">[[Spooky Hollow (SB2 Event)|Spooky Hollow]] <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Halloween 2022</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Main Theme</div>
+<div style="margin-top:4px;">[[File:Spooky Hollow.ogg]]</div>
+</div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">[[Elkwood Wilderness]]</div>
+<div style="margin-top:4px;">[[File:Elkwood Wilderness.ogg]]</div>
+</div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Halloween Shop</div>
+<div style="margin-top:4px;">[[File:Halloween Shop.ogg]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #b04a1088;background:linear-gradient(180deg,#b04a1033,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#b04a10,#b04a1055);color:#fff;font-size:18px;font-weight:800;">[[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow]] <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Halloween 2023 & [[Spooky Hollow 2024 (SB2 Event)|2024]]</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Main Theme · Saint Inn</div>
+<div style="margin-top:4px;">[[File:Saint Inn OST.ogg]]</div>
+</div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">[[Wendigo's Refuge]] & [[Facility 01-A]]</div>
+<div style="margin-top:4px;">[[File:Wendigo's Refuge OST.ogg]]</div>
+</div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">[[Mistshroud Glade]]</div>
+<div style="margin-top:4px;">[[File:Mistshroud Glade OST.ogg]]</div>
+</div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">[[Forbidden Catacombs]]</div>
+<div style="margin-top:4px;">[[File:Forbidden Catacombs OST.ogg]]</div>
+</div>
+</div>
+</div>
+<div style="margin:18px 0 10px;font-size:13px;letter-spacing:0.14em;font-weight:800;opacity:0.8;">WINTER</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:14px;align-items:start;">
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #5ab0e088;background:linear-gradient(180deg,#5ab0e033,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#5ab0e0,#5ab0e055);color:#fff;font-size:18px;font-weight:800;">[[Snowflake Gorge (SB2 Event)|Snowflake Gorge]] <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Winter</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Main Theme <span style="font-weight:400;font-size:12px;opacity:0.7;">— by EpicFishBowl</span></div>
+<div style="margin-top:4px;">[[File:Snowflaker.mp3]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #6a8ad088;background:linear-gradient(180deg,#6a8ad033,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#6a8ad0,#6a8ad055);color:#fff;font-size:18px;font-weight:800;">[[Frosty Fields 2024|Frosty Fields]] <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Winter 2024</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Main Theme</div>
+<div style="margin-top:4px;">[[File:Frosty Fields Soundtrack.ogg]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #3a6aa088;background:linear-gradient(180deg,#3a6aa033,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#3a6aa0,#3a6aa055);color:#fff;font-size:18px;font-weight:800;">[[Permafrost Purgatory]] <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Winter</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">[[Terror Incarnātus, The Eldritch Unbound|Terror Incarnātus]]'s Theme <span style="font-weight:400;font-size:12px;opacity:0.7;">— by Chrythm</span></div>
+<div style="margin-top:4px;">[[File:NBC_Boss_Theme.mp3]]</div>
+</div>
+</div>
+</div>
+<div style="margin:18px 0 10px;font-size:13px;letter-spacing:0.14em;font-weight:800;opacity:0.8;">OTHER EVENTS</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:14px;align-items:start;">
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #5a5a7a88;background:linear-gradient(180deg,#5a5a7a33,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#5a5a7a,#5a5a7a55);color:#fff;font-size:18px;font-weight:800;">[[Catacombs (Powers Event)|Catacombs]] <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Powers Event · Jan 2019</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Main Theme</div>
+<div style="margin-top:4px;">[[File:Sword_Burst_2_Floor_-EVENT_JAN_2019-.mp3]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #3a9a5a88;background:linear-gradient(180deg,#3a9a5a33,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#3a9a5a,#3a9a5a55);color:#fff;font-size:18px;font-weight:800;">[[Eternal Domain]] <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">+ [[Eternal Domain Dungeon|Dungeon]]</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Main Theme</div>
+<div style="margin-top:4px;">[[File:Eternal Domain.mp3]]</div>
+</div>
+</div>
+</div>
+
+|-|Wave Defense=
+<div style="margin:0 0 12px;padding:10px 14px;border-radius:10px;background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.1);font-size:14px;">Music from [[The Between]]. Ordinary waves play the main theme of the floor they take place on (see the Main Floors tab). Bosses and [[The Between#Special Waves|special waves]] have their own tracks, listed here with each special wave's roll chance.</div>
+<div style="margin:18px 0 10px;font-size:13px;letter-spacing:0.14em;font-weight:800;opacity:0.8;">BOSSES</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:14px;align-items:start;">
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #7a52c888;background:linear-gradient(180deg,#7a52c833,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#7a52c8,#7a52c855);color:#fff;font-size:18px;font-weight:800;">Expedition Bosses <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Waves 25 · 50 · 75 · 100</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">[[Vaelith, the Riftborn|Vaelith]], [[Aegor, Warden of the Deep|Aegor]] & [[Nythrane, the Hollow Flame|Nythrane]] <span style="font-weight:400;font-size:12px;opacity:0.7;">— shared boss theme</span></div>
+<div style="margin-top:4px;">[[File:Wave Defense Boss Theme.ogg]]</div>
+</div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">[[Rubricatus, The Sentinel of Order|Rubricatus]] <span style="font-weight:400;font-size:12px;opacity:0.7;">— wave 100</span></div>
+<div style="margin-top:4px;">[[File:Wave Defense Rubricatus.ogg]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #b0305088;background:linear-gradient(180deg,#b0305033,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#b03050,#b0305055);color:#fff;font-size:18px;font-weight:800;">Final Waves <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">End of the run</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Final Waves</div>
+<div style="margin-top:4px;">[[File:Wave Defense Final Waves.ogg]]</div>
+</div>
+</div>
+</div>
+<div style="margin:18px 0 10px;font-size:13px;letter-spacing:0.14em;font-weight:800;opacity:0.8;">SPECIAL WAVES</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:14px;align-items:start;">
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #B03B0088;background:linear-gradient(180deg,#B03B0033,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#B03B00,#B03B0055);color:#fff;font-size:18px;font-weight:800;">Lava <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">20%</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Lava Wave</div>
+<div style="margin-top:4px;">[[File:Wave Defense Lava.ogg]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #729EA388;background:linear-gradient(180deg,#729EA333,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#729EA3,#729EA355);color:#fff;font-size:18px;font-weight:800;">Horde <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">19%</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Horde Wave</div>
+<div style="margin-top:4px;">[[File:Wave Defense Horde.ogg]]</div>
+</div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Awakened Horde</div>
+<div style="margin-top:4px;">[[File:Wave Defense Awakened Horde.ogg]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #3b335888;background:linear-gradient(180deg,#3b335833,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#3b3358,#3b335855);color:#fff;font-size:18px;font-weight:800;">Blackout <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">17%</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Blackout Wave</div>
+<div style="margin-top:4px;">[[File:Wave Defense Blackout.ogg]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #1ECEFF88;background:linear-gradient(180deg,#1ECEFF33,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#1ECEFF,#1ECEFF55);color:#fff;font-size:18px;font-weight:800;">Meme <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">14%</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Meme Wave</div>
+<div style="margin-top:4px;">[[File:Wave Defense Meme.ogg]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #B6AD8888;background:linear-gradient(180deg,#B6AD8833,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#B6AD88,#B6AD8855);color:#fff;font-size:18px;font-weight:800;">Wisp <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">11%</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Wisp Wave</div>
+<div style="margin-top:4px;">[[File:Wave Defense Wisp.ogg]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #1AB0C188;background:linear-gradient(180deg,#1AB0C133,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#1AB0C1,#1AB0C155);color:#fff;font-size:18px;font-weight:800;">Tempest <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">8%</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Tempest Wave</div>
+<div style="margin-top:4px;">[[File:Wave Defense Tempest.ogg]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #4214B688;background:linear-gradient(180deg,#4214B633,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#4214B6,#4214B655);color:#fff;font-size:18px;font-weight:800;">Rift <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">6%</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Rift Wave</div>
+<div style="margin-top:4px;">[[File:Wave Defense Rift.ogg]]</div>
+</div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Rift Boss</div>
+<div style="margin-top:4px;">[[File:Wave Defense Rift Boss.ogg]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #AC333388;background:linear-gradient(180deg,#AC333333,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#AC3333,#AC333355);color:#fff;font-size:18px;font-weight:800;">Bob <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">5%</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Bob Wave</div>
+<div style="margin-top:4px;">[[File:Wave Defense Bob.ogg]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #c08a2088;background:linear-gradient(180deg,#c08a2033,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#c08a20,#c08a2055);color:#fff;font-size:18px;font-weight:800;">Awakened <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Special variant</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Awakened</div>
+<div style="margin-top:4px;">[[File:Wave Defense Awakened.ogg]]</div>
+</div>
+</div>
+</div>
+
+|-|Rotating & Boss Floors=
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:14px;align-items:start;">
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #b062a888;background:linear-gradient(180deg,#b062a833,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#b062a8,#b062a855);color:#fff;font-size:18px;font-weight:800;">[[Eternal Garden]] <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Rotating</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Main Theme</div>
+<div style="margin-top:4px;">[[File:Eternal Garden Soundtrack 2.mp3]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #a08a1088;background:linear-gradient(180deg,#a08a1033,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#a08a10,#a08a1055);color:#fff;font-size:18px;font-weight:800;">[[Glutton's Lair]] <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Rotating</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Main Theme</div>
+<div style="margin-top:4px;">[[File:Dinner with Luigi.mp3]]</div>
+</div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">[[The Meatball's Feast]]</div>
+<div style="margin-top:4px;">[[File:The Meatball Feast Sound.mp3]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #108aa088;background:linear-gradient(180deg,#108aa033,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#108aa0,#108aa055);color:#fff;font-size:18px;font-weight:800;">[[Atlantis]] <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Rotating</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Main Theme <span style="font-weight:400;font-size:12px;opacity:0.7;">— by KoiPaul</span></div>
+<div style="margin-top:4px;">[[File:AtlantisMainFloor.mp3]]</div>
+</div>
+</div>
+<div style="margin:0 0 14px;border-radius:12px;overflow:hidden;border:1px solid #6a5ad088;background:linear-gradient(180deg,#6a5ad033,rgba(0,0,0,0.25));">
+<div style="padding:10px 14px;background:linear-gradient(90deg,#6a5ad0,#6a5ad055);color:#fff;font-size:18px;font-weight:800;">[[Atheon's Realm|Atheon]] <span style="float:right;font-size:12px;font-weight:700;opacity:0.9;padding-top:4px;">Boss Floor</span></div>
+<div style="padding:8px 14px;border-top:1px solid rgba(255,255,255,0.08);">
+<div style="font-weight:700;font-size:14px;">Main Theme</div>
+<div style="margin-top:4px;">[[File:Atheon's Realm Theme.ogg]]</div>
+</div>
+</div>
+</div>
+
+</tabber>
+
+==Trivia==
+
+*The music for '''Arcadia''', the dungeon theme of '''Floor 1''' and the main themes for '''Floors 2 and 3''' were made by Aaron Krogh. In order, they use his songs ''Touch the Sky (292)'', ''Insidia (295-B), Darkness (55-A)'' and ''Megaboss (208-B)''. These songs are royalty free.
+*The music used in '''Redveil Grove''' has a slightly different instrumental to the original soundtrack.
+*The main menu theme uses the song ''Retro Future Nights'' by TexnoAXE, a royalty free composer.
+*The music of '''Snowflake Gorge''' and '''Hypersiddia''' is made by '''[https://www.roblox.com/users/1390415574/profile EpicFishBowl].'''
+
+*The boss dungeon of '''Floor 3''' uses <nowiki/>''A Desperate Fight'' by DirectorMusic. It was composed for the game.
+*The main theme of '''Floor 1''' use<nowiki/>s ''Fo''<nowiki/>''rest Valley'' by DirectorMusic. It was also composed for the game.
+*DirectorMusic made a third, a<nowiki/>nd u<nowiki/>nused soundtrack, ''Frosty Dungeons.'' It is assumed that this was going to be used for '''Floor 3's''' Second Dungeon Theme.
+
+*'''Disco Ballroom''' and '''Cybernetic Citadel''' were made by '''[https://www.roblox.com/users/76999375/profile SIevin]''', an ex Dev from sb2, all the other songs used in sb2 are original, despite the ones mentioned in the trivia and the ones made by '''[https://www.roblox.com/users/1390415574/profile EpicFishBowl].'''
+*The '''Atlantis''' soundtrack was created by '''[https://www.roblox.com/users/2297291946/profile KoiPaul]''', who also makes fan-made soundtracks for sb2.
+*'''[[Terror Incarnātus, The Eldritch Unbound|Terror Incarnātus's]]''' soundtrack was created by '''[https://www.roblox.com/users/65001136/profile Chrythm],''' who is also the creator of [https://www.roblox.com/games/428375933/The-Legend-of-The-Bone-Sword-RPG#ropro-quick-search '''The Legend of The Bone Sword'''].
+
+[[Category:Information]]

@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Item infobox
+| type = Rapier
+| rarity = Uncommon
+|image = <gallery>
+Limbo.png | Icon
+Limbo-IG.png | In-game
+</gallery>
+|obtain =
+*[[Enraged Lingerer]] 
+*[[Fishrock Spider]]
+|dmg = Clean: 864
+Max: 1,209
+|crit = 11%
+|level = 78
+|description = A rapier with black and orange colouring. 
+}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is an <span style="color:#2BAA44">Uncommon</span> level 78 rapier, dropped by [[Enraged Lingerer|Enraged Lingerers]] and [[Fishrock Spider|Fishrock Spiders]] in [[Va' Rok]]. It has an 11% critical chance and does 864 damage. When [[Upgrading|upgraded]] to +10, it does 1,209 damage.
+
+The drop rate for this item is 2%
+<br style="clear:both;" />
+
+== Trivia ==
+* This rapier is named after Limbo in Catholic theology. It is the afterlife condition of those who die in original sin without being assigned to the Hell of the Damned.
+** Simply put, Limbo is the 'neutral' afterlife, being neither Heaven nor Hell.
+[[Category:Rapier]]
+[[Category:Uncommon]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:F9]]
+[[Category:Level 78]]
+[[Category:Va' Rok]]

@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Heavy Death-Metal.png | Icon
+Axe in game.jpg| In-game
+Heavy Death-Metal Render.jpg| Render
+Heavy Death-Metal Concept Art.png| Concept Art
+</gallery>
+|type= (Limited Axe (Greatsword))
+|rarity=Tribute
+|level=400
+|dmg=Clean: 30,000
+Max: 60,000
+|crit=35%
+|abilities=*+40% Health Regeneration
+*+40% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 200.000.000
+|obtain=[[Spooky Hollow Shop#2024|Hollow Shopkeeper]] }}
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 400 Greatsword, purchasable for 200,000,000 Vel from the [https://swordburst2.fandom.com/wiki/Spooky_Hollow_Shop#2024 Hollow Shopkeeper] . It has a 35% critical chance and does 30,000 damage. When [[Upgrading|upgraded]] to +20, it does 60,000 damage. In addition, it grants the user a +40% health regeneration buff and +40% stamina regeneration buff.
+==Trivia==
+* The design of this weapon was made by '''Sokzerro''' specifically for the game '''Swordburst 2'''.
+**Its conceptual design was posted on '''September 14th, 2024''' as a poll to decide whether it would be added to the game, on the Discord server.
+* In the design created by its maker, the word 'Seven' was written below the hilt, something that was not added.
+* '''{{PAGENAME}}''' has similar stats as [[Night's Nexus]], despite the fact that it has double the price as Night's Nexus.
+** As of '''December 2nd, 2024''', it has been buffed and is comparable to [[Dimensional Core]].
+* '''{{PAGENAME}}''' has a unique design that is different from any other Tributes in the game.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Level 280]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

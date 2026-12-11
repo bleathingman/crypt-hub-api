@@ -1,0 +1,50 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Hallowing Eye.png | Icon
+HallowEveScythe.png | In-game (Current Animation)
+HallowingEyeInGameIcon.PNG | In-game (Old)
+HallowingEyeFanart.png | Fanart
+</gallery>
+| type = Limited Scythe
+| level = 225
+| rarity = Legendary
+| crit = 18%
+| dmg = Clean: 4,569
+Max: 9,138
+| obtain = <s>[[Headless Horseman]]</s>
+| abilities =
+* +9% Health Regeneration
+* +11% Stamina Regeneration
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 225 scythe, dropped by the [[Headless Horseman]] in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. It has an 18% critical chance and does 4,569 damage. When [[Upgrading|upgraded]] to +20, it does 9,138 damage. In addition, it grants the user a +9% health and 11% stamina regeneration buff.
+
+The drop rate for this item is 0.25%
+
+==Trivia==
+
+* Many of the most powerful weapons on higher floors are scythes.
+*Along with [[Dark Harvest]], this is tied as the fifth scythe to be added, [[Cataclysm]] was first, with [[Misery's End]] and [[Bone Reaper]] being tied for second, [[Permafrost]] being added fourth, and [[Meteor Depths]] arriving seventh.
+*The name of this item is often abbreviated to ''"hallow"'' or ''"hallowing"'', though people sometimes call it "''hallowing''" to avoid confusion with [[Hallow's Remnant]], [[Hallow Merchant]] and [[Hallow's Shield]].
+*The blade being orange in color shows up in [[Meteor Depths]], <s>the weapon this one helps to make.</s>
+*Despite its level and damage being reverted, both of its regeneration values were nerfed from 11% to 9%.
+*Even though It is called '''Hallowing Eye''', there is no eye to be seen in the design.
+*This scythe has been buffed in version 182
+
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Scythe]]
+[[Category:Regeneration]]
+[[Category:Legendary]]
+[[Category:Boss Drop]]
+[[Category:Stamina]]
+[[Category:Spooky Hollow]]
+[[Category:Health]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Level 225]]
+[[Category:Weapons]]

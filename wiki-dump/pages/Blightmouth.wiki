@@ -1,0 +1,26 @@
+{{Mob infobox
+|found = [[Entoloma Gloomlands]]
+|hp = 21,000
+|dmg = 525
+|respawn time = 30s
+|exp = 170
+|drops =
+*[[Dawnbreaker]] [[File:Dawnbreaker.png|20x20px]]
+|vel = 30 - 135
+|image = Blightmouth.png|type=Mob}}
+
+== Overview ==
+
+The '''Blightmouth''' is a mob  in the [[Entoloma Gloomlands]] dungeon. It has a 2% chance of dropping [[Dawnbreaker]].
+
+== Strategy ==
+In the rooms where it is located, it is possible to hit it without getting damaged. To do this you must either stay on the mushrooms and find a spot where your sword can hit the '''Blightmouth'''<nowiki/>'s hitbox or stay on top of the tower-like structures and find a safe spot. This also works with the [[Snapper]] due to it also having a tall and big hitbox.
+<br style="clear:both;" />
+
+== Trivia ==
+* Its body and long neck strongly resemble a giraffe while its head resembles the head of an anteater or elephant.
+* This mob can escape rooms by attacking while moving forward, making it harder to escape.
+[[Category:Mobs]]
+[[Category:F7]]
+[[Category:Entoloma Gloomlands]]
+[[Category:Dungeon]]

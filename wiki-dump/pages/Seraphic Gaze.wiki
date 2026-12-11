@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item_infobox|name=Seraphic Gaze|type=Longsword|rarity=Legendary|level=110|dmg=Clean: 1,480
+Maxed: 2,960|crit=12%|obtain=[[Grim the Overseer]]|image=<gallery>
+Seraphic Gaze.png | Icon
+SeraphicIngame.png | In-game
+Seraphic Gaze Concept Art.png | Concept Art
+</gallery>|abilities=*-2% Health Regeneration
+*6% Stamina Regeneration}}
+==Overview ==
+'''Seraphic Gaze''' is a level 110 <span style="color:#970DAA">Legendary</span> longsword dropped by [[Grim the Overseer]] in [[Transylvania]]. It has a 12% critical chance and deals 1,480 damage. When upgraded to +20, it does 2,960 damage. In addition, it grants the user a +6% stamina regeneration buff but inflicts a -2% health regeneration debuff.
+
+The drop rate for this item is 0.25%.
+==Trivia==
+*'''Seraphic Gaze''' was designed by [https://www.roblox.com/users/95235908/profile TriZZby (supercarlothetitan)].
+*Like [[Obsidian Shadowblade]], this sword is ten levels higher than the other '''Transylvanian''' <span style="color:#970DAA">Legendaries</span>.
+*Judging by its golden color and blade shape, this seems to be a stronger version of [[Retribution]].
+**This sword's blade is also very similar to [[Deity's Might|Deity's Might's]] head.
+
+[[Category:F10]]
+[[Category:Drop Item]]
+[[Category:Legendary]]
+[[Category:Level 110]]
+[[Category:Longsword]]
+[[Category:Regeneration]]
+[[Category:Transylvania]]
+[[Category:Weapons]]
+[[Category:Boss Drop]]
+[[Category:Stamina]]
+[[Category:1HSword]]
+[[Category:Health]]
+[[Category:Items]]

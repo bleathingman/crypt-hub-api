@@ -1,0 +1,26 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Demonic Pelt Armor.png | Icon
+Demonic_Front.png| In-game (Front)
+Demonic_Back.png | In-game (Back)
+</gallery>
+|type = Armor
+|obtain = [[Helmfirth Armor Shop]]
+|level = 55
+|rarity = Common
+|def = Clean: 3,904
+Max: 5,465
+|cost=[[File:ShopVelIcon.png|20px]] 40,000
+|description=Scalemail made from a mighty demon's scales and skin.}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#AEAEAE">Common</span> level 55 armor, purchasable for 40,000 [[Vel]] in [[Helmfirth]]. At base, it has 3,904 defense. When [[Upgrading|upgraded]] to +10, it provides the player with 5,465 defense.
+
+[[Category:Armor]]
+[[Category:Level 55]]
+[[Category:Common]]
+[[Category:Shop Item]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Items]]

@@ -1,0 +1,31 @@
+{{unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = Dark Frost Goblin.png
+|found = *[[Frosty Fields 2024]]
+*[[Frosty Fields|Frosty Fields 2023]]
+*[[Old Helmfirth]]
+*[[Crystalline Cavern]]
+|respawn time = 30s
+|hp = 30 Hits
+|exp = 100
+|vel = 150-200
+|dmg=3%
+|drops = 
+*[[Snowblade]] [[File:Snowblade.png|20x20px]]
+*[[Akuma Fuyu]] [[File:Akuma Fuyu.png|20x20px]]
+*[[TwinSpear]] [[File:TwinSpear.png|20x20px]]
+*[[Christmas Wish]] [[File:Christmas Wish.png|20x20px]]
+|type=Event Mob
+|description=
+}}
+
+==Overview==
+'''{{PAGENAME}}''' is a mini-boss in [[Frosty Fields 2024|Frosty Fields]], found in [[Old Helmfirth]] and [[Crystalline Cavern]]. When defeated, it grants the player with 100 [[Experience]] and 150-200 [[Vel]].
+
+==Trivia==
+
+[[Category:Event Mini-Boss]]
+[[Category:Event]]
+[[Category:Frosty Fields]]
+[[Category:Mobs]]

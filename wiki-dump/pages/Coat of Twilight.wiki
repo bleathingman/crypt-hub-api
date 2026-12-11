@@ -1,0 +1,44 @@
+{{ItemID}}
+{{Item infobox
+|type = Armor
+|obtain = [[Rahjin the Thief King]]
+|level = 12
+|def = Clean: 124
+Max: 173
+|image = <gallery>
+Coat of Twilight.png | Icon
+CoatOfTwilightFront.png | In-game (Front)
+CoatOfTwilightBack.png | In-game (Back)
+SBO Mist.jpg | SBO
+</gallery>
+|rarity = Uncommon
+|description = 
+|cost=None}}
+
+== Overview ==
+'''Coat of Twilight''' is an <span style="color:#2BAA44">Uncommon</span> level 12 armor, dropped by [[Rahjin the Thief King]] in the [[Virhst Woodlands]]. At base, it has 124 defense. When upgraded to +10, it provides the player 173 defense.
+
+The drop rate for this item is 6%.
+
+== Trivia ==
+*'''Coat of Twilight''' is a returning item from ''Swordburst Online'', originally named ''Mist Cloak''.
+**''Mist Cloak'' is the exact same asset used in ''SAO:Project Eternity''.
+**''Mist Cloak'' was an event item, obtainable through the completion of a certain requirement.
+*Before an early update, this item's name was ''Coat of Midnight''.
+** This was named after the set of armor that ''Kirito'' donned in the ''SAO'' anime series. It was changed for copyright reasons.
+*** In the actual series, the armor ''Kirito'' donned beneath his cloak was the [[Light Fields Armor]]. Before it was retextured, '''Coat of Twilight''', replaced it with [[Novice Armor|Blue Novice Armor]].
+* The first retexture of this armor had a striking resemblance to the ''SOLDIER'' Outfit from Final Fantasy VII which was worn by many high-class veteran soldiers, including the character ''Zack Fair''.
+*This armor is generally made obsolete by [[Kobold Iron Armor]], which provides the player with an equal amount of defense but can be purchased from [[Novice Shop]] in [[Arcadia]] and can be easily upgraded.
+* This is the best armor obtainable in '''Virhst Woodlands'''.
+*Despite being called '''Coat of Twilight''', this armor did not look at all like a coat for a good period of time.
+**This was because of an update that changed various armor textures to avoid copyright issues with the game.
+**This was later adjusted again on January 13th, 2022.
+
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Uncommon]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Level 12]]
+[[Category:Boss Drop]]
+[[Category:Items]]

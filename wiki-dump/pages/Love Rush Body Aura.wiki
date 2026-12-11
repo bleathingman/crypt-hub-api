@@ -1,0 +1,28 @@
+{{NoItem}}
+{{Unobtainable}}
+<i>Not to be confused with the [[Eternal Love Chest|Love Rush Aura]].</i>
+{{Item infobox
+|type = Body Aura
+|obtain = [[Burst Store]]
+|cost = <div style="color:#AB8C42;"><s>300</s> [[File:RobuxIcon.png|15px]]
+|rarity = Rare
+|level = 1
+|image = <gallery>
+Love Rush Body Aura..png | Icon
+Love Rush.png | Icon 2
+Love Rush BA.png | In-game Photo
+RushLove.gif | In-game GIF
+</gallery>
+|description=4 Love!}}
+
+==Overview==
+<b>Love Rush Body Aura</b> is a <span style="color:#117CAE">Rare</span> level 1 accessory, was purchasable for 300R$ in the [[Burst Store]].
+
+== Trivia==
+
+[[Category:Accessory]]
+[[Category:Rare]]
+[[Category:Level 1]]
+[[Category:Aura]]
+[[Category:Event Item]]
+[[Category:Items]]

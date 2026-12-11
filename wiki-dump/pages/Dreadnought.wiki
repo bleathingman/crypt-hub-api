@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Item_infobox
+|name=Dreadnought
+|type=Stave <small>(Spear)</small>
+|rarity=Legendary
+|level=100
+|dmg=Clean: 1,301
+Max: 2,602
+|crit=21%
+|abilities=
+*+4% Health Regeneration
+*+8% Stamina Regeneration
+|cost=
+|obtain=[[Grim the Overseer]]
+|description=A sinister staff, used to practice dark and taboo arts long ago. Its great magic power has long since faded, but it is still sharp enough to be used as a spear. The remains of the power it once had can still boost the wielder.
+|image=<gallery>
+Dreadnought.png | Icon
+DreadnoughtInGame.png | In-game
+F12 old spear 1 1.png | Old Render
+</gallery>}}
+== Overview ==
+'''Dreadnought''' is a <span style="color:#970DAA">legendary</span> level 100 stave dropped by [[Grim the Overseer]] in [[Transylvania]]. It deals 1,301 damage and has a 21% critical chance. When [[Upgrading|upgraded]] to +20, it deals 2,602 damage. In addition, it also grants a +4% Health regeneration buff and a +8% Stamina regeneration buff.
+
+This is used in crafting [[Pneuma]]. [[File:Pneuma.png|25x25px]]
+
+The drop rate for this item is 0.25%.
+
+== Trivia ==
+* This is the first "stave" added to the game and the first spear added, tied with [[Techanicality]].
+** It is also the first <span style="color:#970DAA">legendary</span> spear, being added with '''Techanicality'''.
+*This weapon was one of the first spears added before this type of weapon was officially released.
+
+[[Category:Stave]]
+[[Category:Legendary]]
+[[Category:Level 100]]
+[[Category:Regeneration]]
+[[Category:Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Spear]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Items]]
+[[Category:Weapons]]

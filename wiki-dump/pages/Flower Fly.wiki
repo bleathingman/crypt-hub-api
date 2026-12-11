@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name=Flower Fly
+|image=<gallery>
+Flower Fly.png| Icon
+Flower Fly in game.webp| In-game
+</gallery>
+|type=Limited Greatsword
+|rarity=Common
+|level=75
+|dmg=Level Based
++10 per level
+|crit=10%
+|abilities=+1% Health Regeneration
++1% Stamina Regeneration
+|obtain=[[Broken Bearus]]}}
+
+== Overview ==
+'''Flower Fly''' is a <span style="color:#AEAEAE">Common</span> level 75 Greatsword dropped by [[Broken Bearus]] in [[Arcadia]] during the 2025 Valentines Event. It has a 10% Crit chance and does damage based on the player's level. This weapon can not be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a 1% health and stamina regeneration buff.
+
+The drop rate for this item is 1%.
+
+[[Category:Level 75]]
+[[Category:Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Greatsword]]
+[[Category:Common]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]
+[[Category:Damage Scaling]]
+[[Category:Weapons]]

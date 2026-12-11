@@ -1,0 +1,30 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Silent Finale.png | Icon
+Silent FinaleIn Game.png | In-game
+</gallery>|type=SBO Limited Greatsword|rarity=Tribute|level=200|dmg=Clean: 4,425
+Maxed: 8,850|crit=40%|abilities=*+25% Health Regeneration
+*+25% Stamina Regeneration|cost=[[File:ShopVelIcon.png|20px]] 40,000,000|obtain=[[Helmfirth Exclusive Shop]]}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 200 Greatsword, purchasable for 40,000,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a 40% critical chance and does 4,425 damage. When [[Upgrading|upgraded]] to +20, it does 8,850 damage. In addition, it grants the user a +25% health regeneration buff and +25% stamina regeneration buff.
+
+== Trivia ==
+
+* This item was added to the [[Helmfirth Exclusive Shop]] on '''August 17th, 2024'''.
+*Many people believe that this weapon is the '''demon-slaying sword (Danma's Sword)''' wielded by '''Asta''', the protagonist of '''Black Clover''', but in reality, it has nothing to do with '''Danma's Sword'''.
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Level 200]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

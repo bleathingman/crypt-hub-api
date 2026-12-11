@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Butterfly Shield.png| Icon
+Butterfly shield in game.png| In-game
+</gallery>
+|type = Limited Accessory (Shield)
+|rarity = Tribute
+|level = 300
+|def = 37,000
+|cost = [[File:ShopVelIcon.png|20px]] 57,500,000
+|obtain = 
+*<s>[[Arcadia Exclusive Shop]]
+*[[Helmfirth Exclusive Shop]]</s>
+|description =
+|name={{PAGENAME}}
+|abilities=*+25% Health regeneration
+*+25% Stamina regeneration
+}}
+
+==Overview==
+'''{{PAGENAME}}''' is a level 300 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Shield, purchasable for 57,500,000 [[Vel]] from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has 37,000 defense and grants a +25% health and stamina regeneration buff.
+<br style="clear:both;" />
+
+==Trivia==
+
+* '''Butterfly Shield''' was designed by Kakurikun (Endless_Eternal), years ago as it was supposed to be a shield that can be dropped in Floor 12.
+* This item was removed from the [[Helmfirth Exclusive Shop]] during '''July 14th, 2024'''.
+
+
+
+[[Category:Tribute]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Shield]]
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Level 300]]
+[[Category:Helmfirth]]
+[[Category:Arcadia]]
+[[Category:Limited Merchant]]
+[[Category:Items]]

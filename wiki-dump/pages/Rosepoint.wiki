@@ -1,0 +1,48 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Rosepoint.png | Icon
+roseingame.png | In-game
+Rosepointart2.png | Fan Art
+</gallery>
+| type = Rapier
+| level = 200
+| rarity = Legendary
+| crit = 11%
+| dmg = Clean: 3,662
+Max: 7,324
+| obtain = [[Duality Reaper]]
+| abilities =
+* +5% Health Regeneration
+* +5% Stamina Regeneration
+| description = }}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 200 rapier, dropped by [[Duality Reaper]] in [[Hypersiddia]]. It has an 11% critical chance and does 3,662 damage. When [[Upgrading|upgraded]] to +20, it does 7,324 damage. In addition, it grants the user +5% health and stamina regeneration.
+
+This is used in crafting [[Ancient Storm]]. [[File:Ancient Storm(updated).png|25x25px]]
+
+The drop rate for this item is 0.125%.
+
+== Trivia ==
+* This sword's model was originally made by [https://www.roblox.com/users/309775741/profile YatoFett] but then altered later by [https://www.roblox.com/users/104541778/profile ProtoSenpaii] and [https://www.roblox.com/users/728412017/profile rbuny] to be more detailed.
+** The original '''Rosepoint''' had a darker, more purpleish blade and had no floral details.
+* This rapier had the most versions of remodels before being added to the game.
+*This sword is often just referred to as 'Rose' 
+**This could be often confused with the '''Rose Aura''' from the [[Heart Chest]]
+*This sword seems to be a more powerful variant of [[Rosemary]], having a similar name and similar color scheme.
+
+[[Category:Rapier]]
+[[Category:Legendary]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Regeneration]]
+[[Category:Mini-Boss Drop]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Level 200]]
+[[Category:Items]]

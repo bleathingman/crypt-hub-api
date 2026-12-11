@@ -1,0 +1,42 @@
+{{ItemID}}
+
+{{Item infobox
+|name = Divine Decree
+| image = <gallery>
+Divine Decree.png | Icon
+DivineDecree1.png  | In-game
+Divine Decree in game.png  | In-game (Old)
+</gallery>
+| type = Da Hamma (Hammer (Greatsword))
+| level = 375
+| rarity = Legendary
+| crit = 25%
+|dmg=Clean: 22,000
+Max: 44,000
+| obtain = [[Rekindled Unborn]]
+| abilities =
+*  20% Health Regeneration
+*  20% Stamina Regeneration
+| description =}}
+==Overview==
+<b>Divine Decree</b> is a level 375 <span style="color:#970DAA">Legendary</span> Greatsword dropped by [[Rekindled Unborn]] in [[Undershroud]]. It has a 25% critical chance and deals 22,000 damage. When [[Upgrading|upgraded]] to +20, it deals 44,000 damage. In addition, it grants the user a +20% health regeneration buff and a +20% stamina regeneration buff.
+
+The drop rate for this weapon is '''0.1% (1/1,000)'''.
+
+==Trivia==
+
+* This item appears to have the exact same stats as [[Widow's Kiss]]
+** These two items are also the only ones to have the same stats and level as well as dropping from the same boss ([[Rekindled Unborn]])
+*This item was added to [[Rekindled Unborn|Rekindled Unborn's]] drop pool on '''October 20th, 2024'''.
+[[Category:Legendary]]
+[[Category:Items]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Helmfirth]]
+[[Category:F6]]
+[[Category:Level 375]]

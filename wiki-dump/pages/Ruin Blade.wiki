@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|type = Greatsword
+|image = <gallery>
+Ruin Blade.png | Icon
+Ruinedblade.PNG | In-game
+</gallery>
+|dmg = Clean: 66
+Max: 105
+|crit = 18%
+|rarity = Rare
+|level = 15
+|obtain = [[Ruined Kobold Lord]]
+|cost=
+|description=}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 15 greatsword, dropped by the [[Ruined Kobold Lord]] in the [[Virhst Woodlands]]. It has an 18% critical chance and deals 66 damage. When [[Upgrading|upgraded]] to +15, it does 105 damage.
+
+The drop rate for this item is 1.5%.
+
+== Trivia ==
+
+* This is a smaller version of one of the '''Ruined Kobold Lord'''<nowiki/>'s swords.
+
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Mini-Boss Drop]]
+[[Category:Rare]]
+[[Category:Greatsword]]
+[[Category:Level 15]]
+[[Category:2HSword]]
+[[Category:Weapons]]

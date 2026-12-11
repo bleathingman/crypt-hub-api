@@ -1,0 +1,30 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Crystalerium Blade.png | Icon
+Crystallieum.PNG | In-Game
+</gallery>
+|type = Greatsword
+|obtain = [[Helmfirth Weapon Shop]]
+|level = 52
+|rarity = Common
+|crit = 18%
+|dmg = Clean: 445
+Max: 623
+|cost=[[File:ShopVelIcon.png|20px]] 23,750
+|description = A blade, infused with a crystal's gleam. It doesn't share the same durability, however.}}
+
+==Overview==
+'''Crystalerium Blade''' is a <span style="color:#AEAEAE">Common</span> level 52 greatsword, purchasable for 23,750 [[Vel]] from the [[Helmfirth Weapon Shop]] in [[Helmfirth]]. It has an 18% critical chance and does 445 damage. When [[Upgrading|upgraded]] to +10, it does 623 damage.
+
+==Trivia==
+*'''Crystalerium Blade''' was added to the Floor 6 weapon shop in Version 56 update on '''November 28th, 2017'''.
+*The handguard of '''Crystalerium Blade '''is identical to that of [[Slate]].
+[[Category:Common]]
+[[Category:F6]]
+[[Category:Greatsword]]
+[[Category:Helmfirth]]
+[[Category:Level 52]]
+[[Category:Shop Item]]
+[[Category:Weapons]]
+[[Category:2HSword]]

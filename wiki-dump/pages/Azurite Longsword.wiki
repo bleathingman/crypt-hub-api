@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Azurite Longsword.png | Icon
+Screen_Shot_2017-12-10_at_8.18.57_PM.png|In-game
+</gallery>
+|type = Longsword
+|obtain = [[Smashroom the Mushroom Behemoth]]
+|level = 65
+|rarity = Rare
+|crit = 12%
+|dmg = Clean: 652
+Max: 1,043
+|description=A mid-sized longsword coated in azurite. It has several neon blue details.}}
+
+== Overview ==
+'''Azurite Longsword''' is a <span style="color:#117CAE">Rare</span> level 65 longsword, dropped from [[Smashroom|Smashroom the Mushroom Behemoth]] in [[Entoloma Gloomlands]]. It has a 12% critical chance and deals 652 damage. When [[Upgrading|upgraded]] to +15, it does 1,043 damage.
+
+This is used in crafting [[Void Collider]]. [[File:Void Collider.png|25x25px]]
+
+The drop rate for this item is 3%.
+== Trivia ==
+*'''Azurite Longsword''' is the strongest longsword obtainable from the '''Entoloma Gloomlands'''.
+*This sword has a near-identical color scheme to [[Vitreous]].
+*The sword is often bought by collectors because of its unique appearance and how it drops from a boss.
+*Azurite is a dark-blue colored copper mineral which has a very similar color to this sword.
+*Strangely, this sword is the same level as the legendary [[Durendal]] despite only being rare.
+** It shares this trait with [[Scarlet Katana]], the other <span style="color:#117CAE">Rare</span> drop.
+*Both the pommel and handle of this sword seem to show up in the sword it crafts, [[Void Collider]]. 
+**The semblance is lessened because [[Void Collider]] is a combination of several swords but twisted . 
+
+[[Category:Drop Item]]
+[[Category:Entoloma Gloomlands]]
+[[Category:F7]]
+[[Category:Level 65]]
+[[Category:Longsword]]
+[[Category:Rare]]
+[[Category:Weapons]]
+[[Category:Boss Drop]]
+[[Category:1HSword]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Items]]

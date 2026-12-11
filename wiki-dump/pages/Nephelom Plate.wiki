@@ -1,0 +1,41 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.5|type=item}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Nephelom Plate.png | Icon
+Nephelom Plate front.png | In-game (Front)
+Nephelom Plate back.png | In-game (Back)
+Nephelom Plate side.png | In-game (Side)
+</gallery>
+|type = Exclusive Armor
+|rarity = Legendary
+|level = 375
+|def = Clean: 375,000
+Max: 525,000
+|obtain = [[Meatball Abomination]]
+|abilities=
+* +30% Health Regeneration
+* +8% Stamina Regeneration
+|desc=|cost=None}}
+==Overview==
+'''{{PAGENAME}}''' was a <span style="color:#970DAA">Legendary</span> level 375 armor, dropped by [[Meatball Abomination]] in [[Glutton's Lair]].  At base, it provides the player with 375,000 defenses, and when [[Upgrading|upgraded]] to +20, it provides the player with 525,000 defense. In addition, it grants the user +30% health and +8% stamina regeneration.
+
+The drop rate for this item is 0.125%.
+
+==Trivia==
+*This armor has slightly better regeneration and defense than [[Kugachi Platemail]], despite being the same level.
+
+[[Category:Level 375]]
+[[Category:Mini-Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Armor]]
+[[Category:Legendary]]
+[[Category:F12.5]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:Glutton's Lair]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]

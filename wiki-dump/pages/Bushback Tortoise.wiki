@@ -1,0 +1,43 @@
+{{Mob infobox
+|image = 
+<gallery>
+tortoise.png| Current
+Bushback Tortoise AB.png |Ayana's Birthday
+</gallery>
+|found = * [[Redveil Grove]]
+* [[Entrance Ruins]]
+|type = Mob
+|respawn time = 15s
+|exp = 110
+|vel = 45 - 50
+|dmg = 150
+|drops = 
+* [[Sunset Relic]] [[File:Sunset Relic.png|20x20px]]
+* [[Fire Loom Blade]] [[File:Fire Loom Blade.png|20x20px]]
+|hp = 1,500
+|description = Giant green and brown tortoise with a yellow-orange bush on its back and orange petals around its head. Its eyes and mouth glow yellow.
+}}
+==Overview==
+The '''Bushback Tortoise''' is a mob found in [[Redveil Grove]]. It has 1,500 HP and spawns every 30 seconds.
+
+When defeated, the player will obtain 110 [[Experience]] and 45 - 50 [[Vel]]. It has a 2% chance to drop the [[Fire Loom Blade]] or [[Sunset Relic]].
+
+==Trivia ==
+* The '''Bushback Tortoise''' is very difficult to loop due to its huge size.
+*This is the only regular mob in '''Floor 2''' to drop an uncommon item.
+** It is also the only mob on '''Floor 2''' that drops a katana.
+*Despite being a tortoise, it appears to have no shell.
+*Due to its only drop, the '''Fire Loom Blade''', being identical in stats to [[Eclipse]], the main boss' weapon drop, the '''Bushback Tortoise''' is better for newer players to farm for a weapon upgrade as it is easier to kill.
+*The only part of the '''Bushback Tortoise''' that is touching the ground is the bottom side of its head.
+*The [[BushBack Blade]] shares the term ''''BushBack'''<nowiki/>' with this mob.
+** Though it does not drop it.
+*Despite b<nowiki/>eing a type of reptile, the '''Bushback Tortoise''' appears to be more similar to a plant.
+*This mob can be easily farmed by standing next to the feet of one of the statues in the wall and swinging a long sword. The Tortoise will walk over and get stuck on the wall allowing you to hit it.
+**This works best with a low-hitting sword such as a katana with the ninja animation pack or a rapier with dynamic animations turned on. Be warned, standing too close to the edge will still allow it to attack you.
+
+[[Category:Mobs]]
+[[Category:F2]]
+[[Category:Dungeon]]
+[[Category:Redveil Tower]]
+[[Category:Redveil Grove]]
+[[Category:Reptile]]

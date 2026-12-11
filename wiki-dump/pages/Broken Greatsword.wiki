@@ -1,0 +1,22 @@
+{{ItemID}}
+{{Item_infobox|name=Broken Greatsword|type=Longsword|rarity=Uncommon|level=94|dmg=Clean: 1,148
+Maxed: 1,607|crit=12%|obtain=[[Guard Hound]]|image=<gallery>
+Broken Greatsword.png | Icon
+Broken Greatsword ingame.png | In-game
+</gallery>|}}
+==Overview==
+Broken Greatsword is an <span style="color:#2BAA44">Uncommon</span> level 94 longsword dropped by [[Guard Hound|Guard Hounds]] in [[Transylvania]]. It has a 12% critical chance and deals 1,148 damage. When upgraded to +10, it does 1,607 damage.
+
+The drop rate for this item is 2%.
+==Trivia==
+*Contrary to its name, '''Broken Greatsword''' is used as a longsword, this is because the blade is partially broken.
+*The '''Broken Greatsword''' has clipping issues at its tip, making it possible to see through its model.
+[[Category:Uncommon]]
+[[Category:Level 94]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Items]]

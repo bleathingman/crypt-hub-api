@@ -1,0 +1,28 @@
+{{Unavailable|type=boss|desc=The [[w:c:Roblox:Roblox Heroes (2018)|Roblox Heroes event]] is over.}}{{Mob infobox
+|image = <gallery>
+Orc.png | In-Game
+Better orc.png | Badge
+</gallery>
+|found = [[Destroyed Arcadia]]
+|hp = 140 Hits
+|exp = 55
+|respawn time = 60s
+|drops =
+[https://www.roblox.com/catalog/1829328892/Galactic-Helm Galactic Helm] [[File:Galactic Helm.png|20x20px]] (Roblox Item)
+|vel = 50 - 136
+|dmg=10% HP|type=Event Boss}}
+
+== Overview ==
+The <b>{{PAGENAME}}</b> was the boss of [[Destroyed Arcadia]], part of the Roblox Heroes event. When defeated, the player would receive 55 Experience. They would also acquire the [https://www.roblox.com/catalog/1829328892/Galactic-Helm Galactic Helm], along with a badge.
+
+== Trivia ==
+* This boss was the only boss to have no drops alongside with [[Orc King]], the other event boss. 
+** In return, when defeated, the player was granted the '''Galactic Helm''' and a '''badge''', in courtesy of the event.
+[[Category:Mobs]]
+[[Category:Event Boss]]
+[[Category:Boss]]
+[[Category:Unavailable]]
+[[Category:Event]]
+[[Category:Destroyed Arcadia]]
+[[Category:Event Mob]]
+[[Category:Mob]]

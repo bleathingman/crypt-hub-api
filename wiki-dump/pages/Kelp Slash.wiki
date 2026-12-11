@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Kelp Flash.png | Icon
+9449f121-564f-4cd4-8421-0db4b62ceb34-1.png | In-game
+</gallery>
+|type=Limited Merchant (Limited Longsword)
+|rarity=Rare
+|level=50
+|dmg=Clean: 415
+Max: 664
+|crit=14%
+|abilities=*3% Health Regeneration
+*3% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 50,000
+|obtain=*[[Arcadia Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 50 Longsword, purchasable for 50,000 Vel from the [[Arcadia Exclusive Shop]] in [[Arcadia]]. It has a 14% critical chance and does 415 damage. When [[Upgrading|upgraded]] to +15, it does 664 damage. In addition, it grants the user a +3% health regeneration buff and +3% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Arcadia Exclusive Shop]] on '''July 14th, 2024'''.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Rare]]
+[[Category:Longsword]]
+[[Category:Level 65]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Limited Merchant]]
+[[Category:Weapons]]

@@ -1,0 +1,32 @@
+{{Mob infobox
+|found = * [[Avalanche Expanse]]
+* [[Frozen Tundra]]
+|type = Mob
+|respawn time = 30s
+|exp = 170
+|vel = 40 - 60
+|drops = *[[Deep Freeze]] [[File:Deep Freeze.png|20x20px]]
+*[[Freezing Point]] [[File:Freezing Point.png|20x20px]]
+*[[Endeavor]] [[File:Endeavor.png|20x20px]]
+|hp = 3,650
+|dmg = 150
+|image = <gallery>
+elemental.png | Original
+BdayIceElemental.png | Loneageedon
+</gallery>
+}}
+
+== Overview ==
+The '''Ice Elemetal''' is a mob found in the [[Avalanche Expanse]]. It has 3,650 HP and spawns every 30 seconds.
+
+When defeated, the player will obtain 170 [[Experience]] and 40 - 60 [[Vel]]. It has a 2% chance to drop [[Deep Freeze]] or [[Freezing Point]].
+
+== Trivia ==
+
+* Despite being quite small, this has the highest HP of any regular enemy in the '''Avalanche Expanse'''.
+
+[[Category:Mobs]]
+[[Category:F3]]
+[[Category:Frozen Tundra]]
+[[Category:Avalanche Expanse]]
+[[Category:Dungeon]]

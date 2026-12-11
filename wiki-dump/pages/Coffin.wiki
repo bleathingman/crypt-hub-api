@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Coffin.png | Icon
+Coffins.png | In-game
+</gallery>
+| type = Accessory (Shield)
+|level = 82
+|def = 675
+|abilities =
+* +20% Health Regeneration
+* -7% Stamina Regeneration
+| rarity = Rare
+|obtain = [[Gargoyle Reaper]]
+}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 82 accessory, dropped by the [[Gargoyle Reaper]]. It has 675 defense and grants a +20% health regeneration buff but inflicts a -7% stamina regeneration debuff.
+
+The drop rate for this item is 1.5%.
+
+== Trivia ==
+*'''Coffin''' is a possible reference to the guild logo of the infamous player-killing guild featured in the Sword Art Online anime known as "Laughing Coffin".
+* This item used to be an <span style="color:#2BAA44">Uncommon</span>. Oddly, it had a drop chance of 1%, which was the same as a <span style="color:#117CAE">Rare</span>.
+* This accessory grants the third highest health regeneration of any accessory in the game, after the [[Crimson Wings]] and [[Crown of Thorns]].
+** Its -7% stamina debuff can easily be negated by using [[Festive Cape]], [[Skull Mask]] or [[Stamina Regen Necklace]]. It can also be negated by using weapons or armors with high stamina regeneration.
+***If the stamina debuff is extremely offputting, two good alternatives are the [[Crimson Field Cape]] (which has 1% less health regeneration and no defense but has no stamina regeneration debuff) and the '''Crimson Wings''' (which has 1% more health regeneration but no defense).
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Accessory]]
+[[Category:F9]]
+[[Category:Va' Rok]]
+[[Category:Mini-Boss Drop]]
+[[Category:Rare]]
+[[Category:Health]]
+[[Category:Debuff]]
+[[Category:Items]]
+[[Category:Stamina]]

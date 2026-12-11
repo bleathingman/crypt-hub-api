@@ -1,0 +1,29 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image =Wolf (3).png
+|found = *[[Spooky Hollow (SB2 Event)|Spooky Hollow]]
+*[[Elkwood Wilderness]]
+|respawn time = 30s
+|hp = 30 Hits
+|exp = 40
+|drops = [[Phantom Shard]] [[File:Phantom Shard.png|20x20px]]
+|vel = 25 - 50
+|type=Event Mob
+|dmg=4% HP}}
+
+== Overview ==
+'''{{PAGENAME}}''' was a mob found in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. When defeated, it had a 1.5% chance to drop [[Phantom Shard]].
+
+==Trivia==
+
+* This mob was a translucent and recolored version of the [[Virhst Woodlands|Floor 1]] mini-boss [[Dire Wolf]].
+* This was one of the first three mobs to actually emit light. The others were the [[Mutated Pumpkin]] and [[Stone Gargoyle]].
+
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Spooky Hollow]]
+[[Category:Wolf]]
+[[Category:Elkwood Wilderness]]
+[[Category:Mob]]
+[[Category:Event Mob]]

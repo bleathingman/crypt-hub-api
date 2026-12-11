@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Devil's Advocate.png | Icon
+DevilsAdvocateingameicon.PNG | In-game
+</gallery>
+| type = Rapier
+| level = 250
+| rarity = Legendary
+| crit = 11%
+| dmg = 11,112
+| obtain = [[Headless Horseman]]
+| abilities =
+*  3% Health Regeneration
+*  22% Stamina Regeneration
+| description =}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 250 rapier, dropped by the [[Headless Horseman]]. It has an 11% critical chance and does 11,112 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a 3% health and 22% stamina regeneration buff.
+
+The drop rate for this item is 0.1%.
+
+== Trivia ==
+*This weapon is very powerful compared to the other level 250 [https://swordburst2.fandom.com/wiki/Item_Database#Rapiers_ rapiers], which deal only 5,556 base damage. which is why this weapon cannot be upgraded, along with the other [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow]] Legendaries.
+
+[[Category:Legendary]]
+[[Category:Rapier]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Spooky Hollow]]
+[[Category:Mini-Boss Drop]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Boss Drop]]
+[[Category:Items]]
+[[Category:Level 250]]

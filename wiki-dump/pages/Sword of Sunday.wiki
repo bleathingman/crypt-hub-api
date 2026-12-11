@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|type=Limited Greatsword
+|rarity=Rare
+|level=55
+|dmg=Clean: 555
+Max: 888
+|abilities=
+*+4% Health Regeneration 
+*+1% Stamina Regeneration 
+|crit=18%
+|obtain=[[Egg Mimic]]
+|image=<gallery>
+SundayBlade.png | Icon
+SwordofSundayIngame.png | In-game
+</gallery>
+|description=
+|cost=None}}
+
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 55 greatsword that was dropped by [[Egg Mimic]] in [[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]. It has an 18% critical chance and deals 555 damage. When [[Upgrading|upgraded]] to +15, it does 888 damage. In addition, it grants the user a +4% health regeneration and +1% stamina regeneration buff.
+
+The drop rate for this item is 1%.
+
+==Trivia==
+
+[[Category:Weapons]]
+[[Category:Greatsword]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Rare]]
+[[Category:Drop Item]]
+[[Category:Level 55]]
+[[Category:Stamina]]
+[[Category:Regeneration]]
+[[Category:2HSword]]
+[[Category:Health]]
+[[Category:Egg Realm 2023]]
+[[Category:Items]]
+[[Category:Egg Realm]]

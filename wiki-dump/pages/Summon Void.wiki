@@ -1,0 +1,25 @@
+{{Ability infobox
+|name=Summon Void
+|image=<gallery>
+Summon Void.png | Icon
+Summon Void In-game gif.gif | In-Game effect
+</gallery>
+|type=Offensive
+|obtain=[[The Between#Reward Chest|Reward Chest]] in [[The Between]]
+|cost=15%
+|cooldown=30s
+|damage= x0.12
+|description=Summon a swirling void of dark energy, on contact pulls nearby enemies into its center and trapping them for a few seconds.}}
+
+== Overview ==
+'''Summon Void''' is a skill from the [[The Between#Reward Chest|Reward Chest]] after defeating [[Rubricatus, The Sentinel of Order]] on Hard difficulty in [[The Between]]. When used, it summon a swirling void of dark energy, on contact pulls nearby enemies into its center and trapping them for a few seconds, during those seconds, it deals damage equal to 0.12 of your weapon’s damage and consumes '''15%''' of the stamina bar and has a '''30 second''' cooldown.
+
+The drop rate for this item is '''0.4%''' on Hard.
+
+'''As it is a skill, it cannot be traded.'''
+
+[[Category:Drop Item]]
+[[Category:Skills]]
+[[Category:Drop]]
+[[Category:The Between]]
+[[Category:Wave Defense]]

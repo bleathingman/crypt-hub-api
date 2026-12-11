@@ -1,0 +1,30 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Borik's Mask.png | Icon
+Boriksingame.png| In-game
+</gallery>
+|type = Accessory (Mask)
+|abilities =
+*+6% Health Regeneration
+*+6% Stamina Regeneration
+|rarity = Rare
+|obtain = [[Borik the BeeKeeper]]
+|level=24}}
+==Overview==
+<b>Borik's Mask</b> is a <span style="color:#117CAE">Rare</span> level 24 accessory dropped from [[Borik the BeeKeeper]] in [[Redveil Grove]]. It grants a +6% health regeneration and +6% Stamina Regeneration buff to its wearer.
+
+The drop chance of this item is 3%.
+==Trivia==
+*It is currently the only mask dropped by a boss.
+
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:F2]]
+[[Category:Redveil Grove]]
+[[Category:Boss Drop]]
+[[Category:Rare]]
+[[Category:Level 24]]
+[[Category:Health]]
+[[Category:Stamina]]

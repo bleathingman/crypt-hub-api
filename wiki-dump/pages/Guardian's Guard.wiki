@@ -1,0 +1,27 @@
+{{ItemID}}
+{{Item_infobox|name=Guardian's Guard|type=Greatsword|rarity=Rare|level=145|dmg=Clean: 2,050
+Maxed: 3,280|crit=18%|obtain=[[Watcher]]|image=<gallery>
+Guardian's Guard.png | Icon
+Guardian's Guard ingame.png | In-game
+</gallery>|abilities=+4% Stamina Regeneration}}
+==Overview==
+Guardian's Guard is a <span style="color:#117CAE">Rare</span> level 145 greatsword dropped by [[Watcher|Watchers]] in [[Hypersiddia]]. It has an 18% critical chance and deals 2,050 damage. When upgraded to +15, it does 3,280 damage. In addition, it grants the user a +4% Stamina regeneration buff.
+
+The drop rate for this item is 1%.
+<br style="clear:both;" />
+
+==Trivia==
+
+* Oddly, '''Guardian's Guard''' has a metallic, brassy style, contrasting the neon, cyberpunk theme seen in other weapons from '''Hypersiddia'''.
+* The strange name of this sword was given to it by [https://www.roblox.com/users/101291900/profile Atomic].
+
+[[Category:Drop Item]]
+[[Category:F11]]
+[[Category:Greatsword]]
+[[Category:Rare]]
+[[Category:Hypersiddia]]
+[[Category:Weapons]]
+[[Category:2HSword]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Level 145]]

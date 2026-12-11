@@ -1,0 +1,42 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.25|type=item}}
+{{Item_infobox
+|name=Leaf Longsword
+|type=Longsword
+|rarity=Rare
+|level=350
+|dmg=Clean: 11,915 
+Maxed: 19,064
+|crit=12%
+|obtain=[[Eternal Blossom Knight]]
+|image=<gallery>
+Leaf Longsword.png | Icon
+Leaf Longsword In-game.png | In-game
+</gallery>
+|abilities=
+*+16% health regeneration
+*+16% stamina regeneration
+}}
+
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 350 Longsword dropped by [[Eternal Blossom Knight]] in [[Eternal Garden]]. It has a 12% critical chance and deals 11,915 damage. When upgraded to +15, it deals 19,064 damage. In addition, it grants the user a +16% health regeneration buff and a +16% stamina regeneration buff.
+
+The drop rate for this item is '''1% (1/100)'''.
+
+==Trivia==
+*
+
+[[Category:Items]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Eternal Garden]]
+[[Category:Level 350]]
+[[Category:Rare]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:F12.25]]

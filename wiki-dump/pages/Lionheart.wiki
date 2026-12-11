@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Lionheart.png | Icon
+Lionheartingame.PNG | In-Game
+</gallery>
+|type = Greatsword
+|obtain = [[Advanced Shop]]
+|level = 36
+|rarity = Common
+|crit = 18%
+|dmg = Clean: 225
+Max: 315
+|cost=[[File:ShopVelIcon.png|20px]] 9,000
+|description=A greatsword named after the person which popularised its style.}}
+
+== Overview ==
+'''Lionheart '''is a <span style="color:#AEAEAE">Common</span> level 36 greatsword, purchasable for 9,000 [[Vel]] at the [[Advanced Shop]] in [[Arcadia]]. It has an 18% critical chance and deals 225 damage. When [[Upgrading|upgraded]] to +10, it does 315 damage.
+==Trivia==
+*'''Lionheart'''<nowiki/>'s name may be derived from ''Herald Lionheart'', an NPC, in the game ''Shard Online''.
+**It may also be named after '''Richard the Lionheart''', a historical king often referenced in the stories of Robin Hood.
+* This weapon is somewhat similar in appearance to the ''Wolfknight's Greatsword'' from the game series ''Dark Souls''.
+ 
+[[Category:Advanced Shop]]
+[[Category:Common]]
+[[Category:F1]]
+[[Category:Greatsword]]
+[[Category:Shop Item]]
+[[Category:Level 36]]
+[[Category:2HSword]]
+[[Category:Weapons]]

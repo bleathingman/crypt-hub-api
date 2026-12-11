@@ -1,0 +1,51 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.25|type=item}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Abyss Sentinel.png | Icon
+Abyss Sentinel Front.png | In-game (Front)
+Abyss Sentinel Back.png | In-game (Back)
+Abyss Sentinel Left Side.png | In-game (Left)
+Abyss Sentinel Right Side.png | In-game (Right)
+</gallery>
+|type = Exclusive Blossom (Armor)
+|rarity = Tribute
+|level = 415
+|def = Clean: 589,286
+Max: 825,000
+|obtain = [[Azeis, Spirit of the Blossom]]
+|abilities=
+* +35% Health Regeneration
+* +50% Stamina Regeneration
+|desc=
+|cost=None}}
+
+==Overview==
+
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 415 armor, dropped by [[Azeis, Spirit of the Blossom]] in [[Eternal Garden]].  At base, it provides the player with 589,286 defense, and when [[Upgrading|upgraded]] to +20, it provides the player with 825,000 defense. In addition, it grants the user +35% health and +50% stamina regeneration.
+
+The drop rate of this item is '''0.004% (1/25,000)'''.
+<br style="clear:both;" />
+
+==Trivia==
+* This item was added to [[Azeis, Spirit of the Blossom|Azeis, Spirit of the Blossom's]] drop pool on '''February 24th, 2025'''.
+*This is the '''third strongest''' armor in the game (as of '''October 20th, 2025'''), having 74,999 more defense than (which is now '''fourth'''); [[Desenorator]].
+**'''Abyss Sentinel''' has more defense than [[Desenorator]] likely because it doesn't have a pity system.
+*This armor is superseded by [[Obsidian Titan]]; which has 112,503 more defense than '''Abyss Sentinel'''. =
+*This armor used to give the most stamina regeneration out of any armor in the game along with [[Desenorator]] but was later dethroned by [[Hallow Christmas]]
+
+
+[[Category:Level 400]]
+[[Category:Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Armor]]
+[[Category:Tribute]]
+[[Category:F12.5]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:Eternal Garden]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]

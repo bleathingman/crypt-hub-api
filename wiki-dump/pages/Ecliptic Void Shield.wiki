@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Ecliptic Void Shield.webp | Icon
+Ecliptic Void ShieldINGAME.png | In-game
+Ecliptic Void Shield in game.gif | In-game GIF
+</gallery>
+|type = Shield <small>(Accessory)</small>
+|rarity = Tribute
+|level = 375
+|def = 127,500
+|obtain = [[Helmfirth Exclusive Shop]]
+|description =
+|name={{PAGENAME}}
+|abilities=*+18% Health regeneration
+*+60% Stamina regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 300,000,000
+}}
+
+==Overview==
+'''{{PAGENAME}}''' is a level 375 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] accessory, purchasable for 300,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]]. It gives 127,500 defense, and grants a +18% health regeneration buff and a +60% stamina regeneration buff.
+
+==Trivia==
+
+* This item was added to the [[Helmfirth Exclusive Shop]] on '''May''' '''31st, 2026'''.
+* This item used to give the highest amount of stamina regeneration for an accessory, beating the previous highest of 50% from the [[Carrot Cartridge Belt]].
+** This has now been dethroned by [[Corrupted Svalinn]], which was added on '''October 13th, 2026''', and beats it by +10% stamina regeneration.
+
+[[Category:Tributes]]
+[[Category:Accessory]]
+[[Category:Level 375]]
+[[Category:Tribute]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Items]]

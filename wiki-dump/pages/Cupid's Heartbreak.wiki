@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name=Cupid's Heartbreak
+|image=<gallery>
+Cupid's Heartbreak.png| Icon
+CupidHearthscythephaseroom.png | Icon (Current Animation)
+Cupid's heartbreak.png| In-game (Old)
+Cupid's Heartbreak aura effect.gif| Aura effect
+</gallery>
+|type=Limited Scythe
+|rarity=Tribute
+|level=275
+|dmg=Level Based
++80 per level
+|crit=35%
+|abilities=+20% Health Regeneration
++20% Stamina Regeneration
+|obtain=[[Broken Bearus]]}}
+
+== Overview ==
+'''Cupid's Heartbreak''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 275 Scythe dropped by [[Broken Bearus]] in [[Arcadia]] during the 2025 Valentines Event. It has a 35% Crit chance and does damage based on the player's level. This weapon can not be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a 20% health and stamina regeneration buff.
+
+The drop rate for this item is 0.065%.
+==Tribute==
+
+[[Category:Level 275]]
+[[Category:Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Scythe]]
+[[Category:Tributes]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]
+[[Category:Damage Scaling]]
+[[Category:Weapons]]

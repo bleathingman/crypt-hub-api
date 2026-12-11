@@ -1,0 +1,24 @@
+{{Mob infobox
+|image = Batting.png
+|found = *[[Va' Rok]]
+*[[Mount Braith]]
+*[[Mount Misery]]
+|hp = 41,000
+|dmg = 700
+|respawn time = 30s
+|exp = 213
+|drops = [[Gladius]] [[File:Gladius.png|20x20px]]
+|vel = 50 - 100
+|description = A severed eye, infused with malice from an unknown source.|type=Mob}}
+
+==Overview==
+The '''Batting Eye '''is a mob found in [[Va' Rok]]. When defeated, it grants the player with 213 [[Exp|Experience]] and has a 2% chance to drop [[Gladius]].
+<br style="clear:both;" />
+
+== Trivia ==
+* This mob can detect players from a long distance when compared to other mobs.
+* It may be based on the Eye Bat in the Gravity Falls Franchise.
+[[Category:F9]]
+[[Category:Mobs]]
+[[Category:Va' Rok]]
+[[Category:Mob]]

@@ -1,0 +1,53 @@
+{{ItemID}}
+{{Item infobox
+|name = Endless Light
+|image = <gallery>
+Endless Light.png | Icon
+EndlessLight.png | In-game
+NonEndingLite.png | Fan Art
+</gallery>
+|type = Rapier
+|rarity = Legendary
+|level = 150
+|dmg = Clean: 2,168
+Max: 4,336
+|abilities =
+* +4% Health Regeneration
+* +4% Stamina Regeneration
+|crit = 11%
+|obtain = [[Ra, the Enlightener]]
+|description = An long, intricate, shining rapier with a primarily white and blue colour scheme, setting it apart from the other Hypersiddian swords.}}
+
+== Overview ==
+'''Endless Light''' is a <span style="color:#970DAA">Legendary</span> level 150 Rapier, dropped by [[Ra, the Enlightener]] in [[Hypersiddia]]. It has an 11% critical chance and deals 2,168 damage. When upgraded to +20, it does 4,336 damage. In addition, it grants the user +4% health and stamina Regeneration buffs.
+
+This is used in crafting [[Redemption]]. [[File:Redemption.png|25x25px]]
+
+The drop rate for this item is 0.125%.
+
+== Trivia ==
+* At launch, this sword's rarity used to be <span style="color:#117CAE">Rare</span> until it was changed shortly after to a <span style="color:#970DAA">Legendary</span>.
+** In addition, due to only the rarity being fixed, '''Endless Light''' was briefly the only Level 115 Legendary when all others were Level 120. This was fixed on November 20th, 2020.
+* The model of this sword was drawn by [https://www.roblox.com/users/59341698/profile Zekrulix] and modeled by [https://www.roblox.com/users/57436909/profile Wiseman_Matt].
+** The class of the sword was originally intended to be a longsword but was chosen to be a rapier instead.
+* Prior to '''v160''', '''Endless Light'''<nowiki/>'s range surpassed [[Oblivion]] by a minimal amount, making it the second longest sword in the game at the time, only being surpassed by [[Worldslayer]].
+* When equipped with auras, the aura extends beyond the blade and onto the handguard, just above the hilt.
+**[[Orenmir]], [[Misery's End]], and [[Gear Axe]] have a similar issue, though in their cases the particles extend off of the model entirely.
+* Due to duping, the <span style="color:#970DAA">Legendary</span> drops from [[Da, the Demeanor|Da]], '''Ra''', and [[Ka, the Mischief|Ka]] are cheap to get and usually given away.
+*This weapon's spiked guard design is used in the crafting of [[Redemption]], though they have been corrupted into fangs or claws of some kind.
+*This sword has been buffed in version 182.
+*Due to [[Worldslayer]] and [[Ragnarok]]'s remodel in April 9th, 2021, [[Endless Light]] remains the only legendary in [[Hypersiddia]] that didn't got its remodel. 
+
+[[Category:Rapier]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Legendary]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Level 120]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]

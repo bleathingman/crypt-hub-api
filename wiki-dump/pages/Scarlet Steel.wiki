@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Scarlet Steel.png | Icon
+Image-86.png | In-game
+</gallery>
+|type=(Limited Longsword)
+|rarity=Rare
+|level=65
+|dmg=Clean: 710
+Max: 1,136
+|crit=10%
+|abilities=*+5% Health Regeneration
+*+5% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 520,000
+|obtain=
+*[[Arcadia Exclusive Shop]]
+*[[Helmfirth Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 40 Longsword, purchasable for 520,000 Vel from the [[Arcadia Exclusive Shop]] or [[Helmfirth Exclusive Shop]]. It has a 10% critical chance and does 710 damage. When [[Upgrading|upgraded]] to +15, it does 1,136 damage. In addition, it grants the user a +5% health regeneration buff and +5% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Arcadia Exclusive Shop]] on '''August 24th, 2024'''.
+
+
+{{OriginalExternalCredits|creator='''Zenith Forge'''|source=[https://tformers.com/transformers-zenith-forge-zf001-foc-grimlock/21459/news.html 'Original Design']|desc=Zenith Forge ZF-001: Cretaceous Advancement is a collectible figure that captures the essence of the dinosaur era, designed by Zenith Forge. The sword of this figure is similar to that of this item. Similar to [[Molten Maelstrom]], but this design has been improved and revamped, making it an original model.|img=[[File:Original design 6.jpg|200x200px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Rare]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 40]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

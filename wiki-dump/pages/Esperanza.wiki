@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Esperanza.png | Icon
+Esperanza-IG.png | In-game
+</gallery>
+| type = Rapier
+| level = 70
+| rarity = Uncommon
+|crit = 11%
+|dmg = Clean: 715
+Max: 1,001
+|obtain = [[Giant Praying Mantis]]
+| description = A rapier crafted with solid tempered glass, infused with the chlorophyll of a unique leaf.
+}}
+
+== Overview ==
+<b>Esperanza</b> is an <span style="color:#2BAA44">Uncommon</span> level 70 rapier, dropped by [[Giant Praying Mantis|Giant Praying Mantis']] in [[Blooming Plateau]]. It has an 11% critical chance and does 715 damage. When [[Upgrading|upgraded]] to +10, it does 1,001 damage. 
+
+The drop rate for this item is 2%.
+
+==Trivia==
+*The word "Esperanza" means "Hope" in Spanish.
+*'''Esperanza''' is often sought after for its attractive, glowing green and bluish looks.
+*The design seems to be an enhanced version of [[Radiance]] in both color brightness and vibrancy as well as blade shape
+[[Category:Rapier]]
+[[Category:Weapons]]
+[[Category:Uncommon]]
+[[Category:F8]]
+[[Category:Blooming Plateau]]
+[[Category:Level 70]]
+[[Category:Drop Item]]

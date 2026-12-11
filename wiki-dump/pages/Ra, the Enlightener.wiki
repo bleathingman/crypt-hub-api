@@ -1,0 +1,40 @@
+{{Mob_infobox
+|name = {{PAGENAME}} [羅]
+|image = <gallery>
+rar.png | Current Model
+ratrans.png | Original Model
+</gallery>
+|type = Mini-boss
+|found = *[[Hypersiddia]]
+*[[Miniboss Arena]]
+|respawn time = 45s
+|hp = 1,375,000
+|exp = 3,000
+|vel = 375- 1,875
+|drops = 
+* [[Endless Light]] [[File:Endless Light.png|20x20px]]
+* [[Azure Strike]] [[File:Azure Strike In-game Icon.png|20x20px]]
+* [[Quantum Circuit]] [[File:Quantum Circuit.png|20x20px]]
+* [[Summon Pistol]] [[File:Summon Pistol.png|20x20px]]
+*[[Ancient Data Chip]] [[File:Ancient Data Chip.png|20x20px]]
+* [[Upgrade Crystal]] [[File:Rare Upgrade Crystal.png|20x20px]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=
+|dmg=2,475}}
+==Overview==
+'''{{PAGENAME}} (rā 羅)''' is one of the three minibosses that make up the [[Miniboss Arena]] trio in [[Hypersiddia]], paired with [[Ka, the Mischief|Ka]] and [[Da, the Demeanor|Da]]. When defeated, it grants the player 3,000 [[Experience]] and may drop [[Endless Light]], [[Azure Strike]], [[Quantum Circuit]], [[Summon Pistol]], [[Ancient Data Chip]], [[Upgrade Crystal|Rare Upgrade Crystal]] or an [[Upgrade Crystal|Legendary Upgrade Crystal]].
+
+==Trivia==
+*As part of '''Hypersiddia'''’s Dungeon Update, <b>Ra</b> is given the ''Eye of Ra'' above their head and a tome in their right hand. Their eyes were also removed. '''Ra''' attacks via laser beams from the eye above their head.
+**Technically, the eye above '''Ra'''<nowiki/>'s head is the ''Eye of Horus'' as it is the left eye, which ironically symbolises the moon rather than the sun. This was likely an accident and intended to be the ''Eye of Ra''.
+*'''Ra's''' name references the Egyptian God of the same name, who is the God of the Sun, order, kings, and the sky. This links in with the fact that Ra drops '''Endless Light''' and their bright, yellow, sunlike color scheme, plus the aforementioned ''Eye of Ra'' above their head.
+** Additionally, in Japanese, "Ra" means '"daredevil"' or '"reckless"'. In some older Chinese scripts, Ra was also translated to '"The Sons of the Four Constellations; to blood and gold."' The fourth son could be the eldest, which would be [[Za, the Eldest|Za]].
+*'''Ra''' is the weakest of the trio, having 9 health bars. To compensate, they move significantly faster than the player's walk speed and the other two minibosses, being around as fast as [[Irath the Lion]] and [[Sa'jun the Centurian Chieftain]].
+*'''Ra''', prior to the dungeon update for '''Floor 11''', was an exact reskin of [[Mortis the Flaming Sear]], found in [[Va' Rok]], only lacking the same particles.
+*The Remodel of this boss was made by BlankkDes
+
+[[Category:Mobs]]
+[[Category:Mini-Boss]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Miniboss Arena]]
+[[Category:Seer]]

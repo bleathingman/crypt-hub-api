@@ -1,0 +1,48 @@
+{{ItemID}}
+{{Item infobox
+|name = Worldslayer
+|image = <gallery>
+Worldslayer.png | Icon
+Worldslayer1.png | In-game
+</gallery>
+|type = Katana
+|rarity = Legendary
+|level = 150
+|dmg = Clean: 2,168
+Max: 4,336
+|abilities =
++6% Stamina Regeneration
+|crit = 15%
+|obtain = [[Da, the Demeanor]]
+|description = A long, thin, black-and-blue katana with a glowing core in the handguard.
+|cost=None}}
+
+== Overview ==
+'''Worldslayer''' is a <span style="color:#970DAA">Legendary</span> level 150 Katana, dropped by [[Da, the Demeanor]] in [[Hypersiddia]]. It has a 15% critical chance and deals 2,168 damage. When upgraded to +20, it does 4,336 damage. In addition, it grants the user a +6% stamina regeneration buff.
+
+This is used in crafting [[Ame no Habakiri]]. [[File:Ame no Habakiri.png|25x25px]]
+
+The drop rate for this item is 0.125%.
+
+== Trivia ==
+* On April 9th, 2021, '''Worldslayer''' was remodeled alongside [[Ragnarok]]. This was done by both '''Threadripperr''' and '''YatoFett'''.
+*This katana is the 2nd longest katana in the game, being surpassed by [[Terminus]]
+* This sword has a colour gradient effect, similar to [[Obsidian]].
+* Its old model was incredibly thin, with the handle being roughly the same thickness as the blade.
+* Due to duping, the legendary drops from [[Da, the Demeanor|Da]], [[Ra, the Enlightener|Ra]], and [[Ka, the Mischief|Ka]] are relatively low in value compared to other <span style="color:#970DAA">Legendary</span> items.
+*Due to the light blue and black featured in the blade, this weapon is often paired with [[Cultist Robes of Evil]], [[Auras|Butterfly Aura]], and [[Dark Paladin Shield|Dark Paladin Shields]].
+*People often address this weapon as "WS" as an abbreviated nickname
+*This sword has been buffed in version 182.
+
+[[Category:Katana]]
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Hypersiddia]]
+[[Category:Level 120]]
+[[Category:F11]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]

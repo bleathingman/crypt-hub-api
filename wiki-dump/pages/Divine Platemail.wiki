@@ -1,0 +1,46 @@
+{{ItemID}}
+{{Item infobox
+|name = Divine Platemail
+|image = <gallery>
+Divine Platemail.png | Icon
+DPM-Front.png | In-game (Front)
+DPM-Back.png | In-game (Back)
+Broken Divine Platmail.png | Broken Pants Part
+</gallery>
+|type = Armor
+|rarity = Legendary
+|level = 100
+|def = Clean: 10,914
+Max: 15,279
+|abilities =
+* +4% Health Regeneration
+* +5% Stamina Regeneration
+|obtain = [[Grim the Overseer]]
+|description = Molded by the rays of the sun, the Divine Platemail is a sight to behold, where malice hinders while within its presence.
+}}
+
+== Overview ==
+'''Divine Platemail''' is a <span style="color:#970DAA">Legendary</span> level 100 armor, dropped by [[Grim the Overseer]] in [[Transylvania]]. At base, it has a 10,914 defense. When upgraded to +20, it provides the player 15,279 defense. In addition, it grants the user +4% health regeneration and +5% stamina regeneration buffs.
+
+The drop rate for this item is 0.25%.
+
+== Trivia ==
+* This piece of armor was displayed in the ''Swordburst 2'' [[Early Access]] thumbnail.
+* It somewhat bears resemblance to [[Holy Knight Armor]] because of its bright color scheme and similar pattern.
+*This seems to be a holy counterpart of [[Chaos Platemail]].
+* The golden symbol displayed on '''Divine Platemail's''' breastplate vaguely resembles Aincrad from the anime series ''Sword Art Online''.
+*Unlike the other '''Floor 10''' <span style="color:#970DAA">Legendary</span> items, '''Divine Platemail''' was never buffed until '''v158'''. The others were buffed shortly after the floor's release, however, this armor remained only barely more powerful than '''Chaos Platemail'''.
+*This armor's defense was buffed during '''August 25th, 2023'''.
+*During 2026, the pants part of this armor mysteriously went missing. (will update reason later)
+
+[[Category:Armor]]
+[[Category:Legendary]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Drop Item]]
+[[Category:Level 100]]
+[[Category:Regeneration]]
+[[Category:Boss Drop]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]

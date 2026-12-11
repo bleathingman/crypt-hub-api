@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Whal Leather Cloak.png | Icon
+Whal_Front.png | In-game (Front)
+Whal_Back.png | In-game (Back)
+</gallery>
+|type = Attire <small>(Armor)</small>
+|rarity = Rare
+|level = 25
+|def = Clean: 10
+Max: 14
+|obtain = <s>[[Item Crystal]]</s> <small>(formerly)</small>
+|description = A light blue set of shirt and pants with white stripes and gold buttons and a white overcoat and white bracelets.
+}}
+
+== Overview ==
+'''Whal Leather Cloak''' is a <span style="color:#117CAE">Rare</span> level 25 attire that was dropped from the [[Item Crystal]] in [[Avalanche Expanse]]. At base, it provides 10 defense. When [[Upgrading|upgraded]] to +10 it provides the player 14 defense.
+
+== Trivia. ==
+* This is the second item to come out of the '''Item Crystal''' mob, the first drop being [[Crafter's Outfit]].
+* It is normally treated as a cosmetic outfit, likely due to its casual appearance.
+*'''Whal Leather Cloak'''<nowiki/>'s d<nowiki/>efense is identical to that of '''Crafter's Outfit''', presumably because they both serve the purpose of vanity items.
+**This is no longer <nowiki/>true<nowiki/> as their defense stats have been changed during '''April 29th, 2023'''.
+*This is the second '''Item Crystal''' drop to ever be in the game and go unobtainable.
+**This was probably because of players fighting over the '''Item Crystal''' or how easy it was to mass-grind [[Upgrade Crystal|Uncommon Upgrade Crystals]].
+*This is the 2nd attire to be added to the game.
+**It is also the only attire that isn't a crafters variant.
+*This is the only attire that doesn't give regeneration buffs.
+**It is also the weakest despite not being the lowest level or being from the lowest floor.
+*It has been changed from <span style="color:#2BAA44">Uncommon</span> to <span style="color:#117CAE">Rare</span> during '''April 29th, 2023'''.
+
+[[Category:Armor]]
+[[Category:Avalanche Expanse]]
+[[Category:Common]]
+[[Category:Drop Item]]
+[[Category:F3]]
+[[Category:Uncommon]]
+[[Category:Level 25]]
+[[Category:Attire]]

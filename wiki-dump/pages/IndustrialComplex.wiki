@@ -1,0 +1,51 @@
+{{Location_infobox|name = IndustrialComplex
+|image = IndustrialComplex.png
+|floor = [[Hypersiddia|F11]]|type = Inhabited
+|level = 120 - 170
+|theme = F11
+|inhabitants = 
+* [[Soul Eater]]
+* [[Shadow Figure]]
+}}
+== Overview ==
+The '''IndustrialComplex''' is an area in [[Hypersiddia]], found by walking through the downtown section of [[HighwayIntersection]].
+
+==Trivia==
+*This area is contains two routes - the direct one, followed by climbing up two ladders and walking across a small bridge, then turning left or by climbing up the first ladder, walking along a path to the right and then going across a thin, rusted strip of scaffolding and moving straight onwards.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #0482a9" | Enemy
+! style="text-align:center; background-color: #0482a9" | Respawn Time
+! style="text-align:center; background-color: #0482a9" | Health
+! style="text-align:center; background-color: #0482a9" | Exp
+! style="text-align:center; background-color: #0482a9" | Damage
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Vel
+! class="unsortable" style="text-align:center; background-color: #0482a9" | Drops
+|-
+|[[Soul Eater]]
+|30s
+|90,500
+|475
+|1,375
+|75 - 255
+| {{ItemIcon|Cybertana}} {{ItemIcon|Energy Blade (Blue)}} {{ItemIcon|Cybermilitary}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Shadow Figure]]
+|30s
+|235,750
+|850
+|1,875
+|100 - 600
+| {{ItemIcon|Achromatic Soul}} {{ItemIcon|Shadow Cleaver}}  {{ItemIcon|Scarlet Lance}}  {{ItemIcon|ShadowNinja Robe}} {{ItemIcon|Legendary Upgrade Crystal}}
+|}
+
+[[Category:F11]]
+[[Category:Locations]]
+[[Category:Hypersiddia]]
+[[Category:Level 110]]
+[[Category:Level 120]]
+[[Category:Level 135]]
+[[Category:Level 145]]
+[[Category:Level 155]]
+[[Category:Level 170]]

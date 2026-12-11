@@ -1,0 +1,30 @@
+{{ItemID}}
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Cobalt Titan.png | Icon
+cobalt_titan_front.png | In-game (Front)
+cobalt_titan_back.png | In-game (Back)
+cobalt_titan_side.png | In-game (Side)
+</gallery>|type=Armor|rarity=Legendary|level=70|def=Clean: 6,840
+Maxed: 9,576|obtain=[[Hippogriff]]|abilities=*+4% Health Regeneration
+*+3% Stamina Regeneration}}
+
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 70 armor, dropped by [[Hippogriff]] in [[Blooming Plateau|Blooming Plateau.]] At base, it has a 6,840 defense. When upgraded to +20, it provides the player 9,576 defense. In addition, it grants the user a +4% health regeneration buff and a +3% stamina regeneration buff.
+
+The drop rate for this item is '''0.25% (1/400)'''.
+
+== Trivia ==
+
+* This armor was added to '''Hippogriff's''' drop pool on '''July 7th, 2025'''.
+* This armor was added to give more armor options for the intermediate floors.
+* Despite this armor dropping from a mini-boss, it has the same drop-rate as a main boss.
+** The [[Voided Embrace Shield]], [[Midnight's Embrace]], [[Astral Scholar's]] and [[Nightshade]] shares this same oddity.
+[[Category:Legendary]]
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 70]]
+[[Category:F8]]
+[[Category:Blooming Plateau]]

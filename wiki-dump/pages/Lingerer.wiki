@@ -1,0 +1,23 @@
+{{Mob infobox
+|found = *[[Va' Rok]]
+*[[Mount Braith]]
+*[[Mount Misery]]
+|drops =
+* [[Dragon's Bane]] [[File:Dragon's Bane.png|20x20px]]
+* [[Ashrune Blade]] [[File:Ashrune Blade.png|20x20px]]
+|image = Linger.png
+|hp = 50,000
+|dmg = 780
+|respawn time = 30s
+|vel = 50 - 151
+|exp = 230
+|description = A reddish levitating fireball with an aggressive and aggravated look with sharp teeth matching its skin.|type=Mob}}
+
+==Overview ==
+The [[Lingerer]] is a mob found in [[Va' Rok]]. It has a 2% chance to drop [[Dragon's Bane]] or [[Ashrune Blade]].
+==Trivia==
+*The '''Lingerer '''is similar to a creature from the Final Fantasy series named "Bomb."
+*This mob can be a little hard to escape from due to its speed, which is faster than a walking player's.
+[[Category:F9]]
+[[Category:Mobs]]
+[[Category:Va' Rok]]

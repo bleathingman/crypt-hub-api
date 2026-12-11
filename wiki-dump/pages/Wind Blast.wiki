@@ -1,0 +1,25 @@
+{{Ability infobox
+|name=Wind Blast
+|image=<gallery>
+Wind Blast.png | Icon
+Wind Blast gif.gif | In-game effect
+</gallery>
+|type=Offensive
+|obtain=[[The Between#Reward Chest|Reward Chest]] in [[The Between]]
+|cost=15%
+|cooldown=5s
+|damage= 575%
+|description=Fire a gust of wind in a cone in front of you, damaging enemies in its path.}}
+
+== Overview ==
+'''Wind Blast''' is a skill from the [[The Between#Reward Chest|Reward Chest]] after defeating [[Rubricatus, The Sentinel of Order]] on Normal difficulty in [[The Between]]. When used, it unleash a concentrated wind slash that slices through enemies and knocks them backward, dealing damage equal to 5.75 times your weapon's damage and it consumes '''15%''' of the stamina bar and has a '''5 second''' cooldown.
+
+The drop rate for this item is '''0.25%''' on Normal.
+
+'''As it is a skill, it cannot be traded.'''
+
+[[Category:Drop Item]]
+[[Category:Skills]]
+[[Category:Drop]]
+[[Category:The Between]]
+[[Category:Wave Defense]]

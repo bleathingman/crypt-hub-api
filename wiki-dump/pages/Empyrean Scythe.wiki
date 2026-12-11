@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name= {{PAGENAME}}
+|rarity = Legendary
+|level = 75
+|dmg = 1,318
+|abilities = *+45% Stamina Regeneration
+*-15% Health Regeneration
+|image=<gallery>
+Empyrean Scythe.png | Icon
+yesphaseroomineedfood.png | In-Game (Current Animation)
+Empyrean Scythe in-game.png | In-Game (Old Animation)
+</gallery>
+|type=Limited Scythe
+|crit=18%
+|obtain= [[Krampus]]
+|description=
+|cost=None
+}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 75 Scythe that is dropped by [[Krampus]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has a 18% critical chance and does 1,318 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +45% stamina regeneration and -15% health regeneration buff.
+
+The drop rate for this item was 0.4%.
+
+==Trivia==
+*This item shares the same crit rate, damage, hp, and stamina regen stats of the Rare level 75 Scythe [[Winterbane]], dropped from the [[Glacius Howler]].
+
+[[Category:Legendary]]
+[[Category:Level 75]]
+[[Category:Drop Item]]
+[[Category:Event Item]]
+[[Category:Weapons]]
+[[Category:Event]]
+[[Category:Boss Drop]]
+[[Category:Scythe]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Mini-Boss Drop]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Items]]
+[[Category:Debuff]]
+[[Category:Frosty Fields]]

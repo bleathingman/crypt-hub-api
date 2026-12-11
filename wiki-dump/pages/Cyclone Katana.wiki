@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Cyclone Katana.png | Icon
+Cyclone.png | In-game
+</gallery>
+|type = Katana
+|obtain = [[Novice Shop]]
+|level = 9
+|rarity = Common
+|crit = 15%
+|dmg = Clean: 25
+Max: 35
+|cost=[[File:ShopVelIcon.png|20px]] 450
+|description = A katana created in the Cyclone Blade's image, though it lacks the same power.
+}}
+== Overview ==
+'''Cyclone Katana''' is a <span style="color:#AEAEAE">Common</span> level 9 katana, purchasable for 450 Vel at the [[Novice Shop]] in [[Arcadia]]. It has a 15% critical chance and deals 25 damage. When [[Upgrading|upgraded]] to +10, it does 35 damage.
+
+== Trivia ==
+* It was the strongest Katana when Early Access was first released.
+* This seems to be the katana equivalent of [[Cyclone Blade]] from [[Redveil Grove|Floor 2]]. Despite this, it is significantly weaker and is bought from a shop rather than obtained as a drop.
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:F1]]
+[[Category:Katana]]
+[[Category:Level 12]]
+[[Category:Novice Shop]]
+[[Category:Shop Item]]
+[[Category:Weapons]]
+[[Category:Items]]

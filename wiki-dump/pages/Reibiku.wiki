@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Reibiku.png | Icon
+Reibiku in game.jpeg | In-Game
+Reibiku aura effect gif.gif | Aura (GIF)
+</gallery>
+| type = Limited Merchant <small>(Greatsword)</small>
+| level = 300
+| rarity = Tribute
+| crit = 15%
+| dmg = Clean: 12,000
+Max: 24,000
+| obtain =
+*<s>[[Arcadia Exclusive Shop]]</s>
+*[[Helmfirth Exclusive Shop]]
+| description = TBA
+|cost=[[File:ShopVelIcon.png|20px]] 80,500,000|abilities=* +25% Health Regeneration
+* +25% Stamina Regeneration}}
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 300 Greatsword, purchasable for 80,500,000 Vel from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 15% critical chance and does 12,000 damage. When [[Upgrading|upgraded]] to +20, it does 24,000 damage. In addition, it grants the user a +25% health regeneration buff and +25% stamina regeneration buff.
+
+==Trivia==
+
+* This weapon was removed from the [[Arcadia Exclusive Shop|Arcadia Exlusive Shop]] on '''July 14th, 2024'''
+** '''Reibuku''' returned on '''June 13th, 2025''', in the '''Helmfirth Exlcusive Shop''' with a price increase from 70,000,000 '''vel''' to 80,500,000 '''vel'''.
+*** Every other item from the first iteration of the '''Arcadia Exclusive Shop''' came back on the same day, all with a price increase of 15% from when it first released.
+* '''Reibiku's''' damage was increased on '''July 14th, 2024''' after it was removed from '''8,000''' to '''12,000'''.
+
+[[Category:Tributes]]
+[[Category:2HSword]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Greatsword]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Level 300]]
+[[Category:Helmfirth]]
+[[Category:Arcadia]]
+[[Category:Limited Merchant]]
+[[Category:Items]]

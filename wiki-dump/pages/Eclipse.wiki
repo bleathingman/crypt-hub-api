@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Eclipse.png | Icon
+eclipse_rapier_in_game.png | In-game
+</gallery>
+|type = [[:Category: Rapier | Rapier]]
+|obtain = [[Borik the BeeKeeper]]
+|level = 24
+|rarity = Uncommon
+|crit = 11%
+|dmg = Clean: 95
+Max: 133
+|description = Black rapier with red hilt and orange lightning like effects.|cost=None}}
+
+== Overview ==
+'''Eclipse '''is an <span style="color:#2BAA44">Uncommon</span> level 24 rapier, dropped from [[Borik the BeeKeeper|Borik The Beekeeper]] in [[Redveil Grove]]. It has an 11% critical chance and does 95 damage. When [[Upgrading|upgraded]] to +10, it does 133 damage.
+
+The drop rate for this item is 2%
+
+== Trivia ==
+
+* This sword heavily resembles some sort of upgraded [[Obsidian]].
+* The effects around the handguard and base of the blade are very similar to [[Pearl Enguarde]] and [[Destiny's Song]].
+**Additionally, their pommels are very similar.
+* The sword shares the same orange and black tone as [[Lightbringer]], but shorter and weaker.
+
+[[Category:Drop Item]]
+[[Category:F2]]
+[[Category:Level 24]]
+[[Category:Rapier]]
+[[Category:Redveil Grove]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:Boss Drop]]

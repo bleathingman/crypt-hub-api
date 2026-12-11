@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|name=Breachknife
+|image=<gallery>
+Breachknife.png | Icon
+Снимок экрана 2026-10-14 154228.png | In-game
+</gallery>
+|type=Dagger (Longsword)
+|rarity=Legendary
+|level=125
+|dmg=Clean: 1,675
+Max: 3,350
+|crit=15%
+|obtain=[[The Between#Reward Chest|Reward Chest]]
+|abilities=+8% Health Regeneration
++8% Stamina Regeneration
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Legendary}} level 125 Longsword, dropped by [[The Between#Reward Chest|Reward Chest]] in [[The Between]]. It has a 15% critical chance and deals 1,675 damage. When [[Upgrading|upgraded]] to +20, it deals 3,350 damage. In addition, it grants the user a +8% health regeneration buff and a +8% stamina regeneration buff.
+
+The drop rate for this item is '''10%''' on Normal, Hard, and Elite.
+
+== Trivia ==
+
+* This weapon was added to the game on '''October 13th, 2026'''.
+
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:Level 125]]
+[[Category:Drop Item]]
+[[Category:Drop]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Items]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

@@ -1,0 +1,63 @@
+{{Location infobox
+|image = Screenshot 459.png
+|floor = [[Va' Rok|F9]]
+|theme = F9
+|inhabitants = * [[Batting Eye]]
+* [[Lingerer]]
+* [[Ent]]
+* [[File:MinibossIcon.png|20px]] [[Gargoyle Reaper]]|type = Inhabited|level=78 - 80}}
+== Overview ==
+'''Mount Misery '''is an area in [[Va' Rok]].''' '''It is home to three different mobs; the [[Ent]], the [[Lingerer]] and the [[Batting Eye]].
+
+== Trivia ==
+*[[Category:F9]] This used to be Spawn point when '''Va' Rok''' originally released.
+** The teleporter that currently leads to the [[Gargoyle Reaper]]'s island led to where the spawn point is now. The '''Gargoyle Reaper''' was found by hopping along the small islands to the right that now serve no purpose.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #d3461f" | Enemy
+! style="text-align:center; background-color: #d3461f" | Respawn Time
+! style="text-align:center; background-color: #d3461f" | Health
+! style="text-align:center; background-color: #d3461f" | Exp
+! style="text-align:center; background-color: #d3461f" | Damage
+! class="unsortable" style="text-align:center; background-color: #d3461f" | Vel
+! class="unsortable" style="text-align:center; background-color: #d3461f" | Drops
+|-
+|[[Batting Eye]] 
+|30s
+|41,000
+|213
+|700
+|50 - 100
+|{{ItemIcon|Gladius}}
+|-
+|[[Lingerer]]
+|30s
+|50,000
+|230
+|780
+|50 - 150 
+|{{ItemIcon| Dragon's Bane}} {{ItemIcon|Ashrune Blade}}
+|-
+|[[Ent]]
+|30s
+|135,000
+|281
+|1,650
+|100 - 300
+|{{ItemIcon|Oculus}} {{ItemIcon|Shatterthorn}} {{ItemIcon|Slayer's Plate}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Gargoyle Reaper]]</b>
+|45s
+|350,000
+|1,046
+|2,250
+|225 - 1,125
+|{{ItemIcon|Suspension}} {{ItemIcon|Cataclysm}} {{ItemIcon|Oblivion}} {{ItemIcon|Coffin}} {{ItemIcon|Horns}}
+|}
+
+[[Category:Locations]]
+[[Category:F9]]
+[[Category:Va' Rok]]
+[[Category:Level 78]]
+[[Category:Level 80]]

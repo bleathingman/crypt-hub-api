@@ -1,0 +1,61 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}[[File:ReleaseCelebrationChest.png|centre|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Confetti
+| icon = Confetti.png
+| image1 = Confe.png
+| image2 = Confetti GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Music
+| icon = Music.png
+| image1 = Musick.png
+| image2 = Music GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Heart
+| icon = Heart.png
+| image1 = Heartidk.png
+| image2 = Heart Aura In-game GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Petal
+| icon = Petal.png
+| image1 = Petals.png
+| image2 = Petal GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Gold Dust
+| icon = Gold Dust.png
+| image1 = Golddigger.png
+| image2 = Gold Dust GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Flower
+| icon = Flower.png
+| image1 = Springfall.png
+| image2 = Flower GIF.gif
+}}
+|}
+
+[[Category:Aura]]
+[[Category:Chest]]
+[[Category:Burst Store]]
+[[Category:Common]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Unobtainable]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]

@@ -1,0 +1,24 @@
+{{Ability_infobox
+|image=<gallery>
+BeamRush.png | Icon
+BeamRushBetterQuality.gif | In-Game
+</gallery>
+|type=Offensive
+|obtain=Level 21
+|damage=330%
+|cost=35%
+|description=Change forth, knocing down any enemies in your way!
+|cooldown=2s}}
+
+==Overview==
+'''{{PAGENAME}}''' is a Spear [[Skills|skill]] obtained by reaching level 21.
+
+When used, it does 280% of your equipped weapon's base damage.
+
+==Trivia==
+*'''{{PAGENAME}}''' is the 2nd weakest skill of the Level 21 in terms of damage.
+*From release of Version 183, '''{{PAGENAME}}''' was added, released on '''July 24th, 2023'''.
+*As of '''December 25th, 2025''', '''{{PAGENAME}}''' was buffed to a 3.3x damage multiplier.
+[[Category:Skills]]
+[[Category:Spear]]
+[[Category:Level 21]]

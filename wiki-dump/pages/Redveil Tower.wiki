@@ -1,0 +1,65 @@
+{{unavailable|type=location}}
+{{Location infobox
+|floor = [[Redveil Grove|F2]]
+|inhabitants = 
+* <s>[[Pearl Keeper]]</s>
+* [[Wasp]]
+* [[Bushback Tortoise]]
+* [[Giant Ruins Hornet]]
+* [[File:BossIcon.png|20px]] [[Borik the BeeKeeper]]
+|level = 16 - 24
+|type = Inhabited
+|image = 
+<gallery>
+Redveil Tower Revamp.jpg | Preview
+RobloxScreenShot20180703 140448858.png | Preview (Old)
+Floor2 Dungeon.png | Map
+</gallery>}}
+
+== Overview ==
+The '''Redveil Tower''' is a sub-area, located within [[Redveil Grove]]. It is the tower that holds the boss, [[Borik the BeeKeeper]].
+
+Generally, the best plan is to attempt to follow the white torches. This can be difficult, however, as they are often placed in awkward spots that are difficult to follow.
+
+==Drops (Olds)==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center;" | Enemy
+! style="text-align:center;" | Respawn Time
+! style="text-align:center;" | Health
+! style="text-align:center;" | Exp
+! class="unsortable" style="text-align:center;" | Vel
+! class="unsortable" style="text-align:center;" | Drops
+|-
+|[[Wasp]]
+|30s
+|1,200
+|32
+|5 - 25
+| {{ItemIcon|Dusty Robe}}
+|-
+|[[Giant Ruins Hornet]]
+|30s
+|1,400
+|50
+|5-50
+|<s>{{ItemIcon|Cyclone Blade}}</s>
+|-
+|[[Bushback Tortoise]]
+|15s
+|1,500
+|55
+|5 - 66
+| {{ItemIcon|Fire Loom Blade}}
+|-
+|<b>[[Borik the BeeKeeper]]</b>
+|1m 40s
+|7,000
+|110
+|100 - 350
+| {{ItemIcon|Vindicator}} {{ItemIcon|Eclipse}} {{ItemIcon|Winged Guard Armor}} {{ItemIcon|Redguard Shield}} {{ItemIcon|Borik's Mask}} {{ItemIcon|Wood Mask}} {{ItemIcon|Upgrade Protection Scroll}}
+|}
+[[Category:F2]]
+[[Category:Dungeon]]
+[[Category:Locations]]
+[[Category:Redveil Grove]]
+[[Category:Redveil Tower]]

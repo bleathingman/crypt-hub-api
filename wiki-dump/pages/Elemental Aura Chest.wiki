@@ -1,0 +1,62 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:ElementalAuraChest.png|center|thumb]]
+==Aura List==
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Icy Wind
+| icon = IcyWind.png
+| image1 = Icy Wind in game.png
+| image2 = Icy Wind GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Natures Blessing
+| icon = NaturesBlessing.png
+| image1 = Nature's Blessing in game.png
+| image2 = Nature's Blessing GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Earthen Energy
+| icon = EarthenEnergy.png
+| image1 = Earthen Energy in game.png
+| image2 = Earthen Energy GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Aether Mist
+| icon = AetherMist.png
+| image1 = Aether Mist in game.png
+| image2 = Aether Mist GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Sanguine Spark
+| icon = SanguineSpark.png
+| image1 = Sanguine Spark in game.png
+| image2 = Sanguine Spark GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Spiral Eclipse
+| icon = SpiralEclipse.png
+| image1 = Spiral Eclipse in game.png|
+| image2 = Spiral Eclipse GIF.gif
+}}
+|}
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Crystal Shard.webp | Icon
+Crystal Shard in-game.png | In-game
+Crystal Shard effect.gif | Effect
+</gallery>
+|type= Limited Frozen Wonders Collection (Longsword)
+|rarity=Legendary
+|level=200
+|dmg=Clean: 5,100
+Max: 10,200
+|crit=18%
+|abilities=*+18% Health Regeneration
+*18% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 6,500,000
+|obtain=[[Helmfirth Exclusive Shop]]|description=}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 200 Longsword, purchasable for 6,500,000 [[Vel]] from the [[Helmfirth Exclusive Shop]]. It has a 18% critical chance and does 5,100 damage. When [[Upgrading|upgraded]] to +20, it does 10,200 damage. In addition, it grants the user a +18% health regeneration buff and +18% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''March 3rd, 2026'''.
+*This weapon has a built-in aura. <small>(See effect for details)</small>
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:Level 200]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

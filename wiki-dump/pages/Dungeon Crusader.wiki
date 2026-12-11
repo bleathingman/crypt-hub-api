@@ -1,0 +1,38 @@
+{{Mob infobox
+|image = Capture-1517546296.png
+|found = * [[Blooming Plateau]]
+* [[Mechanical Labyrinth]]
+*[[Giant's Lair]]
+|hp = 95,000
+|dmg = 1,000
+|respawn time = 30s 
+|exp = 248
+|drops = * [[Council]] [[File:Council.png|20x20px]]
+*[[Shadow's Edge]] [[File:Shadow's Edge.png|20x20px]]
+*[[Trident Shield]] [[File:Trident Shield.png|20x20px]]
+* [[Mending Spirit]] [[File:Mending Spirit.png|20x20px]]
+|vel = 50 - 100
+|description = A being of brass, mechanised insides with a wooden exterior, given life by the winds of the Blooming Plateau.|type=Mob}}
+==Overview==
+The '''{{PAGENAME}}''' is a mob found in the [[Mechanical Labyrinth]] and [[Giant's Lair]] in the [[Blooming Plateau]].
+
+When defeated, it has a 1% chance of dropping [[Council]], [[Trident Shield]] or [[Shadow's Edge]] and a 0.025% chance to drop the [[Mending Spirit]].
+
+== Strategy ==
+In order to defeat this mob, the player should attack in between its slow attacks. This way, the player will not be hit and can occasionally deal sufficient damage.
+
+Another method is to lure '''Dungeon Crusaders''' to the stone paths since they cannot go over them, then make sure you're on the stone paths while attacking their shield from a distance so they cannot damage you.
+
+==Trivia==
+*This mob has more HP than the [[Frogazoid]], despite being only a boss minion.
+**This is to compensate for its very slow attacks. Overall, the '''Frogazoid''' is harder to fight without assistance.
+*This mob can sometimes pass through the invisible walls in the [[Mechanical Labyrinth]] when left alone for too long.
+* This mob's hitbox includes its shield, making it easier to hit.
+*Originally, this mob's name had a typo in it, being crusad'''o'''r instead of crusad'''e'''r. This issue has been fixed.
+
+[[Category:Mobs]]
+[[Category:F8]]
+[[Category:Blooming Plateau]]
+[[Category:Mechanical Labyrinth]]
+[[Category:Dungeon]]
+[[Category:Giant's Lair]]

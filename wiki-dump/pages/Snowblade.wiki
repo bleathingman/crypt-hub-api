@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name=Snowblade
+|type=Limited Longsword
+|rarity=Rare
+|level=92
+|dmg=1,550
+|abilities =
+* +5% Health Regeneration
+* +5% Stamina Regeneration
+|crit=12%
+|cost=
+|obtain=[[Dark Frost Goblin]]
+|description=
+|image=<gallery>
+Snowblade.png | Icon
+Snowblade In-game.png | In-game
+F6SnowBladeBubble.png | F6 Handle
+</gallery>
+}}
+==Overview==
+The '''Snowblade''' is a <span style="color:#117CAE">Rare</span> lvl 92 longsword, dropped by [[Dark Frost Goblin|Dark Frost Goblins]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has a 12% critical chance and does 1,550 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +5% stamina and health regeneration buff.
+
+The drop rate for this item was 2%.
+
+==Trivia==
+
+* Inside the bubble that is on the sword's handle, if you look close enough you will be able to see a miniature version of [[Helmfirth]] inside of it 
+
+[[Category:Longsword]]
+[[Category:Rare]]
+[[Category:Level 92]]
+[[Category:Drop Item]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Items]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:1HSword]]

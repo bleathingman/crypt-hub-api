@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox
+|image =<gallery>
+Eterna.png | Icon
+Eterna Ingame.png | In-game
+</gallery>
+|obtain =[[Rotling]]
+|level=40
+|rarity = Rare
+|type = Longsword
+|crit = 12%
+|dmg = Clean: 315
+Max: 504
+|description= A blade crafted of sturdy jade, embedded with a shining emerald.|cost=None}}
+
+== Overview ==
+'''Eterna''' is a <span style="color:#117CAE">Rare</span> level 40 longsword, dropped from the [[Rotling]] miniboss in [[Hidden Wilds]]. It has a 12% critical chance and deals 315 damage. When [[Upgrading|upgraded]] to +15, it does 504 damage.
+
+The drop rate for this item is 1.5%.
+
+==Trivia==
+*This weapon has a similar appearance to [[Emerald Strike]] and [[Salvaje]].
+*This weapon's name comes from the Spanish word for eternal.
+*There used to be a rumor where '''Eterna''' had a 0.5% drop chance, although it has been confirmed to be 0.2% prior to the drop rate buff of all rares to 1%.
+*This sword's appearance is very similar to [[Vindicator]], though with a green color scheme instead of orange and with a slightly different guard.
+*After on '''July 18th, 2020''' update, in the [[Blooming Plateau]], this sword is visible on a graveyard with a [[Durendal]] and an ''''ODer Slayer'''<nowiki/>', which is a developer-exclusive sword.
+[[Category:Drop Item]]
+[[Category:F4]]
+[[Category:Hidden Wilds]]
+[[Category:Rare]]
+[[Category:Level 40]]
+[[Category:Longsword]]
+[[Category:Weapons]]
+[[Category:Mini-Boss Drop]]
+[[Category:1HSword]]

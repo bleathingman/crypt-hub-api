@@ -1,0 +1,27 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name=Luminous Blossom|type=Limited Longsword|rarity=Rare|level=115|dmg=Level Based
++16 per level|crit=14%|abilities=+13% Health Regeneration
++13% Stamina Regeneration|obtain=[[Broken Bearus]]|image=<gallery>
+Luminous Blossom.webp| Icon
+Luminous Blossom in game.png| In-game
+</gallery>}}
+
+== Overview ==
+'''Luminous Blossom''' is a <span style="color:#117CAE">Rare</span> level 115 Longsword dropped by [[Broken Bearus]] in [[Arcadia]]. It has a 14% Crit chance and does damage based on the player's level. This weapon can not be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a 13% health and stamina regeneration buff.
+
+The drop rate for this item is 0.66%.
+
+[[Category:Event]]
+[[Category:Rare]]
+[[Category:Items]]
+[[Category:Longsword]]
+[[Category:Weaponsd]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Arcadia]]
+[[Category:Level 115]]
+[[Category:Damage Scaling]]
+[[Category:Weapons]]

@@ -1,0 +1,47 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Frostbite Reaper.png | Icon
+Frostbite Reaper In-game (New).png | In-game 
+Frostbite Reaper in game.png | In-game (Old)
+</gallery>
+|type = Limited Scythe (Longsword)
+|obtain = [[Ghost of the Future]]
+|level = 340
+|rarity = Tribute
+|crit = 35%
+|dmg = Clean and Max: 48,000
+|description =
+|cost=None
+|abilities=*30% Health Regeneration
+*30% Stamina Regeneration
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 340 Longsword dropped by [[Ghost of the Future]] in [[Frosty Fields]] during the 2024 Winter Event. It has a 35% critical chance and deals 48,000 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +30% stamina buff and a +30% health regeneration buff.
+
+The drop rate for this item is '''0.005% (1/20,000)''', however, it was guaranteed to drop after '''10,000 kills''' from the pity system.
+
+== Trivia ==
+*On '''January 2nd, 2025''', this weapon was revamped from a Scythe (Greatsword) into a Longsword.
+*Curiously, this weapon presents an anomaly that some players have experienced, where this item was dropped with 510 [[Vel]], something that has also happened with [[Desenorator]], which was dropped with the same amount of [[Vel]] for two different players. Although this anomaly is quite old, it even occurred with [[Rotling]] drops (in that case, it was more common for it to drop with exactly the same amount of Vel).
+**This might just be a simple coincidence of RNG.
+***This is an anomaly, it doesn't mean that you'll receive it with the same amount every time you obtain that item..
+
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Tributes]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Boss Drop]]
+[[Category:Longsword]]
+[[Category:Scythe]]
+[[Category:1HSword]]
+[[Category:Tribute]]
+[[Category:Level 340]]
+[[Category:Event Boss Drop]]
+[[Category:Pity]]

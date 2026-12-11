@@ -1,0 +1,40 @@
+{{Location infobox|image=Screenshot 2026-04-15 232023.png|floor=[[Va' Rok|F9]]|level=78 - 85|type=Inhabited|theme=F9|inhabitants=*[[Fishrock Spider]]
+*[[Lingerer]]
+* [[File:MinibossIcon.png|20px]] [[Polyserpant]]}}
+== Overview ==
+The '''Abandoned Church''' is a location in [[Va' Rok]].
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #d3461f" | Enemy
+! style="text-align:center; background-color: #d3461f" | Respawn Time
+! style="text-align:center; background-color: #d3461f" | Health
+! style="text-align:center; background-color: #d3461f" | Exp
+! style="text-align:center; background-color: #d3461f" | Damage
+! class="unsortable" style="text-align:center; background-color: #d3461f" | Vel
+! class="unsortable" style="text-align:center; background-color: #d3461f" | Drops
+|-
+|[[Lingerer]]
+|30s
+|50,000
+|230
+|780
+|50 - 150 
+|{{ItemIcon| Dragon's Bane}} {{ItemIcon|Ashrune Blade}}
+|-
+|[[Fishrock Spider]]
+|30s
+|55,000 
+|221
+|850
+|50 - 200
+|{{ItemIcon|Limbo}}{{ItemIcon|Hellscape}}
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Polyserpant]]</b>
+|45s
+|400,000
+|893
+|1,000
+|150 - 450
+|{{ItemIcon|Rigormortis}} {{ItemIcon|Ravenmourne}} {{ItemIcon|Magma Infuser}} {{ItemIcon|Fire Seeker Shield}} 
+|}

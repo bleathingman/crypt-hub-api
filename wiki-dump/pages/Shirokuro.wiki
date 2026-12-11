@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+
+Shirokuro.png | Icon
+Shirokuro.webp | In-game 
+ShirokuroAura.gif | In-game (Effect)
+Shirokuro render.png | Render
+
+</gallery>|type=Limited Katana|rarity=Tribute|level=300|def=|obtain=[[Rekindled Unborn]]|abilities=* +35% Health Regeneration
+
+* +45% Stamina Regeneration|desc=|cost=None|dmg=Clean: 14,500
+
+Max: 29,000|crit=30%}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 300 Katana, dropped by [[Rekindled Unborn]] in [[Undershroud]]. It has a 30% critical chance and does 14,500 damage. When [[Upgrading|upgraded]] to +20, it does 29,000 damage. In addition, it grants the user a +35% health regeneration buff and +45% stamina regeneration buff.
+
+The drop rate of this item is '''0.065% (1/1,538)'''.
+
+== Trivia ==
+
+* The name meaning of this weapon is literally "White Black".
+* This weapon was added to [[Rekindled Unborn|Rekindled Unborn's]] drop pool on '''February 24th, 2025'''.
+
+[[Category:Rekindled Unborn]]
+[[Category:Level 300]]
+[[Category:Boss Drop]]
+[[Category:Drop Item]]
+[[Category: Katana]]
+[[Category:Tribute]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]
+[[Category:Weapons]]

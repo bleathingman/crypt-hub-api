@@ -1,0 +1,62 @@
+{{BodyA}}{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Lost Arts Body Aura Chest.png|centre|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center; width:100%;"
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Corrupting Void
+| icon = Lost Arts Body Aura 1.png
+| image1 = Corrupting Void Body Aura.png
+| image2 = Corrupting Void BA In-game GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Chroma
+| icon = Lost Arts Body Aura 2.png
+| image1 = Chroma Body Aura.png
+| image2 = Chroma BA In-game Gif.gif
+}}
+|-
+{{Aura Gallery
+| title = Enchanted Snowstorm
+| icon = Lost Arts Body Aura 3.png
+| image1 = Enchanted Snowstorm1.png
+| image2 = Enchanted Snowstorm BA In-game GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Crimson Curse
+| icon = Lost Arts Body Aura 4.png
+| image1 = Crimson Curse Body Aura.png
+| image2 = Crimson Curse BA In-game GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Galaxy Heart
+| icon = Lost Arts Body Aura 5.png
+| image1 = Galaxy heart in-game.png
+| image2 = Galaxy Heart BA In-game GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Golden
+| icon = Lost Arts Body Aura 6.png
+| image1 = Golden.png
+| image2 = Golden BA In-game GIF.gif
+}}
+|}
+
+[[Category:Chest]]
+[[Category:Aura]]
+[[Category:Burst Store]]
+[[Category:Common]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Level 1]]
+[[Category:Items]]
+[[Category:Accessories]]

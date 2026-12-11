@@ -1,0 +1,26 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Ruined Rapier.png | Icon
+RuinRapierInGame.PNG | In-game
+</gallery>
+|type = Rapier
+|obtain = [[Earthen Crab]]
+|level = 7
+|rarity = Common
+|crit = 11%
+|dmg = Clean: 15
+Max: 21
+|description = 
+|cost=None}}
+==Overview==
+'''Ruined Rapier '''is a <span style="color:#AEAEAE">Common</span> level 7 rapier, dropped by [[Earthen Crab|Earthen Crabs]] in the [[Virhst Woodlands]]. It has an 11% critical chance and deals 15 damage. When [[Upgrading|upgraded]] to +10, it does 21 damage.
+
+The drop rate for this item is 4%.
+[[Category:Common]]
+[[Category:Rapier]]
+[[Category:Drop Item]]
+[[Category:Level 7]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Weapons]]

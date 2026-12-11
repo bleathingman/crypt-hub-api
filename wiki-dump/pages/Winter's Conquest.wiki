@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name=Winter's Conquest
+|image= <gallery>
+Winter’s Conquest.png | Icon
+Winter'sConquestIngame.PNG | In-game
+</gallery>
+|type=Limited Greatsword
+|rarity=Rare
+|level=32
+|dmg=Clean: 294
+Max: 470
+|crit=18%
+|abilities=+3% Health Regeneration
++3% Stamina Regeneration|cost=No price found
+|obtain=<s>[[Jolrock the Snow Protecter]]</s>
+|description=A white greatsword with glowing green gems on the blade, pommel and guard.}}
+==Overview==
+'''Winter's Conquest''' is a <span style="color:#117CAE">Rare</span> level 32 greatsword dropped by [[Jolrock the Snow Protecter]] in [[Avalanche Expanse|Avalanche Expanse's]] 2022 Winter Event. It has a 18% crit chance and does 294 damage. When [[Upgrading|upgraded]] to +15, it does 470 damage. In addition, it grants a 3% health and stamina regeneration buff.
+
+The drop rate is 1%.
+
+== Trivia==
+*It can be seen being carried around in Jolrock's bag, along with the [[Advent Crusher]].
+*Despite being a higher level, this weapon deals less damage than [[Icebreaker]]. 
+**It is possible that the reason for this is that Winter's Conquest overall provides better Regeneration stats when compared to the weapon.
+
+[[Category:Rare]]
+[[Category:Greatsword]]
+[[Category:Event Item]]
+[[Category:Items]]
+[[Category:Level 32]]
+[[Category:Boss Drop]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:2HSword]]

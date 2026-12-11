@@ -1,0 +1,30 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|type=Accessory (Egg)
+|rarity=Legendary
+|level=1
+|obtain=[[Egg Hunt (SB2 Event)|Egg of Brilliance]]
+|image=<gallery>
+Egg of Brilliance.png | Icon
+Egg of Brilliance Gif.gif| In-game
+</gallery>
+|abilities=*+5% Jump Boost
+|def=
+}}
+
+== Overview ==
+'''Egg of Brilliance''' is a level 1 <span style="color:#970DAA">Legendary</span> Accessory dropped by the [[Egg Hunt (SB2 Event)|Egg of Brilliance]] by any floor. It has 5% Jump Boost buff.
+
+The drop rate for this item depends on the amount of hunts completed by the player
+
+== Trivia ==
+* This Easter Egg represents [https://swordburst2.fandom.com/wiki/Developers#Meta_Maxim_ Max], the co-creator of the game.
+
+[[Category:Event]]
+[[Category:Legendary]]
+[[Category:Level 1]]
+[[Category:Accessory]]
+[[Category:Jump Boost]]
+[[Category:Items]]

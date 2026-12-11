@@ -1,0 +1,60 @@
+{{Mob_infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Suspended.png | In-game
+Nihilanth transparent.webp | Half-Life
+</gallery>
+|type = Boss
+|found = 
+* [[Sector-235]]
+* [[Chamber of the Unknown Lifeform]]
+|respawn time = 1m 30s
+|hp = 15,000,000
+|dmg = 37,000
+|exp = 40,000
+|vel = 7,001-8,001
+|drops = 
+* [[Reconciler]] [[File:Reconciler.png|20x20px]]
+* [[Susawono]] [[File:Susawono.png|20x20px]]
+* [[Perception]] [[File:Perception.png|20x20px]]
+* [[Augustus]] [[File:Augustus.png|20x20px]]
+* [[Exiled Deathplate]] [[File:Exiled Deathplate.png|20x20px]]
+* [[Verdant Shield]] [[File:Verdant Shield.png|20x20px]]
+* [[Swordstorm Chain]] [[File:Swordstorm Chain.png|20x20px]]
+* [[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is the main boss found in [[Sector-235]]. When defeated, they grant the player with 40,000 [[Experience]] and can drop [[Reconciler]], [[Susawono]], [[Perception]], [[Augustus]], [[Exiled Deathplate]], [[Swordstorm Chain]] or [[Legendary Upgrade Crystal]].
+
+== Trivia==
+
+*This boss is based on the [https://half-life.fandom.com/wiki/Nihilanth Nihilanth] from the [https://half-life.fandom.com/wiki/Main_Page Half-Life] series.
+*Prior it was believed '''{{PAGENAME}}''' was only a mini-boss, this has since been debunked.
+*Despite being the main boss of '''Sector-235''', it does not count as a kill towards boss related [[quests]].
+* This Mob was confirmed to be known "Yato's Child", and has became a meme in the community.
+*"Sus unborn" is another alternative name for this Mob.
+* This mob used to drop [[Rejuvenator]], but despite the fact it was a rare it had the same drop chance as a legend of 0.1%, similar to [[Trinity]] back then.
+*Like other mini-boss and boss skills, their damage cannot be reduced by the [[block]] skill.
+* During '''November 25th, 2023''', '''Suspended Unborn's''' damage was nerfed from 57,500 to 37,000.
+**Its health was also lowered from 22,500,000 to 15,000,000.
+*During '''April 11th, 2024''', Suspended Unborn's drops was buffed from 0.1% to 0.25%.
+**During '''May 5th, 2024''', Suspended Unborn's exp was buffed from 20,000 to 40,000.
+
+==Skill==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Skills
+! style="text-align:center;" |Description
+|-
+|<span style="color:#ffca28">Energy Lightnings</span>
+[[File:EnergyLightnings.gif|200x200px]]
+|
+*<span style="color:#ffca28">Cooldown Skill:</span> 8 seconds
+*<span style="color:#ffca28">Damage:</span> 50,000
+*<span style="color:#ffca28">Description:</span> {{PAGENAME}} will summon energy lightnings from its core to strike down its opponents.
+|}
+
+[[Category:Boss]]
+[[Category:F12]]
+[[Category:Sector-235]]
+[[Category:Mobs]]

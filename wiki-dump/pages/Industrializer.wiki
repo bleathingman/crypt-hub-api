@@ -1,0 +1,42 @@
+{{Contributor item}}{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Industrializer.png | Icon
+Industrializer_In_Game.png | In-game
+</gallery>
+| type = Cyberpunk 2077 <small>(Katana)</small>
+| level = 1
+| rarity = Tribute
+| crit = 15%
+| dmg = 61250
+| obtain = PeriDraws
+| abilities =
+-25% Health Regeneration
+25% Stamina Regeneration
+| description =A colossal steampunk odachi. Despite its metallic composition and the mystical boiling hot energy that courses through the interior works of this sword, its owner seems to have no problem wielding it.}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 1 Katana. This weapon can not be dropped as it is a [[Contributors Weapons|Contributor Weapon]] made for [https://www.roblox.com/users/186380572/profile PeriDraws]. It has a 15% critical chance and does 61,250 damage. This weapon cannot be upgraded to deal more damage. In addition, it grants the user a -25% health regeneration debuff and 25% stamina regeneration buff.
+
+This weapon was created for PeriDraws's contributions to the Swordburst 2 game.
+
+==Trivia==
+
+* With the inclusion of the exclusive katanas, this is the formerly longest katana in the game (approximately 1.325x larger than Brimlash).
+** This sword is slightly longer than Onslaught, beating it by only around 0.3 studs in length.
+* The Japanese katakana on the sword's hilt translates into "Peri."
+* Contrary to most of the other contributor weapons, this was modeled by the contributor himself using Roblox Studio instead of blender.
+* The shape of the blade is somewhat inspired by the [https://nier.fandom.com/wiki/Virtuous_Treaty Virtuous Treaty] from [https://nier.fandom.com/wiki/NieR_Wiki NieR: Automata].
+* Upon closer inspection, the blade of the weapon is actually sharpened.
+
+
+[[Category:Katana]]
+[[Category:Contibutor]]
+[[Category:Tributes]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Unobtainable]]
+[[Category:Contributor Weapon]]

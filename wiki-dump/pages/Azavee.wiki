@@ -1,0 +1,48 @@
+{{Contributor item}}
+{{Item infobox
+|name = Inasideris Amareis
+| image = <gallery>
+AzaP_Icon.png | Icon (Purple)
+AzaP_Ingame.png | In-game (Purple)
+</gallery>
+|cost=Untradable
+|type=Nebula Heart <small>(Scythe)</small>
+|rarity=Tribute
+|level=1
+|dmg=61,500
+|crit=30%
+|abilities=+30% Health and Stamina Regeneration
+}}
+
+{{Item infobox
+|name = Aureum Amareis| image = <gallery>
+AzaG_Icon.png | Icon (Gold)
+AzaG_Ingame.png | In-game (Gold)
+</gallery>
+|cost=Untradable
+|type=Golden Heart <small>(Scythe)</small>
+|rarity=Tribute
+|level=1
+|dmg=61,500
+|crit=30%
+|abilities=+30% Health and Stamina Regeneration
+}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a pair of tribute level 1 hearts (scythes), These weapons can not be dropped as it is a [[Contributors Weapons]] made for [https://www.roblox.com/users/478848349/profile Vienyx] (Aureum Amareis) and [https://www.roblox.com/users/3931735673/profile Azaerreia] (Inasideris Amareis). It has a 30% critical chance and does 61,500 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +30% health and stamina regeneration buff.
+
+This weapon was created for Vienyx's and Azaerria's contributions to Swordburst 2 game.
+
+==Trivia==
+
+* Calling from beyond the dark a relic of the lost Dea in a void of constellations lays Inasideris Amareis however it is but a fragment of the truth longing for the most precious metal of them all.
+* In a place riddled with precious metals dig deeper to the center of it's core you will find Aureum Amareis however in it's current state it is only but a fragment of it's former balance to this world it longs for something lost in a dark abyss lost in the constellations of space.
+*
+[[Category:Scythe]]
+[[Category:Contibutor]]
+[[Category:Tributes]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]

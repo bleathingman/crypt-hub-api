@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Ravenmourne.png | Icon
+Ravenmourne-IG.png | In-game
+</gallery>
+|type = Rapier
+|obtain = [[Polyserpant]]
+|level = 82
+|rarity = Rare
+|crit = 11%
+|dmg = Clean: 999
+Max: 1,598
+|description = A long, slender, single-edged rapier with a neon red edge and generally black structure with bright red accents.
+|cost=None}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 82 rapier, dropped by the [[Polyserpant]] in [[Va' Rok]]. It has an 11% critical chance and does 999 damage. When [[Upgrading|upgraded]] to +15, it does 1,598 damage.
+
+The drop rate for this item is 1.5%.
+<br style="clear:both;" />
+
+== Trivia ==
+* This sword is slightly longer than [[Requiem]].
+* Despite having the same stats and dropping from the same enemy with the same chance, '''Ravenmourne''' is often overshadowed by [[Rigormortis]], likely due to '''Rigormortis'''<nowiki/>' more interesting design.
+*'''Ravenmourne''' shares similar color schemes of black blades with a glowing red edge with [[Ashrune Blade]] and [[Andalusite Blade]].
+** While not having as strong of a resemblance, similarities are present in both [[Oculus]] and [[Chaos Blade]] as well.
+*'''Ravenmourne'''<nowiki/>'s shape is slightly similar to [[Limbo]].
+[[Category:F9]]
+[[Category:Rare]]
+[[Category:Rapier]]
+[[Category:Drop Item]]
+[[Category:Level 82]]
+[[Category:Weapons]]
+[[Category:Va' Rok]]
+[[Category:Mini-Boss Drop]]
+[[Category:Items]]

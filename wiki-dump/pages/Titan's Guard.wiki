@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Titan's Guard.png | Icon
+TitanGuard_Front.png | In-game (Front)
+TitanGuard_Back.png | In-game (Back)
+</gallery>
+|type = Armor
+|obtain = [[Shroom Back Clam]]
+|level = 59
+|rarity = Uncommon
+|def = Clean: 4,086
+Max: 5,720
+|cost = 
+|description=A failed attempt at recreating the armor worn by the gods. It still is a great armor for brave and powerful adventurers.}}
+
+== Overview ==
+'''Titan's Guard''' is an <span style="color:#2BAA44">Uncommon</span> level 59 armor, dropped by [[Shroom Back Clam]] in [[Entoloma Gloomlands]]. At base, it has 4,086 defense. When [[Upgrading|upgraded]] to +10, it provides the player with 5,720 defense.
+
+==Trivia==
+*The armor 's appearance is possibly inspired by the armor of Sub-Zero from ''Mortal Kombat.''
+* This armor looks similar to the original texture for [[Wrapped Chainmail]], potentially being an "upgraded" version of it.
+*Many players use this armor while progressing through [[Blooming Plateau|Floor 8]] as the armors that come directly it after are hard to obtain.
+*'''Titan's Guard''' was a <span style="color:#AEAEAE">Common</span> level 59 armor, purchasable for 60,000 [[Vel]] in [[Helmfirth]], however it still had the same stats.
+**This item now drops from '''Shroom Back Clam''' and it's rarity has been changed to <span style="color:#2BAA44">Uncommon</span>.
+
+[[Category:Armor]]
+[[Category:Level 59]]
+[[Category:Uncommon]]
+[[Category:F7]]
+[[Category:Entoloma Gloomlands]]
+[[Category:Drop Item]]
+[[Category:Items]]

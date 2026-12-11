@@ -1,0 +1,47 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.5|type=item}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Desenorator.png | Icon
+Desenorator Front.png | In-game (Front)
+Desenorator Back.png | In-game (Back)
+Desenorator Side.png | In-game (Side)
+Desenorator Pity.png | Pity
+</gallery>
+|type = Exclusive Armor
+|rarity = Tribute
+|level = 410
+|def = Clean: 535,715
+Max: 750,001
+|obtain = [[Ramseis, Chef of Souls]]
+|abilities=
+* +35% Health Regeneration
+* +50% Stamina Regeneration
+|desc=|cost=None}}
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 410 armor, dropped by [[Ramseis, Chef of Souls]] in [[Glutton's Lair]].  At base, it provides the player with 535,715 defense, and when [[Upgrading|upgraded]] to +20, it provides the player with 750,001 defense. In addition, it grants the user +35% health and +50% stamina regeneration.
+
+The drop rate of this item is '''0.004% (1/25,000)''', however, it is guaranteed to drop after '''7,500''' kills due to a unique pity system.
+
+==Trivia==
+*This armor has been buffed from the base 473,395 defense to 535,715 defense, on '''August 18th, 2024'''.
+*The pity system for this item was added on '''August 20th, 2024'''. In addition, previously made kills were also counted towards the pity system, something that did not happen before.
+**This technically happened first with [[Undying Flame Essence]], though it only recorded the kills from just a few days prior to when pity was first released, meaning it didn't record your total kills you did on release unlike the armor.
+*This is the '''fourth strongest armor''' in the game (as of '''October 20th, 2025'''), being beaten by [[Abyss Sentinel]] by 74,999 defense. 
+*This armor used to give the most stamina regeneration out of any armor in the game along with [[Abyss Sentinel]] but was later dethroned by [[Hallow Christmas]]
+
+[[Category:Level 400]]
+[[Category:Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Armor]]
+[[Category:Tribute]]
+[[Category:F12.5]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:Glutton's Lair]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]
+[[Category:Pity]]

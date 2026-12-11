@@ -1,0 +1,29 @@
+{{ItemID}}
+{{Item infobox
+|type = [[:Category:Armor|Armor]]
+|obtain = [[Novice Shop]]
+|level = 12
+|def = Clean: 124
+Max: 173
+|cost=[[File:ShopVelIcon.png|20px]] 775
+|image = <gallery>
+Kobold Iron Armor.png | Icon
+NewKIronFront.PNG | In-game (Front)
+NewKIronBack.PNG | In-game (Back)
+Kobold_Iron_Armor_in-game.png | Old
+</gallery>
+|rarity = Common
+|name=|dmg=|crit=|abilities=|description=An iron breastplate and some chainmail covering some of the lower body, made out of the same iron the Kobold's armors are made of.}}
+== Overview ==
+'''Kobold Iron Armor''' is a level 12 <span style="color:#AEAEAE">Common</span> [[Armor]], purchasable for 775 Vel from the [[Novice Shop]] in [[Arcadia]]. At base, it has 124 defense. When [[Upgrading|upgraded]] to +10, it provides the player 173 defense.
+
+== Trivia ==
+* As of '''November 20th, 2020''', this armor has been redesigned due to copyright issues.
+** This was because its texture was identical to the character Chrom's armor from Fire Emblem: Awakening
+*<nowiki/>This armor is a returning armor from the first version of the game, S<nowiki/>word Burst Online. It was called ''Rogue's Plate''.
+[[Category:Armor]]
+[[Category:Common]]
+[[Category:Shop Item]]
+[[Category:Level 12]]
+[[Category:Arcadia]]
+[[Category:Novice Shop]]

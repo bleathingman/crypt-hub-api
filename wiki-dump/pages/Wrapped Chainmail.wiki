@@ -1,0 +1,30 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Wrapped Chainmail.png | Icon
+WrappedCMfront.png | In-game (Front)
+WrappedCMback.png | In-game (Back)
+Wrapped chainmail.png | Old
+SBO Bluecloak.png | SBO
+</gallery>
+|type = Armor
+|obtain = [[Novice Shop]]
+|level = 9
+|rarity = Common
+|def = Clean: 51
+Max: 71
+|cost=[[File:ShopVelIcon.png|20px]] 600
+|description = A red-and-gold tunic over some metal plating and chainmail.
+}}
+==Overview==
+'''Wrapped Chainmail''' is a <span style="color:#AEAEAE">Common</span> level 9 [[armor]], purchasable for 600 [[Vel]] from the [[Novice Shop]] in [[Arcadia]]. At base, it has 51 defense. When [[Upgrading|upgraded]] to +10, it provides the player 71 defense.
+== Trivia ==
+*'''Wrapped Chainmail''' had an extremely similar texture to ''Bluecloak'' from [https://www.roblox.com/games/181070986/Swordburst-Online Swordburst Online].
+** Both ''Bluecloak'' and '''Wrapped Chainmail''' may have originated from armor worn by ''Stormcloaks'' and ''Windhelm Guards'' from the game ''The Elder Scrolls V: Skyrim.''
+** This piece of armor appeared to be a lesser version of [[Titan's Guard]] prior to its redesign.
+[[Category:Armor]]
+[[Category:Common]]
+[[Category:Shop Item]]
+[[Category:Level 7]]
+[[Category:Novice Shop]]
+[[Category:Items]]

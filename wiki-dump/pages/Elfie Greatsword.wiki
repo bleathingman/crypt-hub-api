@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Elfie Greatsword.png | Icon
+ElfieGreatsword-0.png | In-game
+</gallery>
+|type = Greatsword
+|obtain = [[Birchman]]
+|level = 38
+|rarity = Uncommon
+|crit = 18%
+|dmg = Clean: 260
+Max: 364
+|description=A modified contrition, reinforced with various jungle materials.}}
+
+== Overview ==
+'''Elfie Greatsword''' is an <span style="color:#2BAA44">Uncommon</span> level 38 greatsword, dropped by [[Birchman|Birchmen]] in the [[Hidden Wilds]]. It has an 18% critical chance and deals 260 damage. When [[Upgrading|upgraded]] to +10, it does 364 damage.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+*'''Elfie Greatsword''' uses a very similar model to [[Contrition]], though with a slightly different handguard and different color scheme. Its blade's shape is very similar to [[Lycophyte Claymore]].
+* The term "Elfie" may have come from ALFheim Online. 
+*This greatsword is part of the '''Elfie Set''', which also includes the [[Elfie Blade]], [[Elfie Rapier]] and [[Leaf Blade]].
+*
+[[Category:Drop Item]]
+[[Category:F4]]
+[[Category:Greatsword]]
+[[Category:Hidden Wilds]]
+[[Category:Level 38]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:2HSword]]

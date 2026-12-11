@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Boomshock Shield.png | Icon
+boomshock2.png | In-game
+</gallery>
+|type = Accessory (Shield)
+|rarity = Legendary
+|level = 200
+|def = 12,650
+|obtain = [[Saurus, the All-Seeing]]
+|abilities = +5% Stamina Regeneration
+|desc=|description=A shield heavily resembling some speakers. Its main color is dark gray. It has four gray speaker cones in the central part of it and two blue forcefields protruding on either side.|cost=None}}
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 200 accessory, dropped by [[Saurus, the All-Seeing]] in [[Hypersiddia]]. It has 12,650 defense and grants a +5% stamina regeneration buff.
+
+This is used in crafting [[Positive Shield]].
+
+The drop rate for this item is 0.25%.
+
+== Trivia ==
+
+* This item's icon is inaccurate as the rings around the speaker parts are neon blue, not black.
+* Before its release, the '''Boomshock Shield''' was named "Stereos of Retro"
+
+[[Category:Legendary]]
+[[Category:Accessory]]
+[[Category:Shields]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Level 200]]

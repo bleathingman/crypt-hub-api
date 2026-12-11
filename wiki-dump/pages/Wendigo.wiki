@@ -1,0 +1,34 @@
+{{Mob infobox
+| found = *[[Transylvania]]
+*[[Mad Man's Mansion]]
+*[[Eve Citadel]]
+*[[Main Hall]]
+*[[Left Wing]]
+*[[Furnace Room]]
+|drops =
+* [[Mystic Gemblade]] [[File:Mystic Gemblade.png|20x20px]]
+* [[Deathplate]] [[File:Deathplate Armor.png|20x20px]]
+*[[Deity's Might]] [[File:Deity's Might.png|20x20px]]
+|image = Wendigo.png
+|hp =107,500 
+|respawn time =30s 
+|vel = 10 - 35
+|exp = 263
+|description = A thin-looking, black and white creature with glowing purple eyes. It is said to consume the souls of the weak, leaving their bodies to rot, and in turn, become another wendigo.
+|dmg=1,000|type=Mob}}
+
+==Overview==
+The <b>{{PAGENAME}}</b> is a mob found in the [[Eve Citadel]], located in [[Transylvania]].  It has a 1% chance to drop [[Mystic Gemblade]],  [[Deathplate]] or [[Deity's Might]].
+
+==Trivia==
+* The '''Wendigo''' derives from Algonquian folklore, said to strike those that committed cannibalism.
+* On '''January 12th, 2019''' update, this mob's damage was reduced. In return, its health was raised along with the [[Shady Villager]].
+[[Category:Mobs]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Dungeon]]
+[[Category:Eve Citadel]]
+[[Category:Mad Man's Manor]]
+[[Category:Main Hall]]
+[[Category:Left Wing]]
+[[Category:Furnace Room]]

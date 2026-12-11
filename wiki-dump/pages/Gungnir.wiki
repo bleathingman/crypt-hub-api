@@ -1,0 +1,49 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Gungnir.png | Icon
+Gungnir ingame.png | In-game
+Gungnir small in-game.png | In-game (Small)
+</gallery>
+| type = Spear
+| level = 325
+| rarity = Legendary
+| crit = 21%
+| dmg = Clean: 15,621
+Max: 31,242
+| obtain = [[Atheon]]
+| abilities = *+35% Health Regeneration
+*+10% Stamina Regeneration
+| cost = None
+| description = }}
+
+== Overview ==
+
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 325 spear, dropped by [[Atheon]] in [[Atheon's Realm]]. It has an 21% critical chance and does <span data-darkreader-inline-color="" data-darkreader-inline-bgcolor="">15,621 damage. When </span>[[Upgrading|upgraded]] <span data-darkreader-inline-color="" data-darkreader-inline-bgcolor="">to +20, it does 31,242 damage</span>. In addition, it grants the user a +35% health regeneration buff and a +10% stamina regeneration buff.
+
+This is used in crafting [[Odyssey]]. [[File:Odyssey.png|25x25px]]
+
+The drop rate for this item is '''0.4% (1/250)'''.
+*Since it depends on 2 probabilities (the drop chance itself and the chance that the Corrupted Boss does not appear) and taking into account the pity, the drop rate for this item is '''0.239% (1/418)'''.
+
+== Trivia ==
+
+* Similar to [[Exodus]], [[Judgement]], [[Laevateinn]] and [[Rapture]], '''Gungnir''' emits light when equipped.
+* {{PAGENAME}} Seems to be a reference to the [https://en.wikipedia.org/wiki/Touhou_Project Touhou Project]'s [https://en.touhouwiki.net/wiki/Remilia_Scarlet Remilia Scarlet] and her attack Divine Spear "Spear the Gungnir"
+** It could also refer to [https://en.wikipedia.org/wiki/Gungnir Gungnir] from the Norse Mythology, as some other drops from [[Atheon]] refer to Mythological weapons. However these 2 share no visual similarities.
+* For a brief period of time, the size of '''Gungnir''' was nerfed significantly. This was reverted shortly after on '''August 8th 2023'''. (See "In-game (Small)" photo above for comparison.)
+* This weapon used to have a drop rate of '''0.25% (1/400)'''. This was buffed to the current 0.4% on '''April 12th, 2024'''.
+
+[[Category:Legendary]]
+[[Category:Spear]]
+[[Category:Level 325]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Weapons]]

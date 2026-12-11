@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Abyssal's Aurora.png| Icon
+Abbysal's Aurora.png| In-game
+</gallery>
+|type=One Piece (Limited Longsword)
+|rarity=Legendary
+|level=75
+|dmg=Clean: 900
+Max: 1,800|crit=15%|abilities=*+8% Health Regeneration
+*+8% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 400,000
+|obtain=*[[Arcadia Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 75 Longsword, purchasable for 400,000 Vel from the [[Arcadia Exclusive Shop]] in [[Arcadia]]. It has a 15% critical chance and does 900 damage. When [[Upgrading|upgraded]] to +20, it does 1,800 damage. In addition, it grants the user a +8% health regeneration buff and +8% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Arcadia Exclusive Shop]] on '''August 10th, 2024'''.
+
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/Eiichiro_Oda Eiichiro Oda]|source=[https://en.wikipedia.org/wiki/One_Piece Original Design]|desc=This weapon is based on '''Jurakyūru Mihōku's''' weapon. Toei Animation is responsible for the visual adaptation in the anime, while the concept and design of the weapon come from Oda's original work|img=[[File:2 Weapon based on.png|160x160px|right]]}}
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 75]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

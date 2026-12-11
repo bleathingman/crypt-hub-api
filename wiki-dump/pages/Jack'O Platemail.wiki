@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Jack'O Platemail.png | Icon
+Jack'O Platemail front in-game.png | In-game (Front)
+Jack'O Platemail back in-game.png | In-game (Back)
+</gallery>
+|type = Armor
+|obtain = [[Cursed Giant]]
+|level = 100
+|rarity = Rare
+|def = 12,600
+|description =
+|abilities=
+* 15% Health Regeneration
+}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 100 armor, dropped by [[Cursed Giant]] in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. At base, it has a defense of 12,600. This armor can not be upgraded to more defense. In addition, it grants the user a 15% health regeneration buff.
+
+The drop rate for this item is 1.5%.
+
+== Trivia ==
+*This Spooky Hollow 2023 rare armor is dropped by [[Cursed Giant]], which shares a similar name to the mob that dropped the 2022 Spooky Hollow rare armor [[Undead Ranger]], [[Cursed Skeleton]].
+*This armor's design is a reference to [https://typemoon.fandom.com/wiki/Gilgamesh#Fate/stay_night_%E2%96%BE Gilgamesh's] armor from the [https://typemoon.fandom.com/wiki/Fate_series Fate] series with the only difference being the altered color.
+*This armor's defense is 7,826 greater than [[Divine Platemail]], a legendary that is the only other level 100 armor in the game.
+**In addition, this armor's health regeneration is 6% greater than '''Divine Platemail's.'''
+***'''Jack'O Platemail''', has been nerfed for balancing, making '''Divine Platemail''' stronger than it.
+
+[[Category:Rare]]
+[[Category:Armor]]
+[[Category:Spooky Hollow]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Level 100]]
+[[Category:Items]]

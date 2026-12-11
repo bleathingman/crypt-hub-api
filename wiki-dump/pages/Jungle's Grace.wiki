@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item infobox
+|name=Jungle's Grace
+|type=Spear
+|rarity=Legendary
+|level=40
+|dmg=Level Based
++8 per level
+|crit=20%
+|abilities=+6% Health Regeneration
++14% Stamina Regeneration
+|obtain=[[Gorilla Berserker]]
+|image=<gallery>
+Jungle's Grace.png | Icon
+Jungle's Grace In-game.png| In-game
+Jungle's Grace Effect.gif | Effect
+</gallery>}}
+== Overview ==
+'''Jungle's Grace''' is a {{Legendary}} level 40 Spear, dropped by [[Gorilla Berserker]] in [[Virhst Woodlands]]. It has a 20% critical chance and deals +8 damage for every level of the equipped user. This weapon can not be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a +6% health regeneration buff and a +14% stamina regeneration buff.
+
+The drop rate for this item is '''1% (1/100)'''.
+
+== Trivia ==
+
+* This item was added to the game on '''June 9th, 2026'''.
+
+[[Category:Event]]
+[[Category:Legendary]]
+[[Category:Items]]
+[[Category:Spear]]
+[[Category:Weaponsd]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Virhst Woodlands]]
+[[Category:Level 40]]
+[[Category:Damage Scaling]]
+[[Category:Weapons]]

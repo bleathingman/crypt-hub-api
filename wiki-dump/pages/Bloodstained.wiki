@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Bloodstained.png | Icon
+Bloodstain.png | In-game
+</gallery>
+|type=Limited Rapier
+|rarity=Uncommon
+|level=40
+|dmg=Clean: 320
+Max: 448
+|crit=4%
+|abilities=*+8% Health Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 50,000
+|obtain=[[Arcadia Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#2BAA44">Uncommon</span> level 40 Rapier, purchasable for 50,000 Vel from the [[Arcadia Exclusive Shop]] in [[Arcadia]]. It has a 4% critical chance and does 320 damage. When [[Upgrading|upgraded]] to +10, it does 448 damage. In addition, it grants the user a +8% health regeneration buff.
+==Trivia==
+*This item was added to the [[Arcadia Exclusive Shop]] on '''October 16th, 2024'''.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Uncommon]]
+[[Category:Rapier]]
+[[Category:Level 40]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

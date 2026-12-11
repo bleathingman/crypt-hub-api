@@ -1,0 +1,65 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:CursedSpectersAuraChest.png|center|thumb|220x220px]]
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Blood Magic
+| icon = Blood Magic..png
+| image1 = Blood Magic In-game.png
+| image2 = Blood Magic GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Almighty
+| icon = Almighty Aura..png
+| image1 = Almighty Aura (2).png
+| image2 = Almighty GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Hallow's Revenge
+| icon = Hallow's Revenge..png
+| image1 = Hallow's Revenge.png
+| image2 = Hallow's Revenge GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Fiend's Plasma
+| icon = Fiend's Plasma..png
+| image1 = Fiend's Plasma.png
+| image2 = Fiend's Plasma GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Hallowed Fire
+| icon = Hallowed Fire.png
+| image1 = Hallow's Flame.png
+| image2 = Hallowed Fire GIF1.gif
+}}
+|-
+{{Aura Gallery
+| title = Ghastly Glitch
+| icon = Ghastly Glitch..png
+| image1 = Ghastly Glitch.png
+| image2 = Ghastly Glitch GIF.gif
+}}
+|}
+
+==Trivia==
+
+*Halloween 2023
+
+[[Category:Chest]]
+[[Category:Aura]]
+[[Category:Burst Store]]
+[[Category:Common]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Legendary]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]

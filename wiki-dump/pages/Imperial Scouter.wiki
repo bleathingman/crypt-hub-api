@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item_infobox
+|name = Imperial Scouter
+|image = 
+<gallery>
+Imperial Scouter Icon.png | Icon
+ISIngameFront.png | In-game (Front)
+ISIngameBack.png | In-game (Back)
+</gallery>
+|type = Armor
+|rarity = Uncommon
+|level = 210
+|def = Clean: 66,550
+Max: 93,170
+|abilities = +11% Health Regeneration
+|obtain = [[Radio Slug]]}}
+==Overview==
+'''Imperial Scouter''' is an <span style="color:#2BAA44">Uncommon</span> level 210 armor, dropped by [[Radio Slug|Radio Slugs]] in [[Sector-235]]. At base, it has a defense of 66,550. When [[Upgrading|upgraded]] to +10, it provides the player 93,170 defense. In addition, it grants the user +11% health regeneration.
+
+This is used in crafting [[Phasmatic Cybersuit]]. [[File:Phasmatic Cybersuit.png|25x25px]]
+
+The drop rate for this item is 2%.
+
+==Trivia==
+* The symbol on the shoulder is very similar to the '''''Umbrella Corporation''''' logo from the ''Resident Evil'' franchise.
+
+[[Category:Uncommon]]
+[[Category:Armor]]
+[[Category:Level 210]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Items]]

@@ -1,0 +1,60 @@
+{{Location infobox
+|image = <gallery>
+Lair of Doom 5.png | Newest
+Lair of Doom 4.png | New (Previous)
+Lair of Doom 3.png | Old 
+Lair of Doom 2.png | Older  
+Screenshot 458-0.png | Oldest
+</gallery>
+|floor = [[Va' Rok|F9]]
+|level = 80 - 85
+|type = Boss Room
+|theme = F9
+|inhabitants = * [[Undead Berserker]]
+* [[File:BossIcon.png|20px]] [[Mortis the Flaming Sear]]
+|description = 
+}}
+== Overview ==
+The '''Lair of Doom''' is the main boss room of [[Va' Rok]], containing [[Mortis the Flaming Sear]] and sixteen [[Undead Berserker|Undead Berserkers]].
+
+==Trivia==
+*This area used to be an excellent grinding place due to the torches having collisions. This was patched in '''Version 91'''
+*During '''July 27th, 2023''', 12 chests have been placed in the boss room.
+**This is generally a decent spot to farm chests in '''Va'Rok'''.
+*'''Lair of Doom''' has received the most changes out of any other area.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #d3461f" | Enemy
+! style="text-align:center; background-color: #d3461f" | Respawn Time
+! style="text-align:center; background-color: #d3461f" | Health
+! style="text-align:center; background-color: #d3461f" | Exp
+! style="text-align:center; background-color: #d3461f" | Damage
+! class="unsortable" style="text-align:center; background-color: #d3461f" | Vel
+! class="unsortable" style="text-align:center; background-color: #d3461f" | Drops
+|-
+|[[Undead Berserker]]
+|30s
+|135,000
+|281
+|1,500
+|100 - 200
+|{{ItemIcon|Divine Inferno}}{{ItemIcon|recidivist}}{{ItemIcon|Ashrune Shield}} 
+|-
+|[[File:BossIcon.png|20px]] <b>[[Mortis the Flaming Sear]]</b>
+|1m 30s
+|800,000
+|8,922
+|1,500
+|300 - 1,200
+|{{ItemIcon|Life's Limit}} {{ItemIcon|Hellreaver}}{{ItemIcon|DragonFang Scythe}}{{ItemIcon|Orenmir}} {{ItemIcon|Requiem}} {{ItemIcon|Hellscape Twinblade}} {{ItemIcon|Chaos Platemail}}  {{ItemIcon|Demon Shield}} {{ItemIcon|Legendary Upgrade Crystal}} {{ItemIcon|Spearitual Strike}}
+|}
+
+[[Category:F9]]
+[[Category:Locations]]
+[[Category:Va' Rok]]
+[[Category:Dungeon]]
+[[Category:Boss Room]]
+[[Category:Level 80]]
+[[Category:Level 82]]
+[[Category:Level 85]]

@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Rahjin’s Shield.png | Icon
+Rahjin'sShield2.PNG | In-game
+</gallery>
+|type = Accessory (Shield)
+|obtain = [[Rahjin the Thief King]]
+|rarity = Rare
+|def = 125
+|level = 15
+|abilities =
+* +2% Health Regeneration
+* -1% Stamina Regeneration
+|description = 
+|cost=None}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 15 accessory, dropped by [[Rahjin the Thief King]] in the [[Virhst Woodlands]]. It has 125 defense and grants a +2% health regeneration buff, but inflicts a -1% stamina regeneration debuff.
+
+The drop rate for this item is 3%.
+
+== Trivia ==
+* This is the shield used by '''Rahjin the Thief King'''
+*This is the second shield seen used by the enemy that drops it, coming after [[Ruby Bulwark]] which is used by [[Da, the Demeanor]].
+*This is the third rare item to be added to the '''Virhst Woodlands''' after its initial release, coming after [[Gear Axe]] and [[Ruin Blade]].
+*The community originally wanted this shield to be used with the dual wield system, but it never happened.
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Boss Drop]]
+[[Category:Rare]]
+[[Category:Shields]]
+[[Category:Level 15]]
+[[Category:Health]]
+[[Category:Debuff]]

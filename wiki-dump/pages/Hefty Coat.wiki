@@ -1,0 +1,30 @@
+{{ItemID}}
+{{Item infobox
+|type = Armor
+|obtain = [[Snowhorse]]
+|level = 32
+|rarity = Uncommon
+|def = Clean: 1,053
+Max: 1,474
+|image = <gallery>
+Hefty Coat.png | Icon
+heftyCoatFront.png | In-game (Front)
+heftyCoatBack.png | In-game (Back)
+SBO HeftyCoat.png | SBO
+</gallery>
+|description = A dark brown greatcoat with what appears to be armored padding on the shoulders and sides.
+}}
+
+==Overview<nowiki/>==
+'''Hefty Coat''' is an <span style="color:#2BAA44">Uncommon</span> level 32 armor, dropped by [[Snowhorse|Snowhorses]] in [[Avalanche Expanse]]. At base, it has 1,053 defense. When [[Upgrading|upgraded]] to +10, it provides the player 1,474 defense.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+*'''Hefty Coat''' is one of the many items returning from ''Swordburst Online''.
+[[Category:Armor]]
+[[Category:Level 32]]
+[[Category:Drop Item]]
+[[Category:F3]]
+[[Category:Avalanche Expanse]]
+[[Category:Uncommon]]

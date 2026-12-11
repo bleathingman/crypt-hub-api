@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|type = Armor
+|obtain = [[Ghost]]
+|level = 50
+|rarity = Uncommon
+|def = Clean: 2,962
+Max: 4,146
+|description = TBA
+|image=<gallery>
+Rotblight Husk1.png | Icon
+Rotblight Husk Front1.png| In-game (Front)
+Rotblight Husk Back1.png| In-game (Back)
+</gallery>|abilities=* +8% Health Regeneration
+* +8% Stamina Regeneration}}
+== Overview ==
+'''Rotblight Husk''' is an <span style="color:#2BAA44">Uncommon</span> level 50 armor, dropped by [[Ghost]] in the [[Permafrost Purgatory]]. At base, it has 2,962 defense. When [[Upgrading|upgraded]] to +10, it provides the player 4,146 defense. In addition, it grants the user a +8% health regeneration buff and a +8% stamina regeneration.
+
+The drop rate for this item is 4%.
+
+== Trivia ==
+*On '''March 8th, 2026''', the drop rate of this item changed from '''2%''' to '''4%'''.
+
+
+[[Category:Event]]
+[[Category:Uncommon]]
+[[Category:Items]]
+[[Category:Armor]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Permafrost Purgatory]]
+[[Category:Level 50]]

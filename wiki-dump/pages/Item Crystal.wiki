@@ -1,0 +1,47 @@
+{{Removed}}
+{{Mob infobox
+|image = <gallery>
+Item crystal.JPG | F1
+ItemCrystalF3.png | F3
+</gallery>
+|type = Mob
+|found =
+*<s>[[Avalanche Expanse]]</s>
+*<s>[[Virhst Woodlands]] (formerly)</s>
+|respawn time = 1m 5s
+|vel = 0 - 1
+|drops =
+<div style="text-align:left;">
+[[Virhst Woodlands]]:
+*<s>[[Crafter's Outfit]]</s> [[File:Crafter's Outfit.png|20x20px]]
+[[Avalanche Expanse]]:
+*<s>[[Whal Leather Cloak]]</s> [[File:Whal Leather Cloak.png|20x20px]]
+</div>
+|hp = 10
+|description = 
+* (Bright Orange, Yellow, and Blue crystals) Floor 1
+* (Lime-green) Floor 3
+Clumped together that levitate above the ground. They give off a sparkly radiance.
+|exp = 0
+}}
+
+==Overview==
+The '''Item Crystal''' was a mob that appeared in a hidden area of the original [[Virhst Woodlands]] and a now empty room in the [[Avalanche Expanse]]. It had a 2% chance of dropping [[Crafter's Outfit]] in '''Floor 1''' or [[Whal Leather Cloak]] in '''Floor 3'''.
+
+After being defeated, it would take 1 minute and 5 seconds for the '''Item Crystal''' to respawn.
+
+==Trivia ==
+*'''Crafter's Outfit''' was the first item to be dropped from the mob, just before '''Whal Leather Cloak'''.
+**Currently, the '''Item Crystal''' has been removed in the '''Virhst Woodlands''' and '''Avalanche Expanse''', making both unobtainable.
+**In addition to this removal, the [[Leapers]] were removed from [[Arcadia]] and, later, the '''Virhst Woodlands'''. The '''Leapers''' were re-added to the latter, though.
+* Previous dialogue from the '''Leapers''' in the '''Virhst Woodlands''' stated: ''"If you destroy it, there's a chance you might receive an item!"''
+*This was the only mob that did not move or attack the player in any way.
+**This was because its only purpose was to be a simple item-dropper. It was not really a mob despite technically being one.
+
+[[Category:Mobs]]
+[[Category:F3]]
+[[Category:Virhst Woodlands]]
+[[Category:Avalanche Expanse]]
+[[Category:F1]]
+[[Category:NPC]]
+[[Category:Unavailable]]

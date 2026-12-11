@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Wisp Spear.png | Icon
+Wisp Spear in game.png | In-game
+</gallery>
+|type=Spear
+|rarity=Uncommon
+|level=62
+|dmg=Clean: 617
+Max: 863
+|crit=10%
+|cost=No price found
+|obtain=[[Frogazoid]] |description=Cute}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#2BAA44">Uncommon</span> level 62 Spear, dropped from [[Frogazoid]] in [[Entoloma Gloomlands]] It has a 10% critical chance and does 617 damage. When [[Upgrading|upgraded]] to +10, it does 863 damage.
+
+The drop rate for this item is 3%.
+
+== Trivia ==
+*'''{{PAGENAME}}''' was released on '''March 26th, 2025''' due to the lack of spears in the intermediate floors.
+
+[[Category:Uncommon]]
+[[Category:Level 62]]
+[[Category:Entoloma Gloomlands]]
+[[Category:F7]]
+[[Category:Spear]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Items]]

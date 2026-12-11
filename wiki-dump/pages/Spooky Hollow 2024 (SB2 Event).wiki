@@ -1,0 +1,185 @@
+{{DISPLAYTITLE:Spooky Hollow (2024)}}
+{{Unavailable|type=location}}
+{{Location_infobox
+|name = Spooky Hollow
+|type = Event
+|theme = HalloweenEvents
+|image = Spooky Hollow 2024.png
+|floor= Is accessible in the menu
+|level= 25 - 400
+|inhabitants =
+* [[Ololoogooogolgolgog]] <small>(NPC)</small>
+* [https://swordburst2.fandom.com/wiki/Spooky_Hollow_Shop#2024 Hollow Shopkeeper] <small>(NPC)</small>
+* [[Tremor]]
+* [[Rotten Brute]]
+* [[Cursed Giant]]
+* [[Dark Spirit]]
+* [[Abyssal Spider]]
+* [[Crumbling Gargoyle]]
+* [[Decayed Warrior]] 
+* [[Vampiric Bat]]
+* [[Watcher (Spooky Hollow)|Watcher]]
+* [[File:MinibossIcon.png|20px]] [[Count Dracula, Vlad Tepes]]
+* [[File:MinibossIcon.png|20px]] [[Enraged Wendigo]]
+* [[File:BossIcon.png|20px]] [[Terror Incarnate]]
+|description=Once a bright forest in the hollow of a mountain during fall, now fallen dark due to an eternal solar eclipse. Roamed by hostile mobs.}}
+==Overview==
+'''Spooky Hollow''' is a limited-time exclusive '''Swordburst 2''' event map accessible by the menu. It consisted of '''8 sub-areas'''.
+
+*[[Haunted Hollows]]
+*[[Mistshroud Glade]]
+*[[Facility 01-A]]
+*[[Wendigo's Refuge]]
+*[[Elkwood Wasteland]]
+*[[Forbidden Catacombs]]
+*[[Saint Inn]]
+*[[Crystal Forge]]
+
+This event was released on '''November 16th, 2024''', and will end on '''February 2nd, 2025'''.
+==Information==
+
+<div style="border: 1px solid #FF8B00; padding: 10px; background-color: rgba(117, 117, 117, 0.25); margin-bottom: 15px; clear: both;">
+<b><center>This page is the core of the entire event, so all other event pages can be accessed here.</center></b>
+</div>
+{| class="Characterfront" align="center" style="margin-top:15px; padding:4px;"
+|-
+|<gallery widths="98" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="7" bordercolor="#FF8B00" bordersize="1"; clear: both;">
+Spooky Hollow 2024..png|<center><b><big>[https://swordburst2.fandom.com/wiki/Spooky_Hollow_Shop#2024 Hollow Shopkeeper]</big></b></center>|link=[https://swordburst2.fandom.com/wiki/Spooky_Hollow_Shop#2024 Hollow Shopkeeper]
+Crystal Forge 2024..png|<center><b><big>[https://swordburst2.fandom.com/wiki/Crystal_Forge#Halloween_Treats_ Spooky Hollow Forge]</big></b></center>|link=[https://swordburst2.fandom.com/wiki/Crystal_Forge#Halloween_Treats_ Crystal_Forge]
+Big Candy Bag.png|<center><b><big>[[Candy Bags]]</big></b></center>|link=Candy Bags
+Souls Lament Aura.png|<center><b><big>[[Auras]]</big></b></center>|link=Auras
+Ghastly Ghost Candy.png|<center><b><big>[[Candies]]</big></b></center>|link=Candies
+Upper Wings of Primordial Terror.png|<center><b><big>[[Spooky Craft Items]]</big></b></center>|link=Spooky Craft Items
+Golden Pumpkin.png|<center><b><big>[[Golden Pumpkin Locations]]</big></b></center>|link=Golden Pumpkin Locations
+</gallery>
+|}
+
+==Drops==
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #6d0600" | Enemy
+! style="text-align:center; background-color: #6d0600" | Respawn Time
+! style="text-align:center; background-color: #6d0600" | Health
+! style="text-align:center; background-color: #6d0600" | Exp
+! style="text-align:center; background-color: #6d0600" | Damage
+! class="unsortable" style="text-align:center; background-color: #6d0600" | Vel
+! class="unsortable" style="text-align:center; background-color: #6d0600" | Drops
+|-
+|[[Rotten Brute]]
+|30s
+|35 Hits
+|1,444 (0.003%)
+|3%
+|50-100
+|{{ItemIcon|Vampire Vanquisher}} {{ItemIcon|Verdant Soul}} {{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Cursed Bone}} {{ItemIcon|Cursed Energy}}
+|-
+|[[Cursed Giant]]
+|30s
+|45 Hits
+|1,444 (0.003%)
+|4%
+|50-150
+|{{ItemIcon|Azurite Apparation}} {{ItemIcon|Jack'O Platemail}} {{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Cursed Bone}} {{ItemIcon|Cursed Energy}}
+|-
+|[[Dark Spirit]]
+|30s
+|25 Hits
+|1,444 (0.003%)
+|2%
+|25-50
+|{{ItemIcon|Lunar Eclipse}} {{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Cursed Bone}}
+|-
+|[[Abyssal Spider]]
+|30s
+|20 Hits
+|1,444 (0.003%)
+|2%
+|25-50
+|{{ItemIcon|Doomsday Clock}} {{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Cursed Bone}}
+|-
+|[[Crumbling Gargoyle]]
+|30s
+|40 Hits
+|1,444 (0.003%)
+|4%
+|50-100
+|{{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Cursed Bone}} {{ItemIcon|Cursed Energy}}
+|-
+|[[Decayed Warrior]]
+|30s
+|30 Hits
+|1,444 (0.003%)
+|3%
+|50-75
+|{{ItemIcon|Excomunicator}} {{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Cursed Bone}}
+|-
+|[[Tremor]]
+|6s
+|9M Hits
+|0
+|25%
+|1
+| -
+|-
+|[[Vampiric Bat]]
+|30s
+|10 Hits
+|1,444 (0.003%)
+|3%
+|100-300
+|{{ItemIcon|Dracula's Cape}} {{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Cursed Bone}}
+|-
+|[[Watcher (Spooky Hollow)|Watcher]]
+|30s
+|50 Hits
+|50
+|10%
+|100-500
+|{{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Cursed Bone}} {{ItemIcon|Cursed Energy}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #6d0600" | Enemy
+! style="text-align:center; background-color: #6d0600" | Respawn Time
+! style="text-align:center; background-color: #6d0600" | Health
+! style="text-align:center; background-color: #6d0600" | Exp
+! style="text-align:center; background-color: #6d0600" | Damage
+! class="unsortable" style="text-align:center; background-color: #6d0600" | Vel
+! class="unsortable" style="text-align:center; background-color: #6d0600" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] [[Count Dracula, Vlad Tepes|'''Count Dracula, Vlad Tepes''']]
+|45s
+|200 Hits
+|4,812 (0.01%)
+|7%
+|39,999-40,000
+|{{ItemIcon|Vampiric Rampage}} {{ItemIcon|Tsumukari Muramasa}} {{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Crawling Spider Candy}} {{ItemIcon|Ghastly Ghost Candy}} {{ItemIcon|Spooky Eye Candy}} {{ItemIcon|Dreaded Skull Candy}} {{ItemIcon|Nightmare Fuel}} {{ItemIcon|Cursed Bone}} {{ItemIcon|Cursed Energy}}
+|-
+|[[File:MinibossIcon.png|20px]] '''[[Enraged Wendigo]]'''
+|45s
+|250 Hits
+|4,812(0.01%)
+|7%
+|39,999-40,000
+| {{ItemIcon|Tsukuyomi}} {{ItemIcon|Death's Maelstorm}} {{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Crawling Spider Candy}} {{ItemIcon|Ghastly Ghost Candy}} {{ItemIcon|Spooky Eye Candy}} {{ItemIcon|Dreaded Skull Candy}} {{ItemIcon|Maiden's Tears}} {{ItemIcon|Cursed Bone}} {{ItemIcon|Cursed Energy}}
+|-
+|[[File:BossIcon.png|20px]] [[Terror Incarnate|'''Terror Incarnate''']]
+|1m
+|2,000 Hits
+|9,624 (0.02%)
+|10%
+|74,999-75,000
+| {{ItemIcon|Bat Wing}} {{ItemIcon|Vampirique}} {{ItemIcon|Scarlet Madness Aura}} {{ItemIcon|Dark Voodo}} {{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Cursed Bone}} {{ItemIcon|Cursed Energy}} {{ItemIcon|Crawling Spider Candy}} {{ItemIcon|Ghastly Ghost Candy}} {{ItemIcon|Spooky Eye Candy}} {{ItemIcon|Dreaded Skull Candy}} {{ItemIcon|Primordial Core of Terror}} {{ItemIcon|Upper Wings of Primordial Terror}} {{ItemIcon|Lower Wings of Primordial Terror}}
+|}
+
+==Trivia==
+*This is the eighth event implemented by the '''SB2 development team'''.
+*This event, inspired by '''Halloween''', was referred to as the '''Fall Event''' in a game notification due to its delayed release.
+*Each corner of the map is inhabited by a boss, but due to the case of the [[Forbidden Catacombs]], which wasn't added because the [[Rat]] mini-boss hadn't been finished in 2023, it remained empty even until this year, when it was finally completed for the [[Frosty Fields]] event. As a result, the mini-boss could now be placed back in its original spot.
+**Currently, this area is only used to find the [[Golden Pumpkin Locations|Golden Pumpkin]] and the [[Dark Spirit]] mob.
+
+[[Category:Locations]]
+[[Category:Event]]
+[[Category:Spooky Hollow]]
+[[Category:Spooky Hollow 2024]]

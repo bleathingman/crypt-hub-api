@@ -1,0 +1,42 @@
+{{NoItem}}
+{{Item_infobox
+|name=Nuclear Ore
+|image=<gallery>
+Nuclear Ore.png | Icon
+Nuclear Ore Pity.png | Pity
+</gallery>
+|type=Material
+|rarity=Legendary
+|level=
+|obtain=[[Warlord]]|cost=Untradeable}}
+== Overview ==
+{{PAGENAME}} is a {{Legendary}} crafting material that is dropped by [[Warlord]] in [[Sector-235]].
+
+This material has a '''0.5% (1/200)''' chance of dropping with a pity of 100. 
+
+his material is specifically used in the [[Wave Defense Forge]] to craft:
+
+* [[Sentence of Order]]{{ItemIcon|image=Sentence of Order.png}}
+* [[Rubricatus's Crimson Aegis]]{{ItemIcon|image=Rubricatus's Crimson Aegis.png}}
+* [[Corrupted Omen]]{{ItemIcon|image=Corrupted Omen.png}}
+* [[Corrupted Opposer]]{{ItemIcon|image=Corrupted Opposer.png}}
+* [[Corrupted Onslaught]]{{ItemIcon|image=Corrupted Onslaught.png}}
+* [[Corrupted Ordinance]]{{ItemIcon|Corrupted Ordinance|image=Corrupted Ordinance.png}}
+* [[Corrupted Odyssey]]{{ItemIcon|image=Corrupted Odyssey.png}}
+* [[Corrupted Conqueror's Wish]]{{ItemIcon|image=Corrupted Conqueror's Wish.png}}
+* [[Corrupted Svalinn]]{{ItemIcon|image=Corrupted Svalinn.png}}
+
+== Trivia ==
+
+* This material was added to the game on '''October 13th, 2026'''.
+
+[[Category:Legendary]]
+[[Category:Consumable]]
+[[Category:Items]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:F12]]
+[[Category:Boss Drop]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Pity]]

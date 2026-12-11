@@ -1,0 +1,80 @@
+{{Location infobox
+|floor = [[Virhst Woodlands|F1]]
+|level = 7 - 12
+|type = Inhabited
+|theme = F1
+|inhabitants = 
+*[[Draconite]]
+*[[Ruin Knight]]
+*<s>[[Canyon Knight]]</s>
+*[[Wolf]]
+*[[Ruined Kobold Knight]]
+*[[Ruin Kobold Knight]] 
+|image = <gallery>
+DecayingMazeReRevamp.png | Entrance
+Decaying Maze 3.png| Interior
+F1 Dungeon Revamp.png | Entrance (Old)
+1st Dungeon Entrance.png | Entrance (Original)
+</gallery>}}
+==Overview==
+The '''Decaying Maze''' is an area located within the [[Virhst Woodlands]]. It is a maze that leads to the [[Kobold Quarter]].
+
+==Trivia==
+*This area was the first dungeon to be released during [[Early Access]].
+*The Version 91 Update allowed [[mobs]] to spawn in groups of 3 at random locations.
+*This area previously had axe traps that dealt 10% of the player's total health. However, due to massive player backlash, they were removed.
+**The axe traps have been re-added in the second remaster of '''Floor 1'''. They have been buffed to deal 25% of the player's total health.
+*The song used in the '''Decaying Maze''' is [https://soundcloud.com/aaron-anderson-11/295-b-insidia-action-loop-ogg Insidia] by '''Aaron Krogh'''. This was accidentally removed in the remaster as the dungeon interior was moved out of the music region, though it was later re-added with the second remaster of '''Floor 1'''.
+**Contrary to some belief, this was not removed for copyright reasons as a large amounts of their music (including '''Insidia''') are completely free to use for all purposes.
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #193819" | Enemy
+! style="text-align:center; background-color: #193819" | Respawn Time
+! style="text-align:center; background-color: #193819" | Health
+! style="text-align:center; background-color: #193819" | Exp
+! style="text-align:center; background-color: #193819" | Damage
+! class="unsortable" style="text-align:center; background-color: #193819" | Vel
+! class="unsortable" style="text-align:center; background-color: #193819" | Drops
+|-
+|[[Wolf]]
+|30s
+|120
+|10
+|20
+|3 - 5
+| {{ItemIcon|Blade of Grass}} {{ItemIcon|Wolf Leather Armor}}
+|-
+|[[Draconite]]
+|30s
+|250
+|20
+|30
+|10 - 15
+| -
+|-
+|[[Ruin Knight]]
+|30s
+|275
+|20
+|25
+|10 - 15
+| {{ItemIcon|Darkheart}}
+|-
+|[[Ruined Kobold Knight]]
+|30s
+|450
+|30
+|58
+|10 - 20
+| {{ItemIcon|Ruined Greatsword}} {{ItemIcon|Kobold Spear}} {{ItemIcon|Ruined Kobold Helmet}}
+|}
+
+[[Category:F1]]
+[[Category:Dungeon]]
+[[Category:Decaying Maze]]
+[[Category:Locations]]
+[[Category:Virhst Woodlands]]
+[[Category:Level 7]]
+[[Category:Level 11]]
+[[Category:Level 12]]

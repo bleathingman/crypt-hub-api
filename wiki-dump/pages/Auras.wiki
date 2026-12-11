@@ -1,0 +1,585 @@
+<!-- If you wish to add information about an old aura or correct something, please follow this link:
+https://swordburst2.fandom.com/wiki/Template:Old_Auras -->
+<div style="background-color: #3A638C; border: 1px solid #393756; padding: 10px; margin: 10px 0;">
+<i>Note: If you need to see what the aura looks like in-game, click on the chest's name to be redirected to the aura images (all auras are on the same page, so there's no need to search for them separately unless the chest is different).</i> 
+<hr style="border: 0; height: 1px; background-color: #ffffff40; margin: 10px 0;">
+Currently, this page has counted a total of '''509 auras''', of which: 445 were obtained through chests (74 in total) and 24 were purchased through the Burst Store, 19 were obtained from events, 1 was given as compensation and 20 via drops/leaderboards.
+</div>
+__NOTOC__
+{| class="article-table" border="1" style="width: 100%; text-align: center; color: #ffebee; font-size: 14px; clear: both;"
+|colspan="4" style="background-color: #2A4A7D" |<center><span style="color:#fff"><b><big>Aura Chests</big></b></span></center>
+|- style="background-color:#2A747D;"
+|<big>[[#58|Celestial Armament Aura Chest]]</big> [[File:Celestial Armament Aura Chest.png|25px]]
+|<big>[[#57|Emblem Aura Chest]]</big> [[File:Emblem Aura Chest.png|25px]]
+|<big>[[#56|Fruit Salads Aura Chest]]</big> [[File:Fruit Salads Aura Chest.png|25px]]
+|<big>[[#55|Chrono Abyss Aura Chest]]</big> [[File:Chrono abyss aura chest.webp|25px]]
+|- style="background-color:#2A747D;"
+|<big>[[#53|Easter Blessing's Aura Chest]]</big> [[File:Easter Blessing's Aura Chest.webp|25px]]
+| style="background-color:#7D2A2A;"|<big>[[#52|April Fools Aura Chest]]</big> [[File:April Fools Chest.webp|25px]]
+|<big>[[#51|Prismatic Fate Aura Chest]]</big> [[File:Prismatic Fate Chest.webp|25px]]
+|<big>[[#50|SweetHeart Aura Chest]]</big> [[File:SweetHeart Aura Chest.png|25px]]
+|- style="background-color:#2A747D;"
+|<big>[[#48|Winter's Symphony Aura Chest]]</big> [[File:Winter's Symphony Aura Chest.png|25px]]
+|<big>[[#47|Frosted Wonders Aura Chest]]</big> [[File:Frosted Wonders Aura Chest.png|25px]]
+|<big>[[#46|Deep Dive Aura Chest]]</big> [[File:Deep Dive Aura Chest.png|25px]]
+|<big>[[#45|Colliding Polarities Aura Chest]]</big> [[File:Colliding Polarities Chest.png|25px]]
+|- style="background-color:#2A747D;"
+|<big>[[#44|Eternal Tranquility Chest]]</big> [[File:Eternal Tranquility Chest.png|25px]]
+| style="background-color:#7D2A2A;"|<big>[[#43|Gracious Domain Chest]]</big> [[File:Gracious Domain Chest.png|25px]]
+| style="background-color:#7D2A2A;"|<big>[[#42|Elemental Aura Chest]]</big> [[File:ElementalAuraChest.png|25px]]
+| style="background-color:#7D2A2A;"|<big>[[#41|Echoes of Elegy Aura Chest]]</big> [[File:Echoes of Elegy Aura Chest.png|25px]]
+|- style="background-color:#2A747D;"
+| style="background-color:#7D2A2A;"|<big>[[#40|Twilight Meadows Aura Chestt]]</big> [[File:Twilight Meadows Aura Chest.png|25px]]
+| style="background-color:#7D2A2A;"|<big>[[#39|Daring Emotions Aura Chest]]</big> [[File:DaringEmotionsChest.webp|25px]]
+| style="background-color:#7D2A2A;"|<big>[[#38|Holly Nightshade Chest]]</big> [[File:HollyNightshade.png|25px]]
+|<big>[[#36|Ethereal Fantasy Chest]]</big> [[File:Ethereal Fantasy Chest.png|25px]]
+|- style="background-color:#2A747D;"
+| style="background-color:#7D2A2A;"|<big>[[#37|Witch's Taboo Taboo Chest]]</big> [[File:Witch'sTabooChest.png|25px]]
+| style="background-color:#7D2A2A;"|<big>[[#35|Astral Spectra Aura Chest]]</big> [[File:Astral Spectra Aura Chest.png|25px]]
+| style="background-color:#7D2A2A;"|<big>[[#34|Starry Waves Chest]]</big> [[File:Starry Waves Chest.png|25px]]
+| style="background-color:#7D2A2A;"|<big>[[#33|Tropic Chest]]</big> [[File:Tropic Chest.png|25px]]
+|- style="background-color:#7D2A2A;"
+|<big>[[#32|Sakura Blossoms Chest]]</big> [[File:Sakura Blossoms Chest.png|25px]]
+|<big>[[#31|Frozen Wonders Chest]]</big> [[File:Frozen Wonders Chest.png|25px]]
+|<big>[[#30|Eternal Love Chest]]</big> [[File:Eternal Love Chest.png|25px]]
+|<big>[[#29|Holiday Treasures Aura Chest]]</big> [[File:Holiday Treasures Aura Chest.png|25px]]
+|- style="background-color:#7D2A2A;"
+|<big>[[#28|Cursed Specters Aura Chest]]</big> [[File:CursedSpectersAuraChest.png|25px]]
+|<big>[[#27|Sinister Aura Chest]]</big> [[File:SinisterAuraChest.png|25px]]
+|<big>[[#26|Elysian Authorities Chest]]</big> [[File:ElysianAuthoritiesChest.png|25px]]
+|<big>[[#25|Chaotic Convergence Chest]]</big> [[File:ChaoticConvergenceChest.png|25px]]
+|- style="background-color:#7D2A2A;"
+|<big>[[#24|Geo Chest]]</big> [[File:GeoChest.webp|25px]]
+|<big>[[#23|Summer Y2 Chest]]</big> [[File:Summer Y2 Chest.png|25px]]
+|<big>[[#22|Spring Season Chest]]</big> [[File:Spring Season Chest.png|25px]]
+|<big>[[#21|Slumber Chest]]</big> [[File:Chest Zzz.png|25px]]
+|- style="background-color:#7D2A2A;"
+|<big>[[#20|Rosemary Chest]]</big> [[File:RosemaryChest.png|25px]]
+|<big>[[#19|Frost Chest]]</big> [[File:FrostChest.png|25px]]
+|<big>[[#18|Spooky Chest (Halloween)]]</big> [[File:Spooky Chest.png|25px]]
+|<big>[[#17|Polarized Chest]]</big> [[File:Polarized Chest.png|25px]]
+|- style="background-color:#7D2A2A;"
+|<big>[[#16|Summer Chest]]</big> [[File:Summer Chest.png|25px]]
+|<big>[[#15|Heart Chest]]</big> [[File:♥️ Chest Icon.png|25px]]
+|<big>[[#14|Void Chest]]</big> [[File:Void Chest Icon.png|25px]]
+|<big>[[#13|Community Aura Chest C]]</big> [[File:Community Aura Chest C.png|25px]]
+|- style="background-color:#7D2A2A;"
+|<big>[[#12|Community Aura Chest B]]</big> [[File:Community Chest B Icon.png|25px]]
+|<big>[[#11|Community Aura Chest A]]</big>[[File:Community Chest A Icon.png|25px]]
+|<big>[[#10|Bamboozle II Chest]]</big> [[File:BamboozleIIChestIcon.png|25px]]
+|<big>[[#9|Bamboozle Chest]]</big> [[File:BamboozleChestIcon.png|25px]]
+|- style="background-color:#7D2A2A;"
+|<big>[[#8|Astral Fury Chest]]</big>[[File:Astral Fury Chest.webp|25px]]
+|<big>[[#7|Sprite Chest]]</big> [[File:SpriteChest-1-.png|25px]]
+|<big>[[#6|Sky Garden Chest]]</big> [[File:SkyGardenChest.png|25px]]
+|<big>[[#5|Hostile World Chest]]</big> [[File:HostileWorldChest.png|25px]]
+|- style="background-color:#7D2A2A;"
+|<big>[[#4|Winter Season Chest]]</big>[[File:WinterSeasonChest.png|25px]]
+|<big>[[#3|Fall Season Chest]]</big>[[File:FallSeasonChest.png|25px]]
+|<big>[[#2|Release Celebration Chest]]</big>[[File:ReleaseCelebrationChest.png|25px]]
+|<big>[[#1|Early Access Chest ]]</big>[[File:Early Access Chest.png|25px]]
+|-
+|colspan="4" style="background-color: #2A4A7D" |<center><span style="color:#fff"><b><big>Body Aura Chests</big></b></span></center>
+|- style="background-color:#2A747D;"
+|<big>[[#15B|Astral Convergence Body Aura Chest]]</big> [[File:Astral Convergence Body Aura Chest.png|25px]]
+|<big>[[#14B|Molten Body Aura Chest]]</big> [[File:molten body aura chest.webp|25px]]
+|- style="background-color:#2A747D;"
+|<big>[[#13B|Celestial Body Aura]]</big> [[File:Celestial Body Aura Chest.webp|25px]]
+|<big>[[#49|Charming Shot Body Auras]]</big> [[File:Charming Shot Body Auras.webp|25px]]
+|<big>[[#12B|Winter Event v1 Body Aura Chest]]</big> [[File:Winter Event v1 Body Aura Chest.png|25px]]
+|<big>[[#11B|Heaven Sent Body Aura Chest]]</big> [[File:Heaven Sent BodyAura.png|25px]]
+|- style="background-color:#2A747D;"
+|<big>[[#10B|Hellbound Body Aura Chest]]</big> [[File:Hellbound Body Aura.png|25px]]
+|<big>[[#9B|Submerged Secrets Body Aura Chest]]</big>[[File:Submerged Secrets Body Aura Chest.png|25px]]
+|<big>[[#8B|Mythic Essense Body Aura Chest]]</big>[[File:Mythic Essense BA Chest.png|25px]]
+| style="background-color:#7D2A2A;"|<big>[[#7B|Bunny Bloom Body Aura Chest]]</big>[[File:Bunny Bloom Body Aura Chest.png|25px]]
+|- style="background-color:#2A747D;"
+| style="background-color:#7D2A2A;"|<big>[[#6B|Spring Paws Body Aura Chest]]</big>[[File:Spring Paws Body Aura Chest.png|25px]]
+|<big>[[#5B|Radiant Resonance Body Chest]]</big>[[File:RadiantResonanceChest.webp|25px]]
+|<big>[[#4B|Scenic Harmony Body Aura Chest]]</big>[[File:Scenic Harmony Body Aura Chest.png|25px]]
+| style="background-color:#7D2A2A;"|<big>[[#28|Celestial Body Aura Chest]]</big>[[File:CelestiaBodyAuraChest.png|25px]]
+|- style="background-color:#7D2A2A;"
+|<big>[[#3B|Lost Arts Body Aura Chest]]</big>[[File:Lost Arts Body Aura Chest.png|25px]]
+|<big>[[#3B|Halo Body Aura Chest]]</big>[[File:Halobodyaurachest.png|25px]]
+|<big>[[#2B|Sparkle Body Aura Chest]]</big>[[File:Sparklebodyaurachest.png|25px]]
+|<big>[[#1B|Body Aura Chest]]</big>[[File:BodyAuraChest.png|25px]]
+|-
+|colspan="4" style="background-color: #2A4A7D" |<center><span style="color:#fff"><b><big>Misc Auras</big></b></span></center>
+|- style="background-color:#2A747D;"
+|<big>[[#D|Leaderboard Auras]]</big>
+|<big>[[#C|Drops Auras]]</big>
+|<big>[[#B|Burst Store]]</big>
+| style="background-color:#7D2A2A;"|<big>[[#A|Event Auras/Body Auras]]</big> 
+|}
+Note: Cyan: Available. Red: Not Available (Only through trade).
+
+==<span id="58">[[Celestial Armament Aura Chest]]==
+'''Chest Price: 350 R$'''<br>
+"Celestial"<br>
+'''Made by axioql'''
+{{Sandbox/AuraHoverBox
+|chesticon=Celestial Armament Aura Chest.png
+|icon1=Bloodstar Requiem Aura.png|name1=Bloodstar Requiem Aura|rarity1={{Rare}}|prob1=19%
+|icon2=Celestial Judgement Aura.png|name2=Celestial Judgement Aura|rarity2={{Legendary}}|prob2=4%
+|icon3=Dawnbreaker Aura.png|name3=Dawnbreaker Aura|rarity3={{Rare}}|prob3=14%
+|icon4=Frostbound Eternity Aura.png|name4=Frostbound Eternity Aura|rarity4={{Legendary}}|prob4=9%
+|icon5=Oblivion's Edge Aura.png|name5=Oblivion's Edge Aura|rarity5={{Uncommon}}|prob5=28%
+|icon6=Phantom Nebula Aura.png|name6=Phantom Nebula Aura|rarity6={{Rare}}|prob6=23%
+}}
+
+
+==<span id="15B">[[Astral Convergence Body Aura Chest]]==
+'''Chest Price: 400 R$'''<br>
+"Evil Halloween"<br>
+'''Made by axioql'''
+{{Sandbox/AuraHoverBox
+|chesticon= Astral Convergence Body Aura Chest.png
+|icon1=Abyssal Reverie Body Aura.png|name1=Abyssal Reverie Body Aura|rarity1={{Legendary}}|prob1=28%
+|icon2=Astral Sovereign Body Aura.png|name2=Astral Sovereign Body Aura|rarity2={{Legendary}}|prob2=14%
+|icon3=Azure Ascension Body Aura.png|name3=Azure Ascension Body Aura|rarity3={{Legendary}}|prob3=23%
+|icon4=Crimson Calamity Body Aura.png|name4=Crimson Calamity Body Aura|rarity4={{Legendary}}|prob4=9%
+|icon5=Solor Divinity Body Aura.png|name5=Solor Divinity Body Aura|rarity5={{Legendary}}|prob5=4%
+|icon6=Voidbornse Eclipse Body Aura.png|name6=Voidbornse Eclipse Body Aura|rarity6={{Legendary}}|prob6=19%
+}}
+
+==<span id="57">[[Emblem Aura Chest]]==
+'''Chest Price: 350 R$'''<br> 
+"Mixture"<br>
+'''Made by : axioql'''
+{{Sandbox/AuraHoverBox
+|chesticon=Emblem Aura Chest.png
+|icon1=Confusion Aura.png|name1=Confusion Aura|rarity1={{Rare}}|prob1=19%
+|icon2=Digital Aura.png|name2=Digital Aura|rarity2={{Rare}}|prob2=14%
+|icon3=Pulse Aura.png|name3=Pulse Aura|rarity3={{Uncommon}}|prob3=28%
+|icon4=Recon Aura.png|name4=Recon Aura|rarity4={{Rare}}|prob4=23%
+|icon5=Scratches Aura.png|name5=Scratches Aura|rarity5={{Legendary}}|prob5=4%
+|icon6=Twinkle Aura.png|name6=Twinkle Aura|rarity6={{Legendary}}|prob6=9%
+}}
+
+
+
+
+
+==<span id="56">[[Fruit Salads Aura Chest]]==
+'''Chest Price: 350 R$'''<br> 
+"Fruits"<br>
+'''Made by : axioql'''
+{{Sandbox/AuraHoverBox
+|chesticon= 
+Fruit Salads Aura Chest.png
+|icon1=Banana Aura.png|name1=Banana Aura|rarity1={{Legendary}}|prob1=4%
+|icon2=Coconut Aura.png|name2=Coconut Aura|rarity2={{Common}}|prob2=28%
+|icon3=DragonFruit Aura.png|name3=DragonFruit Aura|rarity3={{Rare}}|prob3=14%
+|icon4=Mango Aura.png|name4=Mango Aura|rarity4={{Common}}|prob4=23%
+|icon5=Strawberry Aura.png|name5=Strawberry Aura|rarity5={{Rare}}|prob5=19%
+|icon6=Watermelon Aura.png|name6=Watermelon Aura|rarity6={{Legendary}}|prob6=9%
+}}
+
+
+==<span id="55">[[Chrono Abyss Aura Chest]]==
+'''Chest Price: 300 R$'''<br> 
+'''Made by : axioql'''
+{{Sandbox/AuraHoverBox
+|chesticon=Chrono abyss aura chest.webp
+|icon1=celestial genesis aura.webp|name1=Celestial Genesis aura|rarity1={{Rare}}|prob1=14%
+|icon2=corrupting haze aura.webp|name2=Corrupting Haze aura|rarity2={{Uncommon}}|prob2=28%
+|icon3=crimson carnage aura.webp|name3=Crimson Carnage aura|rarity3={{Uncommon}}|prob3=19%
+|icon4=ignition burst aura.webp|name4=Ignition Burst Aura|rarity4={{Rare}}|prob4=23%
+|icon5=smoldering flame aura.webp|name5=Smoldering Flame Aura|rarity5={{Legendary}}|prob5=9%
+|icon6=voidflame aura.webp|name6=Voidflame Aura|rarity6={{Legendary}}|prob6=4%
+}}
+
+==<span id="14B">[[Molten Body Aura Chest]]==
+'''Chest Price: 400 R$'''<br> 
+'''Made by : axioql'''
+{{Sandbox/AuraHoverBox
+|chesticon=molten body aura chest.webp
+|icon1=ignis catalyst body aura.webp|name1=Ignis Catalyst Body Aura|rarity1={{Rare}}|prob1=12%
+|icon2=laval glimmer body aura.webp|name2=laval Glimmer Body Aura|rarity2={{Uncommon}}|prob2=24%
+|icon3=monochrome flare body aura.webp|name3=Monochrome Flare Body Aura|rarity3={{Legendary}}|prob3=4%
+|icon4=phreatic detonation body aura.webp|name4=Phreatic Detonation Body aura|rarity4={{Rare}}|prob4=20%
+|icon5=smoldering flame body aura.webp|name5=Smoldering Flame Body Aura|rarity5={{legendary}}|prob5=24%
+|icon6=Magmatic Haze Body Aura.webp|name6=Magmatic Haze Body Aura|rarity6={{rare}}|prob6=16%
+}}
+
+==<span id="13B">[[Celestial Body Aura]]==
+'''Chest Price: 400 R$'''<br> 
+'''Made by :axioql'''
+{{Sandbox/AuraHoverBox
+|chesticon=Celestial Body Aura Chest.webp
+|icon1=Aqua Mist Body Aura.webp|name1=Aqua Mist Body Aura|rarity1={{Legendary}}|prob1=23%
+|icon2=Blossom Flame Body Aura.webp|name2=Blossom Flame Body Aura|rarity2={{Legendary}}|prob2=9%
+|icon3=Celestial Portal Body Aura.webp|name3=Celestial Portal Body Aura|rarity3={{Legendary}}|prob3=4%
+|icon4=Coldfront Body Aura.webp|name4=Coldfront Body Aura|rarity4={{Legendary}}|prob4=28%
+|icon5=Inferno Burst Body Aura.webp|name5=Inferno Burst Body Aura|rarity5={{Legendary}}|prob5=14%
+|icon6=Mist Mage Rune Body Aura.webp|name6=Mist Mage Rune Body Aura|rarity6={{Legendary}}|prob6=19%
+}}
+
+==<span id="53">[[Easter Blessing's Aura Chest]]==
+'''Chest Price: 350 R$'''<br> 
+'''Made by :axioql'''
+{{Sandbox/AuraHoverBox
+|chesticon=Easter Blessing's Aura Chest.webp
+|icon1=Blooming Etoile.webp|name1=Blooming Etoile Aura|rarity1={{Legendary}}|prob1=4%
+|icon2=Bunny Blessing Aura.webp|name2=Bunny Blessing Aura|rarity2={{Uncommon}}|prob2=23%
+|icon3=Easter Essence.webp|name3=Easter Essence Aura|rarity3={{Uncommon}}|prob3=19%
+|icon4=Flourishing Blooms.webp|name4=Flourishing Blooms Aura|rarity4={{Rare}}|prob4=14%
+|icon5=Golden Eggcelence.webp|name5=Golden Eggcelence Aura|rarity5={{Rare}}|prob5=9%
+|icon6=Grassy Patch.webp|name6=Grassy Patch Aura|rarity6={{Common}}|prob6=28%
+}}
+
+==<span id="52">[[April Fools Aura Chest]]==
+''"Even fate plays in many colors!"''<br> 
+'''Chest Price: 250 R$'''<br> 
+'''Made by :axioql''' 
+{{Sandbox/AuraHoverBox
+|chesticon=April Fools Chest.webp
+|icon1=Chicken Wings Aura.webp|name1=Chicken Wings Aura|rarity1={{Common}}|prob1=9%
+|icon2=Clown Pepe Aura2.webp|name2=Clown Pepe Aura|rarity2={{Common}}|prob2=19%
+|icon3=Ratfestt_Aura.png|name3=Ratfestt Aura|rarity3={{Common}}|prob3=14%
+|icon4=Trollface Aura2.webp|name4=Trollface Aura|rarity4={{Common}}|prob4=23%
+|icon5=Update is...webp|name5=Update is...|rarity5={{Common}}|prob5=4%
+|icon6=Yato's paycheck.png|name6=Yato's paycheck|rarity6={{Common}}|prob6=28%
+}}
+
+==<span id="51">[[Prismatic Fate Aura Chest]]==
+''"Even fate plays in many colors!"''<br> 
+'''Chest Price: 400 R$'''<br> 
+'''Made by :''' axioql
+{{Sandbox/AuraHoverBox
+|chesticon=Prismatic Fate Chest.webp
+|icon1=Burning Ambition Aura.webp|name1=Burning Ambition Aura|rarity1={{Rare}}|prob1=19%
+|icon2=Prismatic Serenity Aura.webp|name2=Prismatic Serenity Aura|rarity2={{Legendary}}|prob2=4%
+|icon3=Royal Providence Aura.webp|name3=Royal Providence Aura|rarity3={{Rare}}|prob3=14%
+|icon4=Sanguine's Destiny Aura.webp|name4=Sanguine's Destiny Aura|rarity4={{Common}}|prob4=28%
+|icon5=Spectral Amethyst Aura.webp|name5=Spectral Amethyst Aura|rarity5={{Legendary}}|prob5=9%
+|icon6=Veridical Vitality Aura.webp|name6=Veridical Vitality Aura|rarity6={{Uncommon}}|prob6=23%
+}}
+
+==<span id="50">[[SweetHeart Aura Chest]]==
+''"Set your heart!"''<br> 
+'''Chest Price: 450 R$'''<br> 
+'''Made by :''' Ayanakojj & Koria 
+{{Sandbox/AuraHoverBox
+|chesticon=SweetHeart Aura Chest.png
+|icon1=Crimson Devotion Aura.webp|name1=Crimson Devotion Aura|rarity1={{Legendary}}|prob1=14%
+|icon2=Cupid's Whisper Aura.webp|name2=Cupid's Whisper Aura|rarity2={{Legendary}}|prob2=23%
+|icon3=Everbloom Grace Aura.webp|name3=Everbloom Grace Aura|rarity3={{Legendary}}|prob3=4%
+|icon4=Roselight Heart Aura.webp|name4=Roselight Heart Aura|rarity4={{Legendary}}|prob4=28%
+|icon5=Sealed Affection Aura.webp|name5=Sealed Affection Aura|rarity5={{Legendary}}|prob5=19%
+|icon6=Velvet Truffle Aura.webp|name6=Velvet Truffle Aura|rarity6={{Legendary}}|prob6=9%
+}}
+
+==<span id="49">[[Charming Shot Body Auras]]==
+''"A chest pulsing with the life force of the universe!"''<br> 
+'''Chest Price: 350 R$'''<br> 
+'''Made by :'''  axioql & Lonewolfclasher
+{{Sandbox/AuraHoverBox
+|chesticon=Charming Shot Body Auras.webp
+|icon1=Corrupted Lovestorm Body Aura.webp|name1=Corrupted Lovestorm Body Aura|rarity1={{Legendary}}|prob1=4%
+|icon2=Crystal Hearts Body Aura.webp|name2=Crystal Hearts Body Aura|rarity2={{Legendary}}|prob2=23%
+|icon3=Cupid's Arrow Body Aura.webp|name3=Cupid's Arrow Body Aura|rarity3={{Legendary}}|prob3=19%
+|icon4=Enamored Hearts Body Aura.webp|name4=Enamored Hearts Body Aura|rarity4={{Legendary}}|prob4=14%
+|icon5=Heart Candy Body Aura.webp|name5=Heart Candy Body Aura|rarity5={{Legendary}}|prob5=28%
+|icon6=Lover's Daydream Body Aura.webp|name6=Lover's Daydream Body Aura|rarity6={{Legendary}}|prob6=9%
+}}
+
+==<span id="48">[[Winter's Symphony Aura Chest]]==
+''"Mixture"''<br> 
+'''Chest Price: 400 R$'''<br> 
+'''Made by :'''  axioql
+{{Sandbox/AuraHoverBox
+|chesticon=Winter's Symphony Aura Chest.png
+|icon1=Radiant Celebration Aura.png|name1=Radiant Celebration|rarity1={{Common}}|prob1=28%
+|icon2=Dreamspark Canopy Aura.png|name2=Dreamspark Canopy|rarity2={{Rare}}|prob2=23%
+|icon3=Liberation Aura.png|name3=Liberation|rarity3={{Rare}}|prob3=19%
+|icon4=Polar Vortex Aura.png|name4=Polar Vortex|rarity4={{Rare}}|prob4=14%
+|icon5=Marbled Void Aura.png|name5=Marbled Void|rarity5={{Legendary}}|prob5=9%
+|icon6=Ice Monarch Aura.png|name6=Ice Monarch|rarity6={{Legendary}}|prob6=4%
+}}
+
+==<span id="47">[[Frosted Wonders Aura Chest]]==
+''"Frosted"''<br> 
+'''Chest Price: 400 R$'''<br> 
+'''Made by :'''  axioql
+{{Sandbox/AuraHoverBox
+|chesticon=Frosted Wonders Aura Chest.png
+|icon1=Christmas Spirit.png|name1=Christmas Spirit Aura|rarity1={{Rare}}|prob1=28%
+|icon2=Jolly Mints.png|name2=Jolly Mints Aura|rarity2={{Rare}}|prob2=23%
+|icon3=Glittering Aurora.png|name3=Glittering Aurora Aura|rarity3={{Rare}}|prob3=19%
+|icon4=Snowstorm.png|name4=Snowstorm Aura|rarity4={{Rare}}|prob4=14%
+|icon5=North Star Aura.png|name5=North Star Aura|rarity5={{Rare}}|prob5=9%
+|icon6=Prismatic Haze.png|name6=Prismatic Haze Aura|rarity6={{Rare}}|prob6=4%
+}}
+
+==<span id="12B">[[Winter Event v1 Body Aura Chest]]==
+''"Frosted Wonders!"''<br> 
+'''Chest Price: 450 R$'''<br> 
+'''Made by :'''  axioql
+{{Sandbox/AuraHoverBox
+|chesticon=Winter Event v1 Body Aura Chest.png
+|icon1=Floating Gifts Body Aura.png|name1=Floating Gifts Body Aura|rarity1={{Rare}}|prob1=28%
+|icon2=Red Ribbon Body Aura.png|name2=Red Ribbon Body Aura|rarity2={{Rare}}|prob2=23%
+|icon3=Glowing Sprites Body Aura.png|name3=Glowing Sprites Body Aura|rarity3={{Rare}}|prob3=19%
+|icon4=Festive Lights Body Aura.png|name4=Festive Lights Body Aura|rarity4={{Rare}}|prob4=14%
+|icon5=Glimmering Starlight Body Aura.png|name5=Glimmering Starlight Body Aura|rarity5={{Rare}}|prob5=9%
+|icon6=Icey Wings Body Aura.png|name6=Icey Wings Body Aura|rarity6={{Rare}}|prob6=4%
+}}
+
+==<span id="11B">[[Heaven Sent Body Aura Chest]]==
+''"Evil Halloween"''<br> 
+'''Chest Price: 350 R$'''<br> 
+'''Made by :''' axioql
+{{Sandbox/AuraHoverBox
+|chesticon=Heaven Sent BodyAura.png
+|icon1=EarthenBA.png|name1=Earthen Body Aura|rarity1={{Rare}}|prob1=28%
+|icon2=DawnBA.png|name2=Dawn Angel Body Aura|rarity2={{Uncommon}}|prob2=23%
+|icon3=BlueBAyes.png|name3=Sky Angel Body Aura|rarity3={{Uncommon}}|prob3=19%
+|icon4=FallenBA.png|name4=Fallen Angel Body Aura|rarity4={{Rare}}|prob4=14%
+|icon5=AngelBodyAura.png|name5=Angel Body Aura|rarity5={{Legendary}}|prob5=9%
+|icon6=CorruptedAngelBA.png|name6=Corrupted Angel Body Aura|rarity6={{Legendary}}|prob6=4%
+}}
+
+==<span id="10B">[[Hellbound Body Aura Chest]]==
+''"Evil Halloween"''<br> 
+'''Chest Price: 450 R$'''<br> 
+'''Made by :'''  axioql
+{{Sandbox/AuraHoverBox
+|chesticon=Hellbound Body Aura.png
+|icon1=ArcticEvil.png|name1=Arctic Evil|rarity1={{Rare}}|prob1=28%
+|icon2=PeonyDevil.png|name2=Peony Devil|rarity2={{Rare}}|prob2=23%
+|icon3=MischiefEvil.png|name3=Mischief Evil|rarity3={{Rare}}|prob3=19%
+|icon4=FieryDevil.png|name4=Fiery Devil|rarity4={{Rare}}|prob4=14%
+|icon5=ShadowVeil.png|name5=Shadow Veil|rarity5={{Legendary}}|prob5=9%
+|icon6=HellraiserDevil.png|name6=Hellraiser Devil|rarity6={{Legendary}}|prob6=4%
+}}
+
+==<span id="46">[[Deep Dive Aura Chest]]==
+''"A chest pulsing with the life force of the universe!"''<br> 
+'''Chest Price: 350 R$'''<br> 
+'''Made by :''' axioql
+{{Sandbox/AuraHoverBox
+|chesticon=Deep Dive Aura Chest.png
+|icon1=Soft Coral Aura.png|name1=Soft Corals|rarity1={{Common}}|prob1=28%
+|icon2=Starving Venom Aura.png|name2=Starving Venom|rarity2={{Uncommon}}|prob2=23%
+|icon3=Terrifying Poison Aura.png|name3=Terrifying Poison|rarity3={{Rare}}|prob3=19%
+|icon4=Depth's Light Aura.png|name4=Depth's Light|rarity4={{Rare}}|prob4=14%
+|icon5=Angler Trap Aura.png|name5=Angler Trap|rarity5={{Rare}}|prob5=9%
+|icon6=Abyss Current Aura .png|name6=Abyss Current|rarity6={{Legendary}}|prob6=4%
+}}
+
+==<span id="9B">[[Submerged Secrets Body Aura Chest]]==
+''"Submerged"''<br> 
+'''Chest Price: 450 R$'''<br> 
+'''Made by :'''  axioql
+{{Sandbox/AuraHoverBox
+|chesticon=Submerged Secrets Body Aura Chest.png
+|icon1=Bubble Protection Body Aura.png|name1=Bubble Protection Body Aura|rarity1={{Common}}|prob1=28%
+|icon2=Starfish Body Aura.png|name2=Starfish Body Aura|rarity2={{Uncommon}}|prob2=23%
+|icon3=Aqua Veil Body Aura.png|name3=Aqua Veil Body Aura|rarity3={{Uncommon}}|prob3=19%
+|icon4=Whirlpool Body Aura.png|name4=Whirlpool Body Aura|rarity4={{Uncommon}}|prob4=14%
+|icon5=Sharkborne Body Aura.png|name5=Sharkborne Body Aura|rarity5={{Rare}}|prob5=9%
+|icon6=Sovereign Presence Body Aura.png|name6=Sovereign Presence Body Aura|rarity6={{Legendary}}|prob6=4%
+}}
+
+==<span id="8B">[[Mythic Essense Body Aura Chest]]==
+''"Arise Essence!"''<br> 
+'''Chest Price: 450 R$'''<br> 
+'''Made by :''' axioql
+{{Sandbox/AuraHoverBox
+|chest=Mythic Essense Body Aura Chest
+|chesticon=Mythic Essense BA Chest.png
+|icon1=Kapow Body Aura.png|name1=Kapow Body Aura|rarity1={{Legendary}}|prob1=14%
+|icon2=Duality Flow Body Aura.png|name2=Duality Flow Body Aura|rarity2={{Legendary}}|prob2=14%
+|icon3=Glacial Snowflake Body Aura.png|name3=Glacial Snowflake Body Aura|rarity3={{Legendary}}|prob3=14%
+|icon4=Falling Star Body Aura.png|name4=Falling Star Body Aura|rarity4={{Legendary}}|prob4=14%
+|icon5=Calamity Body Aura.png|name5=Calamity Body Aura|rarity5={{Legendary}}|prob5=14%
+|icon6=Plasma Wrath Body Aura.png|name6=Plasma Wrath Body Aura|rarity6={{Legendary}}|prob6=14%
+|icon7=Arcane Magic Body Aura.png|name7=Arcane Magic Body Aura|rarity7={{Legendary}}|prob7=14%
+}}
+
+==<span id="45">[[Colliding Polarities Aura Chest]]==
+''"Born of the Elements!"''<br> 
+'''Chest Price: 350 R$'''<br> 
+'''Made by :''' axioql (idea and concept from Pyrixl)
+{{Sandbox/AuraHoverBox
+|chesticon=Colliding Polarities Chest.png
+|icon1=Sparkling Woes1.png|name1=Sparkling Woes|rarity1={{Common}}|prob1=28%
+|icon2=Collapsing Eclipse.png|name2=Collapsing Eclipse|rarity2={{Uncommon}}|prob2=23%
+|icon3=Contrast Current1.png|name3=Contrast Current|rarity3={{Rare}}|prob3=19%
+|icon4=Duality Flutter1.png|name4=Duality Flutter|rarity4={{Rare}}|prob4=14%
+|icon5=White Flame1.png|name5=White Flame|rarity5={{Legendary}}|prob5=9%
+|icon6=Dark Flare1.png|name6=Dark Flare|rarity6={{Legendary}}|prob6=4%
+}}
+
+==<span id="44">[[Eternal Tranquility Chest]]==
+''"Eternal Domain"''<br> 
+'''Chest Price: 600 R$'''<br> 
+'''Made by :'''  axioql
+{{Sandbox/AuraHoverBox
+|chesticon=Eternal Tranquility Chest.png
+|icon1=Jade Mist.png|name1=Jade Mist|rarity1={{Uncommon}}|prob1=28%
+|icon2=Tranquill Sparkle.png|name2=Tranquil Sparkle|rarity2={{Uncommon}}|prob2=23%
+|icon3=Chaotic Gleam.png|name3=Chaotic Gleam|rarity3={{Rare}}|prob3=19%
+|icon4=Conflagrant Calamity.png|name4=Conflagrant Calamity|rarity4={{Rare}}|prob4=14%
+|icon5=Chaos Collide .png|name5=Chaos Collide|rarity5={{Legendary}}|prob5=9%
+|icon6=Dragon's Mirage.png|name6=Dragon's Mirage|rarity6={{Legendary}}|prob6=4%
+}}
+
+==<span id="43">[[Gracious Domain Chest]]==
+''"The Gracious Domain"''<br> 
+'''Chest Price: 400 R$'''<br> 
+'''Made by :'''  axioql
+{{Sandbox/AuraHoverBox
+|chesticon=Gracious Domain Chest.png
+|icon1=Serenity Realm.png|name1=Serenity Realm|rarity1={{Uncommon}}|prob1=28%
+|icon2=Draconic Emblem.png|name2=Draconic Emblem|rarity2={{Uncommon}}|prob2=23%
+|icon3=Fragmented Jewels.png|name3=Fragmented Jewels|rarity3={{Rare}}|prob3=19%
+|icon4=Healing Domain.png|name4=Healing Domain|rarity4={{Rare}}|prob4=14%
+|icon5=Occulted Fireflies.png|name5=Occulted Fireflies|rarity5={{Legendary}}|prob5=9%
+|icon6=Flaring Skylights.png|name6=Flaring Skylights|rarity6={{Legendary}}|prob6=4%
+}}
+
+==<span id="42">[[Elemental Aura Chest]]==
+''"Born of the Elements!"''<br> 
+'''Chest Price: 400 R$'''<br> 
+'''Made by :''' axioql (ideas and concept from Mustach)
+{{Sandbox/AuraHoverBox
+|chesticon=ElementalAuraChest.png
+|icon1=IcyWind.png|name1=Icy Wind|rarity1={{Common}}|prob1=28%
+|icon2=NaturesBlessing.png|name2=Nature's Blessing|rarity2={{Uncommon}}|prob2=23%
+|icon3=EarthenEnergy.png|name3=Earthen Energy|rarity3={{Uncommon}}|prob3=19%
+|icon4=AetherMist.png|name4=Aether Mist|rarity4={{Rare}}|prob4=14%
+|icon5=SanguineSpark.png|name5=Sanguine Spark|rarity5={{Legendary}}|prob5=9%
+|icon6=SpiralEclipse.png|name6=Spiral Eclipse|rarity6={{Legendary}}|prob6=4%
+}}
+
+==<span id="41">[[Echoes of Elegy Aura Chest]]==
+''"Feel the Echoes!"''<br> 
+'''Chest Price: 600 R$'''<br> 
+'''Made by :''' axioql
+{{Sandbox/AuraHoverBox
+|chesticon=Echoes of Elegy Aura Chest.png
+|icon1=Unformed Void.png|name1=Unformed Void|rarity1={{Common}}|prob1=28%
+|icon2=Achromatic Flame.png|name2=Achromatic Flame|rarity2={{Uncommon}}|prob2=23%
+|icon3=Shadow's Light.png|name3=Shadow's Light|rarity3={{Rare}}|prob3=19%
+|icon4=Cheerful Glitter.png|name4=Cheerful Glitter|rarity4={{Legendary}}|prob4=14%
+|icon5=Prismatic Concerto.png|name5=Prismatic Concerto|rarity5={{Legendary}}|prob5=9%
+|icon6=Butterspy Protection.png|name6=Butterspy Protection|rarity6={{Legendary}}|prob6=4%
+}}
+
+==<span id="40">[[Twilight Meadows Aura Chest]]==
+''"During time they were twilight"''<br> 
+'''Chest Price: 150 R$'''<br> 
+'''Made by :''' axioql
+{{Sandbox/AuraHoverBox
+|chesticon=Twilight Meadows Aura Chest.png
+|icon1=Amethyst Shards.png|name1=Amethyst Shards|rarity1={{Common}}|prob1=28%
+|icon2=Dark Swarm.png|name2=Dark Swarm|rarity2={{Uncommon}}|prob2=23%
+|icon3=Shiny.png|name3=Shiny|rarity3={{Uncommon}}|prob3=19%
+|icon4=Pixie Dust.png|name4=Pixie Dust|rarity4={{Rare}}|prob4=14%
+|icon5=Glamourous Stars.png|name5=Glamourous Stars|rarity5={{Rare}}|prob5=9%
+|icon6=Gale Flames.png|name6=Gale Flames|rarity6={{Legendary}}|prob6=4%
+}}
+
+==<span id="8B">[[Spring Paws Body Aura Chest]]==
+''"N/A"''<br> 
+'''Chest Price: 400 R$'''<br> 
+'''Made by :''' axioql
+{{Sandbox/AuraHoverBox
+|chesticon=Spring Paws Body Aura Chest.png
+|icon1=White Kitty Body Aura.png|name1=White Kitty Body Aura|rarity1={{Rare}}|prob1=28%
+|icon2=Black Kitty Body Aura.png|name2=Black Kitty Body Aura|rarity2={{Rare}}|prob2=23%
+|icon3=Golden Kitty Body Aura.png|name3=Golden Kitty Body Aura|rarity3={{Rare}}|prob3=19%
+|icon4=Tuxedo Kitty Body Aura.png|name4=Tuxedo Kitty Body Aura|rarity4={{Legendary}}|prob4=14%
+|icon5=Wonder Kitty Body Aura.png|name5=Wonder Kitty Body Aura|rarity5={{Legendary}}|prob5=9%
+|icon6=Prismatic Kitty Body Aura.png|name6=Prismatic Kitty Body Aura|rarity6={{Legendary}}|prob6=4%
+}}
+
+==<span id="7B">[[Bunny Bloom Body Aura Chest]]==
+''"N/A"''<br> 
+'''Chest Price: 300 R$'''<br> 
+'''Made by :''' axioql
+{{Sandbox/AuraHoverBox
+|chesticon=Bunny Bloom Body Aura Chest.png
+|icon1=White Bunny Body Aura.png|name1=White Bunny Body Aura|rarity1={{Rare}}|prob1=28%
+|icon2=Black Bunny Body Aura.png|name2=Black Bunny Body Aura|rarity2={{Rare}}|prob2=23%
+|icon3=Golden Bunny Body Aura.png|name3=Golden Bunny Body Aura|rarity3={{Rare}}|prob3=19%
+|icon4=Tuxedo Bunny Body Aura.png|name4=Tuxedo Bunny Body Aura|rarity4={{Legendary}}|prob4=14%
+|icon5=Crimson Bunny Body Aura.png|name5=Crimson Bunny Body Aura|rarity5={{Legendary}}|prob5=9%
+|icon6=Prismatic Bunny Body Aura.png|name6=Prismatic Bunny Body Aura|rarity6={{Legendary}}|prob6=4%
+}}
+
+==<span id="6B">[[Radiant Resonance Body Chest]]==
+''"A gateway to the radiant resonance!"''<br> 
+'''Chest Price: 300 R$'''<br> 
+'''Made by :''' axioql
+{{Sandbox/AuraHoverBox
+|chesticon=RadiantResonanceChest.webp
+|icon1=Luminous Sparkle.png|name1=Luminous Sparkle|rarity1={{Rare}}|prob1=28%
+|icon2=Azure Halo.png|name2=Azure Halo|rarity2={{Rare}}|prob2=23%
+|icon3=Rose Essence Heart.png|name3=Rose Essence Heart|rarity3={{Rare}}|prob3=19%
+|icon4=Crimson Rupture.png|name4=Crimson Rupture|rarity4={{Rare}}|prob4=14%
+|icon5=Ethereal Love Blossom.png|name5=Ethereal Love Bloom|rarity5={{Rare}}|prob5=9%
+|icon6=Shadowed Reverence.png|name6=Shadowed Reverence|rarity6={{Rare}}|prob6=4%
+}}
+
+==<span id="39">[[Daring Emotions Aura Chest]]==
+''"N/A"''<br> 
+'''Chest Price: 350 R$'''<br> 
+'''Creator:''' axioql
+{{Sandbox/AuraHoverBox
+|chesticon=DaringEmotionsChest.webp
+|icon1=Tender Desire.png|name1=Tender Desire Aura|rarity1={{Uncommon}}|prob1=28%
+|icon2=Infatuation Duality.png|name2=Infatuation Duality Aura|rarity2={{Uncommon}}|prob2=23%
+|icon3=Choco Delight.png|name3=Choco Delight Aura|rarity3={{Rare}}|prob3=19%
+|icon4=Heart's Accord.png|name4=Heart's Accord Aura|rarity4={{Rare}}|prob4=14%
+|icon5=Glittering Essence.png|name5=Glittering Essence Aura|rarity5={{Legendary}}|prob5=9%
+|icon6=Lustful Shimmer.png|name6=Lustful Shimmer Aura|rarity6={{Legendary}}|prob6=4%
+}}
+
+==<span id="38">[[Holly Nightshade Chest]]==
+''"N/A"''<br> 
+'''Chest Price: 400 R$'''<br> 
+'''Creator:'''  axioql & seizetsuyo
+{{Sandbox/AuraHoverBox
+|chesticon=HollyNightshade.png
+|icon1=RaggedWillIcon.png|name1=Ragged Will|rarity1={{Common}}|prob1=28%
+|icon2=StarredAbyssIcon.png|name2=Starred Abyss|rarity2={{Uncommon}}|prob2=23%
+|icon3=FrostFireIcon.png|name3=Frost Fire|rarity3={{Rare}}|prob3=19%
+|icon4=WebbedPermafrostIcon.png|name4=Webbed Permafrost|rarity4={{Rare}}|prob4=14%
+|icon5=StargazerIcon.png|name5=Stargazer's Wish|rarity5={{Legendary}}|prob5=9%
+|icon6=HallowedStarscapeIcon.png|name6=Hallowed Starscape|rarity6={{Legendary}}|prob6=4%
+}}
+
+==<span id="37">[[Witch's Taboo Chest]]==
+''"Magic and wonder intertwine in harmony"''<br> 
+'''Chest Price: 300 R$'''<br> 
+'''Creator:'''  axioql
+{{Sandbox/AuraHoverBox
+|chesticon=Witch'sTabooChest.png
+|icon1=Spice Mischief Aura.png|name1=Spice Mischief|rarity1={{Common}}|prob1=28%
+|icon2=Wicked Spell Aura.png|name2=Wicked Spell|rarity2={{Uncommon}}|prob2=23%
+|icon3=Runic Dispelling Aura.png|name3=Runic Dispelling|rarity3={{Rare}}|prob3=19%
+|icon4=Death's Melody Aura.png|name4=Death's Melody|rarity4={{Rare}}|prob4=14%
+|icon5=Primordoal Prescience Aura.png|name5=Primordoal Prescience|rarity5={{Legendary}}|prob5=9%
+|icon6=Sleek Ensnare Aura.png|name6=Sleek Ensnare|rarity6={{Legendary}}|prob6=4%
+}}
+<!--
+If you wish to add information about an aura or correct something, please follow this link:
+https://swordburst2.fandom.com/wiki/Template:Old_Auras
+-->
+
+{{Old Auras}}
+
+[[Category:Aura]]
+[[Category:Early Access]]
+[[Category:Rare]]
+[[Category:Uncommon]]
+[[Category:Common]]
+[[Category:Legendary]]
+[[Category:Chest]]
+[[Category:Unobtainable]]
+[[Category:Burst Store]]
+[[Category:Accessory]]
+[[Category:Robux]]

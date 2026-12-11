@@ -1,0 +1,27 @@
+{{Mob infobox
+|description = A smaller, wingless version of the Hippogriff with the head of an eagle and body of a horse. It also has yellow-glowing eyes.
+|hp = 45,500
+|dmg = 800
+|respawn time = 30s
+|drops =
+* [[Radiance]] [[File:Radiance.png|20x20px]]
+* [[Mending Spirit]] [[File:Mending Spirit.png|20x20px]]
+|image = Hipo2.png
+|exp = 203
+|found = * [[Blooming Plateau]]
+* [[Mechanical Labyrinth]]
+|vel = 50 - 100|type=Mob}}
+
+== Overview ==
+The '''Wingless Hippogriff''' is found in the dungeon of the [[Blooming Plateau]]. It has a 1% chance of dropping [[Radiance]] and a 0.025% chance to drop the [[Mending Spirit]].
+<br style="clear:both;" />
+
+== Trivia ==
+* The '''Wingless Hippogriff''' derives from the original mythical beast which also appears in this game, the [[Hippogriff]].
+* This mob is a weaker version of the '''Hippogriff''', the miniboss of the Blooming Plateau. Differences include various colors, differing sizes and the presence of wings.
+* Prior to the second remaster of the '''Blooming Plateau''', the '''Wingless Hippogriff''' was the only normal mob to have a single spawn point. This made it particularly difficult to obtain its only drop, '''Radiance'''.
+[[Category:Mobs]]
+[[Category:F8]]
+[[Category:Blooming Plateau]]
+[[Category:Mechanical Labyrinth]]
+[[Category:Dungeon]]

@@ -1,0 +1,49 @@
+{{ItemID}}
+{{Item infobox
+|name = Solstice Saber
+| image = <gallery>
+Solstice.png | Icon
+Solsticeingame.png | In-game
+</gallery>
+| type = Longsword
+| level = 200
+| rarity = Legendary
+| crit = 12%
+| dmg = Clean: 3,662
+Max: 7,324
+| obtain = [[Saurus, the All-Seeing]]
+| abilities =
+* +5% Health Regeneration
+* +3% Stamina Regeneration
+| description =
+|cost= None}}
+
+== Overview ==
+
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 200 longsword, dropped by [[Saurus, the All-Seeing]] in [[Hypersiddia]]. It has a 12% critical chance and does 3,662 damage. When [[Upgrading|upgraded]] to +20, it does 7,324 damage. In addition, it grants the user a +5% health regeneration buff and a +3% stamina regeneration buff.
+
+This is used in crafting [[Galactic Demolisher]]. [[File:Galactic Demolisher.png|25x25px]]
+
+The drop rate for this item is 0.25%.
+<br style="clear:both;" />
+
+== Trivia ==
+* The name of the weapon is based off of the ROBLOX accessory called the '[https://www.roblox.com/catalog/1178169863 Swordburst Solstice]' which was obtained by redeeming the code from the '''Swordburst 2''' toy.
+**Prior to its release, this weapon was called 'Excalius' and it was initially an <span style="color:#2BAA44">Uncommon</span> weapon, though it ultimately swapped places with [[X Striker]].
+*This weapon's blade is split into two pieces down the middle, similarly to [[Solaris]] and [[Oathkeeper]].
+*This sword's color scheme is quite similar to that of [[Shadow's Edge]], being a sci-fi white and red with some black elements.
+
+[[Category:Boss Drop]]
+[[Category:F11]]
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:Longsword]]
+[[Category:Hypersiddia]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:1HSword]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Level 200]]

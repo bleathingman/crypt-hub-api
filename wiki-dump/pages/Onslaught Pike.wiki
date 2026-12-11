@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Item infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Onslaught Pike.png | Icon
+Onslaught Pike In-game.png | In-game
+</gallery>
+|type=Rapier
+|rarity=Legendary
+|level=150
+|dmg=Clean: 2,300
+Max: 4,600
+|crit=14%
+|obtain=[[The Between#Reward Chest|Reward Chest]]
+|abilities=+10% Health Regeneration
++10% Stamina Regeneration
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Legendary}} level 150 Rapier, dropped by [[The Between#Reward Chest|Reward Chest]] in [[The Between]]. It has a 14% critical chance and deals 2,300 damage. When [[Upgrading|upgraded]] to +20, it deals 4,600 damage. In addition, it grants the user a +10% health regeneration buff and +10% stamina regeneration buff.
+
+The drop rate for this item is '''2.85%''' on Normal, Hard, and Elite.
+
+[[Category:Legendary]]
+[[Category:Rapier]]
+[[Category:Level 150]]
+[[Category:Drop Item]]
+[[Category:Drop]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Items]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

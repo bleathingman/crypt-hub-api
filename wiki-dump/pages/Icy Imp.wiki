@@ -1,0 +1,41 @@
+{{unavailable|type=mob}}
+{{Mob infobox
+|name = Icy Imp
+|image =Icy imp.png 
+|found = *<s>[[Snowflake Gorge (SB2 Event)|Snowflake Gorge]]</s>
+*<s>[[Avalanche Expanse]]</s>
+*[[Frosty Fields 2024]]
+*[[Frosty Fields|Frosty Fields 2023]]
+|respawn time = 30s
+|hp = 30 Hits
+|exp = 80
+|drops = 2024
+* [[Crystalline]] [[File:Crystalline.png|20x20px]]
+* [[Icebreaker]] [[File:Icebreaker.png|20x20px]]
+* [[Peppermint Harvester]] [[File:Peppermint Harvester.png|20x20px]]
+* [[Frostbite Javelin]] [[File:Frostbite Javelin.png|20x20px]]
+2020 & 2022
+* [[Crystalline]] [[File:Crystalline.png|20x20px]]
+* [[Icebreaker]] [[File:Icebreaker.png|20x20px]]
+2023
+* [[Icebreaker]] [[File:Icebreaker.png|20x20px]]
+* [[Peppermint Scythe]] [[File:Peppermint Scythe.png|20x20px]]
+|vel = 10 - 45
+|type=Event Mob|dmg=4% HP}}
+
+==Overview ==
+'''Icy Imp''' is a mob found in [[Frosty Fields 2024|Frosty Fields]] and previously in:
+* [[Snowflake Gorge (SB2 Event)|Snowflake Gorge]]
+* [[Avalanche Expanse]] in the [[Winter Event 2022 (SB2 Event)|2022 Winter Event]].
+
+When killed, the Icy Imp has a 2% chance of dropping [[Icebreaker]], [[Peppermint Scythe]] or [[Peppermint Harvester]] and a 3% chance to drop [[Frostbite Javelin]].
+==Trivia==
+
+*It looked similar to the [[Minion]] in [[Transylvania]].
+*This mob's model could be seen through in its joints.
+
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Snowflake Gorge]]
+[[Category:Frosty Fields]]
+[[Category:Winter Event 2022]]

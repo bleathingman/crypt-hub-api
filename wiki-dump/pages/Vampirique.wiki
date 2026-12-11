@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Vampirique.png | Icon
+VampiriqueFront.png | In-game (Front)
+VampiriqueBack.png | In-game (Back)
+</gallery>
+|type = Armor
+|rarity = Legendary
+|level = 250
+|def = 124,600
+|obtain = *<s>[[Count Dracula, Vlad Tepes]]</s> <small>(formerly)</small>
+* [[ Terror Incarnate]]
+|abilities =
+* 5% Health Regeneration
+* 5% Stamina Regeneration
+|description = 
+|cost=None}}
+
+==Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 250 Armor, dropped by [[Count Dracula, Vlad Tepes]] in [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow 2023]] and now dropped by [[Terror Incarnate]] in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow (2024).]] At base, it provides the player with 124,600 defense. This armor can not be upgraded to more defense. In addition, it grants the user a 5% health/stamina regeneration buff.
+
+The drop rate for this item is 0.1%.
+
+==Trivia==
+* This armor is extremely powerful, when fully upgraded, it has more defense than the fully upgraded level 300 burst armor, [[Phasmatic Cybersuit]] (312,846 defense), and just slightly less defense than a non-upgraded [[Conqueror's Wish]] (394,496 defense).
+** The defense and regeneration were nerfed from 275,555 to 124,600 and 18% stamina/health regen to 5%. It can also no longer be upgraded.
+*This is the only event item that has more defense when upgraded prior to the update, unlike the '''Spooky Hollow''' legendary event swords which have no effect.
+**Though this can be seen as an oversight on the armors specifically or it is a bug.
+*The armor's texture comes from a group called [https://www.roblox.com/groups/2735595/Provolone#!/about Provolone].
+
+[[Category:Armor]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Legendary]]
+[[Category:Spooky Hollow]]
+[[Category:Boss Drop]]
+[[Category:Health]]
+[[Category:Level 250]]

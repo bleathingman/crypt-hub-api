@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Cold Harvest.png | Icon
+ColdHarvestIngame.png | In-game
+Screen Recording 2026-01-29 081421.gif | Effect
+</gallery>
+|type=Scythe
+|level=250
+|rarity=Tribute
+|crit=30%
+|dmg=20,000
+|obtain=[[Gift System 2026|Gift of Glitches]]
+|abilities=*  +5% Health Regeneration
+* +15% Stamina Regeneration
+|description=
+|cost=None}}
+== Overview ==
+<b>{{PAGENAME}}</b> is a {{Tribute}} level 250 Scythe, obtained from opening the [[Gift System 2026|Gift of Glitches]] during the [[Gift System 2026|2026 Gift Hunt]]. It has an 30% critical chance and does 20,600 damage. This weapon cannot be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a +5% health regeneration and +15% stamina regeneration buff.
+
+The drop rate for this item is '''100%''' when opening the '''Gift'''.
+
+== Trivia ==
+[[Category:Level 250]]
+[[Category:Tribute]]
+[[Category:Tributes]]
+[[Category:Weapons]]
+[[Category:Scythe]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Regeneration]]
+[[Category:Event]]
+[[Category:Event Item]]

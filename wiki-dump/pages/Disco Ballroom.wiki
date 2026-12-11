@@ -1,0 +1,12 @@
+{{Location_infobox|theme = F11|name = Disco Ballroom|image = Disco Ballroom.png|floor = [[Hypersiddia|F11]]|type = Hidden Room}}
+==Overview==
+The '''Disco Ballroom''' is a hidden area within the [[Mall]] in [[Hypersiddia]].
+
+To get to this room, go down the slope in '''Mall''', turn left until you see the building that has purple accents, then enter the door.
+
+== Trivia ==
+* Before '''Hypersiddia'''<nowiki/>'s release, the music of this area was unofficially leaked.
+*After the audio pr<nowiki/>ivacy update, this area's music stopped playing altogether. This was fixed with the addition of '''Hypersiddia'''<nowiki/>'s dungeon.
+[[Category:Locations]]
+[[Category:Hypersiddia]]
+[[Category:F11]]

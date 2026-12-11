@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Spirit of Suma.png | Icon
+SpiritOfSumaInGame.PNG |In-game
+</gallery>
+|type = [[:Category:Katana|Katana]]
+|obtain = [[Bear]]
+|level = 12
+|rarity = Uncommon
+|crit = 15%
+|dmg = Clean: 25
+Max: 35
+|description = A black katana, with a unique orange design encircling the guard and reaching up the blade before curving away.
+|cost=None}}
+
+== Overview ==
+'''Spirit of Suma''' is an <span style="color:#2BAA44">Uncommon</span> level 12 katana. It is dropped by [[Bear]]s in the [[Virhst Woodlands]]. It has a 15% critical chance and deals 25 damage. When [[Upgrading|upgraded]] to +10, it does 35 damage.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+* This sword shares its damage with [[Rosemary]], however, '''Rosemary''' is a better option as it is easier to obtain, being bought from a shop.
+*This sword was buffed during January 13th, 2023, making it stronger than '''Rosemary'''.
+[[Category:Drop Item]]
+[[Category:Items]]
+[[Category:F1]]
+[[Category:Katana]]
+[[Category:Level 9]]
+[[Category:Uncommon]]
+[[Category:Virhst Woodlands]]
+[[Category:Weapons]]

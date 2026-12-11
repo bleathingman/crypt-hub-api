@@ -1,0 +1,22 @@
+{{ItemID}}
+{{Item infobox|name=Festive Top Hat|type=Accessory (Hat)|rarity=Common|level=29|abilities=11% Stamina Regeneration|obtain=[[Angry Snowman]]|description=A frumpy and weathered green top hat.|image=<gallery>
+Festive Top Hat.png | Icon
+FestiveHat.png | In-game
+</gallery>}}
+==Overview==
+'''Festive Top Hat''' Top Hat is a <span style="color:#AEAEAE">Common</span> level 29 accessory, dropped by [[Angry Snowman]] in [[Avalanche Expanse]]. It grants the user a +11% stamina regeneration.
+
+The drop rate for this item is 4%
+
+==Trivia==
+
+[[Category:Level 29]]
+[[Category:Common]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Accessory]]
+[[Category:Drop Item]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:F3]]
+[[Category:Avalanche Expanse]]

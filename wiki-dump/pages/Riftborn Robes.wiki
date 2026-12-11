@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Item infobox
+|name=Riftborn Robes
+|image=<gallery>
+Riftborn Robes.png | Icon
+Riftborn Robes in-game Front.png | In-game (Front)
+Riftborn Robes in-game Back.png | In-game (Back)
+</gallery>
+|type=Armor
+|rarity=Legendary
+|level=100
+|def=Clean: 11,015
+Max: 15,421
+|obtain=[[The Between#Reward Chest|Reward Chest]]
+|abilities=+20% Health Regeneration
++8% Stamina Regeneration
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Legendary}} level 100 armor, dropped by [[The Between#Reward Chest|Reward Chest]] in [[The Between]]. At base, it provides the player with 11,015 defenses, and when [[Upgrading|upgraded]] to +20, it provides the player with 15,421 defense. In addition, it grants the user a +20% health regeneration buff and +8% stamina regeneration buff.
+
+The drop rate for this item is '''4%''' on Normal.
+
+[[Category:Legendary]]
+[[Category:Level 100]]
+[[Category:Drop Item]]
+[[Category:Armor]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]
+[[Category:The Between]]
+[[Category:Wave Defense]]

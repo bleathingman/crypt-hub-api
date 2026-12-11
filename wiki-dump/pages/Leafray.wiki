@@ -1,0 +1,36 @@
+{{Mob infobox
+|found = * [[Redveil Grove]]
+* [[Redveil Plains]]
+* [[Ancient Forest]]
+|type = Mob
+|respawn time = 30s
+|exp = 50
+|vel = 20 - 25
+|drops = *[[Noir Sunset]] [[File:Noir Sunset.png|20x20px]]
+*[[Estranged Blade]] [[File:Estranged Blade.png|20x20px]]
+|hp = 750
+|dmg = 115
+|description = A fusion of a ray and leaves that cover its body to make it a leafray. It can be seen hovering over the fields of the second floor. This creature somewhat resembles a stingray.
+|image =
+<gallery>
+Leafrayy.png| Current
+Leafray AB.png |Ayana's Birthday
+</gallery>
+}}
+
+==Overview==
+The '''Leafray''' is a mob found in [[Redveil Grove]]. It has 750 HP and spawns every 30 seconds.
+
+When defeated, the player will obtain 50 [[Experience]] and 20 - 25 [[Vel]]. It has a 4% chance to drop [[Noir Sunset]] or [[Estranged Blade]].
+
+== Strategy ==
+Loop around the mob while attacking. It's very slow, so it's easy to outrun/kill them.
+<br style="clear:both;" />
+
+== Trivia ==
+* This mob was notorious for a glitch that would cause it to fling players down into the void, effectively killing them. It was patched on '''November 17th, 2017'''.
+* This mob is similar to the [[Treeray]].
+[[Category:Mobs]]
+[[Category:F2]]
+[[Category:Redveil Grove]]
+[[Category:Leafy Plains]]

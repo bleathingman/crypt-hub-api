@@ -1,0 +1,137 @@
+<span style="font-weight:800;font-size:130%;font-style:italic;background:linear-gradient(180deg,#ff6600,#ffb561);-webkit-background-clip:text;color:transparent;text-shadow:0 0 2px rgba(0,2,4,5),0 2px 5px rgba(255, 102, 0),0 10 10px rgba(0, 34, 154);">"Deity of the Flame"</span>
+{{Mob_infobox
+|name = Atheon
+|image = AtheonBoss.gif
+|type = Raid Boss
+|found = 
+[[Atheon's Realm]]
+|respawn time = 1m 30s
+|hp = 95,000,000
+|dmg = 85,000 <small>(melee hit)</small>
+|exp = 110,000
+|vel = 75,000 - 200,000
+|drops = 
+* [[Meteor Shot]] [[File:Meteor Shot.png|20x20px]]
+* [[Undying Flame Essence]] [[File:Undying Flame Essence.png|20x20px]]
+* [[Rapture]] [[File:Rapture.png|20x20px]]
+* [[Exodus]] [[File:Exodus.png|20x20px]]
+* [[Judgement]] [[File:Judgement.png|20x20px]]
+* [[Laevateinn]] [[File:Laevateinn.png|20x20px]]
+* [[Gungnir]] [[File:Gungnir.png|20x20px]]
+* [[Infernum Loricam]] [[File:Infernum Loricam.png|20x20px]]
+* [[Holy Ember]] [[File:Holy Ember.png|20x20px]]
+* [[Geryon]] [[File:Geryon.png|20x20px]]
+* [[Nightmaric Aberration Aura]] [[File:Nightmaric Aberration Aura.png|20x20px]]
+* [[Mini Atheon]] [[File:Mini Atheon.webp|20x20px]]
+* [[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+* [[Cosmetic Tags|Cosmetic Tag]] [[File:Cosmetic Tags.png|20x20px]]
+* <s>[[Gift System|Gift of Eternal Fire]]</s> <small>(formerly)</small> [[File:Gift of Eternal Fire.png|20x20px]]
+|description=A towering deity who presides over a hellish realm deep within the caverns of Sector-235. Surpassing the art of dual wielding and mastering the long forgotten technique of quad wielding, he uses four colossal blades that swiftly immolate any who dare approach too close. Atheon has full dominion over Pyrokinesis, Fragokinesis, and Lavakinesis, as seen in the arsenal of abilities he has at his disposal. }}
+
+== Overview==
+'''Atheon''' is the raid boss found in [[Atheon's Realm]]. When defeated, the player will obtain 110,000 [[Experience]] and 75,000-200,000 [[Vel]]. They have a 0.4% chance to drop [[Rapture]], [[Exodus]], [[Judgement]], [[Laevateinn]], [[Gungnir]], [[Infernum Loricam]], [[Geryon]] or [[Meteor Shot]] or a 10% chance to drop [[Legendary Upgrade Crystal]], a 0.1% chance to drop [[Nightmaric Aberration Aura]], a 0.002% chance to drop [[Mini Atheon]], a 0.25% chance to drop [[Undying Flame Essence]], with a requirement of 350 kills for guaranteed drop, and a 0.125% chance to drop [[Holy Ember]]. During the 2023 Winter Event, there was a 0.25% chance to drop [[Gift System|Gift of Eternal Fire]]. Additionally, defeating them grants access to [[Eternal Garden]] or [[Glutton's Lair]], and defeating them 1,000 times also rewards the player with a [[Cosmetic Tags|Cosmetic Tag]].
+
+'''Atheon''' requires a damage of '''4,750,000''' for credit.
+
+==Attacks & Strategy== 
+
+*<span style="color:#ffca28">Nuke</span>: Atheon's nuke attack is dodgeable with the use of [[Spirit Dash]] or the [[Shadow Step]] which was implemented into the game for this occasion allowing the player to escape and make distance from the radius.
+*<span style="color:#ffca28">Meteor Shower</span>: Meteor Shower is an AOE attack similar to that of the [[Suspended Unborn]]. It has the least damage in the 3 attacks and is very easy to dodge by rolling or using Spirit Dash. The radius of one meteor is a fairly small circle compared to the Nuke attack, but it can be quite difficult to dodge due to things such as bad reaction time, large groups of players making it difficult to see the attacks and lag.
+*<span style="color:#ffca28">Flame Dash</span>: Flame Dash is also a very easy attack to dodge by either rolling away or using Spirit Dash. The radius is a complete straight line and is pretty thin, so you should have no problem dodging this.
+*All boss skill damage can not be reduced by the [[block]] skill.
+
+==Skills ==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+
+! style="text-align:center;" |Skills
+
+! style="text-align:center;" |Description
+
+|-
+
+|<span style="color:#ffca28">Nuke</span>
+
+
+[[File:Atheon.gif|200x200px]]
+
+|
+*<span style="color:#ffca28">Skill:</span> Random
+*<span style="color:#ffca28">Cooldown Skill:</span> 24 seconds
+*<span style="color:#ffca28">Probability:</span> 33%
+*<span style="color:#ffca28">Damage:</span> 1,500,000 HP
+*<span style="color:#ffca28">Description:</span> ???
+|-
+
+|<span style="color:#ffca28">Meteor Shower</span>
+
+
+[[File:Atheon Skill 2.gif|200x200px]]
+
+|
+*<span style="color:#ffca28">Skill:</span> Random
+*<span style="color:#ffca28">Cooldown Skill:</span> 24 seconds
+*<span style="color:#ffca28">Probability:</span> 33%
+*<span style="color:#ffca28">Damage:</span> 70,000 HP
+*<span style="color:#ffca28">Description:</span> ???
+|-
+
+|<span style="color:#ffca28">Flame Dash</span>
+
+
+[[File:Atheon Skill 3.gif|200x200px]]
+
+|
+*<span style="color:#ffca28">Skill:</span> Random
+*<span style="color:#ffca28">Cooldown Skill:</span> 24 seconds
+*<span style="color:#ffca28">Probability:</span> 33%
+*<span style="color:#ffca28">Damage:</span> 147,000 HP
+*<span style="color:#ffca28">Description:</span> ???
+*
+|}
+
+==Trivia==
+*It was actually possible to defeat Atheon at level 1 during a update that added the ability to join Atheon’s Realm via username. Doing so will level you up to level 47.
+**The first person to achieve this was Flametail_Knight with the help of llovewolf2.
+[[File:Atheon Defeat Lvl 1.gif|center|thumb|200x200px]]
+*Prior it was believed '''{{PAGENAME}}''' was actually [[Sector-235]]'s main boss, but this has since been debunked, and is now a standalone Super-boss/Boss raid.
+**On '''August 8th''', '''Atheon'''<nowiki/>'s melee damage was then nerfed to 60,000 per hit.
+*'''Atheon''' was modelled by '''Noodlez'''.
+*On release, '''Atheon'''<nowiki/>'s hitbox was broken in that it was much higher than intended, allowing it to be only hit by certain weapons.
+*This boss is much, much harder than all others prior, having extremely high health and damage, as well as multiple attacks. This means that it usually requires a high-level, co-ordinated group to fight.
+**Despite this, it is still classed as a regular boss like those within the floors before it rather than having a unique title, such as a "superboss."
+*If a level 1 player managed to kill this boss, they would level up to level 47. 
+**To reach the maximum level, you would need to kill '''Atheon''' 582 times.
+***Mathematically, you would likely get at least get two drops from them, as the odd of getting one of their legendaries is 1/250. You would also obtain [[Undying Flame Essence]] at least twice due to the pity system.
+*On '''August 2023''', he was buffed:
+**<span style="color:#ffca28">Nuke:</span> Raised from '''252,000''' damage to '''670,000.'''
+**<span style="color:#ffca28">Melee:</span> Raised from '''55,000''' damage to '''70,000.'''
+**<span style="color:#ffca28">Respawn timer:</span> Halved from three minutes.
+**<span style="color:#ffca28">Vel drop:</span> Raised from '''10,000-15,000''' to '''15,000-20,000.'''
+**<span style="color:#ffca28">EXP:</span> Raised from '''100,000''' to '''110,000.'''
+**<span style="color:#ffca28">HP:</span> Raised from '''30M''' to '''95M.'''
+*On '''September 2023''', he was buffed:
+**<span style="color:#ffca28">Melee:</span> Raised from '''70,000''' damage to '''85,000.'''
+**<span style="color:#ffca28">Vel drop:</span> From '''15,000-20,000''' to '''12,500-20,000.'''
+*On '''November''', '''2023''', he was buffed:
+**<span style="color:#ffca28">Vel drop:</span> From '''12,500-20,000''' to '''30,000-65,000.'''
+*On '''April 12th''', '''2024''', he was buffed:
+**<span style="color:#ffca28">General Drops:</span> From '''0.25%''' to '''0.4%.'''
+**<span style="color:#ffca28">Flame Drop:</span> From '''0.125%''' to '''0.25%.'''
+**<span style="color:#ffca28">General Skills:</span> From now have an attack delay by '''2''' seconds.
+**<span style="color:#ffca28">Flame Dash:</span> Should now be shorter.
+*On '''August''', '''2024''', he was buffed:
+**<span style="color:#ffca28">Vel drop:</span> From '''30,000-65,000''' to '''75,000-200,000.'''
+*On '''September''', '''2024''', he was buffed:
+**<span style="color:#ffca28">Nuke:</span> changed from '''670,000''' damage to '''80% HP'''
+*On '''October''', '''2024''', he was buffed:
+**<span style="color:#ffca28">Nuke:</span> changed from '''80%''' damage to '''100% HP'''
+*On '''May 31st, 2025''', a damage cap of 180,500 per hit was added.
+*On '''May 31st, 2026''', '''Mini Atheon''' was added to the drop table.
+*It is now possible to tank Atheon's Nuke with 2 Corrupted Svalinns and Corrupted Conqueror's Wish when binded to Bloodsail Marauder; the nuke does 1,500,000 damage.
+[[Category:Boss]]
+[[Category:Raid Boss]]
+[[Category:F12]]
+[[Category:Mobs]]
+[[Category:Atheon's Realm]]
+[[Category:Mob]]
+[[Category:Mini-Floor]]

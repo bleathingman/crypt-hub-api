@@ -1,0 +1,32 @@
+{{Mob_infobox
+|name = {{PAGENAME}}
+|image = Elite Scav..png
+|type = Mob
+|found = 
+* [[Sector-235]]
+* [[Linkton Junkyard]]
+* [[Domain of the Undoer]]
+|respawn time = 30s
+|hp = 725,000
+|dmg = 7,100
+|exp = 1,350
+|vel = 1,250-1,750
+|drops = 
+* [[Ringmaster]] [[File:Ringmaster.png|20x20px]]
+* [[Throneguard]] [[File:Throneguard.png|20x20px]]
+* [[Flameborne]] [[File:Flameborne.png|20x20px]]
+* [[Villainous Tungsten Trident]] [[File:Villainous Tungsten Trident.png|20x20px]]
+* [[Emerald Bulwark]] [[File:Emerald Bulwark.png|20x20px]]
+* [[Upgrade Crystal]] [[File:Legendary Upgrade Crystal.png|20x20px]]
+|description=}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is an enemy found in [[Sector-235]]. When defeated, it grants the player with 1,350 [[Experience]] and drops [[Flameborne]], [[Ringmaster]], [[Throneguard]], [[Villainous Tungsten Trident]], [[Emerald Bulwark]] or [[Legendary Upgrade Crystal]].
+
+
+==Trivia==
+*This is a bigger version of the [[Scav]] mob that deals more damage, has more HP, and wields two weapons instead of one.
+
+[[Category:F12]]
+[[Category:Sector-235]]
+[[Category:Mobs]]

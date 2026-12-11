@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Paradoxic Blade.png | Icon
+Image-186.png | In-game
+</gallery>
+|type=(Limited Longsword)
+|rarity=Legendary
+|level=270
+|dmg=Clean: 8,599
+Max: 17,198
+|crit=20%
+|abilities=*18% Health Regeneration
+*+18% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 65,000,000
+|obtain=[[Helmfirth Exclusive Shop]]|description=TBA}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 270 Longsword, purchasable for 65,000,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a 20% critical chance and does 8,599 damage. When [[Upgrading|upgraded]] to +20, it does 17,198 damage. In addition, it grants the user a +18% health regeneration buff and +18% stamina regeneration buff.
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''August 24th, 2024'''.
+
+{{OriginalExternalCredits|creator=[https://www.giantbomb.com/aiming-inc/3010-14261/ Aiming Inc.]|source=[https://unisonleague.fandom.com/wiki/Proton_Cane_(Gear) Original Design]|desc=In Unison League, the development team at Aiming Inc. is responsible for the creation of the game and its elements, such as the Proton Cane (Gear) (the weapon in this article).|img=[[File:Original design 8.png|200x200px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 150]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

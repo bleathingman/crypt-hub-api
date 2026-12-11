@@ -1,0 +1,39 @@
+{{Mob infobox
+|image = <gallery>
+RuinedKoboldKnightNew.png | New
+Ruined Kobold Knight.png | Old
+File:RuinedKobold2.png | Catacombs
+</gallery>
+|type = Mob
+|found = *[[Virhst Woodlands]]
+*[[Ruined Maze]]
+*[[Decaying Maze]]
+*[[Catacombs (Powers Event)]]
+|respawn time = 30s
+|exp = 30
+|vel = 10 - 20
+|drop = 
+|hp = 450
+|dmg= 58
+|description = A Red and black Kobold Knight with a spear held diagonally.
+|drops=
+*[[Ruined Greatsword]] [[File:Ruined Greatsword.png|20x20px]]
+*[[Kobold Spear]] [[File:Kobold Spear.png|20x20px]]
+*[[Ruined Kobold Helmet]] [[File:Ruined Kobold Helmet.png|20x20px]]
+}}
+== Overview==
+The '''Ruined Kobold Knight''' is a mob found in the [[Virhst Woodlands]]. It has 450 HP and spawns every 30 seconds.
+
+When defeated, the player will obtain 30 [[Experience]] and 10 - 20 [[Vel]]. It has a 4% chance to drop [[Ruined Greatsword]] or [[Ruined Kobold Helmet]] and it has a 2% chance to drop [[Kobold Spear]].
+
+==Trivia== 
+*'''Ruined Kobold Knight''' shares its model with the [[Ruin Knight]], [[Canyon Knight]] and [[Ruin Kobold Knight]], only having color and size changed.
+**Its size is the same as the '''Ruin Kobold Knight''', though.
+* In the first revamp of the '''Virhst Woodlands''', this mob was removed along with half of the [[Decaying Maze]]  to shorten the walk distance to the [[Kobold Quarter]]. It was then re-added with the second revamp on the 18th of August, 2022.
+[[Category:Mobs]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Dungeon]]
+[[Category:Ruined Maze]]
+[[Category:Decaying Maze]]
+[[Category:Event Catacombs]]

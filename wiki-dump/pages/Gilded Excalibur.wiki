@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Gilded Excalibur.png | Icon
+gilded excalibur.png | In-game
+</gallery>
+|type=Limited Longsword
+|rarity=Common
+|level=10
+|dmg=Clean: 26
+Max: 36
+|crit=2%
+|abilities=*+1% Health Regeneration
+*+1% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 10,000
+|obtain=[[Arcadia Exclusive Shop]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#AEAEAE">Common</span> level 10 Longsword, purchasable for 10,000 Vel from the [[Arcadia Exclusive Shop]] in [[Arcadia]]. It has a 2% critical chance and does 26 damage. When [[Upgrading|upgraded]] to +10, it does 36 damage. In addition, it grants the user a +1% health regeneration buff and +1% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Arcadia Exclusive Shop]] on '''September 7th, 2024'''.
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Common]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 10]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Arcadia]]

@@ -1,0 +1,23 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Orange Foxtail.png | Icon
+In-gameFoxtail.png | In-game
+</gallery>
+|type = Accessory (Tail)
+|obtain = [[Burst Store]]
+|cost = 200 [[File:RobuxIcon.png|15px]]
+|rarity = Rare
+|level = 1
+}}
+
+== Overview ==
+[[Orange Foxtail]] is a <span style="color:#117CAE">Rare</span> level 1 accessory, purchasable for 200R$ in the [[Burst Store]].
+
+== Trivia ==
+* This accessory was used in the creation of the [[Legendary Foxtail]].
+[[Category:Accessory]]
+[[Category:Rare]]
+[[Category:Burst Store]]
+[[Category:Robux]]
+[[Category:Level 1]]

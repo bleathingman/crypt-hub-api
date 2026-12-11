@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Plasmatic Core.png | Icon
+CorethingScytheyesphaseroom.png | In-game (Current Animation)
+Phasmatic Core.png | In-game (Old)
+</gallery>
+|type= Scythe
+|rarity=Legendary
+|level=240
+|dmg=Clean: 5,148
+Max: 10,296
+|crit=20%
+|abilities=*+15% Health Regeneration
+*+15% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 26,000,000
+|obtain=[[Helmfirth Exclusive Shop]]|description=TBA}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 240 Scythe, purchasable for 26,000,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a 20% critical chance and does 5,148 damage. When [[Upgrading|upgraded]] to +20, it does 10,296 damage. In addition, it grants the user a +15% health regeneration buff and +15% stamina regeneration buff.
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''August 24th, 2024'''.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:2HSword]]
+[[Category:Level 240]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

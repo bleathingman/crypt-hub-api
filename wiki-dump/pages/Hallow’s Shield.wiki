@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name={{PAGENAME}}
+|image=<gallery>
+Hallow’s Shield.png | Icon
+HallowShieldIng.png | In-game
+</gallery>
+|type=Accessory (Shield)|rarity=Rare|level=180|def= 4500|abilities=*+5% Health Regeneration
+*-2% Stamina Regeneration|obtain=<s>[[Mutated Pumpkin]]</s>}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 180 accessory, dropped from [[Mutated Pumpkin|Mutated Pumpkins]] in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. It has 4500 defense and grants a 5% health regeneration buff but inflicts a -2% stamina regeneration debuff.
+
+The drop rate for this item is 1.5%.
+
+== Trivia ==
+
+* The design and the mob that drop it both share a very heavy pumpkin theme.
+*For a few months, the level requirements of accessories obtained in [[Spooky Hollow (SB2 Event)|Spooky Hollow]] did not function correctly which allowed players of any level to equip these high level shields. 
+
+[[Category:Rare]]
+[[Category:Accessory]]
+[[Category:Shields]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Health]]
+[[Category:Debuff]]
+[[Category:Spooky Hollow]]
+[[Category:Level 180]]

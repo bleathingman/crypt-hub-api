@@ -1,0 +1,61 @@
+{{BodyA}}
+[[File:Astral Convergence Body Aura Chest.png|center|thumb]]
+
+{| class="fandom-table" style="text-align:center;"
+!Aura
+!Image
+!In-game Effect
+|-
+{{Aura Gallery
+| title = Abyssal Reverie Body Aura
+| icon = Abyssal Reverie Body Aura.png
+| image1 = Abyssal Reverie Body Aura ING.png
+| image2 = Abyssal Reverie Body Aura GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Azure Ascension Body Aura
+| icon = Azure Ascension Body Aura.png
+| image1 = Azure Ascension Body Aura ING.png
+| image2 = Azure Ascension Body Aura GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Voidbornse Eclipse Body Aura
+| icon = Voidbornse Eclipse Body Aura.png
+| image1 = Voidbornse Eclipse Body Aura ING.png
+| image2 = Voidbornse Eclipse Body Aura GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Astral Sovereign Body Aura
+| icon = Astral Sovereign Body Aura.png
+| image1 = Astral Sovereign Body Aura ING.png
+| image2 = Astral Sovereign Body Aura GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Crimson Calamity Body Aura
+| icon = Crimson Calamity Body Aura.png
+| image1 = Crimson Calamity Body Aura ING.png
+| image2 = Crimson Calamity Body Aura GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Solor Divinity Body Aura
+| icon = Solor Divinity Body Aura.png
+| image1 = Solor Divinity Body Aura ING.png
+| image2 = Solor Divinity Body Aura GIF.gif
+}}
+|}
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

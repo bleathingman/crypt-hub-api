@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Andalusite Blade.png|Icon 
+Andalusite_blade.PNG|In-game
+</gallery>
+|type = Katana
+|obtain = [[Frogazoid]]
+|level = 62
+|rarity = Uncommon
+|crit = 15%
+|dmg = Clean: 617
+Max: 864
+|description=A black katana with various neon pinkish magenta parts, most noticeably the inside of the blade.}}
+
+== Overview ==
+'''Andalusite Blade''' is an <span style="color:#2BAA44">Uncommon</span> level 62 katana, dropped from the [[Frogazoid]] in [[Entoloma Gloomlands]]. It has a 15% critical chance and does 617 damage. When [[Upgrading|upgraded]] to +10, it does 864 damage.
+
+This is used in crafting [[Brimlash]]. [[File:Brimlash.png|25x25px]]
+
+The drop rate for this item is 3%.
+
+== Trivia ==
+*'''Andalusite Blade''''s name derives from ''andalusite'', a mineral formed during the metamorphism of ''shale''.
+** A notable feature of this mineral is a vitreous luster, which coincidentally shares the same name with [[Vitreous |Vitreous]].
+* Unlike many other glowing swords, '''Andulasite Blade'''<nowiki/>'s glow is on the blunt side of the blade rather than the sharp edge.
+*The shape of this sword's blade is nearly identica<nowiki/>l to [[Fiery Sabre]]. 
+* This sword has a near-identical color scheme of a black blade and glowing red edge to both [[Ravenmourne]] and [[Ashrune Blade]].
+** While not having as strong of a resemblance, similarities are present in both [[Oculus]] and [[Chaos Blade]] as well.
+*This sword lends its unique color in the crafting of [[Brimlash]]. 
+
+[[Category:Drop Item]]
+[[Category:Entoloma Gloomlands]]
+[[Category:F7]]
+[[Category:Katana]]
+[[Category:Level 62]]
+[[Category:Uncommon]]
+[[Category:Weapons]]
+[[Category:Mini-Boss Drop]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Items]]

@@ -1,0 +1,115 @@
+{{DISPLAYTITLE:Egg Realm (2023)}}
+{{unavailable|type=location|desc=The [[Egg Realm 2023 (SB2 Event)|Egg Realm 2023]] is over.}}
+{{Location_infobox
+|name = Egg Realm
+|theme = EasterEvent
+|type = Event
+|image = Egg Realm2023.png
+|floor=Was accessible in [[Hidden Wilds|Floor 4]]
+|level= 35-200
+|inhabitants = 
+*<s>[[Easter Reaper]]</s>
+*[[Gemulite]]
+*[[Crystalite]]
+*[[Easterian Knight]]
+*[[File:MinibossIcon.png|20x20px]] [[Egg Mimic]]
+*[[File:MinibossIcon.png|20x20px]] [[Killer Bunny]]
+*[[File:BossIcon.png|20x20px]] [[Alpha Killer Bunny]]
+|description=}}
+
+==Overview==
+The '''Egg Realm''' was a limited-time exclusive Swordburst 2 event map to celebrate Easter.
+
+This event was released on April 10th, 2023.
+
+This event ended on April 29th, 2023.
+<br style="clear:both;" />
+
+==Trivia==
+*This was the fifth event implemented by the '''SB2 development team.'''
+*Second event held to celebrate Easter
+
+*Holds the only unkillable mob in the game. It is a Black and White Reaper that exist around the Alpha Killer Bunny, It can not be killed and constantly deals 1% damage to nearby players. The reason for this mob is speculated to be anti-AFK. 
+**This mob has been removed a few days later in the event.<br />
+*Strangely, the map seems to have hitboxes all over the place when it first released.
+*<u>The map was eventually removed on July 24th, 2023.</u>.
+
+==Drops==
+===Mobs===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #aa3f7c" | Enemy
+! style="text-align:center; background-color: #aa3f7c" | Respawn Time
+! style="text-align:center; background-color: #aa3f7c" | Health
+! style="text-align:center; background-color: #aa3f7c" | Exp
+! style="text-align:center; background-color: #aa3f7c" | Damage
+! class="unsortable" style="text-align:center; background-color: #aa3f7c" | Vel
+! class="unsortable" style="text-align:center; background-color: #aa3f7c" | Drops
+|-
+|[[Crystalite]]
+|30s
+|16 Hits
+|30
+|2%
+|5 - 35
+|{{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Gemulite]]
+|30s
+|24 Hits
+|45
+|3%
+|10 - 50
+|{{ItemIcon|Rare Upgrade Crystal}} {{ItemIcon|Legendary Upgrade Crystal}}
+|-
+|[[Easterian Knight]]
+|30s
+|32 Hits
+|60
+|3%
+|20 - 65
+|{{ItemIcon|Divine Kaleido}}
+|}
+
+===Bosses===
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #aa3f7c" | Enemy
+! style="text-align:center; background-color: #aa3f7c" | Respawn Time
+! style="text-align:center; background-color: #aa3f7c" | Health
+! style="text-align:center; background-color: #aa3f7c" | Exp
+! style="text-align:center; background-color: #aa3f7c" | Damage
+! class="unsortable" style="text-align:center; background-color: #aa3f7c" | Vel
+! class="unsortable" style="text-align:center; background-color: #aa3f7c" | Drops
+|-
+|[[File:MinibossIcon.png|20x20px]] [[Egg Mimic|'''Egg Mimic''']]
+|45s
+|225 Hits
+|250
+|6%
+|75 - 350 
+|{{ItemIcon|Rare Upgrade Crystal}}{{ItemIcon|image=Legendary Upgrade Crystal.png}} {{ItemIcon|Redeemer}} {{ItemIcon|Sword of Sunday}}
+|-
+|[[File:MinibossIcon.png|20x20px]] [[Killer Bunny|'''Killer Bunny''']]
+|45s
+|175 Hits
+|225
+|5%
+|50 - 250
+|{{ItemIcon|Easterian Shield}} {{ItemIcon|Easterian Tsurugi}}
+|-
+|[[File:BossIcon.png|20x20px]] '''[[Alpha Killer Bunny]]'''
+|90s
+|250 Hits
+|275
+|7%
+|100 - 500
+|{{ItemIcon|Easterian Blade}} {{ItemIcon|Easterian Partisan}}
+|}
+
+[[Category:Event]]
+[[Category:Locations]]
+[[Category:Egg Realm 2023]]
+[[Category:Egg Realm]]
+[[Category:F4]]
+[[Category:Hidden Wilds]]
+[[Category:Level 35]]
+[[Category:Level 200]]

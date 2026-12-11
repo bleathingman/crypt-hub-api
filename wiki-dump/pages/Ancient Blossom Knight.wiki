@@ -1,0 +1,37 @@
+{{RotatingFloors|floor=12.25|type=mob}}
+{{Mob infobox
+|name = Ancient Blossom Knight
+|image = <gallery> 
+Ancient Blossom Knight.png | Current Model
+Blossom Mob Render.jpg | Render
+</gallery>
+|found = [[Eternal Garden]]
+|respawn time = 30s
+|hp = 900,000
+|exp = 6,000
+|vel = 5,000-7,000
+|dmg = 35,000
+|drops = 
+*[[Petal Slasher]] [[File:Petal Slasher.png|20x20px]]
+*[[Sakura Dreams]] [[File:Sakura Dreams.png|20x20px]]
+*[[Lightbane]] [[File:Lightbane.png|20x20px]]
+*[[Brownthorn]] [[File:Brownthorn.png|20x20px]]
+*[[Caelum]] [[File:Caelum.png|20x20px]]
+*[[Chaos Bringer]] [[File:Chaos Bringer.png|20x20px]]
+|type=Mob
+|description=
+}}
+
+==Overview==
+'''{{PAGENAME}}''' is a mob found in the mini-floor [[Eternal Garden]]. When defeated, it grants the player with 6,000 [[Experience]] and 5,000-7,000 [[Vel]]. They have a 4% chance to drop [[Petal Slasher]], [[Sakura Dreams]],  or [[Lightbane]], a 1% chance to drop [[Caelum]] or [[Brownthorn]] and a 0.003% chance to drop [[Chaos Bringer]].
+
+
+==Trivia==
+*
+
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:Eternal Garden]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:F12.25]]

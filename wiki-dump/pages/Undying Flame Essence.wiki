@@ -1,0 +1,55 @@
+{{NoItem}}
+{{Item infobox
+|name = Undying Flame Essence
+|image = Undying Flame Essence.png
+|type = Material
+|rarity = Burst
+|def = 
+|obtain = *[[Atheon]]
+*[[Quests]]
+* [[Corrupted Atheon]]
+*<s>[[Gift System|Gift of Eternal Fire]]</s>
+|desc=
+|description=The burning soul of a giant monster who lived in a volcano. It seems to be useful for crafting something...
+|cost=Untradeable}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a <span style="color:#340001">Burst</span> material dropped by [[Atheon]] or [[Corrupted Atheon]] in [[Atheon's Realm]] or obtained by [[Quests]].
+
+It is specifically used in the [[Crystal Forge]] in [[Helmfirth]] to craft the Tier 3 <span style="color:#340001">Burst</span> items: 
+*[[Omen]] [[File:Omen.png|25x25px]]
+*[[Opposer]] [[File:Opposer.png|25x25px]]
+*[[Onslaught]] [[File:Onslaught.png|25x25px]]
+*[[Ordinance]] [[File:Ordinance.png|25x25px]]
+*[[Odyssey]] [[File:Odyssey.png|25x25px]]
+*[[Conqueror's Wish]] [[File:Conqueror's Wish.png|25x25px]]
+*[[Svalinn]] [[File:Svalinn.png|25x25px]]
+
+The drop rate of this item is '''0.25%''' from [[Atheon]] or '''0.5%''' from [[Corrupted Atheon]], however, it is guaranteed to drop after '''350 kills''' from '''Atheon''' or '''175 kills''' from '''Corrupted Atheon''' due to a unique pity system.
+*Since it depends on 2 probabilities, the drop rate for this item is '''0.149% (1/670)''' from '''Atheon''' or '''0.201% (1/497)''' from '''Corrupted Atheon'''.
+
+==Pity System==
+The pity system was introduced for '''Undying Flame Essence'''. If a player kills '''Atheon''' 350 times and does not obtain '''Undying Flame Essence''' at all, it will be forced to drop. When you obtain the '''{{PAGENAME}}''' the pity system's counter resets, even if the drop was not from pity.
+
+[[File:PityFlame.png||thumb|Preview of hitting the pity on 350 kills.|408x408px]]
+
+To make it as clear as possible, '''Undying Flame Essence''' can be obtained in under 350 kills, just that 350 is the '''maximum''' before it is obtained.
+==Trivia== 
+
+*Upon its release, this item was very difficult to obtain. It has since been made easier to obtain by first lowering '''Atheon'''<nowiki/>'s spawn timer, then increasing the drop rate, and finally, adding a pity system to it.
+**The drop rate was further buffed making it way easier to get.
+*It is the first and the only <span style="color:#340001">Burst</span> item droppable in the game.
+*This is the first item to have the pity system, requiring 600 kills.
+**It was lowered to 350 kills on '''September 8th, 2023'''.
+*Obtaining this from the [[Gift System|Gift of Eternal Fire]] will not count or reset your pity.
+
+[[Category:Burst]]
+[[Category:Consumable]]
+[[Category:Items]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:F12]]
+[[Category:Boss Drop]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Pity]]

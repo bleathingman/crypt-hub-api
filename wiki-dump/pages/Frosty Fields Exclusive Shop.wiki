@@ -1,0 +1,115 @@
+{{unavailable|type=location|desc=The [[Frosty Fields 2024]] is over.}}
+{{Location infobox
+|image = FFEM.png
+|floor =[[Frosty Fields 2024]] 
+|type = Marketplace
+|theme=WinterEvent
+}}
+
+==Overview==
+The '''Exclusive Shop''' is located in [[Frosty Fields 2024|Frosty Fields]].
+
+==Shop==
+
+===Longsword===
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+! style="background-color: #4776AD| Name
+! style="background-color: #4776AD|Level
+! style="background-color: #4776AD|Crit
+! style="background-color: #4776AD|Damage
+! style="background-color: #4776AD|Cost
+|-
+|[[File:Mechanic Edge.png|25px]] [[Mechanic Edge]]
+|400
+|42%
+|34,710
+|[[File:ShopVelIcon.png|20px]] 300,000,000
+|-
+|[[File:Invocation.png|25px]] [[Invocation]]
+|350
+|24%
+|20,235
+|[[File:ShopVelIcon.png|20px]] 50,000,000
+|}
+
+===Greatsword===
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+! style="background-color: #4776AD| Name
+! style="background-color: #4776AD|Level
+! style="background-color: #4776AD|Crit
+! style="background-color: #4776AD|Damage
+! style="background-color: #4776AD|Cost
+|-
+|[[File:Divine Gladiator.png|25px]] [[Divine Gladiator]]
+|400
+|36%
+|27,450
+|[[File:ShopVelIcon.png|20px]] 200,000,000
+|-
+|[[File:HopesEnd.png|25px]] [[HopesEnd]]
+|300
+|18%
+|12,500
+|[[File:ShopVelIcon.png|20px]] 10,000,000
+|-
+|[[File:Cardinal Slayer.png|25px]] [[Cardinal Slayer]]
+|240
+|20%
+|5,200
+|[[File:ShopVelIcon.png|20px]] 25,000,000
+|}
+
+===Katana===
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+! style="background-color: #4776AD| Name
+! style="background-color: #4776AD|Level
+! style="background-color: #4776AD|Crit
+! style="background-color: #4776AD|Damage
+! style="background-color: #4776AD|Cost
+|-
+|[[File:Crimson Blaze.png|25px]] [[Crimson Blaze]]
+|400
+|42%
+|28,700
+|[[File:ShopVelIcon.png|20px]] 250,000,000
+|}
+
+===Rapier===
+
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:left; "
+! style="background-color: #4776AD| Name
+! style="background-color: #4776AD|Level
+! style="background-color: #4776AD|Crit
+! style="background-color: #4776AD|Damage
+! style="background-color: #4776AD|Cost
+|-
+|[[File:Piercing Divine.png|25px]] [[Piercing Divine]]
+|375
+|15%
+|22,750
+|[[File:ShopVelIcon.png|20px]] 80,000,000
+|-
+|[[File:Nirvana.png|25px]] [[Nirvana]]
+|275
+|18%
+|8,650
+|[[File:ShopVelIcon.png|20px]] 5,000,000
+|}
+
+[[Category:Limited Merchant]]
+[[Category:Event]]
+[[Category:Frosty Fields]]
+[[Category:Shop]]
+[[Category:Market Place]]
+[[Category:Level 400]]
+[[Category:Level 375]]
+[[Category:Level 350]]
+[[Category:Level 300]]
+[[Category:Level 240]]
+[[Category:Weapons]]
+[[Category:Common]]
+[[Category:NPC]]
+[[Category:Locations]]

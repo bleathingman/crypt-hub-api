@@ -1,0 +1,30 @@
+{{Mob infobox
+|image = Rhino.png
+|found =
+* [[Blooming Plateau]]
+* [[Divine Garden]]
+* [[Bellesea Peak]]
+* [[Ruined Temple]]
+|hp = 35,000
+|dmg = 650
+|respawn time = 30s
+|exp = 195
+|drops = *[[Jade Blade]] [[File:Jade Blade.png|20x20px]]
+*[[Final Wish]] [[File:Final Wish.png|20x20px]]
+|vel = 50 - 100
+|description = A green beast that looks like a cross between a rhino and some beetle.|type=Mob}}
+
+== Overview ==
+The '''Leaf Rhino''' is one of the several mobs found in [[Blooming Plateau]]. It has a 2% chance of dropping [[Jade Blade]] or [[Final Wish]].
+
+== Trivia ==
+
+* Despite being labelled as a rhino, it has a shell. It resembles an armadillo's but with large spines.
+* [[Final Wish]] used to drop from [[Formaug the Jungle Giant]], but has been moved to '''{{PAGENAME}}''' at an unknown date.
+
+[[Category:Mobs]]
+[[Category:F8]]
+[[Category:Blooming Plateau]]
+[[Category:Divine Garden]]
+[[Category:Bellesea Peak]]
+[[Category:Ruined Temple]]

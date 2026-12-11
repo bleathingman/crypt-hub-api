@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Twilight's Dawn.png | Icon
+Twilight's Dawn in-game.png | In-game
+Twilight's Dawn effect.gif | Effect
+</gallery>
+|type= Limited dark sword (Katana)
+|rarity=Tribute
+|level=410
+|dmg=Clean: 33,250
+Max: 66,500
+|crit=27%
+|abilities=*+20% Health Regeneration
+*+60% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 350,000,000
+|obtain=[[Helmfirth Exclusive Shop]]|description=TBA}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 410 katana, purchasable for 350,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]]. It has a 27% critical chance and deals 33,250 damage. When [[Upgrading|upgraded]] to +20, it deals 66,500 damage. In addition, it grants the user a +20% health regeneration buff and a +60% stamina regeneration buff.
+
+== Trivia ==
+*This weapon was added to the [[Helmfirth Exclusive Shop]] on '''September 21st, 2025.'''
+*This weapon has an built-in aura. (<small>See effect for details)</small>  
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Level 400]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

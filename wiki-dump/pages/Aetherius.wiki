@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Aetherius.png | Icon
+Atherius_Ingame.png | In-game
+</gallery>
+|type = Limited Rapier
+|obtain = [[Krampus]]
+|level = 100
+|rarity = Legendary
+|crit = 11%
+|dmg = 2,602
+|description =
+|cost=None
+|abilities=*50% Health Regeneration
+*50% Stamina Regeneration
+}}
+
+== Overview ==
+'''Aetherius''' is a level 100 Rapier <span style="color:#970DAA">Legendary</span>  dropped by [[Krampus]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has an 11% critical chance and deals 2,602 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a 50% stamina and health regeneration buff.
+
+The drop rate for this item was 0.4%.
+
+== Trivia ==
+{{OriginalExternalCredits|creator=[https://www.artstation.com/embunmalam Angin Malam]|source=[https://www.artstation.com/artwork/OGKxP6 Original Design]|desc=The designer of this weapon was Angin Malam.|img=[[File:Original design 25.png|200x140px|right]]}}
+
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Rapier]]
+[[Category:Level 100]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Boss Drop]]
+[[Category:Mini-Boss Drop]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Frosty Fields]]

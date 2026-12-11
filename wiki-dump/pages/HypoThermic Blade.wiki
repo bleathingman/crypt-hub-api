@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Item infobox
+|type = [[:Category: Skills | Longsword]]
+|obtain = [[Angry Snowman]]
+|level = 27
+|rarity = Common
+|crit = 12%
+|dmg = Clean: 118
+Max: 165
+|image = <gallery>
+HypoThermic Blade.png | Icon
+892368ecf441b5c976de722c46abc7af.png | In-game
+</gallery>
+|description = An icy blade, coated with tempered glass to keep it from melting.
+|cost=None}}
+
+== Overview ==
+'''HypoThermic Blade''' is a <span style="color:#AEAEAE">Common</span> level 27 longsword dropped from [[Angry Snowman]] in the [[Avalanche Expanse]]. It has a 12% critical chance and does 118 damage.  When [[Upgrading|upgraded]] to +10, it does 165 damage. 
+
+The drop rate for this item is 4%. 
+
+== Trivia ==
+*[[Nectar Protector]] has the same sword model as '''Hypothermic Blade'''.
+*[[Skyprince]] has the same color scheme as Hypothermic Blade.
+* In the first game, ''Swordburst Online, ''it shared a similar model to [https://saob.fandom.com/wiki/Jungle_Blade Jungle Blade].
+[[Category:Avalanche Expanse]]
+[[Category:Common]]
+[[Category:Drop Item]]
+[[Category:F3]]
+[[Category:Level 27]]
+[[Category:Longsword]]
+[[Category:Weapons]]
+[[Category:1HSword]]
+[[Category:Items]]

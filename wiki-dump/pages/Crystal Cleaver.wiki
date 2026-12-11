@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Crystal Cleaver.png | Icon
+Crystal Cleaver in game.png |In-game
+</gallery>
+|type = Limited Rapier
+|obtain = [[Glacius Howler]]
+|level = 75
+|rarity = Rare
+|crit = 12%
+|dmg = 1,350
+|description =
+|cost=None
+|abilities=*+12% Health Regeneration
+*+12% Stamina Regeneration
+}}
+
+== Overview ==
+'''Crystal Cleaver''' is a <span style="color:#117CAE">Rare</span> level 75 Rapier dropped by the [[Glacius Howler]] in [[Frosty Fields]] during the 2024 Winter Event. It has a 12% critical chance and deals 1,350 damage. This weapon can not be upgraded to do more damage. In addition it provides the user a +12% health regeneration and +12% stamina regeneration buff.
+
+The drop rate for this item was 2%.
+
+
+
+[[Category:Rare]]
+[[Category:Rapier]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Level 75]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:2HSword]]

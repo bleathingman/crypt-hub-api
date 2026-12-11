@@ -1,0 +1,62 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Summer Y2 Chest.png|centre|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Shoreshells aura
+| icon = Summer Y2 Aura 1.png
+| image1 = Image 2023-06-14 153133618.png
+| image2 = Shore Shells GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Dawning Sunlight aura
+| icon = Summer Y2 Aura 2.png
+| image1 = Dawningsl.png
+| image2 = Dawning Sunlight GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Flowing Tides aura
+| icon = Summer Y2 Aura 3.png
+| image1 = Image 2023-06-14 150458708.png
+| image2 = Flowing Tides GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Starry Blast aura
+| icon = Summer Y2 Aura 4.png
+| image1 = Starryblast1.webp
+| image2 = Starry Blast GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Sunflare Eclipse aura
+| icon = Summer Y2 Aura 5.png
+| image1 = RobloxScreenShot20230723 125344732 (2).png
+| image2 = Sunflare Eclipse GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Sunshine aura
+| icon = Summer Y2 Aura 6.png
+| image1 = Image 2023-06-14 150725460.png
+| image2 = Sunshine GIF.gif
+}}
+|}
+
+[[Category:Chest]]
+[[Category:Aura]]
+[[Category:Burst Store]]
+[[Category:Common]]
+[[Category:Uncommon]]
+[[Category:Rare]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Legendary]]
+[[Category:Items]]
+[[Category:Accessories]]

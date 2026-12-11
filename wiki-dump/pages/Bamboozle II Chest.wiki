@@ -1,0 +1,60 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:BamboozleIIChestIcon.png|centre|thumb|220x220px]]
+
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Bubble Pop
+| icon = Bubble Pop.png
+| image1 = Buble.png
+| image2 = Bubble_Pop1.gif
+}}
+|-
+{{Aura Gallery
+| title = Angelic Butterfly
+| icon = Angelic Butterfly.png
+| image1 = Buterfly.png
+| image2 = Angelic_Butterfly1.gif
+}}
+|-
+{{Aura Gallery
+| title = Evil Observer
+| icon = Evil Observer.png
+| image1 = Redeye.png
+| image2 = Evil_Observer1.gif
+}}
+|-
+{{Aura Gallery
+| title = Hex
+| icon = Hex.png
+| image1 = SUN.png
+| image2 = Hex1.gif
+}}
+|-
+{{Aura Gallery
+| title = Negative Matter
+| icon = Negative Matter.png
+| image1 = Idkhell.png
+| image2 = Negative_Matter1.gif
+}}
+|-
+{{Aura Gallery
+| title = Aesthetic Mist
+| icon = Aesthetic Mist.png
+| image1 = ERROR.png
+| image2 = Aesthetic_Mist1.gif
+}}
+|}
+
+
+[[Category:Chest]]
+[[Category:Aura]]
+[[Category:Burst Store]]
+[[Category:Rare]]
+[[Category:Accessory]]
+[[Category:Accessories]]
+[[Category:Items]]
+[[Category:Robux]]

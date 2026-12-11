@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox|name={{PAGENAME}}|type=FL Limited Longsword|rarity=Common|level=5|dmg=Damage based on level. +3 per level|crit=5%|obtain=*[[Guardian's Vessel]]
+*[[Eternal Domain Dungeon]]|abilities=*+2% Stamina Regeneration
+*+2% Health Regeneration|image=<gallery>
+Ancestor Blades Icon.png | Icon
+Ancestor Blades in-game.png | In-game
+</gallery>|cost=}}
+== Overview ==
+'''{{PAGENAME}}''' is a level 5 <span style="color:#AEAEAE">Common</span> Longsword dropped by [[Guardian's Vessel]] in [[Eternal Domain]] or [[Eternal Domain Dungeon]]. It has a 5% critical chance and deals damage based on the player's level (+3 per level). It can not be [[Upgrading|upgraded]]. In addition, it grants the user a +2% Stamina Regeneration and a +2% Health Regeneration buff.
+
+*The drop rate for this item is '''10% (1/10)''' from [[Guardian's Vessel]] on [[Eternal Domain]].
+*The drop rate for this item is '''25% (1/4)''' from [[Eternal Domain Dungeon]].
+
+== Trivia ==
+* This weapon was added to the the game on '''August 16th, 2025.'''
+* This weapon used to be upgradeable, which made it an anomaly as no other player level-scaling weapon can be upgraded.
+** This was a bug and was later patched on '''September 4th, 2025'''.
+* This sword is the original cosmetic weapon of [https://fabled-legacy-roblox.fandom.com/wiki/Ethereal_Farlands#Cosmetic_Drops Fabled Legacy].
+** And this weapon is a rare chance cosmetic drop in the 9th dungeon "Ethereal Farlands".
+* This weapon was untradeable when it released. It later became tradeable after the Swordburst 2 x Fabled Legacy collaboration ended on '''September 21st, 2025'''.
+
+[[Category:Items]]
+[[Category:Common]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 5]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Mini-Boss Drop]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Damage Scaling]]

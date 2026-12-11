@@ -1,0 +1,48 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Svalinn.png | Icon
+Svalinn In-game.png | In-Game
+</gallery>
+|type = Accessory (Shield)
+|rarity = Burst 
+|level = 350
+|def = 115,000
+|obtain = [[Crystal Forge]]
+|abilities = *+35% Stamina Regeneration
+*+35% Health Regeneration
+|desc=|description=.|cost=Untradable}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a level 350 <span style="color:#340001">Burst</span> Accessory, crafted in the [[Crystal Forge]]. It has 115,000 defense and grants a +35% stamina regeneration buff and a +35% health regeneration buff.
+
+In order to craft this item, 15,000,000 [[vel]] is required, as well as the following items: 
+*Thirty [[Upgrade Crystal|Burst Upgrade Crystals]]. {{ItemIcon|Burst Upgrade Crystal}}
+*One [[Undying Flame Essence]]. {{ItemIcon|Undying Flame Essence}}
+*Two [[Geryon|Geryons]]. {{ItemIcon|Geryon}}
+*Two [[Astra Guidant|Astra Guidants]]. {{ItemIcon|Astra Guidant}}
+*Two [[Chronolyx|Chronolyxes]]. {{ItemIcon|Chronolyx}}
+
+== Trivia ==
+*This item was added to the game on '''September 19th, 2023'''.
+*For a very brief moment upon release, this item was tradable, and was the most valued item in the market.
+**It was made untradable the day after.
+*'''{{PAGENAME}}''''s origins most likely come from Norse mythology, where [https://en.m.wikipedia.org/wiki/Svalinn Svalinn] is a legendary shield which stands in front of [https://en.m.wikipedia.org/wiki/Sól_(Germanic_mythology) Sun], protecting the world from it's heat.
+* This shield's regeneration buffs were slightly buffed from 30% Stamina/Health Regeneration to 35% Stamina/Health Regeneration on '''April 30th, 2025'''.
+
+
+[[Category:Shield]]
+[[Category:Burst]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Crystal Forge]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Accessory]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Level 350]]
+[[Category:Untradable]]
+[[Category:Stamina]]
+[[Category:Items]]

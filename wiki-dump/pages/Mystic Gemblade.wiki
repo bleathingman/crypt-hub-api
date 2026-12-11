@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Mystic Gemblade.png | Icon
+In-gameMysticGemblade.png | In-game
+</gallery>
+|type = Longsword
+|rarity = Rare
+|level = 96
+|dmg = Clean: 1,188
+Max: 1,900
+|abilities =
++1% Stamina Regeneration
+|crit = 11%
+|obtain = [[Wendigo]]
+|description=A purple, segmented and quite short longsword with a mid-sized hole just above the handguard created out of gems. Its pommel has a purple stone.}}
+
+== Overview ==
+'''Mystic Gemblade''' is <span style="color:#117CAE">Rare</span> level 96 longsword, dropped from the [[Wendigo]] in [[Transylvania]]. It has a 12% critical chance and does 1,188 damage. When [[Upgrading|upgraded]] to +15, it does 1,900 damage. In addition, it grants the user a +1% stamina regeneration buff.
+
+The drop rate for this item is 1%.
+
+== Trivia ==
+* The color palette of '''Mystic Gemblade''' is similar to that of [[Dark Star]] and [[Cursed Cleaver]].
+
+* This sword could be a stronger version of [[Gem Blade]], judging by the name.
+
+* Its blade has a segmented pattern, similar to that of [[Suspension]].
+** Also like '''Suspension''', this sword is quite short in comparison to other longswords.
+[[Category:Drop Item]]
+[[Category:F10]]
+[[Category:Level 96]]
+[[Category:Longsword]]
+[[Category:Rare]]
+[[Category:Transylvania]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:1HSword]]

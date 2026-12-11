@@ -1,0 +1,34 @@
+{{Mob infobox
+|image = <gallery>
+boneling.png | Original
+Bonelingv2.png | Catacombs
+</gallery>
+|found = *[[Hidden Wilds]]
+*[[Rotted Guardhouse]]
+*[[Catacombs]]
+*[[Catacombs (Powers Event)]]
+|respawn time = 30s 
+|exp = 230
+|vel = 75 - 100
+|drops = [[Storm Breaker]] [[File:Storm Breaker.png|20x20px]]
+|hp = 6,000
+|dmg = 375
+|description = Green and covered with its bones. Has red eyes.|type=Mob}}
+
+== '''Overview''' ==
+The '''Boneling''' is a mob found in the [[Hidden Wilds]].
+
+It has a 2% chance of dropping [[Storm Breaker]].
+==Trivia==
+* This mob is a lesser form of the [[Rotling]].
+** This could possibly be because they are juvenile '''Rotling'''s or just a similar species.
+
+* This mob resembles the [https://swordburst2.fandom.com/wiki/Grunt Grunt].
+** This is because the '''Grunt''' is a recoloured '''Rotling''' resized to be as small as the '''Boneling'''.
+[[Category:Mobs]]
+[[Category:F4]]
+[[Category:Hidden Wilds]]
+[[Category:Dungeon]]
+[[Category:Event Catacombs]]
+[[Category:Catacombs]]
+[[Category:Rotted Guardhouse]]

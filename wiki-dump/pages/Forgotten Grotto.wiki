@@ -1,0 +1,37 @@
+{{Location infobox
+|image = 
+<gallery>
+Forgotten Grotto.png
+</gallery>
+|theme = F2
+|floor = [[Redveil Grove|2]]
+|level = 24
+|type = Mini-Boss area
+|inhabitants =
+*[[File:MinibossIcon.png|20px]] [[Pearl Guardian]]}}
+==Overview==
+The '''Forgotten Grotto''' is an area in [[Redveil Grove]], inhabited by the [[Pearl Guardian]].
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #671b0e" | Enemy
+! style="text-align:center; background-color: #671b0e" | Respawn Time
+! style="text-align:center; background-color: #671b0e" | Health
+! style="text-align:center; background-color: #671b0e" | Exp
+! style="text-align:center; background-color: #671b0e" | Damage
+! class="unsortable" style="text-align:center; background-color: #671b0e" | Vel
+! class="unsortable" style="text-align:center; background-color: #671b0e" | Drops
+|-
+|[[File:MinibossIcon.png|20px]] <b>[[Pearl Guardian]]</b>
+|45s
+|5,000
+|180
+|175 
+|50 - 100
+|{{ItemIcon|Garnette}}{{ItemIcon|Skeletal Skewer}}{{ItemIcon|Wood Mask}}
+|}
+
+[[Category:F2]]
+[[Category:Redveil Grove]]
+[[Category:Locations]]
+[[Category:Level 24]]

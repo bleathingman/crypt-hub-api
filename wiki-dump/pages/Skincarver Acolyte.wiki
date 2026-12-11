@@ -1,0 +1,28 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name=Skincarver Acolyte|image=<gallery>
+Skincarver Acolyte.png | Icon
+Skincarver Acolyte Front1.png| In-game (Front)
+Skincarver Acolyte Back1.png| In-game (Back)
+</gallery>|type=Armor|rarity=Rare|level=145|def=Clean: 14,600
+Max: 20,440|abilities=* +12% Health Regeneration
+* +12% Stamina Regeneration|obtain=[[Ghost]]|description=TBA}}
+==Overview==
+'''Skincarver Acolyte''' is a level 145 <span style="color:#117CAE">Rare</span> armor, dropped by [[Ghost]] in [[Permafrost Purgatory]]. At base, it has a defense of 14,600. When [[Upgrading|upgraded]] to +15, it provides the player 20,440 defense. In addition, it grants the user a +12% health regeneration buff and a +12% stamina regeneration.
+
+
+The drop rate for this item is 2%.
+
+==Trivia==
+*On '''March 8th, 2026''', the drop rate of this item changed from '''1%''' to '''2%'''.
+
+[[Category:Event]]
+[[Category:Rare]]
+[[Category:Items]]
+[[Category:Armor]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Permafrost Purgatory]]
+[[Category:Level 145]]

@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Item_infobox
+|name=Ocean Fang
+|image=<gallery>
+Ocean Fang.png | Icon
+OceanFang.png | In-Game
+</gallery>
+|type=Dagger (Longsword)
+|rarity=Uncommon
+|level=390
+|dmg=Clean: 29,812
+Max:41,736
+|crit=12%
+|abilities=+17% Health Regeneration
++17% Stamina Regeneration
+|obtain=[[Wither Fish]]}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Uncommon}} level 390 dagger, dropped by [[Wither Fish]] in [[Atlantis]]. It has a 12% critical chance and does 29,812 damage. When upgraded to +10, it does 41,736 damage. In addition, it grants the user a +17% health and stamina regeneration buff.
+
+==Travia==
+
+
+[[Category:Items]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Longsword]]
+[[Category:Atlantis]]
+[[Category:Level 390]]
+[[Category:Uncommon]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

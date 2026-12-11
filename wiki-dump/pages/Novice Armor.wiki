@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Item infobox
+|type = [[:Category:Armor|Armor]]
+|obtain = [[Novice Shop]]
+|level = 1
+|rarity = Common
+|def = Clean: 18
+Max: 25
+|cost=[[File:ShopVelIcon.png|20px]] 200
+|description = Four different colour variants of the Novice Armor including: Blue, Red, Purple and Black.
+|image = <gallery>
+Blue Novice Armor.png | Icon
+NoviceFront.png | In-game (Front)
+NoviceBack.png | In-game (Back)
+3.jpg | In-game (Old)
+</gallery>
+|name=|dmg=|crit=|abilities=}}
+== Overview ==
+'''Novice Armor''' is the starting [[:Category:Armor|armor]] of ''Swordburst 2''. The color that players start with is randomized between Red, Blue, Purple or Black. However, another set of each color can be purchased from the [[Novice Shop]] in [[Arcadia]].
+
+At base, it has a defense of 18.  When [[Upgrading|upgraded]] to +10, it has 25 defense.
+
+== Trivia ==
+*'''Novice Armor''' has been reused from ''Swordburst Online.'' In the first game it was called ''Starter Clothes'', and used the same textures for all four colors.
+* The old textures for these armors were the same as the armor Kirito wore at the start of SAO.
+**Because of this, the textures were changed to avoid copyright issues.
+*While wearing these armors, the wearer's palms have a translucent fabric texture on them.
+*Ironically, despite being the lowest level armor in the game at level 1, as well as being of the lowest rarity, worth only 200 vel, on top of being so easy to get that you spawn with it when you first join the game, <s>it is used in the crafting of [[Red Crafter's Outfit]].</s>
+**'''Red Crafter's Outfit'''  is tied for the highest level and rarity as well as being perhaps the most valuable and hardest to get item in the game, requiring multiple [[:Category:Unobtainable|Unobtainable]] items.
+
+[[Category:Armor]]
+[[Category:Common]]
+[[Category:Shop Item]]
+[[Category:F1]]
+[[Category:Novice Shop]]
+[[Category:Level 1]]

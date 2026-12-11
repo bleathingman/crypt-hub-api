@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Contrivance.png | Icon
+ContrivanceIngame.png | In-game
+</gallery>
+| type = Katana
+| level = 185
+| rarity = Rare
+| crit = 15%
+| dmg = Clean: 3,194
+Max: 5,110
+| obtain = [[Meta Figure]]
+| abilities =
+| description =
+|cost=}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 185 katana, dropped by [[Meta Figure|Meta Figures]] in [[Hypersiddia]]. It has a 15% critical chance and does 3,194 damage. When [[Upgrading|upgraded]] to +15, it does 5,110 damage.
+
+The drop rate for this item is 1%.
+
+== Trivia ==
+
+* This weapon is very long but lacks any regenerative buffs, much like [[Oblivion]].
+* The lines on this sword's blade are similar to [[Kusanagi]], though neon blue.
+
+[[Category:Hypersiddia]]
+[[Category:Rare]]
+[[Category:Katana]]
+[[Category:Drop Item]]
+[[Category:F11]]
+[[Category:Weapons]]
+[[Category:Level 185]]

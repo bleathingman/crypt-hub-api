@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Rosemary.png| Icon
+Rosemary Rapier.png | In-game
+</gallery>
+|type = [[:Category: Rapier | Rapier]]
+|obtain = [[Novice Shop]]
+|level = 9
+|rarity = Common
+|crit = 11%
+|dmg = Clean: 19
+Max: 26
+|cost=[[File:ShopVelIcon.png|20px]] 450
+|description = A long blade with a purple support connecting from the guard to the blade and the guard is a hollowed, circular shape with pink decorations.
+}}
+== Overview ==
+'''Rosemary '''is a <span style="color:#AEAEAE">Common</span> level 9 rapier, purchasable for 450 Vel at the [[Novice Shop]] in [[Arcadia]]. It has an 11% critical chance and deals 19 damage. When [[Upgrading|upgraded]] to 10+, it does 26 damage.
+
+== Trivia ==
+
+* Because it can be bought from a shop and has the same stats, it makes [[Advocate]] obsolete.
+**Furthermore, it makes [[Spirit of Suma]] significantly less useful as '''Rosemary''' is generally easier to obtain and upgrade.
+*Because of its name and color scheme, '''Rosemary''' could be a weaker variant of [[Rosepoint]].
+
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:F1]]
+[[Category:Level 9]]
+[[Category:Rapier]]
+[[Category:Shop Item]]
+[[Category:Novice Shop]]
+[[Category:Weapons]]

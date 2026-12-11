@@ -1,0 +1,29 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Yuletide's Malice1.png | Icon
+Yuletide's Malice ING.png | In-game
+</gallery>||type=Longsword|level=225|rarity=Rare|crit=14%|dmg=Damage based on level.
++31 per level|obtain=[[Watcher]]|description=???|cost=None|abilities=* +15% Health Regeneration
+* +15% Stamina Regeneration}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 225 longsword, dropped by [[Ghost]] in [[Permafrost Purgatory]]. It has a 14% critical chance. It's not upgradable. In addition, it grants the user a +15% Health regeneration and a +15% Stamina regeneration buff.
+
+The drop rate for this item is 2%.
+
+== Trivia ==
+*On '''March 8th, 2026''', the drop rate of this item changed from '''1%''' to '''2%'''.
+[[Category:Event]]
+[[Category:Rare]]
+[[Category:Items]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Permafrost Purgatory]]
+[[Category:Level 225]]
+[[Category:Damage Scaling]]

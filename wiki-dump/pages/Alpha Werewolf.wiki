@@ -1,0 +1,47 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = Alpha Werewolf.png
+|found = *[[Spooky Hollow (SB2 Event)|Spooky Hollow]]
+*[[Elkwood Wilderness]]
+|respawn time = 50s
+|hp = 100 Hits
+|exp = 200
+|drops = [[Bloodtome]] [[File:Bloodtome.png|20x20px]]
+|vel = 100 - 300
+|type=Event Mini-boss
+|dmg=15% HP|description=}}
+
+== Overview ==
+The '''{{PAGENAME}}''' was a mini-boss found in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. They had 100 hits of HP and spawned every 50 seconds.
+
+When defeated, the player would obtain 200 [[experience]] and 100-300 Vel. They had a 0.25% chance to drop [[Bloodtome]].
+
+== Strategy ==
+This mob could be lead far away, to the point where it turned back but would quickly switch back and forth with its aggro, meaning that it could not deal damage or run away.
+
+It was also possible to lead this mob far away, to the point where it turned back, and then trap it on an [[Elkwood Giant]]. This caused the mob to perpetually try and run away, meaning that it could not deal damage.
+
+==Trivia==
+
+* This mob had glowing red eyes that left a red trail, much like [[Mortis the Flaming Sear]].
+** Uniquely, this mob also breathed out a red vapor.
+*This mob had a tendency to push players easily when attacking.
+*This was one of the fastest mobs in the game.
+*Despite dealing 2x the damage and having 4x the health, it dropped the same vel and experience as the normal [[Werewolf]].
+*This mob dealt twice as much as any other miniboss from [[Spooky Hollow (SB2 Event)|Spooky Hollow]].
+**Additionally, it did over double the damage of any boss or miniboss from any [[Locations#Miscellaneous|event]], excluding the [[Headless Horseman]].
+*Despite being a miniboss, the roaming range of this mob was smaller than the normal mobs around it.
+*This miniboss has 2.5x less health than other [[Spooky Hollow (SB2 Event)|Spooky Hollow]] minibosses.
+*Depending on what armors you use, this mob had a damage equivalent range of 26 - 120,245. ''(level 1 with starter armor at the low end and level 350 player with dual [[Svalinn]] and max [[Conqueror's Wish]] at the high end).''
+**This put it on the same level as either slightly stronger than the [[Wolf]] from Floor 1 or about 41.4% stronger in terms of raw damage than [[Atheon]]'s basic melee attack.
+*This mini-boss was added to the event a few days after the official launch.
+
+[[Category:Event]]
+[[Category:Spooky Hollow]]
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:Elkwood Wilderness]]
+[[Category:Wolf]]
+[[Category:Event Mini-Boss]]
+[[Category:Mini-Boss]]

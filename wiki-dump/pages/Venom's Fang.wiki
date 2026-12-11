@@ -1,0 +1,47 @@
+{{Contributor item}}
+{{Item infobox
+|name = Venom's Fang
+| image = <gallery>
+Venom's Fang.png | Icon
+NewVenomsFang.png | In-game
+Venom's Fang (Color Change).gif | RGB Effect
+Demon's Fang (old2).webp | Icon (Old)
+Venom's Fang IngameRetake.PNG | In-game (Old)
+Plasma Aura Color Effect In-game GIF.gif | RGB Effect (Old)
+F12 old scythe 4 1.png | Old Render
+</gallery>
+| type = Contributor Scythe
+| level = 1
+| rarity = Tribute
+| crit = N/A
+| dmg = N/A
+| obtain = BGMMasterYTReal
+| abilities =
+N/A
+| description ="From the darkest of eras, a weapon was to be born. By one only with the power of plasma and the darkest of energies, may it be forged."}}
+==Overview==
+<b>Venom's Fang</b> is a level 1 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Scythe. This weapon can not be dropped as it is a [[Contributors Weapons|Contributor Weapon]] made for [https://www.roblox.com/users/1801714748/profile BGMMasterYTReal]. It has a N/A critical chance and does  N/A damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a N/A health regeneration and N/A stamina regeneration buff.
+
+This weapon was created for BGMMasterYTReal's contributions to the Swordburst 2 game.
+
+==Trivia== 
+*The [[Tributes]] weapon [[Plasma Fang]] is based off of the design for this weapon.
+*'''Venom's Fang's''' original name was '''Plasma Fang''' before [https://www.roblox.com/users/1801714748/profile BGMMasterYTReal] scrapped the name and did a poll. Eventually the name went to the [[Tributes|<span style="color:#AB8C42">Tribute</span>]] weapon that is based on this weapon.
+*This weapon was named after [https://www.roblox.com/users/1801714748/profile BGMMasterYTReal] held a naming contest in his guild. Some of the other names this weapon could have been given were Demon's Fang and Death Sickle.
+*'''Venom's Fang''' has its own built-in aura that changes colors (see the GIF above for the effect).
+*The original model for this weapon was going to be used for [[Sector-235|Floor 12]] (see "Old Render" picture above), but instead it was converted into BGMMasterYTReal's [[Contributors Weapons|Contributor Weapon]].
+*The original '''Venom's Fang''' did 1,000,000 damage.
+
+[[Category:Greatsword]]
+[[Category:Contibutor]]
+[[Category:Tributes]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Scythe]]
+{{DEFAULTSORT:Venom's_Fang}}
+[[Category:Unobtainable]]
+[[Category:Contributor Weapon]]
+[[Category:2HSword]]

@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Item infobox
+|name=Falz's Raiment
+|image=<gallery>
+Falz's_Raiment.png | Icon
+Falz'sRaimentIngame(Front).png | In-game (Front)
+Falz'sRaimentIngame(Back).png | In-game (Back)
+</gallery>
+|type=Armor
+|rarity=Common
+|level=200
+|def=Clean: 46,167
+Max: 64,633
+|cost=?
+|obtain=[[Crystal Lizard]]
+|description=TBA
+|abilities=+8% Health Regeneration}}
+== Overview==
+'''Falz's Raiment''' is a <span style="color:#AEAEAE">Common</span> level 200 armor, dropped by [[Crystal Lizard]] in [[Sector-235]]. At base, it has a defense of 46,167. When [[Upgrading|upgraded]] to +10, it provides the player 64,633 defense. In addition, it grants the user a +8% health regeneration buff.
+
+This is used in crafting [[Phasmatic Cybersuit]]. [[File:Phasmatic Cybersuit.png|25x25px]]
+
+The drop rate for this item is 4%.
+
+== Trivia ==
+* Falz's Raiment was a scrapped [[Transylvania]] armor.
+
+[[Category:Common]]
+[[Category:Armor]]
+[[Category:Lvl 200]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Items]]

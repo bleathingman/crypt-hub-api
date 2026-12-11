@@ -1,0 +1,142 @@
+{{Unavailable|type=boss}}
+<span style="font-weight:800;font-size:130%;font-style:italic;background:linear-gradient(360deg,#5a0000,#a00c0c,#5a0000);-webkit-background-clip:text;color:transparent;text-shadow:0 0 2px rgba(22, 173, 239),0 0px 4px rgba(85, 171, 187),0 1 2px rgba(0, 162, 255);">Primordial Nightmare....</span><br>
+{{Mob infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Terror-Incarnātus-The-Eldritch-Unbound.png | Full Body
+Terrorinblender.png | Close up 
+terrorcloseup2.png | Preview 2 
+</gallery>
+|found =[[Permafrost Purgatory]]
+|respawn time = ~1m
+|hp = 2,900 Hits (4,500 Hits including Tentacles)
+|exp = 24,354 (0.04%)
+|drops = 
+*[[Soul Frost]] [[File:Soul Frost1.png|20x20px]]
+*[[Crimson Talon]] [[File:Crimson Talon.png|20x20px]]
+*[[Fuscia Malice Aura]] [[File:Fuscia Malice Aura.png|20x20px]]
+*[[Cursed Three Fold Slash]] [[File:Cursed Three Fold Slash.png|20x20px]]
+*[[Nightmarish Candies]] [[File:Nightmarish Spider Candy1.png|20x20px]][[File:Nightmarish Ghost Candy1.png|20x20px]][[File:Nightmarish Skull Candy1.png|20x20px]][[File:Nightmarish Eye Candy1.png|20x20px]]
+*[[Nightmare Candy Bag]] [[File:Nightmare Candy Bag.png|20x20px]]
+*[[Nightmare Craft Items]] [[File:Nightmarish Upper Wings.png|20x20px]][[File:Dark Energy.png|20x20px]][[File:Primordial Nightmare Core.png|20x20px]]
+|vel = 200,000-250,000
+|type=Event Boss
+|dmg=10% HP
+30% HP (Ranged Attack)
+100% HP (Tentacle Smash)
+|description=Main Boss of the Event Floor Permafrost Purgatory (Nightmare Before Christmas Event December 2025)}}
+
+== Overview ==
+Terror Incarnātus, The Eldritch Unbound is the main boss of [[Permafrost Purgatory]]. Terror has 2,900 hits of HP and summons 3 Primordial Tentacles after being wounded to 30% HP with each having 1,600 hits HP, but damage 1 will damage all 3. Spawn Time 1 minute 15 seconds
+
+When defeated, the player receives 24,354 (0.04%) experience and 200,000-250,000 vel. It has a 50% chance to drop [[Nightmare Craft Items|Dark Energy]], a 20% chance to drop  [[Nightmarish Candies|Nightmarish Spider Candy]], [[Nightmarish Candies|Nightmarish Ghost Candy]], [[Nightmarish Candies|Nightmarish Skull Candy]] or [[Nightmarish Candies|Nightmarish Eye Candy]], and a 1% chance to drop [[Nightmare Craft Items|Nightmarish Upper Wings of Terror]]. However, it has a pity system where it is guaranteed to drop after 75 kills, a 12% [[Nightmare Candy Bag]], a 0.8% chance to drop [[Auras|Fuscia Malice Aura]], a 0.08% chance to drop [[Nightmare Craft Items|Primordial Nightmare Core]]. However, it has a pity system where it is guaranteed to drop after 375 kills, a 0.05% chance to drop [[Cursed Three Fold Slash]] or [[Crimson Talon]] and a 0.02% chance to drop [[Soul Frost]].
+
+* '''Terror Incarnātus, The Eldritch Unbound''' was made by [https://www.roblox.com/users/189258163/profile lebondreud (Bon Bon)] and [https://www.roblox.com/users/360470140/profile Lonewolfclasher (Lone)]
+
+* Voice Lines were also done by '''[https://www.roblox.com/users/189258163/profile lebondreud]'''
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Skills
+! style="text-align:center;" |Description
+|-
+|<span style="color:#ffca28">Nightmare Barrage</span>
+[[File:Nightmare Barrage.gif|200px]]
+|
+<span style="color:#ffca28">Cooldown Skill:</span> 5s <br>
+<span style="color:#ffca28">Damage:</span> 30% <br>
+<span style="color:#ffca28">Line:</span> - <br>
+<span style="color:#ffca28">Description:</span> {{PAGENAME}} will swing his sword 3 times in the ground creating a devastating slash that damages players in it's vacinity.
+|-
+|<span style="color:#ffca28">Summon Curse Vessels</span>
+[[File:Summon Cursed Vessels.gif|200px]]
+|
+<span style="color:#ffca28">Cooldown Skill:</span> 40s <br>
+<span style="color:#ffca28">Damage:</span> 100% <br>
+<span style="color:#ffca28">Line:</span> Come forth my vessels, and banish all life. <br>
+<span style="color:#ffca28">Description:</span> {{PAGENAME}} will summon a number of [[Cursed Visage]] around the arena threatening everyone that if not taken out in time, it will unleash a devastating blow killing everyone in the arena. <br>
+<span style="color:#ffca28">Cursed Release</span> [[Cursed Visage]] will explode within 15s if not taken out in time. <br>
+[[File:Cursed Release.gif|200px]]
+|-
+|<span style="color:#ffca28">Curse of Terror</span>
+[[File:Curse of Terror.gif|200px]]
+|
+<span style="color:#ffca28">Cooldown Skill:</span> 40s <br>
+<span style="color:#ffca28">Duration:</span> 15s <br>
+<span style="color:#ffca28">Damage:</span> - <br>
+<span style="color:#ffca28">Line:</span> You fools embrace my dark energy, your efforts will serve to be your downfall. <br>
+<span style="color:#ffca28">Description:</span> {{PAGENAME}} will mark players above their head signaling that they have been cursed, all attacks coming from Terror will be reflected back to the attacker.
+|-
+|<span style="color:#ffca28">Primordial Guardians</span>
+[[File:Tentacle Slam.gif|200px]]
+|
+<span style="color:#ffca28">Cooldown Skill:</span> 8s <br>
+<span style="color:#ffca28">Charge up time:</span> 7s <br>
+<span style="color:#ffca28">Damage:</span> 100% <br>
+<span style="color:#ffca28">Line:</span> - <br>
+<span style="color:#ffca28">Description:</span> {{PAGENAME}} have 3 guardians in his arena ([[Primordial Tentacle]]) they are unkillable until {{PAGENAME}} is wounded to 30% health.
+|}
+
+==Second Phase==
+*{{PAGENAME}} is the first boss to have a second phase during its fight. Upon being wounded to 30% health he will enter his second phase with the following buffed skills:
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Skills
+! style="text-align:center;" |Description
+|-
+|<span style="color:#ffca28">Nightmare Barrage</span>
+[[File:Nightmare Barrage v2.gif|200px]]
+|
+<span style="color:#ffca28">Cooldown Skill:</span> 3s <br>
+<span style="color:#ffca28">Damage:</span> 30% <br>
+<span style="color:#ffca28">Line:</span> - <br>
+<span style="color:#ffca28">Description:</span> {{PAGENAME}} will swing his sword 3 times in the ground at a faster rate creating a devastating slash that damages players in it's vacinity.
+|-
+|<span style="color:#ffca28">Summon Curse Vessels</span>
+[[File:Summon Cursed Vessels.gif|200px]]
+|
+<span style="color:#ffca28">Cooldown Skill:</span> 40s <br>
+<span style="color:#ffca28">Damage:</span> 100% <br>
+<span style="color:#ffca28">Line:</span> Come forth my vessels, and banish all life. <br>
+<span style="color:#ffca28">Description:</span> {{PAGENAME}} will summon a number of [[Cursed Visage]] around the arena threatening everyone that if not taken out in time, it will unleash a devastating blow killing everyone in the arena. <br>
+<span style="color:#ffca28">Cursed Release</span> [[Cursed Visage]] will explode within 15s if not taken out in time. <br>
+[[File:Cursed Release.gif|200px]]
+|-
+|<span style="color:#ffca28">Curse of Terror</span>
+[[File:Curse of Terror.gif|200px]]
+|
+<span style="color:#ffca28">Cooldown Skill:</span> 40s <br>
+<span style="color:#ffca28">Duration:</span> 15s <br>
+<span style="color:#ffca28">Damage:</span> - <br>
+<span style="color:#ffca28">Line:</span> You fools embrace my dark energy, your efforts will serve to be your downfall. <br>
+<span style="color:#ffca28">Description:</span> {{PAGENAME}} will mark players above their head signaling that they have been cursed, all attacks coming from Terror will be reflected back to the attacker.
+|-
+|<span style="color:#ffca28">Primordial Guardians</span>
+[[File:Tentacle Slam.gif|200px]]
+|
+<span style="color:#ffca28">Cooldown Skill:</span> 3s <br>
+<span style="color:#ffca28">Charge up time:</span> 4s <br>
+<span style="color:#ffca28">Damage:</span> 100% <br>
+<span style="color:#ffca28">Line:</span> Now... My full potential is unbound, witness my full power! <br>
+<span style="color:#ffca28">Description:</span> {{PAGENAME}} will become immortal when he's wounded down to 30% while the [[Primordial Tentacle]] are vulnerable.
+|}
+
+{| class="fandom-table"
+|+ Voice Lines:
+|'''1st:  "Come fourth my vessels, and banish all life"'''
+|[[File:Terror Summon.mp3|100x100px]]
+|'''2nd: "You fools embrace my dark energy, your efforts will serve to be your downfall"'''
+|[[File:Curse-voiceline.mp3|100x100px]]
+|'''3rd: "Now... My full potential is unbound, witness my full power!"'''
+|[[File:Phase-2-voicelines.mp3|100x100px]]
+|'''4th: "I'll finish this once and for all"'''
+|[[File:After-tentacles-are-destroyed-voicelines (1).mp3|100x100px]]
+|}
+
+== Trivia ==
+
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Event Mob]]
+[[Category:Event Boss]]
+[[Category:Boss]]
+[[Category:Permafrost Purgatory]]

@@ -1,0 +1,47 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Darkflame.png | Icon
+Darkflame ingame.png | In-game
+</gallery>
+| type = Origin's [[Tributes|Tribute]] <small>(Longsword)</small>
+| level = 225
+| rarity = Tribute
+| crit = 36%
+| dmg = Clean: 5,250
+Max: 10,500
+| obtain = [[Transylvania]]
+| abilities =
+*+1% Stamina Regeneration
+*+2% Health Regeneration
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a level 225 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] longsword, dropped from all mobs/chests in [[Transylvania]]. It has a 36% critical chance and deals 5,250 damage. When [[Upgrading|upgraded]] to +20, it deals 10,500 damage. In addition, it grants the user a +1% stamina regeneration buff and a 2% health regeneration buff.
+
+The drop rate for this item is:
+*0.0025% (1/40,000) from [[Transylvania|normal mobs]]. [[File:Winged minion.png|20x20px]]
+*0.006% (1/16,666) from [[Chests|Iron Chests]]. [[File:Silver Chest.png|20x20px]]
+*0.008% (1/12,500) from [[Chests|Gold Chests]]. [[File:Golden Chest.png|20x20px]]
+*0.005% (1/20,000) from [[Baal, The Tormentor]]. [[File:MinibossIcon.png|20x20px]]
+
+==Trivia==
+
+*Based off of JoyOrigin's contributor weapon called [[Equinox fragment|Equinox Fragment]].
+* It appears to be a dark version of the sword it is based on, judging by the name.
+
+[[Category:Level 225]]
+[[Category:Tributes]]
+[[Category:Longsword]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Weapons]]
+[[Category:Tribute]]
+[[Category:1HSword]]
+[[Category:Items]]
+[[Category:Health]]

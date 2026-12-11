@@ -1,0 +1,26 @@
+{{Ability_infobox
+|image=<gallery>
+LeapingSlashIcon.png | Icon 
+Leaping Slash Updated.gif | In use
+</gallery>
+|type=Offensive
+|obtain=Level 21
+|damage= 330%
+|cost=35%
+|description=Take to the air and rain pain on your foes!
+|cooldown=2s}}
+
+==Overview==
+'''Leaping Slash''' is a Katana [[Skills|sword skill]] obtained by reaching Level 21.
+
+When used, it does 330% of your equipped weapon's base damage.
+
+==Trivia==
+
+*The character depicted in this item's thumbnail appears to be wearing the [https://www.roblox.com/bundles/197/Legendary-Rogue Legendary Rogue ROBLOX package].
+*This is arguably the most powerful Level 21 skill due to its high damage and range.
+**The only real weakness of '''Leaping Slash''' is the considerable delay between the beginning of the skill and the actual attack, giving a clear warning to other players and preventing the user from attacking for that time.
+
+[[Category:Skills]]
+[[Category:Katana]]
+[[Category:Level 21]]

@@ -1,0 +1,28 @@
+{{ItemID}}
+{{Item infobox|name=Abyssal Remnant|image=<gallery>
+Abyssal Remnant.png | Icon
+Abyssal Remnant In-game.png | In-game
+Abyssal Remnant Effect.gif | Effect
+</gallery>|type=Longsword|rarity=Legendary|level=150|dmg=Clean: 2,400
+Max: 4,800|crit=20%|abilities=+18% Stamina Regeneration
++12% Health Regeneration|cost=[[File:ShopVelIcon.png|20px]] 20,000,000|obtain=[[Helmfirth Exclusive Shop]]}}
+
+== Overview ==
+'''Abyssal Remnant''' is a {{Legendary}} level 150 longsword, purchasable from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 20% critical chance and does 2,400 damage. When [[Upgrading|upgraded]] to +20, it does 4.800 damage. In addition, it grants the user a +12% health regeneration buff and +18% stamina regeneration buff.
+
+== Trivia ==
+* This item was added to the [[Helmfirth Exclusive Shop]] on '''October 9th, 2026'''.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:Level 150]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

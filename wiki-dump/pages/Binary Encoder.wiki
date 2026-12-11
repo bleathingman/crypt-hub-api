@@ -1,0 +1,44 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Binary Encoder.png | Icon
+newBinaryEnc.png | In-game
+BinaryInGame.PNG | In-game (Original)
+</gallery>
+| type = Rapier
+| level = 200
+| rarity = Legendary
+| crit = 11%
+| dmg = Clean: 3,662
+Max: 7,324
+| obtain = [[Za, the Eldest]]
+| abilities =
+* +4% Health Regeneration
+* +8% Stamina Regeneration
+| description =A green rapier made purely of binary code. }}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 200 rapier, dropped by [[Za, the Eldest]] in [[Hypersiddia]]. It has an 11% critical chance and does 3,662 damage. When [[Upgrading|upgraded]] to +20, it does 7,324 damage. In addition, it grants the user a +4% health regeneration buff and a +8% stamina regeneration buff.
+
+This is used in crafting [[Ancient Storm]]. [[File:Ancient Storm(updated).png|25x25px]]
+
+The drop rate for this item is 0.125%.
+
+== Trivia ==
+*'''Za, the Eldest''' wields a larger, yellow version of this sword's old design.
+*Until it was included in the recipe for '''Ancient Storm''', '''Binary Encoder''' was worth significantly less than all of the other <span style="color:#970DAA">Legendary</span> weapons of its level due to its unpopular appearance.
+**An upgraded '''Binary Encoder''' is still worth little compared to other <span style="color:#970DAA">Legendary</span> weapons of the same level, however, as it cannot be used for crafting.
+
+[[Category:Rapier]]
+[[Category:Legendary]]
+[[Category:Hypersiddia]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Level 200]]

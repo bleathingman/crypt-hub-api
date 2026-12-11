@@ -1,0 +1,26 @@
+{{Mob infobox
+|found = *[[Blooming Plateau]]
+*[[Divine Garden]]
+|hp = 24,000
+|dmg = 550
+|respawn time = 30s
+|exp = 165
+|drops = [[Esperanza]] [[File:Esperanza.png|20x20px]]
+|vel = 50 - 101
+|description = A green praying mantis, enlarged
+|image = mantis.png|type=Mob}}
+
+==Overview==
+The <b>Giant Praying Mantis</b> is a mob encountered in the [[Blooming Plateau]]. They are found around the spawn area.
+
+It has a chance of dropping [[Esperanza]].
+
+== Loop Strategy ==
+'''[[Looping]] Rank: Semi-High'''
+
+Looping the Giant Praying Mantis isn't hard as it looks, but it isn't as easy either. Circling around it with shift lock is the best way. Works better with the Berserker Animation and a decent armor (a max [[Vengeance Scaled Wraps]] will work).
+[[Category:Mobs]]
+[[Category:F8]]
+[[Category:Blooming Plateau]]
+[[Category:Divine Garden]]
+[[Category:Insect]]

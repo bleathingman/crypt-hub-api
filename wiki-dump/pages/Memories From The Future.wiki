@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Memories From The Future.png | Icon
+Memories From The Future In-game.png | In-game
+</gallery>
+|type = Limited Rapier
+|obtain = [[Ghost of the Future]]
+|level = 285
+|rarity = Legendary
+|crit = 11%
+|dmg = 20,350
+|description =
+|cost=None
+|abilities=*12% Health Regeneration
+*12% Stamina Regeneration
+}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 285 Rapier dropped by [[Ghost of the Future]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has an 11% critical chance and deals 20,350 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +12% stamina and health regeneration buff.
+
+The drop rate for this item is 0.1%.
+
+== Trivia ==
+
+
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Legendary]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Mini-Boss Drop]]
+[[Category:Rapier]]
+[[Category:Level 285]]
+[[Category:Event Mini-Boss Drop]]

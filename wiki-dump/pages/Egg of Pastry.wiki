@@ -1,0 +1,19 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox|name={{PAGENAME}}|type=Accessory (Egg)|rarity=Legendary|level=1|obtain=Egg of Pastry|image=<gallery>
+Egg of Pastry.png | Icon
+Egg of Pastry Accessory.png | In-game
+</gallery>|abilities=*+5% Jump Boost|def=}}
+
+== Overview ==
+'''Egg of Pastry''' is a level 1 <span style="color:#970DAA">Legendary</span> Accessory dropped by the Egg of Pastry in [[Hypersiddia]]. It has 5% Jump Boost buff.
+
+The drop rate for this item depends on the amount of hunts completed by the player
+
+== Trivia ==
+[[Category:Event]]
+[[Category:Legendary]]
+[[Category:Level 1]]
+[[Category:Accessory]]
+[[Category:Jump Boost]]
+[[Category:Items]]

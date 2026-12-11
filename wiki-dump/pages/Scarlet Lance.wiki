@@ -1,0 +1,25 @@
+{{ItemID}}
+{{Item_infobox|name=Scarlet Lance|type=Spear|rarity=Rare|level=145|dmg=Clean: 2,050
+Maxed: 3,280|crit=21%|obtain=[[Shadow Figure]]|image=<gallery>
+Scarlet Lance.png | Icon
+ScarletLance.png | In-game
+</gallery>|abilities=+4% Health Regeneration}}
+==Overview==
+Scarlet Lance is a <span style="color:#117CAE">Rare</span> level 145 spear dropped by [[Shadow Figure]] in [[Hypersiddia]]. It has a 21% critical chance and deals 2,050 damage. When upgraded to +20, it does 3,280 damage. In addition, it grants the user a +4% Health regeneration buff.
+
+The drop rate for this item is 1%.
+==Trivia==
+*For some reason, this sword has a critical rate of 0%.
+**This has since been fixed.
+*Despite being called '''Scarlet Lance''', it resembles a hunting spear more.
+
+[[Category:Spear]]
+[[Category:Items]]
+[[Category:Rare]]
+[[Category:Level 145]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Weapons]]
+[[Category:Drop Item]]

@@ -1,0 +1,31 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Lightbringer.png | Icon
+In-gameLightbringer.png | In-game
+</gallery>
+| type = Rapier
+| rarity = Rare
+| obtain = [[Guard Hound]]
+| level = 92
+| dmg = Clean: 1,112
+Max: 1,779
+| crit = 11%
+|description=A rapier is just shaped these square form, it just where it greatest thing about to that weapon are unique. Much like [[Insomnia]]. It has different square's shaped weapon.|cost=None}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> level 92 rapier, dropped by [[Guard Hound]]s in [[Transylvania]]. At base, it deals 1,112 damage. When [[Upgrading|upgraded]] to +15, it does 1,779 damage.
+
+The drop rate for this item is 1%.
+
+== Trivia ==
+* This rapier resembles [[Eclipse]] from [[Redveil Grove|Floor 2]] due to the similar color palette, albeit longer, thinner and stronger.
+* The color palette is the same as [[Insomnia]] and [[Vorpal Blade]].
+** It is also similar to [[Solaris]], though less faded.
+[[Category:Weapons]]
+[[Category:Rare]]
+[[Category:F10]]
+[[Category:Transylvania]]
+[[Category:Level 92]]
+[[Category:Rapier]]
+[[Category:Drop Item]]

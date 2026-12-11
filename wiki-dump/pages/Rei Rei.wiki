@@ -1,0 +1,53 @@
+{{ItemID}}
+{{Item infobox
+|name = Rei Rei
+| image = <gallery>
+Rei Rei.png | Icon
+ReiRei.png | In-game
+RR.png | Red
+CR.png | Cyan
+YR.png | Yellow
+BR.png | Blue
+GR.png | Green
+PR.png | Pink
+OR.png | Orange
+iReiAuraColor.gif | Aura Color
+Rei Rei Trail Effect.gif|Trail Effect
+Rei Rei Render.png | Render
+</gallery>
+| type = Contributor Blade <small>(Longsword)</small>
+| level = 450
+| rarity = Tribute
+| crit = 40%
+| dmg = 85,000
+| obtain = [[Rekindled Unborn]]
+| abilities =
+*  40% Health Regeneration
+*  40% Stamina Regeneration
+| description =}}
+==Overview==
+<b>Rei Rei</b> is a level 450 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Longsword dropped by [[Rekindled Unborn]] in [[Undershroud]]. It has a 40% critical chance and deals 85,000 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +40% health regeneration buff and a +40% stamina regeneration buff.
+
+The drop rate for this weapon is '''0.0025% (1/40,000)'''.
+
+==Trivia==
+*This weapon was added to '''Rekindled Unborn's''' drop pool on '''June 13th, 2025'''.
+*This weapon was incorrectly classified as a [[Tributes|<span style="color:#970DAA">Legendary</span>]] rarity instead of [[Tributes|<span style="color:#AB8C42">Tribute</span>]] upon release. This was corrected on '''June 17th, 2025'''.
+*On '''September 4th, 2025''', '''Rei Rei''' was updated to now have multiple color options, though they only change if you unequip the weapon and re-equip it. '''(Color options are shown above.)'''
+**Resetting your character also allows any aura you have applied to the corresponding '''Rei Rei''' to change it's color, matching said '''Rei Rei'''.
+***This is the first weapon obtainable by all players that do this in the game.
+*On '''October 10th, 2025''', this weapon was changed from level 400 -> 415.
+*On '''October 25th, 2025''', this weapon was changed from level 415 -> 450
+
+[[Category:Tribute]]
+[[Category:Items]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Helmfirth]]
+[[Category:F6]]
+[[Category:Level 415]]

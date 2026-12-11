@@ -1,0 +1,32 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Akuma No Itami.png | Icon
+Screenshot 2024-08-11 080909.png | In-game
+</gallery>
+|type=Limited Longsword
+|rarity=Tribute
+|level=1
+|dmg=Damage based on level.<br>+5 per level
+|crit=20%|abilities=*+15% Health Regeneration
+*+15% Stamina Regeneration
+|cost=
+|obtain=Obtained through joining the game.}}
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 1 Limited Longsword. It has a 20% critical chance and has a damage output equal to 5x your level. It cannot be [[Upgrading|upgraded.]] In addition, it grants the user a +15% health regeneration buff and +15% stamina regeneration buff.
+
+Players received two '''Akuma no Itami''' swords after joining the game from '''August 17th''' to '''August 24th, 2024'''.
+
+==Trivia==
+Akuma no Itami was made tradeable on '''January 27th, 2026.'''
+
+[[Category:Event Item]]
+[[Category:Tribute]]
+[[Category:Level 1]]
+[[Category:1HSword]]
+[[Category:Longsword]]
+[[Category:Untradable]]
+[[Category:Damage Scaling]]
+[[Category:Weapons]]

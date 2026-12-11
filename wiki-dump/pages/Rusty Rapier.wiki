@@ -1,0 +1,41 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Rusty Rapier.png | Icon
+Swordburst 2 Rusty Rapier.png | In-game
+</gallery>
+|type = Forgotten Rapier <small>(Rapier)</small>
+|rarity = Common
+|level = 10
+|dmg = Clean: 21
+Max: 29
+|crit = 11%
+|obtain = [[Snowgre]]
+|description = Crafted within the ice, this ancient relic is both fragile and fashionable. It has seemingly rusted over time.
+}}
+
+== Overview ==
+'''Rusty Rapier''' is a <span style="color:#AEAEAE">Common</span> level 10 rapier, dropped by [[Snowgre|Snowgres]] in the [[Avalanche Expanse]]. It has an 11% critical chance and deals 21 damage. When [[Upgrading|upgraded]] to +10, it deals 29 damage.
+
+The drop rate of this item is 4%.
+
+== Trivia ==
+*This sword is the first of the 'rusty' set, consisting of [[Rusty Longsword]], [[Rusty Greatsword]], [[Rusty Katana]], '''Rusty Rapier''' and [[Rusty Spear]].
+*'''Rusty Rapier''' holds the title 'Forgotten Rapier'
+**Originally, its title was 'Forgotten Blade', though this was changed with the addition of the '''Rusty Longsword''', '''Greatsword''' and '''Katana'''.
+*'''Rusty Rapier''''s model is very similar to [[Lazarus]].
+**This gives way to the theory that the '''Rusty Rapier''' is a rusted version of '''Lazarus''' that has been lost to time.
+**Its guard is also extremely similar to [[Piercing Light]]'s and [[Radiance]]'s.
+**Like '''Lazarus''', '''Rusty Rapier''' appears to be a flamberge rapier.
+* Prior to a previous nerfing update, this weapon once had the highest critical hit chance of 20% in the game.
+*'''Rusty Rapier''' is a common source of satirical jokes, typically involving exaggerations of its power or value. This is because of how weak it is for its floor, being only Level 10 in an area of drops with mainly Level 25-35 items.
+**'''Rusty Rapier''' was buffed from 10 damage - even weaker than [[Rosemary]], a Lvl 9 rapier - to 21, making it relatively balanced for its level. It is still rarely used by Level 10 players, though, as it is very difficult to obtain at that level.
+**Because of this legacy, the [[Rainbow Rusty Rapier]] was created.
+* Due to its lack of drawn texture and the [https://roblox.fandom.com/wiki/Corroded_Metal Corroded Metal material], each '''Rusty Rapier'''<nowiki/>'s pattern of rust is unique.
+[[Category:Rapier]]
+[[Category:Drop Item]]
+[[Category:Avalanche Expanse]]
+[[Category:F3]]
+[[Category:Weapons]]
+[[Category:Common]]
+[[Category:Items]]

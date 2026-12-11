@@ -1,0 +1,134 @@
+{{Unavailable|type=location}}
+<tabber>
+2024={{Location infobox
+|image = 
+<gallery>
+Saint Inn 2024..png|Preview 1
+Saint Inn 2024.png|Preview 2
+Saint Inn 2024...png|Panoramic
+</gallery>
+|floor = [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow 2024]]
+|level = 70-250
+|type = Mini Boss Room
+|theme = HalloweenEvents
+|inhabitants =
+*[[Vampiric Bat]]
+*[[File:MinibossIcon.png|20px]] [[Count Dracula, Vlad Tepes]]
+}}
+==Overview==
+'''Saint Inn''' is a mini boss room located in the dungeon of [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow 2024]]. This area is inhabited by [[Vampiric Bat]]s summoned by [[Count Dracula, Vlad Tepes]].
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #6d0600" | Enemy
+! style="text-align:center; background-color: #6d0600" | Respawn Time
+! style="text-align:center; background-color: #6d0600" | Health
+! style="text-align:center; background-color: #6d0600" | Exp
+! style="text-align:center; background-color: #6d0600" | Damage
+! class="unsortable" style="text-align:center; background-color: #6d0600" | Vel
+! class="unsortable" style="text-align:center; background-color: #6d0600" | Drops
+|-
+|[[Vampiric Bat]]
+|30s
+|10 Hits
+|1,444 (0.003%)
+|3%
+|100-300
+|{{ItemIcon|Dracula's Cape}} {{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Cursed Bone}}
+|-
+|[[File:MinibossIcon.png|20px]] [[Count Dracula, Vlad Tepes|'''Count Dracula, Vlad Tepes''']]
+|45s
+|200 Hits
+|4,812 (0.01%)
+|7%
+|39,999-40,000
+|{{ItemIcon|Vampiric Rampage}} {{ItemIcon|Tsumukari Muramasa}} {{ItemIcon|Small Candy Bag}} {{ItemIcon|Big Candy Bag}} {{ItemIcon|Crawling Spider Candy}} {{ItemIcon|Ghastly Ghost Candy}} {{ItemIcon|Spooky Eye Candy}} {{ItemIcon|Dreaded Skull Candy}} {{ItemIcon|Nightmare Fuel}} {{ItemIcon|Cursed Bone}} {{ItemIcon|Cursed Energy}}
+|}
+
+|-|2023={{Location infobox
+|image = 
+<gallery>
+Saint Inn..png|Preview
+Saint Inn HD xd.jpg|Panoramic
+</gallery>
+|floor = [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow 2023]]
+|level = 70-250
+|type = Boss Room
+|theme = HalloweenEvents
+|inhabitants = 
+*[[Rotten Brute]]
+*[[Vampiric Bat]]
+*[[File:MinibossIcon.png|20px]] [[Count Dracula, Vlad Tepes]]
+*[[File:BossIcon.png|20px]] [[Headless Horseman]]
+}}
+==Overview==
+'''Saint Inn''' is a boss room located in the dungeon of [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow 2023]]. This area is inhabited by [[Rotten Brute]]s, [[Vampiric Bat]]s summoned by [[Count Dracula, Vlad Tepes]] and the [[Headless Horseman]].
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #a72c10" | Enemy
+! style="text-align:center; background-color: #a72c10" | Respawn Time
+! style="text-align:center; background-color: #a72c10" | Health
+! style="text-align:center; background-color: #a72c10" | Exp
+! style="text-align:center; background-color: #a72c10" | Damage
+! class="unsortable" style="text-align:center; background-color: #a72c10" | Vel
+! class="unsortable" style="text-align:center; background-color: #a72c10" | Drops
+|-
+|[[File:BossIcon.png|20px]] [[Headless Horseman|'''Headless Horseman''']]
+|1m
+|500 Hits
+|500
+|10%
+|500-1,002
+|{{ItemIcon|Brutal Chopper}} {{ItemIcon|Blood Terror}} {{ItemIcon|Tsumukari Muramasa}} {{ItemIcon|Devil's Advocate}}{{ItemIcon|Parasitic Witch}}{{ItemIcon|Medusa}}
+|}
+
+|-|2022={{Location infobox
+|image = 
+<gallery>
+Saint Inn..png|Preview
+Saint Inn HD xd.jpg|Panoramic
+</gallery>
+|floor = [[Spooky Hollow (SB2 Event)|Spooky Hollow 2022]]
+|level = 21-350
+|theme = HalloweenEvents
+|type = Boss Room
+|inhabitants = 
+*[[Hostile Omen]]
+*[[Harbinger]]
+*[[Chests|Halloween Chest]]
+*[[File:BossIcon.png|20px]] [[Headless Horseman]]
+}}
+==Overview==
+'''Saint Inn''' is a boss room located in the dungeon of [[Spooky Hollow (SB2 Event)|Spooky Hollow 2022]]. This area is inhabited by [[Hostile Omen]], 5 [[Harbinger]]s, 3 [[Chests|Halloween Chests]]s and the [[Headless Horseman]].
+
+==Drops==
+{| class="article-table sortable" data-expandtext="Show" data-collapsetext="Hide" border="1" style="width: 100%; text-align: center; font-size: 15px;"
+! style="text-align:center; background-color: #c32903" | Enemy
+! style="text-align:center; background-color: #c32903" | Respawn Time
+! style="text-align:center; background-color: #c32903" | Health
+! style="text-align:center; background-color: #c32903" | Exp
+! style="text-align:center; background-color: #c32903" | Damage
+! class="unsortable" style="text-align:center; background-color: #c32903" | Vel
+! class="unsortable" style="text-align:center; background-color: #c32903" | Drops
+|-
+|[[File:BossIcon.png|20px]] <b>[[Headless Horseman]]</b>
+|60s
+|600 Hits
+|500
+|10%
+|500 - 1,002
+| {{ItemIcon|Hallowing Eye}} {{ItemIcon|Vampiric Curse}} {{ItemIcon|Midnight Kin}}{{ItemIcon|Spirit Shield}}
+|}
+
+</tabber>
+
+==Trivia==
+*The floor material is likely reused from the [[Eve Citadel]] on floor 10.
+
+[[Category:Spooky Hollow]]
+[[Category:Event]]
+[[Category:Locations]]
+[[Category:Boss Room]]
+[[Category:Dungeon]]
+[[Category:Saint Inn]]

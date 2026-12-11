@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Z Striker.png | Icon
+ZStrikerInGame.PNG | In-game
+Z-Striker_SBO.png | SBO
+</gallery>
+|type = Longsword
+|rarity = Common
+|level = 110
+|dmg = Clean: 1,368
+Max: 1,915
+|crit = 12%
+|obtain = [[Reaper]]
+|description = A sword with a neon yellow blade resembling a lightning bolt with a black hilt and handguard.
+|cost=None}}
+== Overview ==
+'''Z Striker''' is a <span style="color:#AEAEAE">Common</span> level 110 longsword, dropped by [[Reaper|Reapers]] in [[Hypersiddia]]. It has a 12% critical chance and deals 1,368 damage. When [[Upgrading|upgraded]] to +10, it does 1,915 damage.
+
+The drop rate for this item is 4%.
+
+== Trivia ==
+* This sword forms a set of Striker weapons along with [[X Striker]] and [[Y Striker]].
+* The blade of '''Z Striker''' has a jagged look and a yellow scheme, much like '''Y Striker''' and [[Shatterthorn]]
+* A design very similar to '''Z Striker''' was meant to be implemented in ''Swordburst Online''.
+
+[[Category:Drop Item]]
+[[Category:Longsword]]
+[[Category:Common]]
+[[Category:Weapons]]
+[[Category:Hypersiddia]]
+[[Category:F11]]
+[[Category:Level 110]]
+[[Category:1HSword]]
+[[Category:Items]]

@@ -1,0 +1,52 @@
+{{ItemID}}
+{{Item infobox
+| image = <gallery>
+Misery's End.png | Icon
+Miseryendyesscythe.png | In-game (Current Animation)
+INGAME_MISERY.png | In-game (Old)
+Misery_end.png | Fan Art
+</gallery>
+| type = Scythe
+| level = 100
+| rarity = Legendary
+| crit = 18%
+| dmg = Clean: 1,301
+Max: 2,602
+| obtain = [[Baal, The Tormentor]]
+| abilities =
++10% Stamina Regeneration
+|description =A holy scythe with a simple, neon-yellow design. It grants great stamina. |cost=None}}
+
+== Overview ==
+'''Misery’s End''' is a <span style="color:#970DAA">Legendary</span> level 100 scythe, dropped from [[Baal, The Tormentor]] in [[Transylvania]]. It has an 18% critical chance and does 1,301 damage. When [[Upgrading|upgraded]] to +20, it does 2,602 damage and also grants a +10% stamina regeneration buff.
+
+This is used in crafting [[Meteor Depths]]. [[File:Meteor Depths.png|25x25px]]
+ 
+The drop rate for this item is 0.125%.
+
+== Trivia ==
+* Upon release, this scythe only dealt 1,022 damage, 2,044 when maxed and lacked any regenerative buffs. This was fixed shortly after '''Floor'''<nowiki/> '''10''''s addition.
+*When an aura is applied to '''Misery's End''', the aura's effects do not completely endorse the weapon. Instead, the aura forms a rectangular shape on the blade of the scythe.
+**[[Orenmir]] and [[Gear Axe]] share a similar issue.
+* This is tied with [[Bone Reaper]] as the second scythe to be added to the game, the first was [[Cataclysm]], [[Permafrost]] was added fourth, meaning [[Dark Harvest]] and [[Hallowing Eye]] are tied in fifth and [[Meteor Depths]] is seventh.
+**As its blade can be seen on both sides of its shaft, it also holds some resemblance to a pickaxe.
+* This scythe shares the same name of a sword in World of Warcraft.
+* Because of its high drop rate and low difficulty in grinding its drop source, '''Misery's End''' is very cheap compared to most other <span style="color:#970DAA">Legendary</span> items, causing it to often be dismantled for [[Upgrade Crystal|legendary crystals]].
+* As of '''November 20th, 2020''', '''Misery's End''' and [[Faithkeeper]] have had their ranges buffed.
+*'''Misery's End''' and '''Faithkeeper''' were the only '''Floor 10''' legendary weapons not to be nerfed upon the release of [[Hypersiddia]].
+**Although Rupture was technically also one of the only ones not to be nerfed it was not added until over two years after '''Hypersiddia'''<nowiki/>'s release and therefore could not be nerfed then to begin with.
+*The unique design element of 3 spikes on the back is carried over in the crafting of [[Meteor Depths]].
+**However, in [[Meteor Depths]], t<nowiki/>hey are somewhat bent instead of straight.
+
+[[Category:Drop Item]]
+[[Category:F10]]
+[[Category:Legendary]]
+[[Category:Scythe]]
+[[Category:Transylvania]]
+[[Category:Weapons]]
+[[Category:Level 100]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]

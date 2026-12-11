@@ -1,0 +1,43 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.5|type=item}}
+{{Item_infobox
+|name={{PAGENAME}}
+|type=Accessory (Helmet)
+|rarity=Legendary
+|level=400
+|obtain=[[Ramseis, Chef of Souls]]
+|image=<gallery>
+Chef's Embrace.png | Icon
+ChefsEmbraceIngame.png | In-game
+</gallery>
+|abilities=
+*+37% Health Regeneration
+*+5% Stamina Regeneration
+|def=140,000}}
+
+==Overview==
+'''{{PAGENAME}}''' was a level 400 <span style="color:#970DAA">Legendary</span> Accessory dropped by [[Ramseis, Chef of Souls]] in [[Glutton's Lair]]. It has  140,000 defense and grants a +37% health regeneration and +5% stamina regeneration buffs.
+
+The drop rate for this item is 0.125%.
+
+== Trivia==
+
+*Upon release, this item's category was incorrectly shown as a 2HSword, but it was a mask accessory.
+
+[[Category:Legendary]]
+[[Category:Drop Item]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:2HSword]]
+[[Category:Items]]
+[[Category:Weapons]]
+[[Category:Glutton's Lair]]
+[[Category:Ramseis, Chef of Souls]]
+[[Category:Longsword]]
+[[Category:Boss Drop]]
+[[Category:F12.5]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:Accessory]]

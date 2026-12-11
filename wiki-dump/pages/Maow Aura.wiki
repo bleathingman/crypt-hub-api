@@ -1,0 +1,11 @@
+{{ItemID}}
+{{Item_infobox|name=Maow Aura|image=<gallery>
+Maow Aura.png | Icon
+Maow Aura In-Game.gif | In-Game
+</gallery>|type=Aura|rarity=Legendary|level=0|cost=2,000 [[File:RobuxIcon.png|22px]]|obtain=[[Obtainable Auras (Burst Store)#Bundles_|Burst Store bundles]] ([[Bundles#The Maow Bundle|The Maow Bundle]])|description=White and black themed aura with paws and cat features}}
+
+== Overview ==
+'''Maow Aura''' is a {{Legendary}} [[Auras|weapon aura]] listed on [[Obtainable Auras (Burst Store)#Bundles_|Obtainable Auras (Burst Store) — Bundles]]. It is included twice in [[Bundles#The Maow Bundle|The Maow Bundle]] and can be applied to any weapon.
+
+[[Category:Aura]]
+[[Category:Burst Store]]

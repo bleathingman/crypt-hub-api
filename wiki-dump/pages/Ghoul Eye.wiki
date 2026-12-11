@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Ghoul Eye.png | Icon
+GhoulEye.png | In-game
+</gallery>
+|type= Limited TG Rapier
+|rarity=Legendary
+|level=150
+|dmg=Clean: 2,000
+Max: 4,000
+|crit=15%
+|abilities=*+15% Health Regeneration
+*+15% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 5,000,000
+|obtain=[[Helmfirth Exclusive Shop]]|description=TBA}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 150 Rapier, purchasable for 5,000,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a 15% critical chance and does 2,000 damage. When [[Upgrading|upgraded]] to +20, it does 4,000 damage. In addition, it grants the user a +15% health regeneration buff and +15% stamina regeneration buff.
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''March 26th, 2025'''.
+*There is an ingame typo which calls this weapon a "Limited TG '''Spear'''", despite being a rapier.
+
+{{OriginalExternalCredits|creator=[https://en.wikipedia.org/wiki/Sui_Ishida Sui Ishida]|source=[https://tokyoghoul.fandom.com/wiki/Owl_(Quinque) Original Design]|desc=The Owl Quinque was created by Sui Ishida for its original version in the manga, while Studio Pierrot was responsible for the visual adaptation for Tokyo Ghoul and Tokyo Ghoul:re.|img=[[File:Original design 32.webp|200x200px|right]]}}
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Rapier]]
+[[Category:Level 150]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

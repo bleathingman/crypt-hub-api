@@ -1,0 +1,24 @@
+{{Mob infobox
+|found = *[[Desolate Dunes]]
+*[[Desert Ruins]]
+*[[Centaurian Province]]
+|hp = 7,750
+|dmg = 365
+|exp = 150
+|respawn time = 30s
+|drops = [[Golden Blade]] [[File:Golden Blade.png|20x20px]]
+|vel = 100 - 150
+|description = A green cactus that seems to have grown some limbs. Fangs can be found on the limbs of this cactus. Sticking on top of this mob appears to a small, pink flower. It seems to be missing its needles, which gives a clue as to why this cactus is just so angry...
+|image = cactus.png
+|type=Mob}}
+
+== Overview ==
+The '''Angry Cactus''' is a mob found in the [[Desolate Dunes]]. It has a 1% chance to drop the [[Golden Blade]].
+
+== Trivia == 
+*This is one of two mobs to have the word 'angry' in their name, the other being the [[Angry Snowman]].
+*This mob may have been referenced in [[Developers/Contributors|AbstractAlex]]'s other game, '''World//Zero''', as the ''''Happy Cactus'''<nowiki/>'
+
+[[Category:Mobs]]
+[[Category:F5]]
+[[Category:Desolate Dunes]]

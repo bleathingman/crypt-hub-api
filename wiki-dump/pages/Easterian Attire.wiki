@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+Easterian Attire.webp | Icon
+Easterian Attire Front in game.png | In-game (Front)
+Easterian Attire Back in game.png | In-game (Back)
+</gallery>
+|type = Armor
+|obtain = [[Killer Bunny]]
+|level = 325
+|rarity = Tribute
+|def = Clean: 325,000
+Max: 455,000
+|description =
+|abilities=
+* 65% Health Regeneration
+* 45% Stamina Regeneration}}
+==Overview==
+'''{{PAGENAME}}''' is a {{Tribute}} level 325 armor, dropped by [[Killer Bunny]] in [[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]. At base, it has a defense of 325,000. When [[Upgrading|upgraded]] to +20, it provides the player 455,000 defense. In addition, it grants the user a +65% health regeration and a +45% stamina regeneration buff.
+
+The drop rate for this item is 0.05%.
+
+==Trivia==
+
+[[Category:Armor]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Legendary]]
+[[Category:Egg Realm]]
+[[Category:Boss Drop]]
+[[Category:Health]]
+[[Category:Level 325]]
+[[Category:Event Boss Drop]]
+[[Category:Items]]

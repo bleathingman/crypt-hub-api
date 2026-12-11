@@ -1,0 +1,45 @@
+{{Ability_infobox
+|image=<gallery>Cursed Enhancement.png | Icon
+Cursed Enhancement.gif | In-game
+</gallery> 
+|type=Supportive
+|obtain=[[Grim the Overseer]]
+|effect=
+*250% damage multiplier
+*-12% max health per 2.5 seconds
+|cost= 60%
+|description=Summon your inner power, boost your strength beyond limits!
+|cooldown=30s
+|duration=16s}}
+
+==Overview==
+'''Cursed Enhancement''' is a skill dropped by [[Grim the Overseer]] in [[Transylvania]]. When used, it increases the base damage to 250% of your equipped weapon's base damage for 16 seconds, while taking 12% max health per 2 seconds, '''Blocking''' does not reduce the damage taken from the skill.
+
+The drop rate for this item is 0.5%, however, it is guaranteed to drop after '''1,000''' kills due to a unique pity system.
+
+'''As it is a skill, this cannot be traded.'''
+
+==Trivia== 
+
+*From release of Version 182, '''Cursed Enhancement''' was added, released on '''May 10th, 2023'''.
+*This is the third skill that has been added to the game that can be obtained via drop.
+**Additionally It is the first skill to grant a damage boost
+* Under the effect of the skill, player will leave a special trail as they walk.
+* If you use '''Cursed Enhancement''' on event floors, each hit count as 2 hits damage, meaning you'll take half of the required hits to kill a mob.
+** This mechanic was created during the release of [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow (2023)]], in addition it also affects skills and is best used with [[Swordstorm Chain]] due to the extra hits.
+*Additionally, while damaging mob/player, a special particle effect can be seen in the middle of hit circle.
+*Since '''Cursed Enhancement''' is [[Skills|skill]] drop, players have to manually check their skills tab in the inventory to check if it has been obtained.
+**This is no longer the case as skills appear as regular drops as of '''August 11th, 2023'''.
+*Before '''August 11th, 2023''', '''Cursed Enhancement''' used to have a drop rate of 0.25%.
+**'''Cursed Enhancement'''<nowiki/>'s multiplier was buffed from 2.2x to 2.5x, while the stamina cost increased from 30% to 60% during '''October 29th, 2023''' and drains 3% hp each hit with a weapon <small>([[Skills]] not included)</small>.
+**On '''October 30th, 2023''' the natural hp drain is brought back and is now changed to 12% hp per 2.5 seconds.
+**It took one change to make this skill not as viable anymore in the eyes of the community. It can still be effective if paired with [[Vampiric Rampage]].
+***The drain was further countered by the addition of [[Hellfire Pumpkin]].
+*On '''March 8th, 2026, Cursed Enhancement''' was slightly nerf. Using this skill on '''Event Hit-based mob''' will no longer x2.5 your hit, this also include using it with skill
+
+[[Category:Skills]]
+[[Category:Transylvania]]
+[[Category:F10]]
+[[Category:Drop Item]]
+[[Category:Boss Drop]]
+[[Category:Pity]]

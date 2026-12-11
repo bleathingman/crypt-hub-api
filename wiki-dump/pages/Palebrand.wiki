@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item infobox
+|name=Palebrand
+|image=<gallery>
+Palebrand.png | Icon
+Palebrand_in-game.png | In-game
+Palebrand in-game gif.gif | In-game effect
+</gallery>
+|type=Rapier
+|rarity=Tribute
+|level=465
+|dmg=Clean: 63,852
+Max: 127,704
+|crit=50%
+|obtain=[[The Between#Reward Chest|Reward Chest]]
+|abilities=+60% Health Regeneration
++60% Stamina Regeneration
+}}
+== Overview ==
+'''{{PAGENAME}}''' is a {{Tribute}} level 465 Rapier, dropped by [[The Between#Reward Chest|Reward Chest]] in [[The Between]]. It has a 50% critical chance and does 63,852 damage. When [[Upgrading|upgraded]] to +20, it does 127,704 damage. In addition, it grants the user a +60% health regeneration buff and +60% stamina regeneration buff.
+
+The drop rate for this item is '''0.05%''' on Normal, '''0.06%''' on Hard, and '''0.075%''' on Elite.
+
+[[Category:Tribute]]
+[[Category:Rapier]]
+[[Category:Level 465]]
+[[Category:Drop Item]]
+[[Category:Drop]]
+[[Category:The Between]]
+[[Category:Wave Defense]]
+[[Category:Items]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Weapons]]
+[[Category:Regeneration]]

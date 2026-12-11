@@ -1,0 +1,15 @@
+{{NoItem}}
+{{Item infobox
+|type = Body Aura
+|obtain = [[Burst Store]]
+|cost = <div style="color:#AB8C42;">400 [[File:RobuxIcon.png|15px]]
+|rarity = Legendary
+|level = 0
+|image = <gallery>
+Shadow Flare Body Aura.png | Icon
+Shadow Flare Equipped.gif| Equipped
+</gallery>
+|description=Eternal Imprisonment}}
+
+==Overview==
+<b>Shadow Flare Body Aura</b> is a {{Legendary}} level 1 accessory, was purchasable for 400R$ in the [[Burst Store]].

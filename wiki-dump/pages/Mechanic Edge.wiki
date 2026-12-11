@@ -1,0 +1,44 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Mechanic Edge.png | Icon
+Mechanic Edge In-game.png | In-game
+Mechanic Edge Aura GIF.gif | Aura Effect
+Mechanic Edge Render.png | Render
+Mechanic Edge Render GIF.gif | Render GIF
+</gallery>
+|type = Limited Longsword
+|rarity = Tribute
+|level = 410
+|dmg = Clean: 34,710
+Max: 69,420
+|crit = 42%
+|obtain = [[Frosty Fields Exclusive Shop]]
+|description = Once belonged to a dastardly, sea-faring plunderer who succame to the tides while looking for hidden treasure. Now it has been discovered but only to transfer its curse.
+|name=Mechanic Edge
+|abilities=*45% Health regeneration
+*45% Stamina regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 300,000,000
+}}
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 410 Longsword, purchasable for 300,000,000 [[Vel]] from the [[Frosty Fields Exclusive Shop]]. It has a 42% critical chance and deals 34,710 damage. When [[Upgrading|upgraded]] to +20, it deals 69,420 damage. In addition, it grants the user a +45% stamina regeneration buff and a +45% health regeneration buff.
+
+==Trivia==
+*This weapon has a built-in aura.
+*This weapon has better regeneration (45% versus 40%) and better average damage (98,576.4 versus 85,400 when upgraded to max) than [[Spirit Blossom]].
+*This weapon was buffed during the same day of its release on '''January 6th, 2025''' from 31% to 42% critical chance and from 31,500 to 34,710 damage at clean. 
+
+[[Category:1HSword]]
+[[Category:Longsword]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Regeneration]]
+[[Category:Limited Merchant]]
+[[Category:Level 400]]
+[[Category:Tribute]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Frosty Fields]]
+[[Category:Tributes]]
+[[Category:Weapons]]

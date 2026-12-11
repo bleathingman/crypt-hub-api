@@ -1,0 +1,41 @@
+{{NoItem}}
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Mini Atheon.webp | Icon
+Mini Atheon Equipped.png | In-game (Next to player)
+Miniatheon.gif|200x200px | Nuke 
+Miniatgeonpity.jpeg | Pity
+</gallery>
+|type=Companion
+|rarity=Tribute
+|level=
+|abilities=
+*+20% Walkspeed
+*25% Jump Boost
+*Passive Skill: Every 10 seconds, Atheon does a nuke dealing 200% your current equipped weapon's damage
+|cost=None
+|obtain=[[Atheon]]
+|description=???}}
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 0 ''[[Companions|Companion]]'', dropped by [[Atheon]] in [[Atheon's Realm]]. It grants the user an +20% Walkspeed, +25% Jump Boost and a passive skill.
+
+The passive skill allows '''Mini Atheon''' to perform a strike, dealing 200% of your equipped weapon's damage. This strike deals damage in a wide area of effect, and can deal critical hits equal to the percentage of the equipped weapon. This damage can stack with [[Realm Judgement|Cursed Enhancement]], totaling to 500% damage.
+
+The drop rate for this item is '''0.002%''' '''(1/5,000)'''. However, it is guaranteed to drop after '''499''' kills from the pity system.
+
+==Trivia==
+
+* This item was added to the game on '''May 31st, 2026'''.
+* The strike from the passive skill has the same animation as [[Atheon]] whenever he performs his nuke.
+* When another pet is equipped as a vanity over '''Mini Atheon''', the passive skill is disabled. <small>(It is not known if this is an intentional feature)</small>
+** If '''Mini Atheon''' is instead used as a vanity over another pet, the passive skill does work, on top of the original pet's passive skill if they have any.
+*'''Mini Atheon''' will perform strikes when another player is nearby, even if PvP is disabled.
+*'''Mini Atheon''' will still perform strikes while the player has [[Vampiric Rampage]] active, even though pets visually disappear when '''Vampiric Rampage''' is active.
+
+[[Category:Tribute]]
+[[Category:Item]]
+[[Category:F12]]
+[[Category:Weapons]]
+[[Category:Level 0]]
+[[Category:Untradable]]
+[[Category:Companions]]
+[[Category:Pity]]

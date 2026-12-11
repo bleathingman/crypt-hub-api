@@ -1,0 +1,26 @@
+{{ItemID}}
+{{Item infobox|image=<gallery>
+Poseidon's Aegis.png | Icon
+AegisFront.png | Front
+AegisBack.png | Back
+</gallery>|type=Armor|rarity=Rare|level=405|dmg=|crit=|obtain=[[Steelfin Skirmisher]]|description=|name={{PAGENAME}}|abilities=*25% Health regeneration
+*25% Stamina regeneration|cost=|def=Clean: 402,436
+Max: 563,410}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a {{Rare}} level 405 Armor, dropped by [[Steelfin Skirmisher]] in [[Atlantis]]. At base, it provides the player with 402,436 defense, and when upgraded to +15, it provides the player with 563,410 defense. In addition, it grants the user +25% health and stamina regeneration buffs.
+
+The drop rate of this item is '''1% (1/100)'''.
+
+== Trivia ==
+* This armour was added to the game on '''October 20th, 2025'''.
+
+
+[[Category:Rare]]
+[[Category:Level 405]]
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Atlantis]]

@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Artic Reaper.webp | Icon
+Artic Reaper in-game.png | In-game
+Artic Reaper in-game GIF.gif | In-game GIF
+</gallery>
+|type= Limited Frozen Wonders Collection (Longsword (Scythe))
+|rarity=Legendary
+|level=300
+|dmg=Clean: 12,215
+Max: 24,430
+|crit=25%
+|abilities=*+21% Health Regeneration
+*+21% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 180,000,000
+|obtain=[[Helmfirth Exclusive Shop]]|description=TBA}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 300 Longsword, purchasable for 180,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]]. It has a 25% critical chance and does 12,215 damage. When [[Upgrading|upgraded]] to +20, it does 24,430 damage. In addition, it grants the user a +21% health regeneration buff and +21% stamina regeneration buff.
+<br style="clear:both;" />
+
+==Trivia==
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''March 3rd, 2026'''.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Longsword]]
+[[Category:Level 300]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Enchanted Whisp.png | Icon
+EnchWhispIng.png | In-game
+</gallery>
+| type = Greatsword
+| level = 160
+| rarity = Uncommon
+| crit = 18%
+| dmg = Clean: 2,440
+Max: 3,416
+| obtain = <s>[[Sorcerer]]</s>
+| abilities =
+* +2% Health Regeneration
+* +2% Stamina Regeneration
+| description =}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is an <span style="color:#2BAA44">Uncommon</span> level 160 greatsword, dropped by [[Sorcerer|Sorcerers]]. It has an 18% critical chance and does 2,440 damage. When [[Upgrading|upgraded]] to +10, it does 3,416 damage. In addition, it grants the user a +2% health and stamina regeneration buff.
+
+The drop rate for this item is 3%.
+
+== Trivia==
+
+*This sword's model is a retexture of [[Spectral Lineage]]'s original model before its release.
+*The purple color scheme matches that of the mob that drops it.
+
+[[Category:Weapons]]
+[[Category:Uncommon]]
+[[Category:Greatsword]]
+[[Category:Event]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Drop Item]]
+[[Category:Event Item]]
+[[Category:2HSword]]
+[[Category:Spooky Hollow]]
+[[Category:Health]]
+[[Category:Level 160]]

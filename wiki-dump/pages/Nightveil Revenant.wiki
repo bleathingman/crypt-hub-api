@@ -1,0 +1,27 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Nightveil Revenant.png | Icon
+NVRFront.png | In-game (Front)
+NVRBack.png | In-game (Back)
+Nightveil Revenant Pity.png | Pity
+</gallery>|type=Armor|rarity=Tribute|level=400|def=Clean: 529,500
+Max: 741,300|obtain=[[Skeletal Mage]]|abilities=* +50% Health Regeneration
+* +30% Stamina Regeneration|desc=|cost=See Market}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 400 armor, dropped by [[Skeletal Mage]] in [[Permafrost Purgatory]]  At base, it provides the player with 529,000 defense, and when [[Upgrading|upgraded]] to +20, it provides the player with 741,300 defense. In addition, it grants the user +50% health regeneration buff and a +30% stamina regeneration buff.
+
+The drop rate of this item is '''0.02%''' '''(1/5,000)''', however, it is guaranteed to drop after '''2,500''' kills due to a unique pity system.
+
+== Trivia ==
+* This armor was added to the game on '''December 16th, 2025'''.
+*On '''March 8th, 2026''', the drop rate of this item changed from '''0.01%''' to '''0.02%'''.
+
+[[Category:Armor]]
+[[Category:Tribute]]
+[[Category:Level 400]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Regeneration]]
+[[Category:Event]]

@@ -1,0 +1,141 @@
+== Overview ==
+'''Bundles''' are limited-time packs in the [[Burst Store]]. Each bundle has one Robux price and a fixed set of items—usually a few exclusives plus shared consumables (crystals, shards, boost tokens, and scrolls).
+
+Use the table for a quick comparison; open a tab below for the full icon layout.
+
+<div class="bundle-index-container">
+{{BundleIndex|id=7|name=Twin Tail Star Bundle|background=Twin Tail2.png}}
+{{BundleIndex|id=6|name=The Maow Bundle|background=Mini Maxwell.png}}
+{{BundleIndex|id=5|name=Blessing Booster|background=Catalyst Runes.png}}
+{{BundleIndex|id=4|name=Wave Defense Booster|background=Elite Waves Key.png}}
+{{BundleIndex|id=3|name=Crimson Bundle|background=Crimson's Judgement.png}}
+{{BundleIndex|id=2|name=Idol Star Bundle|background=Idol_Star_Bundle.webp}}
+{{BundleIndex|id=1|name=Frosty Bundle|background=Frosty_Bundle.png}}
+</div>
+== <span id="1X">Bundles <span style="color:#17DC00">''(Currently Obtainable)''</span> </span>==
+<span id="7"></span>
+{{BundleBox
+|name=Twin Tail Star Bundle
+|description=3 hours of boost, Exclusive title, Word of the day!
+|image=Twin Tail.png
+|background=Twin Tail2.png
+|color1=#e44949
+|color2=#282727
+|price=[[File:RobuxIcon.png|20px]] 3,500
+|items=
+{{BundleItem|name=[[Cosmetic Tags#38|[Twin Star] ]]|image=Cosmetic_Tags.png|quantity=x1|type=Title|rarity=Common}}
+{{BundleItem|name=[[Obtainable_Auras_(Burst_Store)#Bundles_|Twin Tail Star Body Aura]]|image=Twin Tail Star Body Aura.png|quantity=x1|type=Body Aura|rarity=Legendary}}
+{{BundleItem|name=[[Obtainable_Auras_(Burst_Store)#Bundles_|Twin Tail Star Aura]]|image=Twin Tail Star Aura.png|quantity=x2|type=Aura|rarity=Legendary}}
+{{BundleItem|name=[[Bred]]|image=Bred.png|quantity=x2|type=Longsword|rarity=Legendary}}
+{{BundleItem|name=[[Boost Tokens|1h Boost Token]]|image=1h Boost Token.png|quantity=x3|type=Item|rarity=Tribute}}
+{{BundleItem|name=[[Resurrection Crystal]]|image=Resurrection Crystal.png|quantity=x30|type=Materia|rarity=Rare}}
+{{BundleItem|name=[[Shadow Shard]]|image=Shadow Shard.png|quantity=x20|type=Material|rarity=Tribute}}
+{{BundleItem|name=[[Upgrade Protection Scroll]]|image=Upgrade Protection Scroll.png|quantity=x50|type=Material|rarity=Rare}}
+}}
+<span id="6"></span>
+{{BundleBox
+|name=The Maow Bundle
+|description=1 hour 30 minutes of boost, Exclusive title, MAOW!
+|image=Mini Maxwell.png
+|background=Maow Aura.png
+|color1=#363331
+|color2=#efedea
+|price=[[File:RobuxIcon.png|20px]] 2,000
+|items=
+{{BundleItem|name=[[Cosmetic Tags#39|[Meow] ]]|image=Cosmetic_Tags.png|quantity=x1|type=Title|rarity=Common}}
+{{BundleItem|name=[[Mini Maxwell]]|image=Mini Maxwell.png|quantity=x1|type=Companion|rarity=Tribute}}
+{{BundleItem|name=[[Obtainable_Auras_(Burst_Store)#Bundles_|Maow Body Aura]]|image=Maow Body Aura.png|quantity=x1|type=Body Aura|rarity=Legendary}}
+{{BundleItem|name=[[Obtainable_Auras_(Burst_Store)#Bundles_|Maow Aura]]|image=Maow Aura.png|quantity=x2|type=Aura|rarity=Legendary}}
+{{BundleItem|name=[[Boost Tokens|1h Boost Token]]|image=1h Boost Token.png|quantity=x1|type=Item|rarity=Tribute}}
+{{BundleItem|name=[[Boost Tokens|30m Boost Token]]|image=30m Boost Token.png|quantity=x1|type=Item|rarity=Legendary}}
+{{BundleItem|name=[[Resurrection Crystal]]|image=Resurrection Crystal.png|quantity=x20|type=Materia|rarity=Rare}}
+}}
+<span id="5"></span>
+{{BundleBox
+|name=Blessing Booster
+|description=-----
+|image=Catalyst Runes.png
+|background=Catalyst Runes.png
+|color1=#fecd38
+|color2=#a153f4
+|price=[[File:RobuxIcon.png|20px]] 600
+|items=
+{{BundleItem|name=[[Catalyst Runes]]|image=Catalyst Runes.png|quantity=x75|type=Currency|rarity=Rune}}
+{{BundleItem|name=[[Elite Waves Key]]|image=Elite Waves Key.png|quantity=x1|type=Currency|rarity=Burst}}
+{{BundleItem|name=[[Shadow Shard]]|image=Shadow Shard.png|quantity=x5|type=Material|rarity=Tribute}}
+{{BundleItem|name=[[Resurrection Crystal]]|image=Resurrection Crystal.png|quantity=x20|type=Materia|rarity=Rare}}
+{{BundleItem|name=[[Upgrade Protection Scroll]]|image=Upgrade Protection Scroll.png|quantity=x50|type=Material|rarity=Rare}}
+}}
+<span id="4"></span>
+{{BundleBox
+|name=Wave Defense Booster
+|description=-----
+|image=Elite Waves Key.png
+|background=Elite Waves Key.png
+|color1=#C91010
+|color2=#730606
+|price=[[File:RobuxIcon.png|20px]] 500
+|items=
+{{BundleItem|name=[[Elite Waves Key]]|image=Elite Waves Key.png|quantity=x5|type=Currency|rarity=Burst}}
+{{BundleItem|name=[[Catalyst Runes]]|image=Catalyst Runes.png|quantity=x2|type=Currency|rarity=Rune}}
+{{BundleItem|name=[[Floor Remnants]]|image=Floor Remnants.png|quantity=x70,000|type=Currency|rarity=Remnant}}
+{{BundleItem|name=[[Boost Tokens|Wave Skip Token]]|image=Wave Skip Token.png|quantity=x50|type=Item|rarity=Legendary}}
+{{BundleItem|name=[[Boost Tokens|30m Boost Token]]|image=30m Boost Token.png|quantity=x1|type=Item|rarity=Legendary}}
+}}
+<div class="mw-collapsible mw-collapsed old-shop"><div class="mw-collapsible-toggle">
+<div class="old-shop-backg">[[File:F6 NPC.jpeg]]</div>
+<div class="old-shop-ov"></div><h2><span class="old-shop-title">Old Bundles</span> <span class="old-shop-status">(Currently unobtainable)</span></h2></div><div class="mw-collapsible-content">
+<span id="3"></span>
+{{BundleBox
+|name=Crimson Bundle 
+|description=-----
+|image=Crimson's Judgement.png
+|background=Crimson Aegis.png
+|color1=#C91010
+|color2=#730606
+|price=[[File:RobuxIcon.png|20px]] 2,500
+|items=
+{{BundleItem|name=[[Crimson's Judgement]]|image=Crimson's Judgement.png|quantity=x1|type=Greatsword|rarity=Legendary}}
+{{BundleItem|name=[[Crimson Aegis]]|image=Crimson Aegis.png|quantity=x1|type=Accessory|rarity=Legendary}}
+{{BundleItem|name=[[Crimson Flame Body Aura]]|image=Crimson Flame Body Aura.png|quantity=x1|type=Aura|rarity=Legendary}}
+{{BundleItem|name=[[Resurrection Crystal]]|image=Resurrection Crystal.png|quantity=x20|type=Materia|rarity=Rare}}
+{{BundleItem|name=[[Shadow Shard]]|image=Shadow Shard.png|quantity=x10|type=Material|rarity=Tribute}}
+{{BundleItem|name=[[Upgrade Protection Scroll]]|image=Upgrade Protection Scroll.png|quantity=x30|type=Material|rarity=Rare}}
+}}
+<span id="2"></span>
+{{BundleBox
+|name=Idol Star Bundle
+|description=-----
+|image=Leek.png
+|background=Idol_Star_Bundle.webp
+|color1=#1CD4ED
+|color2=#0B6D7A
+|price=[[File:RobuxIcon.png|20px]] 2,999
+|items=
+{{BundleItem|name=[[Cosmetic Tags#40|[Idol Star] ]]|image=Cosmetic_Tags.png|quantity=x1|type=Title|rarity=Common}}
+{{BundleItem|name=[[Leek]]|image=Leek.png|quantity=x2|type=Longsword|rarity=Legendary}}
+{{BundleItem|name=[[Idol Star Body Aura]]|image=Idol Star Body Aura.png|quantity=x1|type=Body Aura|rarity=Legendary}}
+{{BundleItem|name=[[Arising Star Aura]]|image=Arising Star.png|quantity=x2|type=Aura|rarity=Legendary}}
+{{BundleItem|name=[[Resurrection Crystal]]|image=Resurrection Crystal.png|quantity=x20|type=Materia|rarity=Rare}}
+{{BundleItem|name=[[Shadow Shard]]|image=Shadow Shard.png|quantity=x30|type=Material|rarity=Tribute}}
+{{BundleItem|name=[[Upgrade Protection Scroll]]|image=Upgrade Protection Scroll.png|quantity=x30|type=Material|rarity=Rare}}
+}}
+<span id="1"></span>
+{{BundleBox
+|name=Frosty Bundle
+|description=-----
+|image=Horror Frost.png
+|background=Frosty_Bundle.png
+|color1=#1CD4ED
+|color2=#0B6D7A
+|price=[[File:RobuxIcon.png|20px]] 1,200
+|items=
+{{BundleItem|name=[[Horror Frost]]|image=Horror Frost.png|quantity=x1|type=Scythe|rarity=Legendary}}
+{{BundleItem|name=[[Frostbound Body Aura]]|image=Frostbound Body Aura.png|quantity=x1|type=Body Aura|rarity=Legendary}}
+{{BundleItem|name=[[Upgrade Protection Scroll]]|image=Upgrade Protection Scroll.png|quantity=x30|type=Material|rarity=Rare}}
+}}
+</div></div>
+
+[[Category:Burst Store]]
+[[Category:Robux]]
+[[Category:Information]]

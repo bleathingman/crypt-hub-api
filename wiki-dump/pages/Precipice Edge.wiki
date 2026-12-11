@@ -1,0 +1,26 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Precipice Edge.png | Icon
+Precipice Edge In-game.png | In-game
+</gallery>
+|type = Katana
+|obtain = [[Advanced Shop]]
+|level = 43
+|rarity = Common
+|crit = 15%
+|dmg = Clean: 324
+Max: 453
+|cost=[[File:ShopVelIcon.png|20px]] 18,000
+|description=A katana with a stone hilt, brownish metal handguard, a long beige blade and a beige stone part on the back of the blade. It resembles an old, neglected klinge.}}
+
+== Overview ==
+'''Precipice Edge''' is a <span style="color:#AEAEAE">Common</span> level 43 katana, purchasable for 18,000 Vel at the [[Advanced Shop]] in [[Arcadia]]. It has a 15% critical chance and does 324 damage. When [[Upgrading|upgraded]] to +10, it does 453 damage.
+[[Category:Arcadia]]
+[[Category:Advanced Shop]]
+[[Category:Common]]
+[[Category:F1]]
+[[Category:Katana]]
+[[Category:Level 43]]
+[[Category:Shop Item]]
+[[Category:Weapons]]

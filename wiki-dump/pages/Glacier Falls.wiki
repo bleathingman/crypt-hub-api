@@ -1,0 +1,35 @@
+{{Contributor item}}
+{{Item_infobox
+|name={{PAGENAME}}
+|level=1
+|dmg=6,000,000
+|crit=50%
+|type = Permacore Scythe
+|rarity = Tribute
+|obtain=lonewolfclasher
+|description=Permacore Scythe
+| image = <gallery>
+Glacier Falls.png | Icon
+GlacierFalls2.png | In-game
+</gallery>
+|abilities=+60% Health and Stamina Regeneration}}
+==Overview==
+<b>{{PAGENAME}}</b> is a <span style="color:#AB8C42">Tribute</span> level 1 Scythe. This weapon can not be dropped as it is a [[Contributors Weapons|Contributor Weapon]] made for [https://www.roblox.com/users/360470140/profile lonewolfclasher]. It has a 50% critical chance and does 6,000,000 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user a +60% health and stamina regeneration buff.
+
+
+This weapon was created for lonewolfclasher's contributions to the Swordburst 2 game.
+==Trivia==
+*
+
+[[Category:Greatsword]]
+[[Category:Contibutor]]
+[[Category:Tribute]]
+[[Category:Level 1]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Scythe]]
+[[Category:Unobtainable]]
+[[Category:Contributor Weapon]]
+[[Category:Items]]

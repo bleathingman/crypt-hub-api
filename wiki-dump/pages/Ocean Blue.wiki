@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|name=Ocean Blue
+|image=<gallery>
+OceanBlue.png | Icon
+OceanBlueon.png | In-Game
+</gallery>
+|type=Rapier
+|rarity=Rare
+|level=400
+|dmg=Clean: 30,493
+Max: 48,788
+|crit=11%
+|abilities=* 18% Health Regeneration 
+* 18% Stamina Regeneration
+|obtain=[[Larry the Crab]]}}
+== Overview ==
+'''Ocean Blue''' is a {{Rare}} level 400 Rapier, dropped by [[Larry the Crab]] in [[Atlantis]]. It has a critical chance of 11% and a base damage of 30,493, and when upgraded to 15+, it deals 48,788 damage. In addition, it grants the user +18% health and stamina regeneration buffs.
+
+The drop rate of this item is '''1% (1/100)'''.
+
+[[Category:Items]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Rapier]]
+[[Category:Atlantis]]
+[[Category:Level 400]]
+[[Category:Common]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

@@ -1,0 +1,29 @@
+{{Mob infobox
+|found = * [[Blooming Plateau]]
+* [[Mechanical Labyrinth]]
+|drops =
+* [[Lycophyte Claymore]] [[File:Lycophyte Claymore.png|20x20px]]
+* [[Skull Mask]] [[File:Skull Mask.png|20x20px]]
+* [[Mending Spirit]] [[File:Mending Spirit.png|20x20px]]
+|hp = 41,000
+|dmg = 735
+|respawn time = 30s
+|exp = 203
+|vel = 50 - 100
+|image = Forest.png
+|type=Mob}}
+
+==Overview==
+The '''Forest Wanderer''' is a mob found in the [[Mechanical Labyrinth]] in the [[Blooming Plateau]].
+
+It has a 2% chance to drop the [[Lycophyte Claymore]], a 1% chance to drop the [[Skull Mask]] and a 0.025% chance to drop the [[Mending Spirit]].
+
+==Trivia ==
+
+*This mob often swarms players due to the large quantities of them present in the small rooms of the dungeon.
+
+[[Category:F8]]
+[[Category:Blooming Plateau]]
+[[Category:Mobs]]
+[[Category:Mechanical Labyrinth]]
+[[Category:Dungeon]]

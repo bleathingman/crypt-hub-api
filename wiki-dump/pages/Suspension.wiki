@@ -1,0 +1,49 @@
+{{ItemID}}
+{{Item infobox
+|type = Longsword
+|image = <gallery>
+Suspension.png | Icon  
+File:Susp-.png | In-game
+Sus_(1).png | Fan Art
+</gallery>
+|level = 85
+|rarity = Legendary
+|dmg = Clean: 1,086
+Max: 2,172
+|crit = 12%
+|abilities =
++4% Stamina Regeneration
+|obtain = [[Gargoyle Reaper]]
+|description = A sword unique in its design, being a giant, segmented blade with a built-in handle. Its edge is incredibly sharp.
+}}
+
+== Overview ==
+'''Suspension''' is a <span style="color:#970DAA">Legendary</span> level 85 longsword, dropped from the [[Gargoyle Reaper]]. It has a 12% critical chance and deals 1,086 damage. When [[Upgrading|upgraded]] to +20, it does 2,172 damage; in addition, it also grants the user a +4% stamina regeneration buff.<br>'''{{PAGENAME}}''' is an [[OML]] along with only '''six''' other weapons.
+
+The drop rate for this item is 0.125%
+
+== Trivia==
+*This is the first longsword to give a stamina regeneration buff.
+**'''Suspension''' seems to be an opposite counterpart to [[Life's Limit]]. Where '''Life's Limit''' is long and provides health regeneration, '''Suspension''' is short and provides stamina regeneration, though the two have the same level, rarity and damage.
+*'''Suspension''' is the first <span style="color:#970DAA">Legendary</span> longsword to be dropped by a mini-boss.
+*Unlike other swords, equipped auras on '''Suspension''' cover the entire model because it is one giant blade with a built-in handle.
+* The color scheme of '''Suspension''' is similar to that of [[Oblivion]], such as its red handle and metallic blade.
+*The blade is likely based on the blades used with Attack on Titan's 3D Virtual Maneuvering Gear, where characters suspend themselves in the air to attack with swords that have blades with an extremely similar segmented design.
+**It also heavily resembles a giant x-acto knife's blade.
+**'''Suspension''' also resembles one of the six blades that make up Cloud Strife's Fusion Blade in Final Fantasy VII: Advent Children.
+*Despite being weaker than other <span style="color:#970DAA">Legendary</span> weapons, with shorter range, this weapon is often collected for its appearance.
+*People often address this weapon as "Sus" as a shortened nickname.
+**This item predates the game 'Among Us' and its rise which popularised the term as an abbreviation for 'suspicious'.
+
+[[Category:Drop Item]]
+[[Category:F9]]
+[[Category:Legendary]]
+[[Category:Level 85]]
+[[Category:Longsword]]
+[[Category:Regeneration]]
+[[Category:Va' Rok]]
+[[Category:Weapons]]
+[[Category:Mini-Boss Drop]]
+[[Category:Stamina]]
+[[Category:1HSword]]
+[[Category:Items]]

@@ -1,0 +1,62 @@
+{{Unobtainable|type=Aura Chest|desc=The {{PAGENAME}} is now unavailable and its contents can only be obtained through trading.}}
+[[File:Witch'sTabooChest.png|centre|220x220px]]
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Spiced Mischief
+| icon = Spice Mischief Aura.png
+| image1 = Spice Mischief Aura in game.png
+| image2 = Spiced Mischief GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Wicked Spell
+| icon = Wicked Spell Aura.png
+| image1 = Wicked Spell Aura in game.png
+| image2 = Wicked Spell GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Runic Dispelling
+| icon = Runic Dispelling Aura.png
+| image1 = Runic Dispelling Aura in game.png
+| image2 = Runic Dispelling GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Death's Melody
+| icon = Death's Melody Aura.png
+| image1 = Death's Melody Aura in game.png
+| image2 = Death's Melody GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Primordoal Prescience
+| icon = Primordoal Prescience Aura.png
+| image1 = Promordial Prescience Aura in game.png
+| image2 = Primordoal Prescience GIF.gif
+}}
+|-
+{{Aura Gallery
+| title = Sleek Ensnare
+| icon = Sleek Ensnare Aura.png
+| image1 = Sleek Ensnare Aura in game.png
+| image2 = Sleek Esnare GIF.gif
+}}
+|}
+
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Legendary]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

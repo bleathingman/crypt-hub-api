@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|type = Axe <small>(Longsword)</small>
+|image = <gallery>
+Gear Axe.png | Icon
+In-gameGearAxe.png | In-game
+</gallery>
+|dmg = Clean: 66
+Max: 105
+|crit = 12%
+|rarity = Rare
+|level = 15
+|obtain = [[Rahjin the Thief King]]
+|cost=None|description=A big, thick axe made out of refined stone, worthy of a thief king.}}
+
+== Overview ==
+'''Gear Axe''' is a <span style="color:#117CAE">Rare</span> level 15 axe, dropped by [[Rahjin the Thief King]] in the [[Virhst Woodlands]]. It has a 12% critical chance and deals 66 damage. When [[Upgrading|upgraded]] to +15, it does 105 damage.
+
+The drop rate for this item is 3%.
+
+== Trivia ==
+*'''Gear Axe''' is a near-identical replica to the weapon that '''Rahjin the Thief King''' wields.
+**The only difference between them is the texture - '''Rahjin'''<nowiki/>'s axe uses the metal texture whereas '''Gear Axe''' has the marble texture.
+*This was the first axe to be added to the game.
+* This was the only <span style="color:#117CAE">Rare</span> drop in the '''Virhst Woodlands''' until [[Ruin Blade]] was added in '''v170'''.
+* All of the <span style="color:#2BAA44">Uncommon</span> swords from [[Redveil Grove]] outclass '''Gear Axe''', making it borderline useless.
+** Additionally, when maxed, its damage is one point lower than the Lvl 21 maxed <span style="color:#AEAEAE">Common</span> weapons from Arcadia, meaning that by the time the player gathers enough [[Upgrade Crystal|rare crystals]] to fully upgrade '''Gear Axe''' they will likely be capable of buying, purchasing and fully upgrading other weapons far more easily.
+** Because of this and its low drop chance, '''Gear Axe''' is generally used as a collectable rather than a genuine weapon.
+*Market price for a Gear Axe is typically between 60k and 80k depending on clean or upgraded status
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:F1]]
+[[Category:Rare]]
+[[Category:Axe]]
+[[Category:Longsword]]
+[[Category:Virhst Woodlands]]
+[[Category:Boss Drop]]
+[[Category:Level 15]]

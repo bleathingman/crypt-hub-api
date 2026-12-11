@@ -1,0 +1,207 @@
+{{Mob infobox
+| image = 
+<gallery>
+Noble.png | Noble
+berserker.png | Berserker
+ninja.png | Ninja
+vigilante.png | Vigilante
+Swiss Sabre Animation Pack Icon 150.png| Swiss Sabre
+Swiftstrike Animation Pack.png | Swiftstrike
+Reaper Animation Pack.Ingame.png | Reaper
+</gallery>
+| found = [[Burst Store]]
+| description = Gamepasses that add unique animations to the player's avatar, dependent on the weapon equipped.
+}}
+==Overview==
+'''Animation Packs''' are gamepasses that give the user special animations, useful for various reasons. There are a total of seven '''Animation Packs''', all purchasable in both the [[Burst Store]] and the [https://www.roblox.com/games/659222129/Swordburst-2#!/store gamepage].
+
+'''''Animation Packs''' are not tradeable.''
+<table></table>
+<h3 style="padding:3px; text-align:center; -moz-border-radius:10px; background-color: rgba(234, 46, 46, 0.6); clear: both; "><center>'''Prices'''</center></h3>
+{| class="Characterfront" align="center" style="margin-top:20px; padding:7px;"
+|-
+|[[File:Noble.png|120px]]
+|[[File:berserker.png|120px]]
+|[[File:ninja.png|120px]]
+|[[File:vigilante.png|120px]]
+|[[File:Swiss Sabre Animation Pack Icon 150.png|120px]]
+|[[File:Swiftstrike Animation Pack.png|120px]]
+|[[File:Reaper Animation Pack.Ingame.png|120px]]
+|-
+|<center><div style="color:#AB8C42;"><big>150 [[File:RobuxIcon.png|15px]]</big></div>
+|<center><div style="color:#AB8C42;"><big>300 [[File:RobuxIcon.png|15px]]</big></div>
+|<center><div style="color:#AB8C42;"><big>300 [[File:RobuxIcon.png|15px]]</big></div>
+|<center><div style="color:#AB8C42;"><big>400 [[File:RobuxIcon.png|15px]]</big></div>
+|<center><div style="color:#AB8C42;"><big>300 [[File:RobuxIcon.png|15px]]</big></div>
+|<center><div style="color:#AB8C42;"><big>300 [[File:RobuxIcon.png|15px]]</big></div>
+|<center><div style="color:#AB8C42;"><big>700 [[File:RobuxIcon.png|15px]]</big></div>
+|}
+<div style="padding:3px; text-align:center; -moz-border-radius:10px; background-color: rgba(234, 46, 46, 0.6); "><center></center></div>
+<br>
+<br>
+
+==Demonstration of Animations==
+<tabber>
+1H Animation =
+[[File:Noble.png|center|160px]]
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Animations
+! style="text-align:center;" |Basic Animation
+! style="text-align:center;" |Paid Animation
+|-
+|'''Idle'''
+|[[File:1H Normal Animation (Idle).gif|300px]]
+|[[File:1H Animation (Idle).gif|300px]]
+|-
+|'''Run'''
+|[[File:1H Normal Animation (Run).gif|300px]]
+|[[File:1H Animation (Run).gif|300px]]
+|-
+|'''Attack'''
+|[[File:1H Normal Animation (Attack).gif|300px]]
+|[[File:1H Animation (Attack).gif|300px]]
+
+|-| 2H Animation =
+[[File:berserker.png|center|160px]]
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Animations
+! style="text-align:center;" |Basic Animation
+! style="text-align:center;" |Paid Animation
+|-
+|'''Idle'''
+|[[File:2hnormalidle.gif|300px]]
+|[[File:2hbeserkidle.gif|300px]]
+|-
+|'''Run'''
+|[[File:2hnormalrun.gif|300px]]
+|[[File:2hbeserkrun.gif|300px]]
+|-
+|'''Attack'''
+|[[File:2handnormalswing.gif|300px]]
+|[[File:2hbeserkswing.gif|300px]]
+
+|-| Katana Animation =
+[[File:ninja.png|center|160px]]
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Animations
+! style="text-align:center;" |Basic Animation
+! style="text-align:center;" |Paid Animation
+|-
+|'''Idle'''
+|[[File:Katananormalidle.gif|300px]]
+|[[File:Katananinjaidle.gif|300px]]
+|-
+|'''Run'''
+|[[File:Katananormalrun.gif|300px]]
+|[[File:Katananinjarun.gif|300px]]
+|-
+|'''Attack'''
+|[[File:Katananormalswing.gif|300px]]
+|[[File:Katananinjaswing.gif|300px]]
+
+
+|-| Dual Wield Animation =
+[[File:vigilante.png|center|160px]]
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Animations
+! style="text-align:center;" |Basic Animation
+! style="text-align:center;" |Paid Animation
+|-
+|'''Idle'''
+|[[File:dualnormalidle.gif|300px]]
+|[[File:dualvigiidle.gif|300px]]
+|-
+|'''Run'''
+|[[File:dualnormalrun.gif|300px]]
+|[[File:dualvigirun.gif|300px]]
+|-
+|'''Attack'''
+|[[File:dualnormalswing.gif|300px]]
+|[[File:dualvigiswing.gif|300px]]
+
+|-| Rapier Animation =
+[[File:Swiss Sabre Animation Pack Icon 150.png|center|160px]]
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Animations
+! style="text-align:center;" |Basic Animation
+! style="text-align:center;" |Paid Animation
+|-
+|'''Idle'''
+|[[File:Rapiernormalidle.gif|300px]]
+|[[File:Rapiersabreidle.gif|300px]]
+|-
+|'''Run'''
+|[[File:Rapiernormalrun.gif|300px]]
+|[[File:Rapiersabrerun.gif|300px]]
+|-
+|'''Attack'''
+|[[File:Rapiernormalswing.gif|300px]]
+|[[File:Rapiersabreswing.gif|300px]]
+
+|-| Spear Animation =
+[[File:Swiftstrike Animation Pack.png|center|160px]]
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Animations
+! style="text-align:center;" |Basic Animation
+! style="text-align:center;" |Paid Animation
+|-
+|'''Idle'''
+|[[File:Spearnormalidle.gif|300px]]
+|[[File:Spearstrikeidle.gif|300px]]
+|-
+|'''Run'''
+|[[File:Spearnormalrun.gif|300px]]
+|[[File:Spearstrikerun.gif|300px]]
+|-
+|'''Attack'''
+|[[File:Spearnormalswing.gif|300px]]
+|[[File:Spearstrikeswing.gif|300px]]
+
+|-| Scythe Animation=
+[[File:Reaper Animation Pack.Ingame.png|center|160px]]
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+! style="text-align:center;" |Animations
+! style="text-align:center;" |Basic Animation
+! style="text-align:center;" |Paid Animation
+|-
+|'''Idle'''
+|[[File:Scythenormal.gif|300px]]
+|[[File:Reaperidle.gif|300px]]
+|-
+|'''Run'''
+|[[File:Scythenormalrun.gif|300px]]
+|[[File:Reaperrun.gif|300px]]
+|-
+|'''Attack'''
+|[[File:Scythenormalswing.gif|300px]]
+|[[File:Reaperswing.gif|300px]]
+</tabber>
+
+== Trivia ==
+* The first animation added was the '''Berserker Animation Pack, '''added in [[Early Access]].
+** For a long period of time, the '''Berserker Animation Pack''' was bugged and did not speed up correctly, making the player swing very slowly. This was fixed some time after [[Va' Rok|Floor 9]]'s release.
+*On August 3rd, 2024, the Swiss Sabre Animation Pack was added.
+**On August 10th, 2024, the Swiftstrike Animation Pack was added, and the Swiftstrike Animation Pack was fixed and improved.
+**On December 15th, 2025 the Reaper Animation Pack was added.
+* Sometimes on dying, the '''Animation Packs''' break, and usually, the sword animation takes over the '''Animation Pack's''' animation.
+* The character in the thumbnail of the '''Vigilante Animation Pack''' appears to be dual-wielding katanas, something which is impossible ingame as only longswords may be dual-wielded.
+*Animation packs do not affect attack speed in any way, even if they appear to attack slower. For example, the '''Vigilante Animation Pack''' does not properly play the third attack animation when attacking at the maximum speed even though damage is still dealt consistently and correctly. They do, however, change the area of effect for weapons. For example, the '''Berserker Animation Pack''' makes greatswords swing very widely around the user rather than swinging diagonally.
+*'''The Reaper Animation Pack''' used to be the only animation pack that wasnt in the gamepage, and you only could buy it in the [[Burst Store]]. However on May 31st, 2026, '''The Reaper Animation Pack''' was added into the gamepage.
+
+[[Category:Burst Store]]
+[[Category:1HSword]]
+[[Category:2HSword]]
+[[Category:Greatsword]]
+[[Category:Katana]]
+[[Category:Robux]]
+[[Category:Legendary]]
+[[Category:Rare]]
+[[Category:Common]]
+[[Category:Uncommon]]
+[[Category:Longsword]]
+[[Category:Scythe]]
+[[Category:Hammer]]
+[[Category:Axe]]
+[[Category:Dagger]]
+[[Category:Fan]]
+[[Category:Weapons]]

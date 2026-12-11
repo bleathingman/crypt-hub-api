@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Item_infobox
+|name=Photon Claymore
+|image=<gallery>
+Photon_Claymore.png | Icon
+Photon Claymore new ingame.png | In-Game (Current)
+Photon_Claymore_ingame.png | In-Game (Old)
+</gallery>
+|type=Greatsword
+|rarity=Common
+|level=200
+|dmg=Clean: 3,662
+Max: 5,126
+|crit=18%
+|obtain=[[Orange Failed Experiment]]}}
+==Overview==
+Photon Claymore is a <span style="color:#AEAEAE">Common</span> level 200 Greatsword, dropped by [[Orange Failed Experiment]] in [[Sector-235]]. It has a 18% critical chance and does 3,662 damage. When [[Upgrading|upgraded]] to +10, it does 5,126 damage.
+
+This is used in crafting [[Dark Null]]. [[File:Dark Null.png|25x25px]]
+
+The drop rate for this item is 4%.
+
+==Trivia==
+
+[[Category:Common]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Level 200]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Items]]
+[[Category:Weapons]]

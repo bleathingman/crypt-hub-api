@@ -1,0 +1,48 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Life's Limit.png | Icon
+Life.png | In-game
+</gallery>
+|type = Longsword
+|obtain = [[Mortis the Flaming Sear]]
+|level = 85
+|rarity = Legendary
+|dmg = Clean: 1,086
+Max: 2,172
+|crit = 12%
+|abilities =
++4% Health Regeneration
+|cost=None|description=A sword that aids its wielder's regeneration by an enchantment.}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 85 longsword, dropped from [[Mortis the Flaming Sear]] in [[Va' Rok]]. It has a 12% critical chance and deals 1,086 damage. When [[Upgrading|upgraded]] to +20, it does 2,172 damage; in addition, it also grants the user a 4% health regeneration buff.<br>'''{{PAGENAME}}''' is an [[OML]] along with only '''six''' other weapons.
+
+The drop rate for this item is 0.25%
+
+== Trivia==
+*Despite the design's use in '''Swordburst 2''', there are no signs whatsoever of EllipticLeaf or the design's current owner having any affiliation with Roblox or '''Swordburst 2''', nor are there any signs that either of them consented to its use in the game.
+*** This is very similar to the design of [[Plutonic Visage]], which was also taken without permission or knowledge from a user on '''DeviantArt'''.
+*It is the first longsword to give a health regeneration buff.
+**[[Suspension]] is a counterpart to this sword.
+*This was possibly inspired off of the weapon [https://swordartonline.wikia.com/wiki/Demonic_Sword_Gram Demonic Sword Gram] SAO [https://swordartonline.wikia.com/wiki/ALfheim_Online ALfheim Online].
+*Before [[Hypersiddia|Hypersiddia's]] release, '''Life's Limit''' had the longest hitbox for a longsword in the game. Now, it is surpassed by [[King's Legacy]].
+*The shape of this sword's blade is near-identical to [[Hellreaver]]'s, though much less broad.
+*Before the nerfing of '''Floor 9'''<nowiki/>'s <span style="color:#970DAA">Legendary</span> weapon buffs, '''Life's Limit''' had a 5% health regeneration buff.
+
+{{OriginalExternalCredits|creator=[https://www.deviantart.com/ellipticadopts/gallery EllipticAdopts]|source=[https://www.deviantart.com/ellipticadopts/art/WeaponAdoptable-BASA-2-CLOSED-686586305 Original Design]|desc=The creator of this weapon is EllipticAdopts, and it was acquired by CleverFoxStudios. It was sold as an 'adoptable', which would allow somebody to purchase the right to use that design in any way.|img=[[File:Original design 19.png|200x140px|right]]}}
+
+
+
+[[Category:Drop Item]]
+[[Category:F9]]
+[[Category:Legendary]]
+[[Category:Level 85]]
+[[Category:Longsword]]
+[[Category:Regeneration]]
+[[Category:Va' Rok]]
+[[Category:Weapons]]
+[[Category:Boss Drop]]
+[[Category:1HSword]]
+[[Category:Health]]
+[[Category:Items]]

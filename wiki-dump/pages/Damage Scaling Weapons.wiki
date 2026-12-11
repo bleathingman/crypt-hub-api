@@ -1,0 +1,606 @@
+== Overview ==
+<span style="color:#007024">'''Damage Scaling Weapons'''</span>  are weapons that can increase damage with every level gained. This also means that whenever the level cap increase (or you level up) these weapons will get stronger. As of right now, Damage Scaling Weapons are only Event Exclusive and there are no weapons that are normally droppable outside of them.
+
+''' Since these weapons increase per level, you CAN'T upgrade them'''
+
+This page has recorded '''64''' Damage Scaling Weapons
+
+{| class="article-table" border="1" style="background-color:#8CFFD9; color:black"
+|'''7''' can be obtained through normal playthrough
+|'''5''' can't be obtained through normal playthrough
+|'''48''' can be obtained ONLY THROUGH TRADING [[File:Darkash.png|25px]][[File:Ravaged Guilt.png|25px]]
+|'''11''' are untradeable  [[File:Primordial Oracle.png|25px]][[File:Final Star.png|25px]]
+|'''3''' that were obtainable through via Robux Bundle in Burst Store [[File:Horror Frost.png|25px]] [[File:Crimson's Judgement.png|25px]] [[File:Leek.png|25px]]
+|}
+
+== List ==
+Bluish Gray: It can't be obtained but it can be traded |||| Red: It can't be traded/obtained |||| No color: It can still be obtained
+{| class="sortable article-table" style="width:100%; text-align:center;" border="1"
+! style="background-color:#00a4d8; color:black |Name
+! style="background-color:#00a4d8; color:black |Class
+! style="background-color:#00a4d8; color:black |Level
+! style="background-color:#00a4d8; color:black |Crit.
+! style="background-color:#00a4d8; color:black |Damage per Lvl
+! style="background-color:#00a4d8; color:black |Max Damage
+! style="background-color:#00a4d8; color:black |Rarity
+! style="background-color:#00a4d8; color:black |Obtaining
+|-
+|style="background-color:#303C45"| [[Akuma no Itami]] {{ItemIcon|Akuma No Itami}}
+| Longsword
+| 1
+| 20%
+| +5
+| <center>{{DamageLvl|base=5}}</center>
+| {{Tribute}}
+| Limited<br>time
+|-
+|style="background-color:#303C45"| [[Nevalis]] {{ItemIcon|Nevalis}}
+| Longsword
+| 1
+| 5%
+| +30
+| <center>{{DamageLvl|base=30}}</center>
+| {{Tribute}}
+| Limited<br>time
+|-
+|style="background-color:#593E3E"| [[Kaego]] {{ItemIcon|Kaego}}
+| Katana
+| 1
+| 25%
+| +42
+| <center>{{DamageLvl|base=42}}</center>
+| {{Tribute}}
+| Limited<br>code
+|-
+|style="background-color:#303C45" | [[Horror Frost]] {{ItemIcon|Horror Frost}}
+| Scythe
+| 1
+| 20%
+| +100
+| <center>{{DamageLvl|base=100}}</center>
+| {{Legendary}}
+| [[Frosty Bundle|Bundle]]
+|-
+|style="background-color:#593E3E"| [[Crimson's Judgement]] {{ItemIcon|Crimson's Judgement}}
+| Greatsword
+| 1
+| 20%
+| +145
+| <center>{{DamageLvl|base=145}}</center>
+| {{Legendary}}
+|  [[Crimson Bundle|Bundle]]
+|-
+|style="background-color:#593E3E"| [[Leek]] {{ItemIcon|Leek}}
+| Longsword
+| 1
+| 30%
+| +145
+| <center>{{DamageLvl|base=145}}</center>
+| {{Legendary}}
+| [[Idol Star Bundle|Bundle]]
+|-
+|style="background-color:#303C45"| [[Final Star]] {{ItemIcon|Final Star}}
+| Longsword
+| 1
+| 25%
+| +160
+| <center>{{DamageLvl|base=160}}</center>
+| {{Tribute}}
+| [[Gift System|Gift]]
+|-
+|style="background-color:#593E3E"| [[Twin Flash]] {{ItemIcon|Twin Flash}}
+| Rapier
+| 1
+| 15%
+| +50
+| <center>{{DamageLvl|base=50}}</center>
+| {{Tribute}}
+| [[Gift System 2026|Gift]]
+|-
+|style="background-color:#593E3E"| [[Glacial Insight]] {{ItemIcon|Glacial Insight}}
+| Spear
+| 1
+| 60%
+| +224
+| <center>{{DamageLvl|base=224}}</center>
+| {{Tribute}}
+| [[Gift System 2026|Gift]]
+|-
+|style="background-color:#303C45" | [[Ancestor Blades]] {{ItemIcon|Ancestor Blades}}
+| Longsword
+| 5
+| 5%
+| +3
+| <center>{{DamageLvl|base=3}}</center>
+| {{Common}}
+| [[Eternal Domain Dungeon|Dungeon]]
+|-
+|style="background-color:#202020" | [[Palm Leaf Cleaver]] {{ItemIcon|Palm Leaf Cleaver}}
+| Longsword
+| 5
+| 5%
+| +3
+| <center>{{DamageLvl|base=3}}</center>
+| {{Uncommon}}
+|  [[Gorilla Berserker|Drop]]
+|-
+|style="background-color:#303C45" | [[Bianyuan]] {{ItemIcon|Bianyuan}}
+| Greatsword
+| 10
+| 5%
+| +4
+| <center>{{DamageLvl|base=4}}</center>
+| {{Uncommon}}
+| [[Eternal Domain Dungeon|Dungeon]]
+|-
+|style="background-color:#303C45" | [[Unsealed Grandhammer]] {{ItemIcon|Unsealed Grandhammer}}
+| Greatsword
+| 10
+| 5%
+| +3
+| <center>{{DamageLvl|base=4}}</center>
+| {{Uncommon}}
+|  [[Eternal Domain Dungeon|Dungeon]]
+|-
+|style="background-color:#303C45" | [[Everlasting Vow]] {{ItemIcon|Everlasting Vow}}
+| Spear
+| 10
+| 10%
+| +8
+| <center>{{DamageLvl|base=8}}</center>
+| {{Common}}
+| [[Broken Bearus|Drop]]
+|-
+|style="background-color:#202020" | [[Amber Sting]] {{ItemIcon|Amber Sting}}
+| Rapier
+| 10
+| 10%
+| +5
+| <center>{{DamageLvl|base=5}}</center>
+| {{Rare}}
+|  [[Gorilla Berserker|Drop]]
+|-
+|style="background-color:#202020" | [[Solar Spire]] {{ItemIcon|Solar Spire}}
+| Spear
+| 20
+| 12%
+| +7
+| <center>{{DamageLvl|base=7}}</center>
+| {{Rare}}
+|  [[Gorilla Berserker|Drop]]
+|-
+|style="background-color:#303C45" | [[Mingyun]] {{ItemIcon|Mingyun}}
+| Spear
+| 25
+| 5%
+| +6
+| <center>{{DamageLvl|base=6}}</center>
+| {{Uncommon}}
+| [[Eternal Domain Dungeon|Dungeon]]
+|-
+|style="background-color:#303C45" | [[Floral Haze]] {{ItemIcon|Floral Haze}}
+| Rapier
+| 40
+| 6%
+| +13
+| <center>{{DamageLvl|base=13}}</center>
+| {{Rare}}
+| [[Eternal Domain Dungeon|Dungeon]]
+|-
+|style="background-color:#202020" | [[Jungle's Grace]] {{ItemIcon|Jungle's Grace}}
+| Spear
+| 40
+| 20%
+| +8
+| <center>{{DamageLvl|base=8}}</center>
+| {{Legendary}}
+|  [[Gorilla Berserker|Drop]]
+|-
+|style="background-color:#593E3E"| [[Niflheim]] {{ItemIcon|Niflheim}}
+| Scythe
+| 50
+| 20%
+| +110
+| <center>{{DamageLvl|base=110}}</center>
+| {{Tribute}}
+|  [[Gift System|Gift]]
+|-
+|style="background-color:#303C45" | [[Stolen Love]] {{ItemIcon|Stolen Love}}
+| Longsword
+| 50
+| 10%
+| +13
+| <center>{{DamageLvl|base=8}}</center>
+| {{Uncommon}}
+| [[Broken Bearus|Drop]]
+|-
+|style="background-color:#303C45"| [[Bloodwing]] {{ItemIcon|Bloodwing}}
+| Longsword
+| 50
+| 15%
+| +8
+| <center>{{DamageLvl|base=8}}</center>
+| {{Uncommon}}
+| [[Ghost|Drop]]
+|-
+|style="background-color:#303C45" | [[Rose Katana]] {{ItemIcon|Rose Katana}}
+| Katana
+| 60
+| 7%
+| +15
+| <center>{{DamageLvl|base=13}}</center>
+| {{Rare}}
+|  [[Eternal Domain Dungeon|Dungeon]]
+|-
+|style="background-color:#303C45" | [[Flower Fly]] {{ItemIcon|Flower Fly}}
+| Greatsword
+| 75
+| 10%
+| +10
+| <center>{{DamageLvl|base=10}}</center>
+| {{Common}}
+| [[Broken Bearus|Drop]]
+|-
+|style="background-color:#303C45" | [[Reality Carver]] {{ItemIcon|Reality Carver}}
+| Spear
+| 80
+| 10%
+| +23
+| <center>{{DamageLvl|base=23}}</center>
+| {{Legendary}}
+|  [[Eternal Domain Dungeon|Dungeon]]
+|-
+|style="background-color:#202020" | [[Blade Of The Canopy]] {{ItemIcon|Blade Of The Canopy}}
+| Katana
+| 80
+| 35%
+| +16
+| <center>{{DamageLvl|base=16}}</center>
+| {{Tribute}}
+|  [[Gorilla Berserker|Drop]]
+|-
+|style="background-color:#303C45" | [[Aphrodite's Sting]] {{ItemIcon|Aphrodite's Sting}}
+| Rapier
+| 100
+| 10%
+| +14
+| <center>{{DamageLvl|base=14}}</center>
+| {{Rare}}
+| [[Broken Bearus|Drop]]
+|-
+|style="background-color:#303C45" | [[Luminous Blossom]] {{ItemIcon|Luminous Blossom}}
+| Longsword
+| 115
+| 14%
+| +16
+| <center>{{DamageLvl|base=16}}</center>
+| {{Rare}}
+| [[Broken Bearus|Drop]]
+|-
+|style="background-color:#303C45" | [[Weeping Scythe]] {{ItemIcon|Weeping Scythe}}
+| Scythe
+| 120
+| 16%
+| +28
+| <center>{{DamageLvl|base=23}}</center>
+| {{Rare}}
+|  [[Eternal Domain Dungeon|Dungeon]]
+|-
+|style="background-color:#303C45"| [[Jacko Piercer]] {{ItemIcon|Jacko Piercer}}
+| Spear
+| 125
+| 21%
+| +16
+| <center>{{DamageLvl|base=16}}</center>
+| {{Rare}}
+| [[Watcher (Spooky Hollow)|Drop]]
+|-
+|style="background-color:#303C45" | [[Maiden's Weep (Sealed)]] {{ItemIcon|Maiden's Weep (Sealed)}}
+| Spear
+| 150
+| 15%
+| +75
+| <center>{{DamageLvl|base=75}}</center>
+| {{Legendary}}
+| [https://swordburst2.fandom.com/wiki/Crystal_Forge#Halloween_Treats_ Forge]
+|-
+|style="background-color:#303C45" | [[Primordial Nightmare (Sealed)]] {{ItemIcon|Primordial Nightmare (Sealed)}}
+| Greatsword
+| 150
+| 10%
+| +60
+| <center>{{DamageLvl|base=60}}</center>
+| {{Legendary}}
+|  [https://swordburst2.fandom.com/wiki/Crystal_Forge#Halloween_Treats_ Forge]
+|-
+|style="background-color:#303C45" | [[Primordial Oracle (Sealed)]] {{ItemIcon|Primordial Oracle (Sealed)}}
+| Rapier
+| 150
+| 25%
+| +87.5
+| <center>{{DamageLvl|base=87.5}}</center>
+| {{Legendary}}
+|  [https://swordburst2.fandom.com/wiki/Crystal_Forge#Halloween_Treats_ Forge]
+|-
+|style="background-color:#303C45" | [[Hydrabane]] {{ItemIcon|Hydrabane}}
+| Rapier
+| 160
+| 16%
+| +33
+| <center>{{DamageLvl|base=13}}</center>
+| {{Legendary}}
+|  [[Eternal Domain Dungeon|Dungeon]]
+|-
+|style="background-color:#202020" | [[Rootbreaker]] {{ItemIcon|Rootbreaker}}
+| Longsword
+| 160
+| 12%
+| +19
+| <center>{{DamageLvl|base=19}}</center>
+| {{Uncommon}}
+|  [[Gorilla Berserker|Drop]]
+|-
+|style="background-color:#303C45" | [[Abysmal Oblivion]] {{ItemIcon|Abysmal Oblivion}}
+| Greatsword
+| 200
+| 20%
+| +36
+| <center>{{DamageLvl|base=36}}</center>
+| {{Legendary}}
+|  [[Eternal Domain Dungeon|Dungeon]]
+|-
+|style="background-color:#303C45" | [[Black Omen]] {{ItemIcon|Black Omen}}
+| Katana
+| 200
+| 5%
+| +80
+| <center>{{DamageLvl|base=80}}</center>
+| {{Rare}}
+| [https://swordburst2.fandom.com/wiki/Candy_Bags Candy<br>Bags]
+|-
+|style="background-color:#303C45" | [[Darkash]] {{ItemIcon|Darkash}}
+| Greatsword
+| 200
+| 10%
+| +100
+| <center>{{DamageLvl|base=100}}</center>
+| {{Legendary}}
+| [https://swordburst2.fandom.com/wiki/Candy_Bags Candy<br>Bags]
+|-
+|style="background-color:#303C45" | [[Death Gale]]{{ItemIcon|Death Gale}}
+| Rapier
+| 200
+| 5%
+| +80
+| <center>{{DamageLvl|base=80}}</center>
+| {{Rare}}
+| [https://swordburst2.fandom.com/wiki/Candy_Bags Candy<br>Bags]
+|-
+|style="background-color:#303C45" | [[Death Grim]]{{ItemIcon|Death Grim}}
+| Rapier
+| 200
+| 5%
+| +80
+| <center>{{DamageLvl|base=80}}</center>
+| {{Rare}}
+| [https://swordburst2.fandom.com/wiki/Candy_Bags Candy<br>Bags]
+|-
+|style="background-color:#303C45" | [[Empty Embrace]] {{ItemIcon|Empty Embrace}}
+| Katana
+| 200
+| 15%
+| +40
+| <center>{{DamageLvl|base=40}}</center>
+| {{Legendary}}
+| [[Broken Bearus|Drop]]
+|-
+|style="background-color:#303C45" | [[Ravaged Guilt]] {{ItemIcon|Ravaged Guilt}}
+| Spear
+| 200
+| 10%
+| +100
+| <center>{{DamageLvl|base=100}}</center>
+| {{Legendary}}
+| [https://swordburst2.fandom.com/wiki/Candy_Bags#Big_Candy_Bag Candy<br>Bag]
+|-
+|style="background-color:#303C45" | [[Ethereal Root]] {{ItemIcon|Ethereal Root}}
+| Katana
+| 215
+| 22%
+| +51
+| <center>{{DamageLvl|base=51}}</center>
+| {{Legendary}}
+| [[Broken Bearus|Drop]]
+|-
+|style="background-color:#303C45"| [[Yuletide's Malice]] {{ItemIcon|Yuletide's Malice}}
+| Longsword
+| 225
+| 14%
+| +31
+| <center>{{DamageLvl|base=31}}</center>
+| {{Rare}}
+| [[Watcher (Spooky Hollow)|Drop]]
+|-
+|style="background-color:#303C45" | [[Bunny Bonker]] {{ItemIcon|Bunny Bonker}}
+| Greatsword
+| 250
+| 25%
+| +60
+| <center>{{DamageLvl|base=60}}</center>
+| {{Tribute}}
+|  [[Eternal Domain Dungeon|Dungeon]]
+|-
+|style="background-color:#303C45" | [[Lotus Edge]] {{ItemIcon|Lotus Edge}}
+| Greatsword
+| 265
+| 24%
+| +62
+| <center>{{DamageLvl|base=62}}</center>
+| {{Legendary}}
+| [[Broken Bearus|Drop]]
+|-
+|style="background-color:#303C45" | [[Cupid's Heartbreak]] {{ItemIcon|Cupid's Heartbreak}}
+| Scythe
+| 275
+| 35%
+| +80
+| <center>{{DamageLvl|base=80}}</center>
+| {{Tribute}}
+| [[Broken Bearus|Drop]]
+|-
+|style="background-color:#303C45" | [[Primordial Nightmare]] {{ItemIcon|Primordial Nightmare}}
+| Greatsword
+| 300
+| 20%
+| +125
+| <center>{{DamageLvl|base=125}}</center>
+| {{Tribute}}
+| [https://swordburst2.fandom.com/wiki/Crystal_Forge#Halloween_Treats_ Forge]
+|-
+|style="background-color:#303C45" | [[Maiden's Weep]] {{ItemIcon|Maiden's Weep}}
+| Spear
+| 300
+| 35%
+| +150
+| <center>{{DamageLvl|base=150}}</center>
+| {{Tribute}}
+| [https://swordburst2.fandom.com/wiki/Crystal_Forge#Halloween_Treats_ Forge] 
+|-
+|style="background-color:#303C45" | [[Reaping Spring]] {{ItemIcon|Reaping Spring}}
+| Scythe
+| 300
+| 32%
+| +118
+| <center>{{DamageLvl|base=118}}</center>
+| {{Tribute}}
+| [[Alpha Killer Bunny|Dungeon]]
+|-
+|style="background-color:#303C45" | [[Heartpierced Rose]] {{ItemIcon|Heartpierced Rose}}
+| Rapier
+| 300
+| 40%
+| +88
+| <center>{{DamageLvl|base=88}}</center>
+| {{Tribute}}
+| [[Broken Bearus|Drop]]
+|-
+|style="background-color:#303C45" | [[Emberlith]] {{ItemIcon|Emberlith}}
+| Longsword
+| 310
+| 28%
+| +105
+| <center>{{DamageLvl|base=105}}</center>
+| {{Tribute}}
+|  [[Eternal Domain Dungeon|Dungeon]]
+|-
+|style="background-color:#202020" | [[Banananana]] {{ItemIcon|Banananana}}
+| Longsword
+| 320
+| 40%
+| +100
+| <center>{{DamageLvl|base=100}}</center>
+| {{Tribute}}
+|  [[Gorilla Berserker|Drop]]
+|-
+|style="background-color:#303C45"| [[Venomous Singularity]] {{ItemIcon|Venomous Singularity}}
+| Longsword
+| 330
+| 16%
+| +102
+| <center>{{DamageLvl|base=102}}</center>
+| {{Legendary}}
+| [[Skeletal Mage|Drop]]
+|-
+|style="background-color:#303C45" | [[Krampus's Catastrophe]] {{ItemIcon|Krampus's Catastrophe}}
+| Greatsword
+| 340
+| 36%
+| +125
+| <center>{{DamageLvl|base=125}}</center>
+| {{Tribute}}
+| [[Krampus|Drop]]
+|-
+|style="background-color:#303C45" | [[Fractured Falls]] {{ItemIcon|Fractured Falls}}
+| Longsword
+| 345
+| 24%
+| +150
+| <center>{{DamageLvl|base=150}}</center>
+| {{Tribute}}
+| [[Vyroth, The Frostflame|Drop]]
+|-
+|style="background-color:#303C45"| [[Demon Pride]] {{ItemIcon|Demon Pride}}
+| Longsword
+| 350
+| 28%
+| +109
+| <center>{{DamageLvl|base=109}}</center>
+| {{Legendary}}
+| [[Skeletal Mage|Drop]]
+|-
+|style="background-color:#303C45" | [[Bunny's Bane]] {{ItemIcon|Bunny's Bane}}
+| Greatsword
+| 400
+| 35%
+| +160
+| <center>{{DamageLvl|base=160}}</center>
+| {{Tribute}}
+| [[Alpha Killer Bunny|Drop]]
+|-
+|style="background-color:#303C45"| [[Primordial Oracle]] {{ItemIcon|Primordial Oracle}}
+| Rapier
+| 415
+| 50%
+| +170
+| <center>{{DamageLvl|base=170}}</center>
+| {{Tribute}}
+| [https://swordburst2.fandom.com/wiki/Crystal_Forge#Halloween_Treats_ Forge]
+|-
+|style="background-color:#303C45"| [[Crimson Talon]] {{ItemIcon|Crimson Talon}}
+| Spear
+| 415
+| 35%
+| +161
+| <center>{{DamageLvl|base=161}}</center>
+| {{Tribute}}
+| [[Terror Incarnātus, The Eldritch Unbound|Drop]]
+|-
+|style="background-color:#303C45" | [[Bunny Dagger]] {{ItemIcon|Bunny Dagger}}
+| Longsword
+| 415
+| 40%
+| +178
+| <center>{{DamageLvl|base=178}}</center>
+| {{Tribute}}
+| [[Alpha Killer Bunny|Drop]]
+|-
+|style="background-color:#593E3E"| [[Glacier Key]] {{ItemIcon|Glacier Key}}
+| Greatsword
+| 425
+| 45%
+| +117
+| <center>{{DamageLvl|base=177}}</center>
+| {{Tribute}}
+| [[Crystal Forge|Nightmares Forged]]
+|-
+|style="background-color:#593E3E"| [[Primordial Imprisonment]] {{ItemIcon|Primordial Imprisonment}}
+| Katana
+| 450
+| 55%
+| +230
+| <center>{{DamageLvl|base=230}}</center>
+| {{Tribute}}
+| [[Crystal Forge|Nightmares Forged]]
+|-
+|style="background-color:#593E3E"| [[Soul Frost]] {{ItemIcon|Soul Frost}}
+| Scythe
+| 450
+| 38%
+| +200
+| <center>{{DamageLvl|base=200}}</center>
+| {{Tribute}}
+| [[Terror Incarnātus, The Eldritch Unbound|Drop]]
+|}
+
+[[Category:Damage Scaling]]
+[[Category:Information]]

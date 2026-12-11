@@ -1,0 +1,28 @@
+{{Unavailable|type=mob}}
+{{Mob infobox
+|name = {{PAGENAME}}
+|image =spider2.png
+|found = *[[Spooky Hollow (SB2 Event)|Spooky Hollow]]
+*[[Elkwood Wilderness]]
+|respawn time = 30s
+|hp = 30 Hits
+|exp = 30
+|drops = [[Nightcleave]] [[File:Nightcleave.png|20x20px]]
+|vel = 25 - 50
+|type=Event Mob
+|dmg=4% HP}}
+
+== Overview ==
+'''{{PAGENAME}}''' was a mob found in [[Spooky Hollow (SB2 Event)|Spooky Hollow]]. When defeated, it granted 30 [[experience]] and had a 1.5% chance to drop [[Nightcleave]].
+
+==Trivia==
+
+* This mob was a recolored [[Fishrock Spider]].   
+* This mob shared the term 'Bloodshard' with the rapier [[Bloodshard]].
+**Despite this, '''Bloodshard''' did not drop from this mob.
+*Although being referred to as a spider, it only had 6 legs.   
+[[Category:Event]]
+[[Category:Mobs]]
+[[Category:Spooky Hollow]]
+[[Category:Spider]]
+[[Category:Elkwood Wilderness]]

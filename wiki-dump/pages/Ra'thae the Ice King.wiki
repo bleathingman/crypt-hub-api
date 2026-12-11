@@ -1,0 +1,47 @@
+{{Mob infobox
+|image = <gallery>
+Ra'thaetheIceKing.png | In-game
+BdayMainBoss.png | Loneageedon
+Ra'thaetheIceKingSBO.png | SBO
+</gallery>
+|type = Boss
+|found = * [[Avalanche Expanse]]
+* [[Frozen Tundra]]
+|respawn time = 1m 30s
+|exp = 500
+|vel = 300 - 450
+|drops = 
+* [[Silver Stream]] [[File:Silver Stream.png|20x20px]]
+* [[Lazarus]] [[File:Lazarus.png|20x20px]]
+* [[Sorrow's Silk Tunic]] [[File:Sorrow's Silk Tunic.png|20x20px]]
+|hp = 33,000
+|dmg = 275
+|description = Ra'thae the Ice King's body is completely made of ice, his core or torso is a yellow sphere, he has no legs but at the base of his body is rotating ice shards and his upper body levitates off the ground, his eyes glow yellow, the same color as his core and his left hand is more like a claw whilst his right hand is actually a hand with fingers, he is very large, larger than Borik the Beekeeper, so players may feel intimidated when they walk in the boss room and see his presence.}}
+
+== Overview ==
+'''Ra'thae the Ice King''' is the boss of the [[Avalanche Expanse]]. It has 33,000 HP and spawns every 1 minute and 30 seconds.
+
+When defeated, the player will obtain 500 [[Experience]] and 300 - 450 [[Vel]]. It has a 0.25% chance to drop [[Silver Stream]] and a 3% chance to drop [[Sorrow's Silk Tunic]] or [[Lazarus]]. Additionally, defeating them grants access to the [[Hidden Wilds]].
+
+Ra'thae the Ice King Location [https://www.youtube.com/watch?v=uV4UlcPPM44&t=1647s Here] |
+[https://youtu.be/EoFMT6h0AFQ From Spawn]
+
+== Trivia ==
+* As of '''Version 154''', damage to this boss is limited to a maximum of 2310 per hit.
+**This was changed again on '''Version 179''', to take a maximum of 990 damage per hit.
+* '''Ra'thae the Ice King''' has been known to die when it spawns. The bug occurs on some servers.
+* This boss has been known to be locked in its spawn location when a player is within the following distance when the boss is spawned.
+* This boss is the first to drop rare items.
+** Despite being obtained in an earlier floor, [[Gear Axe]], [[Ruin Blade]] and [[Rahjin’s Shield|Rahjin's Shield]] were added after '''Floor 3'''.
+* This was the strongest boss during the game's [[Early Access]].
+*This boss is a returning boss from ''Swordburst Online'', within which it was the '''Floor 4''' boss.
+**In SBO, this boss had incredibly high health, surpassing the health of the [[Sa'jun the Centurian Chieftain|Centaurian Chieftan]] and the [[Fire Scorpion]], the boss and miniboss from the next floor respectively, with a whopping 7,000 - 7,200 health ''(exact details unknown.)'' compared to the '''Fire Scorpion'''<nowiki/>'s 5,600 and the '''Centaurian Chieftan'''<nowiki/>'s 2000.
+**Ra'thae, in SBO, let out strange 'beam-esque' noises upon being hit.
+*This boss has the least drops of any boss, having only three.
+
+[[Category:F3]]
+[[Category:Boss]]
+[[Category:Avalanche Expanse]]
+[[Category:Frozen Tundra]]
+[[Category:Mobs]]
+[[Category:Dungeon]]

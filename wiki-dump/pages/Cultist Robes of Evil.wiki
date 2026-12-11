@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Item infobox
+|name = Cultist Robes of Evil
+|image = <gallery>
+Cultist Robes of Evil.png | Icon
+Cultevfront.png| In-game (Front)
+Cultevback.png | In-game (Back)
+Cultist Robes Evil Front.png|Original
+</gallery>
+|type = Armor
+|rarity = Legendary
+|level = 150
+|def = Clean: 17,336
+Max: 24,270
+|obtain = [[Da, the Demeanor]]
+|abilities=
+* +9% Health Regeneration
+|cost=None}}
+== Overview ==
+'''Cultist Robes of Evil''' is a <span style="color:#970DAA">Legendary</span> level 150 armor, dropped by [[Da, the Demeanor]] in [[Hypersiddia]]. At base, it has 17,336 defense. When [[Upgrading|upgraded]] to +20, it provides the player 24,270 defense. In addition, it grants the user a +9% health regeneration buff.
+
+This is used in crafting [[Negative Suit]]. [[File:Negative Suit.png|25x25px]]
+
+The drop rate for this item is 0.25%.
+
+== Trivia ==
+* This armor is the dark counterpart of [[Cultist Robes of Light]].
+*This armor was the strongest armor as of [[Hypersiddia|Hypersiddia's]] release, surpassing [[Divine Platemail]] +20 by 1,410 defense at the time. 
+**It was later surpassed by [[Retrograde Platemail]].
+*Due to duping, the maxed <span style="color:#970DAA">Legendary</span> drops from '''Da''', [[Ra, the Enlightener|Ra]], and [[Ka, the Mischief|Ka]] are cheap to get and usually given away.
+*'''Cultist Robes of Evil''' were redesigned on '''November 20th, 2020'''. This was due to copyright issues.
+**Prior to this change it was near-identical to the robes worn by the '''Laughing Coffin''' members in the anime '''Sword Art Online'''
+*'''Cultist Robes of Evil's''' current design resembles ''Anakin Skywalker''<nowiki/>'s Robe From the ''Star Wars'' Series
+*This item is used in the crafting of [[Negative Suit]].
+[[Category:Legendary]]
+[[Category:Armor]]
+[[Category:Drop Item]]
+[[Category:Hypersiddia]]
+[[Category:F11]]
+[[Category:Level 150]]
+[[Category:Mini-Boss Drop]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]

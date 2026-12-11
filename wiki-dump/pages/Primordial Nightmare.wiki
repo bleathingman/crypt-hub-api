@@ -1,0 +1,50 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name={{PAGENAME}}|image=<gallery>
+Primordial Nightmare.png | Icon
+Primordial Nightmare in game new.png | In-game
+Primordial Nightmare Effect 2.gif | Aura Effect
+PrimordialNightmareING.png | In-game (Old)
+PrimordialNightmareAura.gif | Aura Effect (Old)
+</gallery>|type=Greatsword|rarity=Tribute|level=300|dmg=
+Damage based on level.
++125 per level|crit=20%|abilities=
+*+25% Stamina Regeneration
+*+25% Health Regeneration|cost=None|obtain=[[Crystal Forge]]|description=}}
+==Overview==
+'''{{PAGENAME}}''' is a [[Tributes|<span style="color:#AB8C42">Tribute</span>]] level 300 '''greatsword''', crafted in the [[Crystal Forge]] in [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow]]. It has an 20% Crit chance. In addition, it grants the user an 25% Health and Stamina Regeneration buff, as well as a [[Cosmetic Tags|Cosmetic Tag]] if you gather the 4 tributes from the [[The Forge|Spooky Hollow forge]].
+
+To craft, it requires:
+
+*X950 [[Spooky Craft Items|Cursed Energy]] [[File:Cursed Energy.png|20x20px]]
+*X12 [[Spooky Craft Items|Nightmare Fuel]] [[File:Nightmare Fuel.png|20x20px]]
+*X1,250 [[Spooky Craft Items|Cursed Bone]] [[File:Cursed Bone.png|20x20px]]
+*X900 [[Candies|Crawling Spider Candy]] [[File:Crawling Spider Candy.png|20x20px]]
+*X900 [[Candies|Dreaded Skull Candy]] [[File:Dreaded Skull Candy.png|20x20px]]
+*X900 [[Candies|Ghastly Ghost Candy]] [[File:Ghastly Ghost Candy.png|20x20px]]
+*X900 [[Candies|Spooky Eye Candy]] [[File:Spooky Eye Candy.png|20x20px]]
+*X1 [[Primordial Nightmare (Sealed)]] [[File:Primordial Nightmare (Sealed).png|20x20px]]
+<br style="clear:both;" />
+
+==Trivia==
+
+* Due to the stats being put wrong the tribute version of Primordial Nightmare has worse critical and regen stats than the legendary version [[Primordial Nightmare (Sealed)]]
+** This was already fixed on '''December 2nd, 2024'''.
+***During the same day this weapon was buffed from 24,000 damage at level 400.
+
+[[Category:Rapier]]
+[[Category:Tribute]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Crystal Forge]]
+[[Category:Item]]
+[[Category:Spooky Hollow]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Level 400]]
+[[Category:Untradable]]
+[[Category:Damage Scaling]]
+[[Category:Event Weapon]]
+[[Category:Event Item]]
+[[Category:Event]]

@@ -1,0 +1,61 @@
+{{BodyA}}
+[[File:Celestial Body Aura Chest.webp|center|thumb]]
+==Aura List==
+{| class="fandom-table" style="text-align:center;">
+!Aura
+!Image
+!Gif
+|-
+{{Aura Gallery
+| title = Coldfront Body Aura
+| icon = Coldfront Body Aura.webp
+| image1 = Coldfront Body Aura In-game.png
+| image2 =
+}}
+|-
+{{Aura Gallery
+| title = Aqua Mist Body Aura
+| icon = Aqua Mist Body Aura.webp 
+| image1 = Aqua Mist Body Aura In-game.png
+| image2 =
+}}
+|-
+{{Aura Gallery
+| title = Mist Mage Rune Body Aura 
+| icon = Mist Mage Rune Body Aura.webp 
+| image1 = Mist Mage Rune Body Aura In-game.png
+| image2 =
+}}
+|-
+{{Aura Gallery
+| title = Inferno Burst Body Aura
+| icon = Inferno Burst Body Aura.webp 
+| image1 = Inferno Burst Body Aura In-game.png
+| image2 =
+}}
+|-
+{{Aura Gallery
+| title = Blossom Flame Body Aura 
+| icon = Blossom Flame Body Aura.webp 
+| image1 = Blossom Flame Body Aura In-game.png
+| image2 =
+}}
+|-
+{{Aura Gallery
+| title = Celestial Portal Body Aura
+| icon = Celestial Portal Body Aura.webp 
+| image1 = Celestial Portal Body Aura In-game.png
+| image2 = 
+}}
+|}
+==Trivia==
+
+[[Category:Burst Store]]
+[[Category:Aura]]
+[[Category:Accessory]]
+[[Category:Robux]]
+[[Category:Items]]
+[[Category:Accessories]]
+[[Category:Chest]]
+[[Category:Event]]
+[[Category:Event Aura]]

@@ -1,0 +1,40 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+|image = <gallery>
+F12_Armor10.png | Icon
+SolemMantleF.png | In-game (Front)
+SolemMantleB.png | In-game (Back)
+</gallery>
+|type = Armor
+|rarity = Rare
+|level = 230
+|def = Clean: 71,755
+Max: 100,457
+|obtain = [[Bat]]
+|abilities= +13% Health Regeneration
+|desc=|cost=None|description=TBA}}
+==Overview==
+'''{{PAGENAME}}''' is <span style="color:#117CAE">Rare</span> level 230 armor, dropped by [[Bat]] in [[Sector-235]].  At base, it provides the player with 71,755 defense,  and when [[Upgrading|upgraded]] to +15, it provides the player with 100,457 defense. In addition, it grants the user a +13% health regeneration buff.
+
+This is used in crafting [[Phasmatic Cybersuit]]. [[File:Phasmatic Cybersuit.png|25x25px]]
+
+The drop rate for this item is 1%.
+
+==Trivia==
+
+* On July 27th, '''{{PAGENAME}}''''s buffs changed from 1% stamina and health to 13% health regeneration.
+* '''Solem Mantle''' defense was nerfed from 98,043 at base and 137,260 at +15 to 71,755 at base and 100,457 at max.
+** This was to make [[Negative Suit]] no longer obsolete, as '''Solemn Mantle''' was stronger than it despite being rare and 20 levels lower than it.
+*'''{{PAGENAME}}''' was originally meant to be a drop from [[C-618 Uriotol, The Forgotten Hunter]], this was however changed for unknown reasons.
+
+[[Category:Crafting]]
+[[Category:Craft Ingredient]]
+[[Category:Level 230]]
+[[Category:Rare]]
+[[Category:Armor]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Health]]

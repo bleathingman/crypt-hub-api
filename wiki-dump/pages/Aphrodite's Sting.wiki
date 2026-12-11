@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name=Aphrodite's Sting
+|type=Limited Rapier
+|rarity=Rare
+|level=100
+|dmg=Level Based
++14 per level
+|crit=10%
+|abilities=+8% Health Regeneration
++8% Stamina Regeneration
+|obtain=[[Broken Bearus]]
+|image=<gallery>
+Aphrodite's Sting.png| Icon
+Aprohdite'sSting.png| In-game
+</gallery>}}
+
+== Overview ==
+'''Aphrodite's Sting''' is a <span style="color:#117CAE">Rare</span> level 100 Rapier dropped by [[Broken Bearus]] in [[Arcadia]] during the 2025 Valentines Event. It has a 10% Crit chance and does damage based on the player's level. This weapon can not be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a 8% health and stamina regeneration buff.
+
+The drop rate for this item is 1%.
+
+[[Category:Level 100]]
+[[Category:Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Rapier]]
+[[Category:Rare]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]
+[[Category:Damage Scaling]]
+[[Category:Weapons]]

@@ -1,0 +1,23 @@
+{{Mob_infobox
+|name=Kraken
+|image=Kraken.png
+|type=Mini boss
+|found=[[Atlantis]]
+|respawn time=45 s
+|hp=65,000,000
+|exp=62,000
+|dmg=185,000
+|vel=50,000-70,000
+|drops=* [[Siren's Harvester]] [[File:Siren's Harvester.png|20x20px]]
+* [[Crimson Tide]] [[File:Crimson Tide.png|20x20px]]
+* [[Reef's Revenge]] [[File:Reef's Revenge.png|20x20px]]
+* [[Oceans Melody]] [[File:Oceans Melody.png|20x20px]]}}
+== Overview ==
+'''{{PAGENAME}}''' is a mini Boss found in the mini-floor [[Atlantis]]. When defeated, it grants the player with 62,000 [[Experience]] and 50,000-70,000 [[Vel]]. They have a 0.25% chance to drop [[Reef's Revenge]], a 0.125% chance to drop [[Siren's Harvester]] and [[Crimson Tide]], a 0.01% chance to drop [[Oceans Melody]], and a 0.0025% chance to drop [[Curse Atlantis]].
+
+[[Category:Mobs]]
+[[Category:Mob]]
+[[Category:Atlantis]]
+[[Category:Mini-Boss]]
+[[Category:Mini-Floor]]
+[[Category:F12.75]]

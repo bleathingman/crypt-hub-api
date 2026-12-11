@@ -1,0 +1,29 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|image=<gallery>
+Crystalized Flower.png | Icon
+Crystalized Flower in game.png | In-game
+Broken CF.png | Broken
+</gallery>|type=Rapier|crit=15%|dmg=Clean: 2,850 
+Max: 4,560|level=170|rarity=Rare|obtain=[[Helmfirth Exclusive Shop]]|cost=[[File:ShopVelIcon.png|20px]] 2,000,000|description=|abilities=+4% Stamina Regeneration
++4% Health Regeneration}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 170 Rapier, purchasable for 2,000,000 Vel from the [[Helmfirth Exclusive Shop]]. It has a 15% critical chance and does 2,850 damage. When [[Upgrading|upgraded]] to +15, it does 4,560 damage. In addition, it grants the user a +4% health regeneration buff and a +4% stamina regeneration buff.
+
+== Trivia ==
+* This weapon was added to the [[Helmfirth Exclusive Shop]] on '''May 31st, 2025.'''
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Rare]]
+[[Category:Rapier]]
+[[Category:Level 170]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

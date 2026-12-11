@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox|name=Divine Judgement|image=<gallery>
+Divine Judgement ico.webp | Icon
+Divine Judgement in game.webp | In-game
+</gallery>
+|type=Angelic Theme (Hammer (Greatsword))
+|rarity=Tribute
+|level=440
+|dmg=Clean: 40,000
+Max: 80,000
+|crit=51%
+|abilities=+42% Health Regeneration
++42% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 750,000,000
+|obtain=[[Helmfirth Exclusive Shop]]}}
+
+==Overview==
+'''Divine Judgement''' is a {{Tribute}} level 440 Greatsword, purchasable for 750,000,000 [[Vel]] from the [[Helmfirth Exclusive Shop]] in [[Helmfirth]]. It has a 51% critical chance and deals 40,000 damage. When [[Upgrading|upgraded]] to +20, it does 80,000 damage. In addition, it grants the user a +42% health regeneration buff and stamina regeneration buff.
+
+==Trivia==
+*'''{{PAGENAME}}''' was designed and modeled by [https://www.roblox.com/users/45171578/profile shani776].
+*This item was added to the [[Helmfirth Exclusive Shop]] on '''May 6th, 2026'''.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Tribute]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Level 440]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Helmfirth]]

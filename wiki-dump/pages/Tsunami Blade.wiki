@@ -1,0 +1,33 @@
+{{ItemID}}
+{{Item infobox
+|image = <gallery>
+Tsunami Blade.png | Icon
+RobloxScreenShot04022017 125129886 (2).png | In-game
+SBO OceanBuster.png | SBO
+</gallery>
+|type = Greatsword
+|obtain = [[Novice Shop]]
+|level = 9
+|rarity = Common
+|crit = 18%
+|dmg = Clean: 19
+Max: 26
+|cost=[[File:ShopVelIcon.png|20px]] 450
+|description = A large, single-edged sword with a deep-blue blade and bright white hilt and guard with gold details.
+}}
+== Overview ==
+'''Tsunami Blade''' is a <span style="color:#AEAEAE">Common</span> level 9 greatsword, purchasable for 450 [[Vel]] at the [[Novice Shop]] in [[Arcadia]]. It has an 18% critical chance and does 19 damage. When [[Upgrading|upgraded]] to +10, it does 26 damage.
+
+== Trivia ==
+*'''Tsunami Blade''' is a returning item from the first game. In ''Swordburst Online'', it was called ''Ocean Buster''.
+* This sword is named after its deep, blue blade, resembling the color of the sea and of a tsunami.
+[[Category:Arcadia]]
+[[Category:Common]]
+[[Category:F1]]
+[[Category:Greatsword]]
+[[Category:Level 12]]
+[[Category:Novice Shop]]
+[[Category:Shop Item]]
+[[Category:Weapons]]
+[[Category:2HSword]]
+[[Category:Items]]

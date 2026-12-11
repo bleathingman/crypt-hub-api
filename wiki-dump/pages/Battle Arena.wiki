@@ -1,0 +1,27 @@
+{{Location infobox
+|floor = 1
+|level = 1+
+|type = Arena
+|theme = F1A
+|image = BattleArenaNEW.png
+}}
+
+== Overview ==
+The '''Battle Arena''' is a location where free-for-all PvP combat is enabled.
+
+Combat availability is based on equivalent levels and first strike.
+
+== Teleportation ==
+Despite there being no teleport pad, any player can teleport to other floors at any point in the map. Simply press the button that opens up the menu, click on [[Locations]], and you'll be able to teleport from there.
+
+== Trivia ==
+
+* This area is often used for trading as well as PvP battles, mainly because there are no mobs to fight and PvP can be toggled on or off.
+
+* Under one of the bridges connecting the center circle with the outer ring, there is a decal with the word "Akiyba" in the red text, used for the ''Swordburst Online'' title screen. This is a reference to the Map builder, Akiyba, whose job was later given to OKevinO after he joined the development team.[[File:SB2 BattleArena Akiba.png|thumb|296x296px|none]]
+[[Category:Arena]]
+[[Category:PvP]]
+[[Category:Locations]]
+[[Category:Battle Arena]]
+[[Category:F1]]
+[[Category:Mini-Floor]]

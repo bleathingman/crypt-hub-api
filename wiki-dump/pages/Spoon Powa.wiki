@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Spoon Powa.png | Icon
+Spoon Powa In-game.png | In-game
+</gallery>
+|type = Limited Greatsword
+|rarity = Tribute
+|level = 69
+| dmg= 123
+|crit = 36%
+|obtain = <s>[[Dummy#Gordon Ramsay|Gordon Ramsay]]</s>
+|description = A giant silver spoon.
+|name=Spoon Powa|abilities=*9% Stamina Regeneration
+*6% Health Regeneration}}
+
+==Overview==
+{{PAGENAME}} is a level 69 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Greatsword, dropped by [[Dummy#Gordon Ramsay|Gordon Ramsay]] in [[Arcadia]]. It has a 36% critical chance and deals 123 damage. In addition, it grants the user a +9% stamina regeneration and +6% health regeneration buff. 
+
+The drop rate of this item is 100%.
+
+== Trivia == 
+* This weapon is a reference to King Bach's "Only a Spoonful" meme.
+
+[[Category:F1]]
+[[Category:Drop Item]]
+[[Category:Tributes]]
+[[Category:Arcadia]]
+[[Category:Weapons]]
+[[Category:Tribute]]
+[[Category:Items]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Level 69]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]

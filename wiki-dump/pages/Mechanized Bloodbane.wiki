@@ -1,0 +1,43 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Mechanized Bloodbane.png | Icon
+Bloodbanescytheyes.png | In-game (Current Animation) 
+Mechanized Bloodbane ingame.png | In-game (Old)
+</gallery>
+| type = Scythe
+| level = 250
+| rarity = Rare
+| crit = 18%
+| dmg = Clean: 5,556
+Max: 8,889
+| obtain = [[Crystal Lizard]]
+| description =
+|cost=None|abilities=*+8% Health Regeneration
+*+5% Stamina Regeneration}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 250 scythe, dropped by [[Crystal Lizard|Crystal Lizards]] in [[Sector-235]]. It has an 18% critical chance and does 5,556 damage. When [[Upgrading|upgraded]] to +15, it does 8,889 damage. In addition, it grants the user +8% health regeneration and +5% stamina regeneration buffs.
+
+The drop rate for this item is 1%.
+<br style="clear:both;" />
+
+==Trivia==
+* This weapon resembles [https://rwby.fandom.com/wiki/Crescent_Rose Crescent Rose] from '''RWBY'''.
+* This weapon resembles a larger, stronger version of [[Hell Curve]].
+* the weapon was design to collect every blood sample and put it within the hypersiddia database for further research.
+* Due to blood overload transfusion of every soldier it desires the blood of everyone else it was recovered and been locked for good until the sentinel corps decide to use it for their advantage, it uses the owners blood to rip everything that moves whether a ally or a enemy.
+* The word "Mechanized" was a reference on Armored Core: verdict day called "Mechanized Memories" and "Mechanized Memories in the End".
+* The scythe was used as a weapon and a tool, volunteered soldiers was required slash there fingertips within the scythe blade to collect battle data within the lands of '''Sector-235''' it also store the memory of every soldier who fought within the desolated land
+
+[[Category:Scythe]]
+[[Category:Rare]]
+[[Category:Level 250]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:F12]]
+[[Category:Sector-235]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:2HSword]]

@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Sawhook Blade.png | Icon
+SawhookIng.png | In-game
+</gallery>
+| type = Rapier
+| level = 21
+| rarity = Common
+| crit = 11%
+| dmg = Clean: 152
+Max: 212
+| obtain = [[Spooky Hollow (SB2 Event)|Spooky Hollow Shop]]
+| abilities =
+| description = 
+|cost=[[File:ShopVelIcon.png|20px]] 3,750}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#AEAEAE">Common</span> level 21 rapier, purchased from the [[Spooky Hollow Shop]] for 3,750 [[Vel|vel]]. It has an 11% critical chance and does 152 damage. When [[Upgrading|upgraded]] to +10, it does 212 damage.
+
+== Trivia ==
+
+* Due to their similar names, this sword is easily confused with the [[Sawtooth Blade]].
+* This is the second sword to have a distinct hook at its tip, after [[Vorpal Blade]].
+*When the [[Spooky Hollow (SB2 Event)|Spooky Hollow]] items were un-nerfed, this weapon and all other <span style="color:#AEAEAE">Common</span> items from the event were not included, instead staying at their new low level and stats.
+
+[[Category:Level 21]]
+[[Category:Rapier]]
+[[Category:Weapons]]
+[[Category:Shop Item]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Common]]
+[[Category:Spooky Hollow]]
+[[Category:Spooky Hollow Shop]]

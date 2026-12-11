@@ -1,0 +1,87 @@
+<span style="font-weight:800;font-size:130%;font-style:italic;background:linear-gradient(180deg,#000,#ff0000);-webkit-background-clip:text;color:transparent;text-shadow:0 0 2px rgba(0,2,4,5),0 2px 5px rgba(255, 102, 0),0 10 10px rgba(0, 34, 154);">"Deity of the Corrupted Flame"</span>
+{{Mob_infobox
+|name = Corrupted Atheon
+|image = Corrupted Atheon Fan Art 2.png
+|type = Corrupted Boss
+|found = 
+[[Atheon's Realm]]
+|respawn time = 33% chance of appearing instead of [[Atheon]]. Guaranteed to spawn after 5 Atheon spawn.
+|hp = 190,000,000
+|dmg = 148,750 <small>(melee hit)</small>
+|exp = 220,000
+|vel = 150,000 - 400,000
+|drops = 
+* [[Cinder Plated Armor]] [[File:Cinder Plated Armor.webp|20x20px]]
+* [[Death Sealer]] [[File:Death Sealer.webp|20x20px]]
+* [[Devastation]] [[File:Devastation.webp|20x20px]]
+* [[Devil's Apocalypse]] [[File:Devil's Apocalypse.webp|20x20px]]
+* [[Hollow Curse]] [[File:Hollow Curse.webp|20x20px]]
+* [[Infernal Flame Armor]] [[File:Infernal Flame Armor.webp|20x20px]]
+* [[Nova Radiance]] [[File:Nova Radiance.png|20x20px]]
+* [[Kraydus]] [[File:Kraydus.webp|20x20px]]
+* [[Vestments Corrupted Armor]] [[File:Vestments Corrupted Armor.webp|20x20px]]
+* [[Corrupted Wings]] [[File:Corrupted Wings.png|20x20px]]
+* [[Everblade]] [[File:Everblade.png|20x20px]]
+* [[Wrathful Tranquility]] [[File:Wrathful Tranquility.png|20x20px]]
+* [[Obtainable Auras (Mobs / Quests)#3|Vicious Spirit Aura]] [[File:Vicious Spirit Aura.png|20x20px]]
+* [[Undying Flame Essence]] [[File:Undying Flame Essence.png|20x20px]]
+*[[Corrupted Flame]] [[File:Corrupted Flame.png|20x20px]]
+|description=}}
+== Overview==
+'''Corrupted Atheon''' is the boss found in [[Atheon's Realm]]. When defeated, the player will obtain 220,000 [[Experience]] and 150,000-400,000 [[Vel]]. They have a 2% chance to drop [[Cinder Plated Armor]], 0.66%  [[Devil's Apocalypse]], 0.5% [[Infernal Flame Armor]], 0.4% [[Kraydus]], 0.235% [[Devastation]], 0.125% [[Death Sealer]], 0.1% [[Vestments Corrupted Armor]] and [[Everblade]], 0.04% [[Corrupted Wings]], 0.066% [[Hollow Curse|Hallow Curse]], 0.05% chance to drop [[Wrathful Tranquility]], 0.5% chance to drop [[Undying Flame Essence]], 1% chance to drop [[Corrupted Flame]] 0.08% [[Nova Radiance]].
+
+'''Corrupted Atheon''' requires a damage of '''9,500,000''' for credit.
+<br style="clear:both;" />
+
+==Skills ==
+{| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 100%;text-align:center;"
+!<span style="color:#ffca28">Nuke: Roaring Collapsing Hell Falls</span>
+!<span style="color:#ffca28">Collapsing Hell Quaking Star</span>
+!<span style="color:#ffca28">Corruption: Abyssal Dash</span>
+|-
+|<br>[[File:Atheon.gif|200x200px]]
+|<br>[[File:Atheon Skill 2.gif|200x200px]]
+|<br>[[File:Atheon Skill 3.gif|200x200px]]
+|- style="text-align:left;"
+|
+*<span style="color:#ffca28">Skill:</span> Random
+*<span style="color:#ffca28">Cooldown Skill:</span> 10 seconds
+*<span style="color:#ffca28">Probability:</span> 33%
+*<span style="color:#ffca28">Damage:</span> 100% HP
+*<span style="color:#ffca28">Description:</span> ???
+|
+*<span style="color:#ffca28">Skill:</span> Random
+*<span style="color:#ffca28">Cooldown Skill:</span> 10 seconds
+*<span style="color:#ffca28">Probability:</span> 33%
+*<span style="color:#ffca28">Damage:</span> ~200,000 HP
+*<span style="color:#ffca28">Description:</span> ???
+|
+*<span style="color:#ffca28">Skill:</span> Random
+*<span style="color:#ffca28">Cooldown Skill:</span> 10 seconds
+*<span style="color:#ffca28">Probability:</span> 33%
+*<span style="color:#ffca28">Damage:</span> ~300,000 HP
+*<span style="color:#ffca28">Description:</span> ???
+|}
+
+==Trivia==
+*Despite being a Corrupted Variant of Atheon, Killing a Corrupted Atheon doesn't count towards the '''Firey Trial''' quest.
+*On '''May 26th,2026''', '''Corrupted Atheon''' was added.
+*On '''May 27th, 2026''', he was buffed:
+**<span style="color:#ffca28">Vel drop:</span> From '''75,000-200,000''' to '''150,000-400,000'''.
+**<span style="color:#ffca28">Melee:</span> Raised from '''85,000''' damage to '''148,175.'''
+**<span style="color:#ffca28">Respawn probability:</span> From '''20%''' to '''25%'''.
+**[[Undying Flame Essence]] was added to the drops table.
+**<span style="color:#ffca28">EXP:</span> Raised from '''110,000''' to '''220,000.'''
+*On '''May 28th, 2026''', his spawn mechanic has changed:  
+**<span style="color:#ffca28">Respawn probability:</span> From '''25%''' to '''33%'''. and now has pity spawn of 5.
+*On '''June 3rd, 2026''', Player's damage cap on Corrupted Atheon was raised from '''200k''' to '''361k'''
+*Wrathful Tranquility was added to this boss's drop pool on August 8th, 2026.
+
+[[Category:Boss]]
+[[Category:Raid Boss]]
+[[Category:F12]]
+[[Category:Mobs]]
+[[Category:Atheon's Realm]]
+[[Category:Mob]]
+[[Category:Mini-Floor]]
+[[Category:Pity]]

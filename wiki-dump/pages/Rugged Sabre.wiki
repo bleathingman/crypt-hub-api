@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Rugged Sabre.png | Icon
+RugSabreIng.png | In-game
+</gallery>
+| type = Katana
+| level = 21
+| rarity = Common
+| crit = 15%
+| dmg = Clean: 152
+Max: 212
+| obtain = [[Spooky Hollow (SB2 Event)|Spooky Hollow Shop]]
+| abilities =
+| description = 
+|cost=[[File:ShopVelIcon.png|20px]] 3,750}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#AEAEAE">Common</span> level 21 katana, purchased from the [[Spooky Hollow Shop]] for 3,750 [[Vel|vel]]. It has a 15% critical chance and does 152 damage. When [[Upgrading|upgraded]] to +10, it does 212 damage.
+
+== Trivia ==
+
+* Despite being a katana, this sword has 'sabre' in its name, potentially causing confusion with the sabre sub-category of rapiers, the only sword of which being [[Nova Star]].
+*When the [[Spooky Hollow (SB2 Event)|Spooky Hollow]] items were un-nerfed, this weapon and all other <span style="color:#AEAEAE">Common</span> items from the event were not included, instead staying at their new low level and stats.
+
+[[Category:Shop Item]]
+[[Category:Event]]
+[[Category:Event Item]]
+[[Category:Katana]]
+[[Category:Common]]
+[[Category:Level 21]]
+[[Category:Weapons]]
+[[Category:Spooky Hollow Shop]]
+[[Category:Spooky Hollow]]

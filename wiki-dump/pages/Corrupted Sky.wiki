@@ -1,0 +1,52 @@
+{{ItemID}}
+{{Item_infobox|name=Corrupted Sky|type=I can see Spirits <small>(Longsword)</small>|rarity=Tribute|level=400|dmg=Clean: 30,000
+Max: 60,000|crit=30%|obtain=Event|abilities=*40% Health Regeneration
+*40% Stamina Regeneration|image=<gallery>
+Corrupted Sky.jpg | Icon
+Corrupted Sky ING.png | In-game
+Corrupted Sky GIF.gif | Effect
+</gallery>|cost=[[Market|Market]]}}
+
+== Overview ==
+'''Corrupted Sky''' is a level 400 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Obtained from one of [https://www.roblox.com/users/309775741/profile Ayanakojj]'s events. It has a 30% critical chance and deals 30,000 damage. When upgraded to +20, it deals 60,000 damage. In addition, it grants the user a +40% health regeneration buff and a +40% stamina regeneration buff.
+
+This item is '''currently''' not obtained through normal means.
+
+== Owners ==
+Total Supply: '''10'''
+[[Category:Tributes]]
+[[Category:Tribute]]
+[[Category:Level 400]]
+[[Category:Longsword]]
+[[Category:Event]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+{| class="sortable mw-collapsible mw-collapsed fandom-table"
+|+Corrupted Sky Owners
+|[https://www.roblox.com/users/8857653088/profile szaesha]
+|-
+|[https://www.roblox.com/users/124949071/profile witchbIadde]
+|-
+|[https://www.roblox.com/users/360470140/profile lonewolfclasher]
+|-
+|[https://www.roblox.com/users/4752147543/profile SodaRichestHabibi]
+|-
+|[https://www.roblox.com/users/105008790/profile NickB926]
+|-
+|[https://www.roblox.com/users/274340482/profile Sadis11]
+|-
+|[https://www.roblox.com/users/1560324163/profile qwiblahh]
+|-
+|[https://www.roblox.com/users/292631317/profile?friendshipSourceType=PlayerSearch unveiledgun]
+|-
+|[https://www.roblox.com/users/3605622971/profile melvs6124]
+|-
+|[https://www.roblox.com/users/1945168488/profile miwawashi]
+|}
+<br style="clear:both;" />
+
+== Trivia ==
+* This weapon was added to the game on '''October 16th, 2025'''.
+* Current there is no legit way to obtain this, beside from winning special event hosted '''ONLY''' by [https://www.roblox.com/users/309775741/profile Ayanakojj] (Yato)

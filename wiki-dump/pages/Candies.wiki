@@ -1,0 +1,43 @@
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item infobox
+|name = Candies
+|image = <gallery>
+Spooky Eye Candy.png | Spooky Eye
+Dreaded Skull Candy.png | Dreaded Skull
+Ghastly Ghost Candy.png |Ghastly Ghost
+Crawling Spider Candy.png | Crawling Spider
+</gallery>
+|type = Material
+|rarity = Rare 
+|obtain = *[[Count Dracula, Vlad Tepes]] <small>(x15)</small>
+*[[Enraged Wendigo]] <small>(x15)</small>
+*[[Terror Incarnate]] <small>(x25)</small>
+*[[Quests]] <small>(x25, x50, x75, x100, x150)</small>
+*[https://swordburst2.fandom.com/wiki/Candy_Bags#Big_Candy_Bag Big Candy Bag] <small>(x 13-18)</small>
+*[[Candy Bags|Small Candy Bag]] <small>(x 5-11)</small>
+|desc=
+|description=
+|cost=}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a <span style="color:#117CAE">Rare</span> material dropped by [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow Bosses]], [[Candy Bags]] or [[Quests]].
+<br>They are used in the [[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow Forge]] to craft:
+*[[Primordial Nightmare (Sealed)]] [[File:Primordial Nightmare (Sealed).png|20x20px]]
+*[[Maiden's Weep (Sealed)]] [[File:Maiden's Weep (Sealed).png|20x20px]]
+*[[Primordial Oracle (Sealed)]] [[File:Primordial Oracle (Sealed).png|20x20px]]
+*[[Primordial Nightmare]] [[File:Primordial Nightmare.png|20x20px]]
+*[[Maiden's Weep]] [[File:Maiden's Weep.png|20x20px]]
+*[[Primordial Oracle]] [[File:Primordial Oracle.png|20x20px]]
+*[[Hellfire Pumpkin]] [[File:Hellfire Pumpkin.png|20x20px]]
+All four types of candies are used to create each item.
+
+==Trivia== 
+*'''Candies''' are the easiest to obtain, unlike [[Spooky Craft Items]], which are more limited and available in smaller quantities. As a result, you'll find a big difference between the two in many players' inventories.
+*Due to a bug in the [[Crystal Forge|Forge]], the '''Dreaded Skull Candy''' material will appear twice in the [[Hellfire Pumpkin]] '''recipe'''.
+**This has already been fixed on new servers (Check the recipe to confirm).
+
+[[Category:Rare]]
+[[Category:Consumable]]
+[[Category:Items]]
+[[Category:Spooky Hollow]]
+[[Category:Spooky Hollow 2024]]

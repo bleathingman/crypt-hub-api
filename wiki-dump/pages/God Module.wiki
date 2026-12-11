@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Item infobox
+|name = God Module
+|image = 
+<gallery>
+God Module.png | Icon
+GodModuleInGame.PNG | In-game
+</gallery>
+|type = Greatsword
+|rarity = Rare
+|level = 135
+|dmg = Clean: 1,823
+Max: 2,916
+|abilities =
++4% Stamina Regeneration
+|crit = 18%
+|obtain = [[Command Falcon]]
+|description=An unusually shaped greatsword with light-blue accents and a light-blue blade which splits off into two prongs.}}
+== Overview ==
+'''God Module''' is a <span style="color:#117CAE">Rare</span> level 135 greatsword, dropped by [[Command Falcon|Command Falcons]] in [[Hypersiddia]]. It has an 18% critical chance and does 1,823 damage. When [[Upgrading|upgraded]] to +15, it does 2,916 damage. In addition, it grants the user a +4% stamina regeneration buff.
+
+The drop rate for this item is 1%.
+
+== Trivia ==
+* This weapon had a significantly higher value than the other lvl 115 rare weapons of '''Floor 11''' as the [[???????]] had an incorrect hitbox, making it far more difficult to kill and therefore making this greatsword much more scarce.
+**Since the '''Floor 11''' dungeon update, the '''???????'''<nowiki/> no longer drops this sword, meaning that '''God Module''' is easier to obtain.
+
+[[Category:Rare]]
+[[Category:Weapons]]
+[[Category:Greatsword]]
+[[Category:Drop Item]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Level 135]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:2HSword]]

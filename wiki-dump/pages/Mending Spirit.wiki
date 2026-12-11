@@ -1,0 +1,37 @@
+{{Ability_infobox
+|image=<gallery>
+Mending Spirit.png | Icon
+Mendingin-use.gif | In-use
+</gallery>
+|name={{PAGENAME}}
+|obtain=*[[Forest Wanderer]]
+*[[Wingless Hippogriff]]
+*[[Dungeon Crusader]]
+*[[Hippogriff]]
+|effect=Regenerates 4% health every 0.3s 
+|cost= 50%
+|cooldown=20s
+|type=Support
+|duration=6s
+|description=Summon a friendly spirit bursting with life energy!}}
+
+==Overview ==
+'''{{PAGENAME}}''' is a skill dropped by [[Forest Wanderer]], [[Wingless Hippogriff]], [[Dungeon Crusader]] and the miniboss [[Hippogriff]] in [[Blooming Plateau]]. When used, it regenerates 4% health every 0.3 seconds, consuming 50% of your stamina. 
+
+The drop rate for this item is 0.025% from '''Forest Wanderer''', '''Wingless Hippogriff''', '''Dungeon Crusader''' and 0.1% from '''Hippogriff'''
+
+'''As it is a skill, this cannot be traded.'''
+
+==Trivia==
+*This is the third healing skill in the game, along with '''[[Heal]]''' and '''[[Vampiric Rampage]].'''
+*This skill used to be dropped by [[Formaug the Jungle Giant]] in [[Blooming Plateau]], however, it was decided to change the drop location for the skill.
+**The drops being moved to different mobs is likely due to '''Formaug the Jungle Giant''', having a single skill previously before the release of this new skill, which is the [[Summon Tree]].
+*Similar to [[Everfrost Strike]], it has it's own cooldown between uses, meaning other players can't spam it back to back to balance the skill.
+**In simple terms both skills have a global cooldown on every use.
+
+[[Category:Skills]]
+[[Category:Drop Item]]
+[[Category:Blooming Plateau]]
+[[Category:F8]]
+[[Category:Regeneration]]
+[[Category:Health]]

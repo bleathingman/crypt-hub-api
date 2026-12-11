@@ -1,0 +1,45 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+| name={{PAGENAME}}
+| image=<gallery>
+Phantom Zephyr.png | Icon
+Phantom Zephyr ingame.png | In-game
+</gallery>
+| type=Spear
+| level=250
+| rarity=Legendary
+| crit=21%
+| dmg=11,112
+| obtain=[[Enraged Wendigo]]
+| abilities =
+18% Stamina Regeneration
+|description=}}
+
+==Overview==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 250 Spear, dropped by [[Enraged Wendigo]] in [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow]]. It has a 21% critical chance and does 11,112 damage. This weapon can not be upgraded to do more damage. In addition, it grants the user an 18% stamina regeneration buff.
+
+The drop rate for this item was 0.1%.
+<br style="clear:both;" />
+
+==Trivia==
+*Similar to [[Exodus]], [[Judgement]], [[Laevateinn]], [[Rapture]] and [[Gungnir]], '''Phantom Zephyr''' emits light when equipped.
+*The length of this spear is on par with [[Odyssey]].
+**'''Phantom Zephyr's''' hitbox seems to only be on the spear's head itself unlike '''Odyssey''' and other spears'''.'''
+**But unlike '''Odyssey''', this spear is held much closer to the pommel whereas '''Odyssey''' is held at the exact center of the model, thus giving this spear more reach.
+* This weapon is very powerful compared to the other level 250 [https://swordburst2.fandom.com/wiki/Item_Database#Spears_ spear], which deals only 5,556 base damage ([[Disintegrator]]). Which is why this item cannot be upgraded, along with the other [[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow]] legendaries.
+
+
+[[Category:Legendary]]
+[[Category:Mini-Boss Drop]]
+[[Category:Drop Item]]
+[[Category:Weapons]]
+[[Category:Spear]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Spooky Hollow]]
+[[Category:Level 250]]
+[[Category:Event Mini-Boss Drop]]
+[[Category:Items]]

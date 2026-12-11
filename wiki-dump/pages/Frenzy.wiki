@@ -1,0 +1,34 @@
+{{ItemID}}
+{{Item infobox
+|type = Rapier
+|obtain = [[Rotling]]
+|level = 40
+|rarity = Uncommon
+|crit = 11%
+|dmg = Clean: 290
+Max: 406
+|image = <gallery> 
+Frenzy.png | Icon
+Frenzy in game.png | In-game
+</gallery>
+}}
+
+==Overview==
+
+'''Frenzy''' is an <span style="color:#2BAA44">Uncommon</span> level 40 rapier, dropped by the [[Rotling]] in the [[Hidden Wilds]]. It has an 11% critical chance and deals 290 damage. When [[Upgrading|upgraded]] to +10, it does 406 damage.
+
+The drop rate for this item is 3%.
+<br style="clear:both;" />
+
+== Trivia ==
+*'''Frenzy''' shares its name with a weapon from ''Swordburst Online'', a level 10 dagger that was noted for its speed.
+*'''Frenzy''' shares its color scheme with [https://swordburst2.fandom.com/wiki/Storm_Breaker Storm Breaker].
+* Thi<nowiki/>s sword shares its model with [[Elfie Rapier]], though with a curved handguard.
+[[Category:Weapons]]
+[[Category:Rapier]]
+[[Category:F4]]
+[[Category:Drop Item]]
+[[Category:Level 40]]
+[[Category:Uncommon]]
+[[Category:Hidden Wilds]]
+[[Category:Mini-Boss Drop]]

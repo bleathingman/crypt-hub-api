@@ -1,0 +1,38 @@
+{{Mob infobox
+|found = * [[Virhst Woodlands]]
+* [[Kobold Quarters]]
+|type = Mob
+|respawn time = 30s
+|exp = 30
+|vel = 10 - 20
+|drops =
+* [[Kobold Spear]] [[File:Kobold Spear.png|20x20px]]
+* [[Decaying Shroud]] [[File:Decaying Shroud.png|20x20px]]
+* [[Kobold Helmet]] [[File:Kobold Helmet.png|20x20px]]
+|hp = 450
+|dmg = 69
+|description = A grey and black kobold knight with a spear in hand.
+|image = <gallery>
+Ruin Kobold.png | New
+RuinKoboldKnight.png | Old
+KoboldSentinel.png | SBO
+SAO Ruin Kobold Sentinels.jpg | Anime
+</gallery>
+}}
+== Overview ==
+'''Ruin Kobold Knight''' is a mob found in the [[Virhst Woodlands]]. It has 450 HP and spawns every 30 seconds.
+
+When defeated, the player will obtain 30 [[Experience]] and 10 - 20 [[Vel]]. It has a 2% chance to drop [[Kobold Spear]], [[Decaying Shroud]] or [[Kobold Helmet]].
+
+==Trivia==
+*The mob was inspired by the ''Sword Art Online'' anime, with 3 of them guarding '''Illfang the Kobold Lord'''. With squads, A-G attack them at cost. In the anime, they were called '''Ruin Kobold Sentinels'''.
+*The word kobold means "a spirit that haunts houses or lives underground in caves or mines."
+*This mob shares its model with the [[Ruined Kobold Knight]].
+**Its model is also the same as the [[Canyon Knight]]'s and [[Ruin Knight]]'s, though rescaled, too.
+
+[[Category:Mobs]]
+[[Category:F1]]
+[[Category:Virhst Woodlands]]
+[[Category:Decaying Maze]]
+[[Category:Dungeon]]
+[[Category:Kobold Quarters]]

@@ -1,0 +1,37 @@
+{{ItemID}}
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item infobox|image=<gallery>
+Primordial Imprisonment.png | Icon
+Primordial Imprisonment ING.png | In-game
+Primordial Imprisonment Effect.gif | Effects
+</gallery>|type=Limited Katana Terror's Soul <small>(Katana)</small>|rarity=Tribute|level=450|dmg=Damage based on level.<br>+230 per level|crit=55%|obtain=[[Crystal Forge|Nightmares Forged]]|description=|name={{PAGENAME}}|abilities=-40% Health Regeneration
++100% Stamina Regeneration}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a level 450 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Katana crafted in [[Crystal Forge|Nightmares Forged]] in [[Permafrost Purgatory]]. It has a 55% critical chance and deals damage based on the player's level (+230 per level). In addition, it grants the user a +100% Stamina Regeneration buff and a -40% Health Regeneration debuff.
+
+To craft this item you need:
+*2,500x [[Nightmarish Candies|Nightmarish Eye Candy]] [[File:Nightmarish Eye Candy1.png|20x20px]]
+*2,500x [[Nightmarish Candies|Nightmarish Ghost Candy]] [[File:Nightmarish Ghost Candy1.png|20x20px]]
+*2,500x [[Nightmarish Candies|Nightmarish Skull Candy]] [[File:Nightmarish Skull Candy1.png|20x20px]]
+*2,500x [[Nightmarish Candies|Nightmarish Spider Candy]] [[File:Nightmarish Spider Candy1.png|20x20px]]
+*100x [[Nightmare Craft Items|Dark Energy]] [[File:Dark Energy.png|20x20px]]
+*2x [[Nightmare Craft Items|Nightmarish Lower Wings]] [[File:Nightmarish Lower Wings.png|20x20px]]
+*10x [[Nightmare Craft Items|Nightmarish Upper Wings]] [[File:Nightmarish Upper Wings.png|20x20px]]
+*1x [[Nightmare Craft Items|Primordial Nightmare Core]] [[File:Primordial Nightmare Core.png|20x20px]]
+
+== Trivia ==
+
+[[Category:Event]]
+[[Category:Tribute]]
+[[Category:Items]]
+[[Category:Katana]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Permafrost Purgatory]]
+[[Category:Level 450]]
+[[Category:Damage Scaling]]
+[[Category:Crafting]]

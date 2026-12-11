@@ -1,0 +1,42 @@
+{{Mob_infobox
+|name = Duality Reaper
+|image = <gallery>
+NewDualityReaper.png | Current Model
+OldDualityReaper.png | Original Model
+</gallery>
+|type = Mini-boss
+|found = 
+* [[Hypersiddia]]
+* [[Cybernetic Citadel]]
+|respawn time = 45s
+|hp = 2,000,000
+|exp = 5,500
+|vel = 375 - 1875
+|drops = 
+*[[Ragnarok]] [[File:Ragnarok.png|20x20px]]
+*[[Nyarus Pendelum]] [[File:Nyarus Pendelum.png|20x20px]]
+*[[Digitalizer]] [[File:Digitalizer.png|20x20px]]
+*[[Photon Scythe]] [[File:Photon Scythe.png|20x20px]]
+*[[Rosepoint]] [[File:Rosepoint.png|20x20px]]
+*[[Midnight's Embrace]] [[File:Midnight's Embrace.png|20x20px]]
+*[[Azured Bastion Shield]] [[File:Azured Bastion Shield.png|20x20px]]
+*[[Upgrade Crystal]]  [[File:Uncommon Upgrade Crystal.png|20x20px]]   
+*[[File:Legendary Upgrade Crystal.png|20x20px]]
+*<s>[[Gift System|Gift of Life]]</s> <small>(formerly)</small> [[File:Gift of Life.png|20x20px]]
+|description=
+|dmg=3,000}}
+==Overview==
+The '''Duality Reaper''' is a mini-boss found in [[Hypersiddia]]. When defeated, it grants the player with 5,500 [[Experience]] and may drop [[Ragnarok]], [[Nyarus Pendelum]], [[Digitalizer]], [[Photon Scythe]], [[Rosepoint]], [[Midnight's Embrace]], [[Azured Bastion Shield]], [[Upgrade Crystal|Legendary Upgrade Crystal]] or an [[Upgrade Crystal|Uncommon Upgrade Crystal]] and during the 2023 Winter Event, there was a 0.25% chance to drop [[Gift System|Gift of Life]].
+
+[https://www.youtube.com/watch?v=uV4UlcPPM44&t=3208s Duality Reaper location].
+
+==Trivia== 
+*The '''Duality Reaper''' is the 2nd mini-boss to use a scythe after [[Gargoyle Reaper]]
+*The '''Duality Reaper''' was originally just a very large, recoloured Reaper with a necklace. It later had a new model created, which was added in '''February 5th, 2023'''.
+**This new model included a scythe, which was not an obtainable drop until '''August 15th, 2023'''.
+
+[[Category:Mobs]]
+[[Category:Mini-Boss]]
+[[Category:F11]]
+[[Category:Hypersiddia]]
+[[Category:Cybernetic Citadel]]

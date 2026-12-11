@@ -1,0 +1,50 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Omen.png | Icon
+omen_ingame.png | In-game
+</gallery>
+| type = Longsword
+| level = 350
+| rarity = Burst
+| crit = 24%
+| dmg = Clean: 20,245
+Max: 50,612
+| obtain = [[Crystal Forge]]
+| abilities =
+* 26% Health Regeneration
+* 26% Stamina Regeneration
+| cost = Untradable
+| description =}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a level 350 <span style="color:#340001">Burst</span> longsword, crafted in the [[Crystal Forge]]. It has a 24% critical chance and does 20,245 damage. When [[Upgrading|upgraded]] to +25, it does 50,612 damage. In addition, it grants the user a 26% health regeneration buff and a 26% stamina regeneration buff.
+
+To craft, it requires 12 Million [[Vel]] as well as the following non-upgraded items: 
+*Three [[Upgrade Crystal|Burst Upgrade Crystals]]. {{ItemIcon|Burst Upgrade Crystal}}
+*One [[Undying Flame Essence]]. {{ItemIcon|Undying Flame Essence}}
+*One [[Superior]]. {{ItemIcon|Superior}}
+*One [[Blood's Influence]]. {{ItemIcon|Blood's Influence}}
+*One [[Rapture]]. {{ItemIcon|Rapture}}
+
+==Trivia==
+
+* This is the longest obtainable longsword in the game, being slightly shorter than [[Ordinance]]'''.'''
+* Interestingly, '''Omen''', [[Opposer]], [[Onslaught]], '''Ordinance''' and [[Odyssey]] all share a similar symbol on their design.
+* Its color scheme resembles [[Darkflame]].
+
+
+[[Category:Longsword]]
+[[Category:Burst]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Crystal Forge]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Level 350]]
+[[Category:Untradable]]
+[[Category:1HSword]]

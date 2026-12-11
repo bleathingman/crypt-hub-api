@@ -1,0 +1,22 @@
+{{Mob infobox
+|found = *[[Desolate Dunes]]
+*[[Desert Ruins]]
+|respawn time = 30s
+|hp = 6,000
+|dmg = 300
+|exp = 135
+|drops = [[Sandstone Rapier]] [[File:Sandstone Rapier.png|20x20px]]
+|vel = 100 - 150
+|description = A large tan and dark brown lizard that lurks at the bottom of nearby canyons.
+|image = Girdled.png
+|type=Mob}}
+== Overview ==
+The '''Girdled Lizard''' is a mob found in the [[Desolate Dunes]]. It has a 2% chance to drop the [[Sandstone Rapier]].
+
+== Trivia ==
+* Due to its disjointed hitbox, it can be difficult to damage this mob.
+* This mob's model used to suffer from a glitch that caused its head to disappear.
+[[Category:F5]]
+[[Category:Mobs]]
+[[Category:Desolate Dunes]]
+[[Category:Reptile]]

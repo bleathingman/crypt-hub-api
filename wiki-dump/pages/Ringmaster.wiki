@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Ringmaster Icon.png | Icon
+Ringmaster ingame.png | In-game
+RingmasterArt.png | Concept art
+</gallery>
+| type = Longsword
+| level = 230
+| rarity = Rare
+| crit = 12%
+| dmg = Clean: 4,763
+Max: 7,620
+| obtain = *[[Elite Scav]]
+*[[Newborn Abomination]]
+| description =
+|cost=None
+|abilities=*+2% Health Regeneration
+*+4% Stamina Regeneration}}
+== Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 230 longsword, dropped by [[Elite Scav]] and [[Newborn Abomination]] in [[Sector-235]]. It has a 12% critical chance and does 4,763 damage. When [[Upgrading|upgraded]] to +15, it does 7,620 damage. Has a +2% Health Regeneration and a +4% Stamina Regeneration buff.
+
+The drop rate for this item is 1%.
+
+==Trivia==
+
+[[Category:Rare]]
+[[Category:Longsword]]
+[[Category:1HSword]]
+[[Category:Level 250]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Weapons]]

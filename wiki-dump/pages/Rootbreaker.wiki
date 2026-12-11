@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Item infobox
+|name=Rootbreaker
+|type=Longsword
+|rarity=Uncommon
+|level=160
+|dmg=Level Based
++19 per level
+|crit=12%
+|abilities=+10% Health Regeneration
++10% Stamina Regeneration
+|obtain=[[Gorilla Berserker]]
+|image=<gallery>
+Rootbreaker.png | Icon
+Rootbreaker In-game.png| In-game
+</gallery>}}
+== Overview ==
+'''Rootbreaker''' is a {{Uncommon}} level 160 Longsword, dropped by [[Gorilla Berserker]] in [[Virhst Woodlands]]. It has a 12% critical chance and deals +19 damage for every level of the equipped user. This weapon can not be [[Upgrading|upgraded]] to do more damage. In addition, it grants the user a +10% health regeneration buff and a +10% stamina regeneration buff.
+
+The drop rate for this item is '''25% (1/4)'''.
+
+== Trivia ==
+
+* This item was added to the game on '''June 9th, 2026'''.
+
+[[Category:Event]]
+[[Category:Uncommon]]
+[[Category:Items]]
+[[Category:Longsword]]
+[[Category:Weaponsd]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Virhst Woodlands]]
+[[Category:Level 160]]
+[[Category:Damage Scaling]]
+[[Category:Weapons]]

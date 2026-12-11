@@ -1,0 +1,36 @@
+{{ItemID}}
+{{Item infobox
+|name = {{PAGENAME}}
+| image = <gallery>
+Revolutionizer.png | Icon
+RevolutionizerInGameIcon.png | In-game
+</gallery>
+| type = Greatsword
+| level = 220
+| rarity = Uncommon
+| crit = 18%
+| dmg = Clean: 4,375
+Max: 6,125
+| obtain = [[Newborn Abomination]]
+| description =???
+|cost=None
+|abilities=* +2% Health Regeneration
+* +6% Stamina Regeneration}}
+== Overview==
+'''{{PAGENAME}}''' is an <span style="color:#2BAA44">Uncommon</span> level 220 Greatsword, dropped by [[Newborn Abomination]] in [[Sector-235]]. It has a 18% critical chance and does 4,375 damage. When [[Upgrading|upgraded]] to +10, it does 6,125 damage. In addition, it grants the user a +2% health regeneration and +6% stamina buff.
+
+The drop rate for this item is 2%.
+
+==Trivia==
+
+[[Category:Sector-235]]
+[[Category:F12]]
+[[Category:Drop Item]]
+[[Category:Level 220]]
+[[Category:Uncommon]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Regeneration]]
+[[Category:Health]]
+[[Category:Stamina]]
+[[Category:Weapons]]

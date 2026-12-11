@@ -1,0 +1,42 @@
+{{ItemID}}
+{{Item infobox
+|name = Destiny's Song
+|image = <gallery>
+Destiny's Song.png | Icon
+INGAME_DESTINY.png | In-game
+</gallery>
+|type = Rapier
+|rarity = Legendary
+|level = 100
+|dmg = Clean: 1,301
+Max: 2,602
+|crit = 11%
+|abilities = * +3% Health Regeneration
+* +4% Stamina Regeneration
+|obtain = [[Grim the Overseer]]
+|cost=None}}
+
+== Overview ==
+<b>{{PAGENAME}}</b> is a <span style="color:#970DAA">Legendary</span> level 100 rapier, dropped by [[Grim the Overseer]] in [[Transylvania]]. It has an 11% critical chance and does 1,301 damage. When [[Upgrading|upgraded]] to +20, it does 2,602 damage; in addition, it also has a +3% health regeneration buff and a +4% stamina regeneration buff.
+
+The drop rate for this item is 0.25%.
+==Trivia==
+* Upon release, this sword only dealt 1022 damage, 2044 when maxed and lacked any regenerative buffs. This was fixed shortly after '''Floor 10'''<nowiki/>'s addition.
+*As of '''July 4th, 2020''' from [[Hypersiddia|Hypersiddia's]] release, '''Destiny's Song''' had its health and stamina regene<nowiki/>ration nerfed to 3% instead of 5%. [[Kusanagi]], [[Soulrender]], and [[Retribution]] also had similar nerfs, much like the <span style="color:#970DAA">Legendary</span> weapons of [[Va' Rok]] upon '''Floor 10'''<nowiki/>'s release.
+**The regeneration was changed once again during the dungeon update of Floor 11 to the current one.
+*This rapier has two separate blades, similarly to [[Shadowfang]], but both blades have different lengths. 
+** The feature of two separate blades is also quite similar to [[Solaris]], [[Oathkeeper]] and [[Knight Claymore]], though these swords more resemble a single, double-edged sword split in half.
+*This has a similar color palette to [[Celeste|Celeste.]]
+
+[[Category:Legendary]]
+[[Category:Weapons]]
+[[Category:Level 100]]
+[[Category:Rapier]]
+[[Category:F10]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Transylvania]]
+[[Category:Boss Drop]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Items]]

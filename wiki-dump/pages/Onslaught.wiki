@@ -1,0 +1,46 @@
+{{ItemID}}
+{{Item_infobox
+|name=Onslaught
+|type=Katana
+|rarity=Burst
+|level=350
+|dmg=Clean: 20,245
+Max: 50,612
+|crit=30%
+|abilities=+30% Stamina Regeneration
++30% Health Regeneration
+|obtain=[[Crystal Forge]]
+|image=
+<gallery>
+Onslaught.png | Icon
+OnslaughtIngame2.png | In-game
+</gallery>
+|cost=Untradable}}
+==Details==
+'''Onslaught''' is a level 350 <span style="color:#340001">Burst</span> katana, crafted in the [[Crystal Forge]]. It has a 30% Crit chance and deals a base damage of 20,245. When [[Upgrading|Upgraded]] to +25, it deals 50,612 damage. In addition, it grants the user a 30% health regeneration buff and a 30% stamina regeneration buff..
+
+To craft, it requires 12 Million [[Vel]] as well as the following non-upgraded items: 
+*Three [[Upgrade Crystal|Burst Upgrade Crystals]]. {{ItemIcon|Burst Upgrade Crystal}}
+*One [[Undying Flame Essence]]. {{ItemIcon|Undying Flame Essence}}
+*One [[Xilphas]]. {{ItemIcon|Xilphas}}
+*One [[Susawono]]. {{ItemIcon|Susawono}}
+*One [[Judgement]]. {{ItemIcon|Judgement}}
+<br style="clear:both;" />
+
+== Trivia==
+*This is the 4th longest obtainable sword in the game, being slightly longer than [[Opposer]] and a bit shorter than [[Sakura Paradise]].
+**Despite this, due to the way it is swung, '''Opposer''' actually has the most range out of any sword in the game when used with the [[Animation Packs|Berserker Animation Pack]]. This is because, although '''Onslaught''' is slightly longer, '''Opposer''' is held at the bottom of its hilt and swung at a full arm's length with the '''berserker animations''', giving it slightly more reach.
+*Onslaught's blade has a color gradient similar to [[Blood's Influence]].
+*Interestingly, [[Omen]], [[Opposer]], '''Onslaught''', [[Ordinance]] and [[Odyssey]] all share a similar symbol on their design.
+
+[[Category:Katana]]
+[[Category:Burst]]
+[[Category:Craft Item]]
+[[Category:Crafting]]
+[[Category:Crystal Forge]]
+[[Category:F6]]
+[[Category:Helmfirth]]
+[[Category:Weapons]]
+[[Category:Regeneration]]
+[[Category:Level 350]]
+[[Category:Untradable]]

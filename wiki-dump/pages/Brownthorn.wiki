@@ -1,0 +1,40 @@
+{{ItemID}}
+{{RotatingFloors|floor=12.25|type=item}}
+{{Item infobox
+|type = Rapier
+|image = <gallery>
+Brownthorn.png | Icon
+Brownthorn In-game.png | In-game
+Rapier3.png | Render
+</gallery>
+|dmg = Clean: 11,915 
+Max: 19,064
+|crit = 11%
+|rarity = Rare
+|level = 350
+|obtain = [[Ancient Blossom Knight]]
+|cost=
+|description=
+|abilities=*+16% Health regeneration
+*+16% Stamina regeneration
+}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#117CAE">Rare</span> level 350 Rapier, dropped by the [[Ancient Blossom Knight]] in the [[Eternal Garden]]. It has an 11% critical chance and deals 11,915 damage. When [[Upgrading|upgraded]] to +15, it does 19,064 damage. In addition, it grants the user a +16% health and stamina regeneration buff.
+
+The drop rate for this item is 1%.
+==Trivia==
+*'''{{PAGENAME}}'''  [https://www.roblox.com/users/224623638/profile?friendshipSourceType=PlayerSearch MidnightFlameXX]
+
+[[Category:Rapier]]
+[[Category:Rare]]
+[[Category:Level 350]]
+[[Category:Weapons]]
+[[Category:Items]]
+[[Category:Drop Item]]
+[[Category:Eternal Garden]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]
+[[Category:F12.25]]

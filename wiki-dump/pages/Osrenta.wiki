@@ -1,0 +1,38 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item infobox
+|image = <gallery>
+Osrenta.png| Icon
+Osrenta in-game.png |In-game
+</gallery>
+|type = Limited Spear
+|obtain = [[Icy Snowman]]
+|level = 65
+|rarity = Rare
+|crit = 21%
+|dmg = 1,042
+|description = 
+|cost=None
+|abilities=*-12% Stamina Regeneration
+*20% Health Regeneration}}
+
+== Overview ==
+'''Osrenta''' is a <span style="color:#117CAE">Rare</span> level 65 Spear dropped by [[Icy Snowman]] in [[Frosty Fields]] during the 2023 and 2024 Winter Event. It has a 21% critical chance and deals 1,042 damage. This weapon can not be upgraded to do more damage. In addition it provides the user a +20% health and -12% stamina regeneration buff. 
+
+The drop rate for this item was 2%.
+
+== Trivia ==
+
+[[Category:Rare]]
+[[Category:Longsword]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Items]]
+[[Category:Level 65]]
+[[Category:Weapons]]
+[[Category:Drop Item]]
+[[Category:Regeneration]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Boss Drop]]
+[[Category:Spear]]

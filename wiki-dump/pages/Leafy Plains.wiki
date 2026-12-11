@@ -1,0 +1,18 @@
+{{unavailable|type=location}}
+== Overview ==
+{{Location infobox
+|image = 
+<gallery>
+Leafy Plains Revamp.jpg | Preview
+Leafray-0.png | Preview (Old)
+</gallery>
+|floor = [[Redveil Grove|F2]]
+|level = 12+
+|type = Inhabited
+|inhabitants = *[[Leaf Beetle]]
+*[[Leaf Ogre]]
+*[[Leafray]]}}The '''Leafy Plains''' are an area in [[Redveil Grove]],''' '''inhabited by [[Leaf Beetle|Leaf Beetles]], [[Leaf Ogre|Leaf Ogres]] and [[Leafray]]s.
+
+[[Category:F2]]
+[[Category:Redveil Grove]]
+[[Category:Locations]]

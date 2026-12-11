@@ -1,0 +1,35 @@
+{{ItemID}}
+{{Unobtainable}}
+{{Item_infobox
+|name={{PAGENAME}}
+|image=<gallery>
+Primordial Platemail.png | Icon
+Primordial Platemail Front.png | In-game (Front)
+Primordial Platemail Back.png | In-game (Back)
+</gallery>
+|type=Limited Merchant (Limited Armor)
+|rarity=Legendary
+|level=275
+|def=Clean: 160,000
+Max: 224,000|abilities=*+15% Health Regeneration
+*+15% Stamina Regeneration
+|cost=[[File:ShopVelIcon.png|20px]] 60,000,000
+|obtain=[[Spooky Hollow Shop#2024|Hollow Shopkeeper]]}}
+==Overview==
+'''{{PAGENAME}}''' is a <span style="color:#970DAA">Legendary</span> level 275 Armor, purchasable for 60,000,000 Vel from the [https://swordburst2.fandom.com/wiki/Spooky_Hollow_Shop#2024 Hollow Shopkeeper]. At base, it provides the player with 160,000 defense, and when [[Upgrading|upgraded]] to +20, it provides the player with 224,000 defense. In addition, it grants the user +15% health regeneration buff and a +15% stamina regeneration buff.
+
+==Trivia==
+* At first, this armor could be upgraded, but a few days later, that feature was disabled for this armor. 
+**Months later, without prior notice, the upgrade feature returned.
+
+[[Category:Items]]
+[[Category:Shop Item]]
+[[Category:Limited Merchant]]
+[[Category:Legendary]]
+[[Category:Armor]]
+[[Category:Level 275]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Event Item]]
+[[Category:Event]]
+[[Category:Regeneration]]

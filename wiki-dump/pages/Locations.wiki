@@ -1,0 +1,433 @@
+This page lists the locations in each floor.
+
+<!--
+Ok, if you want to add another floor gallery, use this:
+
+<h2>Floor # (Town #) : '''[[name]]'''</h2>
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:|'''[[<br/>]]'''|link=
+</gallery>
+
+Only put Town # if floor has one, if not, remove it..
+-->
+
+<tabber>
+|-|Events =
+<h2>Roblox Events</h2>
+*[https://roblox.fandom.com/wiki/Roblox_Heroes_(2018) Roblox Heroes Event]: [[Destroyed Arcadia]] and the [[Goblin Hideout]] were two maps made for the [https://roblox.fandom.com/wiki/Roblox_Heroes_(2018) Roblox Heroes Event]. The former of the two, upon the defeat of the [[Orc]] and completion of the map, awarded the [https://www.roblox.com/catalog/1829328892/Galactic-Helm Galactic Helm] Roblox accessory. The latter, upon the defeat of the [[Orc King]] and completion of the map, awarded the [https://www.roblox.com/catalog/1886253490/Incredibles-2-Backpack Incredibles 2 Backpack] Roblox accessory.<br>
+*[https://roblox.fandom.com/wiki/Powers Roblox Powers Event]: The [[Catacombs (Powers Event)|Catacombs]] were an area created for the [https://roblox.fandom.com/wiki/Powers Roblox Powers Event]. The '''Catacombs''' were unique in that, rather than just being filled with mobs, they spawned wave after wave of mobs. There were ten waves total, with mobs from '''Floor 1''' to '''Floor 5'''. The last enemy was [[Sa'jun (Catacombs)]]. Completing the '''Catacombs''' awarded players with [[Infinity Slash]], a now-unobtainable dual-wielding skill and the [https://www.roblox.com/catalog/2713325342/Power-Pauldrons Power Pauldrons] Roblox accessory.
+
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:Destroyed Arcadia.png|'''[[Destroyed Arcadia|Destroyed Arcadia<br/>Heroes Event]]'''|link=Destroyed Arcadia
+File:Goblin Hideout.png|'''[[Goblin Hideout|Goblin Hideout<br/>Heroes Event]]'''|link=Goblin Hideout
+File:Catacombs.png|'''[[Catacombs (Powers Event)|Catacombs<br/>Powers Event]]'''|link=Catacombs (Powers Event)
+</gallery>
+
+<h2>Winter Events</h2>
+*[[Snowflake Gorge]] was an event floor created by the Swordburst 2 development team independently for a Winter event. It was a snowy gorge with steep walls on all sides, filled with crystals and mysterious pillars. It was unique in that it had a brief underwater segment. Its boss was [[Wintula the Punisher]].<br>
+*[[Winter Event 2022 (SB2 Event)|Winter Event 2022]] took place in the [[Freezing Lake]] within [[Avalanche Expanse]]. It featured a large amount of content returning from the previous '''Snowflake Gorge''' event as well as some new content.<br>
+*[[Frosty Fields|Frosty Fields 2023]] was a limited-time exclusive Swordburst 2 event map. Was accessible by touching the frost portal in Helmfirth.<br>
+*[[Frosty Fields 2024]] was a limited-time exclusive Swordburst 2 event map. Was accesible on the menu.
+
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:Screenshot 20201224-132423 kindlephoto-3033448113.png|'''[[Snowflake Gorge|Snowflake Gorge<br>2020]]'''|link=Snowflake Gorge (SB2 Event)
+File:Freezing Lake (Winter Event 2022).png|'''[[Winter Event 2022 (SB2 Event)|Winter Event<br>2022]]'''|link=Winter Event 2022 (SB2 Event)
+File:Helmswood.png|'''[[Frosty Fields|Frosty Fields<br>2023]]'''|link=Frosty Fields
+File:Frosty Fields.png|'''[[Frosty Fields|Frosty Fields<br>2024]]'''|link=Frosty Fields 2024
+</gallery>
+
+<h2>Easter Events</h2>
+*[[Egg Realm (SB2 Event)|Egg Realm 2021]] was a little map created for an Easter event. Like '''Snowflake Gorge''', this was not for a Roblox event, instead being specific to Swordburst 2. [[Egg Realm 2023 (SB2 Event)|Egg Realm 2023]] would return with another map and more drops, and in [[Egg Realm 2025 (SB2 Event)|Egg Realm 2025]] with an egg hunt.
+
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:Egland.jpg|'''[[Egg Realm (SB2 Event)|Egg Realm 2021]]'''|link=Egg Realm (SB2 Event)
+File:Egg Realm2023.png|'''[[Egg Realm 2023 (SB2 Event)|Egg Realm 2023]]'''|link=Egg Realm 2023 (SB2 Event)
+File:Egg Realm 2025 (SB2 Event).png|'''[[Egg Realm 2025 (SB2 Event)|Egg Realm 2025]]'''|link=Egg Realm 2025 (SB2 Event)
+File:Egg Realm 2026 (SB2 Event).webp|'''[[Egg Realm 2026 (SB2 Event)|Egg Realm 2026]]'''|link=Egg Realm 2026 (SB2 Event)
+</gallery>
+
+<h2>Halloween Events</h2>
+*[[Spooky Hollow (SB2 Event)|Spooky Hollow 2022]] was a Halloween themed map inspired by "The Legend of Sleepy Hallow" by Washing Irving. The event was added in late October, 2023, in time for Halloween, but stayed open until December 10th. It was accessed via an orange portal next to the [[Floor 2]] spawn. The main boss, the [[Headless Horseman]], was located in the "Saint Inn", a church-like building at the top of a hill, surrounded by a graveyard. The [[Spooky Hollow Shop]] was located in a small building next to the spawn pad. Four common weapons could be purchased.<br>This event was unique in that it introduced a large number of new, very powerful items. Every single item (including the commons, at first) was more powerful than the strongest, non-limited weapons.<br>This event was also significant in that it introduced the "burst" rarity. Five burst items were added, with each one requiring a corresponding weapon/armor from the event alongside several other items.<br>This event, like '''Snowflake Gorge''' and the '''Egg Realm''', was not for a Roblox event, instead being specific to Swordburst 2.
+*[[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow 2023]] was a Halloween themed map by Washing Irving. The event was added in late October, 2023, in time for Halloween. It is accessed via an orange portal on the [[Floor 2]] corner. The main boss, the [[Headless Horseman]], was located in the "Saint Inn".<br>
+*[[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow 2024]] was a Halloween themed map by Washing Irving. The event was added in late November, 2024, in time for "Halloween". It is accessed in the Menu. The main boss, the [[Terror Incarnate]], is located in the "Haunted Hollows".
+
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:Spookyhollowbanner.PNG|'''[[Spooky Hollow (SB2 Event)|Spooky Hollow<br/>2022]]'''|link=Spooky Hollow (SB2 Event)
+File:Spooky Hollow 2023.png|'''[[Spooky Hollow 2023 (SB2 Event)|Spooky Hollow<br/>2023]]'''|link=Spooky Hollow 2023 (SB2 Event)
+File:Spooky Hollow 2024.png|'''[[Spooky Hollow 2024 (SB2 Event)|Spooky Hollow<br/>2024]]'''|link=Spooky Hollow 2024 (SB2 Event)
+File:CastleBridge.png|'''[[Permafrost Purgatory|Permafrost Purgatory<br/>2025]]'''|link=Permafrost Purgatory
+</gallery>
+
+<h2>Collaborative Event</h2>
+*[[Eternal Domain]] was an exclusive floor and [[Eternal Domain Dungeon]] was an exclusive dungeon during the first collaborative event between '''Swordburst''' 2 and '''Fabled Legacy'''.
+
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:Eternal Domain 1.5.png|'''[[Eternal Domain|Eternal Domain<br/>SB2 X FB (Part 1)]]'''|link=Eternal Domain
+File:EternalDomainTest.png|'''[[Eternal Domain|Eternal Domain Dungeon<br/>SB2 X FB (Part 2)]]'''|link=Eternal Domain Dungeon
+</gallery>
+
+|-|Floor 1 =
+<h2>[[Virhst Woodlands]]</h2>
+
+{{Map Announcement
+| map_url = https://swordburst2.fandom.com/wiki/Map:Virhst_Woodlands_(F1)
+| image =F1N}}
+
+The '''Virhst Woodlands''' were released in [[Early Access]] and are the first floor in Swordburst 2. This floor is accessible to players from the beginning of the game and is where they first spawn. 
+
+'''Virhst Woodlands''' contains four main areas: [[Wolves' Domain]], [[Ruined Maze]], [[Decaying Maze]], and [[Kobold Quarter]]. '''Wolves' Domain''' is a small island off of the beach inhabited by the [[Dire Wolf]]. '''Ruined Maze''' is a small maze found at the top of the huge wall, within which are several [[Ruined Kobold Knight|Ruined Kobold Knights]] and [[Crimsonite|Crimsonites]] and, at the end, the [[Ruined Kobold Lord]]. Within the tower, the '''Decaying Maze''', is a medium-sized maze, at the end of which is the '''Kobold Quarter''', containing the main boss of the floor, [[Rahjin the Thief King]].
+
+This map has been remastered twice.
+
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="3">
+File:WolvesDomainReRevamp.png|'''[[Wolves' Domain|Wolves' Domain<br/>Mini-Boss area]]'''|link=Wolves' Domain
+File:RuinedMazeEntrance.png|'''[[Ruined Maze|Ruined Maze<br/>Mini-Boss Dungeon]]'''|link=Ruined Maze
+File:DecayingMazeReRevamp.png|'''[[Decaying Maze|Decaying Maze<br/>Dungeon]]'''|link=Decaying Maze
+File:KoboldQuarters.png|'''[[Kobold Quarters|Kobold Quarters<br/>Boss Room]]'''|link=Kobold Quarters
+</gallery>
+
+<h2>[[Arcadia]]</h2>
+
+{{Map Announcement
+| map_url = https://swordburst2.fandom.com/wiki/Map:Arcadia_And_Battle_Arena_(F1)
+| image =F1S}}
+
+Arcadia is a small town with many marketplaces for players of all levels. Arcadia has [[Novice Shop|Novice]], [[Intermediate Shop|Intermediate]] and [[Advanced Shop|Advanced]] Shops, as well as a [[Upgrading|Forge]] for dismantling and upgrading and several dummies to test damage with.
+
+This map has been remastered twice.
+
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="1">
+File:Arcadia Revamp.png|'''[[Arcadia]]'''|link=Arcadia
+</gallery>
+
+<h2>[[Battle Arena]]</h2>
+
+{{Map Announcement
+| map_url = https://swordburst2.fandom.com/wiki/Map:Arcadia_And_Battle_Arena_(F1)
+| image =F1S}}
+
+The '''Battle Arena''' is a social floor designed for free-for-all PvP battles and tournaments. Traders are also commonplace.
+
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:SB2 BattleArena.jpg|'''[[Battle Arena|Battle Arena<br/>PvP Arena]]'''|link=Battle Arena
+</gallery>
+
+|-|Floor 2 =
+<h2>[[Redveil Grove]]</h2>
+
+{{Map Announcement
+| map_url = https://swordburst2.fandom.com/wiki/Map:Redveil_Grove_(F2)
+| image = F2
+}}
+
+'''Redveil Grove''' was released in [[Early Access]] and is the second floor in Swordburst 2. Access to this floor is granted to players when they defeat '''Rahjin the Thief King'''. It's a dark, serene, Autumn grove, dense with trees and surrounded by towering cliff-faces.
+
+'''Redveil Grove''' has one miniboss, the [[Pearl Guardian]], within the [[Deep Copse]]. Inside [[Redveil Tower]], there is a maze of corridors and rooms that leads the boss room containing [[Borik the BeeKeeper]]. The correct path can be found by following the white torches on the walls.
+
+This map has been remastered twice.
+
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="3">
+File:Forgotten Grotto.png|'''[[Forgotten Grotto|Forgotte Grotto<br/>Mini-Boss Area]]'''|link=Forgotten Grotto
+File:Ancient Forest.png|'''[[Ancient Forest|Ancient Forest<br/>Open Area]]'''|link=Ancient Forest
+File:Redveil Plains.png|'''[[Redveil Plains|Redveil Plains<br/>Entrance to Dungeon]]'''|link=Redveil Plains
+File:Entrance Ruins.png|'''[[Entrance Ruins|Entrance Ruins<br/>Dungeon]]'''|link=Entrance Ruins
+</gallery>
+
+|-| Floor 3 =
+<h2>[[Avalanche Expanse]]</h2>
+
+The '''Avalanche Expanse''' was released in [[Early Access]], announced on May 1<sup>st</sup> and released on July 21<sup>st</sup>, and is the third floor in Swordburst 2. Access to this floor is granted to players when they defeat '''Borik the BeeKeeper'''. It is a small, wintry region with several lakes and steep cliffs underneath a gigantic super-moon that makes the night as light as day.
+
+'''Avalanche Expanse''' contains multiple areas: the [[Freezing Lake]], [[Chilling Peak]], [[Barren Cave (F3)|Barren Cave]], [[Snowman's Peak]] and [[Frozen Tundra]]. Each of these areas have different geography and assorted enemies. Every mob located on this floor has the possibility of dropping ''at least one'' item.
+
+* When it was released, this was deemed by the developers to be one of the hardest floors to release due to various obstacles faced during development.
+
+This map has been remastered twice.
+
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:7504b49be2fbd8e717c3097c49f284fb.png|'''[[Chilling Peak|Chilling Peak<br/>Natural Balcony Close to Spawn]]'''|link=ChillingPeak
+File:E722077d92fb0461d31e9832665ce94d.png|'''[[Freezing Lake|Freezing Lake<br/>Entrance to Snowman's Peak and Barren Cave]]'''|link=Freezing Lake
+File:Alpha's Circle 2.png|'''[[Alpha's Circle|Alpha's Circle<br/>Mini-Boss Area]]'''|link=Alpha's Circle
+File:Barren cave.png|'''[[Barren Cave|Barren Cave<br/>Entrance to Snowman's Peak]]'''|link=Snowman's Peak
+File:D07104e3290a4aeb21f1c1c075eab798.png|'''[[Snowman's Peak|Snowman's Peak<br/>Entrance to Frozen Tundra]]'''|link=Frozen Tundra
+File:Screenshot 24.png|'''[[Frozen Tundra|Frozen Tundra<br/>Dungeon]]'''|link=Frozen Tundra
+</gallery>
+
+|-| Floor 4 =
+<h2>[[Hidden Wilds]]</h2>
+
+The '''Hidden Wilds''' were released '''after''' [[Early Access]] and are the fourth floor in Swordburst 2. This floor is the first non-Early Access floor, accessible by players when they defeat '''Ra'thae the Ice King'''. It is set in a dense jungle, complete with a small beach and sets of ruins.
+
+In the '''Hidden Wilds''', the spawn pad is located in [[Paradise Cove]]. Inland from the beach are the [[Ivory Wilds]] and, after that, [[The Ever Reaching Tropics]], which lead to the [[Rotted Ruins]]. In the top left of these ruins is the [[Rotted Guardhouse]], a little dungeon containing the [[Rotling]], though to the top right is a trail that leads over a log bridge. This path leads to the boss dungeon, the [[Catacombs]]. In this dungeon is a large number of thin, winding chambers filled with mobs that eventually lead to the [[Lion's Throne Room]], holding [[Irath the Lion]].
+
+This map has been remastered twice.
+
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:Paradise cove.png|'''[[Paradise Cove|Paradise Cove<br/>Spawn + Beach]]'''|link=Paradise Cove
+File:Ivory wilds.png|'''[[Ivory Wilds|Ivory Wilds<br/>Open Forest pt. 1]]'''|link=Ivory Wilds
+File:Tropic.png|'''[[The Ever Reaching Tropics|The Ever Reaching Tropics<br/>Open Forest pt. 2]]'''|link=The Ever Reaching Tropics
+RottedRuinsV169.png|'''[[Rotted Ruins|Rotten Ruins<br/>Cobblestone Ruins]]'''|link=Rotted Ruins
+RottedGuardhouseDoors.png|'''[[Rotted Guardhouse|Rotten Guardhouse<br/>Miniboss Dungeon]]'''|link=Rotted Guardhouse
+File:CatacombsF4.png|'''[[Catacombs|The Catacombs<br/>Boss Dungeon]]'''|link=Catacombs
+File:Room.png|'''[[Lion's Throne Room|Lion's Throne Room<br/>Boss Room]]'''|link=Lion's Throne Room
+</gallery>
+|-| Floor 5 =
+<h2>[[Desolate Dunes]]</h2>
+
+The '''Desolate Dunes''' were released in the '''Version 40''' update and are the fifth floor in Swordburst 2. Access to this floor is granted to players when they defeat '''Irath the Lion'''. It is a gigantic canyon at the heart of a blazing desert with a great chasm at its core. Its theme is very similar to Floor 5 in ''Swordburst Online''.
+
+Crossing the first rope bridge in front of the spawn pad leads to a cliff edge that can be dropped down from to progress through a natural arch and into a wide, open area. Heading forwards leads through [[Oasis Valley]]. Turning right at the chasm will lead towards a medium-sized mound with some stone spikes around it, upon which is the entrance to the [[Scorpion's Dwelling]], home of the [[Fire Scorpion]]. Turning left, however, leads to a second, larger rope bridge that allows players to cross the chasm and move onwards, up the hill, through the [[Barren Cave (F5)|Barren Cave]] and then into the [[Centaurian Province]] and the [[Sajun's Palace|palace]] that serves as the floor's dungeon. Within it is a maze of corridors and locked doors, at the end of which is [[Sa'jun the Centurian Chieftain]].
+
+This map has been remastered twice.
+
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:Desert Ruins.png|'''[[Desert Ruins|Desert Ruins<br/>Spawn]]'''|link=Desert Ruins
+File:Oasis Valley.png|'''[[Oasis Valley|Oasis Valley<br/>Oasis]]'''|link=Oasis Valley
+File:Scorpion's Dwelling.png|'''[[Scorpion's Dwelling|Scorpion's Dwelling<br/>Dungeon]]'''|link=Scorpion's Dwelling
+File:Barren Cave.png|'''[[Barren Cave (F5)|Barren Cave<br/>Cave]]'''|link=Barren Cave (F5)
+File:Centurian Province.png|'''[[Centaurian Province|Centaurian Province<br/>Palace]]'''|link=Centaurian Province
+File:Sajun's Palace.png|'''[[Sajun's Palace|Sajun's Palace<br/>Dungeon]]'''|link=Sajun's Palace
+</gallery>
+
+|-| Floor 6 =
+<h2>[[Helmfirth]]</h2>
+
+'''Helmfirth''' is the sixth floor, being released after the '''Desolate Dunes'''. Access to this floor is granted to players alongside the [[Entoloma Gloomlands]] when they defeat '''Sa'jun the Centurian Chieftain'''. It is a small, festive town surrounded by large walls. '''Helmfirth''' features two shops and a large forge for dismantling and upgrading equipment. Unique to the floor is the [[Crystal Forge]], which allows combining several crystals into one of the next tier. Past the forge and shops is a small battle arena.
+
+* Players who had '''Helmfirth''' unlocked before the '''[[Entoloma Gloomlands|Entoloma Gloomlands]]''' release had to defeat '''Sa'jun the Centurian Chieftain''' again to unlock the next Floor.
+
+The shops have equipment for Levels 52, 55 and 67.
+
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:F6 Thumb.png|'''[[Helmfirth]]<br/>'''|link=Helmfirth
+File:Forge.png|'''[[Crystal Forge|Crystal Forge<br/>Behind Spawn]]'''|link=Crystal Forge
+</gallery>
+
+<h2>[[Undershroud]]</h2>
+
+'''Undershroud''' is a sub-floor of Floor 6. The other being [[Helmfirth]]. '''Undershroud''' can be accessed through a portal in the PvP arena (center statue).
+
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:Undershroud.webp|'''[[Undershroud]]<br/>'''|link=Undershroud
+</gallery>
+
+|-| Floor 7 =
+<h2>[[Entoloma Gloomlands]]</h2>
+
+The '''Entoloma Gloomlands''' are the 7th floor in Swordburst 2. Access to this floor is granted to players alongside [[Helmfirth]] when they defeat '''Sa'jun the Centurian Chieftain'''. It is a gloomy, mushroom-filled swamp with heavy tones of purple and red.
+
+The spawn pad for this floor is in a low-lying plain with red bodies of water and steep hills. Going through this area and then up the slope leads to a downward path that leads to two routes. To the left leads to the [[Frogazoid]], the floor's mini-boss. To the right leads to the tower. The dungeon within the tower is a series of chambers with red grass and wavy paths that are linked through small, circular chambers. This eventually leads to the main boss room containing [[Smashroom the Mushroom Behemoth]].
+
+This map has been remastered twice.
+
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:Entoloma Gloomlands 2023.png|'''[[Entoloma Gloomlands|Entoloma Gloomlands]]'''|link=Entoloma Gloomlands
+</gallery>
+
+|-| Floor 8 =
+<h2>[[Blooming Plateau]]</h2>
+
+The '''Blooming Plateau''' is the 8th floor in Swordburst 2. Access to this floor is given to players when they defeat '''Smashroom the Mushroom Behemoth'''. It is a heavenly, floating island, full of gigantic, dense flora and stone ruins. It is based on ''Swordburst Online's'' Floor 7.
+
+Spawned in an open area, players are located in the [[Divine Garden]], overlooking a small lake and windmill. To the right side of the map is a staircase that leads to a small island with a steep hill, at the top of which is the [[Hippogriff]]. There is an identical staircase on the left side, however, it leads nowhere. Directly onwards is [[Bellesea Keep]] and [[Bellesea Peak]]. There is a large pad that teleports players to the [[Ruined Temple]], a small area that leads straight to the tower. In the tower is the [[Mechanical Labyrinth]]. By following the cobblestone path, it is fairly easy to reach the [[Giant's Lair]], the boss room of [[Formaug the Jungle Giant]].
+
+This map has been remastered twice.
+
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:Divine Garden Revamp.png|'''[[Divine Garden|Divine Garden<br/>Spawn]]'''|link=Divine Garden
+File:Bellesea Keep Revamp.png|'''[[Bellesea Keep|Bellesea Keep<br/>Castle]]'''|link=Bellesea Keep
+File:Bellesea.png|'''[[Bellesea Peak|Bellesea Peak<br/>Teleport Area]]'''|link=Bellesea Peak
+File:RuinedTemple.png|'''[[Ruined Temple|Ruined Temple<br/>Entrance to Boss Dungeon]]'''|link=Ruined Temple
+File:Mecha.png|'''[[Mechanical Labyrinth|Mechanical Labyrinth<br/>Dungeon]]'''|link=Mechanical Labyrinth
+File:Giantl.png|'''[[Giant's Lair|Giant's Lair<br/>Boss Room]]'''|link=Giant's Lair
+</gallery>
+
+|-| Floor 9 =
+<h2>[[Va' Rok]]</h2>
+
+'''Va' Rok''' is the 9th floor in Swordburst 2. Access to this floor is given to players when they defeat '''Formaug the Jungle Giant'''. It is a hellish cluster of islands surrounded by an ocean of lava. The islands themselves are full of ruined buildings, rivers of lava and monstrous creatures.
+
+'''Va' Rok''''s spawn pad is settled in a charred grassland at the base of [[Mount Braith]], with a lava river in the center, splitting the land into two. Some distance ahead of the spawn point, just at the base of the mountain and to the right, is a small arena that is inhabited by the [[Polyserpant]]. Just downhill of this arena, to the right again, is a portal that leads to [[Mount Misery]]. Through this portal is another island with a large volcano, at the top of which is another portal, through which is a small plateau where the [[Gargoyle Reaper]] spawns.
+
+The primary route is straight ahead of the arena structure and up the mountain, leading to the [[Roaring Summit]]. At the top of this is the tower, within which is the [[Burning Abyss]] and [[Twilight Cathedral]]. Venturing through these areas will take players to the [[Lair of Doom]], the throne-room of [[Mortis the Flaming Sear]].
+
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:RobloxScreenShot20180423 191749233.png|'''[[Mount Braith|Mount Braith<br/>Spawn Island]]'''|link=Mount Braith
+File:Screenshot 459.png|'''[[Mount Misery|Mount Misery<br/>Miniboss Path]]'''|link=Mount Misery
+File:Screenshot 2026-04-15 232023.png|'''[[Abandoned Church]]'''|link=Abandoned Church
+File:Tower.PNG|'''[[Roaring Summit|Roaring Summit<br/>Entrance to Burning Abyss]]'''|link=Roaring Summit
+File:Burning Abyss.png|'''[[Burning Abyss|Burning Abyss<br/>Dungeon - First Part]]'''|link=Burning Abyss
+File:Twilight cathedral.png|'''[[Twilight Cathedral|Twilight Cathedral<br/>Dungeon - Second Part]]'''|link=Twilight Cathedral
+File:Lair of Doom 3.png|'''[[Lair of Doom|Lair of Doom<br/>Boss Room]]'''|link=Lair of Doom
+</gallery>
+
+|-| Floor 10 =
+<h2>[[Transylvania]]</h2>
+
+'''Transylvania''' is the 10th floor in Swordburst 2. Access to this floor is given to players when they defeat '''Mortis the Flaming Sear'''. It is a dark, melancholic and nightmarish land, occupied en masse by sinister creatures of the night.
+
+This floor's spawn pad is in the [[Forgotten Wash]], a marshland surrounded by a forest and rocky hillsides. Travelling up the slope directly in-front of the spawn leads to the rest of the floor, though there is also a small, stone building built into the rockside to the right that is the [[Transylvania Shop]], where weapons, shields and lanterns may be purchased. Past this shop is a small river with a rope bridge. Turning right directly after the bridge leads to a small slope and a little pathway, ending with some doors to [[Baal's Chamber]], the mini-boss dungeon of [[Baal, The Tormentor]]. Going straight ahead after the bridge leads to [[Old Transylvania]] which, in turn, leads to the main city of [[Central Transylvania]]. This point is a cross-roads, allowing one of three routes to be chosen. The left path is a dead-end. It goes down [[Elm Street]] which ends with [[Mad Man's Manor]]. Likewise, the right path is also eventually a dead-end. It can lead either upwards, to the [[Mad Man's Mansion]], or downwards, through the [[Mysterious Tunnel]] and into the [[Hidden Bay]]. The forwards path goes through more of the city and eventually to [[Upper Transylvania]], the final area before the dungeon.
+
+'''Upper Transylvania''' leads up to the mansion's entrance through various steep, uphill slopes. 
+
+The mansion itself begins in the [[Eve Citadel]], a large chamber full of mobs. The door straight ahead leads to the [[Main Hall]], a large sequence of corridors full of identical doors that lead to different rooms, being the [[Left Wing]], the [[Library]], [[Chamber 001]], the [[Furnace Room]] and the [[Main Hall Staircase]], which is found by continuously going right and then left until there are no more right turns available. This staircase leads to the [[Lair of Torment]], the boss chamber of [[Grim the Overseer]].
+
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="5">
+File:Forgotten Wash.png|'''[[Forgotten Wash|Forgotten Wash<br/>Spawn Area]]'''|link=Forgotten Wash
+File:Transylvaniashoppulllemons.PNG|'''[[Transylvania Shop|Transylvania Shop<br/>Shop]]'''|link=Transylvania Shop
+File:Baal's Chamber.png|'''[[Baal's Chamber|Baal's Chamber<br/>Mini-Boss Room]]'''|link=Baal's Chamber
+File:Old Transylv.png|'''[[Old Transylvania|Old Transylvania<br/>District]]'''|link=Old Transylvania
+File:Elm Street.png|'''[[Elm Street|Elm Street<br/>District]]'''|link=Elm Street
+File:Mad_Man's Manor.png|'''[[Mad Man's Manor|Mad Man's Manor<br/>District]]'''|link=Mad Man's Manor
+File:Mad Man's Mansion.png|'''[[Mad Man's Mansion|Mad Man's Mansion<br/>District]]'''|link=Mad Man's Mansion
+File:Mysterious Cave.png|'''[[Mysterious Tunnel|Mysterious Tunnel<br/>Hidden Area]]'''|link=Mysterious Tunnel
+File:Hidden Bay.png|'''[[Hidden Bay|Hidden Bay<br/>Hidden Area]]'''|link=Hidden Bay
+File:Central Transylvania .png|'''[[Central Transylvania|Central Transylvania<br/>District]]'''|link=Central_Transylvania
+File:Upper Transylvania.png|'''[[Upper Transylvania|Upper Transylvania<br/>District]]'''|link=Upper Transylvania
+File:Eve Citadel.png|'''[[Eve Citadel|Eve Citadel<br/>Boss Dungeon]]'''|link=Eve Citadel
+File:Main Hall.png|'''[[Main Hall|Main Hall<br/>Boss Dungeon]]'''|link=Main Hall
+File:Left Wing.png|'''[[Left Wing|Left Wing<br/>Boss Dungeon]]'''|link=Left Wing
+File:Library.png|'''[[Library|Library<br/>Boss Dungeon]]'''|link=Library
+File:Furnace_Room.png|'''[[Furnace Room|Furnace Room<br/>Boss Dungeon]]'''|link=Furnace Room
+File:Chamber 001.png|'''[[Chamber 001|Chamber 001<br/>Boss Dungeon]]'''|link=Chamber 001
+File:MainStaircase.png|'''[[Main Hall Staircase|Main Hall Staircase<br/>Boss Staircases]]'''|link=Main Hall Staircase
+File:Lair of Torment.png|'''[[Lair of Torment|Lair of Torment<br/>Boss Room]]'''|link=Lair of Torment
+</gallery>
+
+|-| Floor 11 =
+<h2>[[Hypersiddia]]</h2>
+
+'''Hypersiddia''' is the 11th floor in Swordburst 2. Access to this floor is granted to players when they defeat '''Grim the Overseer'''. It is a gigantic, towering, cyberpunk city, full to the brim with powerful enemies.
+
+Uniquely, there are two primary routes that lead to the dungeon.
+
+The spawn pad is located at the top of a ramp, below which is the [[Mall]]. In this area, there is a purple-accented building to the far left that leads to the [[Disco Ballroom]] and, in the tower just to the left of the ramp, there is are elevator doors that lead to a large lobby. Following the main route means going down another ramp and through a pair of breaker doors, into the [[Lower Streets]], an area infested with [[Reaper|Reapers]]. By taking the second left turn and turning right through the cluttered road barriers, players may continue to progress and enter the [[HighwayIntersection]], composed of two overlapping highway bridges. To get through this area, progress down the highway and, at the end, turn left and jump down to the other one below. At the end of this one is a large tunnel that leads to a small street. This area contains a bright doorway to the right which leads to an area composed nearly entirely of black girders.
+To continue progressing, go up the girder ramp and then follow the path lined with neon-green lights. When this path ends, turn left to go down the huge bridge.
+
+Alternatively, it is possible to go backwards from the spawn pad and up into the [[Memorial]]. To progress, go past the memorial and up the black-and-red steps, into the tunnel. Then, go through the breaker doors and past the concert stage, entering the [[Cybernetic Citadel]].
+At this point, go straight forwards and jump over the barriers in the first section of road.
+Then, traverse past the next road and, at the road after that, there are three options:
+
+*Go straight forwards and into the magenta portal. This leads to the mini-boss room of [[Za, the Eldest]]
+
+*Go straight forwards and then slightly to the left, past the green building behind the magenta portal. Then, go right and walk straight ahead until the green tunnel is visible. Then, go through this tunnel. This leads to the mini-boss room of the [[Duality Reaper]].
+
+*Turn left and go straight, through to the black tunnel which then leads to the [[Malware Gateway]] and into the girder section mentioned before. At this point, turn right and onto the huge bridge.
+
+This huge bridge leads to the [[Miniboss Arena]], containing the trio of [[Ra, the Enlightener]], [[Ka, the Mischief]], and [[Da, the Demeanor]].
+On the right side of this arena is the [[Lair of Deceit]], the boss dungeon.
+
+To get to the boss room within the dungeon, first walk up the ramp and up onto the second tier. Then, turn right and through the neon doorway. From here, walk up the ramp onto the next tier and then walk to the left. This should lead to yet another ramp. At this tier, go towards the top right and ascend the metal staircase. Then, drop down and turn right, into the small doorway and into the maze.
+
+While in the maze, take care to avoid the laser traps as they deal heavy damage on contact.
+In the first section of the maze, take the first right and then turn right again. Then, go through the metal doors.
+In the second section of the maze, take the second left and then turn right. Then, turn right again. After this, turn left and go straight on until the end of the corridor. At this point, take a left and then a right. At this point, go through the other set of metal doors.
+In the third section of the maze, simply turn right and go straight forwards to the end of the corridor. Then turn left and go up the slight ramp, going through the metal doors. This will lead to the boss area of [[Saurus, the All-Seeing]].
+
+Note that there are more locations than those mentioned above, just that these routes are the most effective routes to reach the mini-bosses and the boss.
+
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="5">
+File:Mall.png|'''[[Mall|Mall<br/>Spawn]]'''|link=Mall
+File:Disco Ballroom.png|'''[[Disco Ballroom|Disco Ballroom<br/>Hidden Room]]'''|link=Disco Ballroom
+File:HighwayIntersect Downtown.png|'''[[Lower Streets|Lower Streets<br/>District]]'''|link=Lower Streets
+File:HighwayIntersect Highway.png|'''[[HighwayIntersection|HighwayIntersection<br/>District]]'''|link=HighwayIntersection
+File:Sector05.png|'''[[Sector 05|Sector 05<br/>Sector]]'''|link=Sector 05
+File:IndustrialComplex.png|'''[[IndustrialComplex|IndustrialComplex<br/>District]]'''|link=IndustrialComplex
+File:Miniboss Arena.png|'''[[Miniboss Arena|Miniboss Arena<br/>Miniboss Arena]]'''|link=Miniboss Arena
+File:Lair of Deceit.png|'''[[Lair of Deceit|Lair of Deceit<br/>Boss Dungeon]]'''|link=Lair of Deceit
+File:Memorial.PNG|'''[[Memorial|Memorial<br/>District]]'''|link=Memorial
+File:Plantation.png|'''[[Cybernetic Citadel|Cybernetic Citadel<br/>District]]'''|link=Cybernetic Citadel
+File:GlitchTunnel.png|'''[[Malware Gateway|Malware Gateway<br/>District]]'''|link=Malware Gateway
+</gallery>
+|-|Floor 12 =
+<h2>[[Sector-235]]</h2>
+
+'''Sector-235''' is a sub-floor of floor 12, much like how [[Virhst Woodlands]], [[Arcadia]] and [[Battle Arena]] are all floor 1. Access to this floor is granted to players when they defeat '''Saurus, the All-Seeing'''. The floor is a ruined city in the middle of a wasteland divided into multiple districts that players can venture through to find powerful entities throughout the map.
+
+It has four minibosses each residing in their own, secluded areas of the map, with the exception of the [[Warlord]] and [[Limor the Devourer]], which share a dungeon.
+
+The boss is found in a dungeon past the [[Marshlands]], where [[Suspended Unborn]] resides.
+
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:Linkton Junkyard.png|'''[[Linkton Junkyard|Linkton Junkyard]]'''|link=Linkton Junkyard
+File:Domain of the Undoer.png|'''[[Domain of the Undoer|Domain of the Undoer]]'''|link=Domain of the Undoer
+File:Sector 01 Entrance.png|'''[[Sector 01 Entrance|Sector 01 Entrance]]'''|link=Sector 01 Entrance
+File:Marshlands.png|'''[[Marshlands|Marshlands]]'''|link=Marshlands
+File:Chamber of the Unknown Lifeform.png|'''[[Chamber of the Unknown Lifeform|Chamber of the Unknown Lifeform]]'''|link=Chamber of the Unknown Lifeform
+</gallery>
+
+<h2>[[Atheon's Realm]]</h2>
+
+'''Atheon's Realm''' is the other sub-floor of floor 12, functioning as an arena to fight the Super-boss/Boss raid: [[Atheon]]. This floor can be accessed through a door behind the main boss of '''Sector-235''': [[Suspended Unborn]].
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="4">
+File:Atheon's Realm New.png|'''[[Atheon's Realm|Atheon's Realm]]'''|link=Atheon's Realm
+</gallery>
+
+|-|Mini Floors =
+
+<h2>[[Eternal Garden]]</h2>
+'''Eternal Garden'''  was a mini-floor <small>(neither [[Sector-235|floor 12]] nor floor 13)</small> in Swordburst 2. Access to this floor was granted to players upon defeating [[Atheon]]. It appears to be a small, blossoming cherry tree forest.
+
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="3">
+File:Blossom Mini-floor Azeis Arena.png|'''[[Eternal Garden]]'''|link=Eternal Garden
+</gallery>
+
+<h2>[[Glutton's Lair]]</h2>
+'''Glutton's Lair'''  is a mini-floor <small>(neither [[Sector-235|floor 12]] nor floor 13)</small> in Swordburst 2. Access to this floor is granted to players upon defeating [[Atheon]]. It appears a giant restaurant with food-looklike mobs.
+
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="3">
+File:Floor 13 New Map 1.png|'''[[Glutton's Lair]]'''|link=Glutton's Lair
+File:InMeatballFeast.png|'''[[The Meatball's Feast]]'''|link=The Meatball's Feast
+</gallery>
+
+<h2>[[Atlantis]]</h2>
+'''Atlantida'''  is a mini-floor <small>(neither [[Sector-235|floor 12]] nor floor 13)</small> in Swordburst 2. Access to this floor is granted to players upon defeating [[Atheon]]. It appears a Giant Underwater Castle and Underground Area with Fish-themed enemy and ocean-themed decoratives.
+
+<gallery widths="120" orientation="square" spacing="small" position="center" navigation="true" hideaddbutton="true" captionsize="small" captionalign="center" captionposition="below" columns="3">
+File:PhaseRoomYouBetterPayMeForThisPage.png|'''[[Atlantis]]'''|link=Atlantis
+</gallery>
+
+</tabber>
+[[Category:Information]]
+[[Category:Locations]]
+[[Category:F1]]
+[[Category:F2]]
+[[Category:F3]]
+[[Category:F4]]
+[[Category:F5]]
+[[Category:F6]]
+[[Category:F7]]
+[[Category:F8]]
+[[Category:F9]]
+[[Category:F10]]
+[[Category:F11]]
+[[Category:F12]]
+[[Category:F12.25]]
+[[Category:F12.5]]
+[[Category:F12.75]]
+[[Category:Battle Arena]]
+[[Category:Event Catacombs]]
+[[Category:Dungeon]]
+[[Category:Arcadia]]
+[[Category:Virhst Woodlands]]
+[[Category:Redveil Grove]]
+[[Category:Avalanche Expanse]]
+[[Category:Hidden Wilds]]
+[[Category:Desolate Dunes]]
+[[Category:Helmfirth]]
+[[Category:Entoloma Gloomlands]]
+[[Category:Blooming Plateau]]
+[[Category:Va' Rok]]
+[[Category:Transylvania]]
+[[Category:Hypersiddia]]
+[[Category:Sector-235]]
+[[Category:Eternal Garden]]
+[[Category:Event]]
+[[Category:Snowflake Gorge]]
+[[Category:Egg Realm]]
+[[Category:Spooky Hollow]]
+[[Category:Frosty Fields]]
+[[Category:Glutton's Lair]]
+[[Category:Atlantida]]
+[[Category:Mini-Floor]]
+[[Category:Rotating Floors]]

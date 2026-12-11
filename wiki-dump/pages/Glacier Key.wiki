@@ -1,0 +1,39 @@
+{{ItemID}}
+{{Unobtainable|type=Item|desc=This item is <b>not obtainable</b>}}
+{{Item infobox|image=<gallery>
+Glacier Key.png | Icon
+Glacier Key ING (Front).png | Front
+Glacier Key ING (Back).png | Back
+Glacier Key Effects.gif | Effects
+Glacier Key Render.png | Render
+</gallery>|type=Limited Scythe <small>(Greatsword)</small>|rarity=Tribute|level=425|dmg=Damage based on level.<br>+177 per level|crit=45%|obtain=[[Crystal Forge|Nightmares Forged]]|description=|name=Glacier Key|abilities=+30% Health Regeneration
++60% Stamina Regeneration}}
+
+== Overview ==
+'''{{PAGENAME}}''' is a level 425 [[Tributes|<span style="color:#AB8C42">Tribute</span>]] Greatsword crafted in [[Crystal Forge|Nightmares Forged]] in [[Permafrost Purgatory]]. It has a 45% critical chance and deals damage based on the player's level (+177 per level). In addition, it grants the user a +60% Stamina Regeneration and a +30% Health Regeneration buff.
+
+To craft this item you need:
+*1,200x [[Nightmarish Candies|Nightmarish Eye Candy]] [[File:Nightmarish Eye Candy.png|20x20px]]
+*1,200x [[Nightmarish Candies|Nightmarish Ghost Candy]] [[File:Nightmarish Ghost Candy.png|20x20px]]
+*1,200x [[Nightmarish Candies|Nightmarish Skull Candy]] [[File:Nightmarish Skull Candy.png|20x20px]]
+*1,200x [[Nightmarish Candies|Nightmarish Spider Candy]] [[File:Nightmarish Spider Candy.png|20x20px]]
+*75x [[Nightmare Craft Items|Dark Energy]] [[File:Dark Energy.png|20x20px]]
+*5x [[Nightmare Craft Items|Nightmarish Lower Wings]] [[File:Nightmarish Lower Wings.png|20x20px]]
+
+== Trivia ==
+* This item was made tradeable on '''June 1st, 2026'''.
+
+[[Category:Event]]
+[[Category:Tribute]]
+[[Category:Items]]
+[[Category:Greatsword]]
+[[Category:2HSword]]
+[[Category:Weapons]]
+[[Category:Stamina]]
+[[Category:Health]]
+[[Category:Regeneration]]
+[[Category:Drop Item]]
+[[Category:Permafrost Purgatory]]
+[[Category:Level 425]]
+[[Category:Damage Scaling]]
+[[Category:Crafting]]
